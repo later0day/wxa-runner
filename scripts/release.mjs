@@ -37,7 +37,8 @@ try {
 
 function readPackages() {
   // private 的包（如 packages/viewer）不发布，也不参与版本号检查
-  const dirs = fs.readdirSync(path.join(root, 'packages'))
+  const dirs = fs
+    .readdirSync(path.join(root, 'packages'))
     .filter(dir => fs.existsSync(path.join(root, 'packages', dir, 'package.json')))
     .filter(dir => !JSON.parse(fs.readFileSync(path.join(root, 'packages', dir, 'package.json'), 'utf8')).private);
   const unlisted = dirs.filter(dir => !PACKAGE_DIRS.includes(dir));
@@ -113,6 +114,29 @@ async function smokeTest(tarballs, version) {
     // Linux 上没有开发者工具，用的只能是随依赖安装的内置基础库
     if (process.platform === 'linux' && !output.includes('（内置）')) {
       throw new Error(`没有用上内置基础库：\n${output}`);
+    }
+    if (process.env.WXA_CHROME) {
+      const { chromium } = await import('playwright');
+      const browser = await chromium.launch({ executablePath: process.env.WXA_CHROME });
+      try {
+        const page = await browser.newPage();
+        await page.goto(`http://127.0.0.1:${port}/`);
+        await page.waitForFunction(() => window.__wxa_test_api__);
+        await page.evaluate(() => window.__wxa_test_api__.ready);
+        const current = await page.evaluate(() => window.__wxa_test_api__.currentPage());
+        const view = page.frame({ name: current.frameName });
+        await view.locator('.title').waitFor();
+        if ((await view.locator('.title').innerText()) !== 'Hello wxa-runner!') throw new Error('试装项目首页未渲染');
+        await view.getByText('点击我 +1', { exact: true }).click();
+        await view.waitForFunction(() => document.querySelector('.count-text')?.textContent === '点击次数: 1');
+        const errors = await page.evaluate(() => window.__wxa_test_api__.errors());
+        if (errors.length) throw new Error(`试装项目运行报错：${JSON.stringify(errors)}`);
+        console.log('试装后的 CLI 已通过浏览器渲染和点击 E2E');
+      } finally {
+        await browser.close();
+      }
+    } else {
+      console.log('未设置 WXA_CHROME：本轮试装只验证 HTTP，未运行浏览器 E2E');
     }
   } finally {
     server.kill();

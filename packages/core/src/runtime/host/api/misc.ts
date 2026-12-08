@@ -10,6 +10,10 @@ import { saveTempFile } from './tempFiles';
 
 export interface MiscApiOptions {
   devtoolsLogin?: boolean;
+  /** 新基础库通过 operateWXData 查询授权；仍交给注册表，以便 setup/mock 覆盖生效。 */
+  getSetting?: ApiHandler;
+  getUserInfo?: ApiHandler;
+  getUserProfile?: ApiHandler;
   /** 经开发服务器向微信取结果失败时触发，用来在页面上提示开发者；业务代码照常收到 fail */
   onDevtoolsLoginFail?: (api: string, reason: string) => void;
 }
@@ -36,7 +40,8 @@ export function createMiscApis(appid: string, options?: MiscApiOptions): Record<
     },
 
     // 基础库经这两个接口向后台拉各种配置和小程序信息
-    operateWXData: (args, { api }) => {
+    operateWXData: (args, context) => {
+      const { api } = context;
       if (args.data?.api_name === SERVICE_MARKET) {
         // 基础库只在失败结果带 err_code 时把 errMsg 拼进 invokeService 的错误，否则业务代码只看到 [object Object]
         const serviceMarketFail = (reason: string) => fail(api, reason, { err_code: -1 });
@@ -49,16 +54,42 @@ export function createMiscApis(appid: string, options?: MiscApiOptions): Record<
       }
       if (args.data?.api_name === 'webapi_getwxanetwork') return bizDomainUnavailable(api);
       if (args.data?.api_name === 'webapi_getwxauserprivacyauthinfo') return ok(api, { data: { data: JSON.stringify(PRIVACY_AUTH_INFO) } });
+      // 3.7.0 的 getUserProfile 先查询头像弹窗配置；show_type=0 继续走 getuserprofile 的 Mock。
+      if (args.data?.api_name === 'webapi_getuseravatarpopupinfo')
+        return ok(api, { data: { data: JSON.stringify({ avatar_info: {}, show_type: 0 }) } });
+      if (args.data?.api_name === 'webapi_getuserallappauth') {
+        return Promise.resolve((options?.getSetting ?? getSetting)(args, { ...context, api: 'getSetting' })).then(result => {
+          if (result && typeof result === 'object' && result.errMsg?.includes(':fail')) {
+            return fail(api, result.errMsg.replace(/^getSetting:fail\s*/, ''));
+          }
+          const authSetting = result && typeof result === 'object' ? (result.authSetting ?? {}) : {};
+          const auth_item = Object.entries(authSetting).map(([scope, granted]) => ({ scope, state: granted ? 1 : 0 }));
+          return ok(api, { data: { data: JSON.stringify({ auth_item }) } });
+        });
+      }
+      if (['webapi_getuserinfo', 'webapi_getuserprofile'].includes(args.data?.api_name)) {
+        const name = args.data.api_name === 'webapi_getuserinfo' ? 'getUserInfo' : 'getUserProfile';
+        return Promise.resolve((options?.[name] ?? getUserInfo)(args, { ...context, api: name })).then(result => {
+          if (result && typeof result === 'object' && result.errMsg?.includes(':fail')) {
+            return fail(api, result.errMsg.replace(/^getUser(?:Info|Profile):fail\s*/, ''));
+          }
+          const info = result && typeof result === 'object' ? result : {};
+          return ok(api, { data: { ...info, data: JSON.stringify(info.userInfo ?? {}) } });
+        });
+      }
       return ok(api);
     },
-    getAppContact: (args, { api }) =>
-      args.keyPath === 'WxaAppInfo.Network.BizDomain' ? bizDomainUnavailable(api) : ok(api),
+    getAppContact: (args, { api }) => (args.keyPath === 'WxaAppInfo.Network.BizDomain' ? bizDomainUnavailable(api) : ok(api)),
 
     // 插件：基础库启动时校验插件、取插件信息，插件里的网络请求要等拿到这两样才发出。插件代码也只在 --devtools-login 时下载
-    ...(options?.devtoolsLogin ? {
-      verifyPlugin: (async (args, { api }) => ok(api, await viaDevtools(api, '/__wxa__/api/verify-plugin', { data: args.data }))) as ApiHandler,
-      batchGetContact: (async (args, { api }) => ok(api, await viaDevtools(api, '/__wxa__/api/batch-get-contact', { appIds: args.appIds }))) as ApiHandler
-    } : {}),
+    ...(options?.devtoolsLogin
+      ? {
+          verifyPlugin: (async (args, { api }) =>
+            ok(api, await viaDevtools(api, '/__wxa__/api/verify-plugin', { data: args.data }))) as ApiHandler,
+          batchGetContact: (async (args, { api }) =>
+            ok(api, await viaDevtools(api, '/__wxa__/api/batch-get-contact', { appIds: args.appIds }))) as ApiHandler
+        }
+      : {}),
 
     // 向微信取不到时明确返回 fail，不退回假数据：配置或登录态的问题要让开发者马上发现
     login: options?.devtoolsLogin
@@ -67,26 +98,35 @@ export function createMiscApis(appid: string, options?: MiscApiOptions): Record<
     // 基础库只从 JSON.parse(data) 里取手机号的 code
     getPhoneNumber: options?.devtoolsLogin
       ? async (_args, { api }) => ok(api, await viaDevtools(api, '/__wxa__/api/phone-number'))
-      : (_args, { api }) => ok(api, { data: JSON.stringify({ code: `mock_phone_code_${Date.now()}` }), encryptedData: 'mock_encrypted', iv: 'mock_iv' }),
+      : (_args, { api }) =>
+          ok(api, { data: JSON.stringify({ code: `mock_phone_code_${Date.now()}` }), encryptedData: 'mock_encrypted', iv: 'mock_iv' }),
     checkSession: () => undefined,
     authorize: () => undefined,
-    getSetting: (_args, { api }) => ok(api, {
-      authSetting: { 'scope.userInfo': true, 'scope.userLocation': true }
-    }),
+    getSetting,
     openSetting: (_args, { api }) => ok(api, { authSetting: {} }),
-    getUserInfo: (_args, { api }) => ok(api, { userInfo: mockUser(), rawData: JSON.stringify(mockUser()), signature: '', encryptedData: '', iv: '' }),
-    getUserProfile: (_args, { api }) => ok(api, { userInfo: mockUser(), rawData: JSON.stringify(mockUser()), signature: '', encryptedData: '', iv: '' }),
+    getUserInfo,
+    getUserProfile: getUserInfo,
     getAccountInfoSync: (_args, { api }) => ok(api, { miniProgram: { appId: appid, envVersion: 'develop', version: '' } }),
-    requestPayment: (_args, { api }) => fail(api, '浏览器运行时不支持支付，请在测试中通过 __wxa_test_api__.mock("requestPayment", ...) 模拟'),
-    getLocation: (_args, { api }) => ok(api, { latitude: 39.908823, longitude: 116.39747, speed: 0, accuracy: 65, altitude: 0, verticalAccuracy: 65, horizontalAccuracy: 65 }),
+    requestPayment: (_args, { api }) =>
+      fail(api, '浏览器运行时不支持支付，请在测试中通过 __wxa_test_api__.mock("requestPayment", ...) 模拟'),
+    getLocation: (_args, { api }) =>
+      ok(api, {
+        latitude: 39.908823,
+        longitude: 116.39747,
+        speed: 0,
+        accuracy: 65,
+        altitude: 0,
+        verticalAccuracy: 65,
+        horizontalAccuracy: 65
+      }),
     scanCode: (_args, { api }) => fail(api, 'cancel'),
 
-    setClipboardData: async (args) => {
+    setClipboardData: async args => {
       clipboard = String(args.data ?? '');
       await navigator.clipboard?.writeText(clipboard).catch(() => undefined);
     },
     getClipboardData: (_args, { api }) => ok(api, { data: clipboard }),
-    makePhoneCall: (args) => console.info(`[wxa-runner] makePhoneCall ${args.phoneNumber}`),
+    makePhoneCall: args => console.info(`[wxa-runner] makePhoneCall ${args.phoneNumber}`),
     showShareMenu: () => undefined,
     hideShareMenu: () => undefined,
     updateShareMenu: () => undefined
@@ -94,6 +134,20 @@ export function createMiscApis(appid: string, options?: MiscApiOptions): Record<
 }
 
 let clipboard = '';
+
+const getSetting: ApiHandler = (_args, { api }) =>
+  ok(api, {
+    authSetting: { 'scope.userInfo': true, 'scope.userLocation': true }
+  });
+
+const getUserInfo: ApiHandler = (_args, { api }) =>
+  ok(api, {
+    userInfo: mockUser(),
+    rawData: JSON.stringify(mockUser()),
+    signature: '',
+    encryptedData: '',
+    iv: ''
+  });
 
 /** @throws 开发服务器返回的失败原因（由注册表转成 xxx:fail），返回的不是 JSON 时带上状态码 */
 async function postDevServer(url: string, json?: object): Promise<Record<string, any>> {

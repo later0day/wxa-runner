@@ -117,6 +117,21 @@ expect(req.body).toEqual({ skuId: 1, count: 2 });
 
 CI 里先 `npm run build:mp-weixin`，再 `npx playwright test`，不需要开发者工具。完整配置见[在 CI 里跑小程序 E2E 测试](./ci.md)。
 
+## 仓库中的可复跑示例
+
+`tests/fixtures/uni-app` 是实际通过 DCloud 编译器构建的 Vue 3 / Pinia 项目，包含计数、下单和详情页。仓库根目录执行：
+
+```bash
+pnpm install --frozen-lockfile
+pnpm build
+pnpm test:docs:prepare
+# Chrome 不在默认位置时，先设置 WXA_CHROME 为浏览器可执行文件
+pnpm test:docs:e2e
+pnpm test:playwright
+```
+
+前一条测试命令会验证生产产物和 Vite 插件监听构建中的源码热更新；后一条包含直接使用文档中 `miniProgram` fixture 的 uni-app 用例。Vite 插件使用仓库保存的历史 0.1.1 包，安装限制见[快速开始](./getting-started.md#uni-app)。
+
 ## 限制
 
 - 真实项目上验证过的是 Vue 3 的 uni-app 项目

@@ -602,6 +602,9 @@ export class Host implements HostApi {
       }),
       ...createMiscApis(this.info.appid, {
         devtoolsLogin: this.info.devtoolsLogin,
+        getSetting: (args, context) => this.api.invoke('getSetting', args, context),
+        getUserInfo: (args, context) => this.api.invoke('getUserInfo', args, context),
+        getUserProfile: (args, context) => this.api.invoke('getUserProfile', args, context),
         onDevtoolsLoginFail: (api, reason) => this.shell.showNotice(`wx.${api} 借用开发者工具登录态失败`, reason)
       })
     });

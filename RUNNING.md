@@ -27,11 +27,13 @@ pnpm dev:showcase
 - `pnpm build` 通过。
 - `pnpm lint` 通过。
 - app-info 接口返回 HTTP 200。
-- 当前完整 Vitest：882 通过、84 跳过、0 失败，其中浏览器 E2E 为 194 通过、83 跳过。
-- Playwright fixture：34 通过、0 意外失败。尚未覆盖的环境和能力见 VERIFICATION.md。
+- 当前完整 Vitest：915 通过、84 跳过、0 失败，其中浏览器 E2E 为 227 通过、83 跳过。
+- Playwright fixture：35 项符合预期（含 3 项预期失败），0 意外失败。
+- 文档 13 章节的场景、33 项新增 E2E、真实 uni-app 准备和待实测项目见 [DOCS_E2E_VERIFICATION.md](DOCS_E2E_VERIFICATION.md)。
 
 ```bash
 export WXA_CHROME=/root/.cache/ms-playwright/chromium-1248/chrome-linux64/chrome
+pnpm test:docs:prepare
 pnpm test
 pnpm test:playwright
 ```

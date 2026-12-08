@@ -172,7 +172,8 @@ export default defineSetup({
     // 摄像头权限申请失败，其他权限都同意。
     // 失败时 errMsg 为 'authorize:fail auth deny'
     authorize: ({ scope }) => {
-      if (scope === 'scope.camera') throw new Error('auth deny');
+      // 基础库交给原生层的 scope 在部分版本中是数组。
+      if ([scope].flat().includes('scope.camera')) throw new Error('auth deny');
       return {};
     }
   }
@@ -195,6 +196,8 @@ export default defineSetup({
 | `requestPayment` | 失败，要用到支付时必须 mock |
 | `scanCode` | 失败（`cancel`），要用到扫码时必须 mock |
 | 还没有实现的 API | 成功，控制台警告「尚未实现」，Playwright 测试里会记进 `errors()` |
+
+`getUserProfile` 仍受基础库的用户手势检查约束，需要在按钮点击回调中调用；直接在脚本里调用会失败。
 
 ### network
 

@@ -37,6 +37,12 @@ export default defineConfig({
 首轮编译完成后终端打印 wxa-runner 的地址，改了源码页面会自动[热更新](./hot-reload.md)。
 插件要求 Node.js 20.19 / 22.12 及以上，端口、setup 等选项见[插件文档](https://github.com/open-wxa/wxa-extensions/tree/main/packages/unplugin#readme)。
 
+::: warning 插件包的可用性
+2026-12-09 复测时，npm 官方 registry 上的 `@open-wxa/unplugin-wxa-runner` 返回 404。
+本仓库将历史发布的 0.1.1 包保存在 `vendor/unplugin-wxa-runner-0.1.1.tgz`，安装根目录依赖后可运行真实 uni-app 测试项目，来源和校验值见 `vendor/README.md`。
+外部项目遇到相同问题时，可以使用下方两个终端的方式启动。
+:::
+
 <details class="details custom-block">
 <summary>不用插件：两个终端分别启动</summary>
 

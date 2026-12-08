@@ -84,6 +84,8 @@ jobs:
           node packages/cli/bin/wxa-runner.js baselib extract
           test -x "$WXA_CHROME"
 
+      - run: pnpm test:docs:prepare
+
       - run: pnpm test
 
       # tests/playwright：用 Playwright fixture 写的用例

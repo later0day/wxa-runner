@@ -2,6 +2,8 @@
 
 最后验证：2026-12-09，Linux x86_64、Node 22.23.2、Chromium、内置微信基础库 3.7.0。
 
+文档章节的最新扩展回归见 [DOCS_E2E_VERIFICATION.md](DOCS_E2E_VERIFICATION.md)：Vitest 915 通过、84 跳过；Playwright 35 项符合预期。下方 882/34 是扩展文档用例前的恢复阶段记录，保留作历史证据。
+
 ## 部署状态
 
 当前只部署了本机开发预览，没有发布外网，也没有配置开机自动启动。
@@ -17,7 +19,7 @@ pnpm dev:showcase
 ```
 
 运行日志在 logs/showcase.log。检查器安装包位于 vendor/wxa-inspector-0.1.0.tgz。
-恢复、审计和本次测试改动保存在本地分支 fix/restore-deleted-v0.11，尚未推送远端。
+恢复分支为 fix/restore-deleted-v0.11，已有 origin 上的同名备份；最新文档回归记录见 DOCS_E2E_VERIFICATION.md。
 
 ## 验证结果
 

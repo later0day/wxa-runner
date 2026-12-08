@@ -1,7 +1,7 @@
 /**
  * e2e 公共部分：用临时小程序或 examples 下的示例启动 DevServer，在 Chrome 里打开
  *
- * 需要本机安装微信开发者工具，以及 Chrome（或通过 WXA_CHROME 指定浏览器路径）。
+ * 需要可用的基础库、编译器（可使用 npm 内置版本）和 Chrome（或通过 WXA_CHROME 指定浏览器路径）。
  */
 
 import fs from 'fs';
@@ -52,6 +52,7 @@ export interface RunnerOptions {
   devtoolsLogin?: boolean;
   /** 兼容恢复的历史用例，传递给 DevServer 的旧参数名 */
   realLogin?: boolean;
+  setup?: DevServerOptions['setup'];
   forwardConsole?: DevServerOptions['forwardConsole'];
   /** 开发服务器的终端输出，默认丢弃 */
   logger?: DevServerOptions['logger'];
@@ -81,6 +82,7 @@ export async function startRunner(project: Record<string, string | object> | str
     baseLibCacheDir: options.baseLibCacheDir,
     devtoolsLogin: options.devtoolsLogin,
     realLogin: options.realLogin,
+    setup: options.setup,
     forwardConsole: options.forwardConsole,
     runtimeDir: RUNTIME_DIR,
     logger: options.logger ?? { log: () => undefined, warn: () => undefined, error: () => undefined },

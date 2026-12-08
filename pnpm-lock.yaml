@@ -14,9 +14,15 @@ importers:
       '@commitlint/config-conventional':
         specifier: ^20.5.3
         version: 20.5.3
+      '@open-wxa/unplugin-wxa-runner':
+        specifier: file:vendor/unplugin-wxa-runner-0.1.1.tgz
+        version: file:vendor/unplugin-wxa-runner-0.1.1.tgz(@open-wxa/wxa-runner-core@packages+core)(esbuild@0.27.7)(rollup@4.64.5)(vite@5.4.21(@types/node@20.19.43)(less@4.9.1)(sass@1.106.1))
       '@open-wxa/wxa-inspector':
         specifier: file:vendor/wxa-inspector-0.1.0.tgz
         version: file:vendor/wxa-inspector-0.1.0.tgz
+      '@open-wxa/wxa-runner-core':
+        specifier: workspace:*
+        version: link:packages/core
       '@open-wxa/wxa-runner-playwright':
         specifier: workspace:*
         version: link:packages/playwright
@@ -889,6 +895,9 @@ packages:
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
 
+  '@jridgewell/remapping@2.3.5':
+    resolution: {integrity: sha512-LI9u/+laYG4Ds1TDKSJW2YPrIlcVYOwi2fUC6xB43lueCjgxV4lffOCZCtYFiH6TNOX+tQKXx97T4IKHbhyHEQ==}
+
   '@jridgewell/resolve-uri@3.1.2':
     resolution: {integrity: sha512-bRISgCIjP20/tbWSPWMEi54QVPRZExkuD9lJL+UIxUKtwVJA8wW1Trb1jMs1RFXo1CBTNZ/5hpC9QvmKWdopKw==}
     engines: {node: '>=6.0.0'}
@@ -905,6 +914,13 @@ packages:
     cpu: [x64]
     os: [linux]
     libc: [glibc]
+
+  '@open-wxa/unplugin-wxa-runner@file:vendor/unplugin-wxa-runner-0.1.1.tgz':
+    resolution: {integrity: sha512-784HeU27COW5FNvA63wrbpAhwu+m7vspwaOldFEPIgtZjX14booI1nEDk0bKZ6w1hpRBD42RY0UMKI6DDcGIXg==, tarball: file:vendor/unplugin-wxa-runner-0.1.1.tgz}
+    version: 0.1.1
+    engines: {node: ^20.19.0 || >=22.12.0}
+    peerDependencies:
+      '@open-wxa/wxa-runner-core': '>=0.8.2'
 
   '@open-wxa/wxa-baselib@0.1.0':
     resolution: {integrity: sha512-mt2Nsd3mt7mXh3GhpSQzTHvzi6l++Xhwdd7CH9PJJv3yTh4QXC8y9+E2QkL5URO76RToLahACRwCmrgmMYQsaA==}
@@ -1245,6 +1261,9 @@ packages:
     resolution: {integrity: sha512-oTN9FNYuN6bqQMwiho6jJKLCG2/QOYCixGXuCjRmzOq23eODeukuY2XiAVoVpAECbuezMt1MHQjAiQxK8F+Y+g==}
     engines: {node: '>=20'}
     hasBin: true
+
+  '@rolldown/pluginutils@1.1.1':
+    resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
   '@rollup/rollup-android-arm-eabi@4.64.5':
     resolution: {integrity: sha512-MrfgRQSpD5hkkRg6XI16B6EDLb+6+xp8xje6bpdSwkYw+qxrBKbUVrRAQu9h82UT+QumSIVQ8HXsXjPd2dlhqw==}
@@ -3068,6 +3087,42 @@ packages:
     resolution: {integrity: sha512-pjy2bYhSsufwWlKwPc+l3cN7+wuJlK6uz0YdJEOlQDbl6jo/YlPi4mb8agUkVC8BF7V8NuzeyPNqRksA3hztKQ==}
     engines: {node: '>= 0.8'}
 
+  unplugin@3.7.0:
+    resolution: {integrity: sha512-GrM2uq3DQo3hvLU2FjeYhooJ8BY9N6j1Fbzgx7Pta3VVJevsD3VP4dPjZkZOS0mLvN8w9zzr9OlP+31bSMyuLw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    peerDependencies:
+      '@farmfe/core': '*'
+      '@rsbuild/core': '*'
+      '@rspack/core': '*'
+      bun-types-no-globals: '*'
+      esbuild: '*'
+      rolldown: '*'
+      rollup: '*'
+      unloader: '*'
+      vite: '*'
+      webpack: '*'
+    peerDependenciesMeta:
+      '@farmfe/core':
+        optional: true
+      '@rsbuild/core':
+        optional: true
+      '@rspack/core':
+        optional: true
+      bun-types-no-globals:
+        optional: true
+      esbuild:
+        optional: true
+      rolldown:
+        optional: true
+      rollup:
+        optional: true
+      unloader:
+        optional: true
+      vite:
+        optional: true
+      webpack:
+        optional: true
+
   utils-merge@1.0.1:
     resolution: {integrity: sha512-pMZTvIkT1d+TFGvDOqodOclx0QWkkgi6Tdoa8gC8ffGAAqz9pzPTZWAybbsHHoED/ztMtkv/VoYTYyShUn81hA==}
     engines: {node: '>= 0.4.0'}
@@ -3166,6 +3221,9 @@ packages:
     peerDependenciesMeta:
       typescript:
         optional: true
+
+  webpack-virtual-modules@0.6.2:
+    resolution: {integrity: sha512-66/V2i5hQanC51vBQKPH4aI8NMAcBW59FVBs+rC7eGHupMyfn34q7rZIE+ETlJ+XTevqfUhVVBgSUNSW2flEUQ==}
 
   which@2.0.2:
     resolution: {integrity: sha512-BLI3Tl1TW3Pvl70l3yq3Y64i+awpwXqsGBYWkkqMtnbXgrMD+yj7rhW0kuEDxzJaYXGjEW5ogapKNMEKNMjibA==}
@@ -3745,6 +3803,11 @@ snapshots:
       '@jridgewell/sourcemap-codec': 1.6.0
       '@jridgewell/trace-mapping': 0.3.31
 
+  '@jridgewell/remapping@2.3.5':
+    dependencies:
+      '@jridgewell/gen-mapping': 0.3.13
+      '@jridgewell/trace-mapping': 0.3.31
+
   '@jridgewell/resolve-uri@3.1.2': {}
 
   '@jridgewell/sourcemap-codec@1.6.0': {}
@@ -3756,6 +3819,22 @@ snapshots:
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     optional: true
+
+  '@open-wxa/unplugin-wxa-runner@file:vendor/unplugin-wxa-runner-0.1.1.tgz(@open-wxa/wxa-runner-core@packages+core)(esbuild@0.27.7)(rollup@4.64.5)(vite@5.4.21(@types/node@20.19.43)(less@4.9.1)(sass@1.106.1))':
+    dependencies:
+      '@open-wxa/wxa-runner-core': link:packages/core
+      unplugin: 3.7.0(esbuild@0.27.7)(rollup@4.64.5)(vite@5.4.21(@types/node@20.19.43)(less@4.9.1)(sass@1.106.1))
+    transitivePeerDependencies:
+      - '@farmfe/core'
+      - '@rsbuild/core'
+      - '@rspack/core'
+      - bun-types-no-globals
+      - esbuild
+      - rolldown
+      - rollup
+      - unloader
+      - vite
+      - webpack
 
   '@open-wxa/wxa-baselib@0.1.0':
     optional: true
@@ -3938,6 +4017,8 @@ snapshots:
   '@playwright/test@1.64.0':
     dependencies:
       playwright: 1.64.0
+
+  '@rolldown/pluginutils@1.1.1': {}
 
   '@rollup/rollup-android-arm-eabi@4.64.5':
     optional: true
@@ -5996,6 +6077,17 @@ snapshots:
 
   unpipe@1.0.0: {}
 
+  unplugin@3.7.0(esbuild@0.27.7)(rollup@4.64.5)(vite@5.4.21(@types/node@20.19.43)(less@4.9.1)(sass@1.106.1)):
+    dependencies:
+      '@jridgewell/remapping': 2.3.5
+      '@rolldown/pluginutils': 1.1.1
+      picomatch: 4.0.7
+      webpack-virtual-modules: 0.6.2
+    optionalDependencies:
+      esbuild: 0.27.7
+      rollup: 4.64.5
+      vite: 5.4.21(@types/node@20.19.43)(less@4.9.1)(sass@1.106.1)
+
   utils-merge@1.0.1: {}
 
   vary@1.1.2: {}
@@ -6151,6 +6243,8 @@ snapshots:
       '@vue/shared': 3.5.44
     optionalDependencies:
       typescript: 5.9.3
+
+  webpack-virtual-modules@0.6.2: {}
 
   which@2.0.2:
     dependencies:
