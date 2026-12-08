@@ -51,7 +51,8 @@ export function createWxConfig(input: WxConfigInput): Record<string, any> {
     networkTimeout: { request: 60000, uploadFile: 60000, connectSocket: 60000, downloadFile: 60000, ...app.networkTimeout },
     ext: app.ext || {},
     extAppid: app.extAppid || '',
-    plugins: app.plugins || {},
+    // 与开发者工具一致：总插件表包含各分包插件，mainPlugins 仍只记录主包。
+    plugins: Object.assign({}, app.plugins, ...input.subPackages.map(pkg => pkg.plugins || {})),
     mainPlugins: { ...app.plugins },
     useExtendedLib: app.useExtendedLib || {},
     requiredPrivateInfos: app.requiredPrivateInfos || [],

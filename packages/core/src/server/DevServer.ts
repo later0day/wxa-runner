@@ -76,7 +76,7 @@ const RESERVED_PREFIXES = ['/__wxa__', '/__baselib__', '/__plugin__'];
  * 交给 routeApp 的路径；其余 /__wxa__ 路径（运行时、文件接口等）不用等构建。
  * 渲染层下只认 .html：页面里用相对路径请求的图片等资源要交给后面的静态资源路由，不能带上 withBuild 的 no-store
  */
-const APP_ROUTES = /^\/(?:__wxa__\/(?:appservice\.html|subcontext\.html|worker\.js|service-|page-|webview\/.+\.html$|plugin\/|module\/)|__plugin__\/)/;
+const APP_ROUTES = /^\/(?:__wxa__\/(?:appservice\.html|subcontext\.html|worker\.js|service-|page-|webview\/.+\.html$|plugin\/|module\/)|(?:.+\/)?__plugin__\/)/;
 
 export interface DevServerOptions {
   projectPath: string;

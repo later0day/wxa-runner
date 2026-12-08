@@ -24,8 +24,8 @@ export const CHROME = process.env.WXA_CHROME || DEFAULT_CHROMES.find(file => fs.
 
 export const e2eReady = hasToolchain() && fs.existsSync(path.join(RUNTIME_DIR, 'host.js')) && fs.existsSync(CHROME);
 
-// README 列出的已验证版本。基础库内部调用哪些原生接口因版本而异，本机有哪个就测哪个（CI 上只有内置的 3.7.0）
-export const VERIFIED_BASELIBS = ['2.32.3', '3.3.4', '3.5.8', '3.7.0'];
+// 真实基础库回归矩阵。pnpm setup:baselibs 下载官方签名的历史版本和新版本，Linux / CI 也能完整执行。
+export const VERIFIED_BASELIBS = ['2.32.3', '3.3.4', '3.5.8', '3.7.0', '3.7.1', '3.8.8', '3.18.2'];
 export const installedBaseLibs = e2eReady ? new Set(listBaseLibs().map(lib => lib.version)) : new Set<string>();
 
 /**

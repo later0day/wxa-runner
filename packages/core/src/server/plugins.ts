@@ -62,10 +62,15 @@ export class PluginStore {
   /** app.json 声明的插件；下载不了的跳过，在终端说明原因，小程序自己的页面照常可用 */
   private async select(build: BuildResult): Promise<PluginCode[]> {
     const declared: DeclaredPlugins = build.wxConfig.plugins || {};
-    const results = await Promise.all(Object.entries(declared).map(([alias, { provider, version }]) =>
-      provider && version ? this.load(alias, provider, version) : null
-    ));
-    return results.filter((plugin): plugin is PluginCode => !!plugin);
+    const results = await Promise.all(
+      Object.entries(declared).map(([alias, { provider, version }]) => (provider && version ? this.load(alias, provider, version) : null))
+    );
+    // 同一插件可在多个分包使用，只加载一次；别名仍由各分包的 wxConfig 决定。
+    return [
+      ...new Map(
+        results.filter((plugin): plugin is PluginCode => !!plugin).map(plugin => [`${plugin.provider}@${plugin.version}`, plugin])
+      ).values()
+    ];
   }
 
   private async load(alias: string, provider: string, version: string): Promise<PluginCode | null> {

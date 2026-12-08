@@ -27,6 +27,22 @@ export interface AppBuild extends BuildResult {
 /** 插件页面并入 pages，配置并入 __wxConfig.page */
 export function withPlugins(build: BuildResult, plugins: PluginCode[]): AppBuild {
   if (!plugins.length) return { ...build, plugins };
+  const roots = new Map<string, string>();
+  for (const pkg of build.wxConfig.subPackages || []) {
+    for (const declaration of Object.values<{ provider: string }>(pkg.plugins || {})) {
+      roots.set(declaration.provider, String(pkg.root).replace(/^\/+|\/+$/g, '') + '/');
+    }
+  }
+  // 基础库为分包插件生成 root/__plugin__/provider/page 路由；下载包里的路径不含 root。
+  plugins = plugins.map(plugin => {
+    const root = roots.get(plugin.provider);
+    if (!root) return plugin;
+    return {
+      ...plugin,
+      pages: plugin.pages.map(page => root + page),
+      pageConfigs: Object.fromEntries(Object.entries(plugin.pageConfigs).map(([page, config]) => [root + page, config]))
+    };
+  });
   return {
     ...build,
     plugins,
@@ -42,7 +58,7 @@ export function withPlugins(build: BuildResult, plugins: PluginCode[]): AppBuild
 export function findPluginPage(build: AppBuild, pagePath: string): { plugin: PluginCode; innerPath: string } | null {
   for (const plugin of build.plugins) {
     const prefix = `__plugin__/${plugin.provider}/`;
-    if (plugin.pages.includes(pagePath)) return { plugin, innerPath: pagePath.slice(prefix.length) };
+    if (plugin.pages.includes(pagePath)) return { plugin, innerPath: pagePath.slice(pagePath.indexOf(prefix) + prefix.length) };
   }
   return null;
 }

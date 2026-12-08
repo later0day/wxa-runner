@@ -35,6 +35,21 @@ wxa-runner dev ./dist/dev/mp-weixin --devtools-login
 - 请求失败时调用返回失败并说明原因，不会退回模拟数据
 - 开发者 ticket 很快过期，不适合 CI。CI 里请用 setup 的 [`mock`](./setup.md#mock) 和 [`network.routes`](./setup.md#network)
 
+## 检查联调环境
+
+```bash
+wxa-runner doctor ./你的项目 --probe-login
+# 只有 appid、尚未导入源码时也可以检查身份前提
+wxa-runner doctor --appid wx336dcaf6a1ecf632 --baselib 3.18.2 --probe-login
+```
+
+诊断报告区分缺少票据、票据过期、微信拒绝 appid 权限和成功签发真实 code；不输出票据或 code。
+缺少票据时不会发送认证请求。`authentication.state=available` 只说明本机找到票据，只有 `login.state=passed` 才说明微信实际签发了 code。
+手机号、服务市场和插件的业务权限仍需各自实测。
+
+手机端导出的 `wxapkg` / `pagesidx` 是应用的编译缓存，不能替代开发者工具的登录票据，也不能直接当作源码项目或查看器的 `.wxapack` 使用。
+Linux 上可以通过服务器环境变量 `WECHAT_DEV_TICKET` 使用已有的有效票据；请在本机环境配置，避免把票据提交到仓库或发到聊天里。
+
 ## 服务市场
 
 `wx.serviceMarket.invokeService` 也要借开发者工具的登录态：加了 `--devtools-login` 时，请求经开发服务器发给微信服务市场，拿到真实结果；没加时直接失败，提示加上它。
@@ -51,5 +66,5 @@ wxa-runner dev ./dist/dev/mp-weixin --devtools-login
 - 项目的 appid 要在小程序管理后台「设置 → 第三方设置 → 插件管理」里添加了插件，并经插件开发者通过，否则终端提示微信返回的原因
 - 没加 `--devtools-login` 时不下载插件，终端提示加上它；跳转插件页面时报 `page "…" is not found`，小程序自己的页面照常可用
 - 插件代码只放在内存里，同一个插件版本只下载一次，重启开发服务器后重新下载
-- 暂不支持插件的自定义组件（`usingComponents` 里的 `plugin://`）和业务代码里的 `requirePlugin`；分包里声明的插件也还没有下载（[#56](https://github.com/open-wxa/wxa-runner/issues/56)）
+- 支持主包及分包声明的插件页面；暂不支持插件的自定义组件（`usingComponents` 里的 `plugin://`）和业务代码里的 `requirePlugin`（[#56](https://github.com/open-wxa/wxa-runner/issues/56)）
 - 测试 API 的 `navigateTo` 等路由方法不认 `plugin://` 地址，要从页面里点击或调用 `wx.navigateTo` 打开插件页面

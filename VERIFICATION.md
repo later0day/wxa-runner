@@ -1,8 +1,8 @@
 # 当前恢复分支的运行与验证
 
-最后验证：2026-12-09，Linux x86_64、Node 22.23.2、Chromium、内置微信基础库 3.7.0。
+最后验证：2026-12-09，Linux x86_64、Node 22.23.2、Chromium、微信基础库 3.18.2。**1092 通过、0 跳过、0 失败**，原 84 项已全部补齐并执行，详见 [SDK_E2E_VERIFICATION.md](SDK_E2E_VERIFICATION.md)。
 
-文档章节的最新扩展回归见 [DOCS_E2E_VERIFICATION.md](DOCS_E2E_VERIFICATION.md)：Vitest 915 通过、84 跳过；Playwright 35 项符合预期。下方 882/34 是扩展文档用例前的恢复阶段记录，保留作历史证据。
+首次文档扩展回归的历史记录见 [DOCS_E2E_VERIFICATION.md](DOCS_E2E_VERIFICATION.md)。下方 882/34 是更早的恢复阶段记录，保留作历史证据。
 
 ## 部署状态
 

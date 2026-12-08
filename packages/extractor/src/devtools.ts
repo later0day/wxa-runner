@@ -68,7 +68,7 @@ export type RegionDataKind = keyof typeof REGION_DATA_FILES;
 
 /**
  * 开发者工具自带的行政区划数据，picker 的地区选择器用它：districts 到区县三级，streets 到街道四级。
- * 旧版在 package.nw/js/libs 下，新版打包在 app.asar 里。找不到时返回 null
+ * 旧版在 package.nw/js/libs 下，新版打包在 app.asar 里。Linux / CI 使用随包提供的官方数据。
  */
 export function readRegionData(kind: RegionDataKind): Buffer | null {
   const file = `js/libs/${REGION_DATA_FILES[kind]}`;
@@ -80,6 +80,8 @@ export function readRegionData(kind: RegionDataKind): Buffer | null {
       if (data) return data;
     }
   }
+  const bundled = path.join(__dirname, '../resources/region', REGION_DATA_FILES[kind]);
+  if (fs.existsSync(bundled)) return fs.readFileSync(bundled);
   return null;
 }
 
@@ -107,9 +109,12 @@ export function findVendorDirs(): string[] {
   if (process.env.WXA_VENDOR_DIR) {
     return fs.existsSync(process.env.WXA_VENDOR_DIR) ? [process.env.WXA_VENDOR_DIR] : [];
   }
-  return findProfileDirs()
-    .map(dir => path.join(dir, 'WeappVendor'))
-    .filter(dir => fs.existsSync(dir));
+  return [
+    ...findProfileDirs()
+      .map(dir => path.join(dir, 'WeappVendor'))
+      .filter(dir => fs.existsSync(dir)),
+    path.join(os.homedir(), '.wxa-runner', 'WeappVendor')
+  ].filter(dir => fs.existsSync(dir));
 }
 
 /**

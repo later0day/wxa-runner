@@ -125,7 +125,9 @@ describe.skipIf(!ready)('插件代码', () => {
 
     const service = await (await get('/__wxa__/appservice.html')).text();
     const pluginScript = `/__wxa__/plugin/${PLUGIN}/1.0.0/appservice.js`;
-    expect(service.indexOf(pluginScript)).toBeGreaterThan(service.indexOf('/__baselib__/'));
+    // 隔离上下文把脚本列表放在 data-app-service 中，由基础库初始化子上下文后执行。
+    if (!service.includes('data-app-service=')) expect(service.indexOf(pluginScript)).toBeGreaterThan(service.indexOf('/__baselib__/'));
+    else expect(service).toContain('/__baselib__/WAServiceMainContext.js');
     expect(service.indexOf(pluginScript)).toBeLessThan(service.indexOf('/__wxa__/module/app.js'));
     expect(await (await get(pluginScript)).text()).toContain(`definePlugin("plugin://${PLUGIN}"`);
 

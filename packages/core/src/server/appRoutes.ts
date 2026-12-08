@@ -94,8 +94,8 @@ export function routeApp(source: AppSource, url: URL): RouteResponse | null {
     const code = build.plugins.find(plugin => plugin.provider === provider && plugin.version === version)?.files.get(`/${file}`);
     return code ? { status: 200, type: 'js', body: code } : null;
   }
-  // 插件页面里的图片等资源：基础库把插件里的相对路径和 / 开头的路径都改写成站点根下的 /__plugin__/<插件 appid>/…
-  const pluginFile = /^\/__plugin__\/([^/]+)(\/.+)$/.exec(pathname);
+  // 分包插件的资源地址带分包目录；插件包里的文件路径仍从 / 开始。
+  const pluginFile = /(?:^|\/)__plugin__\/([^/]+)(\/.+)$/.exec(pathname);
   if (pluginFile) {
     const file = build.plugins.find(plugin => plugin.provider === pluginFile[1])?.files.get(pluginFile[2]);
     return file ? { status: 200, type: extname(pluginFile[2]) || 'application/octet-stream', body: file } : null;

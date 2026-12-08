@@ -6,7 +6,7 @@
  */
 
 import { readSync, runScript } from '../../syncScript';
-import { ApiHandler, ok } from './registry';
+import { ApiHandler, fail, ok } from './registry';
 
 export interface LibFileApiOptions {
   windowOf: (webviewId: number) => Window | null | undefined;
@@ -26,5 +26,14 @@ export function createLibFileApis(options: LibFileApiOptions): Record<string, Ap
     return ok(api, { __codes: codes });
   };
 
-  return { loadLibFiles, loadLibFilesSync: loadLibFiles };
+  return {
+    loadLibFiles, loadLibFilesSync: loadLibFiles,
+    // 新基础库的 SCL 渲染引擎通过原生接口读取 WASclBackend.wasm。
+    loadWAFile: async (args, { api }) => {
+      if (!/^WA[\w.-]+\.wasm$/.test(String(args.filename))) return fail(api, '非法的基础库文件名');
+      const response = await fetch(`/__baselib__/${encodeURIComponent(args.filename)}`);
+      if (!response.ok) return fail(api, `读取 ${args.filename} 失败：HTTP ${response.status}`);
+      return ok(api, { arrayBuffer: await response.arrayBuffer() });
+    }
+  };
 }

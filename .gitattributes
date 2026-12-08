@@ -1,2 +1,4 @@
 # Windows 上 core.autocrlf=true 时也按 LF 检出：测试和脚本按 \n 切分文件内容
 * text=auto eol=lf
+# 官方地区数据按原始字节保存，保留上游换行及校验值。
+packages/extractor/resources/region/region_sub_strict* -text -diff

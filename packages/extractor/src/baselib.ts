@@ -15,7 +15,7 @@ import { readWxvpkgFile, readWxvpkgIndex } from './wxvpkg';
 /**
  * 已验证的最高版本：不指定版本时只在这个范围里选，指定更高的版本照常运行，但会警告
  */
-export const MAX_COMPATIBLE_VERSION = '3.7.0';
+export const MAX_COMPATIBLE_VERSION = '3.18.2';
 
 /**
  * 从这个版本起，逻辑层分主上下文和子上下文：业务代码放进由原生 WeixinJSContext 创建的

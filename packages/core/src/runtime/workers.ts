@@ -46,10 +46,27 @@ export function createWeixinWorker(win: Window, host: HostApi) {
       const url = `/__wxa__/worker.js?id=${id}&session=${fileSession()}`;
       const worker = new Worker(url);
       const allowed = new Set(options.APIList || []);
+      // 新 SDK 在 source-map 回调后还主动转发同一异常，配对消费，避免 worker.onError 收到两次。
+      const retraced = new Map<string, number>();
+      const errorKey = (error: { message: string; stack?: string }) => `${error.message}\n${error.stack || ''}`;
       worker.addEventListener('message', ({ data }: MessageEvent<FromWorkerMessage>) => {
-        if (data.type === 'message') g.WeixinWorker.workerMsgHandler(id, data.data);
-        else if (data.type === 'invoke') invoke(worker, allowed, data);
-        else reportError(id, { message: data.message, stack: data.stack });
+        if (data.type === 'message') {
+          const message = data.data as { __cmd__?: string; __data__?: { message: string; stack?: string } };
+          if (message?.__cmd__ === 'workerUncaughtError' && message.__data__) {
+            const key = errorKey(message.__data__);
+            const count = retraced.get(key) || 0;
+            if (count > 0) {
+              if (count === 1) retraced.delete(key);
+              else retraced.set(key, count - 1);
+            } else reportError(id, message.__data__);
+          } else g.WeixinWorker.workerMsgHandler(id, data.data);
+        } else if (data.type === 'invoke') invoke(worker, allowed, data);
+        else if (data.type === 'error') {
+          const key = errorKey(data);
+          retraced.set(key, (retraced.get(key) || 0) + 1);
+          reportError(id, { message: data.message, stack: data.stack });
+        }
+        // SDK 的 workerTotalInjectCallback 等控制消息没有 type，不是异常。
       });
       // 冒泡到这里的只有 Worker 基础库加载前的异常（入口或基础库加载失败等），之后的由基础库处理，见 runtime/worker.ts。
       // 入口加载失败时是没有 message 的普通 Event。不取消的话，浏览器会把它当作逻辑层的未捕获异常再报告一次

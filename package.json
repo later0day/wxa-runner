@@ -17,6 +17,7 @@
     "lint": "oxlint --deny-warnings",
     "format": "oxfmt",
     "test:watch": "vitest",
+    "setup:baselibs": "node scripts/provision-baselibs.mjs",
     "test:coverage": "vitest run --coverage",
     "prepare": "husky",
     "docs:dev": "vitepress dev docs",

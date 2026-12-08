@@ -11,7 +11,7 @@ import { TICKET_ENV } from '../../packages/extractor/src/devtools';
 import { packFakePlugin } from '../fakePlugin';
 import { e2eReady, expectText, Runner, startRunner } from './runner';
 
-const PLUGIN = 'wxplugin00000001';
+const PLUGIN = 'wx0000000000000001';
 const PLUGIN_API = 'https://plugin.example.com/hello';
 
 /** 微信对插件的校验和插件信息（verifyplugin、batchgetcontact），格式取自实测 */
@@ -32,8 +32,10 @@ Page({
 });
 `;
 
-describe.skipIf(!e2eReady)('插件页面', () => {
+describe.skipIf(!e2eReady).each(['主包', '分包'])('%s声明的插件页面', declaration => {
   let runner: Runner;
+  const root = declaration === '分包' ? 'sub/index' : 'pages/index/index';
+  const entry = `/?path=${root}`;
 
   beforeAll(async () => {
     const pluginPackage = await packFakePlugin(PLUGIN, [{
@@ -58,12 +60,17 @@ describe.skipIf(!e2eReady)('插件页面', () => {
     });
     vi.stubEnv(TICKET_ENV, 'e2e');
     runner = await startRunner({
-      'app.json': { pages: ['pages/index/index'], plugins: { hello: { version: '1.0.0', provider: PLUGIN } } },
+      'app.json': declaration === '分包'
+        ? { pages: ['pages/index/index'], subPackages: [{ root: 'sub', pages: ['index'], plugins: { hello: { version: '1.0.0', provider: PLUGIN } } }] }
+        : { pages: ['pages/index/index'], plugins: { hello: { version: '1.0.0', provider: PLUGIN } } },
       'pages/index/index.json': {},
-      'pages/index/index.wxml': `<button id="go" bindtap="go">打开</button>
+      'pages/index/index.wxml': '<view>主页</view>',
+      'pages/index/index.js': 'Page({});',
+      [`${root}.json`]: {},
+      [`${root}.wxml`]: `<button id="go" bindtap="go">打开</button>
 <navigator id="link" url="plugin://hello/hello?num=from-navigator">链接</navigator>
 <view id="result">{{result}}</view>`,
-      'pages/index/index.js': PAGE_JS
+      [`${root}.js`]: PAGE_JS
     }, { devtoolsLogin: true });
   });
 
@@ -80,7 +87,7 @@ describe.skipIf(!e2eReady)('插件页面', () => {
   }
 
   it('开发者用 wx.navigateTo 打开插件页面，页面拿到参数，导航栏标题是插件配置的', async () => {
-    const frame = await runner.open('/');
+    const frame = await runner.open(entry);
 
     await frame.click('#go');
 
@@ -90,7 +97,7 @@ describe.skipIf(!e2eReady)('插件页面', () => {
   });
 
   it('开发者用 navigator 组件打开插件页面', async () => {
-    const frame = await runner.open('/');
+    const frame = await runner.open(entry);
 
     await frame.click('#link');
 
@@ -101,7 +108,7 @@ describe.skipIf(!e2eReady)('插件页面', () => {
     await runner.page.addInitScript(url => {
       window.__wxa_before_launch__ = api => api.route(url, { body: { text: 'from-server' } });
     }, PLUGIN_API);
-    const frame = await runner.open('/');
+    const frame = await runner.open(entry);
 
     await frame.click('#go');
 
@@ -109,7 +116,7 @@ describe.skipIf(!e2eReady)('插件页面', () => {
   });
 
   it('插件页面里的图片显示出来，相对路径和以 / 开头的都按插件的目录解析', async () => {
-    const frame = await runner.open('/');
+    const frame = await runner.open(entry);
     await frame.click('#go');
     const plugin = await currentFrame();
 

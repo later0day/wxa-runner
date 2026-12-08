@@ -200,6 +200,26 @@ function loadViewer() {
 
 const baselib = program.command('baselib').description('管理官方基础库');
 
+program
+  .command('doctor [project-path]')
+  .description('检查基础库、地区数据和微信开发者票据；不输出票据或 code')
+  .option('--appid <appid>', '指定待联调的小程序 appid（优先于项目配置）')
+  .option('-b, --baselib <version>', '检查指定的基础库版本')
+  .option('--probe-login', '使用本机开发者票据向微信换取真实 code，验证 appid 权限')
+  .action(async (projectPath, options) => {
+    try {
+      const { checkWechatEnvironment, MiniProgram } = require('@open-wxa/wxa-runner-core');
+      const resolved = projectPath ? path.resolve(projectPath) : undefined;
+      const appid = options.appid || (resolved ? new MiniProgram(resolved).appid : '');
+      const report = await checkWechatEnvironment({ appid, projectPath: resolved, baseLibVersion: options.baselib, probeLogin: options.probeLogin });
+      console.log(JSON.stringify(report, null, 2));
+      if (!report.appidValid || !report.baseLib.version || ['blocked', 'failed'].includes(report.login.state)) process.exitCode = 1;
+    } catch (error) {
+      console.error(chalk.red(error.message));
+      process.exitCode = 1;
+    }
+  });
+
 baselib
   .command('list')
   .description('列出可用的基础库：本机微信开发者工具已下载的和内置的')

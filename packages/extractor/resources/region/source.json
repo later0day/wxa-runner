@@ -1,0 +1,11 @@
+{
+  "devtoolsVersion": "2.02.2609250",
+  "url": "https://devtools.wxqcloud.qq.com.cn/WechatWebDev/release/be1ec64cf6184b0fa64091919793f068/wechat_devtools_2.02.2609250_win32_x64.exe",
+  "installerSha256": "6af4acb487883f4335206171e13b9b42a27ba2b8434ee3fe83a5f43d5d49f9b8",
+  "archive": "resources/app.asar",
+  "archiveDirectory": "js/libs",
+  "sha256": {
+    "region_sub_strict_third": "515d02f114b3945e79751a905eae59a8690723f29ea17aa6b2f801aca2177214",
+    "region_sub_strict": "803e7635d8b7d8cd76aee29fb87c51cdeae42ed972ae1ac991b45b62952d6ec8"
+  }
+}

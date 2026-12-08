@@ -159,9 +159,14 @@ describe.skipIf(!e2eReady)('不转发（作为库使用时的默认值）', () =
   });
 
   it('页面出错时终端里什么都不打印', async () => {
+    const browserErrors: string[] = [];
+    terminal.runner.page.on('console', message => {
+      if (message.type() === 'error') browserErrors.push(message.text());
+    });
     const frame = await terminal.runner.open('/');
     await frame.click('#timer');
-    await vi.waitFor(async () => expect(await terminal.runner.page.evaluate(() => window.__wxa_test_api__.errors().length)).toBeGreaterThan(0));
+    // 新基础库捕获定时器异常并打印到 console，不再冒泡成全局 error。
+    await vi.waitFor(() => expect(browserErrors.some(message => message.includes('定时器里出错'))).toBe(true));
     await sleep(500);
     expect(terminal.output).toEqual([]);
   });

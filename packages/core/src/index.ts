@@ -14,6 +14,7 @@ export type { AppBuilderOptions, BuildResult } from './project/AppBuilder';
 export { MiniProgram } from './project/MiniProgram';
 export type { AppJson, UnitJson } from './project/MiniProgram';
 export { createWxConfig } from './project/wxConfig';
+export { checkWechatEnvironment } from './server/wechatDiagnostics';
 export type { AppInfo, DeviceProfile, ForwardConsole } from './runtime/types';
 export type { ApiContext, ApiHandler, ApiResult } from './runtime/host/api/registry';
 export type { FrameError } from './runtime/host/Host';

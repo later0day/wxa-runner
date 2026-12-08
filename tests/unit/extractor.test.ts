@@ -36,27 +36,27 @@ describe('wxvpkg 解包', () => {
 
 describe('基础库版本选择', () => {
   const vendorDir = fs.mkdtempSync(path.join(os.tmpdir(), 'wxa-vendor-'));
-  for (const version of ['2.32.3', '3.7.0', '3.10.1', '3.6.6']) {
+  for (const version of ['2.32.3', '3.7.0', '3.18.2', '3.19.0', '3.6.6']) {
     fs.writeFileSync(path.join(vendorDir, `${version}.wxvpkg`), packWxvpkg({ '/WAService.js': version }));
   }
   fs.writeFileSync(path.join(vendorDir, 'development.wxvpkg'), '');
   const installed = listInstalledBaseLibs([vendorDir]);
 
   it('按版本号从新到旧列出，忽略非版本命名的包', () => {
-    expect(installed.map(lib => lib.version)).toEqual(['3.10.1', '3.7.0', '3.6.6', '2.32.3']);
-    expect(installed.find(lib => lib.version === '3.10.1')!.compatible).toBe(false);
+    expect(installed.map(lib => lib.version)).toEqual(['3.19.0', '3.18.2', '3.7.0', '3.6.6', '2.32.3']);
+    expect(installed.find(lib => lib.version === '3.19.0')!.compatible).toBe(false);
   });
 
   it('默认选择最新的兼容版本', () => {
-    expect(selectBaseLib(installed).version).toBe('3.7.0');
+    expect(selectBaseLib(installed).version).toBe('3.18.2');
   });
 
   it('指定的版本即使不兼容也会返回，并标记出来', () => {
-    expect(selectBaseLib(installed, '3.10.1').compatible).toBe(false);
+    expect(selectBaseLib(installed, '3.19.0').compatible).toBe(false);
   });
 
   it('指定的版本未安装时给出可用的版本', () => {
-    expect(() => selectBaseLib(installed, '9.9.9')).toThrow(/可用的版本：3\.10\.1, 3\.7\.0/);
+    expect(() => selectBaseLib(installed, '9.9.9')).toThrow(/可用的版本：3\.19\.0, 3\.18\.2/);
   });
 
   it('没有任何兼容版本时提示下载', () => {
@@ -121,12 +121,12 @@ describe('内置基础库兜底', () => {
     expect(selectBaseLib(libs, '3.5.8')).toMatchObject({ version: '3.5.8', source: 'devtools' });
   });
 
-  it('开发者工具只有高于 3.7.0 的版本时，使用内置的 3.7.0 而不是报错', () => {
-    expect(selectBaseLib(listBaseLibs([vendorWith('3.10.1')], bundledRoot))).toMatchObject({ version: '3.7.0', source: 'bundled' });
+  it('开发者工具只有高于已验证范围的版本时，使用内置的 3.7.0 而不是报错', () => {
+    expect(selectBaseLib(listBaseLibs([vendorWith('3.19.0')], bundledRoot))).toMatchObject({ version: '3.7.0', source: 'bundled' });
   });
 
   it('指定的版本哪里都没有时，列出可用的版本并标出内置的', () => {
-    expect(() => selectBaseLib(listBaseLibs([vendorWith('3.10.1')], bundledRoot), '9.9.9')).toThrow(/可用的版本：3\.10\.1, 3\.7\.0（内置）/);
+    expect(() => selectBaseLib(listBaseLibs([vendorWith('3.19.0')], bundledRoot), '9.9.9')).toThrow(/可用的版本：3\.19\.0, 3\.7\.0（内置）/);
   });
 
   it('没装开发者工具的机器上，解析出内置的 3.7.0，运行时要加载的文件都在', () => {
@@ -170,6 +170,15 @@ describe('行政区划数据', () => {
 
   const DISTRICTS = '440000\t广东省 0';
   const STREETS = '440000000\t广东省\t000000';
+
+  it('没有开发者工具时，Linux / CI 也能读到完整省市区及街道数据', () => {
+    vi.stubEnv('WXA_DEVTOOLS_PATH', createProject({ 'package.json': '{}' }));
+    for (const kind of ['districts', 'streets'] as const) {
+      const data = readRegionData(kind);
+      expect(data?.length).toBeGreaterThan(100_000);
+      expect(data?.toString()).toContain('广东省');
+    }
+  });
 
   it('从开发者工具安装目录读到省市区和含街道的两份数据', () => {
     const devtools = createProject({

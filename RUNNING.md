@@ -1,12 +1,13 @@
 # 本地运行记录
 
-2026-12-08 在 Linux x86_64 环境完成安装、构建与启动；2026-12-09 完成恢复分支的全量回归，详见 VERIFICATION.md。
+2026-12-09 已将 0.11.0 恢复分支切换到微信基础库 3.18.2，1092 项通过、0 跳过，详见 [SDK_E2E_VERIFICATION.md](SDK_E2E_VERIFICATION.md)。当前预览仍为 showcase 示例，用户提供的手机 wxapkg 尚未导入运行；真实微信联调缺少开发者票据。
 
 ## 重新启动
 
 ```bash
 cd /root/wxa/wxa-runner
 pnpm install --frozen-lockfile
+pnpm setup:baselibs
 pnpm build
 pnpm dev:showcase
 ```

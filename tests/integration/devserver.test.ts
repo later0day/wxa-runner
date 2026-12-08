@@ -4,7 +4,7 @@ import os from 'os';
 import path from 'path';
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
 import { WebSocket } from 'ws';
-import { findBundledBaseLibRoot } from '../../packages/extractor/src/baselib';
+import { findBundledBaseLibRoot, usesIsolatedContext } from '../../packages/extractor/src/baselib';
 import { readRegionData } from '../../packages/extractor/src/devtools';
 import { DevServer } from '../../packages/core/src/server/DevServer';
 import { createFakeVendorDir, FAKE_BASELIBS } from '../fakeBaseLib';
@@ -19,7 +19,7 @@ describe.skipIf(!ready)('DevServer', () => {
   const get = (url: string) => fetch(base + url);
 
   beforeAll(async () => {
-    // 这里测的是默认选中的（单上下文）基础库，不受 WXA_BASELIB 影响
+    // 检查默认选中的真实基础库，不受 WXA_BASELIB 影响。
     vi.stubEnv('WXA_BASELIB', '');
     server = new DevServer({
       projectPath: path.join(EXAMPLES, 'showcase'),
@@ -72,10 +72,20 @@ describe.skipIf(!ready)('DevServer', () => {
 
   it('逻辑层按顺序加载桥、基础库、业务模块和 bootstrap，并注入启动页面', async () => {
     const html = await (await get('/__wxa__/appservice.html?path=pages/detail/detail&query=id%3D9')).text();
-    const order = ['frame.js', '/__baselib__/WAService.js', '/__wxa__/module/app.js', '/__wxa__/service-bootstrap.js'];
-    const positions = order.map(marker => html.indexOf(marker));
-    expect(positions.every(p => p > 0)).toBe(true);
-    expect([...positions].sort((a, b) => a - b)).toEqual(positions);
+    if (usesIsolatedContext(server.baseLib.version)) {
+      expect(html.indexOf('frame.js')).toBeGreaterThan(0);
+      expect(html.indexOf('/__baselib__/WAServiceMainContext.js')).toBeGreaterThan(html.indexOf('frame.js'));
+      const scripts = JSON.parse(/data-app-service="([^"]+)"/.exec(html)![1].replace(/&quot;/g, '"').replace(/&amp;/g, '&')) as string[];
+      const app = scripts.findIndex(url => url.startsWith('/__wxa__/module/app.js'));
+      const bootstrap = scripts.findIndex(url => url.startsWith('/__wxa__/service-bootstrap.js'));
+      expect(app).toBeGreaterThanOrEqual(0);
+      expect(bootstrap).toBeGreaterThan(app);
+    } else {
+      const order = ['frame.js', '/__baselib__/WAService.js', '/__wxa__/module/app.js', '/__wxa__/service-bootstrap.js'];
+      const positions = order.map(marker => html.indexOf(marker));
+      expect(positions.every(p => p > 0)).toBe(true);
+      expect([...positions].sort((a, b) => a - b)).toEqual(positions);
+    }
     expect(html).toContain('"appLaunchInfo":{"scene":1001,"path":"pages/detail/detail","query":{"id":"9"}}');
   });
 

@@ -79,8 +79,12 @@ wxa-runner dev . --host
 基础库的来源和版本：
 
 - 本机微信开发者工具下载过的版本优先；没有时用随依赖安装的内置基础库 3.7.0（[wxa-baselib](https://github.com/open-wxa/wxa-baselib)）
-- 不指定版本时选最新的兼容版本（≤ 3.7.0）
-- 3.7.1 起的版本要用 `--baselib` 或 `WXA_BASELIB` 指定，启动时提示超出已验证的范围；内置基础库只有 3.7.0，新版本要先在开发者工具里下载
+- 不指定版本时选最新的兼容版本（≤ 3.18.2）
+- 内置基础库仍为 3.7.0；本仓库运行 `pnpm setup:baselibs` 可直接下载官方签名的 2.32.3、3.3.4、3.5.8、3.7.0、3.7.1、3.8.8、3.18.2，无需安装开发者工具。单个版本可用 `pnpm setup:baselibs 3.18.2`；保存到 `~/.wxa-runner/WeappVendor` 后自动发现，也支持 `WXA_VENDOR_DIR`。每个包校验官方 RSA 签名并记录 SHA-256。
+
+## wxa-runner doctor
+
+`wxa-runner doctor [项目目录] --appid <appid> --baselib <版本> --probe-login` 检查地区数据、基础库和开发者票据。`--probe-login` 实际向微信换取 code，但报告不输出 code 或票据。失败时退出码为 1，详细说明见[联调诊断](./devtools-login.md#检查联调环境)。
 
 ## 环境变量
 

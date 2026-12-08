@@ -56,7 +56,7 @@ jobs:
       - run: pnpm lint
 
   test:
-    # Linux 上没有微信开发者工具：编译器用 miniprogram-compiler 的 Linux 版，基础库用 @open-wxa/wxa-baselib
+    # Linux 上直接下载官方签名基础库，完整执行历史与新版 SDK 矩阵。
     runs-on: ubuntu-latest
     env:
       # runner 镜像自带 Google Chrome
@@ -74,6 +74,13 @@ jobs:
           cache: pnpm
 
       - run: pnpm install --frozen-lockfile
+
+      - uses: actions/cache@v4
+        with:
+          path: ~/.wxa-runner/WeappVendor
+          key: wechat-baselibs-${{ hashFiles('scripts/provision-baselibs.mjs') }}
+
+      - run: pnpm setup:baselibs
 
       - run: pnpm build
 

@@ -88,7 +88,17 @@ async function smokeTest(tarballs, version) {
 
   const port = await freePort();
   const project = path.join(root, 'examples', 'hello-world');
-  const server = spawn(bin, ['dev', project, '--host', '127.0.0.1', '--port', String(port), '--no-watch'], { cwd: dir });
+  // 明确隔离本机已下载的 SDK，验证 npm 包自身的离线兜底能力。
+  const emptyVendor = path.join(dir, 'empty-vendor');
+  fs.mkdirSync(emptyVendor);
+  for (const file of ['region_sub_strict_third', 'region_sub_strict']) {
+    if (!fs.existsSync(path.join(dir, 'node_modules/@open-wxa/wxa-runner-extractor/resources/region', file))) {
+      throw new Error(`发布包缺少地区数据 ${file}`);
+    }
+  }
+  const server = spawn(bin, ['dev', project, '--host', '127.0.0.1', '--port', String(port), '--no-watch'], {
+    cwd: dir, env: { ...process.env, WXA_VENDOR_DIR: emptyVendor, WXA_BASELIB: '' }
+  });
   let output = '';
   try {
     const started = await new Promise(resolve => {
@@ -111,7 +121,7 @@ async function smokeTest(tarballs, version) {
       const res = await fetch(`http://127.0.0.1:${port}${url}`);
       if (!res.ok) throw new Error(`GET ${url} 返回 ${res.status}：\n${await res.text()}`);
     }
-    // Linux 上没有开发者工具，用的只能是随依赖安装的内置基础库
+    // 上面排除了下载缓存，应使用随依赖安装的内置基础库。
     if (process.platform === 'linux' && !output.includes('（内置）')) {
       throw new Error(`没有用上内置基础库：\n${output}`);
     }

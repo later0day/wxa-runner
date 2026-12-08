@@ -24,7 +24,9 @@ const SILENT_APIS = new Set([
   'reportKeyValue', 'reportIDKey', 'reportRealtimeAction', 'reportPerformance', 'systemLog', 'traceEvent',
   'getPermissionBytes', 'getABTestConfig', 'initRenderDone', 'saveInitialRenderingCache',
   'setKeyValue', 'invokeMiniProgramAPI', 'updatePerfData', 'reportSubmitForm',
-  'initReady', 'noticePerformanceMetrics'
+  'initReady', 'noticePerformanceMetrics',
+  // 开发者工具自动化握手和远程调试上报；runner 使用自己的测试 API / 调试面板。
+  'sendAutoMessage', 'remoteDebugInfo'
 ]);
 
 export class ApiRegistry {

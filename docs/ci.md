@@ -7,7 +7,7 @@ description: 不装微信开发者工具，在 GitHub Actions 的 Linux 机器�
 # 在 CI 里跑小程序 E2E 测试
 
 微信开发者工具只有 Windows、macOS 版，靠它跑自动化测试，CI 要准备一台装好开发者工具的机器。
-wxa-runner 不需要：它用随依赖安装的内置基础库 3.7.0 和微信官方 npm 包 `miniprogram-compiler` 里的编译器，在 GitHub Actions 的 Linux 机器上无头运行。wxa-runner 自己的测试也这样跑。
+wxa-runner 不需要：它用官方基础库和微信官方 npm 包 `miniprogram-compiler` 里的编译器，在 GitHub Actions 的 Linux 机器上无头运行。内置基础库为 3.7.0；本仓库 CI 另用 `pnpm setup:baselibs` 下载并校验七个官方版本，最高为 3.18.2。
 
 ## 准备
 
@@ -73,9 +73,9 @@ GitLab CI、Jenkins 等也可以，机器要满足：
 没有开发者工具时：
 
 - 只支持 x86-64
-- 基础库只有内置的 3.7.0
-- 编译器版本较旧，模板运行时有少量差异（如单页最多 16000 个节点），地区选择器不可用
-- 不能用 `--devtools-login`：开发者 ticket 很快过期。登录用 setup 的 [`mock`](./setup.md#mock) 和 [`network.routes`](./setup.md#network) 跳过
+- 内置基础库为 3.7.0；本仓库 CI 运行 `pnpm setup:baselibs` 下载官方签名基础库，覆盖七个版本（最高 3.18.2）
+- 编译器版本较旧，模板运行时有少量差异（如单页最多 16000 个节点）；省市区及街道选择器使用随包提供的官方地区数据
+- 真实联调需要有效的开发者票据：可用 `WECHAT_DEV_TICKET`，但它很快过期。登录用 setup 的 [`mock`](./setup.md#mock) 和 [`network.routes`](./setup.md#network) 跳过
 
 完整的列表见[功能与限制](./features.md#已知限制)。
 

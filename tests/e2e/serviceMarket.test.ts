@@ -11,7 +11,7 @@ import { TICKET_ENV } from '../../packages/extractor/src/devtools';
 import { compareVersions } from '../../packages/extractor/src/baselib';
 import { e2eReady, expectText, installedBaseLibs, Runner, startRunner } from './runner';
 
-const BASELIB = [...installedBaseLibs].filter(version => compareVersions(version, '3.7.1') >= 0).sort(compareVersions)[0];
+const BASELIBS = [...installedBaseLibs].filter(version => compareVersions(version, '3.7.1') >= 0).sort(compareVersions);
 
 const PAGE_JS = `
 Page({
@@ -30,58 +30,66 @@ function wechatData(result: object) {
   return { data: JSON.stringify(result), err_no: 0 };
 }
 
-describe.skipIf(!e2eReady || !BASELIB)('服务市场 wx.serviceMarket', () => {
-  let runner: Runner;
+describe.skipIf(!e2eReady || !BASELIBS.length).each(BASELIBS.length ? BASELIBS : ['3.7.1'])(
+  '服务市场 wx.serviceMarket（基础库 %s）',
+  BASELIB => {
+    let runner: Runner;
 
-  beforeAll(async () => {
-    vi.stubEnv(TICKET_ENV, 'e2e');
-    runner = await startRunner({
-      'app.json': { pages: ['pages/index/index'] },
-      'pages/index/index.json': {},
-      'pages/index/index.wxml': '<button id="invoke" bindtap="onInvoke">调用</button><view id="result">{{result}}</view>',
-      'pages/index/index.js': PAGE_JS
-    }, { devtoolsLogin: true, baseLibVersion: BASELIB });
-  });
+    beforeAll(async () => {
+      vi.stubEnv(TICKET_ENV, 'e2e');
+      runner = await startRunner(
+        {
+          'app.json': { pages: ['pages/index/index'] },
+          'pages/index/index.json': {},
+          'pages/index/index.wxml': '<button id="invoke" bindtap="onInvoke">调用</button><view id="result">{{result}}</view>',
+          'pages/index/index.js': PAGE_JS
+        },
+        { devtoolsLogin: true, baseLibVersion: BASELIB }
+      );
+    });
 
-  afterAll(async () => {
-    vi.unstubAllEnvs();
-    await runner?.close();
-  });
+    afterAll(async () => {
+      vi.unstubAllEnvs();
+      await runner?.close();
+    });
 
-  it('开发者调用服务市场的接口，拿到服务返回的数据和 requestId', async () => {
-    const { page } = runner;
-    const joke = { err_code: 0, err_msg: 'null', data_list: [{ error: null, result: '一个笑话' }] };
-    await page.route('**/__wxa__/api/operate-wx-data', route =>
-      route.fulfill({ json: { data: wechatData({ request_id: 'req-1', errcode: 0, errmsg: 'ok', scene: 4, data: JSON.stringify(joke) }) } })
-    );
-    const frame = await runner.open('/');
+    it('开发者调用服务市场的接口，拿到服务返回的数据和 requestId', async () => {
+      const { page } = runner;
+      const joke = { err_code: 0, err_msg: 'null', data_list: [{ error: null, result: '一个笑话' }] };
+      await page.route('**/__wxa__/api/operate-wx-data', route =>
+        route.fulfill({
+          json: { data: wechatData({ request_id: 'req-1', errcode: 0, errmsg: 'ok', scene: 4, data: JSON.stringify(joke) }) }
+        })
+      );
+      const frame = await runner.open('/');
 
-    await frame.click('#invoke');
+      await frame.click('#invoke');
 
-    await expectText(frame, '#result', 'invokeService:ok req-1 一个笑话');
-  });
+      await expectText(frame, '#result', 'invokeService:ok req-1 一个笑话');
+    });
 
-  it('服务市场拒绝调用时（如额度不足），开发者拿到服务市场的错误码和 requestId', async () => {
-    const { page } = runner;
-    await page.route('**/__wxa__/api/operate-wx-data', route =>
-      route.fulfill({ json: { data: wechatData({ request_id: 'req-2', errcode: 9301010, errmsg: 'consumption failure', scene: 4 }) } })
-    );
-    const frame = await runner.open('/');
+    it('服务市场拒绝调用时（如额度不足），开发者拿到服务市场的错误码和 requestId', async () => {
+      const { page } = runner;
+      await page.route('**/__wxa__/api/operate-wx-data', route =>
+        route.fulfill({ json: { data: wechatData({ request_id: 'req-2', errcode: 9301010, errmsg: 'consumption failure', scene: 4 }) } })
+      );
+      const frame = await runner.open('/');
 
-    await frame.click('#invoke');
+      await frame.click('#invoke');
 
-    await expectText(frame, '#result', 'invokeService:fail 9301010 consumption failure (requestId: req-2)');
-  });
+      await expectText(frame, '#result', 'invokeService:fail 9301010 consumption failure (requestId: req-2)');
+    });
 
-  it('转发失败时（如登录态过期），开发者在 invokeService 的错误里看到原因', async () => {
-    const { page } = runner;
-    await page.route('**/__wxa__/api/operate-wx-data', route =>
-      route.fulfill({ status: 500, json: { error: '微信开发者工具的登录态已过期，请打开开发者工具刷新登录态' } })
-    );
-    const frame = await runner.open('/');
+    it('转发失败时（如登录态过期），开发者在 invokeService 的错误里看到原因', async () => {
+      const { page } = runner;
+      await page.route('**/__wxa__/api/operate-wx-data', route =>
+        route.fulfill({ status: 500, json: { error: '微信开发者工具的登录态已过期，请打开开发者工具刷新登录态' } })
+      );
+      const frame = await runner.open('/');
 
-    await frame.click('#invoke');
+      await frame.click('#invoke');
 
-    await expectText(frame, '#result', /^invokeService:fail .*微信开发者工具的登录态已过期，请打开开发者工具刷新登录态/);
-  });
-});
+      await expectText(frame, '#result', /^invokeService:fail .*微信开发者工具的登录态已过期，请打开开发者工具刷新登录态/);
+    });
+  }
+);
