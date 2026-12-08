@@ -10,6 +10,10 @@ import { saveTempFile } from './tempFiles';
 
 export interface MiscApiOptions {
   devtoolsLogin?: boolean;
+  /** 发布包连接真实业务后台时关闭假 code；setup/mock 仍可接入自己的 code 来源。 */
+  mockLogin?: boolean;
+  /** 新版基础库将 wx.checkSession 映射为原生 refreshSession。 */
+  checkSession?: ApiHandler;
   /** 新基础库通过 operateWXData 查询授权；仍交给注册表，以便 setup/mock 覆盖生效。 */
   getSetting?: ApiHandler;
   getUserInfo?: ApiHandler;
@@ -22,6 +26,8 @@ export interface MiscApiOptions {
 const SERVICE_MARKET = 'webapi_servicemarket_jsapi_comm';
 
 export function createMiscApis(appid: string, options?: MiscApiOptions): Record<string, ApiHandler> {
+  const checkSession: ApiHandler = (_args, { api }) =>
+    options?.mockLogin === false && !options.devtoolsLogin ? fail(api, '发布包预览尚未建立登录会话') : ok(api);
   /** 经开发服务器借开发者工具的登录态向微信取结果 */
   const viaDevtools = async (api: string, url: string, json?: object) => {
     try {
@@ -94,13 +100,22 @@ export function createMiscApis(appid: string, options?: MiscApiOptions): Record<
     // 向微信取不到时明确返回 fail，不退回假数据：配置或登录态的问题要让开发者马上发现
     login: options?.devtoolsLogin
       ? async (_args, { api }) => ok(api, { code: (await viaDevtools(api, '/__wxa__/api/login')).code })
-      : (_args, { api }) => ok(api, { code: `wxa_mock_code_${Date.now().toString(36)}` }),
+      : (_args, { api }) =>
+          options?.mockLogin === false
+            ? fail(api, '未配置真实 code 来源，发布包预览不使用模拟登录 code；可通过 setup 覆盖 login')
+            : ok(api, { code: `wxa_mock_code_${Date.now().toString(36)}` }),
     // 基础库只从 JSON.parse(data) 里取手机号的 code
     getPhoneNumber: options?.devtoolsLogin
       ? async (_args, { api }) => ok(api, await viaDevtools(api, '/__wxa__/api/phone-number'))
       : (_args, { api }) =>
           ok(api, { data: JSON.stringify({ code: `mock_phone_code_${Date.now()}` }), encryptedData: 'mock_encrypted', iv: 'mock_iv' }),
-    checkSession: () => undefined,
+    checkSession,
+    refreshSession: (args, context) =>
+      Promise.resolve((options?.checkSession ?? checkSession)(args, { ...context, api: 'checkSession' })).then(result =>
+        result && typeof result === 'object' && result.errMsg?.includes(':fail')
+          ? fail(context.api, result.errMsg.replace(/^checkSession:fail\s*/, ''))
+          : ok(context.api, { expireIn: 3600 })
+      ),
     authorize: () => undefined,
     getSetting,
     openSetting: (_args, { api }) => ok(api, { authSetting: {} }),

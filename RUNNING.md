@@ -52,7 +52,7 @@ pnpm test:playwright
 - examples：showcase、hello-world、自定义 tabBar、分包和 Worker 示例。
 - docs、PROJECT_DESIGN.md、CONTRIBUTING.md：用户文档、详细设计和开发流程。
 
-浏览器默认登录为 mock。开发者工具登录通道见 docs/devtools-login.md；当前任务先使用本地发布包及缓存插件启动，后续按用户指定的独立 API 接入 code。
+源码示例默认登录为 mock；手机发布包未配置 code 时明确返回登录失败，避免把假 code 发给真实业务后台。当前同程启动命令还加载专用 setup，切断未登录导致的日志反馈循环，详情和 30 秒停留检查见 [COMPILED_APP_RUNNING.md](COMPILED_APP_RUNNING.md)。开发者工具登录通道见 docs/devtools-login.md；后续按用户指定的独立 API 接入 code。
 这份记录保存本次可重现的环境和操作；此前未提交到仓库的历史记录不包含在 clone 中。
 
 ## 元素检查器与网络流量面板

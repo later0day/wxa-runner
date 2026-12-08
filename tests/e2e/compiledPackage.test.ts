@@ -21,15 +21,19 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
       'app.json': {
         pages: [MAIN],
         subPackages: [{ root: 'part', pages: ['pages/detail/detail'] }],
+        workers: 'workers',
         plugins: { cached: { provider: PLUGIN, version: '1.0.0' } }
       },
       'app.js': 'App({});',
-      [MAIN + '.wxml']: '<view id="batch">{{batch}}</view><button id="load" bindtap="load">load</button><view id="value">{{value}}</view>',
+      [MAIN + '.wxml']:
+        '<view id="batch">{{batch}}</view><button id="load" bindtap="load">load</button><view id="value">{{value}}</view><button id="worker" bindtap="startWorker">worker</button><view id="reply">{{reply}}</view>',
       [MAIN + '.js']:
-        `Page({data:{batch:'',value:''},onLoad(){wx.batchSetStorageSync([{key:'zero',value:0},{key:'false',value:false}]);this.setData({batch:JSON.stringify(wx.batchGetStorageSync(['zero','missing','false']))});},load(){require.async('../../part/value.js').then(value=>this.setData({value}));}});`,
+        `Page({data:{batch:'',value:''},onLoad(){wx.batchSetStorageSync([{key:'zero',value:0},{key:'false',value:false}]);this.setData({batch:JSON.stringify(wx.batchGetStorageSync(['zero','missing','false']))});},load(){require.async('../../part/value.js').then(value=>this.setData({value}));},auth(name){return new Promise(resolve=>wx[name]({complete:resolve}));},startWorker(){this.worker=wx.createWorker('workers/index.js');this.worker.onMessage(reply=>this.setData({reply:JSON.stringify(reply)}));this.worker.postMessage({value:21});},onUnload(){if(this.worker)this.worker.terminate();}});`,
       [DETAIL + '.wxml']: '<view id="detail">compiled detail</view>',
       [DETAIL + '.js']: 'Page({});',
-      'part/value.js': 'module.exports="loaded from compiled subpackage";'
+      'part/value.js': 'module.exports="loaded from compiled subpackage";',
+      'workers/index.js': "const twice=require('./twice.js');worker.onMessage(message=>worker.postMessage({value:twice(message.value)}));",
+      'workers/twice.js': 'module.exports=value=>value*2;'
     });
     const builder = new AppBuilder(new MiniProgram(source));
     const build = await builder.build();
@@ -48,7 +52,7 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
         .join('\n') + `\n__wxRoute='${DETAIL}';__wxRouteBegin=true;require('${DETAIL}.js');`;
     const fragment = (page: string) =>
       `<script>document.dispatchEvent(new CustomEvent('generateFuncReady',{detail:{generateFunc:$gwx('./${page}.wxml')}}));</script>`;
-    const config = { ...build.wxConfig, pages: build.pages, renderer: { default: 'skyline', allUsed: ['skyline'] } };
+    const config = { ...build.wxConfig, workers: undefined, pages: build.pages, renderer: { default: 'skyline', allUsed: ['skyline'] } };
     const plugin = await packFakePlugin(PLUGIN, [
       { name: 'hello', path: 'pages/hello', title: 'cached plugin', wxml: '<view id="plugin">offline plugin</view>', js: 'Page({});' }
     ]);
@@ -57,6 +61,7 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
         '/app-config.json': JSON.stringify(config),
         '/app-service.js': mainScript,
         '/app-wxss.js': build.pageFrame,
+        '/workers.js': build.workerModules.map(id => builder.getModuleScript(id)).join('\n'),
         ['/' + MAIN + '.html']: fragment(MAIN),
         '/data.br': brotliCompressSync(Buffer.from('compressed package data'))
       }),
@@ -96,6 +101,35 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
   it('首页渲染、Skyline 降级到 WebView，新版 SDK 批量缓存不报错', async () => {
     const frame = await runner.open('/');
     await expectText(frame, '#batch', '[0,"",false]');
+    expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
+  });
+
+  it('未接入 code 来源时 login/checkSession 明确失败，setup/mock 可接入自定义登录', async () => {
+    await runner.open('/');
+    const result = await runner.page.evaluate(async () => {
+      const api = window.__wxa_test_api__;
+      const call = (name: string) => api.callPageMethod('auth', name) as Promise<{ errMsg: string; code?: string }>;
+      const login = await call('login');
+      const session = await call('checkSession');
+      api.mock('login', { code: 'custom-provider-code' });
+      const supplied = await call('login');
+      api.unmock('login');
+      api.mock('checkSession', {});
+      const restoredSession = await call('checkSession');
+      api.unmock('checkSession');
+      return { login, session, supplied, restoredSession };
+    });
+    expect(result.login.errMsg).toContain('login:fail 未配置真实 code 来源');
+    expect(result.login.code).toBeUndefined();
+    expect(result.session.errMsg).toContain('checkSession:fail');
+    expect(result.supplied).toMatchObject({ code: 'custom-provider-code' });
+    expect(result.restoredSession).toMatchObject({ errMsg: 'checkSession:ok' });
+  });
+
+  it('手机包未保留 workers 配置时仍加载编译后的 Worker，模块依赖和通信可用', async () => {
+    const frame = await runner.open('/');
+    await frame.click('#worker');
+    await expectText(frame, '#reply', '{"value":42}');
     expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
   });
 

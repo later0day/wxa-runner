@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-09",
+  "appVersion": "965",
+  "runnerVersion": "0.11.0",
+  "before": {
+    "observationSeconds": 30,
+    "samples": [
+      {
+        "seconds": 5,
+        "requests": 109
+      },
+      {
+        "seconds": 10,
+        "requests": 239
+      },
+      {
+        "seconds": 15,
+        "requests": 302
+      },
+      {
+        "seconds": 20,
+        "requests": 368
+      },
+      {
+        "seconds": 25,
+        "requests": 434
+      },
+      {
+        "seconds": 30,
+        "requests": 501
+      }
+    ],
+    "loginRequests": 330,
+    "unionidRequests": 80,
+    "loginResponse": {
+      "retCode": "-1",
+      "retMsg": "登录失败，请稍后重试"
+    }
+  },
+  "after": {
+    "appid": "wx336dcaf6a1ecf632",
+    "baseLibVersion": "3.18.2",
+    "path": "page/hotel/pages/sky/sugs/index",
+    "observationSeconds": 30,
+    "samples": [
+      {
+        "seconds": 5,
+        "requests": 26
+      },
+      {
+        "seconds": 10,
+        "requests": 27
+      },
+      {
+        "seconds": 15,
+        "requests": 27
+      },
+      {
+        "seconds": 20,
+        "requests": 27
+      },
+      {
+        "seconds": 25,
+        "requests": 27
+      },
+      {
+        "seconds": 30,
+        "requests": 27
+      }
+    ],
+    "requestsByEndpoint": {
+      "https://wx.17u.cn/wireless/monitor/wx/common/compressevent": 6,
+      "https://wx.17u.cn/homemarketapi/aggregator/index": 1,
+      "https://xlog.elong.com/log/batch": 2,
+      "https://wx.17u.cn/wireless/monitor/wx/common/compresspageview": 1,
+      "https://quic-xlog-txy.elong.com/log/xcx": 1,
+      "https://quic-hotel.17u.cn/api/sub/flow/hotconfig/global": 2,
+      "https://xlog.elong.com/log/xcx": 1,
+      "https://quic-hotel.17u.cn/api/sub/flow/sugs/intelligentRecommend": 1,
+      "https://quic-hotel.17u.cn/api/sub/flow/city/all": 1,
+      "https://quic-hotel.17u.cn/api/sub/flow/city/letters": 1,
+      "https://quic-hotel.17u.cn/api/sub/flow/city/letterIdx": 1,
+      "https://quic-hotel.17u.cn/api/sub/flow/sug/secondpages": 1,
+      "https://quic-hotel.17u.cn/api/sub/flow/city/hot": 2,
+      "https://quic-hotel.17u.cn/api/sub/flow/city/continent": 1,
+      "https://quic-hotel.17u.cn/api/main/flow/hotel/sugrely": 1,
+      "https://quic-hotel.17u.cn/api/main/flow/map/mixpoi": 1,
+      "https://quic-hotel.17u.cn/api/main/flow/application/env": 1,
+      "https://wx.17u.cn/trendapi/wxstart": 1,
+      "https://quic-hotel.17u.cn/api/sub/flow/sugs/nearby-poi": 1
+    },
+    "lateRequests": 0,
+    "worker": {
+      "passed": true,
+      "dataLen": 20,
+      "compressedDataLen": 36
+    },
+    "pageErrors": [],
+    "runtimeErrors": [],
+    "resourceErrors": [
+      {
+        "url": "http://localhost:3000/saaa_config.json",
+        "status": 404
+      }
+    ],
+    "consoleErrors": [
+      "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  },
+  "regression": {
+    "files": 7,
+    "passed": 191,
+    "failed": 0,
+    "skipped": 0,
+    "log": "logs/request-loop/regression.log",
+    "workerBaseLibVersions": [
+      "2.32.3",
+      "3.3.4",
+      "3.5.8",
+      "3.7.0",
+      "3.7.1",
+      "3.8.8",
+      "3.18.2"
+    ]
+  },
+  "notes": [
+    "未接真实 code API，当前为未登录预览。",
+    "专用 setup 只过滤 init_openid_unionid_fail 的循环日志，不伪造登录或业务响应。",
+    "191 项为本次相关回归，不代表所有 527 个业务页面已验证。",
+    "云开发初始化错误及一次 saaa_config.json 404 仍保留为已知限制。"
+  ],
+  "navigationSmoke": {
+    "checks": [
+      {
+        "scenario": "首页",
+        "path": "page/home/index/index",
+        "passed": true
+      },
+      {
+        "scenario": "机票面板",
+        "passed": true
+      },
+      {
+        "scenario": "酒店面板",
+        "passed": true
+      },
+      {
+        "scenario": "火车票面板",
+        "passed": true
+      },
+      {
+        "scenario": "切换我的",
+        "path": "page/home/myinfonew/myinfonew",
+        "passed": true
+      },
+      {
+        "scenario": "切换首页",
+        "path": "page/home/index/index",
+        "passed": true
+      },
+      {
+        "scenario": "切换订单",
+        "path": "page/home/order/order",
+        "passed": true
+      },
+      {
+        "scenario": "切换首页",
+        "path": "page/home/index/index",
+        "passed": true
+      }
+    ],
+    "pageErrors": [],
+    "runtimeErrors": [
+      "get unionid fail"
+    ],
+    "businessRequests": 102,
+    "inspector": {
+      "status": 200,
+      "flowButtons": 1
+    }
+  }
+}

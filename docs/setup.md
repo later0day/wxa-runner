@@ -199,6 +199,8 @@ export default defineSetup({
 
 `getUserProfile` 仍受基础库的用户手势检查约束，需要在按钮点击回调中调用；直接在脚本里调用会失败。
 
+上述默认模拟登录用于源码项目。导入的手机发布包通常连接真实业务后台；未启用 `--devtools-login` 或通过 setup 覆盖时，`login` 与 `checkSession` 明确返回失败，避免模拟 code 引发后台重复登录。接入独立 code API 时可在 setup 中分别覆盖这两个接口；这不要求使用开发者工具登录通道。
+
 ### network
 
 拦截 `wx.request`，目前只有 `routes` 一项：键是匹配规则，值是要返回的响应。

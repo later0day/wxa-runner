@@ -18,6 +18,8 @@ export class CompiledAppBuilder extends AppBuilder {
     if (manifest.format !== 1) throw new Error('不支持的发布包导入格式');
     this.serviceFiles = manifest.serviceFiles;
     const config = JSON.parse(project.readText('app-config.json'));
+    // 手机包把整个 Worker 目录编译成 workers.js，app-config.json 可能不再保留 workers 字段。
+    const workerModules = fs.existsSync(path.join(project.root, 'workers.js')) ? ['workers.js'] : [];
     const defaults = createWxConfig({
       app: { pages: config.pages },
       pages: config.pages,
@@ -29,6 +31,7 @@ export class CompiledAppBuilder extends AppBuilder {
     const wxConfig = {
       ...defaults,
       ...config,
+      workers: config.workers || (workerModules.length ? 'workers' : ''),
       mainPlugins: Object.fromEntries(
         Object.entries<any>(config.plugins || {}).filter(([, value]) => !value.subpackage || value.subpackage === '__APP__')
       ),
@@ -58,7 +61,7 @@ export class CompiledAppBuilder extends AppBuilder {
       version: 1,
       wxConfig,
       modules: [],
-      workerModules: [],
+      workerModules,
       serviceTemplates: '',
       serviceBootstrap: this.service('app-service.js'),
       pageFrame: '',
@@ -72,6 +75,12 @@ export class CompiledAppBuilder extends AppBuilder {
 
   override async build(): Promise<BuildResult> {
     return this.result;
+  }
+
+  override getModuleScript(id: string): string {
+    // 包内已有 define，不能像源码模块那样再次包装。
+    if (id === 'workers.js' && this.result.workerModules.includes(id)) return this.project.readText(id);
+    return super.getModuleScript(id);
   }
 
   service(file: string): string {

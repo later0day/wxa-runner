@@ -609,6 +609,8 @@ export class Host implements HostApi {
       }),
       ...createMiscApis(this.info.appid, {
         devtoolsLogin: this.info.devtoolsLogin,
+        mockLogin: !this.info.wxConfig.__wxaCompiled,
+        checkSession: (args, context) => this.api.invoke('checkSession', args, context),
         getSetting: (args, context) => this.api.invoke('getSetting', args, context),
         getUserInfo: (args, context) => this.api.invoke('getUserInfo', args, context),
         getUserProfile: (args, context) => this.api.invoke('getUserProfile', args, context),

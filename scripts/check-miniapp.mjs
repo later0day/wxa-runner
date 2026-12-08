@@ -16,6 +16,7 @@ try {
   const info = await (await page.request.get(origin + '/__wxa__/app-info.json')).json();
   if (info.appid !== 'wx336dcaf6a1ecf632' || info.buildError) throw new Error('当前服务未启动目标小程序');
   await page.goto(origin + '/?path=page%2Fhome%2Findex%2Findex');
+  await page.waitForFunction(() => !!window.__wxa_test_api__);
   await page.evaluate(() => window.__wxa_test_api__.ready);
   await (await frame()).getByText('火车票查询', { exact: true }).waitFor();
   // 业务启动后异步应用皮肤、导航布局；待首屏动画结束后再连续点击。

@@ -4,7 +4,7 @@
 
 ## 打开和重启
 
-当前桌面预览转发地址为 `http://localhost:54474/`；服务实际监听 `http://localhost:3000/`。新建环境时应转发 3000 端口，桌面生成的预览端口可能变化。
+当前桌面预览转发地址为 `http://localhost:49283/`；服务实际监听 `http://localhost:3000/`。新建环境时应转发 3000 端口，桌面生成的预览端口可能变化。
 
 - 首页：`/?path=page%2Fhome%2Findex%2Findex`
 - 检查器：`/__wxa-inspector__/`，其中可打开“网络流量”。
@@ -56,10 +56,10 @@ with tarfile.open(root / 'full.tar.gz', 'r:gz') as archive:
 
 发布包没有原始 WXML，新增 `CompiledAppBuilder` 直接加载包内的 `app-service.js`、模板、样式及 HTML 片段。分包在使用时注入，直达分包页面时加载相应入口。修复新版基础库批量缓存接口，并支持读取 Brotli 压缩文件供插件 WASM 使用。本地插件直接读取缓存，不走开发者工具下载接口。
 
-包内使用 Skyline 的页面切换为 WebView 预览，继续使用随包提供的模板。这不等同于微信原生 Skyline 的行为；动画、原生组件和所有 527 个页面尚未逐页验证。当前发布包入口用于 `dev` 预览，未验证编译包 Worker、热更新或 wxapack 导出。
+包内使用 Skyline 的页面切换为 WebView 预览，继续使用随包提供的模板。这不等同于微信原生 Skyline 的行为；动画、原生组件和所有 527 个页面尚未逐页验证。当前发布包入口用于 `dev` 预览，未验证热更新或 wxapack 导出。发布包 Worker 已补齐加载，并验证包内酒店压缩 Worker 的实际返回。
 
 - 完整 Vitest：87 个文件、1103 项通过，0 失败、0 跳过。日志 `logs/compiled-regression.log`。
-- 新增发布包浏览器 E2E：4 项通过，覆盖无源码启动、缓存零值/布尔值、分包异步注入和导航、分包直达、本地插件及真实 Brotli 解压。
+- 发布包浏览器 E2E 扩展为 6 项，另覆盖未配置 code 时明确失败、自定义登录覆盖、缺少 workers 配置时的编译 Worker 加载与模块通信。
 - 新增导入边界：6 项通过，覆盖输出目录保护、包内及 manifest 越界、失败清理、缺失页面。
 - 新增批量缓存单元验证：1 项通过。
 - 目标小程序真实浏览器点击：8 步通过，首页 → 机票 → 酒店 → 火车票 → 我的 → 首页 → 订单 → 首页。检查器 HTTP 200，网络流量按钮可见。截图与日志在 `logs/miniapp/`，机器可读记录见 `reports/compiled-app/2026-12-09.json`。
@@ -70,12 +70,26 @@ with tarfile.open(root / 'full.tar.gz', 'r:gz') as archive:
 pnpm test:miniapp
 # 默认访问 3000，也可指定其他服务地址
 WXA_TARGET_URL=http://localhost:3000 pnpm test:miniapp
+# 酒店城市页停留 30 秒，断言请求稳定、无假 code 请求、包内 Worker 实际压缩可用
+pnpm test:miniapp:stability
 ```
 
 ## 登录和剩余限制
 
-“缺少开发者票据”来自原有 `--devtools-login` 通道，它借微信开发者工具的登录凭证向微信取 code、下载插件。当前启动命令没有开启该通道，票据不再是启动前提。默认 `wx.login` 仍返回 runner 的 mock code。
+“缺少开发者票据”来自原有 `--devtools-login` 通道，它借微信开发者工具的登录凭证向微信取 code、下载插件。当前启动命令没有开启该通道，票据不再是启动前提。发布包预览的 `wx.login`、`wx.checkSession` 在未配置 code 来源时明确失败，不再生成 mock code。源码示例的默认 mock 行为保留。新版 SDK 的原生 `refreshSession` 也经过同一套 checkSession 覆盖，避免错误地返回会话有效。
 
-用户指定后续由独立 API 接收 `wxid + appid` 返回 code；本次未连接该接口，也未把 mock code 当作真实登录通过。运行中观察到的业务报错 `get unionid fail` 留待真实登录集成解决。真实手机号、服务市场、账号授权及购买流程尚未验证。
+用户指定后续由独立 API 接收 `wxid + appid` 返回 code；本次未连接该接口，也未把 mock code 当作真实登录通过。真实手机号、服务市场、账号授权及购买流程尚未验证。
+
+## 请求循环修复
+
+2026-12-09 复现酒店城市页：30 秒内 501 次请求，其中真实业务登录 330 次、unionid 查询 80 次。登录接口的 HTTP 200 内实际为 `retCode=-1`、`retMsg=登录失败，请稍后重试`。原运行器给出的假 code 导致重复登录。改为明确失败后，还发现酒店日志为补充身份再次登录，失败又上报 `init_openid_unionid_fail`，形成日志反馈循环。
+
+`pnpm dev:miniapp` 现在加载仓库内的 [专用 setup](config/wx336dcaf6a1ecf632.setup.mjs)，向真实 hotconfig 响应中的 `XLOG_BLACK_CONFIG` 合并这一条日志的过滤项（lib / g_lib）。只在当前小程序的未登录预览中启用；保留原配置、其他请求、登录失败回调及首次加载时已经发出的错误日志，不修改备份业务代码，不伪造账号或后台登录成功。接入真实 code 后可移除此 setup 或删除这条过滤规则。
+
+修复后同一 URL 观察 30 秒：请求累计 26、27、27、27、27、27，最后 15 秒新增 0，登录和 unionid 查询均为 0。城市列表正常渲染，包内压缩 Worker 实际返回 20 字符数据的 36 字符压缩结果。191 项相关回归通过（含七版基础库的 98 项 Worker 测试），日志 `logs/request-loop/regression.log`；可重复检查脚本及机器可读结果见 `scripts/check-miniapp-stability.mjs`、`reports/compiled-app/request-loop-2026-12-09.json`。
+
+此前 8 步点击冒烟只检查页面切换和检查器，未覆盖停留时的请求增长，不能据此断言真实业务登录或后台调用均通过。新增长时间停留检查用于防止这次问题回归。当前仍有云开发登录兜底的 `cloud init error ... stat` 控制台错误，以及 SDK 获取 `saaa_config.json` 时的一次 404；本次没有将这些能力标记为通过，均已保留在停留检查报告中。
+
+修复后的 8 步点击复测仍可切换全部展示页、打开检查器和流量按钮；进入账号/订单相关页面会记录 `get unionid fail`，真实账号业务仍待 code 接入。该错误也保留在报告的 `navigationSmoke.runtimeErrors` 中。
 
 备份仍缺少 3 个声明插件的缓存：WechatSI、contactPlugin、wx-invoice。已导入 7 个插件的代码可加载，不代表它们的在线授权、全部组件或服务调用已验证。当前点击检查还记录到 getScreenRecordingState、getBackgroundFetchData、getConnectedWifi、getLocalIPAddress 四个未实现的原生接口提示；这些不是基础库缺失。
