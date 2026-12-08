@@ -76,6 +76,13 @@
   },
   "hasRawWxml": false,
   "format": "Android WeChat compiled wxapkg cache and pagesidx, not runner wxapack",
-  "runtimeStatus": "downloaded and inventoried; requires a compiled-input adapter to run in the current source-project runner",
-  "authenticationStatus": "No developer ticket imported; appid entitlement and live WeChat APIs remain unverified"
+  "runtimeStatus": "Running on port 3000 using compiled-input adapter, official SDK 3.18.2 and WebView renderer fallback",
+  "authenticationStatus": "Independent code API integration deferred by user; startup does not require a developer ticket",
+  "importedProject": {
+    "path": "/root/wxa/apps/wx336dcaf6a1ecf632-full",
+    "additionalPluginPackages": 5,
+    "localPluginCount": 7,
+    "entries": 14042,
+    "verification": "reports/compiled-app/2026-12-09.json"
+  }
 }

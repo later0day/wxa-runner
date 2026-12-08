@@ -2,6 +2,8 @@
 
 2026-12-09，恢复分支 `fix/restore-deleted-v0.11`。运行器保持 **0.11.0**，默认微信基础库升级为 **3.18.2**。
 
+本文记录基础库补齐阶段的结果。后续已导入并运行目标发布包，全仓回归增加到 1103 项通过；当前启动和页面实测见 [COMPILED_APP_RUNNING.md](COMPILED_APP_RUNNING.md)。
+
 | 验证 | 结果 |
 | --- | --- |
 | 全仓库 Vitest | **1092 通过，0 跳过，0 失败；85 个文件全部通过** |
@@ -12,7 +14,7 @@
 | Playwright fixture | 35 项符合预期，0 意外失败、0 跳过、0 flaky；含 3 项刻意验证错误的预期失败 |
 | 构建、lint、文档站 | 全部通过；13 个文档章节返回 200，无页面异常 |
 | 外部安装 | 5 个 0.11.0 tarball 在新目录用 npm 安装，确认地区数据随包发布，离线基础库兜底及浏览器渲染、点击验证通过；仅 dry-run，没有发布 npm |
-| 当前本地预览 | 3000 端口已重启为基础库 3.18.2，检查器返回 200，无运行时错误 |
+| 当轮 showcase 预览 | 基础库 3.18.2，检查器返回 200，无运行时错误；此后 3000 端口已切换为目标小程序 |
 
 机器可读结果、全部用例标题、84 项对应关系、官方基础库下载地址和签名验证记录、源码 SHA-256：
 [完整记录](reports/sdk-e2e/2026-12-09.json)。原始输出在 `logs/full-sdk-complete.*`、`logs/playwright-sdk-final.*`、`logs/release-sdk-complete.log`。
@@ -29,6 +31,8 @@
 
 对目标 appid **wx336dcaf6a1ecf632** 执行了本机诊断：appid 格式正确、基础库和地区数据齐备，但 `authentication.state=missing`、`login.state=blocked`。当前环境没有开发者工具登录态，也没有 `WECHAT_DEV_TICKET`，因此没有发送空票据请求，更没有取得真实 code。
 
+这个 blocked 只表示原有开发者工具登录探测不能完成，不是运行小程序的前提。用户后续指定使用独立的 `wxid + appid → code` API；当前先运行发布包，未开启 `--devtools-login`。
+
 服务市场和插件的 E2E 使用真实 SDK、受控微信响应；手机号的接口测试也使用受控响应。这些验证不代表真实微信业务权限已通过。真实登录、手机号授权、服务市场开通、线上插件授权仍待有权限的开发者身份实测。
 
 ```bash
@@ -44,7 +48,7 @@ Linux 可通过本机环境变量 `WECHAT_DEV_TICKET` 使用已有有效票据�
 用户提供的两个归档已下载并检查可读：目标应用版本 965，129 个 wxapkg、527 条页面索引、126 个分包、13963 个包内条目；10 个插件均归属分包。完整归档的 SHA-256 与 URL 中的内容哈希一致。
 [包检查记录](reports/sdk-e2e/wx336dcaf6a1ecf632-package.json) 保存了实际哈希和格式结论。下载文件保存在 `/root/wxa/downloads/wx336dcaf6a1ecf632/`，未提交应用代码或 Android 账号数据。
 
-手机 `wxapkg + pagesidx` 是编译缓存，没有原始 WXML，不能当作当前 runner 的源码目录或查看器 `.wxapack` 直接加载。**目标应用尚未导入运行**；当前预览仍是 showcase 示例，appid 为 `wxf2cdd10951f54af0`，默认使用 Mock。包内容不能替代开发者身份。
+手机 `wxapkg + pagesidx` 是编译缓存，没有原始 WXML。后续新增发布包适配器后，目标应用已导入 `/root/wxa/apps/wx336dcaf6a1ecf632-full` 并在 3000 端口运行，7 个插件直接使用本地缓存。首页、机票、酒店、火车票、我的和订单已完成点击检查；真实登录仍留待独立 API 集成，详细范围和剩余限制见 [运行记录](COMPILED_APP_RUNNING.md)。
 
 ## 复现
 

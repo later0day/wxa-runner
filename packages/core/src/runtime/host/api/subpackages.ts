@@ -6,13 +6,14 @@
  * Worker 代码配置为分包时（workers.isSubpackage），预下载 Worker 分包的模块名是 /workers.js，与开发者工具一样只在这时成功。
  */
 
-import { ApiHandler, fail, ok } from './registry';
+import { ApiContext, ApiHandler, fail, ok } from './registry';
 
 export interface SubpackageApiOptions {
   subPackages: ReadonlyArray<{ root: string; name?: string }>;
   /** app.json 的 workers */
   workers?: string | { isSubpackage?: boolean };
   emit: (event: string, data: Record<string, unknown>) => void;
+  inject?: (roots: string[], context: ApiContext) => void;
 }
 
 export function createSubpackageApis(options: SubpackageApiOptions): Record<string, ApiHandler> {
@@ -48,8 +49,14 @@ export function createSubpackageApis(options: SubpackageApiOptions): Record<stri
     createLoadSubPackageTask,
     // 事件已由桥接广播，具体监听与回调由基础库管理，无需另建一套订阅状态。
     listenLoadSubPackageTaskStateChange: (_args, { api }) => ok(api),
-    // 分包加载完成后渲染层请求注入分包的模板和样式，它们已经打进 page-frame.js，回调后基础库替换占位组件。
-    injectSubPackages: (_args, { api }) => ok(api)
+    // 源码构建已预注册分包；发布包通过 inject 同步执行入口，回调后基础库替换占位组件。
+    injectSubPackages: (args, context) => {
+      if (!Array.isArray(args.subPackages) || args.subPackages.some((root: unknown) => typeof root !== 'string' || !names.has(normalizeName(root)))) {
+        return fail(context.api, 'module not found');
+      }
+      options.inject?.(args.subPackages, context);
+      return ok(context.api);
+    }
   };
 }
 

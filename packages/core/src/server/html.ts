@@ -54,9 +54,12 @@ export function appserviceHtml(
   const pluginUrls = build.plugins.map(plugin => pluginScriptUrl(plugin, 'appservice.js'));
   const moduleUrls = build.modules.map(id => `/__wxa__/module/${encodeURI(id)}?v=${v}`);
   const bootstrapUrl = `/__wxa__/service-bootstrap.js?v=${v}`;
+  const compiledFiles: string[] = build.wxConfig.__wxaCompiled?.serviceFiles ?? [];
+  const bootstrapUrls = [bootstrapUrl, ...compiledFiles.filter(file => file.includes('/') && launch.path.startsWith(file.slice(0, file.lastIndexOf('/') + 1)))
+    .map(file => `/__wxa__/compiled-service/${encodeURI(file)}`)];
 
   if (options.isolated) {
-    const scripts = [...pluginUrls, ...moduleUrls, bootstrapUrl];
+    const scripts = [...pluginUrls, ...moduleUrls, ...bootstrapUrls];
     return `<!DOCTYPE html>
 <html>
 <head>
@@ -85,7 +88,7 @@ if (typeof define !== 'function') {
 }
 </script>
 ${modules}
-<script src="${bootstrapUrl}"></script>
+${bootstrapUrls.map(url => `<script src="${url}"></script>`).join('\n')}
 <script>parent.__wxaHost.frameLoaded('service', 0);</script>
 </head>
 <body></body>
@@ -135,6 +138,17 @@ ${scriptTags(options.scripts, 'body')}<script>
 </script>
 </body>
 </html>`;
+}
+
+/** 使用包内原始页面片段：glass-easel 的 generateFunc 是模板路径，旧版则是函数。 */
+export function compiledWebviewHtml(build: AppBuild, pagePath: string, webviewId: number, page: { scripts: string[]; html: string }, scripts?: WebviewScript[]): string {
+  const frames = page.scripts.map(file => `<script src="/${escapeHtml(encodeURI(file))}"></script>\n<script>__wxaCompiledLoaded.add(${toJs(file)});</script>`).join('\n');
+  return `<!DOCTYPE html><html><head>${webviewHead(build, pagePath, webviewId, scripts)}
+<script>var __wxaCompiledLoaded = new Set();</script>
+${frames}
+${pageWindow(build, pagePath).disableScroll ? '<style>body{overflow-y:hidden}</style>' : ''}
+</head><body>${scriptTags(scripts, 'body')}${page.html}
+<script>parent.__wxaHost.frameLoaded('webview', ${webviewId});</script></body></html>`;
 }
 
 /**

@@ -1,6 +1,8 @@
 # 本地运行记录
 
-2026-12-09 已将 0.11.0 恢复分支切换到微信基础库 3.18.2，1092 项通过、0 跳过，详见 [SDK_E2E_VERIFICATION.md](SDK_E2E_VERIFICATION.md)。当前预览仍为 showcase 示例，用户提供的手机 wxapkg 尚未导入运行；真实微信联调缺少开发者票据。
+2026-12-09 当前预览已切换为用户提供的同程旅行 `wx336dcaf6a1ecf632`（发布版本 965），运行于 runner 0.11.0 + 微信基础库 3.18.2。发布包导入、重启和实际页面验证见 [COMPILED_APP_RUNNING.md](COMPILED_APP_RUNNING.md)。启动不需要开发者票据；用户指定的 `wxid + appid → code` 接口留待后续接入。
+
+当前小程序重启：`cd /root/wxa/wxa-runner && pnpm dev:miniapp`。模拟器 `/`，检查器 `/__wxa-inspector__/`，日志 `logs/wx336dcaf6a1ecf632.log`。下方 `dev:showcase` 命令用于原来的示例项目。
 
 ## 重新启动
 
@@ -28,7 +30,7 @@ pnpm dev:showcase
 - `pnpm build` 通过。
 - `pnpm lint` 通过。
 - app-info 接口返回 HTTP 200。
-- 当前完整 Vitest：915 通过、84 跳过、0 失败，其中浏览器 E2E 为 227 通过、83 跳过。
+- 基础库补齐后的完整 Vitest：1092 通过、0 跳过、0 失败；此前 84 项跳过已解决，详见 [SDK_E2E_VERIFICATION.md](SDK_E2E_VERIFICATION.md)。发布包适配后新增的验证见 [COMPILED_APP_RUNNING.md](COMPILED_APP_RUNNING.md)。
 - Playwright fixture：35 项符合预期（含 3 项预期失败），0 意外失败。
 - 文档 13 章节的场景、33 项新增 E2E、真实 uni-app 准备和待实测项目见 [DOCS_E2E_VERIFICATION.md](DOCS_E2E_VERIFICATION.md)。
 
@@ -50,7 +52,7 @@ pnpm test:playwright
 - examples：showcase、hello-world、自定义 tabBar、分包和 Worker 示例。
 - docs、PROJECT_DESIGN.md、CONTRIBUTING.md：用户文档、详细设计和开发流程。
 
-浏览器默认登录为 mock。需要真实微信登录或在线插件时，按 docs/devtools-login.md 配置开发者工具。
+浏览器默认登录为 mock。开发者工具登录通道见 docs/devtools-login.md；当前任务先使用本地发布包及缓存插件启动，后续按用户指定的独立 API 接入 code。
 这份记录保存本次可重现的环境和操作；此前未提交到仓库的历史记录不包含在 clone 中。
 
 ## 元素检查器与网络流量面板

@@ -135,6 +135,12 @@ export function createStorageApis(storage: MiniProgramStorage): Record<string, A
   const remove: ApiHandler = args => storage.remove(ns(args), args.key);
   const clear: ApiHandler = args => storage.clear(ns(args));
   const info: ApiHandler = args => storage.info(ns(args));
+  const batchGet: ApiHandler = (args, { api }) => ok(api, {
+    dataList: args.keyList.map((key: string) => storage.get(ns(args), key))
+  });
+  const batchSet: ApiHandler = args => {
+    for (const { key, data, dataType } of args.kvList) storage.set(ns(args), key, data, dataType);
+  };
 
   // 渲染层用 global storage 存 cookie 等信息
   const globalGet: ApiHandler = (args, { api }) => {
@@ -145,6 +151,10 @@ export function createStorageApis(storage: MiniProgramStorage): Record<string, A
   return {
     getStorage: get,
     getStorageSync: get,
+    batchGetStorage: batchGet,
+    batchGetStorageSync: batchGet,
+    batchSetStorage: batchSet,
+    batchSetStorageSync: batchSet,
     setStorage: set,
     setStorageSync: set,
     removeStorage: remove,

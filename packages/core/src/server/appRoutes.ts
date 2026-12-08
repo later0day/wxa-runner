@@ -7,7 +7,7 @@
 
 import type { DeviceProfile } from '../runtime/types';
 import type { WebviewScript } from './DevServer';
-import { appserviceHtml, pluginWebviewHtml, subcontextHtml, webviewHtml, workerScript } from './html';
+import { appserviceHtml, compiledWebviewHtml, pluginWebviewHtml, subcontextHtml, webviewHtml, workerScript } from './html';
 import { AppBuild, findPluginPage } from './pluginCode';
 
 export const DEFAULT_DEVICE: DeviceProfile = {
@@ -31,6 +31,8 @@ export interface AppSource {
   /** 打开基础库的热更新开关 */
   hot: boolean;
   webviewScripts?: WebviewScript[];
+  compiledPage?: (path: string) => { scripts: string[]; html: string };
+  compiledService?: (file: string) => string;
 }
 
 export interface RouteResponse {
@@ -48,6 +50,11 @@ export function routeApp(source: AppSource, url: URL): RouteResponse | null {
   const pathname = safeDecode(url.pathname);
   if (pathname === null) return null;
   const query = url.searchParams;
+  const compiledService = /^\/__wxa__\/compiled-service\/(.+\.js)$/.exec(pathname);
+  if (compiledService && source.compiledService) {
+    if (!build.wxConfig.__wxaCompiled.serviceFiles.includes(compiledService[1])) return { status: 404, type: 'text', body: '发布包逻辑入口不存在' };
+    return js(source.compiledService(compiledService[1]));
+  }
 
   switch (pathname) {
     case '/__wxa__/appservice.html': {
@@ -84,7 +91,9 @@ export function routeApp(source: AppSource, url: URL): RouteResponse | null {
     const pluginPage = findPluginPage(build, pagePath);
     return html(pluginPage
       ? pluginWebviewHtml(build, pluginPage.plugin, pluginPage.innerPath, pagePath, webviewId, { scripts: source.webviewScripts })
-      : webviewHtml(build, pagePath, webviewId, { hot: source.hot, scripts: source.webviewScripts }));
+      : source.compiledPage
+        ? compiledWebviewHtml(build, pagePath, webviewId, source.compiledPage(pagePath), source.webviewScripts)
+        : webviewHtml(build, pagePath, webviewId, { hot: source.hot, scripts: source.webviewScripts }));
   }
 
   // 插件的逻辑层、渲染层代码

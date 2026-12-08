@@ -22,6 +22,7 @@ import { RequestRoutes } from './api/routes';
 import { createSavedFileApis } from './api/savedFiles';
 import { createStorageApis, MiniProgramStorage } from './api/storage';
 import { createSubpackageApis } from './api/subpackages';
+import { injectCompiledPackages } from '../compiled';
 import { createSystemApis } from './api/system';
 import { tempFileRootPath } from './api/tempFiles';
 import { createUiApis } from './api/ui';
@@ -560,7 +561,13 @@ export class Host implements HostApi {
       ...createSubpackageApis({
         subPackages: this.info.wxConfig.subPackages || [],
         workers: this.info.wxConfig.workers,
-        emit: (event, data) => this.emitToService(event, data)
+        emit: (event, data) => this.emitToService(event, data),
+        inject: this.info.wxConfig.__wxaCompiled ? (roots, context) => {
+          const win = context.from === 'service' ? this.serviceWindow() : this.pages.get(context.webviewId)?.win;
+          if (!win) throw new Error('发布包的运行上下文尚未就绪');
+          const compiled = this.info.wxConfig.__wxaCompiled;
+          injectCompiledPackages(win, roots, context.from === 'service' ? compiled.serviceFiles : compiled.frameFiles);
+        } : undefined
       }),
       ...createSavedFileApis(this.storage),
       ...createFileSystemApis(),

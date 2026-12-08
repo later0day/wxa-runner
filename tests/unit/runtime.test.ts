@@ -146,6 +146,14 @@ describe('Storage', () => {
     new MiniProgramStorage(store, 'a').set('s0', 'k', '1');
     expect(new MiniProgramStorage(store, 'b').get('s0', 'k')).toBeNull();
   });
+
+  it('批量缓存保留顺序、缺失项、零值及 storageId，供新版 SDK 反序列化', () => {
+    call('batchSetStorageSync', { storageId: 0, kvList: [{ key: 'zero', data: '0', dataType: 'Number' }, { key: 'false', data: 'false', dataType: 'Boolean' }] });
+    expect(call('batchGetStorageSync', { keyList: ['false', 'missing', 'zero'] }).dataList).toEqual([
+      { data: 'false', dataType: 'Boolean' }, null, { data: '0', dataType: 'Number' }
+    ]);
+    expect(call('batchGetStorage', { storageId: 3, keyList: ['zero'] }).dataList).toEqual([null]);
+  });
 });
 
 describe('FileStore', () => {

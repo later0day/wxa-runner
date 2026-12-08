@@ -44,7 +44,8 @@ export class PluginStore {
    */
   constructor(
     private readonly wechat: WechatDevClient | null,
-    private readonly logger: Pick<Console, 'warn'>
+    private readonly logger: Pick<Console, 'warn'>,
+    private readonly localPlugins: PluginCode[] = []
   ) {}
 
   /** 打开小程序时（宿主取 app-info）调用：重新决定用哪些插件，下载过的直接用，上次失败的重试 */
@@ -74,6 +75,8 @@ export class PluginStore {
   }
 
   private async load(alias: string, provider: string, version: string): Promise<PluginCode | null> {
+    const local = this.localPlugins.find(plugin => plugin.provider === provider && plugin.version === version);
+    if (local) return { ...local, alias };
     const label = `插件 ${alias}（${provider}@${version}）`;
     if (!this.wechat) {
       this.warnOnce(label, `[wxa-runner] ${label} 的代码要用开发者的登录态向微信下载，启动时加 --devtools-login`);

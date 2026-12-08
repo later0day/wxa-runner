@@ -30,10 +30,12 @@ import http, { IncomingMessage, ServerResponse } from 'http';
 import net from 'net';
 import os from 'os';
 import path from 'path';
+import { brotliDecompressSync } from 'zlib';
 import express, { Express, NextFunction, Request, Response } from 'express';
 import { WebSocket, WebSocketServer } from 'ws';
 import { readRegionData, resolveBaseLib, ResolvedBaseLib, usesIsolatedContext } from '@open-wxa/wxa-runner-extractor';
 import { AppBuilder } from '../project/AppBuilder';
+import { CompiledAppBuilder } from '../project/CompiledAppBuilder';
 import { MiniProgram } from '../project/MiniProgram';
 import { ignoredStyleSources } from '../project/StyleMirror';
 import { MOCK_PREFIX, PROXY_PREFIX } from '../runtime/networkPanel';
@@ -76,7 +78,7 @@ const RESERVED_PREFIXES = ['/__wxa__', '/__baselib__', '/__plugin__'];
  * 交给 routeApp 的路径；其余 /__wxa__ 路径（运行时、文件接口等）不用等构建。
  * 渲染层下只认 .html：页面里用相对路径请求的图片等资源要交给后面的静态资源路由，不能带上 withBuild 的 no-store
  */
-const APP_ROUTES = /^\/(?:__wxa__\/(?:appservice\.html|subcontext\.html|worker\.js|service-|page-|webview\/.+\.html$|plugin\/|module\/)|(?:.+\/)?__plugin__\/)/;
+const APP_ROUTES = /^\/(?:__wxa__\/(?:appservice\.html|subcontext\.html|worker\.js|service-|page-|compiled-service\/|webview\/.+\.html$|plugin\/|module\/)|(?:.+\/)?__plugin__\/)/;
 
 export interface DevServerOptions {
   projectPath: string;
@@ -174,9 +176,11 @@ export class DevServer {
     }
     this.devtoolsLogin = (options.devtoolsLogin ?? options.realLogin) === true;
     this.ticketSource = this.devtoolsLogin ? developerTicketSource(this.project.projectPath, this.logger) : null;
-    this.plugins = new PluginStore(this.ticketSource && new WechatDevClient(this.project.appid, this.ticketSource), this.logger);
+    this.builder = fs.existsSync(path.join(this.project.root, 'wxa.compiled.json'))
+      ? new CompiledAppBuilder(this.project) : new AppBuilder(this.project, { wxmlTransform: extended.wxmlTransform });
+    this.plugins = new PluginStore(this.ticketSource && new WechatDevClient(this.project.appid, this.ticketSource), this.logger,
+      this.builder instanceof CompiledAppBuilder ? this.builder.localPlugins : []);
     this.device = { ...DEFAULT_DEVICE, ...options.device };
-    this.builder = new AppBuilder(this.project, { wxmlTransform: extended.wxmlTransform });
     this.setupFile = resolveSetupFile(options.setup, this.project.projectPath);
     this.setupEnv = collectSetupEnv(process.env);
     this.app = this.createApp();
@@ -201,7 +205,9 @@ export class DevServer {
     // 先构建一次：编译错误在终端里立即可见
     try {
       const build = await this.builder.build();
-      this.logger.log(`[wxa-runner] 编译完成：${build.pages.length} 个页面，${build.components.length} 个组件，${build.durationMs}ms`);
+      this.logger.log(this.builder instanceof CompiledAppBuilder
+        ? `[wxa-runner] 已加载发布包：${build.pages.length} 个业务页面，${this.builder.localPlugins.length} 个本地插件，${build.durationMs}ms`
+        : `[wxa-runner] 编译完成：${build.pages.length} 个页面，${build.components.length} 个组件，${build.durationMs}ms`);
     } catch (error) {
       this.logger.error(`[wxa-runner] 编译失败：\n${(error as Error).message}`);
     }
@@ -228,7 +234,7 @@ export class DevServer {
     this.lanAccess = LOCAL_HOST_OF_ANY_ADDRESS.has(host);
     this.address = `http://${LOCAL_HOST_OF_ANY_ADDRESS.get(host) ?? host}:${port}`;
 
-    if (this.options.watch !== false) this.startWatching();
+    if (this.options.watch !== false && !(this.builder instanceof CompiledAppBuilder)) this.startWatching();
     // 启动时先取一次：新版开发者工具要先为项目开启自动化接口，第一次 wx.login 就不用等；不可用时在终端提示原因
     this.ticketSource?.()
       .then(requireUsableTicket)
@@ -275,7 +281,7 @@ export class DevServer {
         appid: this.project.appid,
         baseLibVersion: this.baseLib.version,
         device: this.device,
-        trafficPanel: this.hotEnabled,
+        trafficPanel: this.options.watch !== false,
         devtoolsLogin: this.devtoolsLogin,
         forwardConsole: this.options.forwardConsole ?? false
       };
@@ -364,6 +370,28 @@ export class DevServer {
       }
       // 文件不存在等是接口的正常失败，照样返回 200，免得每次失败都在浏览器控制台留下一条请求错误（基础库启动时就会探测不存在的文件）
       try {
+        if (req.body.operation === 'readCompressedFile') {
+          const { filePath, compressionAlgorithm } = req.body.args || {};
+          if (compressionAlgorithm !== 'br' || typeof filePath !== 'string') throw new Error('只支持 br 压缩的文件');
+          let input: Uint8Array;
+          if (/^[a-z]+:\/\//i.test(filePath) || /^\/__wxa__\/(tmp|usr)\//.test(filePath)) input = files.read(filePath);
+          else {
+            const plugin = /(?:^|\/)__plugin__\/([^/]+)(\/.+)$/.exec(filePath);
+            const local = this.builder instanceof CompiledAppBuilder ? this.builder.localPlugins.find(item => item.provider === plugin?.[1]) : null;
+            if (local && plugin) {
+              const data = local.files.get(plugin[2]);
+              if (!data) throw new Error(`插件内没有文件 ${filePath}`);
+              input = data;
+            } else {
+              const file = path.resolve(root, filePath.replace(/^\/+/, ''));
+              if (!file.startsWith(root + path.sep) || !fs.realpathSync(file).startsWith(fs.realpathSync(root) + path.sep)) throw new Error('文件路径越界');
+              input = fs.readFileSync(file);
+            }
+          }
+          const data = brotliDecompressSync(input, { maxOutputLength: 100 * 1024 * 1024 });
+          res.json({ result: { binary: true, data: data.toString('base64') } });
+          return;
+        }
         res.json({ result: files.execute(req.body.operation, req.body.args || {}) });
       } catch (error) {
         res.json({ error: (error as Error).message });
@@ -471,7 +499,9 @@ export class DevServer {
       baseLib: { version: this.baseLib.version, hasWorker: fs.existsSync(path.join(this.baseLib.dir, 'WAWorker.js')) },
       isolated: usesIsolatedContext(this.baseLib.version),
       hot: this.hotEnabled,
-      webviewScripts: this.webviewScripts
+      webviewScripts: this.webviewScripts,
+      compiledPage: this.builder instanceof CompiledAppBuilder ? page => (this.builder as CompiledAppBuilder).page(page) : undefined,
+      compiledService: this.builder instanceof CompiledAppBuilder ? file => (this.builder as CompiledAppBuilder).service(file) : undefined
     };
   }
 
@@ -500,7 +530,7 @@ export class DevServer {
 
   /** 只在监听文件变化时打开基础库的热更新开关，跑测试（watch: false）时运行环境与真机一致 */
   private get hotEnabled(): boolean {
-    return this.options.watch !== false;
+    return this.options.watch !== false && !(this.builder instanceof CompiledAppBuilder);
   }
 
   private startWatching() {

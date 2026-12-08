@@ -23,7 +23,9 @@
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs",
-    "dev:showcase": "node packages/cli/bin/wxa-runner.js dev examples/showcase --host 0.0.0.0 --port 3000 --extension @open-wxa/wxa-inspector"
+    "dev:showcase": "node packages/cli/bin/wxa-runner.js dev examples/showcase --host 0.0.0.0 --port 3000 --extension @open-wxa/wxa-inspector",
+    "dev:miniapp": "node packages/cli/bin/wxa-runner.js dev /root/wxa/apps/wx336dcaf6a1ecf632-full --host 0.0.0.0 --port 3000 --baselib 3.18.2 --extension @open-wxa/wxa-inspector",
+    "test:miniapp": "node scripts/check-miniapp.mjs"
   },
   "keywords": [
     "wechat",

@@ -47,7 +47,8 @@ export function createFileSystemApis(request: FileRequest = requestFile): Record
     'rmdir',
     'getFileInfo',
     'copyFile',
-    'readFile'
+    'readFile',
+    'readCompressedFile'
   ]) {
     const handler: ApiHandler = (args, { api }) => {
       try {
