@@ -61,6 +61,7 @@ interface ProxyResponse {
 }
 
 let taskSeq = 0;
+let trafficSeq = 0;
 
 export function createNetworkApis(options: NetworkApiOptions): Record<string, ApiHandler> {
   const controllers = new Map<string, AbortController>();
@@ -91,6 +92,12 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
     const request: MockRequest = { url: args.url, method: (args.method || 'GET').toUpperCase(), header: { ...args.header }, data: args.data };
     // 发出时就确定是否拦截：记录里能看到命中的规则，之后增删规则不影响已发出的请求
     const route = options.routes?.match(request);
+    const trafficId = ++trafficSeq;
+    const startedAt = Date.now();
+    const reportTraffic = (detail: Record<string, unknown>) => {
+      if (typeof window !== 'undefined') window.dispatchEvent(new CustomEvent('wxa:traffic', { detail: { id: trafficId, ...detail } }));
+    };
+    reportTraffic({ ...request, routedBy: route?.pattern ?? null, startedAt, state: 'pending' });
     options.onRequest?.({ ...request, header: { ...request.header }, routedBy: route ? route.pattern : null });
 
     const requestTaskId = startTask(args, async (signal, id) => {
@@ -133,10 +140,12 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
         } else {
           data = args.responseType === 'arraybuffer' ? await res.response.arrayBuffer() : await res.response.text();
         }
+        reportTraffic({ state: 'success', statusCode: res.statusCode, responseHeader: res.header, response: typeof data === 'string' ? data.slice(0, 262144) : `[二进制 ${data.byteLength} 字节]`, duration: Date.now() - startedAt });
         emit('onRequestTaskStateChange', {
           requestTaskId: id, state: 'success', data, statusCode: res.statusCode, header: res.header, cookies: res.cookies, profile: {}
         });
       } catch (error) {
+        reportTraffic({ state: 'fail', error: reason(error), duration: Date.now() - startedAt });
         emit('onRequestTaskStateChange', { requestTaskId: id, state: 'fail', errMsg: `request:fail ${reason(error)}` });
       }
     });

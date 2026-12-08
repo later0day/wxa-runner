@@ -14,6 +14,9 @@ importers:
       '@commitlint/config-conventional':
         specifier: ^20.5.3
         version: 20.5.3
+      '@open-wxa/wxa-inspector':
+        specifier: file:vendor/wxa-inspector-0.1.0.tgz
+        version: file:vendor/wxa-inspector-0.1.0.tgz
       '@open-wxa/wxa-runner-playwright':
         specifier: workspace:*
         version: link:packages/playwright
@@ -905,6 +908,12 @@ packages:
 
   '@open-wxa/wxa-baselib@0.1.0':
     resolution: {integrity: sha512-mt2Nsd3mt7mXh3GhpSQzTHvzi6l++Xhwdd7CH9PJJv3yTh4QXC8y9+E2QkL5URO76RToLahACRwCmrgmMYQsaA==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+
+  '@open-wxa/wxa-inspector@file:vendor/wxa-inspector-0.1.0.tgz':
+    resolution: {integrity: sha512-DRJfio39WtgemwLCCMn0BMdr7nxvUtxoWoLKUuLpodsPRVEYjmcVNgUIl+UMuqQ2YTRaIQpzaAKx59dM3I3aAA==, tarball: file:vendor/wxa-inspector-0.1.0.tgz}
+    version: 0.1.0
+    engines: {node: '>=18'}
 
   '@oxfmt/binding-android-arm-eabi@0.74.0':
     resolution: {integrity: sha512-xxQwrf5EPI5zxvuCTW8r6tzCTjPQ+h6+HqJ0iRKRy2zS1yBllt/xLVjoIyUc+FnR7g0a5g1SZv2yyDYhTItLbA==}
@@ -2272,6 +2281,9 @@ packages:
     resolution: {integrity: sha512-dcS1ul+9tmeD95T+x28/ehLgd9mENa3LsvDTtzm3vyBEO7RPptvAD+t44WVXaUjTBRcrpFeFlC8WCruUR456hw==}
     engines: {node: '>=0.10.0'}
 
+  launch-editor@2.14.2:
+    resolution: {integrity: sha512-NHJEb30MGBCkmZXLZwz25t37QR4aY03ZzPYUJXOJaOa92uWwExI9SBQUuIznBYc1xkD7cJNGX7oc3Nl3sq2kQQ==}
+
   less@4.9.1:
     resolution: {integrity: sha512-orp15PfJvvNDIqJdVWzMI9Sjpjp3VTiw3sfvbB+67LlISTEn8uVT2EdYSuyl02BLvaftv6sdk9Umnxmm5rckmg==}
     engines: {node: '>=18'}
@@ -2829,6 +2841,10 @@ packages:
   shebang-regex@3.0.0:
     resolution: {integrity: sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A==}
     engines: {node: '>=8'}
+
+  shell-quote@1.12.0:
+    resolution: {integrity: sha512-PcByqNyT/38F2kDNi006HAMRJaULuBzq/FOsw3qdZvX/GA9W/jamDaRskgHjubHiftXK5sIFxLNkvrXUwcof6Q==}
+    engines: {node: '>= 0.4'}
 
   shiki@2.5.0:
     resolution: {integrity: sha512-mI//trrsaiCIPsja5CNfsyNOqgAZUb6VpJA+340toL42UpzQlXpwRV9nch69X6gaUxrr9kaOOa6e3y3uAkGFxQ==}
@@ -3743,6 +3759,10 @@ snapshots:
 
   '@open-wxa/wxa-baselib@0.1.0':
     optional: true
+
+  '@open-wxa/wxa-inspector@file:vendor/wxa-inspector-0.1.0.tgz':
+    dependencies:
+      launch-editor: 2.14.2
 
   '@oxfmt/binding-android-arm-eabi@0.74.0':
     optional: true
@@ -5012,6 +5032,11 @@ snapshots:
 
   kind-of@6.0.3: {}
 
+  launch-editor@2.14.2:
+    dependencies:
+      picocolors: 1.1.1
+      shell-quote: 1.12.0
+
   less@4.9.1:
     dependencies:
       copy-anything: 3.0.5
@@ -5728,6 +5753,8 @@ snapshots:
       shebang-regex: 3.0.0
 
   shebang-regex@3.0.0: {}
+
+  shell-quote@1.12.0: {}
 
   shiki@2.5.0:
     dependencies:

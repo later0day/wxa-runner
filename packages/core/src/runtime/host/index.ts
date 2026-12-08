@@ -2,6 +2,7 @@
  * 宿主页面入口（打包为 /__wxa__/runtime/host.js）
  */
 
+import { installTrafficPanel } from './ui/TrafficPanel';
 import type { AppInfo } from '../types';
 import type { ConsoleReport } from './ConsoleForwarder';
 import { Host, LaunchTarget } from './Host';
@@ -23,6 +24,7 @@ async function main() {
     return;
   }
 
+  if (info.liveReload !== false) installTrafficPanel();
   const host = new Host(info, root, sendReport);
   (window as any).__wxaHost = host;
 

@@ -1,0 +1,138 @@
+{
+  "baseVersion": "0.11.0",
+  "baseCommit": "a386c4742c7e1e346ba991bdc3406269fb6ac68a",
+  "files": [
+    {
+      "path": "docs/CAPABILITY_GAP_ANALYSIS.md",
+      "lastPresentChange": "256098865253a72a89665e6d44b80169f3d3b3f9",
+      "removedBy": "19ca28b 2026-10-15 11:26:41 +0800 docs: README 只留帮读者做决定和上手的内容，细节移到 docs/；新增英文 README 和 CONTRIBUTING",
+      "bytes": 8217
+    },
+    {
+      "path": "docs/REAL_LOGIN_SOLUTION.md",
+      "lastPresentChange": "c012b856de3f49831774e5dd9b69bfd0f71143ed",
+      "removedBy": "19ca28b 2026-10-15 11:26:41 +0800 docs: README 只留帮读者做决定和上手的内容，细节移到 docs/；新增英文 README 和 CONTRIBUTING",
+      "bytes": 4919
+    },
+    {
+      "path": "docs/WECHAT_AUTH_REVERSE_ENGINEERING_REPORT.md",
+      "lastPresentChange": "c012b856de3f49831774e5dd9b69bfd0f71143ed",
+      "removedBy": "19ca28b 2026-10-15 11:26:41 +0800 docs: README 只留帮读者做决定和上手的内容，细节移到 docs/；新增英文 README 和 CONTRIBUTING",
+      "bytes": 13012
+    },
+    {
+      "path": "examples/showcase/app.wxss",
+      "lastPresentChange": "4ea9be24e9c55f5868c73cab2fcd6a257c6ca48d",
+      "removedBy": "3a2992b 2026-10-28 14:11:36 +0800 feat: 支持开发者工具的 less / sass 编译插件（useCompilerPlugins） (#87)",
+      "bytes": 496
+    },
+    {
+      "path": "examples/tabbar/app.js",
+      "lastPresentChange": "b9b19e3e3e18475a2b8c4bb88e392abef4a08930",
+      "removedBy": "4ea9be2 2026-10-20 17:58:57 +0800 feat: 原生组件与 API 向开发者工具看齐（选视频、画布、picker、swiper 拖动） (#51)",
+      "bytes": 420
+    },
+    {
+      "path": "examples/tabbar/app.json",
+      "lastPresentChange": "b9b19e3e3e18475a2b8c4bb88e392abef4a08930",
+      "removedBy": "4ea9be2 2026-10-20 17:58:57 +0800 feat: 原生组件与 API 向开发者工具看齐（选视频、画布、picker、swiper 拖动） (#51)",
+      "bytes": 577
+    },
+    {
+      "path": "examples/tabbar/app.wxss",
+      "lastPresentChange": "b9b19e3e3e18475a2b8c4bb88e392abef4a08930",
+      "removedBy": "4ea9be2 2026-10-20 17:58:57 +0800 feat: 原生组件与 API 向开发者工具看齐（选视频、画布、picker、swiper 拖动） (#51)",
+      "bytes": 608
+    },
+    {
+      "path": "examples/tabbar/manifest.json",
+      "lastPresentChange": "b9b19e3e3e18475a2b8c4bb88e392abef4a08930",
+      "removedBy": "4ea9be2 2026-10-20 17:58:57 +0800 feat: 原生组件与 API 向开发者工具看齐（选视频、画布、picker、swiper 拖动） (#51)",
+      "bytes": 299
+    },
+    {
+      "path": "examples/tabbar/pages/index/index.js",
+      "lastPresentChange": "b9b19e3e3e18475a2b8c4bb88e392abef4a08930",
+      "removedBy": "4ea9be2 2026-10-20 17:58:57 +0800 feat: 原生组件与 API 向开发者工具看齐（选视频、画布、picker、swiper 拖动） (#51)",
+      "bytes": 3126
+    },
+    {
+      "path": "examples/tabbar/pages/index/index.json",
+      "lastPresentChange": "b9b19e3e3e18475a2b8c4bb88e392abef4a08930",
+      "removedBy": "4ea9be2 2026-10-20 17:58:57 +0800 feat: 原生组件与 API 向开发者工具看齐（选视频、画布、picker、swiper 拖动） (#51)",
+      "bytes": 75
+    },
+    {
+      "path": "examples/tabbar/pages/index/index.wxml",
+      "lastPresentChange": "b9b19e3e3e18475a2b8c4bb88e392abef4a08930",
+      "removedBy": "4ea9be2 2026-10-20 17:58:57 +0800 feat: 原生组件与 API 向开发者工具看齐（选视频、画布、picker、swiper 拖动） (#51)",
+      "bytes": 2057
+    },
+    {
+      "path": "examples/tabbar/pages/index/index.wxss",
+      "lastPresentChange": "b9b19e3e3e18475a2b8c4bb88e392abef4a08930",
+      "removedBy": "4ea9be2 2026-10-20 17:58:57 +0800 feat: 原生组件与 API 向开发者工具看齐（选视频、画布、picker、swiper 拖动） (#51)",
+      "bytes": 1207
+    },
+    {
+      "path": "examples/tabbar/pages/test/test.js",
+      "lastPresentChange": "b9b19e3e3e18475a2b8c4bb88e392abef4a08930",
+      "removedBy": "4ea9be2 2026-10-20 17:58:57 +0800 feat: 原生组件与 API 向开发者工具看齐（选视频、画布、picker、swiper 拖动） (#51)",
+      "bytes": 986
+    },
+    {
+      "path": "examples/tabbar/pages/test/test.json",
+      "lastPresentChange": "b9b19e3e3e18475a2b8c4bb88e392abef4a08930",
+      "removedBy": "4ea9be2 2026-10-20 17:58:57 +0800 feat: 原生组件与 API 向开发者工具看齐（选视频、画布、picker、swiper 拖动） (#51)",
+      "bytes": 47
+    },
+    {
+      "path": "examples/tabbar/pages/test/test.wxml",
+      "lastPresentChange": "b9b19e3e3e18475a2b8c4bb88e392abef4a08930",
+      "removedBy": "4ea9be2 2026-10-20 17:58:57 +0800 feat: 原生组件与 API 向开发者工具看齐（选视频、画布、picker、swiper 拖动） (#51)",
+      "bytes": 699
+    },
+    {
+      "path": "examples/tabbar/pages/test/test.wxss",
+      "lastPresentChange": "b9b19e3e3e18475a2b8c4bb88e392abef4a08930",
+      "removedBy": "4ea9be2 2026-10-20 17:58:57 +0800 feat: 原生组件与 API 向开发者工具看齐（选视频、画布、picker、swiper 拖动） (#51)",
+      "bytes": 706
+    },
+    {
+      "path": "examples/tabbar/project.config.json",
+      "lastPresentChange": "b9b19e3e3e18475a2b8c4bb88e392abef4a08930",
+      "removedBy": "4ea9be2 2026-10-20 17:58:57 +0800 feat: 原生组件与 API 向开发者工具看齐（选视频、画布、picker、swiper 拖动） (#51)",
+      "bytes": 502
+    },
+    {
+      "path": "examples/tabbar/project.private.config.json",
+      "lastPresentChange": "b9b19e3e3e18475a2b8c4bb88e392abef4a08930",
+      "removedBy": "4ea9be2 2026-10-20 17:58:57 +0800 feat: 原生组件与 API 向开发者工具看齐（选视频、画布、picker、swiper 拖动） (#51)",
+      "bytes": 323
+    },
+    {
+      "path": "examples/tabbar/sitemap.json",
+      "lastPresentChange": "b9b19e3e3e18475a2b8c4bb88e392abef4a08930",
+      "removedBy": "4ea9be2 2026-10-20 17:58:57 +0800 feat: 原生组件与 API 向开发者工具看齐（选视频、画布、picker、swiper 拖动） (#51)",
+      "bytes": 196
+    },
+    {
+      "path": "packages/core/src/server/realLogin.ts",
+      "lastPresentChange": "8caced388545bc00c00ac84e066b2bdd815a0a26",
+      "removedBy": "c2acebc 2026-10-22 18:33:06 +0800 feat: 支持插件页面（plugin://），--real-login 改名为 --devtools-login (#62)",
+      "bytes": 6304
+    },
+    {
+      "path": "tests/e2e/realLogin.test.ts",
+      "lastPresentChange": "73af4c521bf20d55496cb2475364a5d645362f95",
+      "removedBy": "c2acebc 2026-10-22 18:33:06 +0800 feat: 支持插件页面（plugin://），--real-login 改名为 --devtools-login (#62)",
+      "bytes": 2290
+    },
+    {
+      "path": "tests/integration/realLogin.test.ts",
+      "lastPresentChange": "8caced388545bc00c00ac84e066b2bdd815a0a26",
+      "removedBy": "c2acebc 2026-10-22 18:33:06 +0800 feat: 支持插件页面（plugin://），--real-login 改名为 --devtools-login (#62)",
+      "bytes": 9263
+    }
+  ]
+}
