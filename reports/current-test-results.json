@@ -1,0 +1,279 @@
+{
+  "baseline": "a386c4742c7e1e346ba991bdc3406269fb6ac68a",
+  "historySnapshot": {
+    "auditedHead": "f6e767929e3f297d37c83925ee2849572d0746e9",
+    "baseVersion": "0.11.0",
+    "commits": 200,
+    "deliveryRounds": 108,
+    "mergeCommits": 26,
+    "validCommitObjects": 200,
+    "matchingPatches": 200,
+    "matchingMerges": 26,
+    "historicalPaths": 458,
+    "missingPaths": [],
+    "restoredFiles": 22,
+    "restoredFilesMatch": 22,
+    "baseVersionFiles": 431,
+    "missingBasePaths": [],
+    "modifiedBaseFiles": [
+      "package.json",
+      "packages/core/src/runtime/host/api/network.ts",
+      "packages/core/src/runtime/host/index.ts",
+      "pnpm-lock.yaml",
+      "tests/e2e/runner.ts"
+    ],
+    "commitsContainingRemovedLines": 166,
+    "scope": "完整性指 Git 对象和增量可重放、历史文件可追溯；版本不同不等于功能缺失，也不证明每条旧代码仍在执行。"
+  },
+  "scope": "当前恢复分支及本次流量面板修正；没有逐历史版本 checkout 运行",
+  "vitest": {
+    "passed": 882,
+    "skipped": 84
+  },
+  "files": {
+    "tests/e2e/audioVideo.test.ts": {
+      "passed": 5
+    },
+    "tests/e2e/binary.test.ts": {
+      "passed": 4
+    },
+    "tests/e2e/chooseImage.test.ts": {
+      "passed": 18
+    },
+    "tests/e2e/componentRefs.test.ts": {
+      "passed": 1
+    },
+    "tests/e2e/customTabBar.test.ts": {
+      "skipped": 9,
+      "passed": 3
+    },
+    "tests/e2e/devTools.test.ts": {
+      "skipped": 12,
+      "passed": 4
+    },
+    "tests/e2e/devtoolsLogin.test.ts": {
+      "passed": 1
+    },
+    "tests/e2e/downloadedFiles.test.ts": {
+      "passed": 11
+    },
+    "tests/e2e/forwardConsole.test.ts": {
+      "passed": 10
+    },
+    "tests/e2e/hmr.test.ts": {
+      "passed": 20
+    },
+    "tests/e2e/isolatedContext.test.ts": {
+      "passed": 3
+    },
+    "tests/e2e/lazyLibFiles.test.ts": {
+      "passed": 1
+    },
+    "tests/e2e/map.test.ts": {
+      "passed": 6
+    },
+    "tests/e2e/media.test.ts": {
+      "passed": 9
+    },
+    "tests/e2e/networkPanel.test.ts": {
+      "passed": 3
+    },
+    "tests/e2e/picker.test.ts": {
+      "passed": 5,
+      "skipped": 2
+    },
+    "tests/e2e/plugin.test.ts": {
+      "passed": 4
+    },
+    "tests/e2e/realLogin.test.ts": {
+      "passed": 1
+    },
+    "tests/e2e/realm.test.ts": {
+      "passed": 3
+    },
+    "tests/e2e/requestStreaming.test.ts": {
+      "passed": 5
+    },
+    "tests/e2e/restoredDevtools.test.ts": {
+      "passed": 10
+    },
+    "tests/e2e/savedFiles.test.ts": {
+      "passed": 6
+    },
+    "tests/e2e/sdkStubs.test.ts": {
+      "passed": 1
+    },
+    "tests/e2e/serviceGlobals.test.ts": {
+      "passed": 1
+    },
+    "tests/e2e/serviceMarket.test.ts": {
+      "skipped": 3
+    },
+    "tests/e2e/setup.test.ts": {
+      "passed": 3
+    },
+    "tests/e2e/showcase.test.ts": {
+      "passed": 18
+    },
+    "tests/e2e/subpackages.test.ts": {
+      "skipped": 9,
+      "passed": 3
+    },
+    "tests/e2e/testApi.test.ts": {
+      "passed": 9
+    },
+    "tests/e2e/unimplementedApis.test.ts": {
+      "passed": 4,
+      "skipped": 6
+    },
+    "tests/e2e/viewer.test.ts": {
+      "passed": 4
+    },
+    "tests/e2e/webView.test.ts": {
+      "passed": 4
+    },
+    "tests/e2e/worker.test.ts": {
+      "skipped": 42,
+      "passed": 14
+    },
+    "tests/integration/cli.test.ts": {
+      "passed": 10
+    },
+    "tests/integration/devServerExtensions.test.ts": {
+      "passed": 26
+    },
+    "tests/integration/developerTicket.test.ts": {
+      "passed": 14
+    },
+    "tests/integration/devserver.test.ts": {
+      "passed": 34,
+      "skipped": 1
+    },
+    "tests/integration/devtoolsLogin.test.ts": {
+      "passed": 14
+    },
+    "tests/integration/plugins.test.ts": {
+      "passed": 8
+    },
+    "tests/integration/proxy.test.ts": {
+      "passed": 10
+    },
+    "tests/integration/realLogin.test.ts": {
+      "passed": 11
+    },
+    "tests/integration/setup.test.ts": {
+      "passed": 6
+    },
+    "tests/integration/viewerCli.test.ts": {
+      "passed": 9
+    },
+    "tests/integration/viewerServer.test.ts": {
+      "passed": 12
+    },
+    "tests/unit/apis.test.ts": {
+      "passed": 42
+    },
+    "tests/unit/audio.test.ts": {
+      "passed": 9
+    },
+    "tests/unit/builder.test.ts": {
+      "passed": 28
+    },
+    "tests/unit/cliNodeVersion.test.ts": {
+      "passed": 2
+    },
+    "tests/unit/compiler.test.ts": {
+      "passed": 11
+    },
+    "tests/unit/consoleForwarder.test.ts": {
+      "passed": 5
+    },
+    "tests/unit/conventions.test.ts": {
+      "passed": 5
+    },
+    "tests/unit/customTabBar.test.ts": {
+      "passed": 6
+    },
+    "tests/unit/extractor.test.ts": {
+      "passed": 27
+    },
+    "tests/unit/fileStore.test.ts": {
+      "passed": 33
+    },
+    "tests/unit/hmr.test.ts": {
+      "passed": 21
+    },
+    "tests/unit/map.test.ts": {
+      "passed": 5
+    },
+    "tests/unit/media.test.ts": {
+      "passed": 2
+    },
+    "tests/unit/mockMirror.test.ts": {
+      "passed": 11
+    },
+    "tests/unit/networkPanel.test.ts": {
+      "passed": 5
+    },
+    "tests/unit/picker.test.ts": {
+      "passed": 15
+    },
+    "tests/unit/playwrightRequest.test.ts": {
+      "passed": 4
+    },
+    "tests/unit/playwrightServer.test.ts": {
+      "passed": 2
+    },
+    "tests/unit/project.test.ts": {
+      "passed": 19
+    },
+    "tests/unit/proxyFetch.test.ts": {
+      "passed": 20
+    },
+    "tests/unit/requestLog.test.ts": {
+      "passed": 2
+    },
+    "tests/unit/runtime.test.ts": {
+      "passed": 20
+    },
+    "tests/unit/sdkStubs.test.ts": {
+      "passed": 8
+    },
+    "tests/unit/setup.test.ts": {
+      "passed": 24
+    },
+    "tests/unit/styleMirror.test.ts": {
+      "passed": 22
+    },
+    "tests/unit/subpackages.test.ts": {
+      "passed": 21
+    },
+    "tests/unit/tabBarView.test.ts": {
+      "passed": 6
+    },
+    "tests/unit/testApiDocs.test.ts": {
+      "passed": 2
+    },
+    "tests/unit/watcher.test.ts": {
+      "passed": 8
+    },
+    "tests/unit/weixinJSContext.test.ts": {
+      "passed": 20
+    },
+    "tests/unit/viewer/boundary.test.ts": {
+      "passed": 6
+    },
+    "tests/unit/viewer/pack.test.ts": {
+      "passed": 34
+    },
+    "tests/unit/viewer/packRoutes.test.ts": {
+      "passed": 46
+    },
+    "tests/unit/viewer/page.test.ts": {
+      "passed": 25
+    },
+    "tests/unit/viewer/proxy.test.ts": {
+      "passed": 18
+    }
+  }
+}

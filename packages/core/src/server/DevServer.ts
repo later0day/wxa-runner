@@ -275,6 +275,7 @@ export class DevServer {
         appid: this.project.appid,
         baseLibVersion: this.baseLib.version,
         device: this.device,
+        trafficPanel: this.hotEnabled,
         devtoolsLogin: this.devtoolsLogin,
         forwardConsole: this.options.forwardConsole ?? false
       };

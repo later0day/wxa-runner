@@ -1,6 +1,6 @@
 # 本地运行记录
 
-2026-12-08 在 Linux x86_64 环境完成安装、构建与启动。
+2026-12-08 在 Linux x86_64 环境完成安装、构建与启动；2026-12-09 完成恢复分支的全量回归，详见 VERIFICATION.md。
 
 ## 重新启动
 
@@ -8,7 +8,7 @@
 cd /root/wxa/wxa-runner
 pnpm install --frozen-lockfile
 pnpm build
-node packages/cli/bin/wxa-runner.js dev examples/showcase --host 0.0.0.0 --port 3000
+pnpm dev:showcase
 ```
 
 访问 http://localhost:3000 。远程机器请使用服务器地址并转发 3000 端口。
@@ -27,10 +27,13 @@ node packages/cli/bin/wxa-runner.js dev examples/showcase --host 0.0.0.0 --port 
 - `pnpm build` 通过。
 - `pnpm lint` 通过。
 - app-info 接口返回 HTTP 200。
-- 以下测试：52 通过，1 跳过（具体条件见测试源码）。包括真实 Chromium 中的渲染、组件交互、路由和样式测试。
+- 当前完整 Vitest：882 通过、84 跳过、0 失败，其中浏览器 E2E 为 194 通过、83 跳过。
+- Playwright fixture：34 通过、0 意外失败。尚未覆盖的环境和能力见 VERIFICATION.md。
 
 ```bash
-WXA_CHROME=/root/.cache/ms-playwright/chromium-1248/chrome-linux64/chrome pnpm exec vitest run tests/e2e/showcase.test.ts tests/integration/devserver.test.ts
+export WXA_CHROME=/root/.cache/ms-playwright/chromium-1248/chrome-linux64/chrome
+pnpm test
+pnpm test:playwright
 ```
 
 ## 项目结构与运行链路

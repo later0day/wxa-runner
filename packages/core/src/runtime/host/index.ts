@@ -24,7 +24,7 @@ async function main() {
     return;
   }
 
-  if (info.liveReload !== false) installTrafficPanel();
+  if (info.trafficPanel && info.liveReload !== false) installTrafficPanel();
   const host = new Host(info, root, sendReport);
   (window as any).__wxaHost = host;
 

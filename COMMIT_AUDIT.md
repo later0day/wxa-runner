@@ -117,3 +117,10 @@
 复核命令：`node scripts/audit-commit-content.mjs f6e7679`。
 
 这份结果说明提交与文件历史完整、恢复清单齐全；不表示每条历史实现都应同时在 0.11.0 中生效。
+
+## 后续运行与测试复核
+
+2026-12-09 为恢复分支新增 10 项开发面板浏览器 E2E，修正 watch:false 时仍显示流量按钮的问题。
+当前完整 Vitest 为 882 通过、84 跳过，Playwright fixture 为 34 通过，均无意外失败。
+这次运行的是当前恢复版本，没有逐历史版本 checkout 跑 E2E。
+详见 VERIFICATION.md、reports/commit-test-matrix.md 与 reports/current-test-results.json；上述历史内容审计的固定快照保持不变。
