@@ -20,7 +20,7 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
     const source = createProject({
       'app.json': {
         pages: [MAIN],
-        subPackages: [{ root: 'part', pages: ['pages/detail/detail'] }],
+        subPackages: [{ root: 'part', name: 'detail-package', pages: ['pages/detail/detail'] }],
         workers: 'workers',
         plugins: { cached: { provider: PLUGIN, version: '1.0.0' } }
       },
@@ -52,7 +52,13 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
         .join('\n') + `\n__wxRoute='${DETAIL}';__wxRouteBegin=true;require('${DETAIL}.js');`;
     const fragment = (page: string) =>
       `<script>document.dispatchEvent(new CustomEvent('generateFuncReady',{detail:{generateFunc:$gwx('./${page}.wxml')}}));</script>`;
-    const config = { ...build.wxConfig, workers: undefined, pages: build.pages, renderer: { default: 'skyline', allUsed: ['skyline'] } };
+    const config = {
+      ...build.wxConfig,
+      subPackages: [...build.wxConfig.subPackages, { root: 'broken' }, { root: 'shared' }],
+      workers: undefined,
+      pages: build.pages,
+      renderer: { default: 'skyline', allUsed: ['skyline'] }
+    };
     const plugin = await packFakePlugin(PLUGIN, [
       { name: 'hello', path: 'pages/hello', title: 'cached plugin', wxml: '<view id="plugin">offline plugin</view>', js: 'Page({});' }
     ]);
@@ -66,9 +72,21 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
         '/data.br': brotliCompressSync(Buffer.from('compressed package data'))
       }),
       'part.wxapkg': packWxvpkg({
-        '/part/app-service.js': subScript,
+        '/part/app-service.js':
+          'define("part/needs-shared.js",function(require,module,exports){globalThis.compiledShared=require("../shared/value.js");});require("part/needs-shared.js");\n' +
+          subScript,
         '/part/page-frame.js': 'globalThis.compiledFrameLoads=(globalThis.compiledFrameLoads||0)+1;',
         ['/' + DETAIL + '.html']: fragment(DETAIL)
+      }),
+      'broken.wxapkg': packWxvpkg({
+        '/broken/app-service.js':
+          'globalThis.compiledAttempts=(globalThis.compiledAttempts||0)+1;if(!globalThis.compiledCanRecover)throw new Error("compiled package execution failed");globalThis.compiledRecovered=true;',
+        '/broken/page-frame.js': ';'
+      }),
+      'shared.wxapkg': packWxvpkg({
+        '/shared/app-service.js':
+          'globalThis.compiledSharedRuns=(globalThis.compiledSharedRuns||0)+1;define("shared/value.js",function(require,module,exports){module.exports=42;});',
+        '/shared/page-frame.js': ';'
       }),
       'plugin.wxapkg': plugin,
       'manifest.json': {
@@ -77,6 +95,8 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
         packages: [
           { name: 'main.wxapkg', kind: 'code' },
           { name: 'part.wxapkg', kind: 'code' },
+          { name: 'broken.wxapkg', kind: 'code' },
+          { name: 'shared.wxapkg', kind: 'code' },
           { name: 'plugin.wxapkg', kind: 'plugin', provider: PLUGIN }
         ]
       }
@@ -141,6 +161,77 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
     const current = (await runner.page.evaluate(() => window.__wxa_test_api__.currentPage()))!;
     await expectText(runner.page.frame({ name: current.frameName })!, '#detail', 'compiled detail');
     expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
+  });
+
+  it('同步 require 自动加载另一个分包，后续重复导航不重复执行依赖', async () => {
+    await runner.open('/');
+    await runner.page.evaluate(url => window.__wxa_test_api__.navigateTo(url), '/' + DETAIL);
+    await runner.page.evaluate(() => window.__wxa_test_api__.navigateBack());
+    await runner.page.evaluate(url => window.__wxa_test_api__.navigateTo(url), '/' + DETAIL);
+    expect(
+      await runner.page.evaluate(() => {
+        const win = (window as any).__wxaHost.serviceWindow();
+        return { value: win.compiledShared, runs: win.compiledSharedRuns, loaded: [...win.__wxaCompiledLoaded] };
+      })
+    ).toMatchObject({ value: 42, runs: 1, loaded: expect.arrayContaining(['part/app-service.js', 'shared/app-service.js']) });
+    expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
+  });
+
+  it.each(['redirectTo', 'reLaunch'] as const)('%s 也自动注册尚未加载的分包', async method => {
+    await runner.open('/');
+    expect(
+      await runner.page.evaluate(([method, url]) => window.__wxa_test_api__[method](url), [method, '/' + DETAIL] as const)
+    ).toMatchObject({ errMsg: method + ':ok' });
+    const current = (await runner.page.evaluate(() => window.__wxa_test_api__.currentPage()))!;
+    await expectText(runner.page.frame({ name: current.frameName })!, '#detail', 'compiled detail');
+  });
+
+  it('分包别名转换成 root 后真正注入，不只接受名称并返回成功', async () => {
+    await runner.open('/');
+    const result = await runner.page.evaluate(() => {
+      const host = (window as any).__wxaHost;
+      return host.api.invoke(
+        'injectSubPackages',
+        { subPackages: ['detail-package'] },
+        { api: 'injectSubPackages', from: 'service', webviewId: 0 }
+      );
+    });
+    expect(result).toMatchObject({ errMsg: 'injectSubPackages:ok' });
+    await runner.page.evaluate(url => window.__wxa_test_api__.navigateTo(url), '/' + DETAIL);
+    const current = (await runner.page.evaluate(() => window.__wxa_test_api__.currentPage()))!;
+    await expectText(runner.page.frame({ name: current.frameName })!, '#detail', 'compiled detail');
+  });
+
+  it('分包执行抛错明确失败且不标记已加载；依赖修复后可重试，成功后只执行一次', async () => {
+    await runner.open('/');
+    const result = await runner.page.evaluate(() => {
+      const host = (window as any).__wxaHost;
+      const win = host.serviceWindow();
+      const inject = () =>
+        host.api.invoke('injectSubPackages', { subPackages: ['broken'] }, { api: 'injectSubPackages', from: 'service', webviewId: 0 });
+      const failed = inject();
+      const markedAfterFailure = win.__wxaCompiledLoaded.has('broken/app-service.js');
+      win.compiledCanRecover = true;
+      const recovered = inject();
+      const repeated = inject();
+      return {
+        failed,
+        markedAfterFailure,
+        recovered,
+        repeated,
+        attempts: win.compiledAttempts,
+        markedAfterRecovery: win.__wxaCompiledLoaded.has('broken/app-service.js')
+      };
+    });
+    expect(result.failed.errMsg).toContain('injectSubPackages:fail');
+    expect(result.failed.errMsg).toContain('compiled package execution failed');
+    expect(result).toMatchObject({
+      markedAfterFailure: false,
+      recovered: { errMsg: 'injectSubPackages:ok' },
+      repeated: { errMsg: 'injectSubPackages:ok' },
+      attempts: 2,
+      markedAfterRecovery: true
+    });
   });
 
   it('require.async 真正注入分包，分包页面可导航', async () => {

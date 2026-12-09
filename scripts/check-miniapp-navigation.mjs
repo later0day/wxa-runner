@@ -34,6 +34,8 @@ try {
   await page.waitForTimeout(3000);
   await frame.getByText('酒店', { exact: true }).filter({ visible: true }).first().click();
   await frame.getByText('酒店查询', { exact: true }).filter({ visible: true }).waitFor();
+  // 切换业务面板后，城市入口的事件绑定与布局动画也要完成。
+  await page.waitForTimeout(1200);
   let selected = '北京';
   for (const next of ['上海', '深圳']) {
     frame = await currentFrame();
@@ -92,6 +94,19 @@ try {
   console.log(JSON.stringify(report, null, 2));
 } catch (error) {
   await page.screenshot({ path: 'logs/miniapp/navigation-failure.png' });
+  fs.writeFileSync(
+    'logs/miniapp/navigation-failure.json',
+    JSON.stringify(
+      {
+        checkedAt: new Date().toISOString(),
+        checks,
+        current: await page.evaluate(() => window.__wxa_test_api__?.currentPage()),
+        message: error.message
+      },
+      null,
+      2
+    ) + '\n'
+  );
   throw error;
 } finally {
   await browser.close();

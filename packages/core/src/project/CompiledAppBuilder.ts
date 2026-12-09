@@ -85,7 +85,7 @@ export class CompiledAppBuilder extends AppBuilder {
 
   service(file: string): string {
     if (!this.serviceFiles.includes(file)) throw new Error('发布包逻辑入口不存在');
-    return `var __wxaCompiledLoaded = globalThis.__wxaCompiledLoaded || (globalThis.__wxaCompiledLoaded = new Set());\nif (!__wxaCompiledLoaded.has(${JSON.stringify(file)})) {\n__wxaCompiledLoaded.add(${JSON.stringify(file)});\n${this.project.readText(file)}\n}`;
+    return `globalThis.__wxaPrepareCompiled?.(${JSON.stringify(this.serviceFiles)});\nvar __wxaCompiledLoaded = globalThis.__wxaCompiledLoaded || (globalThis.__wxaCompiledLoaded = new Set());\nif (!__wxaCompiledLoaded.has(${JSON.stringify(file)})) {\n${this.project.readText(file)}\n__wxaCompiledLoaded.add(${JSON.stringify(file)});\n}`;
   }
 
   page(pathname: string): { scripts: string[]; html: string } {

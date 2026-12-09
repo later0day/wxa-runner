@@ -17,12 +17,12 @@ export interface SubpackageApiOptions {
 }
 
 export function createSubpackageApis(options: SubpackageApiOptions): Record<string, ApiHandler> {
-  const names = new Set(['__APP__']);
+  const names = new Map([['__APP__', '__APP__']]);
   for (const pkg of options.subPackages) {
-    names.add(normalizeName(pkg.root));
-    if (pkg.name) names.add(normalizeName(pkg.name));
+    names.set(normalizeName(pkg.root), pkg.root);
+    if (pkg.name) names.set(normalizeName(pkg.name), pkg.root);
   }
-  if (typeof options.workers === 'object' && options.workers.isSubpackage) names.add('workers.js');
+  if (typeof options.workers === 'object' && options.workers.isSubpackage) names.set('workers.js', 'workers.js');
   let taskSeq = 0;
 
   const createLoadSubPackageTask: ApiHandler = (args, { api }) => {
@@ -54,7 +54,7 @@ export function createSubpackageApis(options: SubpackageApiOptions): Record<stri
       if (!Array.isArray(args.subPackages) || args.subPackages.some((root: unknown) => typeof root !== 'string' || !names.has(normalizeName(root)))) {
         return fail(context.api, 'module not found');
       }
-      options.inject?.(args.subPackages, context);
+      options.inject?.(args.subPackages.map((root: string) => names.get(normalizeName(root))!), context);
       return ok(context.api);
     }
   };

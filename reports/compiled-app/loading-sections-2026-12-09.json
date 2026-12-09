@@ -1,0 +1,1940 @@
+{
+  "checkedAt": "2026-12-09T03:56:06.513Z",
+  "origin": "http://localhost:3000",
+  "method": "每个入口使用全新上下文，从首页可见控件点击；记录实际路由、页面实例、可见文本、加载集合与异常。未执行账号授权、订单或支付操作。",
+  "cases": [
+    {
+      "checkedAt": "2026-12-09T03:56:06.719Z",
+      "kind": "panel",
+      "label": "机票",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 1,
+        "path": "page/home/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n火车票\n机票\n酒店\n汽车船票\n打车租车\n门票\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n国内\n国际\n特价\n多程\n往返\n上海\n北京\n12月10日\n明天出发\n返程日期\n经济舱\n公务/头等舱\n1\n成人\n0\n儿童\n0\n婴儿\n上海\n-\n北京\n往返机票仅需\n¥502\n起\n飞机票查询\n机票次卡\n接送机\n机票盲盒\n免押租车\n权益中心\n广告\n广告\n广告\n广告\n广告\n同程旅行更多产品\nAI行程规划\n顺风车\n一日游\n跟团游\n民宿公寓\n低价打车\n出行保险\n城市空间站\n康养旅居\n电影票\n周边游\n港澳酒店\n同程旅行服务协议及经营执照公示\n机票预订服务提供方：苏州程会玩国际旅行社有限公司\n首页\n订单\n我的\n目的地\n您有优惠券待领取",
+      "embedded": [],
+      "renderErrors": [],
+      "expectedVisible": true,
+      "status": "panel-rendered",
+      "screenshot": "logs/loading-audit/section-panel-机票.png",
+      "assessment": "仅验证入口与展示，没有完成后台账号、预订、支付等业务流程。",
+      "statusLabel": "面板可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:56:06.716Z",
+      "kind": "panel",
+      "label": "火车票",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 1,
+        "path": "page/home/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n火车票\n机票\n酒店\n汽车船票\n打车租车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n权益中心\n火车票盲盒\n火车票账号\n租车·船票\n折扣火车票\n6折以内\n上海\n苏州\n12-10 周四出发 二等座\n24\n4.6折\n上海\n南京\n12-10 周四出发 二等座\n58\n5.8折\n上海\n嘉兴\n12-10 周四出发 二等座\n10\n5.9折\n火车小时达\n1小时内到达\n上海\n苏州\n苏州市天平山风景名胜区\n拙政园\n15\n15分钟起\n上海\n南京\n红山森林动物园\n栖霞山\n122\n59分钟起\n上海\n湖州\n云上草原\n莫干山风景名胜区\n32\n25分钟起\n广告\n广告\n广告\n广告\n广告\n广告\n广告\n同程旅行更多产品\nAI行程规划\n顺风车\n一日游\n跟团游\n民宿公寓\n低价打车\n出行保险\n城市空间站\n康养旅居\n电影票\n周边游\n港澳酒店\n同程旅行服务协议及经营执照公示\n首页\n订单\n我的\n目的地\n您有优惠券待领取",
+      "embedded": [],
+      "renderErrors": [],
+      "expectedVisible": true,
+      "status": "panel-rendered",
+      "screenshot": "logs/loading-audit/section-panel-火车票.png",
+      "assessment": "仅验证入口与展示，没有完成后台账号、预订、支付等业务流程。",
+      "statusLabel": "面板可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:56:14.646Z",
+      "kind": "panel",
+      "label": "酒店",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 1,
+        "path": "page/home/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js",
+          "page/hotel/pages/common/app-service.js",
+          "page/hotel/pages/sky/list/app-service.js",
+          "page/hotel/asyncmod/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData",
+          "getConnectedWifi",
+          "getLocalIPAddress"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": [
+          "page/hotel/pages/common/app-service.js",
+          "page/hotel/pages/sky/list/app-service.js",
+          "page/hotel/asyncmod/app-service.js"
+        ]
+      },
+      "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n火车票\n机票\n酒店\n汽车船票\n打车租车\n门票\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n国内·港澳台\n海外\n钟点房\n民宿·短租\n北京·皇史宬附近\n附近酒店\n今天入住\n12月09日\n1晚\n明天离店\n12月10日\n入住人数\n1间 1成人 0儿童\n试试搜酒店/地点/品牌/设施\n酒店查询\n附近酒店\n住5送1\n元旦提前订\n酒店榜单\n看过/收藏\n同程旅行服务协议及经营执照公示\n首页\n订单\n我的\n目的地\n您有优惠券待领取",
+      "embedded": [],
+      "renderErrors": [],
+      "expectedVisible": true,
+      "status": "panel-rendered",
+      "screenshot": "logs/loading-audit/section-panel-酒店.png",
+      "assessment": "仅验证入口与展示，没有完成后台账号、预订、支付等业务流程。",
+      "statusLabel": "面板可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:56:14.656Z",
+      "kind": "panel",
+      "label": "汽车船票",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 1,
+        "path": "page/home/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n火车票\n机票\n酒店\n汽车船票\n打车租车\n门票\n火车票\n机票\n酒店\n汽车\n打车\n门票\n汽车票\n船票\n机场巴士\n巴士快线\n北京\n天津\n12月09日\n今天出发\n汽车票查询\n巴士快线\n船票游船\n顺风车\n特惠酒店\n汽车票优惠\n广告\n广告\n广告\n广告\n广告\n同程旅行更多产品\nAI行程规划\n顺风车\n一日游\n跟团游\n民宿公寓\n低价打车\n出行保险\n城市空间站\n康养旅居\n电影票\n周边游\n港澳酒店\n同程旅行服务协议及经营执照公示\n首页\n订单\n我的\n目的地\n您有优惠券待领取",
+      "embedded": [],
+      "renderErrors": [],
+      "expectedVisible": true,
+      "status": "panel-rendered",
+      "screenshot": "logs/loading-audit/section-panel-汽车船票.png",
+      "assessment": "仅验证入口与展示，没有完成后台账号、预订、支付等业务流程。",
+      "statusLabel": "面板可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:56:22.524Z",
+      "kind": "panel",
+      "label": "打车租车",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 1,
+        "path": "page/home/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n火车票\n机票\n酒店\n汽车票\n打车租车\n门票\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n接送机\n接送火车\n打车\n顺风车\n租车\n送我去机场\n到机场接我\n正在获取您的定位..\n当前位置\n请选择航站楼\n我的航班\n用车查询\n广告\n广告\n同程旅行更多产品\nAI行程规划\n顺风车\n一日游\n跟团游\n民宿公寓\n低价打车\n出行保险\n城市空间站\n康养旅居\n电影票\n周边游\n港澳酒店\n同程旅行服务协议及经营执照公示\n首页\n订单\n我的\n目的地\n您有优惠券待领取",
+      "embedded": [],
+      "renderErrors": [],
+      "expectedVisible": true,
+      "status": "panel-rendered",
+      "screenshot": "logs/loading-audit/section-panel-打车租车.png",
+      "assessment": "仅验证入口与展示，没有完成后台账号、预订、支付等业务流程。",
+      "statusLabel": "面板可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:56:22.603Z",
+      "kind": "panel",
+      "label": "门票",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 1,
+        "path": "page/home/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n借钱\n民宿公寓\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n低价打车\n借钱\n民宿公寓\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n火车票\n机票\n酒店\n汽车票\n打车租车\n门票\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n北京\n城市/景点/关键字\n开启定位服务，获取附近特惠景区推荐\n去定位\n定位显示在“北京”\n去切换\n全部景点\n精选酒店\n一日游\n人文帝都\n亲子同乐\n历史遗迹\n宗教寺庙\n森林公园\n温泉\n博物馆\n儿童乐园\n生态园\n体验馆\n峡谷溶洞\n运动户外\n爆款推荐\n热门日游\n八大处公园\n4.6\n分\n754条点评\n￥\n10\n起\n北京环球度假区\n4.5\n分\n953条点评\n￥\n336\n起\n已减110元\n世界花卉大观园\n4.8\n分\n4153条点评\n￥\n50\n起\n八达岭长城\n4.6\n分\n5504条点评\n￥\n35\n起\n天坛公园\n4.1\n分\n986条点评\n￥\n10\n起\n颐和园\n4.5\n分\n4922条点评\n￥\n20\n起\n北京凤凰岭景区\n4.8\n分\n1052条点评\n￥\n25\n起\n青龙湖公园\n4.3\n分\n189条点评\n￥\n28\n起\n已减2元\n圆明园遗址公园\n4.9\n分\n7891条点评\n门市价\n￥\n10\n起\n北京野生动物园\n5.0\n分\n8559条点评\n￥\n145\n起\n已减5元\n发现更多\n故宫博物院（故宫）\n遇一座皇城，颂一段史诗\n历史遗迹\n门市价\n￥\n60\n起\n天坛公园\n明清时期皇帝祭天的地方\n历史遗迹\n可订今日\n￥\n10\n起\n北京欢乐谷\n尽享刺激体验\n游乐园\n可订今日\n￥\n239\n起\n已减60元\n北京海洋馆\n奇妙海底世界，欢乐海洋乐园\n海洋馆\n可订今日\n￥\n158\n起\n中央电视塔\n登上塔顶俯瞰北京美景\n地标观景\n可订今日\n￥\n79\n起\n已减11元\n恭王府\n一座恭王府，半部清代史\n名人故居\n可订今日\n￥\n38.78\n起\n已减1.22元\n鸟巢（国家体育场）\n国家标志性建筑\n地标观景\n可订今日\n￥\n100\n起\n什刹海\n历史街区与时尚夜生活\n地标观景\n免费开放\n泡泡玛特城市乐园\n人气精灵labubu邀您共赴奇幻之旅\n游乐园\n可订今日\n￥\n98\n起\n八达岭长城\n看长城内外，四季流转\n历史遗迹\n可订今日\n￥\n35\n起\n圆明园遗址公园\n被誉为“一切造园艺术的典范”\n历史遗迹\n门市价\n￥\n10\n起\n国家大剧院\n北京地标建筑、城市艺术发散地\n演出赛事\n可订今日\n￥\n36\n起\n已减4元\n雍和宫\n藏传黄教寺院，汉藏结合\n历史遗迹\n门市价\n￥\n25\n起\n香山公园\n香山碧云寺，红叶胜花\n游山玩水\n可订今日\n￥\n5\n起\n看长城内外，四季流转\n长城万里\n共19个景点\n中国紫檀博物馆\n研究、陈列展示紫檀艺术\n博物馆\n可订今日\n￥\n50\n起\n感受京城范儿\n人文帝都\n共20个景点\n纪晓岚故居\n浮沉宦海如鸥鸟，生死书丛不老泉\n名人故居\n可订今日\n￥\n10\n起\n亲子周边游\n省心遛娃\n共19个景点\n北京环球度假区\n大片世界 在此成真\n游乐园\n可订今日\n￥\n336\n起\n已减110元\n太平洋海底世界\n近距离观赏各种海洋生物\n海洋馆\n可订今日\n￥\n90\n起\n已减30元\n世界花卉大观园\n花的海洋，带你看遍四季之花\n植物园\n可订今日\n￥\n50\n起\n北京梵高星空艺术馆\n大型梵高光影互动乐园\n其他展览\n可订今日\n￥\n39.9\n起\n已减80.1元\n更多景点\n同程旅行更多产品\nAI行程规划\n顺风车\n一日",
+      "embedded": [],
+      "renderErrors": [],
+      "expectedVisible": true,
+      "status": "panel-rendered",
+      "screenshot": "logs/loading-audit/section-panel-门票.png",
+      "assessment": "仅验证入口与展示，没有完成后台账号、预订、支付等业务流程。",
+      "statusLabel": "面板可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:56:30.289Z",
+      "kind": "selector",
+      "label": "火车票选择器",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "entry": "上海",
+      "current": {
+        "webviewId": 2,
+        "path": "page/common/citytrain/citytrain",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js",
+          "page/common/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": [
+          "page/common/app-service.js"
+        ]
+      },
+      "visibleText": "选择出发\n请输入城市或站点\n定位城市\n获取定位\n热门推荐\n深圳\n广州\n香港\n上海\n北京\n珠海\n南宁\n昆明\n成都\n长沙\n西安\n哈尔滨\n郑州\n重庆\n厦门\n字母导航\nA\nB\nC\nD\nE\nF\nG\nH\nJ\nK\nL\nM\nN\nP\nQ\nR\nS\nT\nW\nX\nY\nZ\nA\n安康\n安阳\n安顺\n安顺西\n安庆\n鞍山\n安达\n安吉\n安陆\n安江东\n安仁\n安阳东\n鞍山西\n安化\n安陆西\n阿城\n阿勒泰市\n阿拉尔市\n安庆西\n安图西\n安溪东\n阿图什\n安广\n阿城北\n安亭北\n安州\n安溪\n安多\n阿尔山\n安图\n安亭西\n阿克陶\n阿瓦提\n安口窑\n安德\n安龙\n敖汉\n阿里河\n艾家村\n艾河\n阿南庄\n阿金\n阿龙山\n敖力布告\n阿木尔\n安塘\n安家\n安平\n昂昂溪\n安定\n阿尔山北\n安靖\n阿克塞\n安匠\n安次\n阿拉善盟\n阿坝\n阿克苏地区\n阿拉善左旗\n阿鲁科尔沁旗\n敖汉旗\n阿巴嘎旗\n安宁\n阿拉山口\n当前\n历史\n热门\nA\nB\nC\nD\nE\nF\nG\nH\nJ\nK\nL\nM\nN\nP\nQ\nR\nS\nT\nW\nX\nY\nZ",
+      "embedded": [],
+      "renderErrors": [],
+      "status": "rendered",
+      "screenshot": "logs/loading-audit/section-selector-火车票选择器.png",
+      "assessment": "选城列表正常；未提交查询或订单。",
+      "statusLabel": "展示页可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:56:30.501Z",
+      "kind": "selector",
+      "label": "机票选择器",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "entry": "上海",
+      "current": {
+        "webviewId": 2,
+        "path": "page/common/cityflight/cityflight",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js",
+          "page/common/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": [
+          "page/common/app-service.js"
+        ]
+      },
+      "visibleText": "选择出发地\n单选\n城市/机场/国家中英文或拼音\n猜你想去\n北京\n三亚\n北京\n成都\n北京\n昆明\n北京\n重庆\n北京\n广州\n北京\n深圳\n北京\n海口\n北京\n哈尔滨\n北京\n上海\n北京\n贵阳\n北京\n长沙\n北京\n厦门\n国内·港澳台\n国际城市\n定位/邻近机场\n北京\n北京首都\n25km\n北京大兴\n43km\n密云\n58km\n热门城市\n成都\n广州\n北京\n上海\n深圳\n昆明\n重庆\n哈尔滨\n杭州\n中国香港\n中国澳门\n中国台北\n字母导航\nA\nB\nC\nD\nE\nF\nG\nH\nJ\nK\nL\nM\nN\nP\nQ\nR\nS\nT\nW\nX\nY\nZ\nA\n中国澳门\n安顺\n阿坝\n阿拉善右旗\n阿拉善左旗\n阿里\n阿尔山\n阿克苏\n阿拉尔\n阿勒泰\n安吉\n安康\n安庆\n鞍山\n安阳\n阿荣旗\n阿图什\n阿鲁科尔沁旗\n阿拉善盟\nB\n北京\n毕节\n保山\n巴中\n博乐\n巴里坤哈萨克自治县\n北安\n北票\n白城\n百色\n白沙\n白山\n白银\n保定\n宝鸡\n保亭\n包头\n巴彦淖尔\n巴音郭楞\n北海\n蚌埠\n本溪\n滨州\n博尔塔拉\n亳州\n北川\nC\n重庆\n成都\n长沙\n常州\n长春\n常德\n沧源\n昌江黎族自治县\n沧州\n昌都\n昌吉\n昌江\n昌黎\n常熟\n长治\n巢湖\n朝阳\n潮州\n承德\n澄迈\n郴州\n赤城县\n赤峰\n池州\n崇左\n楚雄\n滁州\n慈溪\n从化\n长海\nD\n大连\n大理\n达州\n大庆\n稻城\n西藏自治区定日县\n德令哈\n丹凤\n敦煌\n德惠\n东港\n敦化\n都匀\n丹东\n丹阳\n儋州\n大同\n大兴安岭\n大庸\n大足\n德宏\n德清\n德州\n定安\n定西\n迪庆\n东方\n东莞\n东阳\n东营\n都江堰\n中国东沙岛\n德阳\nE\n恩施\n额济纳旗\n二连浩特\n鄂托克前旗\n鄂尔多斯\n峨眉山\n恩平\n鄂托克旗\n鄂州\nF\n佛山\n福州\n富蕴\n凤城\n福泉\n防城港\n奉化\n凤凰\n福鼎\n抚顺\n阜新\n阜阳\n抚远\n凤庆县\n抚州\nG\n广州\n贵阳\n广元\n中国高雄\n固原\n高碑店\n格尔木\n根河\n甘南藏族自治州\n赣州\n甘孜\n广安\n贵港\n桂林\n果洛\nH\n杭州\n哈尔滨\n海口\n邯郸\n淮安\n衡阳\n呼和浩特\n霍林郭勒\n海阳\n侯马\n华阴\n华蓥\n化州\n防城\n海城\n海东\n海拉尔\n海南藏族自治州\n海宁\n海盐\n哈密\n汉中\n鹤壁\n河池\n合肥\n鹤岗\n黑河\n衡水\n和田\n河源\n菏泽\n贺州\n红河\n红原\n淮北\n怀化\n淮南\n黄冈\n黄南\n黄山\n黄石\n惠州\n葫芦岛\n呼伦贝尔\n湖州\n黄岩\n花土沟\n海西蒙古族藏族自治州\n珲春\n中国恒春\n中国花莲\n呼玛\n和静\nJ\n佳木斯\n锦州\n吉林\n加格达奇\n简阳\n蛟河\n即墨\n吉安\n建德\n江都\n江门\n江阴\n建三江\n胶州\n焦作\n嘉善\n嘉兴\n嘉峪关\n揭阳\n金昌\n景德镇\n井冈山\n景洪\n荆门\n荆州\n金华\n济宁\n晋江\n缙云\n晋中\n九华山\n九江\n酒泉\n九寨沟\n鸡西\n济源\n济南\n晋城\n吉首\n中国嘉义\n中国金门\nK\n昆明\n凯里\n库车\n库尔勒\n康保县\n开原\n克孜勒苏柯尔克孜自治州\n开封\n开平\n喀纳斯\n康定\n喀什\n克拉玛依\n奎屯\n昆山\nL\n丽江\n泸州\n六盘水\n连云港\n山南市隆子县\n荔波\n澜沧\n乐昌\n耒阳\n冷水江\n乐平\n凉山彝族自治州\n涟源市\n灵宝\n凌海\n潞城\n陆丰\n陇川\n来宾\n莲洲\n莱芜\n莱西\n廊坊\n阆中\n兰坪\n兰溪\n兰州\n拉萨\n乐东\n乐山\n梁河县\n梁平\n聊城\n辽阳\n辽源\n临安\n临沧\n临汾\n临高\n陵水\n临海\n临夏\n临沂\n林芝\n黎平\n六安\n柳州\n溧阳\n陇南\n龙岩\n龙游\n娄底\n滦平\n漯河\n洛阳\n庐山\n吕梁\n中国兰屿\n中国绿岛\n丽水\nM\n绵阳\n牡丹江\n茅台\n满洲里\n梅河口\n密云\n穆棱\n马鞍山\n芒市\n茂名\n眉山\n梅县\n梅州\n绵竹\n莫力达瓦达斡尔族自治旗\n蒙自\n漠河\n中国马公\n中国马祖\nN\n南京\n宁波\n南充\n南通\n宁蒗\n嫩江\n讷河\n宁安\n南昌\n南海\n南宁\n南平\n南沙\n南阳\n那曲\n内江\n宁德\n宁海\n怒",
+      "embedded": [],
+      "renderErrors": [],
+      "status": "rendered",
+      "screenshot": "logs/loading-audit/section-selector-机票选择器.png",
+      "assessment": "选城列表正常；深层机票同步跨包依赖也已修复。",
+      "statusLabel": "展示页可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:56:39.387Z",
+      "kind": "selector",
+      "label": "酒店选择器",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "entry": "/^北京/",
+      "current": {
+        "webviewId": 2,
+        "path": "page/hotel/pages/sky/sugs/index",
+        "query": {
+          "__method__": "push",
+          "__preloadType__": "1",
+          "__referer__": "page%2Fhome%2Findex%2Findex",
+          "__routeIndex__": "3",
+          "ch": "city",
+          "cityId": "0101",
+          "cityName": "%E5%8C%97%E4%BA%AC",
+          "isListV2": "1",
+          "isOutLand": "0",
+          "isSkyline": "true",
+          "isgat": "0",
+          "showTab": "true",
+          "sourceType": "city",
+          "type": "0"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js",
+          "page/hotel/pages/common/app-service.js",
+          "page/hotel/pages/sky/list/app-service.js",
+          "page/hotel/asyncmod/app-service.js",
+          "page/hotel/pages/sky/sugs/app-service.js",
+          "page/hotel/pages/sky/commonlist/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData",
+          "getConnectedWifi",
+          "getLocalIPAddress"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": [
+          "page/hotel/pages/common/app-service.js",
+          "page/hotel/pages/sky/list/app-service.js",
+          "page/hotel/asyncmod/app-service.js",
+          "page/hotel/pages/sky/sugs/app-service.js",
+          "page/hotel/pages/sky/commonlist/app-service.js"
+        ]
+      },
+      "visibleText": "\n搜城市/区域/位置/酒店\n\n搜「皇史宬」附近酒店\n\n地图找房\n\n王府井·690米\n\n王府井百货·668米\n\n金鱼胡同·904米\n\n王府井喜悦购...·597米\n国内(含港澳台)\n海外\n北京热搜\n热门城市\n北京\n广州\n深圳\n成都\n香港\n澳门\n上海\n郑州\n重庆\n长沙\n南京\n西安\n杭州\n东莞\n苏州\n昆明\n南昌\n武汉\n南宁\n佛山\nA\n安顺\n安吉县\n安阳\n鞍山\n安庆\n阿尔山\n安康\n阿克苏地区\n阿坝藏族羌族自治州\n安丘\n阿勒泰地区\n安宁\n阿拉善盟\n安溪县\n安平县\n安陆\n安新县\n安国\n安图县\n阿里地区\n阿拉尔\n阿合奇县\n安远县\n安仁县\n安龙县\n安泽县\n澳门\n阿图什市\n安福县\n安乡县\n安化县\n阿克陶县\n阿瓦提县\n安多县\n阿坝县\n安义县\n安塞区\n阿克塞哈萨克族自治县\n安岳县\n安阳县\n昂仁县\n安达市\n阿克苏市\n阿勒泰市\n阿拉善左旗\n敖汉旗\n阿荣旗\n阿巴嘎旗\n阿拉善右旗\n阿鲁科尔沁旗\n阿拉山口市\nB\n北京\n\n北海\n保定\n宝鸡\n包头\n百色\n蚌埠\n滨州\n毕节\n本溪\n亳州\n布尔津县\n白银\n白山\n白城\n巴彦淖尔\n巴中\n霸州\n保亭黎族苗族自治县\n白洋淀\n保山\n博乐\n宝应县\n博尔塔拉蒙古自治州\n巴音郭楞蒙古自治州\n滨海县\n波密县\n巴里坤哈萨克自治县\n博兴县\n北川羌族自治县\n泊头\n八宿县\n宝丰县\n北屯\n璧山县\n巴东县\n博爱县\n保康县\n白沙黎族自治县\n柏乡县\n拜城县\n宝兴县\n博湖县\n巴楚县\n博野县\n巴马瑶族自治县\n保德县\n保靖县\n北流市\n宾川县\n白水县\n巴彦县\n白玉县\n勃利县\n巴塘县\n本溪满族自治县\n宾阳县\n宝清县\n拜泉县\n布拖县\n白河县\n博罗县\n比如县\n宾县\n班玛县\n博白县\n巴青县\n巴宜区\n边坝县\n班戈县\n彬州市\n北镇市\n北安市\n北票市\n白朗县\n巴林右旗\n巴林左旗\n白杨市\nC\n成都\n重庆\n长沙\n长春\n常州\n承德\n赤峰\n昌黎县\n常德\n郴州\n常熟\n沧州\n慈溪\n潮州\n崇左\n滁州\n长治\n朝阳\n楚雄彝族自治州\n昌都地区\n赤水\n池州\n巢湖\n苍南县\n长兴县\n昌吉回族自治州\n澄江县\n赤壁\n昌乐县\n赤城县\n长垣县\n曹县\n长阳土家族自治县\n常山县\n澄迈县\n长葛\n长汀县\n苍山县\n城步苗族自治县\n承德县\n磁县\n茶陵县\n成安县\n辰溪县\n崇义县\n城口县\n长子县\n长沙县\n昌江黎族自治县\n长白山\n常宁市\n慈利县\n长顺县\n崇州市\n澄城县\n从江县\n长武县\n成武县\n崇仁县\n崇信县\n苍溪县\n淳安县\n苍梧县\n淳化县\n朝阳县\n长海县\n长丰县\n长白朝鲜族自治县\n昌图县\n沧县\n长岭县\n城固县\n长宁县\n成县\n察隅县\n称多县\n措美县\n崇明区\n察雅县\n策勒县\n岑巩县\n崇阳县\n察布查尔锡伯自治县\n昌邑市\n沧源佤族自治县\n岑溪市\n措勤县\n昌宁县\n错那县\n昌吉市\n楚雄市\n察哈尔右翼中旗\n册亨县\n陈巴尔虎旗\n察哈尔右翼后旗\n察哈尔右翼前旗\nD\nE\nF\nG\nH\nJ\nK\nL\nM\nN\nP\nQ\nR\nS\nT\nW\nX\nY\nZ\n热门\nA\nB\nC\nD\nE\nF\nG\nH\nJ\nK\nL\nM\nN\nP\nQ\nR\nS\nT\nW\nX\nY\nZ\n热门城市\n亚洲\n欧洲\n北美洲\n中美洲\n南美洲\n大洋洲\n非洲\n其他\n字母索引\n热门城市\n曼谷\n泰国\n免签\n首尔\n韩国\n东京\n日本\n电子签\n新加坡\n新加坡\n免签\n全球低价\n迪拜\n阿拉伯联合酋长国\n免签\n吉隆坡\n马来西亚\n免签\n济州岛\n韩国\n免签\n大阪\n日本\n电子签\n芭堤雅\n泰国\n免签\n巴厘岛\n印度尼西亚\n落地签\n奥兰多\n美国\n阿布扎比\n阿拉伯联合酋长国\n免签\n普吉岛\n泰国\n免签\n汉堡\n德国\n伦敦\n英国\n罗马\n意大利\n皇后镇\n新西兰\n悉尼\n澳大利亚\n纽约\n美国\n莫斯科\n俄罗斯\n免签\n日本\n电子签\n东京\n大阪\n京都\n名古屋\n札幌\n",
+      "embedded": [],
+      "renderErrors": [],
+      "status": "rendered",
+      "screenshot": "logs/loading-audit/section-selector-酒店选择器.png",
+      "assessment": "选城列表正常；另验证选择上海、再次进入并选择深圳返回。",
+      "statusLabel": "展示页可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:56:39.592Z",
+      "kind": "selector",
+      "label": "汽车船票选择器",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "entry": "/^(选择出发|北京)$/",
+      "current": {
+        "webviewId": 2,
+        "path": "page/bus/app/views/webview/index",
+        "query": {
+          "src": "[外部网页地址，省略查询参数]"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js",
+          "page/bus/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": [
+          "page/bus/app-service.js"
+        ]
+      },
+      "visibleText": "",
+      "embedded": [],
+      "renderErrors": [],
+      "status": "blank-or-render-failed",
+      "screenshot": "logs/loading-audit/section-selector-汽车船票选择器.png",
+      "assessment": "bus webview 逻辑和页面实例均已创建，但 src 没有生成、没有嵌入网页；业务 onLoad 先等待 fnGetLoginInfo，失败 catch 为空。",
+      "statusLabel": "仍为空白，未通过"
+    },
+    {
+      "checkedAt": "2026-12-09T03:56:48.471Z",
+      "kind": "selector",
+      "label": "打车租车选择器",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "entry": "请选择航站楼",
+      "current": {
+        "webviewId": 2,
+        "path": "page/home/webview/webview",
+        "query": {
+          "src": "[外部网页地址，省略查询参数]",
+          "needwrap": "1"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "",
+      "embedded": [
+        {
+          "url": "https://open.weixin.qq.com/connect/oauth2/authorize",
+          "text": "Oops! Something went wrong:("
+        }
+      ],
+      "renderErrors": [],
+      "status": "embedded-service-error",
+      "screenshot": "logs/loading-audit/section-selector-打车租车选择器.png",
+      "assessment": "航站楼入口进入 open.weixin.qq.com OAuth 页面后显示 Oops! Something went wrong:(。",
+      "statusLabel": "外嵌网页服务/授权错误"
+    },
+    {
+      "checkedAt": "2026-12-09T03:56:48.678Z",
+      "kind": "selector",
+      "label": "门票选择器",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        },
+        {
+          "url": "http://localhost:3000/__wxa__/proxy/https/wx.t.17u.cn/wlfrontend/miniprogram/track/getTrackEvents",
+          "status": 403
+        },
+        {
+          "url": "http://localhost:3000/__wxa__/proxy/https/wx.t.17u.cn/wlfrontend/tcbaseconfig/traceSwitch",
+          "status": 403
+        },
+        {
+          "url": "http://localhost:3000/__wxa__/proxy/https/wx.t.17u.cn/wlfrontend/commonServesApi/cityselectpage/v3/regionCities",
+          "status": 403
+        },
+        {
+          "url": "http://localhost:3000/__wxa__/proxy/https/wx.t.17u.cn/wlfrontend/tcbaseconfig/weappConfigV2",
+          "status": 403
+        }
+      ],
+      "entry": "北京",
+      "current": {
+        "webviewId": 2,
+        "path": "page/top/pages/scenery/citySelect/citySelect",
+        "query": {
+          "cityId": "53",
+          "cityName": "北京",
+          "fromPage": "index",
+          "businessType": "1"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js",
+          "page/top/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData",
+          "getLocalIPAddress"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": [
+          "page/top/app-service.js"
+        ]
+      },
+      "visibleText": "啊哦页面出错了\n返回上一级页面",
+      "embedded": [],
+      "renderErrors": [],
+      "status": "rendered",
+      "screenshot": "logs/loading-audit/section-selector-门票选择器.png",
+      "assessment": "仅验证入口与展示，没有完成后台账号、预订、支付等业务流程。",
+      "statusLabel": "展示页可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:56:57.731Z",
+      "kind": "tab",
+      "label": "首页",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 1,
+        "path": "page/home/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n借钱\n民宿公寓\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n低价打车\n借钱\n民宿公寓\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n火车票\n机票\n酒店\n汽车船票\n打车租车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n权益中心\n火车票盲盒\n火车票账号\n租车·船票\n折扣火车票\n6折以内\n上海\n苏州\n12-10 周四出发 二等座\n24\n4.6折\n上海\n南京\n12-10 周四出发 二等座\n58\n5.8折\n上海\n嘉兴\n12-10 周四出发 二等座\n10\n5.9折\n火车小时达\n1小时内到达\n上海\n苏州\n苏州市天平山风景名胜区\n拙政园\n15\n15分钟起\n上海\n南京\n红山森林动物园\n栖霞山\n122\n59分钟起\n上海\n湖州\n云上草原\n莫干山风景名胜区\n32\n25分钟起\n广告\n广告\n广告\n广告\n广告\n广告\n广告\n同程旅行更多产品\nAI行程规划\n顺风车\n一日游\n跟团游\n民宿公寓\n低价打车\n出行保险\n城市空间站\n康养旅居\n电影票\n周边游\n港澳酒店\n同程旅行服务协议及经营执照公示\n首页\n订单\n我的\n目的地\n您有优惠券待领取",
+      "embedded": [],
+      "renderErrors": [],
+      "status": "rendered",
+      "screenshot": "logs/loading-audit/section-tab-首页.png",
+      "assessment": "仅验证入口与展示，没有完成后台账号、预订、支付等业务流程。",
+      "statusLabel": "展示页可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:56:57.816Z",
+      "kind": "tab",
+      "label": "订单",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Error: MiniProgramError\n\"get unionid fail\"\n    at Object.errorReport (http://localhost:3000/__baselib__/WAServiceMainContext.js:1:214303)\n    at thirdErrorReport (http://localhost:3000/__baselib__/WAServiceMainContext.js:1:213256)\n    at Object.thirdErrorReport (http://localhost:3000/__baselib__/WAServiceMainContext.js:1:217830)\n    at i (http://localhost:3000/__baselib__/WASubContext.js:1:160413)\n    at Object.cb (http://localhost:3000/__baselib__/WASubContext.js:1:156978)\n    at ee._privEmit (http://localhost:3000/__baselib__/WASubContext.js:1:102451)\n    at ee.emit (http://localhost:3000/__baselib__/WASubContext.js:1:102742)\n    at http://localhost:3000/__baselib__/WASubContext.js:1:103524\n    at o (http://localhost:3000/__baselib__/WASubContext.js:1:110929)\n    at Qe (http://localhost:3000/__baselib__/WASubContext.js:1:111005)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/home/order/order",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js",
+          "page/home/ordernew/app-service.js",
+          "page/home/news/app-service.js"
+        ],
+        "runtimeErrors": [
+          "get unionid fail"
+        ],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": [
+          "page/home/ordernew/app-service.js",
+          "page/home/news/app-service.js"
+        ]
+      },
+      "visibleText": "首页\n订单\n我的\n目的地\n订单\n待出行订单全部订单\n按预订时间排序\n分类\n更多\n绘图区域",
+      "embedded": [],
+      "renderErrors": [],
+      "status": "rendered-with-errors",
+      "screenshot": "logs/loading-audit/section-tab-订单.png",
+      "assessment": "页面可见，但记录 get unionid fail；没有验证真实订单数据。",
+      "statusLabel": "显示但有错误"
+    },
+    {
+      "checkedAt": "2026-12-09T03:57:05.508Z",
+      "kind": "tab",
+      "label": "我的",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/home/myinfonew/myinfonew",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js",
+          "page/home/my/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": [
+          "page/home/my/app-service.js"
+        ]
+      },
+      "visibleText": "首页\n里程商城\n订单\n我的\n我的\n小半\n银卡会员\n33198\n里程\n44\n红包优惠券\n0\n现金/礼品卡\n11\n银卡权益\n全部订单\n待付款\n待出行\n待点评\n我的行程\n信用分\n常用信息\n我的发票\n我的客服\n收藏/浏览\n现金/礼品卡\n领券中心\n设置\n更多工具\n边玩边赚\n热门小说\n热门小说\n消消乐\n闯新关赢里程\n祈愿树\n浇水领毛毯\n开宝箱\n赢1W里程\n点击“添加小程序”，出行服务更快捷\n首页\n订单\n我的\n目的地",
+      "embedded": [],
+      "renderErrors": [],
+      "status": "rendered",
+      "screenshot": "logs/loading-audit/section-tab-我的.png",
+      "assessment": "仅验证入口与展示，没有完成后台账号、预订、支付等业务流程。",
+      "statusLabel": "展示页可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:57:05.727Z",
+      "kind": "tab",
+      "label": "目的地",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/home/destination/destination",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js",
+          "page/pubBusiness/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": [
+          "page/pubBusiness/app-service.js"
+        ]
+      },
+      "visibleText": "首页\n订单\n我的\n目的地",
+      "embedded": [],
+      "renderErrors": [],
+      "status": "rendered",
+      "screenshot": "logs/loading-audit/section-tab-目的地.png",
+      "assessment": "仅验证入口与展示，没有完成后台账号、预订、支付等业务流程。",
+      "statusLabel": "展示页可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:57:13.411Z",
+      "kind": "portal",
+      "label": "程心AI",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/techcenter/sub/deepTrip-trans/index/index",
+        "query": {
+          "entranceId": "5017454",
+          "wxrefid": "2000417950"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js",
+          "page/techcenter/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": [
+          "page/techcenter/app-service.js"
+        ]
+      },
+      "visibleText": "",
+      "embedded": [],
+      "renderErrors": [],
+      "status": "blank-or-render-failed",
+      "screenshot": "logs/loading-audit/section-portal-程心AI.png",
+      "assessment": "分包、页面注册和实例均正常；观察 15 秒 homeReady=false、historyPending=true，配置/会话请求尚未发出。源码链 getCommonHeader → login → getUnionid(callback) 只有成功 resolve，未登录时 Promise 不结束。",
+      "statusLabel": "仍为空白，未通过"
+    },
+    {
+      "checkedAt": "2026-12-09T03:57:13.623Z",
+      "kind": "portal",
+      "label": "低价打车",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/newusecar/index/index",
+        "query": {
+          "btype": "car",
+          "stype": "CAR_NOW",
+          "refid": "1731061892",
+          "wxrefid": "1731061892"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js",
+          "page/newusecar/app-service.js",
+          "page/flightcommon/async/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": [
+          "page/newusecar/app-service.js",
+          "page/flightcommon/async/app-service.js"
+        ]
+      },
+      "visibleText": "打车\n顺风车\n接送机/火车\n租车\n包车\n©2026 Tencent - GS(2026)1190号\n地图\n天安门-城楼\n天安门-城楼\n您想去哪儿？\n设置家\n设置公司\n请选择用车时间\n现在用车\n12月9日 今天\n12月10日 明天\n12月11日 后天\n12月12日 周六\n12月13日 周日\n12月14日 周一\n12月15日 周二\n12月16日 周三\n12月17日 周四\n12月18日 周五\n12月19日 周六\n12月20日 周日\n12月21日 周一\n12月22日 周二\n12月23日 周三\n12月24日 周四\n12月25日 周五\n12月26日 周六\n12月27日 周日\n12月28日 周一\n12月29日 周二\n12月30日 周三\n12月31日 周四\n1月1日 周五\n1月2日 周六\n1月3日 周日\n1月4日 周一\n1月5日 周二\n1月6日 周三\n1月7日 周四\n1月8日 周五\n1月9日 周六\n1月10日 周日\n1月11日 周一\n1月12日 周二\n1月13日 周三\n1月14日 周四\n1月15日 周五\n1月16日 周六\n1月17日 周日\n1月18日 周一\n1月19日 周二\n1月20日 周三\n1月21日 周四\n1月22日 周五\n1月23日 周六\n1月24日 周日\n1月25日 周一\n1月26日 周二\n1月27日 周三\n1月28日 周四\n1月29日 周五\n1月30日 周六\n1月31日 周日\n2月1日 周一\n2月2日 周二\n2月3日 周三\n2月4日 周四\n2月5日 周五\n2月6日 周六\n2月7日 周日\n12时\n13时\n14时\n15时\n16时\n17时\n18时\n19时\n20时\n21时\n22时\n23时\n35分\n40分\n45分\n50分\n55分\n确定\n绘图区域",
+      "embedded": [],
+      "renderErrors": [],
+      "status": "rendered",
+      "screenshot": "logs/loading-audit/section-portal-低价打车.png",
+      "assessment": "仅验证入口与展示，没有完成后台账号、预订、支付等业务流程。",
+      "statusLabel": "展示页可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:57:24.737Z",
+      "kind": "portal",
+      "label": "借钱",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Error: SystemError (appServiceSDKScriptError)\n\n    at W (http://localhost:3000/__baselib__/WAServiceMainContext.js:1:992280)\n    at async V (http://localhost:3000/__baselib__/WAServiceMainContext.js:1:994014)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 1,
+        "path": "page/home/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n火车票\n机票\n酒店\n汽车船票\n打车租车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n权益中心\n火车票盲盒\n火车票账号\n租车·船票\n折扣火车票\n6折以内\n上海\n苏州\n12-10 周四出发 二等座\n24\n4.6折\n上海\n南京\n12-10 周四出发 二等座\n58\n5.8折\n上海\n嘉兴\n12-10 周四出发 二等座\n10\n5.9折\n火车小时达\n1小时内到达\n上海\n苏州\n苏州市天平山风景名胜区\n拙政园\n15\n15分钟起\n上海\n南京\n红山森林动物园\n栖霞山\n122\n59分钟起\n上海\n湖州\n云上草原\n莫干山风景名胜区\n32\n25分钟起\n广告\n广告\n广告\n广告\n广告\n广告\n广告\n同程旅行更多产品\nAI行程规划\n顺风车\n一日游\n跟团游\n民宿公寓\n低价打车\n出行保险\n城市空间站\n康养旅居\n电影票\n周边游\n港澳酒店\n同程旅行服务协议及经营执照公示\n首页\n订单\n我的\n目的地\n您有优惠券待领取",
+      "embedded": [],
+      "renderErrors": [],
+      "status": "no-page-transition",
+      "screenshot": "logs/loading-audit/section-portal-借钱.png",
+      "assessment": "点击后仍在首页，SDK 报 SystemError(appServiceSDKScriptError)，未验证外部业务可用。",
+      "statusLabel": "未发生页面跳转"
+    },
+    {
+      "checkedAt": "2026-12-09T03:57:25.081Z",
+      "kind": "portal",
+      "label": "船票游船",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/home/webview/webview",
+        "query": {
+          "src": "[外部网页地址，省略查询参数]"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "",
+      "embedded": [
+        {
+          "url": "https://open.weixin.qq.com/connect/oauth2/authorize",
+          "text": "Oops! Something went wrong:("
+        }
+      ],
+      "renderErrors": [],
+      "status": "embedded-service-error",
+      "screenshot": "logs/loading-audit/section-portal-船票游船.png",
+      "assessment": "H5 OAuth 页面返回 Oops! Something went wrong:(。",
+      "statusLabel": "外嵌网页服务/授权错误"
+    },
+    {
+      "checkedAt": "2026-12-09T03:57:35.997Z",
+      "kind": "portal",
+      "label": "钟点房",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/home/webview/webview",
+        "query": {
+          "src": "[外部网页地址，省略查询参数]",
+          "isSocket": "hotelinnovations"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "",
+      "embedded": [
+        {
+          "url": "https://x.elong.com/clockhotel/hotellist",
+          "text": "\n目的地\n住12-09\n位置/品牌/酒店\n筛选\n区域位置\n价格星级\n智能排序\n您的账号异常，请稍后重新尝试"
+        }
+      ],
+      "renderErrors": [],
+      "status": "authentication-required",
+      "screenshot": "logs/loading-audit/section-portal-钟点房.png",
+      "assessment": "H5 可显示，随后提示“您的账号异常，请稍后重新尝试”。",
+      "statusLabel": "页面提示账号异常"
+    },
+    {
+      "checkedAt": "2026-12-09T03:57:36.376Z",
+      "kind": "portal",
+      "label": "旅游度假",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/pubBusiness/views/home/home",
+        "query": {
+          "refid": "77130603",
+          "modid": "mJFeHkZwG"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js",
+          "page/pubBusiness/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": [
+          "page/pubBusiness/app-service.js"
+        ]
+      },
+      "visibleText": "",
+      "embedded": [],
+      "renderErrors": [],
+      "status": "blank-or-render-failed",
+      "screenshot": "logs/loading-audit/section-portal-旅游度假.png",
+      "assessment": "pubBusiness 分包已加载、页面已注册、实例已创建，页面仍为空白；渲染/业务条件原因未完全定位。",
+      "statusLabel": "仍为空白，未通过"
+    },
+    {
+      "checkedAt": "2026-12-09T03:57:47.275Z",
+      "kind": "portal",
+      "label": "签证办理",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/home/webview/webview",
+        "query": {
+          "needwrap": "1",
+          "src": "[外部网页地址，省略查询参数]"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "",
+      "embedded": [
+        {
+          "url": "https://open.weixin.qq.com/connect/oauth2/authorize",
+          "text": "Oops! Something went wrong:("
+        }
+      ],
+      "renderErrors": [],
+      "status": "embedded-service-error",
+      "screenshot": "logs/loading-audit/section-portal-签证办理.png",
+      "assessment": "H5 OAuth 页面返回 Oops! Something went wrong:(。",
+      "statusLabel": "外嵌网页服务/授权错误"
+    },
+    {
+      "checkedAt": "2026-12-09T03:57:47.690Z",
+      "kind": "portal",
+      "label": "公交地铁",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Error: SystemError (appServiceSDKScriptError)\n\n    at W (http://localhost:3000/__baselib__/WAServiceMainContext.js:1:992280)\n    at async V (http://localhost:3000/__baselib__/WAServiceMainContext.js:1:994014)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 1,
+        "path": "page/home/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n火车票\n机票\n酒店\n汽车船票\n打车租车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n权益中心\n火车票盲盒\n火车票账号\n租车·船票\n折扣火车票\n6折以内\n上海\n苏州\n12-10 周四出发 二等座\n24\n4.6折\n上海\n南京\n12-10 周四出发 二等座\n58\n5.8折\n上海\n嘉兴\n12-10 周四出发 二等座\n10\n5.9折\n火车小时达\n1小时内到达\n上海\n苏州\n苏州市天平山风景名胜区\n拙政园\n15\n15分钟起\n上海\n南京\n红山森林动物园\n栖霞山\n122\n59分钟起\n上海\n湖州\n云上草原\n莫干山风景名胜区\n32\n25分钟起\n广告\n广告\n广告\n广告\n广告\n广告\n广告\n同程旅行更多产品\nAI行程规划\n顺风车\n一日游\n跟团游\n民宿公寓\n低价打车\n出行保险\n城市空间站\n康养旅居\n电影票\n周边游\n港澳酒店\n同程旅行服务协议及经营执照公示\n首页\n订单\n我的\n目的地\n您有优惠券待领取",
+      "embedded": [],
+      "renderErrors": [],
+      "status": "no-page-transition",
+      "screenshot": "logs/loading-audit/section-portal-公交地铁.png",
+      "assessment": "点击后仍在首页，SDK 报 SystemError(appServiceSDKScriptError)，未验证外部业务可用。",
+      "statusLabel": "未发生页面跳转"
+    },
+    {
+      "checkedAt": "2026-12-09T03:57:58.566Z",
+      "kind": "portal",
+      "label": "一日游",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        },
+        {
+          "url": "http://localhost:3000/__wxa__/proxy/https/wx.t.17u.cn/wlfrontend/miniprogram/track/getTrackEvents",
+          "status": 403
+        }
+      ],
+      "current": {
+        "webviewId": 3,
+        "path": "page/home/webview/webview",
+        "query": {
+          "isRdUserId": "1",
+          "src": "[外部网页地址，省略查询参数]",
+          "fromWebviewId": "wv_XUWMEPiT_1796788683978"
+        },
+        "frameName": "wxa-webview-3"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js",
+          "page/scenery/app-service.js",
+          "page/top/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": [
+          "page/scenery/app-service.js",
+          "page/top/app-service.js"
+        ]
+      },
+      "visibleText": "",
+      "embedded": [
+        {
+          "url": "https://wx.17u.cn/localactivity/dayTrip/list",
+          "text": "/dayTrip/detail\n/photoTravel/detail\n北京出发\n目的地/景点/娱乐\n搜索\n超低折扣\n天安门广场\n红墙金瓦诉说千年故事\n91%选择\n恭王府\n一座恭王府，半部清代史\n天坛公园\n明清帝王祭天所在\n北海公园\n白塔倒映碧波荡漾\n景山公园\n故宫最佳观赏地\n香山公园\n日照香炉生紫烟\n雍和宫\n龙潜福地，佛教圣殿\n什刹海\n历史现代时空交互\n北京环球影城\n电影世界，在此成真\n北京天文馆\n探索宇宙的奥秘\n古北水镇\n长城脚下的星空小镇\n中国科学技术馆\n十大科技旅游基地\n首都博物馆\n全国科普教育基地\n门票+讲解\n4.6分\n已售1.9万+份\n北京中国国家博物馆+劳动人民文化宫深度线路精讲服务  含门票预约+可选3小时古代中国馆趣味精讲文化之旅\n¥\n38\n/人\n起\n满200减10元\n门票+讲解\n4.9分\n已售7.9万+份\n故宫博物院（故宫）深度线路精讲服务  赠耳麦·甄嬛传同款打卡点·鸿儒说·3小时精讲·可选18人小团\n¥\n96\n/人\n起\n已减10元\n漫步游\n4.5分\n已售9.3千+份\n北京中国国家博物馆  可选毛纪、大会堂含入馆、讲解大咖导师讲解\n¥\n27\n/人\n起\n满400减30元\n门票+讲解\n4.8分\n已售7.1千+份\n北京中国国家博物馆深度线路精讲服务  含门票预约·可选10人精品小团·国博3小时精讲\n¥\n98\n/人\n起\n满100减5元\n门票+讲解\n5.0分\n已售3.8千+份\n北京故宫博物院（故宫）深度线路精讲服务  配无线耳麦·3小时大咖讲解·可选9人小团·揭秘紫禁城\n¥\n96\n/人\n起\n满100减5元\n综合排序\n景点/主题\n日期/时段\n线路玩法\n筛选\n可订今日\n门票+讲解\n夜游\n提前1天免费退\n无购物\n无自费\n含门票\n不用早起\n免费地图\n上门接送\n历史遗迹\n园林古镇\n亲子游\n北京出发\n八达岭长城+颐和园+圆明园拼车一日游【赠长城纪念币◇五环内可接◇可看升旗◇免费耳麦◇可选25人团】\n可订明日\n提前1天免费退\n立即确认\n拼车游\n上门接\n导游讲解\n优质导游\n无购物\n历史遗迹\n亲子游\n5.0\n分\n“ \n导游服务佳，讲解生动有趣。\n”\n¥\n88\n/人\n起\n北京出发\n故宫博物院（故宫）深度线路精讲服务【赠耳麦·甄嬛传同款打卡点·鸿儒说·3小时精讲·可选18人小团】\n可订明日\n深度游\n不用早起\n中级导游\n优质导游\n无购物\n无自费\n历史遗迹\n亲子游\n4.9\n分\n“"
+        }
+      ],
+      "renderErrors": [],
+      "status": "rendered",
+      "screenshot": "logs/loading-audit/section-portal-一日游.png",
+      "assessment": "仅验证入口与展示，没有完成后台账号、预订、支付等业务流程。",
+      "statusLabel": "展示页可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:57:58.918Z",
+      "kind": "portal",
+      "label": "跟团游",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/home/webview/webview",
+        "query": {
+          "isSocket": "pezde9teupfzdc1fr5bu9wxbjczibbic",
+          "src": "[外部网页地址，省略查询参数]"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "",
+      "embedded": [
+        {
+          "url": "https://m.ly.com/tourism/groupTour",
+          "text": "广告\n国内跟团游\n国际跟团游\n中国港澳台\n私家团\n独立成团\n自由行\n行程任选\n上海出发\n云南\n阿勒泰市\n西安\n成都\n哈尔滨\n三亚\n北京\n新疆\n西双版纳\n黄山\n云南\n阿勒泰市\n西安\n成都\n哈尔滨\n三亚\n北京\n新疆\n西双版纳\n黄山\n出发日期可选\n游玩天数可选\n查询\n省心省钱 · 快乐旅行\n精打细算 · 不如直奔真划算\n苏州出发\n编号 43920\n4天3晚·臻品江南 | 上海+苏州+乌镇+绍兴+杭州 | 跟团游\n4钻\n1 人可订\n 赠西栅提灯走桥&杭州茶歇，平日加赠西塘游船和汉服体验 4钻酒店，含自助早，甄选行程，餐标40元 上海外滩&苏州狮子林&乌镇西栅&杭州西湖\n￥\n940\n起/人\n查看详情\n上海出发\n编号 1505994\n2天1晚·扬州瘦西湖+东关街+个园丨5钻酒店丨25人小团丨跟团游\n5钻\n1 人可订\n 赏千秋粉黛演出/品尝富春早茶/住精选5钻酒店/享酒店自助早餐\n￥\n717\n起/人\n查看详情\n成都参团\n编号 21077\n3天2晚·【成都出发】可选高铁团+九寨沟+黄龙+都江堰or熊猫谷跟团游\n3钻\n无购物\n 2+1保姆大巴或动车往返（已含动车票）享藏式土火锅 连住2晚九寨沟低海拔酒店，多种档次可选； AB大巴团（三环内免费接）CDEF高铁团\n￥\n计价中\n起/人\n查看详情\n怎么玩 玩什么\n新疆\n青甘\n贵州\n内蒙古\n青岛\n四川\n北京\n张家界\n西双版纳\n重庆\n三亚\n陕西\n江苏\n江西\n桂林\n福建\n阿勒泰\n禾木风景区·自然山水·喀纳斯景区\n8天7晚·【冬游喀纳斯】乌鲁木齐+阿勒泰+禾木+赛里木湖+布尔津拼小团\n4.9分\n元旦\n春节\n赏秋\n滑雪\n免费接送机\n￥\n计价中\n起/人\n8天7晚·【雪季热款闭眼冲】北疆阿勒泰6人小团丨喀纳斯+禾木+赛里木湖\n4.8分\n元旦\n春节\n赏秋\n滑雪\n赠旅行保障\n￥\n计价中\n起/人\n南疆环线\n喀拉库勒湖·班迪尔蓝湖·白沙湖\n8天7晚·6人小团【帕米尔奇遇】白沙湖+盘龙古道+慕士塔格+喀什+塔县\n4.2分\n元旦\n春节\n免费接送机\n管家服务\n家庭游\n￥\n计价中\n起/人\n7天6晚·6人小团【帕米尔奇遇】白沙湖+盘龙古道+慕士塔格\n4.2分\n元旦\n春节\n免费接送机\n管家服务\n家庭游\n￥\n计价中\n起/人\n喀什线\n喀拉库勒湖·班迪尔蓝湖·红其拉甫国门\n8天7晚·6人小团【帕米尔奇遇】白沙湖+盘龙古道+慕士塔格+喀什+塔县\n4.2分\n元旦\n春节\n免费接送机\n管"
+        }
+      ],
+      "renderErrors": [],
+      "status": "rendered",
+      "screenshot": "logs/loading-audit/section-portal-跟团游.png",
+      "assessment": "仅验证入口与展示，没有完成后台账号、预订、支付等业务流程。",
+      "statusLabel": "展示页可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:58:09.908Z",
+      "kind": "portal",
+      "label": "周边游",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        },
+        {
+          "url": "http://localhost:3000/__wxa__/proxy/https/wx.t.17u.cn/wlfrontend/miniprogram/track/getTrackEvents",
+          "status": 403
+        }
+      ],
+      "current": {
+        "webviewId": 3,
+        "path": "page/home/webview/webview",
+        "query": {
+          "needwrap": "1",
+          "src": "[外部网页地址，省略查询参数]",
+          "fromWebviewId": "wv_97bf5DgX_1796788695234"
+        },
+        "frameName": "wxa-webview-3"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js",
+          "page/scenery/app-service.js",
+          "page/top/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": [
+          "page/scenery/app-service.js",
+          "page/top/app-service.js"
+        ]
+      },
+      "visibleText": "",
+      "embedded": [
+        {
+          "url": "https://open.weixin.qq.com/connect/oauth2/authorize",
+          "text": "Oops! Something went wrong:("
+        }
+      ],
+      "renderErrors": [],
+      "status": "embedded-service-error",
+      "screenshot": "logs/loading-audit/section-portal-周边游.png",
+      "assessment": "H5 OAuth 页面返回 Oops! Something went wrong:(，另有 403。",
+      "statusLabel": "外嵌网页服务/授权错误"
+    },
+    {
+      "checkedAt": "2026-12-09T03:58:10.213Z",
+      "kind": "portal",
+      "label": "免押租车",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/home/webview/webview",
+        "query": {
+          "src": "[外部网页地址，省略查询参数]"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "",
+      "embedded": [
+        {
+          "url": "https://open.weixin.qq.com/connect/oauth2/authorize",
+          "text": "Oops! Something went wrong:("
+        }
+      ],
+      "renderErrors": [],
+      "status": "embedded-service-error",
+      "screenshot": "logs/loading-audit/section-portal-免押租车.png",
+      "assessment": "H5 OAuth 页面返回 Oops! Something went wrong:(。",
+      "statusLabel": "外嵌网页服务/授权错误"
+    },
+    {
+      "checkedAt": "2026-12-09T03:58:21.133Z",
+      "kind": "portal",
+      "label": "演出赛事",
+      "pageErrors": [
+        "Object"
+      ],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Refused to set unsafe header \"Cookie\"",
+        "[allBridge-1.8.10-h5] api:  hideShareMenu node:  error:  {name: undefined, message: AllBridge: h5环境尚未实现hideShareMenu方法, stack: undefined}",
+        "Refused to set unsafe header \"Cookie\"",
+        "Refused to set unsafe header \"Cookie\"",
+        "Refused to set unsafe header \"Cookie\"",
+        "Refused to set unsafe header \"Cookie\"",
+        "Refused to set unsafe header \"Cookie\""
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/home/webview-ac/webview-ac",
+        "query": {
+          "src": "[外部网页地址，省略查询参数]",
+          "wxrefid": "2000215827"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "",
+      "embedded": [
+        {
+          "url": "https://wx.17u.cn/allticket/web/channelHome",
+          "text": "全球\n演出免费看\n搜索\n精选\n电竞赛事\n演唱会\nLivehouse\n音乐节\n更多\n演出能量站\n演出免费看\n去看看\n演唱会抢房\n订演出周边酒店\n报销演出票\n同程请你看演出\n精彩演出\n全部日期\n筛选\n3\n突然好想你·我们的爱·后来 流行金曲沉浸式演唱会\n12.09-12.17\n北京市.三里屯·爱乐汇艺术空间\n￥100起\n三里屯经典民谣专场沉浸式演唱会 晚风赴一场民谣旧约\n12.10-12.29\n北京市.三里屯·爱乐汇艺术空间\n￥100起\n2026和平精英全球总决赛线下观赛派对\n12.11-12.13\n成都市.成都量子介英雄电竞中心\n￥19.9起\n【33周年纪念】“海阔天空”纪念beyond黄家驹金曲沉浸式演唱会\n12.11-01.01\n北京市.三里屯·爱乐汇艺术空间\n￥100起\n《叛逆的老登》青春超燃演唱会——黑河站\n12.11\n黑河市.黑河工人文化宫\n￥39起\n《叛逆的老登》青春超燃演唱会—郑州站\n12.11\n郑州市.中州影剧院\n￥39.9起\n经典回响追忆家驹beyond金曲演唱会——贵阳站\n12.11\n贵阳市.贵阳大剧院\n￥39.9起\nA Night of Winter Wishes 关浩德 Walter Kwan 个人演唱会\n12.11\n广州市.广州红线女大剧院\n￥178起\n“热爱且擅长”金池沈阳演唱会\n12.12\n沈阳市.盛京大剧院\n￥180起\n金润吉“金声之年”2026 演唱会-北京站\n12.12\n北京市.北京华侨城大剧院\n￥280起\n「笑傲江湖 · 万事如意」—— 经典武侠影视金曲演唱会\n12.12\n北京市.三里屯·爱乐汇艺术空间\n￥100起\n“真的爱你”致敬BEYOND·黄家驹33周年演唱会\n12.12\n苏州市.橙天嘉禾剧场\n￥50起\n《叛逆的老登》青春超燃演唱会—阜阳站\n12.12\n阜阳市.阜阳大剧院\n￥39.9起\n《叛逆的老登》青春超燃演唱会—开封站\n12.12\n开封市.开封亿多城市剧院\n￥39.9起\n《我只在乎你》——陈佳 2026 邓丽君经典金曲专场演唱会\n12.12\n武汉市.湖北剧院\n￥99起\n《老歌不烧心》金曲狂欢演唱会\n12.12\n晋中市.晋中大剧院\n￥52.88起\n《漂洋过海来看你》致敬经典老歌演唱会—一人一首成名曲\n12.12\n新乡市.平原文化艺术中心\n￥58起\n《漂洋过海来看你》·致敬经典老歌演唱会一人一首成名曲 襄阳站\n12.12\n襄"
+        }
+      ],
+      "renderErrors": [],
+      "status": "rendered-with-errors",
+      "screenshot": "logs/loading-audit/section-portal-演出赛事.png",
+      "assessment": "演出列表可见；仍有 H5 桥 hideShareMenu 未实现等错误。",
+      "statusLabel": "显示但有错误"
+    },
+    {
+      "checkedAt": "2026-12-09T03:58:21.487Z",
+      "kind": "portal",
+      "label": "电影票",
+      "pageErrors": [
+        "Failed to set a named property 'href' on 'Location': The current window does not have permission to navigate the target frame to 'https://m.ly.com/blackwhalev2/movie/index?[query omitted]'."
+      ],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 403 ()",
+        "Failed to load resource: the server responded with a status of 403 ()",
+        "Unsafe attempt to initiate navigation for frame with origin 'http://localhost:3000' from frame with URL 'https://m.ly.com/blackwhalev2/movie/index?[query omitted]'. The frame attempting navigation is targeting its top-level window, but is neither same-origin with its target nor has it received a user gesture. See https://www.chromestatus.com/feature/5851021045661696.\n"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        },
+        {
+          "url": "https://wx.17u.cn/membercenterwechatv2/multiblackwhale/vip/memberVipInfo",
+          "status": 403
+        },
+        {
+          "url": "https://wx.17u.cn/membercenterwechatv2/multiblackwhale/membercenternew/getHeadBannerInfo",
+          "status": 403
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/home/webview/webview",
+        "query": {
+          "src": "[外部网页地址，省略查询参数]",
+          "isRdUserId": "1",
+          "needSectoken": "1"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "",
+      "embedded": [
+        {
+          "url": "https://m.ly.com/blackwhalev2/movie/index",
+          "text": "北京\n欢迎来龙餐馆\n\n定位服务未开启\n\n已为您选择默认城市，您可开启定位\n\n去开启\n\n电影盲盒\n\n权益盲盒\n\n限时领券\n\n免票券\n\n全部\n\n暂无评分\n\n复仇者联盟5\n\n预售\n暂无评分\n\n泥面人\n\n购票\n暂无评分\n\n王俊凯“当·潮汐漫溢”演唱会\n\n预售\n评分9.6\n\n神探之痕迹\n\n购票\n暂无评分\n\n喜欢了你一整个青春\n\n购票\n暂无评分\n\n生化危机：爆发夜\n\n购票\n暂无评分\n\n魔法秘境\n\n购票\n暂无评分\n\n悲惨世界\n\n购票\n暂无评分\n\n西游记之真假美猴王\n\n购票\n暂无评分\n\n饥饿游戏：收获日出\n\n购票\n暂无评分\n\n偷偷藏不住\n\n预售\n暂无评分\n\n蛛楼\n\n购票\n评分9.1\n\n什么意思夫妇\n\n购票\n评分9.7\n\n欢迎来龙餐馆\n\n购票\n暂无评分\n\n指尖谋杀\n\n购票\n暂无评分\n\n火拼\n\n购票\n评分9.7\n\n八仙！\n\n购票\n暂无评分\n\n请不走的门神\n\n购票\n暂无评分\n\n沙丘3\n\n预售\n暂无评分\n\n戴高乐之战：淬炼时代\n\n预售\n暂无评分\n\n黑楼凶魂\n\n购票\n暂无评分\n\n灰耳朵也是勇士\n\n预售\n暂无评分\n\n心迷宫之三重罪\n\n购票\n评分8.9\n\n悲伤逆流成河\n\n购票\n评分9.5\n\n珠穆朗玛：云中彼岸\n\n购票\n评分9.5\n\n空枪\n\n购票\n暂无评分\n\n试探\n\n购票\n暂无评分\n\n编个丈夫\n\n购票\n评分9.0\n\n痴迷\n\n购票\n暂无评分\n\n蔓延\n\n购票\n暂无评分\n\n时间里的爱人\n\n购票\n暂无评分\n\n阴阳路惊魂\n\n购票\n评分9.3\n\n小猪佩奇·完美假期\n\n购票\n暂无评分\n\n目击者约瑟芬\n\n购票\n暂无评分\n\n二十四味\n\n购票\n暂无评分\n\n无可替代的你\n\n购票\n评分8.8\n\n沙丘2\n\n购票\n评分5.2\n\n民宿惊魂\n\n购票\n评分9.5\n\n小羊肖恩3：怪兽来袭\n\n购票\n评分8.1\n\n我们仅有一次的人生\n\n购票\n暂无评分\n\n循环街区\n\n购票\n暂无评分\n\n乌龙镇\n\n购票\n暂无评分\n\n七犬特攻·沙漠惊天\n\n购票\n评分9.0\n\n四渡\n\n购票\n暂无评分\n\n顾炎武\n\n购票\n暂无评分\n\n马兰花开的声音\n\n购票\n评分9.3\n\n奥德赛\n\n购票\n评分7.8\n\n沙丘\n\n购票\n暂无评分\n\n我没错！\n\n购票\n暂无评分\n\n沧海琴声\n\n预售\n\n全部\n\n2584人想看\n\n通灵惊魂\n\n12月11日\n\n预售\n1576人想看\n\n戴高乐之战：淬炼时代\n\n12月11日\n\n预售\n12.5w人想看\n\n王俊凯“当·潮汐漫溢”演唱会\n\n12月12日\n\n预"
+        }
+      ],
+      "renderErrors": [],
+      "status": "rendered-with-errors",
+      "screenshot": "logs/loading-audit/section-portal-电影票.png",
+      "assessment": "影片列表可见；仍有 403 和浏览器禁止跨 frame 导航的错误。",
+      "statusLabel": "显示但有错误"
+    },
+    {
+      "checkedAt": "2026-12-09T03:58:32.338Z",
+      "kind": "portal",
+      "label": "港澳酒店",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Error: MiniProgramError\n{\"error\":true,\"errorCode\":\"NOT_LOGIN\",\"errorMessage\":\"没有登录\",\"url\":\"https://quic-hotel.17u.cn/api/sub/flow/collect/pricedown\",\"__serviceErr__\":true,\"statusCode\":200,\"retryCount\":0,\"requestChannel\":\"http\",\"key_statusCode\":200,\"__isBusinessError\":true}\n    at Object.errorReport (http://localhost:3000/__baselib__/WAServiceMainContext.js:1:214303)\n    at thirdErrorReport (http://localhost:3000/__baselib__/WAServiceMainContext.js:1:213256)\n    at Object.thirdErrorReport (http://localhost:3000/__baselib__/WAServiceMainContext.js:1:217830)\n    at i (http://localhost:3000/__baselib__/WASubContext.js:1:160413)\n    at Object.cb (http://localhost:3000/__baselib__/WASubContext.js:1:156978)\n    at ee._privEmit (http://localhost:3000/__baselib__/WASubContext.js:1:102451)\n    at ee.emit (http://localhost:3000/__baselib__/WASubContext.js:1:102742)\n    at http://localhost:3000/__baselib__/WASubContext.js:1:103524\n    at o (http://localhost:3000/__baselib__/WASubContext.js:1:110929)\n    at Qe (http://localhost:3000/__baselib__/WASubContext.js:1:111005)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/hotel/pages/sky/list/index",
+        "query": {
+          "__method__": "push",
+          "__preloadType__": "1",
+          "__referer__": "page%2Fhome%2Findex%2Findex",
+          "__routeIndex__": "2",
+          "ch": "GJhotel_shouye01_184",
+          "city": "110019170",
+          "if": "5012157",
+          "isOutLand": "1",
+          "isSkyline": "true",
+          "ref": "wxqbh5"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js",
+          "page/hotel/pages/common/app-service.js",
+          "page/hotel/pages/sky/list/app-service.js",
+          "page/hotel/pages/sky/commonlist/app-service.js",
+          "page/hotel/asyncmod/app-service.js",
+          "page/hotel/pages/sky/detail/app-service.js"
+        ],
+        "runtimeErrors": [
+          "[object Object]"
+        ],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData",
+          "getConnectedWifi",
+          "getLocalIPAddress",
+          "checkIsSupportSoterAuthentication",
+          "getHCEState"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": [
+          "page/hotel/pages/common/app-service.js",
+          "page/hotel/pages/sky/list/app-service.js",
+          "page/hotel/pages/sky/commonlist/app-service.js",
+          "page/hotel/asyncmod/app-service.js",
+          "page/hotel/pages/sky/detail/app-service.js"
+        ]
+      },
+      "visibleText": "\n澳门\n\n入\n离\n12-09\n12-10\n间数\n1\n人数\n1\n搜酒店/地点/品牌/设施\n看过/收藏\n\n地图\n智能排序\n\n区域位置\n\n价格钻级\n\n筛选\n\n暂无结果\n酒店走丢了,请刷新后重试\n再试一次",
+      "embedded": [],
+      "renderErrors": [],
+      "status": "rendered-with-errors",
+      "screenshot": "logs/loading-audit/section-portal-港澳酒店.png",
+      "assessment": "列表框架可见，后台返回 NOT_LOGIN，页面显示暂无结果/请重试。",
+      "statusLabel": "显示但有错误"
+    },
+    {
+      "checkedAt": "2026-12-09T03:58:32.724Z",
+      "kind": "portal",
+      "label": "保险服务",
+      "pageErrors": [
+        "Cannot read properties of undefined (reading 'replace')",
+        "(intermediate value)(...) is not a function"
+      ],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/home/webview/webview",
+        "query": {
+          "src": "[外部网页地址，省略查询参数]"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "",
+      "embedded": [
+        {
+          "url": "https://www.tongchengbx.com/cszy/apphome",
+          "text": "同程保代商城\n\n延误险\n夏季热销\n环球游\n延误险\n夏季热销\n\n客服\n\n热搜：\n\n夏季热销\n\n航空意外险\n\n境外旅游\n\n入境游\n\n出境保险\n\n0份\n保障中 >\n0份\n累计保障 >\n\n个性化优选，让您的保障更贴心\n\n不容错过的热门保险产品\n\n热销\n\n交通出行\n\n境内保障\n\n境外保障\n\n全年保障\n\n太平洋保险\n\n同程保·全球千万航意险\n\n不限飞行次数\n\n最高1000万航空意外保障\n\n10天/1年可选\n\n20元\n\n太平洋保险\n\n同程保·全球无忧旅意险\n\n全球游旅意险\n\n21元\n\n苏黎世保险\n\n苏黎世保险“万国游踪”境外旅行险（互联网专属）（全球版-航延升级）\n\n航延升级\n\n境外医疗\n\n全球紧急援助服务\n\n财务损失\n\n行程变更\n\n108元\n\n太平洋保险\n\n同程保专属境内旅意险\n\n国内游精选推荐\n\n89元\n\n大牌保司的合作，让选择更具可靠性\n\n累积成就信赖，实力诠释专业\n\n投保用户\n\n1亿+\n\n生成保单\n\n5亿+\n\n累计保费\n\n100亿+\n\n成功理赔\n\n2000万+次\n\n股票代码：0780.HK 同程旅行旗下保险代理平台\n\n本页面及所有保险产品的销售、理赔等辅助均由\n\n同程保险代理有限公司提供。\n\n隐私政策  |  信息披露  |  产品披露  |  意见反馈  |  公告\n\n首页\n\n产品\n\n服务\n\n我的"
+        }
+      ],
+      "renderErrors": [],
+      "status": "rendered-with-errors",
+      "screenshot": "logs/loading-audit/section-portal-保险服务.png",
+      "assessment": "保险产品页可见，仍记录网页脚本异常；没有投保或账号业务验证。",
+      "statusLabel": "显示但有错误"
+    },
+    {
+      "checkedAt": "2026-12-09T03:58:43.531Z",
+      "kind": "portal",
+      "label": "旅途好物",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Framing 'https://wx.17u.cn/' violates the following report-only Content Security Policy directive: \"frame-ancestors 'self'\". The violation has been logged, but no further action has been taken.\n",
+        "Framing 'https://wx.17u.cn/' violates the following report-only Content Security Policy directive: \"frame-ancestors 'self'\". The violation has been logged, but no further action has been taken.\n",
+        "Refused to display 'https://wx.17u.cn/' in a frame because it set 'X-Frame-Options' to 'sameorigin'."
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/home/webview/webview",
+        "query": {
+          "needxcxauth": "1",
+          "src": "[外部网页地址，省略查询参数]"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "",
+      "embedded": [
+        {
+          "url": "chrome-error://chromewebdata/",
+          "text": "wx.17u.cn refused to connect."
+        }
+      ],
+      "renderErrors": [],
+      "status": "rendered",
+      "screenshot": "logs/loading-audit/section-portal-旅途好物.png",
+      "assessment": "仅验证入口与展示，没有完成后台账号、预订、支付等业务流程。",
+      "statusLabel": "展示页可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:58:43.966Z",
+      "kind": "portal",
+      "label": "短租",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/home/webview/webview",
+        "query": {
+          "src": "[外部网页地址，省略查询参数]"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "",
+      "embedded": [
+        {
+          "url": "https://x.elong.com/minsu/minsuhome",
+          "text": "\n国内\n港澳台\n海外\n成都\n附近短租\n12月9日\n请确认入离日期\n\n今天入住\n5晚\n12月14日\n周一退房\n户型/预算\n试试搜小区/地铁/商圈\n春熙路\n成都金融城双子塔\n中国西部国际博览城\n东郊记忆\n五粮液文化体育中心\n成都东站\n春熙路步行街\n成都南站\n成都双流国际机场\n成都天府国际机场\n搜索房源\n免中介费\n品质服务\n灵活租期\n户型预算\n户型\n可多选\n1室\n2室\n3室\n4室\n5室\n6室及以上\n多晚总价\n总价\n¥0-不限\n¥1000以下\n¥1000-2000\n¥2000-3000\n¥3000-4000\n¥4000-5000\n¥5000-6000\n¥6000-8000\n¥8000以上\n重置\n确认"
+        }
+      ],
+      "renderErrors": [],
+      "status": "rendered",
+      "screenshot": "logs/loading-audit/section-portal-短租.png",
+      "assessment": "仅验证入口与展示，没有完成后台账号、预订、支付等业务流程。",
+      "statusLabel": "展示页可见"
+    },
+    {
+      "checkedAt": "2026-12-09T03:58:54.748Z",
+      "kind": "portal",
+      "label": "企业商旅",
+      "pageErrors": [],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResources": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "current": {
+        "webviewId": 2,
+        "path": "page/home/webview/webview",
+        "query": {
+          "src": "[外部网页地址，省略查询参数]"
+        },
+        "frameName": "wxa-webview-2"
+      },
+      "state": {
+        "pageInstance": true,
+        "compiledLoaderInstalled": true,
+        "registered": true,
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "runtimeErrors": [],
+        "unimplementedApis": [
+          "getScreenRecordingState",
+          "getBackgroundFetchData"
+        ],
+        "nativeCalls": [],
+        "newlyLoaded": []
+      },
+      "visibleText": "",
+      "embedded": [
+        {
+          "url": "https://tmc.ly.com/tmcapp/passport/newbuscooperation",
+          "text": "一站式商旅管理服务平台\n助企业省 30% 差旅成本\n\n机票 · 酒店 · 火车 · 用车，一个平台全搞定\n\n员工 0 垫资 · 0 报销 · 对公月结\n联系我们，获取商旅解决方案\n\n差旅顾问 1 个工作日内联系，附赠节省测算报告\n\n联系人\n手机号\n企业名称\n免费获取专属方案\n电话咨询\n添加微信\n\n工作时间 9:00–21:00 · 顾问在线\n\n省钱提效、合规管控，员工超满意\n一站式预订平台\n海量资源 · 协议价直省\n免垫资免报销\n对公支出 · 出行体验佳\n属地化精细服务\n全球多点 · 个性化保障\n自动化业务流转\n全流程线上打通\n对公灵活结算\n财务省心 · 资金灵活\nAI 智慧化管控\n数据分析 · AI 智慧管理\n\n同程商旅 · 同程旅行旗下企业差旅平台"
+        }
+      ],
+      "renderErrors": [],
+      "status": "rendered",
+      "screenshot": "logs/loading-audit/section-portal-企业商旅.png",
+      "assessment": "仅验证入口与展示，没有完成后台账号、预订、支付等业务流程。",
+      "statusLabel": "展示页可见"
+    }
+  ],
+  "summary": {
+    "panel-rendered": 6,
+    "rendered": 13,
+    "blank-or-render-failed": 3,
+    "embedded-service-error": 5,
+    "rendered-with-errors": 5,
+    "no-page-transition": 2,
+    "authentication-required": 1
+  }
+}

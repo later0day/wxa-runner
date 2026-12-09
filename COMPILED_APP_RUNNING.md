@@ -121,3 +121,9 @@ pnpm test:miniapp:navigation
 真实点击脚本 `pnpm test:miniapp:navigation` 已验证：首页进入城市页 → 可见的热门城市列表 → 选择上海返回酒店面板 → 再次进入 → 选择深圳返回。断言包含可见布局、页面路由、选中城市更新和渲染错误记录；不能只检查地址或 DOM 中存在“北京”文字。修复后直达检查也改成检查可见城市列表。复现及复测记录见 `reports/compiled-app/city-navigation-2026-12-09.json`，截图位于 `logs/miniapp/city-navigation-北京.png`、`logs/miniapp/city-navigation-上海.png`。
 
 本次修复后的全量回归：87 个测试文件、1107 项全部通过，0 失败、0 跳过；包含 7 项发布包 E2E 和 10 项测试 API E2E。构建、lint 通过。日志见 `logs/white-screen/regression.log`；1107 项是运行器回归，不能据此把全部业务页或真实账号业务标为已验证。
+
+## 全局分包与板块加载审计
+
+2026-12-09 完成 127 个加载单元的隔离执行、527 个页面资源检查和 35 个真实 UI 入口巡检。补齐同步跨包 require、分包别名注入，以及执行失败误报成功/无法重试的问题。逐包完整通过由 110 个提升到 118 个；保留 9 个未通过项。运行器全量 87 文件、1112 项测试通过，不代表所有业务功能通过。
+
+每个包、每个入口的实际结果、剩余路径错误、空页面、登录/H5 错误与独立包限制见 [完整加载审计](reports/compiled-app/LOADING_AUDIT_2026-12-09.md)。复跑：`pnpm test:miniapp:loading`、`pnpm test:miniapp:sections`；这两个命令在仍有未通过项时返回非零退出码。
