@@ -1,0 +1,150 @@
+The CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.
+
+ RUN  v1.6.1 /root/wxa/wxa-runner
+
+ ✓ tests/unit/fileStore.test.ts  (33 tests) 12ms
+ ✓ tests/unit/sdkStubs.test.ts  (8 tests) 30ms
+ ✓ tests/unit/consoleForwarder.test.ts  (5 tests) 7ms
+ ✓ tests/unit/audio.test.ts  (9 tests) 10ms
+ ✓ tests/unit/picker.test.ts  (15 tests) 14ms
+ ✓ tests/unit/subpackages.test.ts  (21 tests) 15ms
+ ✓ tests/unit/hmr.test.ts  (21 tests) 7ms
+ ✓ tests/unit/compiledChunks.test.ts  (3 tests) 4ms
+stderr | tests/unit/weixinJSContext.test.ts > WeixinJSContext 销毁子上下文 > 销毁业务子上下文时移除 iframe、宿主注销它的窗口并回调
+[wxa-runner] 找不到 JS 上下文 2
+
+ ✓ tests/unit/proxyFetch.test.ts  (20 tests) 25ms
+ ✓ tests/unit/viewer/proxy.test.ts  (18 tests) 14ms
+ ✓ tests/unit/weixinJSContext.test.ts  (20 tests) 25ms
+ ✓ tests/unit/compiledRequires.test.ts  (6 tests) 23ms
+ ✓ tests/unit/codeApi.test.ts  (5 tests) 312ms
+stderr | tests/unit/runtime.test.ts > ApiRegistry > 未实现的 API 上报调用来源，渲染层先调用过不影响之后逻辑层调用的上报
+[wxa-runner] wx.getVolume 尚未实现，返回默认成功 {}
+
+stderr | tests/unit/runtime.test.ts > ApiRegistry > 基础库内部的上报类接口和 mock 过的 API 不算未实现
+[wxa-runner] wx.addPhoneContact 尚未实现，返回默认成功 {}
+
+ ✓ tests/unit/runtime.test.ts  (21 tests) 63ms
+ ✓ tests/unit/networkTransport.test.ts  (9 tests) 107ms
+ ✓ tests/unit/map.test.ts  (5 tests) 96ms
+ ✓ tests/unit/viewer/boundary.test.ts  (6 tests) 119ms
+ ✓ tests/unit/extractor.test.ts  (28 tests) 83ms
+ ✓ tests/unit/project.test.ts  (19 tests) 109ms
+ ✓ tests/unit/gameImport.test.ts  (4 tests) 412ms
+stdout | tests/unit/mockMirror.test.ts > 在 Network 面板里显示被拦截的请求 > 被拦截的 wx.request 交给 onMocked 显示，小程序拿到的是同一个响应；经代理转发的请求不交给它
+[wxa-runner] 拦截请求 POST https://api.example.com/api/order（POST **/api/order）
+
+ ✓ tests/unit/mockMirror.test.ts  (11 tests) 218ms
+ ✓ tests/unit/compiledOptions.test.ts  (6 tests) 69ms
+ ✓ tests/unit/tabBarView.test.ts  (6 tests) 40ms
+ ✓ tests/integration/wechatDiagnostics.test.ts  (4 tests) 251ms
+ ✓ tests/unit/networkPanel.test.ts  (5 tests) 10ms
+ ✓ tests/unit/viewer/page.test.ts  (25 tests) 529ms
+ ✓ tests/unit/customTabBar.test.ts  (6 tests) 171ms
+ ✓ tests/unit/compiledImport.test.ts  (7 tests) 879ms
+ ✓ tests/integration/proxy.test.ts  (10 tests) 652ms
+ ✓ tests/integration/devtoolsLogin.test.ts  (14 tests) 637ms
+ ✓ tests/integration/realLogin.test.ts  (11 tests) 600ms
+ ✓ tests/unit/apis.test.ts  (42 tests) 705ms
+ ✓ tests/unit/playwrightRequest.test.ts  (4 tests) 35ms
+ ✓ tests/unit/playwrightServer.test.ts  (2 tests) 6ms
+stdout | tests/unit/setup.test.ts > setup 拦截请求 > 小程序请求被拦截的接口时，拿到 setup 给定的响应
+[wxa-runner] 拦截请求 POST https://api.example.com/api/seed/fmmatch/auth/login?from=launch（POST **/auth/login）
+
+stdout | tests/unit/setup.test.ts > setup 拦截请求 > 函数形式的拦截按请求内容返回响应，可以指定状态码
+[wxa-runner] 拦截请求 POST https://api.example.com/api/seed/fmmatch/auth/login（**/auth/login）
+
+stdout | tests/unit/setup.test.ts > setup 拦截请求 > * 只匹配一段路径，** 匹配任意层级
+[wxa-runner] 拦截请求 GET https://api.example.com/v1/user（https://api.example.com/*/user）
+
+ ✓ tests/unit/cliNodeVersion.test.ts  (2 tests) 265ms
+stdout | tests/unit/setup.test.ts > setup 拦截请求 > 拦截规则的 body 是 ArrayBuffer 或 Uint8Array（包括 Node 的 Buffer）时，小程序按 arraybuffer 请求拿到同样的字节
+[wxa-runner] 拦截请求 GET https://cdn.example.com/avatar.png（**/avatar.png）
+
+stdout | tests/unit/setup.test.ts > setup 拦截请求 > 拦截规则的 body 是 ArrayBuffer 或 Uint8Array（包括 Node 的 Buffer）时，小程序按 arraybuffer 请求拿到同样的字节
+[wxa-runner] 拦截请求 GET https://api.example.com/user.pb（**/user.pb）
+
+ ✓ tests/unit/media.test.ts  (2 tests) 8ms
+ ✓ tests/unit/requestLog.test.ts  (2 tests) 6ms
+stdout | tests/unit/setup.test.ts > setup 拦截请求 > 小程序按 arraybuffer 请求、拦截规则给的是对象时，拿到 JSON 文本的 UTF-8 字节
+[wxa-runner] 拦截请求 GET https://api.example.com/config（**/config）
+
+stdout | tests/unit/setup.test.ts > setup 拦截请求 > 拦截规则的 body 是二进制（如读进来的 JSON 文件）、小程序按默认的文本请求时，拿到解码后的文本
+[wxa-runner] 拦截请求 GET https://api.example.com/config（**/config）
+
+stdout | tests/unit/setup.test.ts > setup 拦截请求 > 拦截规则可以模拟网络延迟，响应过了指定时间才到
+[wxa-runner] 拦截请求 POST https://api.example.com/api/seed/fmmatch/auth/login（POST **/auth/login）
+
+stdout | tests/unit/setup.test.ts > setup 拦截请求 > delay 为 0 的拦截规则正常响应
+[wxa-runner] 拦截请求 GET https://api.example.com/api/seed/fmmatch/auth/login（**/auth/login）
+
+stdout | tests/unit/setup.test.ts > setup 拦截请求 > 延迟中的请求被 abort 时以失败结束
+[wxa-runner] 拦截请求 GET https://api.example.com/api/seed/fmmatch/auth/login（**/auth/login）
+
+stdout | tests/unit/setup.test.ts > setup 拦截请求 > run 里也能添加拦截
+[wxa-runner] 拦截请求 GET https://api.example.com/me（GET https://api.example.com/me）
+
+ ✓ tests/unit/setup.test.ts  (24 tests) 819ms
+ ✓ tests/unit/compiler.test.ts  (11 tests) 1069ms
+ ✓ tests/integration/cli.test.ts  (10 tests) 2619ms
+ ✓ tests/integration/viewerCli.test.ts  (9 tests) 3137ms
+ ✓ tests/unit/conventions.test.ts  (5 tests) 3759ms
+ ✓ tests/unit/watcher.test.ts  (8 tests) 4110ms
+ ✓ tests/unit/viewer/packRoutes.test.ts  (46 tests) 1904ms
+ ✓ tests/unit/builder.test.ts  (28 tests) 4622ms
+ ✓ tests/integration/plugins.test.ts  (8 tests) 2570ms
+ ✓ tests/integration/setup.test.ts  (6 tests) 2301ms
+ ✓ tests/unit/styleMirror.test.ts  (22 tests) 7776ms
+ ✓ tests/integration/viewerServer.test.ts  (12 tests) 5870ms
+ ✓ tests/unit/viewer/pack.test.ts  (34 tests) 5268ms
+ ✓ tests/e2e/compiledPackage.test.ts  (17 tests) 6509ms
+ ✓ tests/integration/devserver.test.ts  (35 tests) 5979ms
+ ✓ tests/integration/devServerExtensions.test.ts  (26 tests) 6824ms
+ ✓ tests/unit/testApiDocs.test.ts  (2 tests) 983ms
+ ✓ tests/integration/developerTicket.test.ts  (14 tests) 17947ms
+ ✓ tests/e2e/chooseImage.test.ts  (18 tests) 8986ms
+ ✓ tests/e2e/media.test.ts  (9 tests) 5436ms
+ ✓ tests/e2e/showcase.test.ts  (18 tests) 10675ms
+ ✓ tests/e2e/hmr.test.ts  (20 tests) 35844ms
+ ✓ tests/e2e/downloadedFiles.test.ts  (11 tests) 9553ms
+ ✓ tests/e2e/restoredDevtools.test.ts  (10 tests) 11815ms
+ ✓ tests/e2e/documentation.test.ts  (20 tests) 25114ms
+ ✓ tests/e2e/testApi.test.ts  (10 tests) 4994ms
+ ✓ tests/e2e/game.test.ts  (10 tests) 874ms
+ ✓ tests/e2e/audioVideo.test.ts  (5 tests) 6456ms
+ ✓ tests/e2e/catalog.test.ts  (5 tests) 11018ms
+ ✓ tests/e2e/uniAppDocs.test.ts  (2 tests) 9766ms
+ ✓ tests/e2e/map.test.ts  (6 tests) 4098ms
+ ✓ tests/e2e/forwardConsole.test.ts  (10 tests) 9057ms
+ ✓ tests/e2e/picker.test.ts  (7 tests) 6608ms
+ ✓ tests/e2e/http-only.test.ts  (2 tests) 2435ms
+ ✓ tests/e2e/viewer.test.ts  (4 tests) 6237ms
+ ✓ tests/e2e/devTools.test.ts  (28 tests) 15998ms
+ ✓ tests/e2e/viewerStatic.test.ts  (3 tests) 3528ms
+ ✓ tests/e2e/plugin.test.ts  (8 tests) 5975ms
+ ✓ tests/e2e/setup.test.ts  (3 tests) 3511ms
+ ✓ tests/e2e/requestStreaming.test.ts  (5 tests) 4243ms
+ ✓ tests/e2e/savedFiles.test.ts  (6 tests) 3181ms
+ ✓ tests/e2e/worker.test.ts  (98 tests) 111488ms
+ ✓ tests/e2e/binary.test.ts  (4 tests) 2351ms
+ ✓ tests/e2e/networkPanel.test.ts  (3 tests) 2666ms
+ ✓ tests/e2e/unimplementedApis.test.ts  (16 tests) 13712ms
+ ✓ tests/e2e/documentationCli.test.ts  (4 tests) 6164ms
+ ✓ tests/e2e/serviceMarket.test.ts  (9 tests) 7878ms
+ ✓ tests/e2e/realm.test.ts  (3 tests) 2252ms
+ ✓ tests/e2e/documentationStyles.test.ts  (4 tests) 6841ms
+ ✓ tests/e2e/webView.test.ts  (4 tests) 2728ms
+ ✓ tests/e2e/sdkStubs.test.ts  (1 test) 1627ms
+ ✓ tests/e2e/customTabBar.test.ts  (21 tests) 15962ms
+ ✓ tests/e2e/componentRefs.test.ts  (1 test) 1663ms
+ ✓ tests/e2e/devtoolsLogin.test.ts  (1 test) 2033ms
+ ✓ tests/e2e/subpackages.test.ts  (21 tests) 16475ms
+ ✓ tests/e2e/realLogin.test.ts  (1 test) 2070ms
+ ✓ tests/e2e/lazyLibFiles.test.ts  (1 test) 449ms
+ ✓ tests/e2e/isolatedContext.test.ts  (3 tests) 11182ms
+ ✓ tests/e2e/serviceGlobals.test.ts  (1 test) 1649ms
+
+ Test Files  96 passed (96)
+      Tests  1168 passed (1168)
+   Start at  19:41:44
+   Duration  232.82s (transform 33.83s, setup 9ms, collect 109.57s, tests 505.23s, environment 15ms, prepare 15.41s)

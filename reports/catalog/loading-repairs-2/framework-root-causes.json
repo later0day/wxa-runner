@@ -1,0 +1,150 @@
+[
+  {
+    "appid": "wxde8ac0a21135c07d",
+    "root": "sgmsc-sub-main/",
+    "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3797:57\n    at /root/wxa/wxa-runner/logs/catalog/probe-remaining.mjs:42:34",
+    "errors": [
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "Cannot read properties of undefined (reading 'Cat')",
+        "stack": "TypeError: Cannot read properties of undefined (reading 'Cat')\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:3460:171)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(sgmsc-sub-main/adapter/monitor/owl.js)>\n    at E (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)\n    at J (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527842)\n    at n (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:526524)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:442:38)\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:3566:382)"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "Cannot read properties of undefined (reading 'openId')",
+        "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "Cannot read properties of undefined (reading 'openId')",
+        "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "Cannot read properties of undefined (reading 'openId')",
+        "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+      }
+    ]
+  },
+  {
+    "appid": "wxde8ac0a21135c07d",
+    "root": "zhenguo/",
+    "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3797:57\n    at /root/wxa/wxa-runner/logs/catalog/probe-remaining.mjs:42:34",
+    "errors": [
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "Cannot read properties of undefined (reading 'perf')",
+        "stack": "TypeError: Cannot read properties of undefined (reading 'perf')\n    at getH5Base (http://localhost:3000/__apps__/wxde8ac0a21135c07d/zhenguo/app-service.js:895:3115)\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/zhenguo/app-service.js:3538:289)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(zhenguo/wp-h5-pages/pages/h5/index.js)>\n    at E (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)\n    at J (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527842)\n    at wrapper (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:996:19)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/zhenguo/app-service.js:3539:107"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "Cannot read properties of undefined (reading 'openId')",
+        "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "Cannot read properties of undefined (reading 'openId')",
+        "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "Cannot read properties of undefined (reading 'openId')",
+        "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "Cannot read properties of undefined (reading 'openId')",
+        "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+      }
+    ]
+  },
+  {
+    "appid": "wxece3a9a4c82f58c9",
+    "root": "pages-pintuan/",
+    "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'toLowerCase')\n    at onError (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3797:57\n    at /root/wxa/wxa-runner/logs/catalog/probe-remaining.mjs:42:34",
+    "errors": [
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "Cannot read properties of undefined (reading 'params')",
+        "stack": "TypeError: Cannot read properties of undefined (reading 'params')\n    at 1JeQ (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:136)\n    at t (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:149)\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:200\n    at args.<computed> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:318:32)\n    at t.O (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:472)\n    at Object.apply (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:324:26)\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:219\n    at chunk.<computed> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:345:36)\n    at n (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:1314)\n    at Proxy.<anonymous> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:351:28)"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "[object Object]"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "Cannot read properties of undefined (reading 'toLowerCase')",
+        "stack": "TypeError: Cannot read properties of undefined (reading 'toLowerCase')\n    at u (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:261:94058)\n    at Object.Zpc5 (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:2780:13731)\n    at o (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:267:162)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:2780:42171\n    at o.O (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:267:484)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:2780:42190\n    at r (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:267:1260)\n    at define.isPage (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:2780:258)\n    at Object.apply (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:464:30)\n    at <require(pages-pintuan/pagesHome/pages/goodsDetail/index.js)>"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "Cannot read properties of undefined (reading 'toLowerCase')",
+        "stack": "TypeError: Cannot read properties of undefined (reading 'toLowerCase')\n    at a (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pintuan-order/app-service.js:273:128103)\n    at Object.hoKf (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pintuan-order/app-service.js:273:90583)\n    at o (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pintuan-order/app-service.js:279:162)\n    at 2qW2 (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pintuan-order/app-service.js:3035:275)\n    at o (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pintuan-order/app-service.js:279:162)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pintuan-order/app-service.js:3035:4804\n    at o.O (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pintuan-order/app-service.js:279:484)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pintuan-order/app-service.js:3035:4823\n    at r (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pintuan-order/app-service.js:279:1260)\n    at define.isPage (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pintuan-order/app-service.js:3035:161)"
+      }
+    ]
+  },
+  {
+    "appid": "wxece3a9a4c82f58c9",
+    "root": "ele-cmp/",
+    "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading '__moduleCache__')\n    at onError (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3797:57\n    at /root/wxa/wxa-runner/logs/catalog/probe-remaining.mjs:42:34",
+    "errors": [
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "Cannot read properties of undefined (reading 'params')",
+        "stack": "TypeError: Cannot read properties of undefined (reading 'params')\n    at 1JeQ (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:136)\n    at t (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:149)\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:200\n    at args.<computed> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:318:32)\n    at t.O (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:472)\n    at Object.apply (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:324:26)\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:219\n    at chunk.<computed> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:345:36)\n    at n (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:1314)\n    at Proxy.<anonymous> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:351:28)"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "[object Object]"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "Cannot read properties of undefined (reading '__moduleCache__')",
+        "stack": "TypeError: Cannot read properties of undefined (reading '__moduleCache__')\n    at 9j5H (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/ele-cmp/app-service.js:446:592)\n    at o (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/ele-cmp/app-service.js:454:162)\n    at Module.HYbP (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/ele-cmp/app-service.js:448:2585)\n    at o (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/ele-cmp/app-service.js:454:162)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/ele-cmp/app-service.js:446:887\n    at o.O (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/ele-cmp/app-service.js:454:484)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/ele-cmp/app-service.js:446:912\n    at e (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/ele-cmp/app-service.js:454:1260)\n    at define.isPage (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/ele-cmp/app-service.js:446:104)\n    at Object.apply (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:464:30)"
+      }
+    ]
+  },
+  {
+    "appid": "wx32540bd863b27570",
+    "root": "package_activity/garden/",
+    "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'mobx')\n    at onError (http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3797:57\n    at /root/wxa/wxa-runner/logs/catalog/probe-remaining.mjs:42:34",
+    "errors": [
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "Cannot read properties of undefined (reading 'mobx')",
+        "stack": "TypeError: Cannot read properties of undefined (reading 'mobx')\n    at Object.<anonymous> (http://localhost:3000/__apps__/wx32540bd863b27570/package_activity/garden/app-service.js:8988:259)\n    at a (http://localhost:3000/__apps__/wx32540bd863b27570/package_activity/garden/app-service.js:8991:614)\n    at Module.<anonymous> (http://localhost:3000/__apps__/wx32540bd863b27570/package_activity/garden/app-service.js:8997:41370)\n    at a (http://localhost:3000/__apps__/wx32540bd863b27570/package_activity/garden/app-service.js:8991:614)\n    at Object.<anonymous> (http://localhost:3000/__apps__/wx32540bd863b27570/package_activity/garden/app-service.js:8997:37211)\n    at a (http://localhost:3000/__apps__/wx32540bd863b27570/package_activity/garden/app-service.js:8991:614)\n    at Object.<anonymous> (http://localhost:3000/__apps__/wx32540bd863b27570/package_activity/garden/app-service.js:8997:3062)\n    at a (http://localhost:3000/__apps__/wx32540bd863b27570/package_activity/garden/app-service.js:8991:614)\n    at 666 (http://localhost:3000/__apps__/wx32540bd863b27570/package_activity/garden/app-service.js:9000:341)\n    at a (http://localhost:3000/__apps__/wx32540bd863b27570/package_activity/garden/app-service.js:8991:614)"
+      }
+    ]
+  },
+  {
+    "appid": "wx9df7443125e6f01a",
+    "root": "subPages/post/",
+    "error": "page.evaluate: Error: Uncaught TypeError: (0 , m.typeCheck) is not a function\n    at onError (http://localhost:3000/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3000/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3000/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3000/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3000/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3000/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3797:57\n    at /root/wxa/wxa-runner/logs/catalog/probe-remaining.mjs:42:34",
+    "errors": [
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "message": "(0 , m.typeCheck) is not a function",
+        "stack": "TypeError: (0 , m.typeCheck) is not a function\n    at Object.b671 (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1517:10630)\n    at i (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:202:984)\n    at Module.c96f (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1517:11473)\n    at i (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:202:984)\n    at 9f44 (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1517:1447)\n    at i (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:202:984)\n    at Object.<anonymous> (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1517:1753)\n    at Object.a1df (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1517:1817)\n    at i (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:202:984)\n    at n (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:202:815)"
+      }
+    ]
+  }
+]

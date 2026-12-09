@@ -1,0 +1,89 @@
+{
+  "generatedAt": "2026-12-09T12:07:57.496Z",
+  "cases": [
+    {
+      "appid": "wx122ef876a7132eb4",
+      "name": "朴朴超市",
+      "root": "packages/packageCheckout/",
+      "checkedAt": "2026-12-09T11:44:25.986Z",
+      "routes": 4,
+      "target": "packages/packageCheckout/pages/checkout/index",
+      "file": "packages/packageCheckout/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "pages/app-service.js",
+          "resources/a/app-service.js",
+          "resources/d/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Dr"
+        ]
+      },
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 3,
+          "path": "packages/packageCheckout/pages/checkout/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "loaded": [
+          "app-service.js",
+          "pages/app-service.js",
+          "resources/a/app-service.js",
+          "resources/d/app-service.js",
+          "packages/packageCheckout/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Dr",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined"
+      ],
+      "registered": [
+        "packages/packageCheckout/pages/checkout/index",
+        "packages/packageCheckout/pages/checkoutGiftCard/index",
+        "packages/packageCheckout/pages/checkoutEGiftCard/index",
+        "packages/packageCheckout/pages/checkoutMemberCard/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    }
+  ]
+}

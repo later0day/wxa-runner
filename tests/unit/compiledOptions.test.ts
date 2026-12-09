@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import { afterAll, describe, expect, it } from 'vitest';
 import { CompiledAppBuilder } from '../../packages/core/src/project/CompiledAppBuilder';
 import { MiniProgram } from '../../packages/core/src/project/MiniProgram';
@@ -36,5 +37,39 @@ describe('versioned compiled build repairs', () => {
     const builder = new CompiledAppBuilder(new MiniProgram(root), { initializers: { __APP__: ['shared/value.js'] } });
     expect(builder.service('app-service.js')).toContain('shared/value.js');
     builder.dispose();
+  });
+  it('only repairs an exact build and keeps original imported files intact', () => {
+    const original = fs.readFileSync(root + '/app-service.js', 'utf8');
+    const patch = {
+      file: 'app-service.js',
+      sha256: createHash('sha256').update(original).digest('hex'),
+      replacements: [{ from: 'module.exports=42', to: 'module.exports="$&42"' }]
+    };
+    expect(() => new CompiledAppBuilder(new MiniProgram(root), { servicePatches: [patch] })).toThrow('限定版本');
+    expect(() => new CompiledAppBuilder(new MiniProgram(root), { version: '1', servicePatches: [{ ...patch, sha256: 'wrong' }] })).toThrow(
+      '哈希不匹配'
+    );
+    expect(
+      () => new CompiledAppBuilder(new MiniProgram(root), { version: '1', servicePatches: [{ ...patch, file: '../app-service.js' }] })
+    ).toThrow('未声明');
+    expect(() => new CompiledAppBuilder(new MiniProgram(root), { version: '1', servicePatches: [patch, patch] })).toThrow('重复');
+    const builder = new CompiledAppBuilder(new MiniProgram(root), { version: '1', servicePatches: [patch] });
+    expect(builder.service(patch.file)).toContain('module.exports="$&42"');
+    expect(builder.service(patch.file)).not.toContain(patch.sha256);
+    expect(fs.readFileSync(root + '/app-service.js', 'utf8')).toBe(original);
+    builder.dispose();
+  });
+  it('rejects absent, empty and ambiguous source matches', () => {
+    const original = fs.readFileSync(root + '/app-service.js', 'utf8');
+    const patch = { file: 'app-service.js', sha256: createHash('sha256').update(original).digest('hex') };
+    for (const from of ['', 'missing source', 'e']) {
+      expect(
+        () =>
+          new CompiledAppBuilder(new MiniProgram(root), { version: '1', servicePatches: [{ ...patch, replacements: [{ from, to: '' }] }] })
+      ).toThrow('精确匹配一次');
+    }
+    expect(() => new CompiledAppBuilder(new MiniProgram(root), { version: '1', servicePatches: [{ ...patch, replacements: [] }] })).toThrow(
+      '没有替换项'
+    );
   });
 });

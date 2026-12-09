@@ -1,0 +1,412 @@
+{
+  "deployed": false,
+  "runtime": {
+    "component": "function(...r){try{return e.apply(e,r)}catch(e){return b(e,t),()=>{}}}",
+    "space": [
+      "setRuntimeGlobals",
+      "batchAddCompiledScripts",
+      "batchHotUpdateCompiledScripts",
+      "batchAddCompiledTemplate",
+      "batchHotUpdateCompiledTemplate",
+      "addComponentStaticConfig",
+      "addTemplateDependencies",
+      "enableCodeChunk",
+      "initializeCodeChunk",
+      "setStyleScope",
+      "initPolyfill",
+      "exportComponents",
+      "gdc",
+      "createWxsStateObject",
+      "isWxsStateObject"
+    ],
+    "spaceProto": [
+      "constructor",
+      "__defineGetter__",
+      "__defineSetter__",
+      "hasOwnProperty",
+      "__lookupGetter__",
+      "__lookupSetter__",
+      "isPrototypeOf",
+      "propertyIsEnumerable",
+      "toString",
+      "valueOf",
+      "toLocaleString",
+      "nv_toString"
+    ],
+    "sdk": [
+      "Behavior",
+      "Component",
+      "CustomComponent",
+      "Page",
+      "addView",
+      "attachView",
+      "beginTapMark",
+      "checkTapMark",
+      "checkTapSource",
+      "componentExists",
+      "convertComponentAliasToRoute",
+      "convertRouteToComponentAlias",
+      "destroyDataThreadTabBar",
+      "dispatchViewRoute",
+      "doDataThreadReplacePlaceholder",
+      "enableUpdateWxAppCode",
+      "endTapMark",
+      "endViewInfoCallback",
+      "getDomTreeByPageId",
+      "getDomainByPluginId",
+      "getEntryFile",
+      "getExparser",
+      "getGenericsByPath",
+      "getNodeById",
+      "getNodeId",
+      "getOwnerPluginAppId",
+      "getPageId",
+      "getPathPluginId",
+      "getPlaceholderByPath",
+      "getPluginRoutePrefix",
+      "getPluginSubPackagePrefix",
+      "getRendererByPath",
+      "getRootCompName",
+      "getRootNode",
+      "getRootNodeId",
+      "getSubPackagePlugin",
+      "getUsingByPath",
+      "getXrFrameTouchEventBubbleByPath",
+      "hideTabBar",
+      "initBannedMap",
+      "initViewThread",
+      "injectWxss",
+      "isLazyLoad",
+      "isSubPackageIndependent",
+      "isViewAttached",
+      "matchSubPackageName",
+      "mergeData",
+      "newPage",
+      "newTabBar",
+      "notifyRewriteFirstPageTo",
+      "onComponentDef",
+      "onLazyLoadError",
+      "popFinalBehaviorDef",
+      "popFinalComponentDef",
+      "popPageFreeData",
+      "prepareSubPackagesStyle",
+      "publishDomainComponents",
+      "removeView",
+      "requestViewInfo",
+      "restoreView",
+      "runComponentDef",
+      "saveView",
+      "sendTabBarCreationRequest",
+      "sendXrFrameCanvasReady",
+      "setGlobalUpdatePerformanceListener",
+      "setLazyLoadTimeout",
+      "setModelValueData",
+      "setPageReady",
+      "setPageRootCompPath",
+      "setPageType",
+      "showTabBar",
+      "showTabBarByRenderer",
+      "triggerGenerateFuncReady",
+      "unWrapDataListener",
+      "updateWxAppCode",
+      "wrapDataListener",
+      "wrapTapMark"
+    ],
+    "errors": []
+  },
+  "observation": {
+    "checkedAt": "2026-12-09T11:56:44.090Z",
+    "appid": "wx404dde55fb12df78",
+    "name": "绿泡泡短剧",
+    "version": "125",
+    "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+    "packageFilter": null,
+    "selectionFile": null,
+    "packages": [
+      {
+        "root": "__APP__",
+        "checkedAt": "2026-12-09T11:56:47.627Z",
+        "routes": 3,
+        "target": "pages/index/index",
+        "file": "app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "after": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "registered": [],
+        "missingRegistrations": [
+          "pages/index/index",
+          "pages/feeds/feeds",
+          "pages/mine/mine"
+        ],
+        "passed": false
+      },
+      {
+        "root": "packages/cruise/",
+        "checkedAt": "2026-12-09T11:56:49.388Z",
+        "routes": 1,
+        "target": "packages/cruise/pages/prizes/prizes",
+        "file": "packages/cruise/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "packages/cruise/pages/prizes/prizes",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "packages/cruise/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "registered": [],
+        "missingRegistrations": [
+          "packages/cruise/pages/prizes/prizes"
+        ],
+        "passed": false
+      },
+      {
+        "root": "packages/skills/",
+        "checkedAt": "2026-12-09T11:56:51.327Z",
+        "routes": 0,
+        "file": "packages/skills/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "injection": {
+          "errMsg": "injectSubPackages:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "packages/skills/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "registered": [],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "packages/sub-list/",
+        "checkedAt": "2026-12-09T11:56:53.098Z",
+        "routes": 6,
+        "target": "packages/sub-list/pages/combine/combine",
+        "file": "packages/sub-list/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "packages/sub-list/pages/combine/combine",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "packages/sub-list/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "registered": [],
+        "missingRegistrations": [
+          "packages/sub-list/pages/combine/combine",
+          "packages/sub-list/pages/calendar/calendar",
+          "packages/sub-list/pages/recent/recent",
+          "packages/sub-list/pages/interaction/interaction",
+          "packages/sub-list/pages/continue/continue",
+          "packages/sub-list/pages/rank/rank"
+        ],
+        "passed": false
+      },
+      {
+        "root": "packages/functional/",
+        "checkedAt": "2026-12-09T11:56:54.995Z",
+        "routes": 2,
+        "target": "packages/functional/pages/search/search",
+        "file": "packages/functional/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "packages/functional/pages/search/search",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "packages/functional/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "registered": [],
+        "missingRegistrations": [
+          "packages/functional/pages/search/search",
+          "packages/functional/pages/protocol/protocol"
+        ],
+        "passed": false
+      }
+    ],
+    "inventory": {
+      "pages": 14,
+      "subpackages": 4,
+      "serviceFiles": 5,
+      "frameFiles": 5,
+      "missingTemplates": [],
+      "plugins": [
+        {
+          "alias": "playlet-plugin",
+          "provider": "wx94a6522b1d640c3b",
+          "version": "latest",
+          "cached": true
+        },
+        {
+          "alias": "chong-plugin",
+          "provider": "wxad3150031786d672",
+          "version": "latest",
+          "cached": true
+        }
+      ]
+    },
+    "startup": {
+      "current": {
+        "webviewId": 1,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "loaded": [
+        "app-service.js"
+      ],
+      "loaderInstalled": true,
+      "visibleText": "",
+      "visibleMedia": 0,
+      "runtimeErrors": [],
+      "pageErrors": []
+    },
+    "state": "startup-blank",
+    "http": {
+      "total": 28,
+      "checked": 28,
+      "passed": 28,
+      "failed": []
+    },
+    "completedAt": "2026-12-09T11:56:56.889Z"
+  }
+}

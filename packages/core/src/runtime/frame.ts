@@ -12,7 +12,7 @@ import { installTransportFallbacks } from './networkTransport';
  */
 
 import { hookConsole } from './consoleHook';
-import { compiledChunkRoutes, compiledDefine, compiledPluginDefine } from './compiled';
+import { compiledChunkRoutes, compiledDefine, compiledPluginDefine, injectCompiledPackages } from './compiled';
 import { installWeixinJSContext } from './context';
 import { fileSession } from './fileSession';
 import { PROXY_PREFIX, toServerPath } from './networkPanel';
@@ -64,6 +64,13 @@ if (kind === 'service') {
   // 发布包 bootstrap 在 SDK 就绪后、任何业务模块 define 前调用，兼容主上下文和隔离上下文。
   g.__wxaPrepareCompiled = (files: string[], chunks: string[] = [], options = {}) => {
     g.__wxaCompiledOptions = options;
+    // The SDK can evaluate a compiled service directly on cold launch, before
+    // Host.openPage/injectSubPackages. Apply the same dependencies on that path.
+    g.__wxaLoadCompiledDependencies = (file: string) => {
+      const root = file.includes('/') ? file.slice(0, file.lastIndexOf('/')) : '__APP__';
+      const dependencies = g.__wxaCompiledOptions?.dependencies?.[root] || [];
+      if (dependencies.length) injectCompiledPackages(window, dependencies, files);
+    };
     // SDK 会重建 __wxConfig 并过滤自定义字段，入口显式传入导入清单。
     if (!g.__wxaCompiledDefineInstalled && typeof g.define === 'function') {
       g.define = compiledDefine(window, g.define, files);

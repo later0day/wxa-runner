@@ -4,6 +4,7 @@ import type { CompiledAppOptions } from './compiledOptions';
 /** 手机发布包已包含模板、样式和 define 模块，不能再交给源码编译器。 */
 import fs from 'fs';
 import path from 'path';
+import { createHash } from 'node:crypto';
 import { AppBuilder, BuildResult } from './AppBuilder';
 import { MiniProgram } from './MiniProgram';
 import { createWxConfig } from './wxConfig';
@@ -15,6 +16,7 @@ export class CompiledAppBuilder extends AppBuilder {
   private readonly serviceFiles: string[];
   private readonly chunkGlobals: string[];
   private readonly services = new Map<string, string>();
+  private readonly patchedServices = new Map<string, string>();
 
   constructor(
     project: MiniProgram,
@@ -27,6 +29,19 @@ export class CompiledAppBuilder extends AppBuilder {
     if (options.version && String(manifest.version) !== options.version)
       throw new Error(`发布包修复配置版本不匹配：需要 ${options.version}，实际 ${manifest.version}`);
     this.serviceFiles = manifest.serviceFiles;
+    for (const patch of options.servicePatches || []) {
+      if (!options.version) throw new Error('发布包源码修补必须限定版本');
+      if (!this.serviceFiles.includes(patch.file) || this.patchedServices.has(patch.file))
+        throw new Error(`发布包源码修补入口未声明或重复：${patch.file}`);
+      let source = project.readText(patch.file);
+      if (createHash('sha256').update(source).digest('hex') !== patch.sha256) throw new Error(`发布包源码修补哈希不匹配：${patch.file}`);
+      if (!patch.replacements.length) throw new Error(`发布包源码修补没有替换项：${patch.file}`);
+      for (const { from, to } of patch.replacements) {
+        if (!from || source.split(from).length !== 2) throw new Error(`发布包源码修补必须精确匹配一次：${patch.file}`);
+        source = source.replace(from, () => to);
+      }
+      this.patchedServices.set(patch.file, source);
+    }
     const roots = new Set(this.serviceFiles.map(file => (file.includes('/') ? file.slice(0, file.lastIndexOf('/')) : '__APP__')));
     for (const [root, dependencies] of Object.entries(options.dependencies || {})) {
       if (!roots.has(root) || dependencies.some(dependency => !roots.has(dependency)))
@@ -119,13 +134,17 @@ export class CompiledAppBuilder extends AppBuilder {
   }
 
   private prepare(): string {
-    return `globalThis.__wxaPrepareCompiled?.(${JSON.stringify(this.serviceFiles)},${JSON.stringify(this.chunkGlobals)},${JSON.stringify(this.options)});`;
+    const runtimeOptions = { ...this.options };
+    delete runtimeOptions.servicePatches;
+    return `globalThis.__wxaPrepareCompiled?.(${JSON.stringify(this.serviceFiles)},${JSON.stringify(this.chunkGlobals)},${JSON.stringify(runtimeOptions)});`;
   }
 
   service(file: string): string {
     if (!this.serviceFiles.includes(file)) throw new Error('发布包逻辑入口不存在');
     if (this.services.has(file)) return this.services.get(file)!;
-    const script = `${this.prepare()}\nvar __wxaCompiledLoaded = globalThis.__wxaCompiledLoaded || (globalThis.__wxaCompiledLoaded = new Set());\nif (!__wxaCompiledLoaded.has(${JSON.stringify(file)})) {\n${compiledScriptScope(deferCompiledRequires(this.project.readText(file), this.options.initializers?.[file.includes('/') ? file.slice(0, file.lastIndexOf('/')) : '__APP__']))}\n__wxaCompiledLoaded.add(${JSON.stringify(file)});\n}`;
+    const source = this.patchedServices.get(file) ?? this.project.readText(file);
+    const key = JSON.stringify(file);
+    const script = `${this.prepare()}\nvar __wxaCompiledLoaded = globalThis.__wxaCompiledLoaded || (globalThis.__wxaCompiledLoaded = new Set());\nif (!__wxaCompiledLoaded.has(${key})) {\nconst loading=globalThis.__wxaCompiledLoading || (globalThis.__wxaCompiledLoading=new Set());const alreadyLoading=loading.has(${key});loading.add(${key});\ntry {\nglobalThis.__wxaLoadCompiledDependencies?.(${key});\n${compiledScriptScope(deferCompiledRequires(source, this.options.initializers?.[file.includes('/') ? file.slice(0, file.lastIndexOf('/')) : '__APP__']))}\n__wxaCompiledLoaded.add(${key});\n} finally {if(!alreadyLoading)loading.delete(${key});}\n}`;
     this.services.set(file, script);
     return script;
   }

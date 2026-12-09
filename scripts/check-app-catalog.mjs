@@ -8,6 +8,7 @@ const catalogFile = path.resolve(process.env.WXA_CATALOG_FILE || 'config/app-cat
 const catalog = JSON.parse(fs.readFileSync(catalogFile, 'utf8'));
 const output = path.resolve(process.env.WXA_CATALOG_OUTPUT || 'logs/catalog/apps');
 const startupOnly = process.env.WXA_STARTUP_ONLY === '1';
+const asyncStacks = process.env.WXA_ASYNC_STACKS === '1';
 const packageFilter = process.env.WXA_PACKAGE_FILTER && new RegExp(process.env.WXA_PACKAGE_FILTER);
 const selectionFile = process.env.WXA_FAILURES_FILE;
 const selected = selectionFile && JSON.parse(fs.readFileSync(selectionFile, 'utf8')).failures;
@@ -21,6 +22,19 @@ const redact = text =>
   String(text)
     .replace(/([?&](?:code|token|access_token|ticket|session_key)=)[^&\s"']+/gi, '$1[redacted]')
     .slice(0, 1400);
+const browserStack = (trace, depth = 0) =>
+  trace && depth < 8
+    ? {
+        description: trace.description,
+        callFrames: trace.callFrames.slice(0, 12).map(frame => ({
+          functionName: frame.functionName,
+          url: redact(frame.url),
+          line: frame.lineNumber + 1,
+          column: frame.columnNumber + 1
+        })),
+        parent: browserStack(trace.parent, depth + 1)
+      }
+    : undefined;
 const deadline = async (promise, ms, label) => {
   let timer;
   try {
@@ -71,6 +85,25 @@ async function open(app) {
   const page = await context.newPage();
   page.setDefaultTimeout(12000);
   const errors = [];
+  const browserExceptions = asyncStacks ? [] : undefined;
+  if (asyncStacks) {
+    // Chromium's async stacks observe native Promise failures without replacing
+    // Promise.then, changing SDK feature detection, or consuming rejections.
+    const session = await context.newCDPSession(page);
+    await session.send('Runtime.enable');
+    await session.send('Debugger.enable');
+    await session.send('Debugger.setAsyncCallStackDepth', { maxDepth: 16 });
+    session.on('Runtime.exceptionThrown', ({ exceptionDetails: error }) => {
+      browserExceptions.push({
+        message: redact(error.exception?.description || error.text),
+        valueType: error.exception?.type,
+        url: redact(error.url || ''),
+        line: error.lineNumber + 1,
+        column: error.columnNumber + 1,
+        stack: browserStack(error.stackTrace)
+      });
+    });
+  }
   page.on('pageerror', error => errors.push(redact(error.message)));
   try {
     await page.goto(origin + '/__apps__/' + app.appid + '/', { timeout: 20000, waitUntil: 'domcontentloaded' });
@@ -80,9 +113,10 @@ async function open(app) {
       15000,
       '主包启动超时'
     );
-    return { context, page, errors };
+    return { context, page, errors, browserExceptions };
   } catch (error) {
     error.pageErrors = errors;
+    error.browserExceptions = browserExceptions;
     await context.close();
     throw error;
   }
@@ -131,10 +165,10 @@ try {
       }))
     };
     try {
-      const { context, page, errors } = await open(app);
+      const { context, page, errors, browserExceptions } = await open(app);
       try {
         await page.waitForTimeout(1500);
-        report.startup = { ...(await inspect(page)), pageErrors: errors };
+        report.startup = { ...(await inspect(page)), pageErrors: errors, browserExceptions };
         report.state = report.startup.visibleText || report.startup.visibleMedia ? 'startup-visible' : 'startup-blank';
         await page.screenshot({ path: path.join(output, app.appid + '.png') });
       } finally {
@@ -144,6 +178,7 @@ try {
       report.state = 'startup-failed';
       report.error = redact(error.message);
       report.pageErrors = error.pageErrors;
+      report.browserExceptions = error.browserExceptions;
       report.unexecutedPackages = ['__APP__', ...roots];
       save(report);
       summary.push({ appid: app.appid, name: app.name, state: report.state, error: report.error });
@@ -219,6 +254,7 @@ try {
               await page.waitForTimeout(250);
               row.after = await inspect(page);
               row.pageErrors = opened.errors;
+              row.browserExceptions = opened.browserExceptions;
               row.registered = await page.evaluate(routes => {
                 const sdk = window.__wxaHost.serviceWindow()?.__virtualDOM__;
                 return routes.filter(route => {
@@ -239,6 +275,7 @@ try {
             } catch (error) {
               row.error = redact(error.message);
               row.pageErrors = error.pageErrors;
+              row.browserExceptions = error.browserExceptions;
               row.passed = false;
             } finally {
               await context?.close();

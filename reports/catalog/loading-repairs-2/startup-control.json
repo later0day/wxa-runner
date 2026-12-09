@@ -1,0 +1,180 @@
+{
+  "previous": {
+    "checkedAt": "2026-12-09T11:56:44.079Z",
+    "appid": "wx91d27dbf599dff74",
+    "name": "京东",
+    "version": "900",
+    "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+    "packageFilter": null,
+    "selectionFile": null,
+    "packages": [],
+    "inventory": {
+      "pages": 365,
+      "subpackages": 129,
+      "serviceFiles": 130,
+      "frameFiles": 130,
+      "missingTemplates": [],
+      "plugins": [
+        {
+          "alias": "JcapPlugin",
+          "provider": "wx8568bdcce6406770",
+          "version": "3.0.4",
+          "cached": true
+        },
+        {
+          "alias": "sendCoupon",
+          "provider": "wxf3f436ba9bd4be7b",
+          "version": "1.1.5",
+          "cached": true
+        },
+        {
+          "alias": "unionBlankPlugin",
+          "provider": "wxf463e50cd384beda",
+          "version": "3.6.32",
+          "cached": true
+        },
+        {
+          "alias": "contactPlugin",
+          "provider": "wx104a1a20c3f81ec2",
+          "version": "1.4.3",
+          "cached": true
+        },
+        {
+          "alias": "materialPlugin",
+          "provider": "wx4d2deeab3aed6e5a",
+          "version": "1.0.12",
+          "cached": true
+        },
+        {
+          "alias": "ubb-feed-plugin",
+          "provider": "wxa5bf5ee667d91626",
+          "version": "1.3.5",
+          "cached": true
+        },
+        {
+          "alias": "WechatSI",
+          "provider": "wx069ba97219f66d99",
+          "version": "0.3.6",
+          "cached": true
+        }
+      ]
+    },
+    "startup": {
+      "current": {
+        "webviewId": 1,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "loaded": [
+        "pages/union/app-service.js",
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/index/pages/app-service.js"
+      ],
+      "loaderInstalled": true,
+      "visibleText": "",
+      "visibleMedia": 0,
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "pageErrors": []
+    },
+    "state": "startup-blank",
+    "completedAt": "2026-12-09T11:56:49.233Z"
+  },
+  "current": {
+    "checkedAt": "2026-12-09T11:54:37.814Z",
+    "appid": "wx91d27dbf599dff74",
+    "name": "京东",
+    "version": "900",
+    "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+    "packageFilter": null,
+    "selectionFile": null,
+    "packages": [],
+    "inventory": {
+      "pages": 365,
+      "subpackages": 129,
+      "serviceFiles": 130,
+      "frameFiles": 130,
+      "missingTemplates": [],
+      "plugins": [
+        {
+          "alias": "JcapPlugin",
+          "provider": "wx8568bdcce6406770",
+          "version": "3.0.4",
+          "cached": true
+        },
+        {
+          "alias": "sendCoupon",
+          "provider": "wxf3f436ba9bd4be7b",
+          "version": "1.1.5",
+          "cached": true
+        },
+        {
+          "alias": "unionBlankPlugin",
+          "provider": "wxf463e50cd384beda",
+          "version": "3.6.32",
+          "cached": true
+        },
+        {
+          "alias": "contactPlugin",
+          "provider": "wx104a1a20c3f81ec2",
+          "version": "1.4.3",
+          "cached": true
+        },
+        {
+          "alias": "materialPlugin",
+          "provider": "wx4d2deeab3aed6e5a",
+          "version": "1.0.12",
+          "cached": true
+        },
+        {
+          "alias": "ubb-feed-plugin",
+          "provider": "wxa5bf5ee667d91626",
+          "version": "1.3.5",
+          "cached": true
+        },
+        {
+          "alias": "WechatSI",
+          "provider": "wx069ba97219f66d99",
+          "version": "0.3.6",
+          "cached": true
+        }
+      ]
+    },
+    "startup": {
+      "current": {
+        "webviewId": 1,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "loaded": [
+        "pages/union/app-service.js",
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/index/pages/app-service.js"
+      ],
+      "loaderInstalled": true,
+      "visibleText": "网络不给力哦~请检查您的网络\n刷新重试",
+      "visibleMedia": 0,
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "pageErrors": []
+    },
+    "state": "startup-visible",
+    "completedAt": "2026-12-09T11:54:41.620Z"
+  }
+}

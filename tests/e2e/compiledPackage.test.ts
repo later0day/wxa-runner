@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { execFileSync } from 'child_process';
 import { brotliCompressSync } from 'zlib';
+import { createHash } from 'node:crypto';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { AppBuilder } from '../../packages/core/src/project/AppBuilder';
 import { MiniProgram } from '../../packages/core/src/project/MiniProgram';
@@ -24,7 +25,7 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
         workers: 'workers',
         plugins: { cached: { provider: PLUGIN, version: '1.0.0', export: 'plugin-host/value.js' } }
       },
-      'app.js': 'console=Object.assign({},console);App({});',
+      'app.js': 'console=Object.assign({},console);App({themeColor:"#aabbcc"});',
       'queued/page.wxml': '<view id="queued">{{late}}</view>',
       'queued/page.js': `const runtime={pending:[],O(result,chunks,callback){if(callback)this.pending.push(callback);else this.pending.splice(0).forEach(fn=>fn());}};
         wx.__fixtureChunks__=wx.__fixtureChunks__||[];
@@ -34,9 +35,9 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
         '<view id="batch">{{batch}}</view><button id="load" bindtap="load">load</button><view id="value">{{value}}</view><button id="worker" bindtap="startWorker">worker</button><view id="reply">{{reply}}</view>',
       [MAIN + '.js']:
         `Page({data:{batch:'',value:''},onLoad(){wx.batchSetStorageSync([{key:'zero',value:0},{key:'false',value:false}]);this.setData({batch:JSON.stringify(wx.batchGetStorageSync(['zero','missing','false']))});},load(){require.async('../../part/value.js').then(value=>this.setData({value}));},asyncShared(){globalThis.fixtureAsyncStarted=true;const pending=require.async('../../shared/value.js');globalThis.fixtureAsyncCallerReturned=true;return pending;},auth(name){return new Promise(resolve=>wx[name]({complete:resolve}));},startWorker(){this.worker=wx.createWorker('workers/index.js');this.worker.onMessage(reply=>this.setData({reply:JSON.stringify(reply)}));this.worker.postMessage({value:21});},onUnload(){if(this.worker)this.worker.terminate();}});`,
-      [DETAIL + '.wxml']: '<view id="detail">compiled detail</view>',
+      [DETAIL + '.wxml']: '<view id="detail">compiled detail</view><view id="theme">{{themeColor}}</view>',
       [DETAIL + '.js']:
-        'console=Object.assign({},console);const value=require("../../../shared/value.js");globalThis.compiledShared=value;Page({data:{value,alias:require("../../../legacy/value.js"),forward:globalThis.fixtureProvider(require("../../forward.js"))}});',
+        'console=Object.assign({},console);const value=require("../../../shared/value.js");globalThis.compiledShared=value;Page({data:{themeColor:app.themeColor,value,alias:require("../../../legacy/value.js"),forward:globalThis.fixtureProvider(require("../../forward.js"))}});',
       'part/value.js': 'module.exports="loaded from compiled subpackage";',
       'workers/index.js': "const twice=require('./twice.js');worker.onMessage(message=>worker.postMessage({value:twice(message.value)}));",
       'workers/twice.js': 'module.exports=value=>value*2;'
@@ -137,7 +138,20 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
     expect(fs.readdirSync(output).some(file => file.endsWith('.wxml'))).toBe(false);
     runner = await startRunner(output, {
       baseLibVersion: '3.18.2',
-      compiled: { version: '1', dependencies: { part: ['bootstrap'] }, moduleAliases: { 'legacy/value.js': 'shared/value.js' } }
+      compiled: {
+        version: '1',
+        dependencies: { part: ['bootstrap'], bootstrap: ['part'] },
+        moduleAliases: { 'legacy/value.js': 'shared/value.js' },
+        servicePatches: [
+          {
+            file: 'part/app-service.js',
+            sha256: createHash('sha256').update(subScript).digest('hex'),
+            replacements: [
+              { from: 'globalThis.compiledShared=value;Page(', to: 'globalThis.compiledShared=value;const app=getApp();Page(' }
+            ]
+          }
+        ]
+      }
     });
     fs.rmSync(source, { recursive: true, force: true });
     builder.dispose();
@@ -145,6 +159,19 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
   afterAll(async () => {
     await runner?.close();
     fs.rmSync(temporary, { recursive: true, force: true });
+  });
+
+  it('按哈希修补模块内的 App 绑定，分包直接冷开可渲染且不污染全局', async () => {
+    const frame = await runner.open('/?path=' + encodeURIComponent(DETAIL));
+    await expectText(frame, '#theme', '#aabbcc');
+    expect(await runner.page.evaluate(() => typeof (window as any).__wxaHost.serviceWindow().app)).toBe('undefined');
+    expect(
+      await runner.page.evaluate(() => {
+        const win = (window as any).__wxaHost.serviceWindow();
+        return { runs: win.fixtureBootstrapRuns, loading: [...win.__wxaCompiledLoading] };
+      })
+    ).toEqual({ runs: 1, loading: [] });
+    expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
   });
 
   it('首页渲染、Skyline 降级到 WebView，新版 SDK 批量缓存不报错', async () => {

@@ -8,12 +8,26 @@
   },
   "networkTransport": "http-only",
   "compiledByApp": {
+    "wx1e113254eda17715": {
+      "version": "868",
+      "dependencies": {
+        "pages/asyncComponentsPages": [
+          "pages/AsyncTabBarMinePage"
+        ]
+      }
+    },
     "wx336dcaf6a1ecf632": {
       "version": "965",
       "moduleAliases": {
         "page/config/common/agent-handoff.js": "page/hotel/config/common/agent-handoff.js",
         "page/mergeTrain/mergeTraincommon/script/tUtil.js": "page/mergeTraincommon/script/tUtil.js",
         "page/agent/agentHotel/skills/hotel/apis/getHotelDetail.js": "page/agent/agentHotel/skills/hotelSkill/apis/getHotelDetail.js"
+      }
+    },
+    "wx799d4d93a341b368": {
+      "version": "3064",
+      "moduleAliases": {
+        "common/utils/date/math.js": "pages/outlet/utils/date/math.js"
       }
     },
     "wx91d27dbf599dff74": {
@@ -34,6 +48,50 @@
           "mc-one-base/one-mini-sdk/one-mini-sdk.js"
         ]
       }
+    },
+    "wxeb5d1f826d7998df": {
+      "version": "215",
+      "servicePatches": [
+        {
+          "file": "pages/focus_service/app-service.js",
+          "sha256": "29377a0d6b2b0f179a657940f5b94e07ec7ac7f8523a3c82069f0df37d367b40",
+          "replacements": [
+            {
+              "from": "var t=require(\"../../utils/util.js\");Page({handleContact:",
+              "to": "var t=require(\"../../utils/util.js\");var app=getApp();Page({handleContact:"
+            }
+          ]
+        },
+        {
+          "file": "pages/help_home/app-service.js",
+          "sha256": "abe73f155ed78e3335e2437986384bdc18d96ba06fa6301424e1a6cae883387d",
+          "replacements": [
+            {
+              "from": "var t=require(\"../../utils/util\");Page({data:{themeColor:app.themeColor",
+              "to": "var t=require(\"../../utils/util\");var app=getApp();Page({data:{themeColor:app.themeColor"
+            }
+          ]
+        }
+      ]
+    },
+    "wxe9714e742209d35f": {
+      "version": "1418",
+      "servicePatches": [
+        {
+          "file": "app-service.js",
+          "sha256": "a815046c9b887c577292b65edd9f9dccbe759f5687a93729d8fe08bab946e4e3",
+          "replacements": [
+            {
+              "from": "exports.getBoundingClientRect=function(e){return new Promise((function(n,t){(function(e){return wx.createSelectorQuery().select(e)})(e)",
+              "to": "exports.getBoundingClientRect=function(e,r){return new Promise((function(n,t){(function(e){var q=wx.createSelectorQuery();return (r?q.in(r):q).select(e)})(e)"
+            },
+            {
+              "from": "(0,d.getBoundingClientRect)(\"#headerBarCompt >>> .m-header\")",
+              "to": "(0,d.getBoundingClientRect)(\"#headerBarCompt >>> .m-header\",e)"
+            }
+          ]
+        }
+      ]
     }
   }
 }

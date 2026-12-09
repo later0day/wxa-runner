@@ -1,0 +1,2561 @@
+[
+  {
+    "checkedAt": "2026-12-09T11:59:34.915Z",
+    "appid": "wxe9714e742209d35f",
+    "name": "唯品会",
+    "version": "1418",
+    "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+    "packageFilter": null,
+    "selectionFile": "logs/catalog/remaining-vip-all.json",
+    "packages": [
+      {
+        "root": "vipshop/asyncSub/package3/",
+        "checkedAt": "2026-12-09T11:59:44.596Z",
+        "routes": 1,
+        "target": "vipshop/asyncSub/package3/pages/index/index",
+        "file": "vipshop/asyncSub/package3/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/asyncSub/package3/pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/package3/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/asyncSub/package3/pages/index/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/asyncSub/package2/",
+        "checkedAt": "2026-12-09T11:59:44.595Z",
+        "routes": 1,
+        "target": "vipshop/asyncSub/package2/pages/index/index",
+        "file": "vipshop/asyncSub/package2/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n食品\n洗护\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/asyncSub/package2/pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/asyncSub/package2/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/asyncSub/package2/pages/index/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/asyncSub/qqmap/",
+        "checkedAt": "2026-12-09T11:59:46.901Z",
+        "routes": 1,
+        "target": "vipshop/asyncSub/qqmap/pages/index/index",
+        "file": "vipshop/asyncSub/qqmap/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n食品\n洗护\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/asyncSub/qqmap/pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/asyncSub/qqmap/pages/index/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/asyncSub/smartMate/",
+        "checkedAt": "2026-12-09T11:59:47.239Z",
+        "routes": 1,
+        "target": "vipshop/asyncSub/smartMate/pages/index/index",
+        "file": "vipshop/asyncSub/smartMate/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/asyncSub/smartMate/pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/asyncSub/smartMate/pages/index/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/asyncSub/mqtt/",
+        "checkedAt": "2026-12-09T11:59:49.438Z",
+        "routes": 1,
+        "target": "vipshop/asyncSub/mqtt/pages/index/index",
+        "file": "vipshop/asyncSub/mqtt/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/asyncSub/mqtt/pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/asyncSub/mqtt/pages/index/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/asyncSub/cart/",
+        "checkedAt": "2026-12-09T11:59:49.734Z",
+        "routes": 1,
+        "target": "vipshop/asyncSub/cart/pages/index/index",
+        "file": "vipshop/asyncSub/cart/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/asyncSub/cart/pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/asyncSub/cart/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/asyncSub/cart/pages/index/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/asyncSub/common/",
+        "checkedAt": "2026-12-09T11:59:51.906Z",
+        "routes": 1,
+        "target": "vipshop/asyncSub/common/pages/index/index",
+        "file": "vipshop/asyncSub/common/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/asyncSub/common/pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/common/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/asyncSub/common/pages/index/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/user/",
+        "checkedAt": "2026-12-09T11:59:52.252Z",
+        "routes": 16,
+        "target": "vipshop/user/pages/coinDetailList/coinDetailList",
+        "file": "vipshop/user/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 3,
+            "path": "vipshop/coin/pages/coinDetailList/coinDetailList",
+            "query": {},
+            "frameName": "wxa-webview-3"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/user/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/coin/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "努力加载中",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/user/pages/coinDetailList/coinDetailList",
+          "vipshop/user/pages/myVipcoin/myVipcoin",
+          "vipshop/user/pages/myCoupon/myCoupon",
+          "vipshop/user/pages/vipcoinThaw/vipcoinThaw",
+          "vipshop/user/pages/order/landing/index",
+          "vipshop/user/pages/useracs/go_online_customer_service",
+          "vipshop/user/pages/userSign/userSign",
+          "vipshop/user/pages/saleRemind/index",
+          "vipshop/user/pages/userSetting/index",
+          "vipshop/user/pages/userManage/index",
+          "vipshop/user/pages/confirmLogout/index",
+          "vipshop/user/pages/aboutVip/index",
+          "vipshop/user/pages/privateSetting/index",
+          "vipshop/user/pages/programAdsSetting/index",
+          "vipshop/user/pages/userInfoPage/userInfoPage",
+          "vipshop/user/pages/changeNickNamePage/changeNickNamePage"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/order/",
+        "checkedAt": "2026-12-09T11:59:54.399Z",
+        "routes": 18,
+        "target": "vipshop/order/pages/combinepackageDetail/index",
+        "file": "vipshop/order/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/order/pages/combinepackageDetail/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/order/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js",
+            "vipshop/orderAsync/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "您的以下订单合并包裹发货，请留意。\n物流公司\n运单编号\n复制\n暂无订单",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/order/pages/combinepackageDetail/index",
+          "vipshop/order/pages/landing/index",
+          "vipshop/order/pages/cyclebuyCalendar/index",
+          "vipshop/order/pages/logisticsInfo/logisticsInfo",
+          "vipshop/order/pages/orderDetail/index",
+          "vipshop/order/pages/invoiceDetail/index",
+          "vipshop/order/pages/orderList/orderList",
+          "vipshop/order/pages/orderList/searchResult",
+          "vipshop/order/pages/orderList/searchPresentResult",
+          "vipshop/order/pages/orderListX/orderListX",
+          "vipshop/order/pages/orderSpecificList/orderSpecificList",
+          "vipshop/order/pages/applyRefund/index",
+          "vipshop/order/pages/cancelOrderSuccess/index",
+          "vipshop/order/pages/logisticsAppeal/index",
+          "vipshop/order/pages/logisticsAppealNew/logisticsAppealNew",
+          "vipshop/order/pages/inSuerOrder/inSuerOrderPage/inSuerOrderPage",
+          "vipshop/order/pages/distributionMethod/index",
+          "vipshop/order/pages/orderRecycleBin/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/reputation/",
+        "checkedAt": "2026-12-09T11:59:54.887Z",
+        "routes": 7,
+        "target": "vipshop/reputation/pages/orderReputation/orderReputation",
+        "file": "vipshop/reputation/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/reputation/pages/orderReputation/orderReputation",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/reputation/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js",
+            "vipshop/asyncSub/package2/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "现在抢购的小伙伴太多了\n重试",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/reputation/pages/orderReputation/orderReputation",
+          "vipshop/reputation/pages/addOrderRepu/addOrderRepu",
+          "vipshop/reputation/pages/addOrderRepuSuccess/addOrderRepuSuccess",
+          "vipshop/reputation/pages/addOrderRepuList/addOrderRepuList",
+          "vipshop/reputation/pages/reputationDetail/reputationDetail",
+          "vipshop/reputation/pages/repuPhotoAlbum/index",
+          "vipshop/reputation/pages/repuFoldList/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/filterlist/",
+        "checkedAt": "2026-12-09T11:59:57.127Z",
+        "routes": 1,
+        "target": "vipshop/filterlist/pages/filter/index",
+        "file": "vipshop/filterlist/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/filterlist/pages/filter/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/filterlist/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "价格区间(元)\n最低价\n-\n最高价\n重 置\n确 认",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/filterlist/pages/filter/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/microProductdetail/",
+        "checkedAt": "2026-12-09T11:59:57.471Z",
+        "routes": 1,
+        "target": "vipshop/microProductdetail/pages/index",
+        "file": "vipshop/microProductdetail/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/microProductdetail/pages/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/microProductdetail/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js",
+            "vipshop/asyncSub/package2/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "绘图区域\n努力加载中",
+          "visibleMedia": 1,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/microProductdetail/pages/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/bindgzhGuide/",
+        "checkedAt": "2026-12-09T11:59:59.608Z",
+        "routes": 1,
+        "target": "vipshop/bindgzhGuide/pages/index",
+        "file": "vipshop/bindgzhGuide/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/bindgzhGuide/pages/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/bindgzhGuide/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "登录唯品会帐号\n立即登录\n登录唯品会帐号\n努力加载中\n手机号登录/注册\n帐号密码登录",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/bindgzhGuide/pages/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/gDiamond/",
+        "checkedAt": "2026-12-09T11:59:59.973Z",
+        "routes": 1,
+        "target": "vipshop/gDiamond/pages/gDiamond/index",
+        "file": "vipshop/gDiamond/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/gDiamond/pages/gDiamond/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/gDiamond/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "恭喜你获赠\nQQ音乐3个月豪华绿钻\n请输入你的QQ号码\n立即领取\n活动规则：\n1．活动主题：唯品会12.8特卖大会，音乐开运好物馆;\n2．活动时间：仅限12月8日当日参与QQ音乐活动且下单的新用户享受送3个月豪华绿钻，用户可在下单完成3日内（12月11日前）前往服务通知页填写QQ号码领取豪华绿钻，逾期无效;\n3．唯品会新用户下单获赠3个月豪华绿钻，本次活动的QQ音乐豪华绿钻仅能赠送给QQ账号，如因个人原因导致赠送到其他人账号，系统将无法补赠；（数量有限，先到先得）；\n4．新用户3个月豪华绿钻会员有效期93天，自发货起生效，如正在享用绿钻权益，则延长3个月有效期；\n5．付费音乐包/豪华绿钻有效期超过2099年12月31日的用户，开通后的豪华绿钻将无法到账；\n6．如已经通过运营商渠道开通绿钻/绿钻豪华版的用户，需要关闭原来的支付方式，即可使本次开通的绿钻豪华版生效到账；\n7．如有用户恶意通过技术手段注册刷豪华绿钻，唯品会有权终止被刷豪华绿钻的发放；\n8．若因系统故障或其他不可抗力，唯品会有权调整活动或取消活动，唯品会在法律允许的范围内可对本活动进行解释，如有问题请联系唯品会客服400-6789-888。",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/gDiamond/pages/gDiamond/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/robot/",
+        "checkedAt": "2026-12-09T12:00:02.195Z",
+        "routes": 1,
+        "target": "vipshop/robot/pages/dnm/index",
+        "file": "vipshop/robot/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/robot/pages/dnm/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/robot/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/robot/pages/dnm/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/limitedSubsidy/",
+        "checkedAt": "2026-12-09T12:00:02.426Z",
+        "routes": 1,
+        "target": "vipshop/limitedSubsidy/pages/index",
+        "file": "vipshop/limitedSubsidy/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/limitedSubsidy/pages/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/limitedSubsidy/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/limitedSubsidy/pages/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/sharePrice/",
+        "checkedAt": "2026-12-09T12:00:04.742Z",
+        "routes": 1,
+        "target": "vipshop/sharePrice/pages/index",
+        "file": "vipshop/sharePrice/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/sharePrice/pages/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/sharePrice/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js",
+            "vipshop/asyncSub/package2/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "¥\n¥\n即将恢复\n我也要解锁优惠",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [
+          "null"
+        ],
+        "browserExceptions": [
+          {
+            "message": "Uncaught (in promise)",
+            "valueType": "object",
+            "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+            "line": 354,
+            "column": 2841,
+            "stack": {
+              "callFrames": [
+                {
+                  "functionName": "fail",
+                  "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+                  "line": 354,
+                  "column": 2841
+                },
+                {
+                  "functionName": "",
+                  "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                  "line": 3263,
+                  "column": 2191
+                },
+                {
+                  "functionName": "y",
+                  "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                  "line": 3263,
+                  "column": 2138
+                },
+                {
+                  "functionName": "e",
+                  "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                  "line": 3263,
+                  "column": 2600
+                },
+                {
+                  "functionName": "",
+                  "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+                  "line": 354,
+                  "column": 2780
+                },
+                {
+                  "functionName": "checkLogin",
+                  "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+                  "line": 354,
+                  "column": 2743
+                },
+                {
+                  "functionName": "",
+                  "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                  "line": 2953,
+                  "column": 1142
+                },
+                {
+                  "functionName": "getPageCallback",
+                  "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+                  "line": 354,
+                  "column": 1197
+                },
+                {
+                  "functionName": "",
+                  "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                  "line": 2953,
+                  "column": 1142
+                },
+                {
+                  "functionName": "",
+                  "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+                  "line": 54,
+                  "column": 1115
+                }
+              ],
+              "parent": {
+                "description": "Promise.then",
+                "callFrames": [
+                  {
+                    "functionName": "module.exports",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+                    "line": 54,
+                    "column": 482
+                  },
+                  {
+                    "functionName": "onLoad",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+                    "line": 52,
+                    "column": 468
+                  },
+                  {
+                    "functionName": "e.<computed>",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+                    "line": 52,
+                    "column": 1075
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                    "line": 2953,
+                    "column": 1142
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 473792
+                  },
+                  {
+                    "functionName": "s.__callPageLifeTime__",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 473585
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 485175
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 448086
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 491779
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 448086
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 493969
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 448086
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "registered": [
+          "vipshop/sharePrice/pages/index"
+        ],
+        "missingRegistrations": [],
+        "passed": false
+      },
+      {
+        "root": "vipshop/inviteEarn/",
+        "checkedAt": "2026-12-09T12:00:04.989Z",
+        "routes": 2,
+        "target": "vipshop/inviteEarn/pages/inviteEarn/index",
+        "file": "vipshop/inviteEarn/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n食品\n洗护\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/inviteEarn/pages/inviteEarn/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/inviteEarn/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "活动规则\n每邀1人预计可赚\n¥\n68.36\n立即邀请\n立即邀请\n绘图区域\n绘图区域",
+          "visibleMedia": 2,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/inviteEarn/pages/inviteEarn/index",
+          "vipshop/inviteEarn/pages/inviteEarnOrder/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/shareActivity/subPage/",
+        "checkedAt": "2026-12-09T12:00:07.365Z",
+        "routes": 1,
+        "target": "vipshop/shareActivity/subPage/index",
+        "file": "vipshop/shareActivity/subPage/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/shareActivity/subPage/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/shareActivity/subPage/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/shareActivity/subPage/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/shareActivity/subBrowerTask/",
+        "checkedAt": "2026-12-09T12:00:07.467Z",
+        "routes": 1,
+        "target": "vipshop/shareActivity/subBrowerTask/index",
+        "file": "vipshop/shareActivity/subBrowerTask/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/shareActivity/subBrowerTask/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/shareActivity/subBrowerTask/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/shareActivity/subBrowerTask/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/shareActivity/shareAct/",
+        "checkedAt": "2026-12-09T12:00:09.859Z",
+        "routes": 1,
+        "target": "vipshop/shareActivity/shareAct/pages/index",
+        "file": "vipshop/shareActivity/shareAct/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/shareActivity/shareAct/pages/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/shareActivity/shareAct/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "加载中",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/shareActivity/shareAct/pages/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/shareActivity/redPackCover/",
+        "checkedAt": "2026-12-09T12:00:09.994Z",
+        "routes": 1,
+        "target": "vipshop/shareActivity/redPackCover/pages/index",
+        "file": "vipshop/shareActivity/redPackCover/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/shareActivity/redPackCover/pages/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/shareActivity/redPackCover/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "红包封面是什么？\n规则\n每人最多领个，当前已领个\n加载中\n1/1\n活动相关疑问或咨询，可关注唯品会公众号，回复“封面”\n咨询反馈\n努力加载中",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/shareActivity/redPackCover/pages/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/shareActivity/redPackCoverTask/",
+        "checkedAt": "2026-12-09T12:00:12.296Z",
+        "routes": 2,
+        "target": "vipshop/shareActivity/redPackCoverTask/pages/home/home",
+        "file": "vipshop/shareActivity/redPackCoverTask/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/shareActivity/redPackCoverTask/pages/home/home",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/shareActivity/redPackCoverTask/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "你还没有登录哦～\n去登录\n加载中...",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/shareActivity/redPackCoverTask/pages/home/home",
+          "vipshop/shareActivity/redPackCoverTask/pages/fight/fight"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/shareActivity/redPackCoverV2/",
+        "checkedAt": "2026-12-09T12:00:12.548Z",
+        "routes": 1,
+        "target": "vipshop/shareActivity/redPackCoverV2/pages/index",
+        "file": "vipshop/shareActivity/redPackCoverV2/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/shareActivity/redPackCoverV2/pages/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/shareActivity/redPackCoverV2/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "红包封面是什么？\n规则\n每人最多领个，当前已领个\n加载中\n1/1\n活动相关疑问或咨询，可关注唯品会公众号，回复“封面”\n咨询反馈\n努力加载中",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/shareActivity/redPackCoverV2/pages/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/shareActivity/redPackCoverQun/",
+        "checkedAt": "2026-12-09T12:00:14.846Z",
+        "routes": 1,
+        "target": "vipshop/shareActivity/redPackCoverQun/pages/index",
+        "file": "vipshop/shareActivity/redPackCoverQun/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/shareActivity/redPackCoverQun/pages/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/shareActivity/redPackCoverQun/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "加载中\n1/1\n努力加载中",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/shareActivity/redPackCoverQun/pages/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/outlet/",
+        "checkedAt": "2026-12-09T12:00:15.108Z",
+        "routes": 38,
+        "target": "vipshop/outlet/pages/index/index",
+        "file": "vipshop/outlet/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/outlet/pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/outlet/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "共张券 | 价值 ￥\n开心收下\n你当前在唯品会/城市奥莱频道\n从唯品会首页也可进入“城市奥莱”\n我知道了\n立即登录\n查看会员等级、积分、订单信息",
+          "visibleMedia": 0,
+          "runtimeErrors": [
+            "undefined"
+          ]
+        },
+        "pageErrors": [
+          "undefined"
+        ],
+        "browserExceptions": [
+          {
+            "message": "Uncaught (in promise)",
+            "valueType": "undefined",
+            "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+            "line": 2636,
+            "column": 93,
+            "stack": {
+              "callFrames": [
+                {
+                  "functionName": "asyncGeneratorStep",
+                  "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                  "line": 2636,
+                  "column": 93
+                },
+                {
+                  "functionName": "i",
+                  "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                  "line": 2636,
+                  "column": 330
+                }
+              ],
+              "parent": {
+                "description": "Promise.then",
+                "callFrames": [
+                  {
+                    "functionName": "asyncGeneratorStep",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                    "line": 2636,
+                    "column": 129
+                  },
+                  {
+                    "functionName": "c",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                    "line": 2636,
+                    "column": 277
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                    "line": 2636,
+                    "column": 370
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                    "line": 2636,
+                    "column": 217
+                  },
+                  {
+                    "functionName": "initOnShowData",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/outlet/app-service.js",
+                    "line": 1383,
+                    "column": 7274
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                    "line": 2953,
+                    "column": 1142
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/outlet/app-service.js",
+                    "line": 1383,
+                    "column": 2607
+                  },
+                  {
+                    "functionName": "s",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                    "line": 2678,
+                    "column": 738
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                    "line": 2678,
+                    "column": 2075
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                    "line": 2678,
+                    "column": 1101
+                  },
+                  {
+                    "functionName": "asyncGeneratorStep",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                    "line": 2636,
+                    "column": 58
+                  },
+                  {
+                    "functionName": "c",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                    "line": 2636,
+                    "column": 277
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "registered": [
+          "vipshop/outlet/pages/index/index",
+          "vipshop/outlet/pages/parking/index",
+          "vipshop/outlet/pages/parking/payrecords",
+          "vipshop/outlet/pages/parking/result",
+          "vipshop/outlet/pages/parking/myCar/index",
+          "vipshop/outlet/pages/parking/bindCar/index",
+          "vipshop/outlet/subpages/checkout/index",
+          "vipshop/outlet/subpages/coupon/center/index",
+          "vipshop/outlet/subpages/coupon/invalid/index",
+          "vipshop/outlet/subpages/electronicInvoice/index",
+          "vipshop/outlet/subpages/electronicInvoice/detail",
+          "vipshop/outlet/subpages/memberCenter/index",
+          "vipshop/outlet/subpages/memberCenter/integral/index",
+          "vipshop/outlet/subpages/memberCenter/integral/detail",
+          "vipshop/outlet/subpages/memberCenter/integral/exchangeDetail",
+          "vipshop/outlet/subpages/order/pages/orderDetail",
+          "vipshop/outlet/subpages/order/pages/orderList",
+          "vipshop/outlet/subpages/order/logisticsDetail/index",
+          "vipshop/outlet/subpages/productDetail/productDetail",
+          "vipshop/outlet/subpages/seckill/index",
+          "vipshop/outlet/subpages/shop/index",
+          "vipshop/outlet/subpages/brand/index",
+          "vipshop/outlet/subpages/brandNavigation/index",
+          "vipshop/outlet/subpages/paySuccess/index",
+          "vipshop/outlet/subpages/onePrice/index",
+          "vipshop/outlet/subpages/virtualCoupon/index",
+          "vipshop/outlet/subpages/brandNavigation/storeMap/index",
+          "vipshop/outlet/subpages/brandNavigation/storeDetail/index",
+          "vipshop/outlet/subpages/brandNavigation/searchStore/index",
+          "vipshop/outlet/subpages/productDetail/couponDetail",
+          "vipshop/outlet/subpages/coupon/communityCoupon/index",
+          "vipshop/outlet/subpages/coupon/newCommunityCoupon/index",
+          "vipshop/outlet/subpages/newVirtualCoupon/index",
+          "vipshop/outlet/subpages/seckillActivity/index",
+          "vipshop/outlet/subpages/coupon/iceCreamCoupon/index",
+          "vipshop/outlet/subpages/coupon/couponManage/index",
+          "vipshop/outlet/subpages/coupon/couponManage/couponManageLcp/index",
+          "vipshop/outlet/subpages/zone/index"
+        ],
+        "missingRegistrations": [],
+        "passed": false
+      },
+      {
+        "root": "vipshop/shareActivity/oldBringNewV2/",
+        "checkedAt": "2026-12-09T12:00:17.378Z",
+        "routes": 2,
+        "target": "vipshop/shareActivity/oldBringNewV2/pages/home/home",
+        "file": "vipshop/shareActivity/oldBringNewV2/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/shareActivity/oldBringNewV2/pages/home/home",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/shareActivity/oldBringNewV2/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "邀好友得券包\n请先登录~\n马上登录",
+          "visibleMedia": 0,
+          "runtimeErrors": [
+            "null"
+          ]
+        },
+        "pageErrors": [
+          "null"
+        ],
+        "browserExceptions": [
+          {
+            "message": "Uncaught (in promise)",
+            "valueType": "object",
+            "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__wxa__/subcontext.html?id=2",
+            "line": 1,
+            "column": 1,
+            "stack": {
+              "callFrames": [],
+              "parent": {
+                "description": "Promise.then",
+                "callFrames": [
+                  {
+                    "functionName": "onLoad",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/shareActivity/oldBringNewV2/app-service.js",
+                    "line": 1430,
+                    "column": 1068
+                  },
+                  {
+                    "functionName": "e.<computed>",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                    "line": 3493,
+                    "column": 1514
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=1",
+                    "line": 2953,
+                    "column": 1142
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 473792
+                  },
+                  {
+                    "functionName": "s.__callPageLifeTime__",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 473585
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 485175
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 448086
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 491779
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 448086
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 493969
+                  },
+                  {
+                    "functionName": "",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 448086
+                  },
+                  {
+                    "functionName": "Sr",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                    "line": 1,
+                    "column": 495187
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "registered": [
+          "vipshop/shareActivity/oldBringNewV2/pages/home/home",
+          "vipshop/shareActivity/oldBringNewV2/pages/fight/fight"
+        ],
+        "missingRegistrations": [],
+        "passed": false
+      },
+      {
+        "root": "vipshop/shareActivity/groupCheckIn/",
+        "checkedAt": "2026-12-09T12:00:17.745Z",
+        "routes": 1,
+        "target": "vipshop/shareActivity/groupCheckIn/pages/checkin/checkin",
+        "file": "vipshop/shareActivity/groupCheckIn/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n食品\n洗护\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/shareActivity/groupCheckIn/pages/checkin/checkin",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/shareActivity/groupCheckIn/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "唯品会\n现在抢购的小伙伴太多了\n重试\nInvalid ActId",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/shareActivity/groupCheckIn/pages/checkin/checkin"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/carbonPlatform/",
+        "checkedAt": "2026-12-09T12:00:19.832Z",
+        "routes": 1,
+        "target": "vipshop/carbonPlatform/pages/getWxRunPage/index",
+        "file": "vipshop/carbonPlatform/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/carbonPlatform/pages/getWxRunPage/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/carbonPlatform/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "页面参数有误\n去首页逛逛",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/carbonPlatform/pages/getWxRunPage/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/studentVerify/",
+        "checkedAt": "2026-12-09T12:00:20.249Z",
+        "routes": 1,
+        "target": "vipshop/studentVerify/pages/verifyPage/index",
+        "file": "vipshop/studentVerify/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/studentVerify/pages/verifyPage/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/studentVerify/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/studentVerify/pages/verifyPage/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/present/",
+        "checkedAt": "2026-12-09T12:00:22.321Z",
+        "routes": 2,
+        "target": "vipshop/present/pages/receivePresent/index",
+        "file": "vipshop/present/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/present/pages/receivePresent/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/present/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "唯品送礼",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/present/pages/receivePresent/index",
+          "vipshop/present/pages/paySuccess/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/productDetailAsync/",
+        "checkedAt": "2026-12-09T12:00:22.676Z",
+        "routes": 2,
+        "target": "vipshop/productDetailAsync/pages/index/index",
+        "file": "vipshop/productDetailAsync/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/productDetailAsync/pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/productDetailAsync/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/productDetailAsync/pages/index/index",
+          "vipshop/productDetailAsync/pages/brandReputationList/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "vipshop/asyncSub/listPackage/",
+        "checkedAt": "2026-12-09T12:00:24.811Z",
+        "routes": 1,
+        "target": "vipshop/asyncSub/listPackage/pages/index/index",
+        "file": "vipshop/asyncSub/listPackage/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "vipshop/asyncSub/listPackage/pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "vipshop/asyncSub/listPackage/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "vipshop/asyncSub/listPackage/pages/index/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      },
+      {
+        "root": "skills/",
+        "checkedAt": "2026-12-09T12:00:25.089Z",
+        "routes": 1,
+        "target": "skills/pages/index/index",
+        "file": "skills/app-service.js",
+        "before": {
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "skills/pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "vipshop/asyncSub/mqtt/app-service.js",
+            "vipshop/asyncSub/smartMate/app-service.js",
+            "vipshop/asyncSub/qqmap/app-service.js",
+            "vipshop/asyncSub/zhuque/app-service.js",
+            "skills/app-service.js",
+            "vipshop/debugger/app-service.js",
+            "vipshop/asyncSub/package/app-service.js",
+            "vipshop/asynPackage/app-service.js",
+            "vipshop/asyncSub/homepage/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        },
+        "pageErrors": [],
+        "browserExceptions": [],
+        "registered": [
+          "skills/pages/index/index"
+        ],
+        "missingRegistrations": [],
+        "passed": true
+      }
+    ],
+    "inventory": {
+      "pages": 365,
+      "subpackages": 100,
+      "serviceFiles": 101,
+      "frameFiles": 101,
+      "missingTemplates": [],
+      "plugins": [
+        {
+          "alias": "sendCoupon",
+          "provider": "wxf3f436ba9bd4be7b",
+          "version": "1.1.7",
+          "cached": true
+        },
+        {
+          "alias": "getCardPlugin",
+          "provider": "wx1e59a8aff6c76f2f",
+          "version": "1.0.3",
+          "cached": true
+        },
+        {
+          "alias": "contactPlugin",
+          "provider": "wx104a1a20c3f81ec2",
+          "version": "1.3.1",
+          "cached": true
+        },
+        {
+          "alias": "mercPlugin",
+          "provider": "wx7f7e7540b604d784",
+          "version": "2.2.1",
+          "cached": true
+        },
+        {
+          "alias": "studentVerify",
+          "provider": "wxa16657d57059e0f0",
+          "version": "latest",
+          "cached": true
+        }
+      ]
+    },
+    "startup": {
+      "current": {
+        "webviewId": 1,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "loaderInstalled": true,
+      "visibleText": "阿迪达斯adios\n耐克板鞋少年\nelite\n耐克黑武士运动鞋\n阿迪达斯百搭\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类\n288\n元\n童装童鞋\n品质大牌\n母婴用品\n¥8100\n中国珠宝\n¥92\nQNXEEY\n¥405\n行金银中\n¥149\n1001夜\n30\n服饰鞋包券\n元\n2.1折\nUmbro\n2.9折\nadidas\n¥131\n逸阳\n¥83\nFIVE PLUS\n芬腾可安宽松家居服\n天天低价\n600+上新\n丝塔芙\n20+享买赠\n安踏\n天天低价\n新人9.5折起\n猫人女士内裤\n天天低价\n回力\n天天低价\n4000+上新\n好物橱窗\n日用品囤货合集\n广州市用户回购3千+\n天天低价\n小米电器\n天天低价\n200+上新\n安睡宝床上用品\n收藏5万+\n3000+上新\n好物橱窗\n特价洗发水\n加购240万+\n1.9折起\n特步\n天天低价\n100+上新\n努力加载中\n30\n元\n服饰鞋包券 |\n满60可用\n限时领\n00\n00\n00\n00\n20\n0\n9\n8\n7\n6\n5\n4\n3\n2\n1\n:\n:",
+      "visibleMedia": 0,
+      "runtimeErrors": [],
+      "pageErrors": [],
+      "browserExceptions": []
+    },
+    "state": "startup-visible",
+    "http": {
+      "total": 577,
+      "checked": 577,
+      "passed": 577,
+      "failed": []
+    },
+    "completedAt": "2026-12-09T12:00:27.613Z"
+  }
+]

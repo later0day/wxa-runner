@@ -102,6 +102,12 @@ node scripts/import-app-catalog.mjs /root/wxa/downloads/catalog /root/wxa/apps/c
 
 `dependencies` 只加载声明的真实分包；`initializers` 必须是该包实际定义的模块；别名目标也必须有精确 `define`，不按文件名猜测。版本、分包或模块不匹配时启动报错，避免升级包后静默套用旧修复。未提供这些配置的应用继续自动加载其正常依赖。配置不是假的模块、页面或登录结果。
 
+直接通过 URL 冷启动分包页时，基础库也可能自行请求逻辑入口。该入口同样先加载 `dependencies`，记录加载状态，并在异常时清理；循环依赖不会反复注入。
+
+已经确认的业务源码缺陷可使用 `servicePatches`，原始导入文件保持不变。每项指定 `file`、原始完整内容的 `sha256` 和 `replacements: [{ from, to }]`。必须同时限定 `version`；入口须在导入清单内且不能重复，每条 `from` 必须恰好匹配一次。版本、哈希、匹配次数任一不符就报错，不静默套用。修补发生在服务端生成逻辑入口时，不向浏览器传送修补规则。
+
+当前配置包括“什么值得买”两个页面在模块内补上真实 `getApp()` 绑定，以及唯品会将首页异步节点查询绑定到所属页面。后者保留节点不存在时的真实失败，不创建占位节点或吞掉 Promise 拒绝。叮咚的 Webpack 公共模块依赖、去哪儿的日期工具别名也限定原始版本。
+
 ## 重跑验证
 
 ```bash
@@ -114,6 +120,8 @@ WXA_CHROME=/path/to/chrome WXA_CATALOG_URL=http://localhost:3000 node scripts/ch
 通过 `WXA_APP_FILTER=appid` 限定重测应用，`WXA_PACKAGE_FILTER` 限定分包根路径（生成部分报告，不能冒充全应用检查），`WXA_CATALOG_OUTPUT` 指定输出目录；默认输出 `logs/catalog/apps/`。第二个脚本实际点击全部业务切换按钮，验证 appid/路径隔离以及开发者面板、WebSocket 和流量面板。检查脚本发现未支持、白屏或加载失败会以非零状态退出。
 
 对保存的失败清单可用 `WXA_FAILURES_FILE=reports/catalog/failures.json` 逐项复测，并指定独立输出目录，保留完整历史检查。`node scripts/plan-catalog-repairs.mjs` 重新索引各业务真实 `define`，生成 [128 项逐分包修复方案](../reports/catalog/REPAIR_PLAN.md) 与机器可读的 `repair-plan.json`；方案不等于已修复或已验证。
+
+对只有 `undefined` / `null` 的 Promise 异常，可加 `WXA_ASYNC_STACKS=1`。脚本使用 Chromium CDP 捕获原生异步调用栈，保存到每个加载单元的 `browserExceptions`，包括触发位置、行列和 Promise 父调用链；不改写 `Promise.then`，不消费或隐藏拒绝。诊断结果依然按原来的异常规则判定失败。
 
 小游戏使用独立的 `GameServer` 与官方 `WAGame.js`，保留 SDK 模块缓存和分包任务。工作台可直接切换四个小游戏，导入目录有 `wxa.game.json` 时，`wxa-runner dev <目录>` 也会自动识别。不会生成假的 App/Page 项目。小游戏诊断入口显示实际加载错误，画面内保留网络流量按钮。
 
@@ -128,4 +136,4 @@ WXA_CHROME=/path/to/chrome WXA_CATALOG_URL=http://localhost:3000 node scripts/ch
 
 逐项实际画面、剩余阻塞和处理路径见 [小游戏记录](../reports/catalog/GAMES.md)；小程序的失败单元及建议见 [加载失败记录](../reports/catalog/FAILURES.md)。小游戏的开发者入口为加载诊断与流量面板，尚不支持小程序专用的页面树检查器、热更新和 setup 注入。
 
-当前加载修复、全量巡检与剩余失败见 [最新修复报告](../reports/catalog/LOADING_REPAIRS.md)；旧 128 项方案是历史快照。
+当前加载修复、全量巡检与剩余失败见 [最新修复报告](../reports/catalog/LOADING_REPAIRS_2.md)；旧 128 项方案是历史快照。

@@ -4,4 +4,10 @@ export interface CompiledAppOptions {
   dependencies?: Record<string, string[]>;
   initializers?: Record<string, string[]>;
   moduleAliases?: Record<string, string>;
+  /** Exact, versioned repairs to verified business source; original files stay unchanged. */
+  servicePatches?: {
+    file: string;
+    sha256: string;
+    replacements: { from: string; to: string }[];
+  }[];
 }

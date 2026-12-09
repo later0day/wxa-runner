@@ -1,0 +1,357 @@
+{
+  "initial": [
+    {
+      "appid": "wx122ef876a7132eb4",
+      "name": "朴朴超市",
+      "root": "packages/packageCheckout/",
+      "checkedAt": "2026-12-09T11:44:25.986Z",
+      "routes": 4,
+      "target": "packages/packageCheckout/pages/checkout/index",
+      "file": "packages/packageCheckout/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "pages/app-service.js",
+          "resources/a/app-service.js",
+          "resources/d/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Dr"
+        ]
+      },
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 3,
+          "path": "packages/packageCheckout/pages/checkout/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "loaded": [
+          "app-service.js",
+          "pages/app-service.js",
+          "resources/a/app-service.js",
+          "resources/d/app-service.js",
+          "packages/packageCheckout/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Dr",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined"
+      ],
+      "registered": [
+        "packages/packageCheckout/pages/checkout/index",
+        "packages/packageCheckout/pages/checkoutGiftCard/index",
+        "packages/packageCheckout/pages/checkoutEGiftCard/index",
+        "packages/packageCheckout/pages/checkoutMemberCard/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    }
+  ],
+  "current": [
+    {
+      "checkedAt": "2026-12-09T11:59:34.918Z",
+      "appid": "wx122ef876a7132eb4",
+      "name": "朴朴超市",
+      "version": "836",
+      "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+      "packageFilter": null,
+      "selectionFile": "logs/catalog/remaining-pupu-selection.json",
+      "packages": [
+        {
+          "root": "packages/packageCheckout/",
+          "checkedAt": "2026-12-09T11:59:43.980Z",
+          "routes": 4,
+          "target": "packages/packageCheckout/pages/checkout/index",
+          "file": "packages/packageCheckout/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "loaded": [
+              "app-service.js",
+              "pages/app-service.js",
+              "resources/a/app-service.js",
+              "resources/d/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "Dr"
+            ]
+          },
+          "navigation": {
+            "webviewId": 3,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 3,
+              "path": "packages/packageCheckout/pages/checkout/index",
+              "query": {},
+              "frameName": "wxa-webview-3"
+            },
+            "loaded": [
+              "app-service.js",
+              "pages/app-service.js",
+              "resources/a/app-service.js",
+              "resources/d/app-service.js",
+              "packages/packageCheckout/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "Dr"
+            ]
+          },
+          "pageErrors": [],
+          "browserExceptions": [],
+          "registered": [
+            "packages/packageCheckout/pages/checkout/index",
+            "packages/packageCheckout/pages/checkoutGiftCard/index",
+            "packages/packageCheckout/pages/checkoutEGiftCard/index",
+            "packages/packageCheckout/pages/checkoutMemberCard/index"
+          ],
+          "missingRegistrations": [],
+          "passed": true
+        }
+      ],
+      "inventory": {
+        "pages": 166,
+        "subpackages": 26,
+        "serviceFiles": 27,
+        "frameFiles": 27,
+        "missingTemplates": [],
+        "plugins": [
+          {
+            "alias": "turingCore",
+            "provider": "wx63af045606be281d",
+            "version": "1.0.25",
+            "cached": true
+          },
+          {
+            "alias": "captcha4",
+            "provider": "wx1629d117cf9be937",
+            "version": "2.7.4",
+            "cached": true
+          },
+          {
+            "alias": "liveRoomPlugin",
+            "provider": "wx95a7d2b78cf30f98",
+            "version": "1.3.4",
+            "cached": true
+          }
+        ]
+      },
+      "startup": {
+        "current": {
+          "webviewId": 2,
+          "path": "pages/redirect/index",
+          "query": {
+            "userAgreeStatus": "false"
+          },
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "pages/app-service.js",
+          "resources/a/app-service.js",
+          "resources/d/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "大红西红柿约500g\n炒菜煲汤\n炖煮慢熬\n番茄蛋汤\n¥4.98\n0\n优赐可生食级营养谷物蛋1kg（20枚）\n安心鲜蛋\n严控 严检 严管\n可生食级标准\n¥18.9\n抢购价\n¥19.9\n0\n抢\n已抢 0%\n云南生菜约500g\n脆嫩爽口\n色泽青翠\n基地直供\n¥5.49\n0\n蔻泉深层饮用天然泉水6L\n6L规格升级，折算更省钱！\n宜泡茶煲汤\n家庭量贩\n¥5.5\n0\n土豆约600g\n基地直采\n新鲜采挖\n鲜香细糯\n¥2.99\n0\n红颜草莓500g/盒（单果15g起）\n单果15g+\n水果沙拉\n香甜可口\n¥39.9\n抢购价\n¥43.99\n0\n抢\n已抢 0%\n随滋嫩豆腐400g\n冷藏\n细腻水嫩\n豆味清香\n¥2.98\n0\n海霸王虾味饺105g（12只）\n冷冻\n火锅搭档\n滑嫩劲道\n¥7.9\n0\n霜打菜·黄心大娃娃菜约700g\n口感清甜\n细腻无渣\n脆爽解腻\n¥3.99\n¥2.85/500g\n0\n黄瓜约700g\n新鲜采摘\n皮薄多汁\n老少皆宜\n¥5.79\n¥4.14/500g\n0\n鲜说富硒蛋750g（15枚）\n安心鲜蛋\n严控 严检 严管\n营养健康\n¥12.8\n0\n蔻泉天然矿泉水550ml*12\n富含矿物质\n地缝深层矿水\n口感沁甜\n¥7.9\n0\n金针菇150g\n脆嫩爽口\n味道鲜美\n弹性十足\n¥0.99\n0\n随滋香干220g（攸县风味）\n冷藏\n非转基因大豆\n口感Q弹\n¥2.98\n0\n胡萝卜约600g\n基地直采\n新鲜采摘\n条形匀称\n¥2.99\n¥2.49/500g\n0\n鲜猪肉馅300g（肥瘦约3:7）\n0-4℃鲜肉\n今天生产\n精细剁制\n¥5.9\n¥7.99\n0\n火锅菜·水果小黄瓜约500g\n冷藏\n洗净即食\n小胃友好\n¥6.96\n¥6.98\n0\n地标好物·恩施小土豆500g\n皮薄易剥\n食材百搭\n网红小土豆\n¥6.99\n0\n维达超韧3层抽纸S码110抽*12包\n湿水不易破\n100%原生木浆\n3层S码\n¥18.58\n¥19.9\n0\n使用完整服务\n同意隐私政策后，即可使用完整服务\n我们将充分尊重并保护您的个人信息，关于我们需收集、处理的必要信息可查看《朴朴隐私政策》。如您不同意隐私政策，很遗憾我们将无法为您提供完整的功能服务。\n同意并继续\n不同意，进入浏览模式",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Dr"
+        ],
+        "pageErrors": [],
+        "browserExceptions": []
+      },
+      "state": "startup-visible",
+      "http": {
+        "total": 226,
+        "checked": 226,
+        "passed": 226,
+        "failed": []
+      },
+      "completedAt": "2026-12-09T11:59:47.096Z"
+    }
+  ],
+  "previousBuild": [
+    {
+      "checkedAt": "2026-12-09T11:59:34.921Z",
+      "appid": "wx122ef876a7132eb4",
+      "name": "朴朴超市",
+      "version": "836",
+      "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+      "packageFilter": null,
+      "selectionFile": "logs/catalog/remaining-pupu-selection.json",
+      "packages": [
+        {
+          "root": "packages/packageCheckout/",
+          "checkedAt": "2026-12-09T11:59:41.921Z",
+          "routes": 4,
+          "target": "packages/packageCheckout/pages/checkout/index",
+          "file": "packages/packageCheckout/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "loaded": [
+              "app-service.js",
+              "pages/app-service.js",
+              "resources/a/app-service.js",
+              "resources/d/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "Dr"
+            ]
+          },
+          "navigation": {
+            "webviewId": 3,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 3,
+              "path": "packages/packageCheckout/pages/checkout/index",
+              "query": {},
+              "frameName": "wxa-webview-3"
+            },
+            "loaded": [
+              "app-service.js",
+              "pages/app-service.js",
+              "resources/a/app-service.js",
+              "resources/d/app-service.js",
+              "packages/packageCheckout/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "Dr"
+            ]
+          },
+          "pageErrors": [],
+          "browserExceptions": [],
+          "registered": [
+            "packages/packageCheckout/pages/checkout/index",
+            "packages/packageCheckout/pages/checkoutGiftCard/index",
+            "packages/packageCheckout/pages/checkoutEGiftCard/index",
+            "packages/packageCheckout/pages/checkoutMemberCard/index"
+          ],
+          "missingRegistrations": [],
+          "passed": true
+        }
+      ],
+      "inventory": {
+        "pages": 166,
+        "subpackages": 26,
+        "serviceFiles": 27,
+        "frameFiles": 27,
+        "missingTemplates": [],
+        "plugins": [
+          {
+            "alias": "turingCore",
+            "provider": "wx63af045606be281d",
+            "version": "1.0.25",
+            "cached": true
+          },
+          {
+            "alias": "captcha4",
+            "provider": "wx1629d117cf9be937",
+            "version": "2.7.4",
+            "cached": true
+          },
+          {
+            "alias": "liveRoomPlugin",
+            "provider": "wx95a7d2b78cf30f98",
+            "version": "1.3.4",
+            "cached": true
+          }
+        ]
+      },
+      "startup": {
+        "current": {
+          "webviewId": 2,
+          "path": "pages/redirect/index",
+          "query": {
+            "userAgreeStatus": "false"
+          },
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "pages/app-service.js",
+          "resources/a/app-service.js",
+          "resources/d/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "大红西红柿约500g\n炒菜煲汤\n炖煮慢熬\n番茄蛋汤\n¥4.98\n0\n优赐可生食级营养谷物蛋1kg（20枚）\n安心鲜蛋\n严控 严检 严管\n可生食级标准\n¥18.9\n抢购价\n¥19.9\n0\n抢\n已抢 0%\n云南生菜约500g\n脆嫩爽口\n色泽青翠\n基地直供\n¥5.49\n0\n蔻泉深层饮用天然泉水6L\n6L规格升级，折算更省钱！\n宜泡茶煲汤\n家庭量贩\n¥5.5\n0\n土豆约600g\n基地直采\n新鲜采挖\n鲜香细糯\n¥2.99\n0\n红颜草莓500g/盒（单果15g起）\n单果15g+\n水果沙拉\n香甜可口\n¥39.9\n抢购价\n¥43.99\n0\n抢\n已抢 0%\n随滋嫩豆腐400g\n冷藏\n细腻水嫩\n豆味清香\n¥2.98\n0\n海霸王虾味饺105g（12只）\n冷冻\n火锅搭档\n滑嫩劲道\n¥7.9\n0\n霜打菜·黄心大娃娃菜约700g\n口感清甜\n细腻无渣\n脆爽解腻\n¥3.99\n¥2.85/500g\n0\n黄瓜约700g\n新鲜采摘\n皮薄多汁\n老少皆宜\n¥5.79\n¥4.14/500g\n0\n鲜说富硒蛋750g（15枚）\n安心鲜蛋\n严控 严检 严管\n营养健康\n¥12.8\n0\n蔻泉天然矿泉水550ml*12\n富含矿物质\n地缝深层矿水\n口感沁甜\n¥7.9\n0\n金针菇150g\n脆嫩爽口\n味道鲜美\n弹性十足\n¥0.99\n0\n随滋香干220g（攸县风味）\n冷藏\n非转基因大豆\n口感Q弹\n¥2.98\n0\n胡萝卜约600g\n基地直采\n新鲜采摘\n条形匀称\n¥2.99\n¥2.49/500g\n0\n鲜猪肉馅300g（肥瘦约3:7）\n0-4℃鲜肉\n今天生产\n精细剁制\n¥5.9\n¥7.99\n0\n火锅菜·水果小黄瓜约500g\n冷藏\n洗净即食\n小胃友好\n¥6.96\n¥6.98\n0\n地标好物·恩施小土豆500g\n皮薄易剥\n食材百搭\n网红小土豆\n¥6.99\n0\n维达超韧3层抽纸S码110抽*12包\n湿水不易破\n100%原生木浆\n3层S码\n¥18.58\n¥19.9\n0\n使用完整服务\n同意隐私政策后，即可使用完整服务\n我们将充分尊重并保护您的个人信息，关于我们需收集、处理的必要信息可查看《朴朴隐私政策》。如您不同意隐私政策，很遗憾我们将无法为您提供完整的功能服务。\n同意并继续\n不同意，进入浏览模式",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Dr"
+        ],
+        "pageErrors": [],
+        "browserExceptions": []
+      },
+      "state": "startup-visible",
+      "http": {
+        "total": 226,
+        "checked": 226,
+        "passed": 226,
+        "failed": []
+      },
+      "completedAt": "2026-12-09T11:59:44.885Z"
+    }
+  ],
+  "conclusion": "全量曾出现异常，两组独立重开均通过，未归因，首次异常仍保留为失败"
+}

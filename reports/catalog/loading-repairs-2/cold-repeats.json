@@ -1,0 +1,1533 @@
+{
+  "candidate": [
+    {
+      "appid": "wx1e113254eda17715",
+      "name": "叮咚买菜",
+      "root": "pages/asyncComponentsPages/",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncTabBarMinePage/app-service.js",
+        "pages/asyncComponentsPages/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 4,
+        "path": "pages/common/loginChoose/loginChoose",
+        "query": {
+          "source": ""
+        },
+        "frameName": "wxa-webview-4"
+      },
+      "runtimeErrors": [],
+      "visibleText": "用户一键登录\n我已认真阅读并同意叮咚买菜《服务协议》、《隐私政策》\n其他登录方式\n短信验证登录\n未注册过的用户将直接为您创建叮咚账号\n获取用户授权态失败,请退出重新登录",
+      "passed": false,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": true
+    },
+    {
+      "appid": "wx1e113254eda17715",
+      "name": "叮咚买菜",
+      "root": "pages/asyncComponentsPages/",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncTabBarMinePage/app-service.js",
+        "pages/asyncComponentsPages/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 4,
+        "path": "pages/common/loginChoose/loginChoose",
+        "query": {
+          "source": ""
+        },
+        "frameName": "wxa-webview-4"
+      },
+      "runtimeErrors": [],
+      "visibleText": "用户一键登录\n我已认真阅读并同意叮咚买菜《服务协议》、《隐私政策》\n其他登录方式\n短信验证登录\n未注册过的用户将直接为您创建叮咚账号\n获取用户授权态失败,请退出重新登录",
+      "passed": false,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": true
+    },
+    {
+      "appid": "wx1e113254eda17715",
+      "name": "叮咚买菜",
+      "root": "pages/asyncComponentsPages/",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncTabBarMinePage/app-service.js",
+        "pages/asyncComponentsPages/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 1,
+        "path": "pages/asyncComponentsPages/sizeAlertComp/sizeAlertComp",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "runtimeErrors": [],
+      "visibleText": "",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wx799d4d93a341b368",
+      "name": "去哪儿",
+      "root": "pages/travel/",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/outlet/app-service.js",
+        "pages/travel/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "pages/travel/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'bind')TypeError: Cannot read properties of undefined (reading 'bind')\n    at n.componentDidMount (http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:5088:834)\n    at La (http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:59621)\n    at Pa (http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:59396)\n    at Ca (http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:58934)\n    at http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:73575\n    at Ou (http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:74035)\n    at _u (http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:65624)\n    at P (http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4824:1669)\n    at MessagePort.R (http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4824:2150)"
+        }
+      ],
+      "visibleText": "HELLOW\n北京\nHELLOW222",
+      "date": {
+        "leap": 1,
+        "nonLeap": 0,
+        "february": 29,
+        "addDays": [
+          2024,
+          1,
+          29
+        ]
+      },
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wx799d4d93a341b368",
+      "name": "去哪儿",
+      "root": "pages/travel/",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/outlet/app-service.js",
+        "pages/travel/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "pages/travel/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'bind')TypeError: Cannot read properties of undefined (reading 'bind')\n    at n.componentDidMount (http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:5088:834)\n    at La (http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:59621)\n    at Pa (http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:59396)\n    at Ca (http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:58934)\n    at http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:73575\n    at Ou (http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:74035)\n    at _u (http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:65624)\n    at P (http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4824:1669)\n    at MessagePort.R (http://localhost:3102/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4824:2150)"
+        }
+      ],
+      "visibleText": "HELLOW\n北京\nHELLOW222",
+      "date": {
+        "leap": 1,
+        "nonLeap": 0,
+        "february": 29,
+        "addDays": [
+          2024,
+          1,
+          29
+        ]
+      },
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wx799d4d93a341b368",
+      "name": "去哪儿",
+      "root": "pages/travel/",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/outlet/app-service.js",
+        "pages/travel/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 1,
+        "path": "pages/travel/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'bind')TypeError: Cannot read properties of undefined (reading 'bind')\n    at n.componentDidMount (http://localhost:3102/__wxa__/compiled-service/pages/travel/app-service.js:5088:834)\n    at La (http://localhost:3102/__wxa__/compiled-service/pages/travel/app-service.js:4827:59621)\n    at Pa (http://localhost:3102/__wxa__/compiled-service/pages/travel/app-service.js:4827:59396)\n    at Ca (http://localhost:3102/__wxa__/compiled-service/pages/travel/app-service.js:4827:58934)\n    at http://localhost:3102/__wxa__/compiled-service/pages/travel/app-service.js:4827:73575\n    at Ou (http://localhost:3102/__wxa__/compiled-service/pages/travel/app-service.js:4827:74035)\n    at _u (http://localhost:3102/__wxa__/compiled-service/pages/travel/app-service.js:4827:65624)\n    at P (http://localhost:3102/__wxa__/compiled-service/pages/travel/app-service.js:4824:1669)\n    at MessagePort.R (http://localhost:3102/__wxa__/compiled-service/pages/travel/app-service.js:4824:2150)"
+        }
+      ],
+      "visibleText": "HELLOW\n北京\nHELLOW222",
+      "date": {
+        "leap": 1,
+        "nonLeap": 0,
+        "february": 29,
+        "addDays": [
+          2024,
+          1,
+          29
+        ]
+      },
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/package3/",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/package3/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "vipshop/asyncSub/package3/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [],
+      "visibleText": "",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/package3/",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/asyncSub/package3/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "vipshop/asyncSub/package3/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [],
+      "visibleText": "",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/package3/",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/package3/app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 1,
+        "path": "vipshop/asyncSub/package3/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "runtimeErrors": [],
+      "visibleText": "",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/user/",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/user/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/coin/app-service.js",
+        "vipshop/login/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 4,
+        "path": "vipshop/login/pages/loginWx/loginWx",
+        "query": {
+          "formRoute": "vipshop%2Fcoin%2Fpages%2FcoinDetailList%2FcoinDetailList",
+          "loginKey": "3WFVP"
+        },
+        "frameName": "wxa-webview-4"
+      },
+      "runtimeErrors": [],
+      "visibleText": "登录\n手机号登录\n账号密码登录",
+      "passed": false,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/user/",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/user/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js",
+        "vipshop/coin/app-service.js",
+        "vipshop/login/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 4,
+        "path": "vipshop/login/pages/loginWx/loginWx",
+        "query": {
+          "formRoute": "vipshop%2Fcoin%2Fpages%2FcoinDetailList%2FcoinDetailList",
+          "loginKey": "svVPs"
+        },
+        "frameName": "wxa-webview-4"
+      },
+      "runtimeErrors": [],
+      "visibleText": "登录\n手机号登录\n账号密码登录",
+      "passed": false,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/user/",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/user/app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/coin/app-service.js",
+        "vipshop/login/app-service.js",
+        "vipshop/asyncSub/package/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 3,
+        "path": "vipshop/login/pages/loginWx/loginWx",
+        "query": {
+          "formRoute": "vipshop%2Fcoin%2Fpages%2FcoinDetailList%2FcoinDetailList",
+          "loginKey": "njRsN"
+        },
+        "frameName": "wxa-webview-3"
+      },
+      "runtimeErrors": [],
+      "visibleText": "登录\n手机号登录\n账号密码登录",
+      "passed": false,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/order/",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/order/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/orderAsync/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "vipshop/order/pages/combinepackageDetail/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [],
+      "visibleText": "您的以下订单合并包裹发货，请留意。\n物流公司\n运单编号\n复制\n暂无订单\n找不到订单？试试查看帮助",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/order/",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/order/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js",
+        "vipshop/orderAsync/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "vipshop/order/pages/combinepackageDetail/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [],
+      "visibleText": "您的以下订单合并包裹发货，请留意。\n物流公司\n运单编号\n复制\n暂无订单\n找不到订单？试试查看帮助",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/order/",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/order/app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/orderAsync/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 1,
+        "path": "vipshop/order/pages/combinepackageDetail/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "runtimeErrors": [],
+      "visibleText": "您的以下订单合并包裹发货，请留意。\n物流公司\n运单编号\n复制\n暂无订单\n找不到订单？试试查看帮助",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/filterlist/",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/filterlist/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "vipshop/filterlist/pages/filter/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [],
+      "visibleText": "价格区间(元)\n最低价\n-\n最高价\n重 置\n确 认",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/filterlist/",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/filterlist/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "vipshop/filterlist/pages/filter/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [],
+      "visibleText": "价格区间(元)\n最低价\n-\n最高价\n重 置\n确 认",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/filterlist/",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/filterlist/app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 1,
+        "path": "vipshop/filterlist/pages/filter/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "runtimeErrors": [],
+      "visibleText": "价格区间(元)\n最低价\n-\n最高价\n重 置\n确 认",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "root": "pages/focus_service/",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/focus_service/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages/focus_service/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "runtimeErrors": [],
+      "visibleText": "01. 点击右下角小程序卡片\n02. 点击查看下方回复\n03. 点击关注服务号\n去开启",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "root": "pages/focus_service/",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/focus_service/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages/focus_service/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "runtimeErrors": [],
+      "visibleText": "01. 点击右下角小程序卡片\n02. 点击查看下方回复\n03. 点击关注服务号\n去开启",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "root": "pages/focus_service/",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/focus_service/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "pages/focus_service/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [],
+      "visibleText": "01. 点击右下角小程序卡片\n02. 点击查看下方回复\n03. 点击关注服务号\n去开启",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "root": "pages/help_home/",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/help_home/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages/help_home/help_log",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'replace')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'replace')\n    at ui.timeToStamp (http://localhost:3102/__apps__/wxeb5d1f826d7998df/pages/help_home/app-service.js:419:2194)\n    at http://localhost:3102/__apps__/wxeb5d1f826d7998df/pages/help_home/app-service.js:419:3942"
+        }
+      ],
+      "visibleText": "活动记录\n全部记录\n全部记录\n暂无活动记录",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "root": "pages/help_home/",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/help_home/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages/help_home/help_log",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'replace')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'replace')\n    at ui.timeToStamp (http://localhost:3102/__apps__/wxeb5d1f826d7998df/pages/help_home/app-service.js:419:2194)\n    at http://localhost:3102/__apps__/wxeb5d1f826d7998df/pages/help_home/app-service.js:419:3942"
+        }
+      ],
+      "visibleText": "活动记录\n全部记录\n全部记录\n暂无活动记录",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "root": "pages/help_home/",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/help_home/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "pages/help_home/help_log",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'replace')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'replace')\n    at ui.timeToStamp (http://localhost:3102/__wxa__/compiled-service/pages/help_home/app-service.js:419:2194)\n    at http://localhost:3102/__wxa__/compiled-service/pages/help_home/app-service.js:419:3942"
+        }
+      ],
+      "visibleText": "活动记录\n全部记录\n全部记录\n暂无活动记录",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    }
+  ],
+  "production": [
+    {
+      "appid": "wx1e113254eda17715",
+      "name": "叮咚买菜",
+      "root": "pages/asyncComponentsPages/",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncTabBarMinePage/app-service.js",
+        "pages/asyncComponentsPages/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 4,
+        "path": "pages/common/loginChoose/loginChoose",
+        "query": {
+          "source": ""
+        },
+        "frameName": "wxa-webview-4"
+      },
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "api": "startWifi",
+          "message": "wx.startWifi 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "api": "getConnectedWifi",
+          "message": "wx.getConnectedWifi 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+        }
+      ],
+      "visibleText": "用户一键登录\n我已认真阅读并同意叮咚买菜《服务协议》、《隐私政策》\n其他登录方式\n短信验证登录\n未注册过的用户将直接为您创建叮咚账号\n获取用户授权态失败,请退出重新登录",
+      "passed": false,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": true
+    },
+    {
+      "appid": "wx1e113254eda17715",
+      "name": "叮咚买菜",
+      "root": "pages/asyncComponentsPages/",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncTabBarMinePage/app-service.js",
+        "pages/asyncComponentsPages/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages/common/loginChoose/loginChoose",
+        "query": {
+          "source": ""
+        },
+        "frameName": "wxa-webview-3"
+      },
+      "runtimeErrors": [],
+      "visibleText": "用户一键登录\n我已认真阅读并同意叮咚买菜《服务协议》、《隐私政策》\n其他登录方式\n短信验证登录\n未注册过的用户将直接为您创建叮咚账号\n获取用户授权态失败,请退出重新登录",
+      "passed": false,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": true
+    },
+    {
+      "appid": "wx1e113254eda17715",
+      "name": "叮咚买菜",
+      "root": "pages/asyncComponentsPages/",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncTabBarMinePage/app-service.js",
+        "pages/asyncComponentsPages/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 1,
+        "path": "pages/asyncComponentsPages/sizeAlertComp/sizeAlertComp",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "runtimeErrors": [],
+      "visibleText": "",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wx799d4d93a341b368",
+      "name": "去哪儿",
+      "root": "pages/travel/",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/outlet/app-service.js",
+        "pages/travel/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "pages/travel/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'bind')TypeError: Cannot read properties of undefined (reading 'bind')\n    at n.componentDidMount (http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:5088:834)\n    at La (http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:59621)\n    at Pa (http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:59396)\n    at Ca (http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:58934)\n    at http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:73575\n    at Ou (http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:74035)\n    at _u (http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:65624)\n    at P (http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4824:1669)\n    at MessagePort.R (http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4824:2150)"
+        }
+      ],
+      "visibleText": "HELLOW\n北京\nHELLOW222",
+      "date": {
+        "leap": 1,
+        "nonLeap": 0,
+        "february": 29,
+        "addDays": [
+          2024,
+          1,
+          29
+        ]
+      },
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wx799d4d93a341b368",
+      "name": "去哪儿",
+      "root": "pages/travel/",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/outlet/app-service.js",
+        "pages/travel/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "pages/travel/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'bind')TypeError: Cannot read properties of undefined (reading 'bind')\n    at n.componentDidMount (http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:5088:834)\n    at La (http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:59621)\n    at Pa (http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:59396)\n    at Ca (http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:58934)\n    at http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:73575\n    at Ou (http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:74035)\n    at _u (http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4827:65624)\n    at P (http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4824:1669)\n    at MessagePort.R (http://localhost:3000/__apps__/wx799d4d93a341b368/pages/travel/app-service.js:4824:2150)"
+        }
+      ],
+      "visibleText": "HELLOW\n北京\nHELLOW222",
+      "date": {
+        "leap": 1,
+        "nonLeap": 0,
+        "february": 29,
+        "addDays": [
+          2024,
+          1,
+          29
+        ]
+      },
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wx799d4d93a341b368",
+      "name": "去哪儿",
+      "root": "pages/travel/",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/outlet/app-service.js",
+        "pages/travel/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 1,
+        "path": "pages/travel/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'bind')TypeError: Cannot read properties of undefined (reading 'bind')\n    at n.componentDidMount (http://localhost:3000/__wxa__/compiled-service/pages/travel/app-service.js:5088:834)\n    at La (http://localhost:3000/__wxa__/compiled-service/pages/travel/app-service.js:4827:59621)\n    at Pa (http://localhost:3000/__wxa__/compiled-service/pages/travel/app-service.js:4827:59396)\n    at Ca (http://localhost:3000/__wxa__/compiled-service/pages/travel/app-service.js:4827:58934)\n    at http://localhost:3000/__wxa__/compiled-service/pages/travel/app-service.js:4827:73575\n    at Ou (http://localhost:3000/__wxa__/compiled-service/pages/travel/app-service.js:4827:74035)\n    at _u (http://localhost:3000/__wxa__/compiled-service/pages/travel/app-service.js:4827:65624)\n    at P (http://localhost:3000/__wxa__/compiled-service/pages/travel/app-service.js:4824:1669)\n    at MessagePort.R (http://localhost:3000/__wxa__/compiled-service/pages/travel/app-service.js:4824:2150)"
+        }
+      ],
+      "visibleText": "HELLOW\n北京\nHELLOW222",
+      "date": {
+        "leap": 1,
+        "nonLeap": 0,
+        "february": 29,
+        "addDays": [
+          2024,
+          1,
+          29
+        ]
+      },
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/package3/",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/package3/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "vipshop/asyncSub/package3/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [],
+      "visibleText": "",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/package3/",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/asyncSub/package3/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "vipshop/asyncSub/package3/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [],
+      "visibleText": "",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/package3/",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/package3/app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 1,
+        "path": "vipshop/asyncSub/package3/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "runtimeErrors": [],
+      "visibleText": "",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/user/",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/user/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/coin/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js",
+        "vipshop/login/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 4,
+        "path": "vipshop/login/pages/loginWx/loginWx",
+        "query": {
+          "formRoute": "vipshop%2Fcoin%2Fpages%2FcoinDetailList%2FcoinDetailList",
+          "loginKey": "S1ach"
+        },
+        "frameName": "wxa-webview-4"
+      },
+      "runtimeErrors": [],
+      "visibleText": "登录\n手机号登录\n账号密码登录",
+      "passed": false,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/user/",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/user/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/coin/app-service.js",
+        "vipshop/login/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 4,
+        "path": "vipshop/login/pages/loginWx/loginWx",
+        "query": {
+          "formRoute": "vipshop%2Fcoin%2Fpages%2FcoinDetailList%2FcoinDetailList",
+          "loginKey": "YngDk"
+        },
+        "frameName": "wxa-webview-4"
+      },
+      "runtimeErrors": [],
+      "visibleText": "登录\n手机号登录\n账号密码登录",
+      "passed": false,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/user/",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/user/app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/coin/app-service.js",
+        "vipshop/login/app-service.js",
+        "vipshop/asyncSub/package/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 3,
+        "path": "vipshop/login/pages/loginWx/loginWx",
+        "query": {
+          "formRoute": "vipshop%2Fcoin%2Fpages%2FcoinDetailList%2FcoinDetailList",
+          "loginKey": "RwKjs"
+        },
+        "frameName": "wxa-webview-3"
+      },
+      "runtimeErrors": [],
+      "visibleText": "登录\n手机号登录\n账号密码登录",
+      "passed": false,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/order/",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/order/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js",
+        "vipshop/orderAsync/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "vipshop/order/pages/combinepackageDetail/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [],
+      "visibleText": "您的以下订单合并包裹发货，请留意。\n物流公司\n运单编号\n复制\n暂无订单\n找不到订单？试试查看帮助",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/order/",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/order/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js",
+        "vipshop/orderAsync/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "vipshop/order/pages/combinepackageDetail/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [],
+      "visibleText": "您的以下订单合并包裹发货，请留意。\n物流公司\n运单编号\n复制\n暂无订单\n找不到订单？试试查看帮助",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/order/",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/order/app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/orderAsync/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 1,
+        "path": "vipshop/order/pages/combinepackageDetail/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "runtimeErrors": [],
+      "visibleText": "您的以下订单合并包裹发货，请留意。\n物流公司\n运单编号\n复制\n暂无订单\n找不到订单？试试查看帮助",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/filterlist/",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/filterlist/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "vipshop/filterlist/pages/filter/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [],
+      "visibleText": "价格区间(元)\n最低价\n-\n最高价\n重 置\n确 认",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/filterlist/",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/filterlist/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "vipshop/filterlist/pages/filter/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [],
+      "visibleText": "价格区间(元)\n最低价\n-\n最高价\n重 置\n确 认",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/filterlist/",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/filterlist/app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 1,
+        "path": "vipshop/filterlist/pages/filter/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "runtimeErrors": [],
+      "visibleText": "价格区间(元)\n最低价\n-\n最高价\n重 置\n确 认",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "root": "pages/focus_service/",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/focus_service/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages/focus_service/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "runtimeErrors": [],
+      "visibleText": "01. 点击右下角小程序卡片\n02. 点击查看下方回复\n03. 点击关注服务号\n去开启",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "root": "pages/focus_service/",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/focus_service/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages/focus_service/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "runtimeErrors": [],
+      "visibleText": "01. 点击右下角小程序卡片\n02. 点击查看下方回复\n03. 点击关注服务号\n去开启",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "root": "pages/focus_service/",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/focus_service/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "pages/focus_service/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [],
+      "visibleText": "01. 点击右下角小程序卡片\n02. 点击查看下方回复\n03. 点击关注服务号\n去开启",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "root": "pages/help_home/",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/help_home/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages/help_home/help_log",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'replace')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'replace')\n    at ui.timeToStamp (http://localhost:3000/__apps__/wxeb5d1f826d7998df/pages/help_home/app-service.js:419:2194)\n    at http://localhost:3000/__apps__/wxeb5d1f826d7998df/pages/help_home/app-service.js:419:3942"
+        }
+      ],
+      "visibleText": "活动记录\n全部记录\n全部记录\n暂无活动记录",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "root": "pages/help_home/",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/help_home/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages/help_home/help_log",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'replace')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'replace')\n    at ui.timeToStamp (http://localhost:3000/__apps__/wxeb5d1f826d7998df/pages/help_home/app-service.js:419:2194)\n    at http://localhost:3000/__apps__/wxeb5d1f826d7998df/pages/help_home/app-service.js:419:3942"
+        }
+      ],
+      "visibleText": "活动记录\n全部记录\n全部记录\n暂无活动记录",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "root": "pages/help_home/",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages/help_home/app-service.js"
+      ],
+      "registered": true,
+      "current": {
+        "webviewId": 2,
+        "path": "pages/help_home/help_log",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'replace')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'replace')\n    at ui.timeToStamp (http://localhost:3000/__wxa__/compiled-service/pages/help_home/app-service.js:419:2194)\n    at http://localhost:3000/__wxa__/compiled-service/pages/help_home/app-service.js:419:3942"
+        }
+      ],
+      "visibleText": "活动记录\n全部记录\n全部记录\n暂无活动记录",
+      "passed": true,
+      "loadingPassed": true,
+      "accountBusinessStatus": "not-verified",
+      "targetChanged": false
+    }
+  ]
+}
