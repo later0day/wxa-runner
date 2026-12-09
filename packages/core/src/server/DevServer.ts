@@ -292,7 +292,7 @@ export class DevServer {
       res.status(204).end();
     });
 
-    app.get('/__wxa__/app-info.json', async (_req, res) => {
+    app.get('/__wxa__/app-info.json', async (req, res) => {
       noStore(res);
       const base = {
         appid: this.project.appid,
@@ -307,6 +307,10 @@ export class DevServer {
       try {
         // 宿主打开小程序时先取 app-info：这时重新决定用哪些插件，之后的请求都按这个结果
         const build = await this.plugins.refresh(await this.builder.build());
+        if (req.query.summary === '1') {
+          res.json({ appid: base.appid, version: build.version, pages: build.pages });
+          return;
+        }
         const info: AppInfo = { ...base, version: build.version, wxConfig: build.wxConfig, pages: build.pages };
         if (this.setupFile) info.setup = await this.setupInfo(this.setupFile);
         res.json(info);

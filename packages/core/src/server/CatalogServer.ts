@@ -162,6 +162,25 @@ export class CatalogServer {
               delete headers['content-length'];
               delete headers['transfer-encoding'];
               delete headers.etag;
+              if (
+                !match[2].startsWith('/__wxa__/proxy/') &&
+                req.method === 'GET' &&
+                response.statusCode === 200 &&
+                !req.get('range') &&
+                req.get('accept-encoding') &&
+                req.acceptsEncodings('gzip')
+              ) {
+                headers['content-encoding'] = 'gzip';
+                headers.vary = headers.vary ? headers.vary + ', Accept-Encoding' : 'Accept-Encoding';
+                res.writeHead(response.statusCode, headers);
+                const gzip = createGzip({ level: 6 });
+                gzip.on('error', () => res.destroy());
+                res.on('close', () => gzip.destroy());
+                gzip.pipe(res);
+                gzip.end(body);
+                return;
+              }
+              headers.vary = headers.vary ? headers.vary + ', Accept-Encoding' : 'Accept-Encoding';
               res.writeHead(response.statusCode || 200, headers);
               res.end(body);
             });
@@ -170,16 +189,27 @@ export class CatalogServer {
             return;
           }
           if (match[2].startsWith('/__wxa__/runtime/')) response.headers['cache-control'] = 'no-cache';
-          // 同程首屏的基础库和业务 JS 超过 10 MB。远程转发同样需要压缩，
-          // 只处理运行器脚本，业务代理响应和 Range 请求保持原协议。
+          // 编译包的 app-wxss.js、分包 page-frame.js 和大体积配置也在首屏关键路径。
+          // 业务 API 代理响应、文件接口和 Range 请求保持原协议。
           const script =
-            /^\/(?:__baselib__\/|__plugin__\/|__wxa__\/(?:runtime\/|service-|page-|compiled-service\/|module\/|plugin\/))/.test(match[2]);
+            (!match[2].startsWith('/__wxa__/') && /\.(?:js|css)(?:\?|$)/.test(match[2])) ||
+            /^\/(?:__baselib__\/|__plugin__\/|__wxa__\/(?:app-info\.json|runtime\/|service-|page-|compiled-service\/|module\/|plugin\/))/.test(
+              match[2]
+            );
           if (script) res.vary('Accept-Encoding');
+          // 编译产物有 ETag；每次校验内容，未变化时复用缓存，避免再次传输整份 JS。
+          if (
+            script &&
+            (response.statusCode === 304 || /(?:javascript|text\/css)/i.test(String(response.headers['content-type']))) &&
+            !match[2].startsWith('/__wxa__/app-info.json') &&
+            !match[2].startsWith('/__baselib__/')
+          )
+            response.headers['cache-control'] = 'no-cache';
           const compress =
             script &&
             req.method === 'GET' &&
             response.statusCode === 200 &&
-            /(?:javascript|text\/css)/i.test(String(response.headers['content-type'])) &&
+            /(?:javascript|text\/css|application\/json)/i.test(String(response.headers['content-type'])) &&
             !response.headers['content-encoding'] &&
             !req.get('range') &&
             !!req.get('accept-encoding') &&
@@ -191,7 +221,7 @@ export class CatalogServer {
             if (headers.vary) headers.vary += ', Accept-Encoding';
             else headers.vary = 'Accept-Encoding';
             res.writeHead(response.statusCode!, headers);
-            const gzip = createGzip({ level: 1 });
+            const gzip = createGzip({ level: 6 });
             gzip.on('error', () => res.destroy());
             response.on('error', () => gzip.destroy());
             res.on('close', () => {

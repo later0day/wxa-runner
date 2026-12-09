@@ -1,0 +1,561 @@
+{
+  "before-limited": [
+    {
+      "run": 0,
+      "readyAt": 36773,
+      "contentAt": null,
+      "businessAt": null,
+      "expectedText": null,
+      "lastSample": {
+        "time": 36773,
+        "status": "已启动 · 当前页面为空",
+        "host": true,
+        "text": 0
+      },
+      "largeResponses": [
+        {
+          "path": "/__apps__/wx1e113254eda17715/__baselib__/WAWebview.js",
+          "time": 27889,
+          "ttfb": 110,
+          "duration": 5581,
+          "bytes": 1458855
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/app-wxss.js",
+          "time": 27454,
+          "ttfb": 106,
+          "duration": 5161,
+          "bytes": 1249988
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/webview/pages/mainPackage/home/home.html",
+          "time": 22252,
+          "ttfb": 104,
+          "duration": 3653,
+          "bytes": 1546839
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/pages/asyncComponentsPages/page-frame.js",
+          "time": 33066,
+          "ttfb": 102,
+          "duration": 3366,
+          "bytes": 1628394
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/app-info.json",
+          "time": 3507,
+          "ttfb": 103,
+          "duration": 3217,
+          "bytes": 1557808
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/app-info.json",
+          "time": 7084,
+          "ttfb": 103,
+          "duration": 3217,
+          "bytes": 1557808
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/appservice.html",
+          "time": 10317,
+          "ttfb": 104,
+          "duration": 3185,
+          "bytes": 1540658
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/pages/AsyncPagesHome/page-frame.js",
+          "time": 36764,
+          "ttfb": 107,
+          "duration": 2351,
+          "bytes": 520872
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__baselib__/WAServiceMainContext.js",
+          "time": 12646,
+          "ttfb": 103,
+          "duration": 2299,
+          "bytes": 1086993
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/proxy/https/trackerfeed.ddxq.mobi/getConfigsByPage",
+          "time": 36773,
+          "ttfb": 183,
+          "duration": 1435,
+          "bytes": 257652
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/service-bootstrap.js",
+          "time": 16744,
+          "ttfb": 105,
+          "duration": 1252,
+          "bytes": 555830
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__baselib__/WAXRFrameRenderContextDevTools.js",
+          "time": 15372,
+          "ttfb": 104,
+          "duration": 1031,
+          "bytes": 461384
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/proxy/https/trackerfeed.ddxq.mobi/getConfigsByPage",
+          "time": 20107,
+          "ttfb": 349,
+          "duration": 887,
+          "bytes": 122470
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/compiled-service/pages/asyncComponentsPages/app-service.js",
+          "time": 29656,
+          "ttfb": 334,
+          "duration": 867,
+          "bytes": 262882
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__baselib__/WARemoteDebug.js",
+          "time": 14149,
+          "ttfb": 108,
+          "duration": 778,
+          "bytes": 247446
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__baselib__/WASubContext.js",
+          "time": 14152,
+          "ttfb": 105,
+          "duration": 658,
+          "bytes": 187234
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "readyAt": 23750,
+      "contentAt": null,
+      "businessAt": null,
+      "expectedText": null,
+      "lastSample": {
+        "time": 23750,
+        "status": "已启动 · 当前页面为空",
+        "host": true,
+        "text": 0
+      },
+      "largeResponses": [
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/webview/pages/mainPackage/home/home.html",
+          "time": 17784,
+          "ttfb": 102,
+          "duration": 3660,
+          "bytes": 1546839
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/app-info.json",
+          "time": 3863,
+          "ttfb": 103,
+          "duration": 3217,
+          "bytes": 1557808
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/app-info.json",
+          "time": 7310,
+          "ttfb": 102,
+          "duration": 3216,
+          "bytes": 1557808
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/appservice.html",
+          "time": 10525,
+          "ttfb": 104,
+          "duration": 3186,
+          "bytes": 1540658
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/proxy/https/trackerfeed.ddxq.mobi/getConfigsByPage",
+          "time": 23648,
+          "ttfb": 1154,
+          "duration": 2336,
+          "bytes": 257652
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/service-bootstrap.js",
+          "time": 12260,
+          "ttfb": 105,
+          "duration": 1238,
+          "bytes": 555830
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/proxy/https/trackerfeed.ddxq.mobi/getConfigsByPage",
+          "time": 15561,
+          "ttfb": 275,
+          "duration": 840,
+          "bytes": 122470
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/compiled-service/pages/asyncComponentsPages/app-service.js",
+          "time": 19187,
+          "ttfb": 103,
+          "duration": 635,
+          "bytes": 262882
+        }
+      ]
+    }
+  ],
+  "after-limited": [
+    {
+      "run": 0,
+      "readyAt": 18942,
+      "contentAt": 18586,
+      "businessAt": null,
+      "expectedText": null,
+      "lastSample": {
+        "time": 18942,
+        "status": "已启动",
+        "host": true,
+        "text": 84,
+        "businessVisible": true
+      },
+      "largeResponses": [
+        {
+          "path": "/__apps__/wx1e113254eda17715/__baselib__/WAWebview.js",
+          "time": 12884,
+          "ttfb": 112,
+          "duration": 3014,
+          "bytes": 1261790
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__baselib__/WAServiceMainContext.js",
+          "time": 3224,
+          "ttfb": 103,
+          "duration": 2044,
+          "bytes": 961125
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/service-bootstrap.js",
+          "time": 6889,
+          "ttfb": 105,
+          "duration": 1067,
+          "bytes": 466980
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__baselib__/WAXRFrameRenderContextDevTools.js",
+          "time": 5701,
+          "ttfb": 104,
+          "duration": 884,
+          "bytes": 387662
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/proxy/https/trackerfeed.ddxq.mobi/getConfigsByPage",
+          "time": 17643,
+          "ttfb": 193,
+          "duration": 863,
+          "bytes": 257660
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/app-wxss.js",
+          "time": 10646,
+          "ttfb": 109,
+          "duration": 794,
+          "bytes": 163147
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__baselib__/WARemoteDebug.js",
+          "time": 4623,
+          "ttfb": 108,
+          "duration": 663,
+          "bytes": 215706
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__baselib__/WASubContext.js",
+          "time": 4625,
+          "ttfb": 106,
+          "duration": 563,
+          "bytes": 164134
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/compiled-service/pages/asyncComponentsPages/app-service.js",
+          "time": 15546,
+          "ttfb": 103,
+          "duration": 526,
+          "bytes": 208397
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/proxy/https/trackerfeed.ddxq.mobi/getConfigsByPage",
+          "time": 10198,
+          "ttfb": 139,
+          "duration": 518,
+          "bytes": 122470
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/pages/asyncComponentsPages/page-frame.js",
+          "time": 16070,
+          "ttfb": 103,
+          "duration": 466,
+          "bytes": 177091
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "readyAt": 6262,
+      "contentAt": 5152,
+      "businessAt": null,
+      "expectedText": null,
+      "lastSample": {
+        "time": 9038,
+        "status": "已启动",
+        "host": true,
+        "text": 66,
+        "businessVisible": true
+      },
+      "largeResponses": [
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/proxy/https/trackerfeed.ddxq.mobi/getConfigsByPage",
+          "time": 7114,
+          "ttfb": 102,
+          "duration": 753,
+          "bytes": 257652
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/proxy/https/trackerfeed.ddxq.mobi/getConfigsByPage",
+          "time": 4851,
+          "ttfb": 384,
+          "duration": 663,
+          "bytes": 122470
+        }
+      ]
+    }
+  ],
+  "after-direct": [
+    {
+      "run": 0,
+      "readyAt": 2114,
+      "contentAt": 1837,
+      "businessAt": null,
+      "expectedText": null,
+      "lastSample": {
+        "time": 2485,
+        "status": "已启动",
+        "host": true,
+        "text": 66,
+        "businessVisible": true
+      },
+      "largeResponses": [
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/proxy/https/trackerfeed.ddxq.mobi/getConfigsByPage",
+          "time": 2137,
+          "ttfb": 199,
+          "duration": 200,
+          "bytes": 122470
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/app-wxss.js",
+          "time": 1716,
+          "ttfb": 95,
+          "duration": 108,
+          "bytes": 163147
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__baselib__/WAWebview.js",
+          "time": 1513,
+          "ttfb": 5,
+          "duration": 92,
+          "bytes": 1261790
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__baselib__/WAServiceMainContext.js",
+          "time": 337,
+          "ttfb": 3,
+          "duration": 69,
+          "bytes": 961125
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/proxy/https/trackerfeed.ddxq.mobi/getConfigsByPage",
+          "time": 2471,
+          "ttfb": 57,
+          "duration": 59,
+          "bytes": 257652
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/service-bootstrap.js",
+          "time": 1145,
+          "ttfb": 12,
+          "duration": 44,
+          "bytes": 466980
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__baselib__/WAXRFrameRenderContextDevTools.js",
+          "time": 1063,
+          "ttfb": 3,
+          "duration": 39,
+          "bytes": 387662
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/compiled-service/pages/asyncComponentsPages/app-service.js",
+          "time": 2036,
+          "ttfb": 4,
+          "duration": 28,
+          "bytes": 208397
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/pages/asyncComponentsPages/page-frame.js",
+          "time": 2094,
+          "ttfb": 2,
+          "duration": 25,
+          "bytes": 177091
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__baselib__/WARemoteDebug.js",
+          "time": 828,
+          "ttfb": 2,
+          "duration": 20,
+          "bytes": 215706
+        },
+        {
+          "path": "/__apps__/wx1e113254eda17715/__baselib__/WASubContext.js",
+          "time": 830,
+          "ttfb": 4,
+          "duration": 16,
+          "bytes": 164134
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "readyAt": 1192,
+      "contentAt": 715,
+      "businessAt": null,
+      "expectedText": null,
+      "lastSample": {
+        "time": 1192,
+        "status": "已启动",
+        "host": true,
+        "text": 84,
+        "businessVisible": true
+      },
+      "largeResponses": [
+        {
+          "path": "/__apps__/wx1e113254eda17715/__wxa__/proxy/https/trackerfeed.ddxq.mobi/getConfigsByPage",
+          "time": 1058,
+          "ttfb": 65,
+          "duration": 67,
+          "bytes": 122470
+        }
+      ]
+    }
+  ],
+  "tongcheng-direct": [
+    {
+      "run": 0,
+      "readyAt": 2071,
+      "contentAt": 1969,
+      "businessAt": null,
+      "expectedText": null,
+      "lastSample": {
+        "time": 2071,
+        "status": "已启动 · 部分加载检查未通过",
+        "host": true,
+        "text": 172
+      },
+      "largeResponses": [
+        {
+          "path": "/__apps__/wx336dcaf6a1ecf632/__baselib__/WAWebview.js",
+          "time": 1430,
+          "ttfb": 4,
+          "duration": 96,
+          "bytes": 1261790
+        },
+        {
+          "path": "/__apps__/wx336dcaf6a1ecf632/__baselib__/WAServiceMainContext.js",
+          "time": 223,
+          "ttfb": 3,
+          "duration": 64,
+          "bytes": 961125
+        },
+        {
+          "path": "/__apps__/wx336dcaf6a1ecf632/__wxa__/service-bootstrap.js",
+          "time": 1039,
+          "ttfb": 7,
+          "duration": 51,
+          "bytes": 636448
+        },
+        {
+          "path": "/__apps__/wx336dcaf6a1ecf632/__baselib__/WAXRFrameRenderContextDevTools.js",
+          "time": 889,
+          "ttfb": 3,
+          "duration": 40,
+          "bytes": 387662
+        },
+        {
+          "path": "/__apps__/wx336dcaf6a1ecf632/__wxa__/compiled-service/page/home/subPackages/finger/app-service.js",
+          "time": 1781,
+          "ttfb": 5,
+          "duration": 34,
+          "bytes": 386690
+        },
+        {
+          "path": "/__apps__/wx336dcaf6a1ecf632/app-wxss.js",
+          "time": 1352,
+          "ttfb": 4,
+          "duration": 28,
+          "bytes": 224366
+        },
+        {
+          "path": "/__apps__/wx336dcaf6a1ecf632/__wxa__/plugin/wx2b03c6e691cd7370/1.3.0/appservice.js",
+          "time": 980,
+          "ttfb": 7,
+          "duration": 21,
+          "bytes": 216728
+        },
+        {
+          "path": "/__apps__/wx336dcaf6a1ecf632/__baselib__/WARemoteDebug.js",
+          "time": 683,
+          "ttfb": 2,
+          "duration": 20,
+          "bytes": 215706
+        },
+        {
+          "path": "/__apps__/wx336dcaf6a1ecf632/__baselib__/WACloud.js",
+          "time": 1223,
+          "ttfb": 3,
+          "duration": 17,
+          "bytes": 160657
+        },
+        {
+          "path": "/__apps__/wx336dcaf6a1ecf632/__baselib__/WASubContext.js",
+          "time": 685,
+          "ttfb": 3,
+          "duration": 14,
+          "bytes": 164134
+        },
+        {
+          "path": "/__apps__/wx336dcaf6a1ecf632/__wxa__/fs/86351974-6e65-4dd6-9df2-7251ef8c0d2c",
+          "time": 1036,
+          "ttfb": 3,
+          "duration": 5,
+          "bytes": 299364
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "readyAt": 1225,
+      "contentAt": 716,
+      "businessAt": null,
+      "expectedText": null,
+      "lastSample": {
+        "time": 1225,
+        "status": "已启动 · 部分加载检查未通过",
+        "host": true,
+        "text": 428
+      },
+      "largeResponses": [
+        {
+          "path": "/__apps__/wx336dcaf6a1ecf632/__wxa__/fs/86351974-6e65-4dd6-9df2-7251ef8c0d2c",
+          "time": 352,
+          "ttfb": 4,
+          "duration": 5,
+          "bytes": 299364
+        }
+      ]
+    }
+  ]
+}

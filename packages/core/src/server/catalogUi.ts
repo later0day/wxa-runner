@@ -116,7 +116,7 @@ function catalogClient() {
     render();
     if (app.state !== 'ready') return;
     try {
-      const response = await fetch('/__apps__/' + app.appid + '/__wxa__/app-info.json', { signal: pending.signal });
+      const response = await fetch('/__apps__/' + app.appid + '/__wxa__/app-info.json?summary=1', { signal: pending.signal });
       const info = await response.json();
       if (!response.ok || info.buildError || info.appid !== app.appid) throw new Error(info.buildError || info.error || '业务启动失败');
       if (id !== generation) return;

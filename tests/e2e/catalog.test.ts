@@ -35,6 +35,7 @@ describe.skipIf(!e2eReady)('业务快切：应用路径隔离和统一 code API'
           'app.json': { pages: ['pages/index/index', 'part/detail/detail', 'blank/empty'], workers: 'workers' },
           'app.js': 'App({});',
           'value.txt': 'asset-' + index,
+          'large.js': '/*' + 'fixture'.repeat(5000) + '*/',
           'pages/index/index.wxml': '<view id="business">{{name}}</view><view id="code">{{code}}</view><view id="result">{{result}}</view>',
           'pages/index/index.js': `Page({data:{name:'business-${index}',code:'',result:''},login(){return new Promise(resolve=>wx.login({complete:r=>{this.setData({code:r.code||r.errMsg});resolve(r)}}))},store(value){wx.setStorageSync('shared-key',value)},read(){return wx.getStorageSync('shared-key')},files(){const fs=wx.getFileSystemManager(),p=wx.env.USER_DATA_PATH+'/catalog.txt';fs.writeFileSync(p,'file-${index}','utf8');return fs.readFileSync(p,'utf8')},asset(){return new Promise(resolve=>wx.getFileSystemManager().readFile({filePath:'/value.txt',encoding:'utf8',success:r=>resolve(r.data),fail:resolve}))},worker(){return new Promise(resolve=>{const w=wx.createWorker('workers/index.js');w.onMessage(r=>{w.terminate();resolve(r)});w.postMessage(21)})}});`,
           'part/detail/detail.wxml': '<view id="detail">detail-' + index + '</view>',
@@ -195,8 +196,7 @@ describe.skipIf(!e2eReady)('业务快切：应用路径隔离和统一 code API'
   it('转发运行器 JS 时提供 gzip；禁用 gzip 时保留原文', async () => {
     const html = await (await page.request.get(base + '/__apps__/' + ids[0] + '/')).text();
     expect(html).toMatch(/runtime\/host\.js\?runtime=[a-z0-9]+/);
-    const url = base + '/__apps__/' + ids[0] + '/__wxa__/runtime/host.js';
-    const get = (encoding: string) =>
+    const get = (url: string, encoding: string) =>
       new Promise<{ headers: http.IncomingHttpHeaders; body: Buffer }>((resolve, reject) => {
         http
           .get(url, { headers: { 'accept-encoding': encoding } }, res => {
@@ -207,14 +207,36 @@ describe.skipIf(!e2eReady)('业务快切：应用路径隔离和统一 code API'
           })
           .on('error', reject);
       });
-    const plain = await get('gzip;q=0, identity');
-    const compressed = await get('gzip');
+    const url = base + '/__apps__/' + ids[0] + '/__wxa__/runtime/host.js';
+    const plain = await get(url, 'gzip;q=0, identity');
+    const compressed = await get(url, 'gzip');
     expect(plain.headers['content-encoding']).toBeUndefined();
     expect(compressed.headers['content-encoding']).toBe('gzip');
     expect(compressed.headers['cache-control']).toBe('no-cache');
     expect(compressed.headers.vary).toContain('Accept-Encoding');
     expect(gunzipSync(compressed.body)).toEqual(plain.body);
     expect(compressed.body.length).toBeLessThan(plain.body.length / 2);
+    for (const route of ['/large.js', '/__wxa__/app-info.json', '/__wxa__/appservice.html']) {
+      const url = base + '/__apps__/' + ids[0] + route;
+      const plain = await get(url, 'identity');
+      const compressed = await get(url, 'gzip');
+      expect(plain.headers['content-encoding']).toBeUndefined();
+      expect(compressed.headers['content-encoding']).toBe('gzip');
+      expect(gunzipSync(compressed.body)).toEqual(plain.body);
+    }
+    const summary = await (await page.request.get(base + '/__apps__/' + ids[0] + '/__wxa__/app-info.json?summary=1')).json();
+    expect(summary.appid).toBe(ids[0]);
+    expect(summary.pages).toContain('pages/index/index');
+    expect(summary.wxConfig).toBeUndefined();
+    const asset = base + '/__apps__/' + ids[0] + '/large.js';
+    const initial = await page.request.get(asset);
+    const unchanged = await page.request.get(asset, { headers: { 'if-none-match': initial.headers().etag } });
+    expect(unchanged.status()).toBe(304);
+    expect(unchanged.headers()['cache-control']).toBe('no-cache');
+    fs.writeFileSync(projects[0] + '/large.js', '/*changed*/');
+    const changed = await page.request.get(asset, { headers: { 'if-none-match': initial.headers().etag } });
+    expect(changed.status()).toBe(200);
+    expect(await changed.text()).toBe('/*changed*/');
   });
 
   it('扩展页面、内嵌预览和 WebSocket 都保持在当前业务；流量面板可打开', async () => {
