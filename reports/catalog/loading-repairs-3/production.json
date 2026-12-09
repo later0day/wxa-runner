@@ -1,0 +1,443 @@
+{
+  "checkedAt": "2026-12-09T13:05:59.996Z",
+  "checks": [
+    {
+      "file": "host.js",
+      "status": 200,
+      "sha256": "a12bbb0c54bb0051f64a6e0fe6fe1a6ce8d37bcad0904538b265be2f08379512",
+      "matches": true
+    },
+    {
+      "file": "frame.js",
+      "status": 200,
+      "sha256": "52013985d9d0f8d3cf2544dd74347838a2bbf9808f9e59c956ce6aad5a1496d0",
+      "matches": true
+    },
+    {
+      "file": "game.js",
+      "status": 200,
+      "sha256": "0e7daa8fdf976717a3f1044382b56dc673d8d3921a3683a313b9422b44180767",
+      "matches": true
+    }
+  ],
+  "switches": {
+    "total": 39,
+    "passed": 39
+  },
+  "inspector": {
+    "frames": [
+      "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa-inspector__/",
+      "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/?path=page%2Fhome%2Findex%2Findex",
+      "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/appservice.html?v=1&path=page%2Fhome%2Findex%2Findex&query=",
+      "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/subcontext.html?id=2",
+      "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/subcontext.html?id=3&empty=1",
+      "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/subcontext.html?id=4&empty=1",
+      "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/webview/page/home/index/index.html?id=1&v=1"
+    ],
+    "webSockets": [
+      "ws://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/ws",
+      "ws://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/ws"
+    ],
+    "trafficVisible": true,
+    "identity": "wx336dcaf6a1ecf632",
+    "title": "wxa-inspector",
+    "passed": true
+  },
+  "browsing": {
+    "appid": "wx122ef876a7132eb4",
+    "action": "不同意隐私授权，进入浏览模式",
+    "text": "云南生菜约500g\n脆嫩爽口\n色泽青翠\n基地直供\n¥5.49\n0\n蔻泉武夷山饮用天然水1.25L\n源自武夷山国家公园\n直饮 / 烹饪 / 泡茶好水\n即饮便携装\n¥2.9\n0\n鲜说富硒蛋750g（15枚）\n安心鲜蛋\n严控 严检 严管\n营养健康\n¥12.8\n0\n优赐减少60%胆固醇营养蛋500g（10枚）\n安心鲜蛋\n严控 严检 严管\n减胆固醇60%\n¥9.9\n¥13.9\n0\n金针菇150g\n脆嫩爽口\n味道鲜美\n弹性十足\n¥0.99\n0\n优赐可生食级营养谷物蛋1kg（20枚）\n安心鲜蛋\n严控 严检 严管\n可生食级标准\n¥18.9\n抢购价\n¥19.9\n0\n抢\n已抢 0%\n土豆约600g\n基地直采\n新鲜采挖\n鲜香细糯\n¥2.99\n0\n大红西红柿约500g\n炒菜煲汤\n炖煮慢熬\n番茄蛋汤\n¥4.98\n0\n鲜切黑皮冬瓜约800g\n肉质厚实\n冬瓜排骨汤\n可食率高\n¥2.67\n¥1.67/500g\n0\n红颜草莓500g/盒（单果15g起）\n单果15g+\n水果沙拉\n香甜可口\n¥39.9\n抢购价\n¥43.99\n0\n抢\n已抢 0%\n蔻泉深层饮用天然泉水6L\n6L规格升级，折算更省钱！\n宜泡茶煲汤\n家庭量贩\n¥5.5\n0\n霜打菜·黄心大娃娃菜约700g\n口感清甜\n细腻无渣\n脆爽解腻\n¥3.99\n¥2.85/500g\n0\n嫩苗菜·生菜苗约300g（长度≤15cm）\n幼苗期采摘\n质地柔嫩\n纤维少口感清甜\n¥6.96\n0\n维他柠檬茶250ml*6\n真茶真柠檬\n原叶浸取\n地道港式\n¥12.8\n每盒¥2.13\n0\n维他柠檬茶250ml*6（冰镇）\n冰镇\n真茶真柠檬\n原叶浸取\n¥12.8\n每盒¥2.13\n0\n优赐精选鲜鸡蛋1.5kg（30枚）\n安心鲜蛋\n严控 严检 严管\n营养健康\n¥23.8\n0\n农夫山泉饮用天然水4L（加赠500ml）\n呈弱碱性\n家庭桶装\n天然水源\n¥6.5\n0\n使用完整服务\n同意隐私政策后，即可使用完整服务\n我们将充分尊重并保护您的个人信息，关于我们需收集、处理的必要信息可查看《朴朴隐私政策》。如您不同意隐私政策，很遗憾我们将无法为您提供完整的功能服务。\n同意并继续\n不同意，进入浏览模式",
+    "passed": true
+  },
+  "http": {
+    "checkedAt": "2026-12-09T13:01:46.281Z",
+    "url": "http://localhost:3000",
+    "status": 200,
+    "miniapp": {
+      "appid": "wx336dcaf6a1ecf632",
+      "policy": "http-only",
+      "result": {
+        "error": {
+          "errMsg": "createTCPSocket:fail TCP disabled by HTTP-only policy; use the application's HTTP fallback",
+          "errCode": -1,
+          "errno": -1,
+          "code": "WXA_HTTP_ONLY",
+          "retryable": false,
+          "fallback": "http"
+        },
+        "errors": 1,
+        "closes": 1,
+        "status": 200,
+        "apps": 39
+      }
+    },
+    "inspector": {
+      "title": "wxa-inspector",
+      "traffic": true,
+      "sockets": [
+        "ws://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/ws",
+        "ws://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/ws"
+      ]
+    },
+    "game": {
+      "appid": "wx141bfb9b73c970a9",
+      "entry": true,
+      "errors": 1,
+      "closes": 1,
+      "opens": 0,
+      "closeCode": 1008,
+      "http": 200,
+      "readyState": 3,
+      "networkWebSockets": []
+    },
+    "passed": true
+  },
+  "cold": {
+    "total": 27,
+    "loadingPassed": 27,
+    "passed": 25
+  },
+  "service": "MainPID=1016965\nNRestarts=0\nActiveState=active",
+  "workbench": {
+    "url": "http://localhost:3000/?app=wx404dde55fb12df78",
+    "status": "已启动",
+    "validation": {
+      "checkedAt": "2026-12-09T12:49:49.022Z",
+      "appid": "wx404dde55fb12df78",
+      "name": "绿泡泡短剧",
+      "version": "125",
+      "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+      "packageFilter": null,
+      "selectionFile": null,
+      "packages": [
+        {
+          "root": "__APP__",
+          "checkedAt": "2026-12-09T12:49:52.248Z",
+          "routes": 3,
+          "target": "pages/index/index",
+          "file": "app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "glass-easel",
+            "loaded": [
+              "app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "获取列表异常\n重试",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "after": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "glass-easel",
+            "loaded": [
+              "app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "获取列表异常\n重试",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "registered": [
+            "pages/index/index",
+            "pages/feeds/feeds",
+            "pages/mine/mine"
+          ],
+          "registrationFrameworks": {
+            "pages/index/index": "glass-easel",
+            "pages/feeds/feeds": "glass-easel",
+            "pages/mine/mine": "glass-easel"
+          },
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        },
+        {
+          "root": "packages/cruise/",
+          "checkedAt": "2026-12-09T12:49:52.248Z",
+          "routes": 1,
+          "target": "packages/cruise/pages/prizes/prizes",
+          "file": "packages/cruise/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "glass-easel",
+            "loaded": [
+              "app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "获取列表异常\n重试",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "packages/cruise/pages/prizes/prizes",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "componentFramework": "glass-easel",
+            "loaded": [
+              "app-service.js",
+              "packages/cruise/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "暂时无法加载奖品\n重试\n联系客服\n我的奖品",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "registered": [
+            "packages/cruise/pages/prizes/prizes"
+          ],
+          "registrationFrameworks": {
+            "packages/cruise/pages/prizes/prizes": "glass-easel"
+          },
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        },
+        {
+          "root": "packages/skills/",
+          "checkedAt": "2026-12-09T12:49:54.112Z",
+          "routes": 0,
+          "file": "packages/skills/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "glass-easel",
+            "loaded": [
+              "app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "获取列表异常\n重试",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "injection": {
+            "errMsg": "injectSubPackages:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "glass-easel",
+            "loaded": [
+              "app-service.js",
+              "packages/skills/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "获取列表异常\n重试",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "registered": [],
+          "registrationFrameworks": {},
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        },
+        {
+          "root": "packages/sub-list/",
+          "checkedAt": "2026-12-09T12:49:54.251Z",
+          "routes": 6,
+          "target": "packages/sub-list/pages/combine/combine",
+          "file": "packages/sub-list/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "glass-easel",
+            "loaded": [
+              "app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "获取列表异常\n重试",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "packages/sub-list/pages/combine/combine",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "componentFramework": "glass-easel",
+            "loaded": [
+              "app-service.js",
+              "packages/sub-list/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "registered": [
+            "packages/sub-list/pages/combine/combine",
+            "packages/sub-list/pages/calendar/calendar",
+            "packages/sub-list/pages/recent/recent",
+            "packages/sub-list/pages/interaction/interaction",
+            "packages/sub-list/pages/continue/continue",
+            "packages/sub-list/pages/rank/rank"
+          ],
+          "registrationFrameworks": {
+            "packages/sub-list/pages/combine/combine": "glass-easel",
+            "packages/sub-list/pages/calendar/calendar": "glass-easel",
+            "packages/sub-list/pages/recent/recent": "glass-easel",
+            "packages/sub-list/pages/interaction/interaction": "glass-easel",
+            "packages/sub-list/pages/continue/continue": "glass-easel",
+            "packages/sub-list/pages/rank/rank": "glass-easel"
+          },
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        },
+        {
+          "root": "packages/functional/",
+          "checkedAt": "2026-12-09T12:49:55.948Z",
+          "routes": 2,
+          "target": "packages/functional/pages/search/search",
+          "file": "packages/functional/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "glass-easel",
+            "loaded": [
+              "app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "获取列表异常\n重试",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "packages/functional/pages/search/search",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "componentFramework": "glass-easel",
+            "loaded": [
+              "app-service.js",
+              "packages/functional/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "海量短剧免费看",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "registered": [
+            "packages/functional/pages/search/search",
+            "packages/functional/pages/protocol/protocol"
+          ],
+          "registrationFrameworks": {
+            "packages/functional/pages/search/search": "glass-easel",
+            "packages/functional/pages/protocol/protocol": "glass-easel"
+          },
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        }
+      ],
+      "inventory": {
+        "pages": 14,
+        "subpackages": 4,
+        "serviceFiles": 5,
+        "frameFiles": 5,
+        "missingTemplates": [],
+        "plugins": [
+          {
+            "alias": "playlet-plugin",
+            "provider": "wx94a6522b1d640c3b",
+            "version": "latest",
+            "cached": true
+          },
+          {
+            "alias": "chong-plugin",
+            "provider": "wxad3150031786d672",
+            "version": "latest",
+            "cached": true
+          }
+        ]
+      },
+      "startup": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "获取列表异常\n重试",
+        "visibleMedia": 0,
+        "runtimeErrors": [],
+        "pageErrors": []
+      },
+      "state": "startup-visible",
+      "http": {
+        "total": 28,
+        "checked": 28,
+        "passed": 28,
+        "failed": []
+      },
+      "completedAt": "2026-12-09T12:49:57.861Z"
+    },
+    "actual": {
+      "framework": "glass-easel",
+      "text": "获取列表异常\n重试",
+      "components": 8,
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,2669 @@
+{
+  "candidate": [
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "获取列表异常\n重试",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "获取列表异常\n重试",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "获取列表异常\n重试",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/cruise/",
+      "target": "packages/cruise/pages/prizes/prizes",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/cruise/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "packages/cruise/pages/prizes/prizes",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "暂时无法加载奖品\n重试\n联系客服\n我的奖品",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/cruise/",
+      "target": "packages/cruise/pages/prizes/prizes",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/cruise/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "packages/cruise/pages/prizes/prizes",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "暂时无法加载奖品\n重试\n联系客服\n我的奖品",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/cruise/",
+      "target": "packages/cruise/pages/prizes/prizes",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/cruise/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "packages/cruise/pages/prizes/prizes",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "暂时无法加载奖品\n重试\n联系客服\n我的奖品",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/sub-list/",
+      "target": "packages/sub-list/pages/combine/combine",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/sub-list/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "packages/sub-list/pages/combine/combine",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/sub-list/",
+      "target": "packages/sub-list/pages/combine/combine",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/sub-list/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "packages/sub-list/pages/combine/combine",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/sub-list/",
+      "target": "packages/sub-list/pages/combine/combine",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/sub-list/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "packages/sub-list/pages/combine/combine",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/functional/",
+      "target": "packages/functional/pages/search/search",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/functional/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "packages/functional/pages/search/search",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "海量短剧免费看",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/functional/",
+      "target": "packages/functional/pages/search/search",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/functional/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "packages/functional/pages/search/search",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "海量短剧免费看",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/functional/",
+      "target": "packages/functional/pages/search/search",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/functional/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "packages/functional/pages/search/search",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "海量短剧免费看",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gnc/",
+      "target": "gnc/pages/asked/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base/app-service.js",
+        "gnc/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "index/pages/mt/mt",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "北京\n一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n景点门票\n宠物\n结婚/摄影\n租房/短租\n亲子/乐园\n火车/机票\n买酒\n游泳/健身\n汽车票\n养车/用车\n蔬菜水果\n答题领红包\n母婴服务\n免费领鸡蛋\n家居装修\n周边游\n学习培训\n免费看小说\n娱乐大厅\n借钱\n努力加载中...\n袋鼠饱饱\n我的",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": false
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gnc/",
+      "target": "gnc/pages/asked/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base/app-service.js",
+        "gnc/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "index/pages/mt/mt",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "北京\n一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n景点门票\n宠物\n结婚/摄影\n租房/短租\n亲子/乐园\n火车/机票\n买酒\n游泳/健身\n汽车票\n养车/用车\n蔬菜水果\n答题领红包\n母婴服务\n免费领鸡蛋\n家居装修\n周边游\n学习培训\n免费看小说\n娱乐大厅\n借钱\n努力加载中...\n袋鼠饱饱\n我的",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": false
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gnc/",
+      "target": "gnc/pages/asked/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "mc-one-base/app-service.js",
+        "gnc/app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "gnc/pages/asked/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "￥\n门市价：￥",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "hotel-poi-list/",
+      "target": "hotel-poi-list/pages/mainlist/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base-skyline/app-service.js",
+        "hotel-poi-list/app-service.js",
+        "hotel-basic/app-service.js",
+        "mtpt-async/app-service.js",
+        "waimai-mt/app-service.js",
+        "waimai-mt-sub-4/app-service.js",
+        "waimai-mt-sub-7/app-service.js",
+        "waimai-mt-sub-6/app-service.js",
+        "waimai-mt-sub-13/app-service.js",
+        "food/app-service.js",
+        "waimai-mt-sub-9/app-service.js",
+        "food2/app-service.js",
+        "hotel/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "hotel-poi-list/pages/mainlist/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'onLoad')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'onLoad')\n    at exports.page (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:1818:2430)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/hotel-list-sub-packages/app-service.js:681:138)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(hotel-list-sub-packages/index.js)>\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)\n    at J (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527842)\n    at wrapper (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:996:19)\n    at http://localhost:3103/__apps__/wxde8ac0a21135c07d/hotel-list-sub-packages/app-service.js:682:102"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:1916:600"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:1916:600"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:1916:600"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:1916:600"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:1916:600"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:1916:600"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:1916:600"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "hotel-poi-list/",
+      "target": "hotel-poi-list/pages/mainlist/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base-skyline/app-service.js",
+        "hotel-poi-list/app-service.js",
+        "hotel-basic/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "hotel-poi-list/pages/mainlist/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'onLoad')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'onLoad')\n    at exports.page (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:1818:2430)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/hotel-list-sub-packages/app-service.js:681:138)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(hotel-list-sub-packages/index.js)>\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)\n    at J (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527842)\n    at wrapper (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:996:19)\n    at http://localhost:3103/__apps__/wxde8ac0a21135c07d/hotel-list-sub-packages/app-service.js:682:102"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:1916:600"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:1916:600"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "hotel-poi-list/",
+      "target": "hotel-poi-list/pages/mainlist/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "mc-one-base-skyline/app-service.js",
+        "hotel-poi-list/app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "hotel-basic/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "hotel-poi-list/pages/mainlist/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'onLoad')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'onLoad')\n    at exports.page (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:1818:2430)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/hotel-list-sub-packages/app-service.js:681:138)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(hotel-list-sub-packages/index.js)>\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)\n    at J (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527842)\n    at wrapper (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:996:19)\n    at http://localhost:3103/__apps__/wxde8ac0a21135c07d/hotel-list-sub-packages/app-service.js:682:102"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:1916:600"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:1916:600"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gc/",
+      "target": "gc/pages/deal/dealdetail/dealdetail",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base-skyline/app-service.js",
+        "gc/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "gc/pages/deal/dealdetail/dealdetail",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gc/",
+      "target": "gc/pages/deal/dealdetail/dealdetail",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base-skyline/app-service.js",
+        "gc/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "gc/pages/deal/dealdetail/dealdetail",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gc/",
+      "target": "gc/pages/deal/dealdetail/dealdetail",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "mc-one-base-skyline/app-service.js",
+        "gc/app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "gc/pages/deal/dealdetail/dealdetail",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "ele-order-detail/",
+      "target": "ele-order-detail/pages/index/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "ele-estore/app-service.js",
+        "ele-order-detail/app-service.js",
+        "ele-cmp/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "ele-order-detail/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "New Page",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'params')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'params')\n    at 1JeQ (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:6309:136)\n    at t (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:513:149)\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:6309:200\n    at args.<computed> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:318:32)\n    at t.O (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:513:472)\n    at Object.apply (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:324:26)\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:6309:219\n    at chunk.<computed> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:345:36)\n    at n (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:513:1314)\n    at Proxy.<anonymous> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:351:28)"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "ele-order-detail/",
+      "target": "ele-order-detail/pages/index/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "ele-estore/app-service.js",
+        "ele-order-detail/app-service.js",
+        "ele-cmp/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "ele-order-detail/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "New Page",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'params')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'params')\n    at 1JeQ (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:6309:136)\n    at t (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:513:149)\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:6309:200\n    at args.<computed> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:318:32)\n    at t.O (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:513:472)\n    at Object.apply (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:324:26)\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:6309:219\n    at chunk.<computed> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:345:36)\n    at n (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:513:1314)\n    at Proxy.<anonymous> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:351:28)"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "ele-order-detail/",
+      "target": "ele-order-detail/pages/index/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "ele-estore/app-service.js",
+        "ele-order-detail/app-service.js",
+        "elecheck/app-service.js",
+        "ele-cmp/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "ele-order-detail/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "New Page",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "ele-cmp/",
+      "target": "ele-cmp/pages/index/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "ele-estore/app-service.js",
+        "ele-cmp/app-service.js",
+        "ele-order-detail/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "ele-cmp/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'params')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'params')\n    at 1JeQ (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:6309:136)\n    at t (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:513:149)\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:6309:200\n    at args.<computed> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:318:32)\n    at t.O (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:513:472)\n    at Object.apply (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:324:26)\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:6309:219\n    at chunk.<computed> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:345:36)\n    at n (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:513:1314)\n    at Proxy.<anonymous> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:351:28)"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "ele-cmp/",
+      "target": "ele-cmp/pages/index/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "ele-estore/app-service.js",
+        "ele-cmp/app-service.js",
+        "ele-order-detail/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "ele-cmp/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'params')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'params')\n    at 1JeQ (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:6309:136)\n    at t (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:513:149)\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:6309:200\n    at args.<computed> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:318:32)\n    at t.O (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:513:472)\n    at Object.apply (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:324:26)\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:6309:219\n    at chunk.<computed> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:345:36)\n    at n (http://localhost:3103/__wxa__/service-bootstrap.js?v=1:513:1314)\n    at Proxy.<anonymous> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:351:28)"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "ele-cmp/",
+      "target": "ele-cmp/pages/index/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "ele-estore/app-service.js",
+        "ele-cmp/app-service.js",
+        "elecheck/app-service.js",
+        "ele-order-detail/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "ele-cmp/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    }
+  ],
+  "production": [
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "获取列表异常\n重试",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "获取列表异常\n重试",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "获取列表异常\n重试",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/cruise/",
+      "target": "packages/cruise/pages/prizes/prizes",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/cruise/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "packages/cruise/pages/prizes/prizes",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "暂时无法加载奖品\n重试\n联系客服\n我的奖品",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/cruise/",
+      "target": "packages/cruise/pages/prizes/prizes",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/cruise/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "packages/cruise/pages/prizes/prizes",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "暂时无法加载奖品\n重试\n联系客服\n我的奖品",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/cruise/",
+      "target": "packages/cruise/pages/prizes/prizes",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/cruise/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "packages/cruise/pages/prizes/prizes",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "暂时无法加载奖品\n重试\n联系客服\n我的奖品",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/sub-list/",
+      "target": "packages/sub-list/pages/combine/combine",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/sub-list/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "packages/sub-list/pages/combine/combine",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/sub-list/",
+      "target": "packages/sub-list/pages/combine/combine",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/sub-list/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "packages/sub-list/pages/combine/combine",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/sub-list/",
+      "target": "packages/sub-list/pages/combine/combine",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/sub-list/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "packages/sub-list/pages/combine/combine",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/functional/",
+      "target": "packages/functional/pages/search/search",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/functional/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "packages/functional/pages/search/search",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "海量短剧免费看",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/functional/",
+      "target": "packages/functional/pages/search/search",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/functional/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "packages/functional/pages/search/search",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "海量短剧免费看",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "root": "packages/functional/",
+      "target": "packages/functional/pages/search/search",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "packages/functional/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "glass-easel",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "packages/functional/pages/search/search",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "海量短剧免费看",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gnc/",
+      "target": "gnc/pages/asked/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base/app-service.js",
+        "gnc/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "index/pages/mt/mt",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": false
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gnc/",
+      "target": "gnc/pages/asked/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base/app-service.js",
+        "gnc/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "index/pages/mt/mt",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "北京\n一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n景点门票\n宠物\n结婚/摄影\n租房/短租\n亲子/乐园\n火车/机票\n买酒\n游泳/健身\n汽车票\n养车/用车\n蔬菜水果\n答题领红包\n母婴服务\n免费领鸡蛋\n家居装修\n周边游\n学习培训\n免费看小说\n娱乐大厅\n借钱\n努力加载中...\n袋鼠饱饱\n我的",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": false
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gnc/",
+      "target": "gnc/pages/asked/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "mc-one-base/app-service.js",
+        "gnc/app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "gnc/pages/asked/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "￥\n门市价：￥",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "hotel-poi-list/",
+      "target": "hotel-poi-list/pages/mainlist/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base-skyline/app-service.js",
+        "hotel-poi-list/app-service.js",
+        "hotel-basic/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "hotel-poi-list/pages/mainlist/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'onLoad')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'onLoad')\n    at exports.page (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:1818:2430)\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/hotel-list-sub-packages/app-service.js:681:138)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(hotel-list-sub-packages/index.js)>\n    at E (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)\n    at J (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527842)\n    at wrapper (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:996:19)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/hotel-list-sub-packages/app-service.js:682:102"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:1916:600"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:1916:600"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "hotel-poi-list/",
+      "target": "hotel-poi-list/pages/mainlist/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base-skyline/app-service.js",
+        "hotel-poi-list/app-service.js",
+        "hotel-basic/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "hotel-poi-list/pages/mainlist/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'onLoad')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'onLoad')\n    at exports.page (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:1818:2430)\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/hotel-list-sub-packages/app-service.js:681:138)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(hotel-list-sub-packages/index.js)>\n    at E (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)\n    at J (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527842)\n    at wrapper (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:996:19)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/hotel-list-sub-packages/app-service.js:682:102"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:1916:600"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:1916:600"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "hotel-poi-list/",
+      "target": "hotel-poi-list/pages/mainlist/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "mc-one-base-skyline/app-service.js",
+        "hotel-poi-list/app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "hotel-basic/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "glass-easel",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "hotel-poi-list/pages/mainlist/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'onLoad')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'onLoad')\n    at exports.page (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:1818:2430)\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/hotel-list-sub-packages/app-service.js:681:138)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(hotel-list-sub-packages/index.js)>\n    at E (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)\n    at J (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527842)\n    at wrapper (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:996:19)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/hotel-list-sub-packages/app-service.js:682:102"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:1916:600"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')",
+          "stack": "Error: [mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:1916:600"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gc/",
+      "target": "gc/pages/deal/dealdetail/dealdetail",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base-skyline/app-service.js",
+        "gc/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "gc/pages/deal/dealdetail/dealdetail",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gc/",
+      "target": "gc/pages/deal/dealdetail/dealdetail",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base-skyline/app-service.js",
+        "gc/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "gc/pages/deal/dealdetail/dealdetail",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gc/",
+      "target": "gc/pages/deal/dealdetail/dealdetail",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "mc-one-base-skyline/app-service.js",
+        "gc/app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "gc/pages/deal/dealdetail/dealdetail",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "ele-order-detail/",
+      "target": "ele-order-detail/pages/index/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "ele-estore/app-service.js",
+        "ele-order-detail/app-service.js",
+        "ele-cmp/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "ele-order-detail/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "New Page",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'params')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'params')\n    at 1JeQ (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:136)\n    at t (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:149)\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:200\n    at args.<computed> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:318:32)\n    at t.O (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:472)\n    at Object.apply (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:324:26)\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:219\n    at chunk.<computed> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:345:36)\n    at n (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:1314)\n    at Proxy.<anonymous> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:351:28)"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "ele-order-detail/",
+      "target": "ele-order-detail/pages/index/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "ele-estore/app-service.js",
+        "ele-order-detail/app-service.js",
+        "ele-cmp/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "ele-order-detail/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "New Page",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'params')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'params')\n    at 1JeQ (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:136)\n    at t (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:149)\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:200\n    at args.<computed> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:318:32)\n    at t.O (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:472)\n    at Object.apply (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:324:26)\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:219\n    at chunk.<computed> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:345:36)\n    at n (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:1314)\n    at Proxy.<anonymous> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:351:28)"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "ele-order-detail/",
+      "target": "ele-order-detail/pages/index/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "ele-estore/app-service.js",
+        "ele-order-detail/app-service.js",
+        "elecheck/app-service.js",
+        "ele-cmp/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "ele-order-detail/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "New Page",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "ele-cmp/",
+      "target": "ele-cmp/pages/index/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "ele-estore/app-service.js",
+        "ele-cmp/app-service.js",
+        "ele-order-detail/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "ele-cmp/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'params')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'params')\n    at 1JeQ (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:136)\n    at t (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:149)\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:200\n    at args.<computed> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:318:32)\n    at t.O (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:472)\n    at Object.apply (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:324:26)\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:219\n    at chunk.<computed> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:345:36)\n    at n (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:1314)\n    at Proxy.<anonymous> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:351:28)"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "ele-cmp/",
+      "target": "ele-cmp/pages/index/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "ele-estore/app-service.js",
+        "ele-cmp/app-service.js",
+        "ele-order-detail/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "ele-cmp/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'params')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'params')\n    at 1JeQ (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:136)\n    at t (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:149)\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:200\n    at args.<computed> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:318:32)\n    at t.O (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:472)\n    at Object.apply (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:324:26)\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:6309:219\n    at chunk.<computed> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:345:36)\n    at n (http://localhost:3000/__wxa__/service-bootstrap.js?v=1:513:1314)\n    at Proxy.<anonymous> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:351:28)"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "ele-cmp/",
+      "target": "ele-cmp/pages/index/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "ele-estore/app-service.js",
+        "ele-cmp/app-service.js",
+        "elecheck/app-service.js",
+        "ele-order-detail/app-service.js"
+      ],
+      "registered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "ele-cmp/pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    }
+  ]
+}

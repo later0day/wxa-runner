@@ -142,4 +142,4 @@ WXA_CHROME=/path/to/chrome WXA_CATALOG_URL=http://localhost:3000 node scripts/ch
 
 逐项实际画面、剩余阻塞和处理路径见 [小游戏记录](../reports/catalog/GAMES.md)；小程序的失败单元及建议见 [加载失败记录](../reports/catalog/FAILURES.md)。小游戏的开发者入口为加载诊断与流量面板，尚不支持小程序专用的页面树检查器、热更新和 setup 注入。
 
-当前加载修复、全量巡检与剩余失败见 [最新修复报告](../reports/catalog/LOADING_REPAIRS_2.md)；旧 128 项方案是历史快照。
+当前加载修复、全量巡检与剩余失败见 [最新修复报告](../reports/catalog/LOADING_REPAIRS_3.md)；旧 128 项方案是历史快照。

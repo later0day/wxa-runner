@@ -1,0 +1,1138 @@
+{
+  "cases": [
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "root": "pages/flight-half-page/"
+    },
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "root": "cwx/component/perInfoProtectGuide/"
+    },
+    {
+      "appid": "wx122ef876a7132eb4",
+      "root": "packages/packageUser/"
+    },
+    {
+      "appid": "wx122ef876a7132eb4",
+      "root": "packages/packageMarketing/"
+    },
+    {
+      "appid": "wx16c83f8f6cc85e69",
+      "root": "__APP__"
+    },
+    {
+      "appid": "wx16c83f8f6cc85e69",
+      "root": "website/"
+    },
+    {
+      "appid": "wx16c83f8f6cc85e69",
+      "root": "promote/"
+    },
+    {
+      "appid": "wx16c83f8f6cc85e69",
+      "root": "@titan/extension/"
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "root": "subPackages/addonLanding/"
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "root": "subPackages/guesslikeTabLanding/"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "index/pages/w/"
+    }
+  ],
+  "reports": [
+    {
+      "checkedAt": "2026-12-09T12:59:24.740Z",
+      "appid": "wx0e6ed4f51db9d078",
+      "name": "携程",
+      "version": "1080",
+      "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+      "packageFilter": null,
+      "selectionFile": "logs/catalog/timeouts-3.json",
+      "packages": [
+        {
+          "root": "pages/flight-half-page/",
+          "checkedAt": "2026-12-09T12:59:28.570Z",
+          "routes": 5,
+          "target": "pages/flight-half-page/domestic-list/index",
+          "file": "pages/flight-half-page/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/home/homepage",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "个人信息保护指引\n感谢您使用携程旅行！\n我们非常重视您的个人信息和隐私保护。依据最新法律法规要求，我们更新了《个人信息保护指引》。\n为向您提供更好的旅行服务，在使用我们的产品前，请您阅读完整版《服务协议》和《个人信息保护指引》的所有条款，包括：\n1、为向您提供包括账户注册、旅游服务预订、交易支付在内的基本功能，我们可能会基于具体业务场景收集您的个人信息；\n2、我们会基于您的授权来为您提供更好的旅行服务，这些授权包括定位（为您精确推荐附近的优质旅游资源）、设备信息（为实现信息推送，保障账户和交易安全，获取必要的设备识别符）、存储权限（更改头像、发送社区动态、保存图片到本地等），您有权拒绝或取消这些授权；\n3、我们会基于先进的技术和管理措施保护您个人信息的安全；\n4、未经您的同意，我们不会将您的个人信息共享给第三方；\n5、为向您提供更好的携程网络会员服务，您同意提供及时、详尽及准确的个人资料；\n6、您在享用携程网络会员服务的同时，授权并同意接受携程向您的电子邮件、手机、通信地址等发送商业信息，包括不限于最新的携程产品信息、促销信息等。若您选择不接受携程提供的各类信息服务，您可以按照携程提供的相应设置拒绝该类信息服务。\n同意并继续\n暂不同意，进入浏览模式\n不同意，退出应用\nBOSS直播爆款\n点击\"...\"添加到我的小程序，下次使用更方便\n酒店\n机票\n火车票\n旅游\n攻略/景点\n民宿/客栈\n航班助手\n汽车/船票\n门票/活动\n美食\n特价/爆款\n接送机/包车\n租车\n签证/换外币\n购物/免税\n一日游\n包车游\n定制游\n邮轮游\n鸿鹄逸游\n保险\n境外上网\n外币兑换\n旅游地图\n携程门店\n旅拍/跟拍\n团建\n航班助手\n携程农庄\n演出/展览\n借钱\n礼品卡\n企业差旅\n加盟合作\n老友会\n加载中...\n资质与规则",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "pages/flight-half-page/domestic-list/index",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "componentFramework": "glass-easel",
+            "loaded": [
+              "app-service.js",
+              "pages/flight-half-page/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "抱歉，数据超时",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "browserExceptions": [],
+          "registered": [
+            "pages/flight-half-page/domestic-list/index",
+            "pages/flight-half-page/domestic-detail/index",
+            "pages/flight-half-page/international-list/index",
+            "pages/flight-half-page/international-detail/index",
+            "pages/flight-half-page/webview/index"
+          ],
+          "registrationFrameworks": {
+            "pages/flight-half-page/domestic-list/index": "exparser",
+            "pages/flight-half-page/domestic-detail/index": "exparser",
+            "pages/flight-half-page/international-list/index": "exparser",
+            "pages/flight-half-page/international-detail/index": "exparser",
+            "pages/flight-half-page/webview/index": "exparser"
+          },
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        },
+        {
+          "root": "cwx/component/perInfoProtectGuide/",
+          "checkedAt": "2026-12-09T12:59:30.682Z",
+          "routes": 2,
+          "target": "cwx/component/perInfoProtectGuide/index",
+          "file": "cwx/component/perInfoProtectGuide/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/home/homepage",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "个人信息保护指引\n感谢您使用携程旅行！\n我们非常重视您的个人信息和隐私保护。依据最新法律法规要求，我们更新了《个人信息保护指引》。\n为向您提供更好的旅行服务，在使用我们的产品前，请您阅读完整版《服务协议》和《个人信息保护指引》的所有条款，包括：\n1、为向您提供包括账户注册、旅游服务预订、交易支付在内的基本功能，我们可能会基于具体业务场景收集您的个人信息；\n2、我们会基于您的授权来为您提供更好的旅行服务，这些授权包括定位（为您精确推荐附近的优质旅游资源）、设备信息（为实现信息推送，保障账户和交易安全，获取必要的设备识别符）、存储权限（更改头像、发送社区动态、保存图片到本地等），您有权拒绝或取消这些授权；\n3、我们会基于先进的技术和管理措施保护您个人信息的安全；\n4、未经您的同意，我们不会将您的个人信息共享给第三方；\n5、为向您提供更好的携程网络会员服务，您同意提供及时、详尽及准确的个人资料；\n6、您在享用携程网络会员服务的同时，授权并同意接受携程向您的电子邮件、手机、通信地址等发送商业信息，包括不限于最新的携程产品信息、促销信息等。若您选择不接受携程提供的各类信息服务，您可以按照携程提供的相应设置拒绝该类信息服务。\n同意并继续\n暂不同意，进入浏览模式\n不同意，退出应用\nBOSS直播爆款\n点击\"...\"添加到我的小程序，下次使用更方便\n酒店\n机票\n火车票\n旅游\n攻略/景点\n民宿/客栈\n航班助手\n汽车/船票\n门票/活动\n美食\n特价/爆款\n接送机/包车\n租车\n签证/换外币\n购物/免税\n一日游\n包车游\n定制游\n邮轮游\n鸿鹄逸游\n保险\n境外上网\n外币兑换\n旅游地图\n携程门店\n旅拍/跟拍\n团建\n航班助手\n携程农庄\n演出/展览\n借钱\n礼品卡\n企业差旅\n加盟合作\n老友会\n加载中...\n资质与规则",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "cwx/component/perInfoProtectGuide/index",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "cwx/component/perInfoProtectGuide/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "个人信息保护指引\n感谢您使用携程旅行！\n我们非常重视您的个人信息和隐私保护。依据最新法律法规要求，我们更新了《个人信息保护指引》。\n为向您提供更好的旅行服务，在使用我们的产品前，请您阅读完整版《服务协议》和《个人信息保护指引》的所有条款，包括：\n1、为向您提供包括账户注册、旅游服务预订、交易支付在内的基本功能，我们可能会基于具体业务场景收集您的个人信息；\n2、我们会基于您的授权来为您提供更好的旅行服务，这些授权包括定位（为您精确推荐附近的优质旅游资源）、设备信息（为实现信息推送，保障账户和交易安全，获取必要的设备识别符）、存储权限（更改头像、发送社区动态、保存图片到本地等），您有权拒绝或取消这些授权；\n3、我们会基于先进的技术和管理措施保护您个人信息的安全；\n4、未经您的同意，我们不会将您的个人信息共享给第三方；\n5、为向您提供更好的携程网络会员服务，您同意提供及时、详尽及准确的个人资料；\n6、您在享用携程网络会员服务的同时，授权并同意接受携程向您的电子邮件、手机、通信地址等发送商业信息，包括不限于最新的携程产品信息、促销信息等。若您选择不接受携程提供的各类信息服务，您可以按照携程提供的相应设置拒绝该类信息服务。\n同意并继续\n不同意",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "browserExceptions": [],
+          "registered": [
+            "cwx/component/perInfoProtectGuide/index",
+            "cwx/component/perInfoProtectGuide/pwebview"
+          ],
+          "registrationFrameworks": {
+            "cwx/component/perInfoProtectGuide/index": "exparser",
+            "cwx/component/perInfoProtectGuide/pwebview": "exparser"
+          },
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        }
+      ],
+      "inventory": {
+        "pages": 441,
+        "subpackages": 85,
+        "serviceFiles": 86,
+        "frameFiles": 86,
+        "missingTemplates": [],
+        "plugins": [
+          {
+            "alias": "liveRoomPlugin",
+            "provider": "wx95a7d2b78cf30f98",
+            "version": "1.3.9",
+            "cached": true
+          },
+          {
+            "alias": "materialPlugin",
+            "provider": "wx4d2deeab3aed6e5a",
+            "version": "1.0.5",
+            "cached": true
+          },
+          {
+            "alias": "miniprogram-skit",
+            "provider": "wx404dde55fb12df78",
+            "version": "latest",
+            "cached": true
+          }
+        ]
+      },
+      "startup": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/home/homepage",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "个人信息保护指引\n感谢您使用携程旅行！\n我们非常重视您的个人信息和隐私保护。依据最新法律法规要求，我们更新了《个人信息保护指引》。\n为向您提供更好的旅行服务，在使用我们的产品前，请您阅读完整版《服务协议》和《个人信息保护指引》的所有条款，包括：\n1、为向您提供包括账户注册、旅游服务预订、交易支付在内的基本功能，我们可能会基于具体业务场景收集您的个人信息；\n2、我们会基于您的授权来为您提供更好的旅行服务，这些授权包括定位（为您精确推荐附近的优质旅游资源）、设备信息（为实现信息推送，保障账户和交易安全，获取必要的设备识别符）、存储权限（更改头像、发送社区动态、保存图片到本地等），您有权拒绝或取消这些授权；\n3、我们会基于先进的技术和管理措施保护您个人信息的安全；\n4、未经您的同意，我们不会将您的个人信息共享给第三方；\n5、为向您提供更好的携程网络会员服务，您同意提供及时、详尽及准确的个人资料；\n6、您在享用携程网络会员服务的同时，授权并同意接受携程向您的电子邮件、手机、通信地址等发送商业信息，包括不限于最新的携程产品信息、促销信息等。若您选择不接受携程提供的各类信息服务，您可以按照携程提供的相应设置拒绝该类信息服务。\n同意并继续\n暂不同意，进入浏览模式\n不同意，退出应用\nBOSS直播爆款\n点击\"...\"添加到我的小程序，下次使用更方便\n酒店\n机票\n火车票\n旅游\n攻略/景点\n民宿/客栈\n航班助手\n汽车/船票\n门票/活动\n美食\n特价/爆款\n接送机/包车\n租车\n签证/换外币\n购物/免税\n一日游\n包车游\n定制游\n邮轮游\n鸿鹄逸游\n保险\n境外上网\n外币兑换\n旅游地图\n携程门店\n旅拍/跟拍\n团建\n航班助手\n携程农庄\n演出/展览\n借钱\n礼品卡\n企业差旅\n加盟合作\n老友会\n热门活动\n更多活动\n晒图赢积分\n抢百万积分\n能量大富翁\n集卡开好礼\n每日猜词\n十次机会猜词\n潮YO阵地\n抽IP惊喜福利\n老友会福利\n超值旅行\n潮YO币夺宝\n免费领福利\n上海\n崇明岛豪华酒店榜，住过就不想走的五星住宿体验\n携程榜单\n杭州\n杭州溶洞温泉｜钻进山洞泡暖汤，临安湍口2天1晚度假攻略\n大理市\n这就是我总反复奔赴大理的原因\n北京\n昌平私汤小院｜北京近郊宝藏泡汤地，庭院私汤超治愈\n迈阿密\n迈阿密已回😭真不太建议12月去受罪\n雅典\n普通人去希腊玩一次，要花多少钱\n旅行交友局 AI匹配遇见同频旅伴\n携程旅行\n香港\n人均200元的神仙酒店🏨！性价比高么！！\n北京\n比天津清净，比保定人少✨一座北方宝藏小镇，人少不拥挤\n苏州\n苏州私汤📍新开的！湖景独栋小院♨️11.25🈳\n迪拜\n迪拜受罪已回！真不建议11-12月去，因为实在太……\n香港\n【带娃见世面】香港这四个地方一定要去❗\n吉诺卡斯特\n🇨🇳中国护照又升职了！这四个免签国，中国人说走就走✨\n北京\n北京延庆💦一房一私汤太city了！俩人爽翻\n99元全国经济酒店通用券套餐\n特价好货低价抢\n直播中\n携程BOSS直播间\n精选直播推荐\n直播好货低价享\n苏州\n太湖西山岛私汤温泉♨️江浙沪周末躺平宝藏地\n大理市\n大理｜盲选封神，阳台直面海鸥的洱海之宿✨\n巴厘岛\n巴厘岛-旅游攻略地图🗺️\n三亚\n海南必去的八大景点，这些都是吹爆朋友圈的地方\n华盛顿\n去美国前以为要4w+，实际开销太意外了🇺🇸\n冰雪季大促开启 人人都有主场\n携程超级目的地\n苏州\n苏州宝藏酒店推荐👍🏻庭院私汤➕浴缸➕空中庭院\n杭州\n杭州酒店封神✨所见·西溪｜私汤Villa躺平指南\n加载失败，点击重试\n资质与规则",
+        "visibleMedia": 3,
+        "runtimeErrors": [],
+        "pageErrors": [],
+        "browserExceptions": []
+      },
+      "state": "startup-visible",
+      "http": {
+        "total": 619,
+        "checked": 619,
+        "passed": 619,
+        "failed": []
+      },
+      "completedAt": "2026-12-09T12:59:32.877Z"
+    },
+    {
+      "checkedAt": "2026-12-09T12:59:32.877Z",
+      "appid": "wx122ef876a7132eb4",
+      "name": "朴朴超市",
+      "version": "836",
+      "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+      "packageFilter": null,
+      "selectionFile": "logs/catalog/timeouts-3.json",
+      "packages": [
+        {
+          "root": "packages/packageUser/",
+          "checkedAt": "2026-12-09T12:59:36.266Z",
+          "routes": 30,
+          "target": "packages/packageUser/pages/oneClickLogin/index",
+          "file": "packages/packageUser/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "glass-easel",
+            "loaded": [
+              "app-service.js",
+              "pages/app-service.js",
+              "resources/a/app-service.js",
+              "resources/d/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "Dr"
+            ]
+          },
+          "navigation": {
+            "webviewId": 3,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 3,
+              "path": "packages/packageUser/pages/oneClickLogin/index",
+              "query": {},
+              "frameName": "wxa-webview-3"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "pages/app-service.js",
+              "resources/a/app-service.js",
+              "resources/d/app-service.js",
+              "packages/packageUser/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "绘图区域\n绘图区域\n欢迎登录朴朴超市\n我已认真阅读、理解并同意《朴朴超市用户协议》和《隐私协议》, 登录后自动绑定当前微信\n手机号快捷登录\n其他号码登录\n暂不登录\n你看不见的快捷登录",
+            "visibleMedia": 2,
+            "runtimeErrors": [
+              "Dr"
+            ]
+          },
+          "pageErrors": [],
+          "browserExceptions": [],
+          "registered": [
+            "packages/packageUser/pages/oneClickLogin/index",
+            "packages/packageUser/pages/placeBuildingList/index",
+            "packages/packageUser/pages/myConcern/index",
+            "packages/packageUser/pages/myHistoryRedPaper/index",
+            "packages/packageUser/pages/myRedPaper/index",
+            "packages/packageUser/pages/couponExchange/index",
+            "packages/packageUser/pages/myCoupon/index",
+            "packages/packageUser/pages/myHistoryCoupon/index",
+            "packages/packageUser/pages/arrivalRemind/index",
+            "packages/packageUser/pages/selfPickUpStation/index",
+            "packages/packageUser/pages/addOrModifyAddress/index",
+            "packages/packageUser/pages/addOrModifyAddressV2/index",
+            "packages/packageUser/pages/locationSearchMap/index",
+            "packages/packageUser/pages/locationSearch/index",
+            "packages/packageUser/pages/locationSelect/index",
+            "packages/packageUser/pages/balanceDetail/index",
+            "packages/packageUser/pages/codeRecharge/index",
+            "packages/packageUser/pages/balanceSpecial/index",
+            "packages/packageUser/pages/myBalance/index",
+            "packages/packageUser/pages/myAddress/index",
+            "packages/packageUser/pages/checkServiceRegion/index",
+            "packages/packageUser/pages/opAccountEditUserName/index",
+            "packages/packageUser/pages/opAccountManagement/index",
+            "packages/packageUser/pages/minePassword/index",
+            "packages/packageUser/pages/loginPage/index",
+            "packages/packageUser/pages/privacySetting/index",
+            "packages/packageUser/pages/captchaVerification/index",
+            "packages/packageUser/pages/weappPopupHost/index",
+            "packages/packageUser/pages/loginReregisterPage/index",
+            "packages/packageUser/pages/weappPopupHostBySkyline/index"
+          ],
+          "registrationFrameworks": {
+            "packages/packageUser/pages/oneClickLogin/index": "exparser",
+            "packages/packageUser/pages/placeBuildingList/index": "exparser",
+            "packages/packageUser/pages/myConcern/index": "exparser",
+            "packages/packageUser/pages/myHistoryRedPaper/index": "exparser",
+            "packages/packageUser/pages/myRedPaper/index": "exparser",
+            "packages/packageUser/pages/couponExchange/index": "exparser",
+            "packages/packageUser/pages/myCoupon/index": "exparser",
+            "packages/packageUser/pages/myHistoryCoupon/index": "exparser",
+            "packages/packageUser/pages/arrivalRemind/index": "exparser",
+            "packages/packageUser/pages/selfPickUpStation/index": "exparser",
+            "packages/packageUser/pages/addOrModifyAddress/index": "exparser",
+            "packages/packageUser/pages/addOrModifyAddressV2/index": "exparser",
+            "packages/packageUser/pages/locationSearchMap/index": "exparser",
+            "packages/packageUser/pages/locationSearch/index": "exparser",
+            "packages/packageUser/pages/locationSelect/index": "exparser",
+            "packages/packageUser/pages/balanceDetail/index": "exparser",
+            "packages/packageUser/pages/codeRecharge/index": "exparser",
+            "packages/packageUser/pages/balanceSpecial/index": "exparser",
+            "packages/packageUser/pages/myBalance/index": "exparser",
+            "packages/packageUser/pages/myAddress/index": "exparser",
+            "packages/packageUser/pages/checkServiceRegion/index": "exparser",
+            "packages/packageUser/pages/opAccountEditUserName/index": "exparser",
+            "packages/packageUser/pages/opAccountManagement/index": "exparser",
+            "packages/packageUser/pages/minePassword/index": "exparser",
+            "packages/packageUser/pages/loginPage/index": "exparser",
+            "packages/packageUser/pages/privacySetting/index": "exparser",
+            "packages/packageUser/pages/captchaVerification/index": "exparser",
+            "packages/packageUser/pages/weappPopupHost/index": "exparser",
+            "packages/packageUser/pages/loginReregisterPage/index": "exparser",
+            "packages/packageUser/pages/weappPopupHostBySkyline/index": "exparser"
+          },
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        },
+        {
+          "root": "packages/packageMarketing/",
+          "checkedAt": "2026-12-09T12:59:38.599Z",
+          "routes": 19,
+          "target": "packages/packageMarketing/pages/search/index",
+          "file": "packages/packageMarketing/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "glass-easel",
+            "loaded": [
+              "app-service.js",
+              "pages/app-service.js",
+              "resources/a/app-service.js",
+              "resources/d/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "Dr"
+            ]
+          },
+          "navigation": {
+            "webviewId": 3,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 3,
+              "path": "packages/packageMarketing/pages/search/index",
+              "query": {},
+              "frameName": "wxa-webview-3"
+            },
+            "componentFramework": "glass-easel",
+            "loaded": [
+              "app-service.js",
+              "pages/app-service.js",
+              "resources/a/app-service.js",
+              "resources/d/app-service.js",
+              "packages/packageMarketing/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "Dr"
+            ]
+          },
+          "pageErrors": [],
+          "browserExceptions": [],
+          "registered": [
+            "packages/packageMarketing/pages/search/index",
+            "packages/packageMarketing/pages/popular_search/index",
+            "packages/packageMarketing/pages/searchResultList/index",
+            "packages/packageMarketing/pages/discoveryDetail/index",
+            "packages/packageMarketing/pages/channel/scene/labelGroup/index",
+            "packages/packageMarketing/pages/channel/scene/rankingV2/index",
+            "packages/packageMarketing/pages/channel/scene/rankingV3/index",
+            "packages/packageMarketing/pages/oftenBuyChannel/index",
+            "packages/packageMarketing/pages/oftenBuyChannelV2/index",
+            "packages/packageMarketing/pages/notesImmersion/index",
+            "packages/packageMarketing/pages/flashSaleChannelV2/index",
+            "packages/packageMarketing/pages/flashSaleChannelV3/index",
+            "packages/packageMarketing/pages/discoverySearch/index",
+            "packages/packageMarketing/pages/miniCard/index",
+            "packages/packageMarketing/pages/springFestivalShopping/index",
+            "packages/packageMarketing/pages/coupons/index",
+            "packages/packageMarketing/pages/kitchen/index",
+            "packages/packageMarketing/pages/redPackage/index",
+            "packages/packageMarketing/pages/empty/index"
+          ],
+          "registrationFrameworks": {
+            "packages/packageMarketing/pages/search/index": "exparser",
+            "packages/packageMarketing/pages/popular_search/index": "exparser",
+            "packages/packageMarketing/pages/searchResultList/index": "exparser",
+            "packages/packageMarketing/pages/discoveryDetail/index": "exparser",
+            "packages/packageMarketing/pages/channel/scene/labelGroup/index": "exparser",
+            "packages/packageMarketing/pages/channel/scene/rankingV2/index": "exparser",
+            "packages/packageMarketing/pages/channel/scene/rankingV3/index": "exparser",
+            "packages/packageMarketing/pages/oftenBuyChannel/index": "exparser",
+            "packages/packageMarketing/pages/oftenBuyChannelV2/index": "exparser",
+            "packages/packageMarketing/pages/notesImmersion/index": "exparser",
+            "packages/packageMarketing/pages/flashSaleChannelV2/index": "exparser",
+            "packages/packageMarketing/pages/flashSaleChannelV3/index": "exparser",
+            "packages/packageMarketing/pages/discoverySearch/index": "exparser",
+            "packages/packageMarketing/pages/miniCard/index": "exparser",
+            "packages/packageMarketing/pages/springFestivalShopping/index": "exparser",
+            "packages/packageMarketing/pages/coupons/index": "exparser",
+            "packages/packageMarketing/pages/kitchen/index": "exparser",
+            "packages/packageMarketing/pages/redPackage/index": "exparser",
+            "packages/packageMarketing/pages/empty/index": "exparser"
+          },
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        }
+      ],
+      "inventory": {
+        "pages": 166,
+        "subpackages": 26,
+        "serviceFiles": 27,
+        "frameFiles": 27,
+        "missingTemplates": [],
+        "plugins": [
+          {
+            "alias": "turingCore",
+            "provider": "wx63af045606be281d",
+            "version": "1.0.25",
+            "cached": true
+          },
+          {
+            "alias": "captcha4",
+            "provider": "wx1629d117cf9be937",
+            "version": "2.7.4",
+            "cached": true
+          },
+          {
+            "alias": "liveRoomPlugin",
+            "provider": "wx95a7d2b78cf30f98",
+            "version": "1.3.4",
+            "cached": true
+          }
+        ]
+      },
+      "startup": {
+        "current": {
+          "webviewId": 2,
+          "path": "pages/redirect/index",
+          "query": {
+            "userAgreeStatus": "false"
+          },
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "pages/app-service.js",
+          "resources/a/app-service.js",
+          "resources/d/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "使用完整服务\n同意隐私政策后，即可使用完整服务\n我们将充分尊重并保护您的个人信息，关于我们需收集、处理的必要信息可查看《朴朴隐私政策》。如您不同意隐私政策，很遗憾我们将无法为您提供完整的功能服务。\n同意并继续\n不同意，进入浏览模式",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Dr"
+        ],
+        "pageErrors": [],
+        "browserExceptions": []
+      },
+      "state": "startup-visible",
+      "http": {
+        "total": 226,
+        "checked": 226,
+        "passed": 226,
+        "failed": []
+      },
+      "completedAt": "2026-12-09T12:59:41.035Z"
+    },
+    {
+      "checkedAt": "2026-12-09T12:59:41.036Z",
+      "appid": "wx16c83f8f6cc85e69",
+      "name": "微盟（官网）",
+      "version": "48",
+      "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+      "packageFilter": null,
+      "selectionFile": "logs/catalog/timeouts-3.json",
+      "packages": [
+        {
+          "root": "__APP__",
+          "checkedAt": "2026-12-09T12:59:43.564Z",
+          "routes": 3,
+          "target": "pages/landing/index",
+          "file": "app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/landing/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "website/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "after": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/landing/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "website/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "browserExceptions": [],
+          "registered": [
+            "pages/landing/index",
+            "pages/titan-route-midway/index",
+            "rprm/heatmap"
+          ],
+          "registrationFrameworks": {
+            "pages/landing/index": "exparser",
+            "pages/titan-route-midway/index": "exparser",
+            "rprm/heatmap": "exparser"
+          },
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        },
+        {
+          "root": "website/",
+          "checkedAt": "2026-12-09T12:59:44.799Z",
+          "routes": 7,
+          "target": "website/module-register/index",
+          "file": "website/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/landing/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "website/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 3,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "website/index",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "website/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "隐私权政策提示\n请在使用小程序前点击《隐私协议》和《隐私协议摘要》并仔细阅读。如您同意协议的全部内容，请点击\"同意并继续\"开始使用我们的服务\n同意并继续\n不同意",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "browserExceptions": [],
+          "registered": [
+            "website/module-register/index",
+            "website/home",
+            "website/index",
+            "website/argee",
+            "website/agreement",
+            "website/privacy",
+            "website/case"
+          ],
+          "registrationFrameworks": {
+            "website/module-register/index": "exparser",
+            "website/home": "exparser",
+            "website/index": "exparser",
+            "website/argee": "exparser",
+            "website/agreement": "exparser",
+            "website/privacy": "exparser",
+            "website/case": "exparser"
+          },
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        },
+        {
+          "root": "promote/",
+          "checkedAt": "2026-12-09T12:59:46.361Z",
+          "routes": 3,
+          "target": "promote/module-register/index",
+          "file": "promote/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/landing/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "website/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 3,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "website/index",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "website/app-service.js",
+              "promote/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "隐私权政策提示\n请在使用小程序前点击《隐私协议》和《隐私协议摘要》并仔细阅读。如您同意协议的全部内容，请点击\"同意并继续\"开始使用我们的服务\n同意并继续\n不同意",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "browserExceptions": [],
+          "registered": [
+            "promote/module-register/index",
+            "promote/index",
+            "promote/form"
+          ],
+          "registrationFrameworks": {
+            "promote/module-register/index": "exparser",
+            "promote/index": "exparser",
+            "promote/form": "exparser"
+          },
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        },
+        {
+          "root": "@titan/extension/",
+          "checkedAt": "2026-12-09T12:59:47.931Z",
+          "routes": 0,
+          "file": "@titan/extension/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/landing/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "website/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "injection": {
+            "errMsg": "injectSubPackages:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/landing/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "website/app-service.js",
+              "@titan/extension/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "browserExceptions": [],
+          "registered": [],
+          "registrationFrameworks": {},
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        }
+      ],
+      "inventory": {
+        "pages": 13,
+        "subpackages": 3,
+        "serviceFiles": 4,
+        "frameFiles": 4,
+        "missingTemplates": [],
+        "plugins": []
+      },
+      "startup": {
+        "current": {
+          "webviewId": 2,
+          "path": "website/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "website/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "隐私权政策提示\n请在使用小程序前点击《隐私协议》和《隐私协议摘要》并仔细阅读。如您同意协议的全部内容，请点击\"同意并继续\"开始使用我们的服务\n同意并继续\n不同意",
+        "visibleMedia": 0,
+        "runtimeErrors": [],
+        "pageErrors": [],
+        "browserExceptions": []
+      },
+      "state": "startup-visible",
+      "http": {
+        "total": 21,
+        "checked": 21,
+        "passed": 21,
+        "failed": []
+      },
+      "completedAt": "2026-12-09T12:59:49.204Z"
+    },
+    {
+      "checkedAt": "2026-12-09T12:59:49.205Z",
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "version": "704",
+      "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+      "packageFilter": null,
+      "selectionFile": "logs/catalog/timeouts-3.json",
+      "packages": [
+        {
+          "root": "subPackages/guesslikeTabLanding/",
+          "checkedAt": "2026-12-09T12:59:52.294Z",
+          "routes": 1,
+          "target": "subPackages/guesslikeTabLanding/pages/index",
+          "file": "subPackages/guesslikeTabLanding/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "asyncPackages/coldStartupSecond/app-service.js",
+              "asyncMPE/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "定位中...\n搜索\n搜索",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "subPackages/guesslikeTabLanding/pages/index",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "asyncPackages/coldStartupSecond/app-service.js",
+              "asyncMPE/app-service.js",
+              "subPackages/guesslikeTabLanding/app-service.js",
+              "asyncPackages/hotStartup/app-service.js",
+              "asyncPackages/coldStartup/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "browserExceptions": [],
+          "registered": [
+            "subPackages/guesslikeTabLanding/pages/index"
+          ],
+          "registrationFrameworks": {
+            "subPackages/guesslikeTabLanding/pages/index": "exparser"
+          },
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        },
+        {
+          "root": "subPackages/addonLanding/",
+          "checkedAt": "2026-12-09T12:59:54.382Z",
+          "routes": 1,
+          "target": "subPackages/addonLanding/pages/index",
+          "file": "subPackages/addonLanding/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "asyncPackages/coldStartupSecond/app-service.js",
+              "asyncMPE/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "定位中...\n搜索\n搜索",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "subPackages/addonLanding/pages/index",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "asyncPackages/coldStartupSecond/app-service.js",
+              "asyncMPE/app-service.js",
+              "subPackages/addonLanding/app-service.js",
+              "asyncPackages/hotStartup/app-service.js",
+              "asyncPackages/coldStartup/app-service.js",
+              "pages/orderList/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "合计:\n¥0\n结算\n购物车\n合计:\n¥0\n结算",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "browserExceptions": [],
+          "registered": [
+            "subPackages/addonLanding/pages/index"
+          ],
+          "registrationFrameworks": {
+            "subPackages/addonLanding/pages/index": "exparser"
+          },
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        }
+      ],
+      "inventory": {
+        "pages": 160,
+        "subpackages": 75,
+        "serviceFiles": 76,
+        "frameFiles": 76,
+        "missingTemplates": [],
+        "plugins": []
+      },
+      "startup": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "asyncPackages/coldStartupSecond/app-service.js",
+          "asyncMPE/app-service.js",
+          "asyncPackages/hotStartup/app-service.js",
+          "asyncPackages/coldStartup/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "定位中...\n搜索\n搜索",
+        "visibleMedia": 0,
+        "runtimeErrors": [],
+        "pageErrors": [],
+        "browserExceptions": []
+      },
+      "state": "startup-visible",
+      "http": {
+        "total": 312,
+        "checked": 312,
+        "passed": 312,
+        "failed": []
+      },
+      "completedAt": "2026-12-09T12:59:56.528Z"
+    },
+    {
+      "checkedAt": "2026-12-09T12:59:56.529Z",
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "version": "1599",
+      "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+      "packageFilter": null,
+      "selectionFile": "logs/catalog/timeouts-3.json",
+      "packages": [
+        {
+          "root": "index/pages/w/",
+          "checkedAt": "2026-12-09T13:00:06.262Z",
+          "routes": 9,
+          "target": "index/pages/w/a/h5",
+          "file": "index/pages/w/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "index/pages/mt/mt",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "async-common/app-service.js",
+              "promotion-h5/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "index/pages/w/a/h5",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "async-common/app-service.js",
+              "promotion-h5/app-service.js",
+              "index/pages/w/app-service.js",
+              "mtpt-async/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')"
+            ]
+          },
+          "pageErrors": [],
+          "browserExceptions": [],
+          "registered": [
+            "index/pages/w/a/h5",
+            "index/pages/w/b/h5",
+            "index/pages/w/c/h5",
+            "index/pages/w/d/h5",
+            "index/pages/w/e/h5",
+            "index/pages/w/f/h5",
+            "index/pages/w/g/h5",
+            "index/pages/w/h/h5",
+            "index/pages/w/i/h5"
+          ],
+          "registrationFrameworks": {
+            "index/pages/w/a/h5": "exparser",
+            "index/pages/w/b/h5": "exparser",
+            "index/pages/w/c/h5": "exparser",
+            "index/pages/w/d/h5": "exparser",
+            "index/pages/w/e/h5": "exparser",
+            "index/pages/w/f/h5": "exparser",
+            "index/pages/w/g/h5": "exparser",
+            "index/pages/w/h/h5": "exparser",
+            "index/pages/w/i/h5": "exparser"
+          },
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        }
+      ],
+      "inventory": {
+        "pages": 1391,
+        "subpackages": 170,
+        "serviceFiles": 171,
+        "frameFiles": 171,
+        "missingTemplates": [],
+        "plugins": [
+          {
+            "alias": "materialPlugin",
+            "provider": "wx4d2deeab3aed6e5a",
+            "version": "1.0.8",
+            "cached": true
+          },
+          {
+            "alias": "novel",
+            "provider": "wx4550a456696a513a",
+            "version": "1.17.0",
+            "cached": true
+          }
+        ]
+      },
+      "startup": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "mtpt-async/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "北京\n一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n景点门票\n宠物\n结婚/摄影\n租房/短租\n亲子/乐园\n火车/机票\n买酒\n游泳/健身\n汽车票\n养车/用车\n蔬菜水果\n答题领红包\n母婴服务\n免费领鸡蛋\n家居装修\n周边游\n学习培训\n免费看小说\n娱乐大厅\n借钱\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')"
+        ],
+        "pageErrors": [],
+        "browserExceptions": []
+      },
+      "state": "startup-visible",
+      "http": {
+        "total": 1737,
+        "checked": 1737,
+        "passed": 1737,
+        "failed": []
+      },
+      "completedAt": "2026-12-09T13:00:08.558Z"
+    }
+  ]
+}

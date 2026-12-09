@@ -1,0 +1,234 @@
+{
+  "cases": [
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "root": "__wx__/",
+      "checkedAt": "2026-12-09T12:41:16.811Z",
+      "routes": 3,
+      "target": "__wx__/functional-page",
+      "file": "__wx__/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/home/homepage",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "个人信息保护指引\n感谢您使用携程旅行！\n我们非常重视您的个人信息和隐私保护。依据最新法律法规要求，我们更新了《个人信息保护指引》。\n为向您提供更好的旅行服务，在使用我们的产品前，请您阅读完整版《服务协议》和《个人信息保护指引》的所有条款，包括：\n1、为向您提供包括账户注册、旅游服务预订、交易支付在内的基本功能，我们可能会基于具体业务场景收集您的个人信息；\n2、我们会基于您的授权来为您提供更好的旅行服务，这些授权包括定位（为您精确推荐附近的优质旅游资源）、设备信息（为实现信息推送，保障账户和交易安全，获取必要的设备识别符）、存储权限（更改头像、发送社区动态、保存图片到本地等），您有权拒绝或取消这些授权；\n3、我们会基于先进的技术和管理措施保护您个人信息的安全；\n4、未经您的同意，我们不会将您的个人信息共享给第三方；\n5、为向您提供更好的携程网络会员服务，您同意提供及时、详尽及准确的个人资料；\n6、您在享用携程网络会员服务的同时，授权并同意接受携程向您的电子邮件、手机、通信地址等发送商业信息，包括不限于最新的携程产品信息、促销信息等。若您选择不接受携程提供的各类信息服务，您可以按照携程提供的相应设置拒绝该类信息服务。\n同意并继续\n暂不同意，进入浏览模式\n不同意，退出应用\nBOSS直播爆款\n点击\"...\"添加到我的小程序，下次使用更方便\n酒店\n机票\n火车票\n旅游\n攻略/景点\n民宿/客栈\n航班助手\n汽车/船票\n门票/活动\n美食\n特价/爆款\n接送机/包车\n租车\n签证/换外币\n购物/免税\n一日游\n包车游\n定制游\n邮轮游\n鸿鹄逸游\n保险\n境外上网\n外币兑换\n旅游地图\n携程门店\n旅拍/跟拍\n团建\n航班助手\n携程农庄\n演出/展览\n借钱\n礼品卡\n企业差旅\n加盟合作\n老友会\n加载中...\n资质与规则",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "__wx__/functional-page",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "__wx__/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "功能页不存在，请检查功能页 name 是否已正确设置。\n返回",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "__wx__/functional-page",
+        "__wx__/open-api-redirecting-page",
+        "__wx__/choose-wifi-credential-page"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "root": "__wx__/",
+      "checkedAt": "2026-12-09T12:41:35.442Z",
+      "routes": 3,
+      "target": "__wx__/functional-page",
+      "file": "__wx__/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "page/home/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n首页\n里程商城\n订单\n我的\n目的地",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "__wx__/functional-page",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "__wx__/app-service.js",
+          "page/home/subPackages/mall/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "功能页不存在，请检查功能页 name 是否已正确设置。\n返回",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "__wx__/functional-page",
+        "__wx__/open-api-redirecting-page",
+        "__wx__/choose-wifi-credential-page"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    },
+    {
+      "appid": "wx73247c7819d61796",
+      "root": "__wx__/",
+      "checkedAt": "2026-12-09T12:41:48.409Z",
+      "routes": 3,
+      "target": "__wx__/functional-page",
+      "file": "__wx__/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "packageSub/async-lib/sgm-mp/app-service.js",
+          "packageSub/firstAgree/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "[object Object]",
+          "[object Object]"
+        ]
+      },
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 3,
+          "path": "__wx__/functional-page",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "loaded": [
+          "app-service.js",
+          "packageSub/async-lib/sgm-mp/app-service.js",
+          "packageSub/firstAgree/app-service.js",
+          "__wx__/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "功能页不存在，请检查功能页 name 是否已正确设置。\n返回",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "[object Object]",
+          "[object Object]"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [
+        "__wx__/functional-page",
+        "__wx__/open-api-redirecting-page",
+        "__wx__/choose-wifi-credential-page"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "root": "__wx__/",
+      "checkedAt": "2026-12-09T12:42:08.154Z",
+      "routes": 3,
+      "target": "__wx__/functional-page",
+      "file": "__wx__/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "pages/union/app-service.js",
+          "app-service.js",
+          "pages/common-js-lib/app-service.js",
+          "pages/jdwebm/app-service.js",
+          "pages/hourly_lbs/app-service.js",
+          "pages/common-components-2/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "__wx__/functional-page",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "pages/union/app-service.js",
+          "app-service.js",
+          "pages/common-js-lib/app-service.js",
+          "pages/jdwebm/app-service.js",
+          "pages/hourly_lbs/app-service.js",
+          "pages/common-components-2/app-service.js",
+          "__wx__/app-service.js",
+          "pages/common-components/app-service.js",
+          "pages/index/pages/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "功能页不存在，请检查功能页 name 是否已正确设置。\n返回",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "__wx__/functional-page",
+        "__wx__/open-api-redirecting-page",
+        "__wx__/choose-wifi-credential-page"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    }
+  ],
+  "note": "四项在旧运行时用双注册表检查也通过，是检查误报修正，不是新增实现微信客户端内置能力。"
+}

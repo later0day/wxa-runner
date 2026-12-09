@@ -1,0 +1,272 @@
+{
+  "meituan": [
+    {
+      "target": "sgmsc-sub-main/",
+      "r": {
+        "provider": {
+          "errMsg": "injectSubPackages:ok"
+        },
+        "cat": true,
+        "target": {
+          "errMsg": "injectSubPackages:fail Uncaught ReferenceError: Widget is not defined"
+        },
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "shangou/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Widget is not defined",
+            "stack": "ReferenceError: Widget is not defined\n    at exports.default (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:3836:97)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:8481:197)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(sgmsc-sub-main/pages/store-info-comment/index.js)>\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)\n    at J (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527842)\n    at wrapper (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:996:19)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:8482:118"
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "target": "hotel-poi-list/",
+      "r": {
+        "provider": {
+          "errMsg": "injectSubPackages:ok"
+        },
+        "initBefore": [],
+        "target": {
+          "errMsg": "injectSubPackages:fail Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')"
+        },
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "mc-one-base-skyline/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'reactCompHelper')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'reactCompHelper')\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/hotel-poi-list/app-service.js:231:131)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(hotel-poi-list/npm/_nibfe/mc-one-react-native/react-native/MRNComponents/ActivityIndicator/index.js)>\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)\n    at J (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527842)\n    at wrapper (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:996:19)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/hotel-poi-list/app-service.js:232:170\n    at __wxaQueueEntry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/hotel-poi-list/app-service.js:9:367)"
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "target": "gc/",
+      "r": {
+        "provider": {
+          "errMsg": "injectSubPackages:ok"
+        },
+        "initBefore": [
+          "maxReactDOM",
+          "maxReact",
+          "maxRedux",
+          "maxDocument",
+          "maxWindow",
+          "maxNavigator",
+          "maxShared",
+          "maxone",
+          "maxRuntime",
+          "maxpn",
+          "maxMiniEnv"
+        ],
+        "target": {
+          "errMsg": "injectSubPackages:ok"
+        },
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "mc-one-base-skyline/app-service.js",
+          "gc/app-service.js"
+        ],
+        "errors": []
+      },
+      "errors": []
+    }
+  ],
+  "alibaba": [
+    {
+      "target": "ele-order-detail/",
+      "r": {
+        "before": {
+          "estore": false,
+          "keys": [
+            "onLaunch",
+            "onShow",
+            "onHide",
+            "isNeedNavigateToInnerPinTuanPage",
+            "globalData",
+            "onUnhandledRejection",
+            "getHomePageCacheData",
+            "initAgentHandoff",
+            "$morHooks",
+            "$morPluginsNames",
+            "$event",
+            "$ele",
+            "$elemeSolutionKit",
+            "$answer",
+            "performanceKit",
+            "privateGetPoiAddress",
+            "userInfo",
+            "authLogin",
+            "loginEmitter",
+            "LoginEvent",
+            "utils",
+            "onError",
+            "onPageNotFound",
+            "onUnload",
+            "$context",
+            "$exlog",
+            "$ltracker",
+            "solutionPerformanceObserver",
+            "indexRedirector"
+          ]
+        },
+        "provider": {
+          "errMsg": "injectSubPackages:ok"
+        },
+        "after": {
+          "estore": true,
+          "cache": 37
+        },
+        "target": {
+          "errMsg": "injectSubPackages:ok"
+        },
+        "loaded": [
+          "app-service.js",
+          "elecheck/app-service.js",
+          "ele-estore/app-service.js",
+          "ele-order-detail/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'params')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'params')\n    at 1JeQ (http://localhost:3102/__wxa__/service-bootstrap.js?v=1:6309:136)\n    at t (http://localhost:3102/__wxa__/service-bootstrap.js?v=1:513:149)\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=1:6309:200\n    at args.<computed> (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:318:32)\n    at t.O (http://localhost:3102/__wxa__/service-bootstrap.js?v=1:513:472)\n    at Object.apply (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:324:26)\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=1:6309:219\n    at chunk.<computed> (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:345:36)\n    at n (http://localhost:3102/__wxa__/service-bootstrap.js?v=1:513:1314)\n    at Proxy.<anonymous> (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:351:28)"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "[object Object]"
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "target": "ele-cmp/",
+      "r": {
+        "before": {
+          "estore": false,
+          "keys": [
+            "onLaunch",
+            "onShow",
+            "onHide",
+            "isNeedNavigateToInnerPinTuanPage",
+            "globalData",
+            "onUnhandledRejection",
+            "getHomePageCacheData",
+            "initAgentHandoff",
+            "$morHooks",
+            "$morPluginsNames",
+            "$event",
+            "$ele",
+            "$elemeSolutionKit",
+            "$answer",
+            "performanceKit",
+            "privateGetPoiAddress",
+            "userInfo",
+            "authLogin",
+            "loginEmitter",
+            "LoginEvent",
+            "utils",
+            "onError",
+            "onPageNotFound",
+            "onUnload",
+            "$context",
+            "$exlog",
+            "$ltracker",
+            "solutionPerformanceObserver",
+            "indexRedirector"
+          ]
+        },
+        "provider": {
+          "errMsg": "injectSubPackages:ok"
+        },
+        "after": {
+          "estore": true,
+          "cache": 37
+        },
+        "target": {
+          "errMsg": "injectSubPackages:ok"
+        },
+        "loaded": [
+          "app-service.js",
+          "elecheck/app-service.js",
+          "ele-estore/app-service.js",
+          "ele-cmp/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'params')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'params')\n    at 1JeQ (http://localhost:3102/__wxa__/service-bootstrap.js?v=1:6309:136)\n    at t (http://localhost:3102/__wxa__/service-bootstrap.js?v=1:513:149)\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=1:6309:200\n    at args.<computed> (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:318:32)\n    at t.O (http://localhost:3102/__wxa__/service-bootstrap.js?v=1:513:472)\n    at Object.apply (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:324:26)\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=1:6309:219\n    at chunk.<computed> (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:345:36)\n    at n (http://localhost:3102/__wxa__/service-bootstrap.js?v=1:513:1314)\n    at Proxy.<anonymous> (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/frame.js:351:28)"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "[object Object]"
+          }
+        ]
+      },
+      "errors": []
+    }
+  ],
+  "gnc": {
+    "r": {
+      "provider": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "target": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base/app-service.js",
+        "gnc/app-service.js"
+      ],
+      "errors": []
+    },
+    "errors": [],
+    "repaired": 1
+  },
+  "hotel": {
+    "r": {
+      "provider": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "target": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base-skyline/app-service.js",
+        "hotel-poi-list/app-service.js"
+      ],
+      "errors": []
+    },
+    "errors": [],
+    "repaired": 2
+  },
+  "note": "实验不是全部修复；sgAdapter 实验未部署，gnc 整包仍失败。"
+}
