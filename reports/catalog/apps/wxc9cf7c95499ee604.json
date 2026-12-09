@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:32:40.064Z",
+  "checkedAt": "2026-12-09T07:52:25.687Z",
   "appid": "wxc9cf7c95499ee604",
   "name": "永辉生活+",
   "version": "887",
@@ -24,29 +24,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "scanBuyPages/",
-      "target": "scanBuyPages/stores/index",
-      "routes": 10,
-      "file": "scanBuyPages/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 10,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "commonPackage/app-service.js",
-        "miniCartsPackage/app-service.js",
-        "scanBuyPages/app-service.js",
-        "asyncPackage/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "basicPages/",
       "target": "basicPages/navigateToAnother/index",
       "routes": 10,
@@ -59,6 +36,29 @@
         "commonPackage/app-service.js",
         "miniCartsPackage/app-service.js",
         "basicPages/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "scanBuyPages/",
+      "target": "scanBuyPages/stores/index",
+      "routes": 10,
+      "file": "scanBuyPages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 10,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "scanBuyPages/app-service.js",
         "asyncPackage/app-service.js"
       ],
       "navigation": {
@@ -151,7 +151,8 @@
         "commonPackage/app-service.js",
         "miniCartsPackage/app-service.js",
         "balancePages/app-service.js",
-        "asyncPackage/app-service.js"
+        "asyncPackage/app-service.js",
+        "onlinePages/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -205,26 +206,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "asyncPackage/",
-      "routes": 0,
-      "file": "asyncPackage/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 0,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "commonPackage/app-service.js",
-        "miniCartsPackage/app-service.js",
-        "asyncPackage/app-service.js"
-      ],
-      "injection": {
-        "errMsg": "injectSubPackages:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "launchPages/",
       "target": "launchPages/goodsdetail/index",
       "routes": 1,
@@ -242,6 +223,26 @@
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "asyncPackage/",
+      "routes": 0,
+      "file": "asyncPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
       },
       "pageErrors": [],
       "runtimeErrors": [],
@@ -390,7 +391,7 @@
       "asyncPackage/app-service.js"
     ],
     "loaderInstalled": true,
-    "visibleText": "天安门城楼西长安街\n🍒车厘子3J原箱 72元/斤\n🍓丹东红颜草莓39.9元/斤\n珀莱雅套装7折起！限时抢购\n🍊赣南脐橙3.5元/斤\n搜索\n会员码\n永辉云仓\n快递发全国\n永辉云仓\n快递发全国\n跨境购\n保税仓直发\n跨境购\n保税仓直发\n点击右上角\n添加到我的小程序\n水果蔬菜\n丹东草莓\n肉禽水产\n乳品面点\n冬至水饺汤圆\n冬至水饺汤圆\n粮油副食\n母婴保健\n酒水冲调\n休闲零食\n个护美妆\n薇诺娜\n纸品清洁\n文体宠物\n家居百货\n家电数码\n车厘子\n3J原箱上新\n3J原箱上新\n自有品牌\n换季护肤\n足金/饰品\n秋冬家纺\n图书文教\n车厘子\n3J原箱\n丹东大草莓\n39.9元/斤\n滋补保健\n满99减10\n国货护肤\n低至5折起\n限时秒杀\n10\n:\n27\n:\n15\n6.5万人在抢\n¥165\n¥182\n¥439\n¥469\n¥22.7\n¥27.9\n¥48.8\n¥49.9\n¥154.8\n¥168\n¥51.8\n¥51.9\n¥31.8\n¥34.9\n¥41.9\n¥44.9\n¥348\n¥444\n¥55.9\n¥62\n¥42.9\n¥66\n¥319.9\n¥338\n周周补贴\n超值\n5元券\n5元券\n品质永辉\n领券\n￥139.8\n￥19",
+    "visibleText": "天安门城楼西长安街\n🍒车厘子3J原箱 72元/斤\n🍓丹东红颜草莓39.9元/斤\n珀莱雅套装7折起！限时抢购\n🍊赣南脐橙3.5元/斤\n搜索\n会员码\n永辉云仓\n快递发全国\n永辉云仓\n快递发全国\n跨境购\n保税仓直发\n跨境购\n保税仓直发\n点击右上角\n添加到我的小程序\n水果蔬菜\n丹东草莓\n肉禽水产\n乳品面点\n冬至水饺汤圆\n冬至水饺汤圆\n粮油副食\n母婴保健\n酒水冲调\n休闲零食\n个护美妆\n薇诺娜\n纸品清洁\n文体宠物\n家居百货\n家电数码\n车厘子\n3J原箱上新\n3J原箱上新\n自有品牌\n换季护肤\n足金/饰品\n秋冬家纺\n图书文教\n车厘子\n3J原箱\n丹东大草莓\n39.9元/斤\n滋补保健\n满99减10\n国货护肤\n低至5折起\n限时秒杀\n08\n:\n07\n:\n30\n5.9万人在抢\n¥165\n¥182\n¥439\n¥469\n¥22.7\n¥27.9\n¥48.8\n¥49.9\n¥154.8\n¥168\n¥51.8\n¥51.9\n¥31.8\n¥34.9\n¥41.9\n¥44.9\n¥348\n¥444\n¥55.9\n¥62\n¥42.9\n¥66\n¥319.9\n¥338\n周周补贴\n超值\n5元券\n5元券\n品质永辉\n领券\n￥29.9\n￥29.",
     "visibleMedia": 0,
     "runtimeErrors": [],
     "pageErrors": []
@@ -402,7 +403,7 @@
     "passed": 171,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:32:53.895Z",
+  "completedAt": "2026-12-09T07:52:39.903Z",
   "archiveSHA256": "704956ffcf2e84dddad474963e37bc0358f8868c388127eaf236d6415d7eb085",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

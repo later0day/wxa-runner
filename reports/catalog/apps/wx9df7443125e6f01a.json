@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:31:33.223Z",
+  "checkedAt": "2026-12-09T07:51:13.928Z",
   "appid": "wx9df7443125e6f01a",
   "name": "转转",
   "version": "1391",
@@ -17,6 +17,27 @@
         "app-service.js",
         "subPages/other/app-service.js"
       ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/profile/",
+      "target": "subPages/profile/homepage/homepage",
+      "routes": 1,
+      "file": "subPages/profile/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/profile/app-service.js",
+        "subPages/other/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
       "pageErrors": [],
       "runtimeErrors": [],
       "missingModuleDefinitions": {}
@@ -53,7 +74,8 @@
       "loaded": [
         "app-service.js",
         "subPages/recycleAssistant/app-service.js",
-        "subPages/other/app-service.js"
+        "subPages/other/app-service.js",
+        "subPages/auth/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -61,29 +83,6 @@
       },
       "pageErrors": [],
       "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "subPages/profile/",
-      "target": "subPages/profile/homepage/homepage",
-      "routes": 1,
-      "file": "subPages/profile/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "subPages/profile/app-service.js",
-        "subPages/other/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "[object Object]"
-      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -214,16 +213,16 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "subPages/auth/",
-      "target": "subPages/auth/account",
-      "routes": 4,
-      "file": "subPages/auth/app-service.js",
+      "root": "subPages/functional/",
+      "target": "subPages/functional/navigateToMiniProgram",
+      "routes": 3,
+      "file": "subPages/functional/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 4,
+      "registeredCount": 3,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "subPages/auth/app-service.js",
+        "subPages/functional/app-service.js",
         "subPages/other/app-service.js"
       ],
       "navigation": {
@@ -235,18 +234,17 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "subPages/functional/",
-      "target": "subPages/functional/navigateToMiniProgram",
-      "routes": 3,
-      "file": "subPages/functional/app-service.js",
+      "root": "subPages/auth/",
+      "target": "subPages/auth/account",
+      "routes": 4,
+      "file": "subPages/auth/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 3,
+      "registeredCount": 4,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "subPages/functional/app-service.js",
-        "subPages/other/app-service.js",
-        "subPages/list/app-service.js"
+        "subPages/auth/app-service.js",
+        "subPages/other/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -299,6 +297,27 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "subPages/studentVerify/",
+      "target": "subPages/studentVerify/studentVerify",
+      "routes": 1,
+      "file": "subPages/studentVerify/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/other/app-service.js",
+        "subPages/studentVerify/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "subPages/mine/",
       "target": "subPages/mine/iwant/iwant",
       "routes": 3,
@@ -321,16 +340,16 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "subPages/studentVerify/",
-      "target": "subPages/studentVerify/studentVerify",
-      "routes": 1,
-      "file": "subPages/studentVerify/app-service.js",
+      "root": "subPages/realAuthentication/",
+      "target": "subPages/realAuthentication/formNew",
+      "routes": 8,
+      "file": "subPages/realAuthentication/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 1,
+      "registeredCount": 8,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "subPages/studentVerify/app-service.js",
+        "subPages/realAuthentication/app-service.js",
         "subPages/other/app-service.js"
       ],
       "navigation": {
@@ -347,29 +366,7 @@
       "routes": 5,
       "file": "subPages/post/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: (0 , m.typeCheck) is not a function\n    at onError (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3616:57",
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "subPages/realAuthentication/",
-      "target": "subPages/realAuthentication/formNew",
-      "routes": 8,
-      "file": "subPages/realAuthentication/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 8,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "subPages/realAuthentication/app-service.js",
-        "subPages/other/app-service.js",
-        "subPages/auth/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
+      "error": "page.evaluate: Error: Uncaught TypeError: (0 , m.typeCheck) is not a function\n    at onError (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3657:57",
       "missingModuleDefinitions": {}
     },
     {
@@ -404,8 +401,7 @@
       "loaded": [
         "app-service.js",
         "pagesFace/app-service.js",
-        "subPages/other/app-service.js",
-        "subPages/list/app-service.js"
+        "subPages/other/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -463,7 +459,7 @@
       "subPages/list/app-service.js"
     ],
     "loaderInstalled": true,
-    "visibleText": "oppo 手机\n新人立减￥10\n红米 手机\n新人立减￥10\niphone 14 pro max\n新人立减￥10\n苹果 平板电脑\n新人立减￥10\n荣耀 手机\n新人立减￥10\niphone 14 pro\n新人立减￥10\n苹果 智能手表\n新人立减￥10\n华为 手机\n新人立减￥10\niphone 15 pro\n新人立减￥10\niphone 17 pro max\n新人立减￥10\n搜索\n推荐\n手机\n平板\n笔记本\n智能手表\n摄影\n电脑办公\n数码\n腕表\n耳机\n家电\n包袋\n鞋服\n饰品\n图书\n二手车\n兴趣\niPhone 17\nLONGINES手表\niPhone 16 Pro Max\nOMEGA手表\niPhone 15 Pro Max\n蓝图台球杆\niPhone 16 Pro\n尤尼克斯羽毛球拍\niPhone 15\n小米平板\n手机\n大牌包袋\n平板\n台球杆\n笔记本\n摄影航拍\n腕表\n新能源车\n骑行\n租相机\n潮玩\n首饰配饰\n乐器\n折叠屏\n智能手表\n12期免息\n耳机\n电玩娱乐\n电脑设备\n小家电\n影音娱乐\n潮鞋潮服\n学习机\n装机广场\n限时秒杀\n明星周边\n图书小说\n羽毛球拍\n奢品鞋服\n黄金\n网球拍\n品牌馆\n转转回收\n省心卖",
+    "visibleText": "iphone 17 pro\n新人立减￥10\n大疆 运动相机\nvivo 手机\n新人立减￥10\niphone 16 pro\n新人立减￥10\n红米 手机\n新人立减￥10\n联想 笔记本\n新人立减￥10\n苹果 智能手表\n新人立减￥10\noppo 手机\n新人立减￥10\n苹果 手机\n新人立减￥10\n小米 手机\n新人立减￥10\n搜索\n推荐\n手机\n平板\n笔记本\n智能手表\n摄影\n电脑办公\n数码\n腕表\n耳机\n家电\n包袋\n鞋服\n饰品\n图书\n二手车\n兴趣\niPhone 15 Pro\n极米投影仪\niPhone 14 Pro\n米家空气净化器\niPhone 17 Pro\n佳能数码相机\niPhone 16 Pro\nTHE MONSTERS盲盒\niPhone 14 Pro Max\n爱普生投影仪\n手机\n大牌包袋\n平板\n台球杆\n笔记本\n摄影航拍\n腕表\n新能源车\n骑行\n租相机\n潮玩\n首饰配饰\n乐器\n折叠屏\n智能手表\n12期免息\n耳机\n电玩娱乐\n电脑设备\n小家电\n影音娱乐\n潮鞋潮服\n学习机\n装机广场\n限时秒杀\n明星周边\n图书小说\n羽毛球拍\n奢品鞋服\n黄金\n网球拍\n品牌馆\n转转回收\n省心卖·24小时必卖\n手机数码\n热门\niPhon",
     "visibleMedia": 0,
     "runtimeErrors": [],
     "pageErrors": []
@@ -475,7 +471,7 @@
     "passed": 123,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:31:48.748Z",
+  "completedAt": "2026-12-09T07:51:30.709Z",
   "archiveSHA256": "cf6cb947fd9a5fc38ae1fa1225e5e2a5b6d8bb7a7575b733d83776842823ae0c",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

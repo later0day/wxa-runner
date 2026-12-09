@@ -5,6 +5,7 @@
  */
 
 export { DevServer, DEFAULT_DEVICE, findRuntimeDir, listen, LOCAL_HOST_OF_ANY_ADDRESS } from './server/DevServer';
+export { GameServer } from './server/GameServer';
 export { CatalogServer } from './server/CatalogServer';
 export type { AppCatalog, CatalogApp, CatalogServerOptions } from './server/CatalogServer';
 export type { CodeApiOptions } from './server/codeApi';

@@ -1,10 +1,46 @@
 {
-  "checkedAt": "2026-12-09T05:26:05.591Z",
+  "checkedAt": "2026-12-09T07:45:30.268Z",
   "appid": "wx681b1e78da02dd16",
   "name": "苏宁易购",
   "version": "457",
   "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
   "packages": [
+    {
+      "root": "pages/search/",
+      "target": "pages/search/searchList/list",
+      "routes": 2,
+      "file": "pages/search/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/search/app-service.js",
+        "packageI/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "routes": 24,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 24,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
     {
       "root": "packageDev/",
       "target": "packageDev/pages/scan/scan",
@@ -26,22 +62,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "__APP__",
-      "target": "pages/index/index",
-      "routes": 24,
-      "file": "app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 24,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "packageDream/app-service.js"
-      ],
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "packageContact/",
       "target": "packageContact/pages/contact/contact",
       "routes": 1,
@@ -51,8 +71,7 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "packageContact/app-service.js",
-        "packageDream/app-service.js"
+        "packageContact/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -63,33 +82,37 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/search/",
-      "target": "pages/search/searchList/list",
+      "root": "packageMid/",
+      "checkedAt": "2026-12-09T07:55:52.624Z",
+      "target": "packageMid/pages/wechatCoupon/index",
       "routes": 2,
-      "file": "pages/search/app-service.js",
-      "loadingPassed": true,
+      "file": "packageMid/app-service.js",
+      "loadingPassed": false,
       "registeredCount": 2,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "packageDream/app-service.js",
-        "pages/search/app-service.js",
-        "packageI/app-service.js"
+        "packageMid/app-service.js"
       ],
       "navigation": {
-        "webviewId": 3,
+        "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
-      "runtimeErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
       "root": "packageRecorder/",
+      "checkedAt": "2026-12-09T07:55:52.624Z",
       "target": "packageRecorder/pages/record/stream",
       "routes": 1,
       "file": "packageRecorder/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -100,31 +123,13 @@
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
       "runtimeErrors": [
-        "[object Object]"
+        "[object Object]",
+        "undefined"
       ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "packageMid/",
-      "target": "packageMid/pages/wechatCoupon/index",
-      "routes": 2,
-      "file": "packageMid/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 2,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "packageMid/app-service.js",
-        "packageDream/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
@@ -158,11 +163,11 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "packageDream/app-service.js",
-        "packageA/app-service.js"
+        "packageA/app-service.js",
+        "packageDream/app-service.js"
       ],
       "navigation": {
-        "webviewId": 3,
+        "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
       "pageErrors": [],
@@ -191,17 +196,16 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "packageD/",
-      "target": "packageD/pages/search/index",
-      "routes": 5,
-      "file": "packageD/app-service.js",
+      "root": "packageC/",
+      "target": "packageC/pages/buyCoupon/index",
+      "routes": 21,
+      "file": "packageC/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 5,
+      "registeredCount": 21,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "packageD/app-service.js",
-        "packageDream/app-service.js"
+        "packageC/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -212,17 +216,17 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "packageC/",
-      "target": "packageC/pages/buyCoupon/index",
-      "routes": 21,
-      "file": "packageC/app-service.js",
+      "root": "packageD/",
+      "target": "packageD/pages/search/index",
+      "routes": 5,
+      "file": "packageD/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 21,
+      "registeredCount": 5,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
         "packageDream/app-service.js",
-        "packageC/app-service.js"
+        "packageD/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -277,28 +281,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "packageDream/",
-      "target": "packageDream/pages/packageDream/index",
-      "routes": 12,
-      "file": "packageDream/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 12,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "packageDream/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "(0 , i.getPPLbsInfo) is not a function"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "packageG/",
       "target": "packageG/pages/liveHall/listPage/index",
       "routes": 16,
@@ -320,6 +302,28 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "packageDream/",
+      "target": "packageDream/pages/packageDream/index",
+      "routes": 12,
+      "file": "packageDream/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 12,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageDream/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "(0 , i.getPPLbsInfo) is not a function"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "packageQys/",
       "target": "packageQys/pages/RegionCode/index",
       "routes": 1,
@@ -329,11 +333,11 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "packageQys/app-service.js",
-        "packageDream/app-service.js"
+        "packageDream/app-service.js",
+        "packageQys/app-service.js"
       ],
       "navigation": {
-        "webviewId": 2,
+        "webviewId": 3,
         "errMsg": "navigateTo:ok"
       },
       "pageErrors": [],
@@ -392,10 +396,11 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "packageDream/app-service.js",
         "packageFoodmarket/app-service.js"
       ],
       "navigation": {
-        "webviewId": 2,
+        "webviewId": 3,
         "errMsg": "navigateTo:ok"
       },
       "pageErrors": [],
@@ -552,26 +557,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "packageShop/",
-      "target": "packageShop/pages/index/index",
-      "routes": 14,
-      "file": "packageShop/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 14,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "packageShop/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "packageShopCloud/",
       "target": "packageShopCloud/pages/index/index",
       "routes": 4,
@@ -583,6 +568,27 @@
         "app-service.js",
         "packageDream/app-service.js",
         "packageShopCloud/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageShop/",
+      "target": "packageShop/pages/index/index",
+      "routes": 14,
+      "file": "packageShop/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 14,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageDream/app-service.js",
+        "packageShop/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -623,11 +629,10 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "packageDream/app-service.js",
         "packageSuxiaotuan/app-service.js"
       ],
       "navigation": {
-        "webviewId": 3,
+        "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
       "pageErrors": [
@@ -669,10 +674,11 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "packageDream/app-service.js",
         "packageQrCode/app-service.js"
       ],
       "navigation": {
-        "webviewId": 2,
+        "webviewId": 3,
         "errMsg": "navigateTo:ok"
       },
       "pageErrors": [],
@@ -710,28 +716,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "packageLight/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "packageO2O/",
-      "target": "packageO2O/pages/city/index",
-      "routes": 12,
-      "file": "packageO2O/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 12,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
         "packageDream/app-service.js",
-        "packageO2O/app-service.js"
+        "packageLight/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -753,6 +739,27 @@
         "app-service.js",
         "packageDream/app-service.js",
         "packageHongbaoyu/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageO2O/",
+      "target": "packageO2O/pages/city/index",
+      "routes": 12,
+      "file": "packageO2O/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 12,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageDream/app-service.js",
+        "packageO2O/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -805,26 +812,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "packageJifen/",
-      "target": "packageJifen/pages/index/index",
-      "routes": 2,
-      "file": "packageJifen/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 2,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "packageJifen/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "packageAssist/",
       "target": "packageAssist/pages/index/index",
       "routes": 2,
@@ -834,10 +821,32 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "packageDream/app-service.js",
         "packageAssist/app-service.js"
       ],
       "navigation": {
-        "webviewId": 2,
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageJifen/",
+      "target": "packageJifen/pages/index/index",
+      "routes": 2,
+      "file": "packageJifen/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageDream/app-service.js",
+        "packageJifen/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
         "errMsg": "navigateTo:ok"
       },
       "pageErrors": [],
@@ -890,6 +899,26 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "packageMw/",
+      "target": "packageMw/pages/customShare/share",
+      "routes": 1,
+      "file": "packageMw/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageMw/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "packageBigScreen/",
       "target": "packageBigScreen/pages/cfpl/index",
       "routes": 10,
@@ -901,27 +930,6 @@
         "app-service.js",
         "packageDream/app-service.js",
         "packageBigScreen/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "packageMw/",
-      "target": "packageMw/pages/customShare/share",
-      "routes": 1,
-      "file": "packageMw/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "packageDream/app-service.js",
-        "packageMw/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -974,6 +982,26 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "packageRecovery/",
+      "target": "packageRecovery/pages/auth/auth",
+      "routes": 3,
+      "file": "packageRecovery/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageRecovery/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "packageS/",
       "target": "packageS/pages/cart/shareCart/index",
       "routes": 5,
@@ -985,27 +1013,6 @@
         "app-service.js",
         "packageDream/app-service.js",
         "packageS/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "packageRecovery/",
-      "target": "packageRecovery/pages/auth/auth",
-      "routes": 3,
-      "file": "packageRecovery/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 3,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "packageDream/app-service.js",
-        "packageRecovery/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -1046,11 +1053,10 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "packageDream/app-service.js",
         "packagePreCharge/app-service.js"
       ],
       "navigation": {
-        "webviewId": 3,
+        "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
       "pageErrors": [],
@@ -1237,7 +1243,18 @@
     "passed": 547,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:26:39.429Z",
+  "completedAt": "2026-12-09T07:46:05.212Z",
+  "rechecks": [
+    {
+      "checkedAt": "2026-12-09T07:55:48.127Z",
+      "completedAt": "2026-12-09T07:55:54.776Z",
+      "roots": [
+        "packageRecorder/",
+        "packageMid/"
+      ],
+      "reason": "全量巡检期间新增失败，单独冷启动复测；仍失败的保留失败。"
+    }
+  ],
   "archiveSHA256": "69535fba465b3b485b6d91d79f7440bf7bda3ffbd4568e598bf9d411f0008838",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

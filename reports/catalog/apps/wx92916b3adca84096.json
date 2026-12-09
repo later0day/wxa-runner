@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:30:30.590Z",
+  "checkedAt": "2026-12-09T07:50:08.336Z",
   "appid": "wx92916b3adca84096",
   "name": "小象超市",
   "version": "704",
@@ -50,10 +50,10 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/categorySkuListLanding/",
-      "target": "pages/categorySkuListLanding/index",
+      "root": "pages/categoryCustom/",
+      "target": "pages/categoryCustom/index",
       "routes": 1,
-      "file": "pages/categorySkuListLanding/app-service.js",
+      "file": "pages/categoryCustom/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
@@ -61,7 +61,7 @@
         "app-service.js",
         "asyncPackages/coldStartupSecond/app-service.js",
         "asyncMPE/app-service.js",
-        "pages/categorySkuListLanding/app-service.js"
+        "pages/categoryCustom/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -75,10 +75,10 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/categoryCustom/",
-      "target": "pages/categoryCustom/index",
+      "root": "pages/categorySkuListLanding/",
+      "target": "pages/categorySkuListLanding/index",
       "routes": 1,
-      "file": "pages/categoryCustom/app-service.js",
+      "file": "pages/categorySkuListLanding/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
@@ -86,7 +86,7 @@
         "app-service.js",
         "asyncPackages/coldStartupSecond/app-service.js",
         "asyncMPE/app-service.js",
-        "pages/categoryCustom/app-service.js"
+        "pages/categorySkuListLanding/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -149,30 +149,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "componentsAsync/",
-      "target": "componentsAsync/0",
-      "routes": 1,
-      "file": "componentsAsync/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "asyncPackages/coldStartupSecond/app-service.js",
-        "asyncMPE/app-service.js",
-        "componentsAsync/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/webview/",
       "target": "pages/webview/index",
       "routes": 1,
@@ -185,6 +161,30 @@
         "asyncPackages/coldStartupSecond/app-service.js",
         "asyncMPE/app-service.js",
         "pages/webview/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "componentsAsync/",
+      "target": "componentsAsync/0",
+      "routes": 1,
+      "file": "componentsAsync/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "componentsAsync/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -390,8 +390,7 @@
       "pageErrors": [],
       "runtimeErrors": [
         "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
-        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
-        "服务内部异常"
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
       ],
       "missingModuleDefinitions": {}
     },
@@ -1622,7 +1621,7 @@
       "routes": 1,
       "file": "asyncPackages/hotStartup/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught Error: module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'\n    at onError (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:3616:57",
+      "error": "page.evaluate: Error: Uncaught Error: module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'\n    at onError (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:3657:57",
       "missingModuleDefinitions": {
         "asyncPackages/hotStartup/9e6c.js": [
           "asyncPackages/hotStartup/app-service.js"
@@ -1909,7 +1908,7 @@
     "passed": 312,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:31:16.658Z",
+  "completedAt": "2026-12-09T07:50:56.005Z",
   "archiveSHA256": "beea6dfa7f1c8b971dd83133fb982361c50180322d703f5a73d8eca3470a608f",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

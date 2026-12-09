@@ -67,6 +67,10 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
   const controllers = new Map<string, AbortController>();
   const sockets = new Map<string, WebSocket>();
   const { emit } = options;
+  // Game adapters replace the global EventTarget facade. Keep traffic reporting
+  // on the browser window where the developer panel registered its listener.
+  const dispatchTraffic = typeof window === 'undefined' ? null : window.dispatchEvent.bind(window);
+  const TrafficEvent = typeof CustomEvent === 'undefined' ? null : CustomEvent;
 
   const startTask = (args: any, run: (signal: AbortSignal, id: string) => Promise<void>): string => {
     const id = String(++taskSeq);
@@ -89,13 +93,18 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
   };
 
   const createRequestTask: ApiHandler = (args, { api }) => {
-    const request: MockRequest = { url: args.url, method: (args.method || 'GET').toUpperCase(), header: { ...args.header }, data: args.data };
+    const request: MockRequest = {
+      url: args.url,
+      method: (args.method || 'GET').toUpperCase(),
+      header: { ...args.header },
+      data: args.data
+    };
     // 发出时就确定是否拦截：记录里能看到命中的规则，之后增删规则不影响已发出的请求
     const route = options.routes?.match(request);
     const trafficId = ++trafficSeq;
     const startedAt = Date.now();
     const reportTraffic = (detail: Record<string, unknown>) => {
-      if (typeof window !== 'undefined') window.dispatchEvent(new CustomEvent('wxa:traffic', { detail: { id: trafficId, ...detail } }));
+      if (dispatchTraffic && TrafficEvent) dispatchTraffic(new TrafficEvent('wxa:traffic', { detail: { id: trafficId, ...detail } }));
     };
     reportTraffic({ ...request, routedBy: route?.pattern ?? null, startedAt, state: 'pending' });
     options.onRequest?.({ ...request, header: { ...request.header }, routedBy: route ? route.pattern : null });
@@ -108,7 +117,11 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
           ? await mocked.then(({ statusCode, header, body }) => ({ statusCode, header, cookies: [], response: new Response(body) }))
           : await proxyFetch(request.url, { method: request.method, header: args.header, body: args.data, signal });
         emit('onRequestTaskStateChange', {
-          requestTaskId: id, state: 'headersReceived', header: res.header, statusCode: res.statusCode, cookies: res.cookies
+          requestTaskId: id,
+          state: 'headersReceived',
+          header: res.header,
+          statusCode: res.statusCode,
+          cookies: res.cookies
         });
         // 和真机一样由 responseType 决定拿到文本还是 ArrayBuffer，与响应内容无关，拦截规则给的响应也是
         let data: string | ArrayBuffer;
@@ -123,7 +136,9 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
               chunks.push(value);
               length += value.byteLength;
               emit('onRequestTaskStateChange', {
-                requestTaskId: id, state: 'chunked', data: value.slice().buffer
+                requestTaskId: id,
+                state: 'chunked',
+                data: value.slice().buffer
               });
             }
           } finally {
@@ -140,9 +155,21 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
         } else {
           data = args.responseType === 'arraybuffer' ? await res.response.arrayBuffer() : await res.response.text();
         }
-        reportTraffic({ state: 'success', statusCode: res.statusCode, responseHeader: res.header, response: typeof data === 'string' ? data.slice(0, 262144) : `[二进制 ${data.byteLength} 字节]`, duration: Date.now() - startedAt });
+        reportTraffic({
+          state: 'success',
+          statusCode: res.statusCode,
+          responseHeader: res.header,
+          response: typeof data === 'string' ? data.slice(0, 262144) : `[二进制 ${data.byteLength} 字节]`,
+          duration: Date.now() - startedAt
+        });
         emit('onRequestTaskStateChange', {
-          requestTaskId: id, state: 'success', data, statusCode: res.statusCode, header: res.header, cookies: res.cookies, profile: {}
+          requestTaskId: id,
+          state: 'success',
+          data,
+          statusCode: res.statusCode,
+          header: res.header,
+          cookies: res.cookies,
+          profile: {}
         });
       } catch (error) {
         reportTraffic({ state: 'fail', error: reason(error), duration: Date.now() - startedAt });
@@ -159,7 +186,11 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
         emit('onDownloadTaskStateChange', { downloadTaskId: id, state: 'headersReceived', header: res.header, cookies: res.cookies });
         const blob = await res.response.blob();
         emit('onDownloadTaskStateChange', {
-          downloadTaskId: id, state: 'progressUpdate', progress: 100, totalBytesWritten: blob.size, totalBytesExpectedToWrite: blob.size
+          downloadTaskId: id,
+          state: 'progressUpdate',
+          progress: 100,
+          totalBytesWritten: blob.size,
+          totalBytesExpectedToWrite: blob.size
         });
         // 不用 blob: 地址：image 组件会把它当成页面相对路径
         const fileName = new URL(args.url).pathname.split('/').pop() || '';
@@ -192,7 +223,11 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
         const res = await proxyFetch(args.url, { method: 'POST', header: args.header, body: form, signal });
         const data = await res.response.text();
         emit('onUploadTaskStateChange', {
-          uploadTaskId: id, state: 'progressUpdate', progress: 100, totalBytesSent: file.size, totalBytesExpectedToSend: file.size
+          uploadTaskId: id,
+          state: 'progressUpdate',
+          progress: 100,
+          totalBytesSent: file.size,
+          totalBytesExpectedToSend: file.size
         });
         emit('onUploadTaskStateChange', { uploadTaskId: id, state: 'success', data, statusCode: res.statusCode, header: res.header });
       } catch (error) {
@@ -250,9 +285,9 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
   };
 
   // 基础库自己的请求只放行下载音频
-  const requestTask = byCaller(createRequestTask, (args, context) => (isAudioDownload(args)
-    ? downloadAudio(args, context)
-    : rejectBaseLib(args, context)));
+  const requestTask = byCaller(createRequestTask, (args, context) =>
+    isAudioDownload(args) ? downloadAudio(args, context) : rejectBaseLib(args, context)
+  );
   const downloadTask = byCaller(createDownloadTask);
   const uploadTask = byCaller(createUploadTask);
 
@@ -281,7 +316,8 @@ const rejectBaseLib: ApiHandler = (_args, { api }) => fail(api, '基础库内部
  * 插件的请求也带这个标记（基础库已按插件的域名校验过），但同时带着插件签名头 X-WECHAT-HOSTSIGN
  */
 function byCaller(forApp: ApiHandler, forBaseLib = rejectBaseLib): ApiHandler {
-  return (args, context) => (args?.__skipDomainCheck__ === true && !hasPluginSign(args) ? forBaseLib(args, context) : forApp(args, context));
+  return (args, context) =>
+    args?.__skipDomainCheck__ === true && !hasPluginSign(args) ? forBaseLib(args, context) : forApp(args, context);
 }
 
 function hasPluginSign(args: any): boolean {
@@ -307,7 +343,7 @@ export async function proxyFetch(
   const response = await fetch(path, {
     method: init.method,
     headers: { 'x-wxa-headers': JSON.stringify(init.header || {}) },
-    body: hasRequestBody(init.method, init.body) ? init.body as BodyInit : undefined,
+    body: hasRequestBody(init.method, init.body) ? (init.body as BodyInit) : undefined,
     signal: init.signal
   });
 

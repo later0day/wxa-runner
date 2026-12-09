@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:24:34.880Z",
+  "checkedAt": "2026-12-09T07:43:52.155Z",
   "appid": "wx3c12cdd0ae8b1a7b",
   "name": "得物App",
   "version": "602",
@@ -16,26 +16,6 @@
       "loaded": [
         "app-service.js"
       ],
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "account/",
-      "target": "account/MyCouponPage",
-      "routes": 11,
-      "file": "account/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 11,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "account/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
       "pageErrors": [],
       "runtimeErrors": [],
       "missingModuleDefinitions": {}
@@ -71,6 +51,26 @@
       "loaded": [
         "app-service.js",
         "packageSecond/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "account/",
+      "target": "account/MyCouponPage",
+      "routes": 11,
+      "file": "account/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 11,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "account/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -123,26 +123,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "order/",
-      "target": "order/OrderConfirmPage",
-      "routes": 19,
-      "file": "order/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 19,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "order/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "clear/",
       "target": "clear/pages/home/home",
       "routes": 18,
@@ -153,6 +133,26 @@
       "loaded": [
         "app-service.js",
         "clear/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "order/",
+      "target": "order/OrderConfirmPage",
+      "routes": 19,
+      "file": "order/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 19,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "order/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -205,6 +205,26 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "growth/",
+      "target": "growth/gifts/index",
+      "routes": 2,
+      "file": "growth/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "growth/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "sociality/",
       "target": "sociality/pages/code/code",
       "routes": 4,
@@ -224,26 +244,6 @@
       "runtimeErrors": [
         "未登录状态去往登录页面"
       ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "growth/",
-      "target": "growth/gifts/index",
-      "routes": 2,
-      "file": "growth/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 2,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "growth/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
@@ -285,26 +285,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "packageAgentHandoff/",
-      "target": "packageAgentHandoff/pages/promotion-list",
-      "routes": 1,
-      "file": "packageAgentHandoff/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "packageAgentHandoff/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "identify/",
       "target": "identify/pages/classification/index",
       "routes": 23,
@@ -324,6 +304,26 @@
       "runtimeErrors": [
         "Cannot read properties of undefined (reading 'status')"
       ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageAgentHandoff/",
+      "target": "packageAgentHandoff/pages/promotion-list",
+      "routes": 1,
+      "file": "packageAgentHandoff/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageAgentHandoff/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
       "missingModuleDefinitions": {}
     }
   ],
@@ -359,7 +359,7 @@
       "app-service.js"
     ],
     "loaderInstalled": true,
-    "visibleText": "搜索单品\n精选内衣艺术食饮女装家居美妆家电潮服鞋类包袋手表饰品数码潮玩运动游戏生活服务\n天天领券\n疯狂折扣\n平价优品\n每日新品\n时尚专区\n品牌特卖\nApple\n小游戏\nZIPPO 保温杯 420ml 316不锈钢 高颜值温馨简约咖啡杯 实用水杯 黑武士 情侣杯子 便携式杯 学生桌面杯 男生女生杯 礼盒装\n¥\n121\n20万+人付款\n卡姿兰 4.0新升级 粉底液 不脱妆持久服帖磨皮遮瑕 小混猫奶猫夜猫混油皮干皮 30g\n¥\n129\n16万+人付款\nZIPPO 流行系列 立体贴章 热恋之翼 防风煤油打火机 礼盒装 代写贺卡 具体联系客服\n¥\n259\n27万+人付款\n李宁 运动吸汗透气跑步篮球防嗅抗菌 中筒袜 男女同款 3双装\n¥\n33\n59万+人付款\nApple AirPods 4 佩戴舒适 半入耳式 无线 蓝牙耳机\n¥\n670\n29万+人付款\n左颜右色 去屑蓬松洗发水 微酸清肌 深层清洁护发控油清爽止痒持久留香固发柔顺 沐浴露洗沐套装400ml*2瓶\n¥\n69\n17万+人付款\nYSL 自由之水 经典版女士香水 东方香调馥奇香调 浓香水EDP 柑橘薰衣草 30ml/50ml/90ml/15",
+    "visibleText": "搜索单品\n精选内衣艺术食饮女装家居美妆家电潮服鞋类包袋手表饰品数码潮玩运动游戏生活服务\n天天领券\n疯狂折扣\n平价优品\n每日新品\n时尚专区\n品牌特卖\nApple\n小游戏\nSupreme × Virgil Abloh 基金会 联名款 FW26 WEEK16 Pan-African Flag Box Logo Sweatshirt bogo字母Logo舒适连帽长袖 卫衣 男女同款\n¥\n1840\n77人付款\nDior 25版花漾甜心香水 小样Q香 淡香水EDT 花香调 香柠檬玫瑰牡丹白麝香 5ml 化妆品\n¥\n62\n9000+人付款\n小米 米家电动剃须刀 S100 刮胡刀 不锈钢 双刀头 全身水洗 干湿双剃 小巧便携差旅理容 男士同事长辈学生仪式感礼盒 旋转式\n¥\n68\n8.3万+人付款\n李宁 运动吸汗透气跑步篮球防嗅抗菌 中筒袜 男女同款 3双装\n¥\n33\n59万+人付款\nApple AirPods 4 佩戴舒适 半入耳式 无线 蓝牙耳机\n¥\n669\n29万+人付款\n左颜右色 去屑蓬松洗发水 微酸清肌 深层清洁护发控油清爽止痒持久留香固发柔顺 沐浴露洗沐套装400ml*2瓶\n¥\n69\n17万",
     "visibleMedia": 0,
     "runtimeErrors": [],
     "pageErrors": []
@@ -371,7 +371,7 @@
     "passed": 193,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:24:47.567Z",
+  "completedAt": "2026-12-09T07:44:04.807Z",
   "archiveSHA256": "6063370270be95e3f64aed7af7ee3a3675038bc312df9f0e2e5f9aab7d833fe5",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

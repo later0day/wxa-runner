@@ -1,37 +1,72 @@
 {
-  "checkedAt": "2026-12-09T06:17:59.063575+00:00",
+  "checkedAt": "2026-12-09T08:17:51.251792+00:00",
   "publicUrl": "http://localhost:3000/",
   "version": "0.11.0",
   "baseLib": "3.18.2",
   "regression": {
-    "files": 90,
-    "passed": 1127,
+    "files": 92,
+    "passed": 1141,
     "failed": 0,
-    "skipped": 0
+    "skipped": 0,
+    "command": "WXA_CHROME=/root/.cache/ms-playwright/chromium-1248/chrome-linux64/chrome pnpm exec vitest run",
+    "localLog": "logs/catalog/game-all-input-final.log"
   },
   "loading": {
     "apps": 39,
     "imported": 35,
     "games": 4,
     "pages": 7850,
-    "startupVisible": 29,
-    "startupBlank": 6,
+    "startupVisible": 30,
+    "startupBlank": 5,
     "packages": 1512,
-    "passed": 1399,
-    "allPackagesPassed": 15,
+    "passed": 1384,
+    "allPackagesPassed": 16,
     "http": 11028,
     "httpPassed": 11028
+  },
+  "loadingScope": "1512 fresh-context miniapp loading units, 128 failed; not complete business E2Es. Transient startup timeouts were cold-rechecked separately; remaining reproducible errors stay failed.",
+  "games": {
+    "checked": 4,
+    "entriesExecuted": 4,
+    "rendered": 4,
+    "startupErrors": 4,
+    "httpPassed": 268,
+    "httpTotal": 268,
+    "touchChecked": 4,
+    "touchPassed": 4,
+    "scope": "Actual main entry, canvas output, traffic panel and touch checked; HTTP SHA256 checks availability only; no completed real login or gameplay."
   },
   "uiSwitches": {
     "checked": 39,
     "passed": 39,
-    "scope": "35 app previews and 4 explicit unsupported game states; not 39 successful business E2Es"
+    "scope": "35 miniprogram and 4 minigame identities/path namespaces; not complete business E2Es"
   },
-  "realCodeApi": "pending configuration",
+  "checks": {
+    "fullBuild": "passed: logs/catalog/game-build-production.log",
+    "finalGameRuntimeBuild": "passed: logs/catalog/game-build-input.log",
+    "lint": "passed: logs/catalog/game-lint-final.log",
+    "diffCheck": "passed",
+    "catalogLoadingExit": 1,
+    "catalogGamesExit": 1,
+    "catalogUiExit": 0,
+    "regressionExit": 0,
+    "auditExitExplanation": "Loading and game audits correctly fail on remaining real errors; these are not reported as all-pass."
+  },
+  "realCodeApi": "pending actual URL, credentials, response format and wxid",
   "runtimeSHA256": {
-    "host.js": "7c8b2f544770d8228c3ba22df5bf80c28a034f4ac45bfd728497eb21becd639b",
-    "frame.js": "3ce69acf030e76fbbf81e0adfadbec7a855fe5a0794945d0375e8c6ad2c0d7ff",
+    "frame.js": "1efc02f2797659b2ac0a480d2bbd39d1d6af4cb5735e0e0588d02adcf5e3e650",
+    "game.js": "1e84416d2bba35e718aa61316921a1faffc09c0566767eb785fad55ded4b7bfe",
+    "host.js": "84c07d6a23eec240b2cdd0d14f4bf1cd058018a18741632d67815d547d49fbd8",
+    "sw.js": "fbb35765bf00b912747a75708cd615cf970a11b29ac11b549ee153dbd0ee5592",
     "worker.js": "6ad7ac2add419655a01e7f10ffbb77422952ded70e78c9396a4aee7db6825a75"
+  },
+  "sourceSHA256": {
+    "packages/core/src/runtime/game.ts": "d166196a2e24103fca22bd3392e43a205498fafa9686b17c1f9eee10bca71519",
+    "packages/core/src/server/GameServer.ts": "00eeb32ba5b7b1a1ec8f58c136e0958ba792a9e3d908b7eee6b2b23dde218946",
+    "packages/core/src/project/compiledScript.ts": "2ba6bd1fecc6abd304e9bde91e2a9b5c0353d4533828213c6aa7da6d6c1ef63e",
+    "packages/core/src/runtime/host/api/fs.ts": "e7b483d1655c112b444fbb3696ebf3b357d9442524e4a5456c394823b0821dce",
+    "packages/core/src/runtime/host/api/network.ts": "5e99b2bd107e6f02316551700674a634369d1059fd3669b3e86bbfa506fcbc7a",
+    "packages/core/src/runtime/frame.ts": "40085a31855d9c30c100c4ab7e0d90816a8b80a1b92a945205be5c25e5fd04de"
   },
   "service": {
     "name": "wxa-miniapp-preview.service",

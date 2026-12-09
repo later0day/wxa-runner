@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-09T06:15:00.351Z",
+  "generatedAt": "2026-12-09T08:06:57.182Z",
   "stats": {
     "apps": 39,
     "imported": 35,
     "games": 4,
     "pages": 7850,
-    "startupVisible": 29,
-    "startupBlank": 6,
+    "startupVisible": 30,
+    "startupBlank": 5,
     "packages": 1512,
-    "passed": 1399,
-    "allPackagesPassed": 15,
+    "passed": 1384,
+    "allPackagesPassed": 16,
     "http": 11028,
     "httpPassed": 11028
   },
@@ -19,12 +19,24 @@
       "name": "寻道大千",
       "version": "270",
       "kind": "minigame",
-      "state": "unsupported",
+      "state": "startup-errors",
+      "pages": 0,
       "packages": 0,
       "passed": 0,
+      "http": {
+        "total": 99,
+        "passed": 99,
+        "failed": []
+      },
       "failed": [],
+      "startupErrors": [
+        "[minigamefe KeyValueReporter]: 未传入上报函数。",
+        "sq 微信获取 code fail-----> {\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}"
+      ],
       "missingPlugins": [],
-      "archiveSHA256": "a22c5d53c642a2555db1e49ee0e5996d38f7b77a6f970a2008df390af080967b"
+      "archiveSHA256": "a22c5d53c642a2555db1e49ee0e5996d38f7b77a6f970a2008df390af080967b",
+      "executed": 3,
+      "draws": 8177
     },
     {
       "appid": "wx0e6ed4f51db9d078",
@@ -53,7 +65,8 @@
       ],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "76ffdff4235b52e24ca3dd880feb600c203871c29c22860a1ca844628e1a4738"
+      "archiveSHA256": "76ffdff4235b52e24ca3dd880feb600c203871c29c22860a1ca844628e1a4738",
+      "executed": 1
     },
     {
       "appid": "wx122ef876a7132eb4",
@@ -63,36 +76,45 @@
       "state": "startup-visible",
       "pages": 166,
       "packages": 27,
-      "passed": 26,
+      "passed": 27,
       "http": {
         "total": 226,
         "checked": 226,
         "passed": 226,
         "failed": []
       },
-      "failed": [
-        {
-          "root": "packages/packageMarketing/",
-          "reason": "[\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\"]"
-        }
-      ],
+      "failed": [],
       "startupErrors": [
         "Dr"
       ],
       "missingPlugins": [],
-      "archiveSHA256": "5ce15797c433f826869058768fc3cbf78a2af5c8256ebc0c0fba063cbdfe334a"
+      "archiveSHA256": "5ce15797c433f826869058768fc3cbf78a2af5c8256ebc0c0fba063cbdfe334a",
+      "executed": 4
     },
     {
       "appid": "wx141bfb9b73c970a9",
       "name": "羊了个羊",
       "version": "519",
       "kind": "minigame",
-      "state": "unsupported",
+      "state": "startup-errors",
+      "pages": 0,
       "packages": 0,
       "passed": 0,
+      "http": {
+        "total": 16,
+        "passed": 16,
+        "failed": []
+      },
       "failed": [],
+      "startupErrors": [
+        "网络初始化失败 code=-1",
+        "request:fail request:fail timeout",
+        "Error: SystemError (appServiceSDKScriptError)：{\"errMsg\":\"request:fail request:fail timeout\"}"
+      ],
       "missingPlugins": [],
-      "archiveSHA256": "44232ef9d054cc716624fa3abb46c88b74ba01105340e038ab4120ff0f54636e"
+      "archiveSHA256": "44232ef9d054cc716624fa3abb46c88b74ba01105340e038ab4120ff0f54636e",
+      "executed": 3,
+      "draws": 11339
     },
     {
       "appid": "wx16c83f8f6cc85e69",
@@ -112,7 +134,8 @@
       "failed": [],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "fa306a798ba40b9bb67e1e6139d4c1a62d9dd73018e4e7eae120c8a6619906da"
+      "archiveSHA256": "fa306a798ba40b9bb67e1e6139d4c1a62d9dd73018e4e7eae120c8a6619906da",
+      "executed": 2
     },
     {
       "appid": "wx1e113254eda17715",
@@ -139,7 +162,8 @@
         "Cannot read properties of undefined (reading 'call')"
       ],
       "missingPlugins": [],
-      "archiveSHA256": "b8fe9a3cc358efc2698accea4202f234e9157d006a8c450875d6fbc445af317d"
+      "archiveSHA256": "b8fe9a3cc358efc2698accea4202f234e9157d006a8c450875d6fbc445af317d",
+      "executed": 3
     },
     {
       "appid": "wx2672757b4553d5d7",
@@ -164,7 +188,8 @@
       ],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "0dacf37dadbe0d45bac7cff3bd6e6fbba55927c6516ad6ed24bff957ad0b0b12"
+      "archiveSHA256": "0dacf37dadbe0d45bac7cff3bd6e6fbba55927c6516ad6ed24bff957ad0b0b12",
+      "executed": 2
     },
     {
       "appid": "wx32540bd863b27570",
@@ -201,7 +226,8 @@
       ],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "2a0c2f44b54bbc79af7ec6dd8c40da979e2fc676dfe9ec068b630a4ea0245a5a"
+      "archiveSHA256": "2a0c2f44b54bbc79af7ec6dd8c40da979e2fc676dfe9ec068b630a4ea0245a5a",
+      "executed": 1
     },
     {
       "appid": "wx336dcaf6a1ecf632",
@@ -277,7 +303,8 @@
           "cached": false
         }
       ],
-      "archiveSHA256": "68c750438f675ee2bfd7c1d4901f86e2265b9355e6b92e65af92070c0a73752d"
+      "archiveSHA256": "68c750438f675ee2bfd7c1d4901f86e2265b9355e6b92e65af92070c0a73752d",
+      "executed": 3
     },
     {
       "appid": "wx3c12cdd0ae8b1a7b",
@@ -297,7 +324,8 @@
       "failed": [],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "6063370270be95e3f64aed7af7ee3a3675038bc312df9f0e2e5f9aab7d833fe5"
+      "archiveSHA256": "6063370270be95e3f64aed7af7ee3a3675038bc312df9f0e2e5f9aab7d833fe5",
+      "executed": 1
     },
     {
       "appid": "wx3d9d33ba02136837",
@@ -317,7 +345,8 @@
       "failed": [],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "447cd15cc592dbb8aac98031af2cf0c2132d1c3f15de09f97668e8ee1df40b69"
+      "archiveSHA256": "447cd15cc592dbb8aac98031af2cf0c2132d1c3f15de09f97668e8ee1df40b69",
+      "executed": 1
     },
     {
       "appid": "wx404dde55fb12df78",
@@ -354,7 +383,8 @@
       ],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "61bbe4f2065eb8877499995200a958c10d13fe0e24feab490521159189933feb"
+      "archiveSHA256": "61bbe4f2065eb8877499995200a958c10d13fe0e24feab490521159189933feb",
+      "executed": 1
     },
     {
       "appid": "wx4a0a73ec028e47d7",
@@ -381,7 +411,8 @@
           "cached": false
         }
       ],
-      "archiveSHA256": "2d52f8eff11ab152529eaafd0126b78607a69e111933018219aa953c0a562a75"
+      "archiveSHA256": "2d52f8eff11ab152529eaafd0126b78607a69e111933018219aa953c0a562a75",
+      "executed": 1
     },
     {
       "appid": "wx55996449c48dd8c7",
@@ -401,7 +432,8 @@
       "failed": [],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "d7a40c5a09c3455f296d619f3b42c8b1678013b0019b79361253ae28b90e16cc"
+      "archiveSHA256": "d7a40c5a09c3455f296d619f3b42c8b1678013b0019b79361253ae28b90e16cc",
+      "executed": 2
     },
     {
       "appid": "wx5a686db3cd9dd459",
@@ -423,7 +455,8 @@
         "[object Object]"
       ],
       "missingPlugins": [],
-      "archiveSHA256": "d3c29265ca28f26a4c9df2d1aeadc56985f3fc91f4e4eacfebfce899e33f2382"
+      "archiveSHA256": "d3c29265ca28f26a4c9df2d1aeadc56985f3fc91f4e4eacfebfce899e33f2382",
+      "executed": 1
     },
     {
       "appid": "wx681b1e78da02dd16",
@@ -433,7 +466,7 @@
       "state": "startup-visible",
       "pages": 429,
       "packages": 56,
-      "passed": 54,
+      "passed": 52,
       "http": {
         "total": 547,
         "checked": 547,
@@ -441,6 +474,14 @@
         "failed": []
       },
       "failed": [
+        {
+          "root": "packageMid/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "packageRecorder/",
+          "reason": "[\"undefined\"]"
+        },
         {
           "root": "packageSuxiaotuan/",
           "reason": "[\"undefined\"]"
@@ -452,7 +493,8 @@
       ],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "69535fba465b3b485b6d91d79f7440bf7bda3ffbd4568e598bf9d411f0008838"
+      "archiveSHA256": "69535fba465b3b485b6d91d79f7440bf7bda3ffbd4568e598bf9d411f0008838",
+      "executed": 1
     },
     {
       "appid": "wx73247c7819d61796",
@@ -480,19 +522,36 @@
         "[object Object]"
       ],
       "missingPlugins": [],
-      "archiveSHA256": "5988cdf62dac4ad51dee0c8f1a6f6e1a5cf579ed0b5cea170e1efa0b4414a734"
+      "archiveSHA256": "5988cdf62dac4ad51dee0c8f1a6f6e1a5cf579ed0b5cea170e1efa0b4414a734",
+      "executed": 3
     },
     {
       "appid": "wx7437b500a81a396e",
       "name": "王者荣耀小游戏",
       "version": "51",
       "kind": "minigame",
-      "state": "unsupported",
+      "state": "startup-errors",
+      "pages": 0,
       "packages": 0,
       "passed": 0,
+      "http": {
+        "total": 9,
+        "passed": 9,
+        "failed": []
+      },
       "failed": [],
+      "startupErrors": [
+        "0x8088 [Resources.Load] path 'Config/Revision' not found in ResourceManager (check: path should not contain extension, asset must be under Resources folder)",
+        "0x8088 [Resources.Load] path 'Config/SVN' not found in ResourceManager (check: path should not contain extension, asset must be under Resources folder)",
+        "[GCloud] [ERROR] [1796802716] [UAPConnector_Update.cpp:82] [innerUpdate] [UAPConnector:0x567098]: tuap_api_update ret:-6, reason:failed to connect peer, network:2, url:tcp://update.1212338883-21-1.websvc.gcloudsvcs.com:13840, ip:update.1212338883-21-1.websvc.gcloudsvcs.com",
+        "[GCloud] [ERROR] [1796802717] [UAConnection.cpp:781] [OnConnectProc] [callback] connector:0x5670a4 connect failed! result:201.-6.0",
+        "[GCloud] [ERROR] [1796802717] [UAPConnector_Update.cpp:82] [innerUpdate] [UAPConnector:0x567098]: tuap_api_update ret:-6, reason:failed to connect peer, network:2, url:tcp://update.1212338883-21-1.websvc.gcloudsvcs.com:13840, ip:update.1212338883-21-1.websvc.gcloudsvcs.com",
+        "[GCloud] [ERROR] [1796802717] [DMPConnectionHelper.cpp:77] [ConvertUAError] UA::UAErrno error:202"
+      ],
       "missingPlugins": [],
-      "archiveSHA256": "4147dc911c68b3fbb25fd511b22cb8fb81db633b619188383f231abf3e214af6"
+      "archiveSHA256": "4147dc911c68b3fbb25fd511b22cb8fb81db633b619188383f231abf3e214af6",
+      "executed": 5,
+      "draws": 3029
     },
     {
       "appid": "wx799d4d93a341b368",
@@ -517,7 +576,8 @@
       ],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "bf6421213e63f1a8aff9eb8b947496cc674e4ee0ee11485f4a4cb502e1d1c4a9"
+      "archiveSHA256": "bf6421213e63f1a8aff9eb8b947496cc674e4ee0ee11485f4a4cb502e1d1c4a9",
+      "executed": 1
     },
     {
       "appid": "wx79d6f2cfc2e818dc",
@@ -537,7 +597,8 @@
       "failed": [],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "69328e26278871ba8fe36d51395f719d706074dbea371489a497143d43c70e8f"
+      "archiveSHA256": "69328e26278871ba8fe36d51395f719d706074dbea371489a497143d43c70e8f",
+      "executed": 1
     },
     {
       "appid": "wx7bb576902363f4ff",
@@ -547,7 +608,7 @@
       "state": "startup-visible",
       "pages": 284,
       "packages": 96,
-      "passed": 94,
+      "passed": 95,
       "http": {
         "total": 478,
         "checked": 478,
@@ -556,17 +617,14 @@
       },
       "failed": [
         {
-          "root": "pages/getDeposit/",
-          "reason": "[\"undefined\"]"
-        },
-        {
           "root": "pages/security/",
           "reason": "[\"undefined\"]"
         }
       ],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "f304fec197fce8787655adb2f4a8d1e8981ae00cc90a23fbcc46e4609987ee63"
+      "archiveSHA256": "f304fec197fce8787655adb2f4a8d1e8981ae00cc90a23fbcc46e4609987ee63",
+      "executed": 1
     },
     {
       "appid": "wx7e490492b4c23e98",
@@ -590,7 +648,8 @@
         "[object Object]"
       ],
       "missingPlugins": [],
-      "archiveSHA256": "2ffeb08477dbef315eb353443b824f20cded7fb9e1ef0c7b71a0b631074a4cd9"
+      "archiveSHA256": "2ffeb08477dbef315eb353443b824f20cded7fb9e1ef0c7b71a0b631074a4cd9",
+      "executed": 2
     },
     {
       "appid": "wx91d27dbf599dff74",
@@ -600,7 +659,7 @@
       "state": "startup-visible",
       "pages": 365,
       "packages": 130,
-      "passed": 116,
+      "passed": 121,
       "http": {
         "total": 639,
         "checked": 639,
@@ -609,19 +668,11 @@
       },
       "failed": [
         {
-          "root": "pages/taro/",
-          "reason": "{\"errMsg\":\"injectSubPackages:fail Uncaught NativeGlobal is not defined\"}"
-        },
-        {
-          "root": "pages/order_center/index/",
-          "reason": "page.evaluate: Error: Uncaught NativeGlobal is not defined"
-        },
-        {
-          "root": "pages/order_center/list/",
+          "root": "pages/order_center/detail/",
           "reason": "page.evaluate: Error: Uncaught Error: globalThis.__taroRegisterRecursiveComponent is not a function"
         },
         {
-          "root": "pages/order_center/detail/",
+          "root": "pages/order_center/list/",
           "reason": "page.evaluate: Error: Uncaught Error: globalThis.__taroRegisterRecursiveComponent is not a function"
         },
         {
@@ -629,36 +680,24 @@
           "reason": "未注册 pages/order_center/shared-async/index"
         },
         {
-          "root": "pages/gold/item_popup/",
-          "reason": "{\"errMsg\":\"injectSubPackages:fail Uncaught NativeGlobal is not defined\"}"
-        },
-        {
           "root": "pages/content/",
           "reason": "未注册 pages/content/preload/index"
-        },
-        {
-          "root": "pages/prewarehouse/",
-          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot assign to read only property 'console' of object '#<Window>'"
         },
         {
           "root": "pages/common-components-2/",
           "reason": "未注册 pages/common-components-2/first_reportuv/first_reportuv_sdk"
         },
         {
-          "root": "pages/o2o/",
-          "reason": "{\"errMsg\":\"injectSubPackages:fail Uncaught NativeGlobal is not defined\"}"
-        },
-        {
           "root": "pages/hourly_lbs/",
           "reason": "未注册 pages/hourly_lbs/hourly_lbs"
         },
         {
-          "root": "pages/jdwebm/",
-          "reason": "未注册 pages/jdwebm/index"
-        },
-        {
           "root": "pages/common-js-lib/",
           "reason": "未注册 pages/common-js-lib/hourly_order/hourly_order, pages/common-js-lib/plugins/index, pages/common-js-lib/sdk/apm, pages/common-js-lib/ad/index, pages/common-js-lib/message_center/message_center, pages/common-js-lib/set_gid/set_gid"
+        },
+        {
+          "root": "pages/jdwebm/",
+          "reason": "未注册 pages/jdwebm/index"
         },
         {
           "root": "__wx__/",
@@ -671,7 +710,8 @@
         "接口返回错误:[object Object]"
       ],
       "missingPlugins": [],
-      "archiveSHA256": "16d6e5a653ab6ad08f6ea7db4b1420d9828462c669c43ff8fd1d6c87bd5c35ce"
+      "archiveSHA256": "16d6e5a653ab6ad08f6ea7db4b1420d9828462c669c43ff8fd1d6c87bd5c35ce",
+      "executed": 7
     },
     {
       "appid": "wx92916b3adca84096",
@@ -706,7 +746,8 @@
         "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
       ],
       "missingPlugins": [],
-      "archiveSHA256": "beea6dfa7f1c8b971dd83133fb982361c50180322d703f5a73d8eca3470a608f"
+      "archiveSHA256": "beea6dfa7f1c8b971dd83133fb982361c50180322d703f5a73d8eca3470a608f",
+      "executed": 3
     },
     {
       "appid": "wx964d834db5f50879",
@@ -726,7 +767,8 @@
       "failed": [],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "5b00a5b44fcb804398c8ad30ea61588dff40bdf90dd139c45896e99cce4d61e7"
+      "archiveSHA256": "5b00a5b44fcb804398c8ad30ea61588dff40bdf90dd139c45896e99cce4d61e7",
+      "executed": 2
     },
     {
       "appid": "wx9882f2a891880616",
@@ -752,7 +794,8 @@
         "[object Object]"
       ],
       "missingPlugins": [],
-      "archiveSHA256": "f314490b509cea1149cc2fa4a76b5f2c151150f86568ac99c2b8a4118291a2c4"
+      "archiveSHA256": "f314490b509cea1149cc2fa4a76b5f2c151150f86568ac99c2b8a4118291a2c4",
+      "executed": 3
     },
     {
       "appid": "wx9df7443125e6f01a",
@@ -777,17 +820,18 @@
       ],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "cf6cb947fd9a5fc38ae1fa1225e5e2a5b6d8bb7a7575b733d83776842823ae0c"
+      "archiveSHA256": "cf6cb947fd9a5fc38ae1fa1225e5e2a5b6d8bb7a7575b733d83776842823ae0c",
+      "executed": 3
     },
     {
       "appid": "wxb8c24a764d1e1e6d",
       "name": "七鲜超市",
       "version": "713",
       "kind": "miniprogram",
-      "state": "startup-blank",
+      "state": "startup-visible",
       "pages": 119,
       "packages": 48,
-      "passed": 45,
+      "passed": 47,
       "http": {
         "total": 223,
         "checked": 223,
@@ -796,23 +840,17 @@
       },
       "failed": [
         {
-          "root": "async-components/",
-          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'globalData')"
-        },
-        {
-          "root": "pages/7club/",
-          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'globalData')"
-        },
-        {
           "root": "pages/jdwebm/",
           "reason": "未注册 pages/jdwebm/index"
         }
       ],
       "startupErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
       ],
       "missingPlugins": [],
-      "archiveSHA256": "7562eba94716b165a6885bb1387a015da5a8b69f8da13fdcb4118959dfe9225c"
+      "archiveSHA256": "7562eba94716b165a6885bb1387a015da5a8b69f8da13fdcb4118959dfe9225c",
+      "executed": 3
     },
     {
       "appid": "wxc341b03f979e49ad",
@@ -832,7 +870,8 @@
       "failed": [],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "7951847f9a5d3a22d917c3c25a03d5306983b06dc11878049cc935b492e072b7"
+      "archiveSHA256": "7951847f9a5d3a22d917c3c25a03d5306983b06dc11878049cc935b492e072b7",
+      "executed": 1
     },
     {
       "appid": "wxc9cf7c95499ee604",
@@ -852,7 +891,8 @@
       "failed": [],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "704956ffcf2e84dddad474963e37bc0358f8868c388127eaf236d6415d7eb085"
+      "archiveSHA256": "704956ffcf2e84dddad474963e37bc0358f8868c388127eaf236d6415d7eb085",
+      "executed": 4
     },
     {
       "appid": "wxca1fe42a16552094",
@@ -881,19 +921,34 @@
         "11"
       ],
       "missingPlugins": [],
-      "archiveSHA256": "219ad3f9dad072ccef7a3f518ef0c1208cddda423b3855b3cb859b3960184179"
+      "archiveSHA256": "219ad3f9dad072ccef7a3f518ef0c1208cddda423b3855b3cb859b3960184179",
+      "executed": 3
     },
     {
       "appid": "wxd0e404d795ea6f80",
       "name": "欢乐斗地主",
       "version": "479",
       "kind": "minigame",
-      "state": "unsupported",
+      "state": "startup-errors",
+      "pages": 0,
       "packages": 0,
       "passed": 0,
+      "http": {
+        "total": 144,
+        "passed": 144,
+        "failed": []
+      },
       "failed": [],
+      "startupErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')：    at jp.sendInitRequest (http://localhost:3000/__apps__/wxd0e404d795ea6f80/__baselib__/WACloud.js:1:496827)",
+        "TypeError: Cannot set properties of undefined (setting 'width')：    at window.continueLoadSelectMode (http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:2577:52)",
+        "MiniProgramError：Cannot set properties of undefined (setting 'width')",
+        "TypeError: Cannot read properties of undefined (reading 'uh')：    at Kdb (http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/GameBase/game.js:1166:118)"
+      ],
       "missingPlugins": [],
-      "archiveSHA256": "57316fba902a603066715704ee3f027d51b243a0043a42ea035ba5facac0cd63"
+      "archiveSHA256": "57316fba902a603066715704ee3f027d51b243a0043a42ea035ba5facac0cd63",
+      "executed": 7,
+      "draws": 7866
     },
     {
       "appid": "wxde8ac0a21135c07d",
@@ -976,12 +1031,12 @@
           "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')"
         },
         {
-          "root": "hotel-poi-list/",
-          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')"
-        },
-        {
           "root": "hotel-list-sub-packages/",
           "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'onLoad')"
+        },
+        {
+          "root": "hotel-poi-list/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')"
         },
         {
           "root": "hotel-common/",
@@ -1004,16 +1059,11 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingPlugins": [],
-      "archiveSHA256": "6bcd1e70e37460dbb3f808145344342a4dc17e4f409e9b65850293f12f937719"
+      "archiveSHA256": "6bcd1e70e37460dbb3f808145344342a4dc17e4f409e9b65850293f12f937719",
+      "executed": 4
     },
     {
       "appid": "wxdead13c0d49270a4",
@@ -1033,7 +1083,8 @@
       "failed": [],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "b6c2f32ac8d69ef1e0d3f078592544b990d7b8c8677dc2eaf685052477ab321a"
+      "archiveSHA256": "b6c2f32ac8d69ef1e0d3f078592544b990d7b8c8677dc2eaf685052477ab321a",
+      "executed": 1
     },
     {
       "appid": "wxe417c6951d540ef0",
@@ -1053,7 +1104,8 @@
       "failed": [],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "48b73924ef7871823b8744958ca82d27e1556210b42b44e0c8d551112cd3f1eb"
+      "archiveSHA256": "48b73924ef7871823b8744958ca82d27e1556210b42b44e0c8d551112cd3f1eb",
+      "executed": 1
     },
     {
       "appid": "wxe9714e742209d35f",
@@ -1063,7 +1115,7 @@
       "state": "startup-visible",
       "pages": 365,
       "packages": 101,
-      "passed": 68,
+      "passed": 46,
       "http": {
         "total": 577,
         "checked": 577,
@@ -1076,39 +1128,15 @@
           "reason": "[\"undefined\"]"
         },
         {
-          "root": "vipshop/asyncSub/package/",
-          "reason": "[\"undefined\"]"
-        },
-        {
-          "root": "vipshop/asyncSub/package2/",
-          "reason": "[\"undefined\"]"
-        },
-        {
           "root": "vipshop/asyncSub/zhuque/",
           "reason": "[\"undefined\"]"
         },
         {
-          "root": "vipshop/asyncSub/qqmap/",
+          "root": "vipshop/asyncSub/mqtt/",
           "reason": "[\"undefined\"]"
         },
         {
-          "root": "vipshop/asyncSub/cart/",
-          "reason": "[\"undefined\"]"
-        },
-        {
-          "root": "vipshop/asynPackage/",
-          "reason": "[\"undefined\"]"
-        },
-        {
-          "root": "vipshop/user/",
-          "reason": "[\"undefined\"]"
-        },
-        {
-          "root": "vipshop/shop/",
-          "reason": "[\"undefined\"]"
-        },
-        {
-          "root": "vipshop/public/",
+          "root": "vipshop/goodShopping/",
           "reason": "[\"undefined\"]"
         },
         {
@@ -1116,7 +1144,15 @@
           "reason": "[\"undefined\"]"
         },
         {
-          "root": "vipshop/login/",
+          "root": "vipshop/public/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/list/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/microProductGoodShop/",
           "reason": "[\"undefined\"]"
         },
         {
@@ -1124,15 +1160,11 @@
           "reason": "[\"undefined\"]"
         },
         {
-          "root": "vipshop/searchbypic/",
-          "reason": "[\"undefined\"]"
-        },
-        {
           "root": "vipshop/gDiamond/",
           "reason": "[\"undefined\"]"
         },
         {
-          "root": "vipshop/coin/",
+          "root": "vipshop/address/",
           "reason": "[\"undefined\"]"
         },
         {
@@ -1140,11 +1172,11 @@
           "reason": "[\"undefined\"]"
         },
         {
-          "root": "vipshop/userEducation/",
+          "root": "vipshop/tmp/",
           "reason": "[\"undefined\"]"
         },
         {
-          "root": "vipshop/msgCenter/",
+          "root": "vipshop/userEducation/",
           "reason": "[\"undefined\"]"
         },
         {
@@ -1152,19 +1184,27 @@
           "reason": "[\"undefined\"]"
         },
         {
-          "root": "vipshop/allowance/",
-          "reason": "[\"undefined\"]"
-        },
-        {
           "root": "vipshop/livePlayer/",
           "reason": "[\"undefined\"]"
         },
         {
-          "root": "vipshop/inviteEarn/",
+          "root": "vipshop/robot/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/limitedSubsidy/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/shareAction/",
           "reason": "[\"undefined\"]"
         },
         {
           "root": "vipshop/shareActivity/complaint/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/shareActivity/subBrowerTask/",
           "reason": "[\"undefined\"]"
         },
         {
@@ -1176,15 +1216,59 @@
           "reason": "[\"undefined\"]"
         },
         {
+          "root": "vipshop/shareActivity/redPackCoverV2/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/shareActivity/redPackCoverQun/",
+          "reason": "[\"undefined\"]"
+        },
+        {
           "root": "vipshop/outlet/",
           "reason": "[\"undefined\"]"
         },
         {
+          "root": "vipshop/liveAsync/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/candy/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/shareActivity/inviteEarnV2/",
+          "reason": "[\"undefined\"]"
+        },
+        {
           "root": "vipshop/shareActivity/oldBringNewV2/",
-          "reason": "[\"null\",\"undefined\"]"
+          "reason": "[\"null\"]"
+        },
+        {
+          "root": "vipshop/shareActivity/groupWelfareCenter/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/communityBuy/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/shareActivity/cartShare/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "miniprogram_npm/@wxnpm/wx-img-clipper/",
+          "reason": "[\"undefined\"]"
         },
         {
           "root": "vipshop/jimei/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/wxk/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/gdTradeUnion/",
           "reason": "[\"undefined\"]"
         },
         {
@@ -1192,7 +1276,51 @@
           "reason": "[\"undefined\"]"
         },
         {
+          "root": "vipshop/shareActivity/posterLogin/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/shareActivity/fdsPage/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/faceDetect/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/myAssets/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/shareActivity/shareGetCoupon/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/shareActivity/productWish/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/main/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/goodSaveMoney/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/carbonPlatform/",
+          "reason": "[\"undefined\"]"
+        },
+        {
           "root": "vipshop/studentVerify/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/present/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/aftersale/",
           "reason": "[\"undefined\"]"
         },
         {
@@ -1200,13 +1328,26 @@
           "reason": "[\"undefined\"]"
         },
         {
+          "root": "vipshop/surprice/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/productDetailAsync/",
+          "reason": "[\"undefined\"]"
+        },
+        {
           "root": "skills/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "independent/",
           "reason": "[\"undefined\"]"
         }
       ],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "dacd786c5e322e8db6c6b614bf9ac4cba9f36ea9abce09a6cd0709e61ccfb38c"
+      "archiveSHA256": "dacd786c5e322e8db6c6b614bf9ac4cba9f36ea9abce09a6cd0709e61ccfb38c",
+      "executed": 9
     },
     {
       "appid": "wxeb5d1f826d7998df",
@@ -1235,7 +1376,8 @@
       ],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "3295f27461dcac03031c100b35c3acf2d762c4d82ae502345438ea7fd328825e"
+      "archiveSHA256": "3295f27461dcac03031c100b35c3acf2d762c4d82ae502345438ea7fd328825e",
+      "executed": 1
     },
     {
       "appid": "wxece3a9a4c82f58c9",
@@ -1258,11 +1400,11 @@
           "reason": "未注册 pages/baxia/webview/index"
         },
         {
-          "root": "pages-pintuan/",
+          "root": "pintuan-order/",
           "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'toLowerCase')"
         },
         {
-          "root": "pintuan-order/",
+          "root": "pages-pintuan/",
           "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'toLowerCase')"
         },
         {
@@ -1283,7 +1425,8 @@
         "[object Object]"
       ],
       "missingPlugins": [],
-      "archiveSHA256": "6915346ae75b985aa18bafd39f8c8a22fa8655c0e0d7153a38da9f9c7ea5aca5"
+      "archiveSHA256": "6915346ae75b985aa18bafd39f8c8a22fa8655c0e0d7153a38da9f9c7ea5aca5",
+      "executed": 2
     },
     {
       "appid": "wxfb796f037077edb6",
@@ -1303,7 +1446,8 @@
       "failed": [],
       "startupErrors": [],
       "missingPlugins": [],
-      "archiveSHA256": "c59485643d87584772c75ef9f7a4e10d4a6c89b9e5d0b7ee7648aab33a8495c0"
+      "archiveSHA256": "c59485643d87584772c75ef9f7a4e10d4a6c89b9e5d0b7ee7648aab33a8495c0",
+      "executed": 1
     }
   ]
 }

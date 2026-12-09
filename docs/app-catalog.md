@@ -69,6 +69,17 @@ WXA_CHROME=/path/to/chrome WXA_CATALOG_URL=http://localhost:3000 node scripts/ch
 
 第一个脚本对每个主包/分包创建全新的浏览器上下文，经普通导航触发加载，核对执行集合和该包全部页面注册；无页面包调用原生注入。同时检查逻辑入口、模板、页面和缓存插件的 HTTP 地址。每个分包只导航首个非插件页面，未逐页面完成全部业务交互。缺少实际 code 和账号的流程不计作真实业务通过。
 
-通过 `WXA_APP_FILTER=appid` 限定重测应用，`WXA_CATALOG_OUTPUT` 指定输出目录；默认输出 `logs/catalog/apps/`。第二个脚本实际点击全部业务切换按钮，验证 appid/路径隔离以及开发者面板、WebSocket 和流量面板。检查脚本发现未支持、白屏或加载失败会以非零状态退出。
+通过 `WXA_APP_FILTER=appid` 限定重测应用，`WXA_PACKAGE_FILTER` 限定分包根路径（生成部分报告，不能冒充全应用检查），`WXA_CATALOG_OUTPUT` 指定输出目录；默认输出 `logs/catalog/apps/`。第二个脚本实际点击全部业务切换按钮，验证 appid/路径隔离以及开发者面板、WebSocket 和流量面板。检查脚本发现未支持、白屏或加载失败会以非零状态退出。
 
-微信小游戏使用 `game.js`、WAGame、Cocos/Unity 等协议，当前 App/Page 运行时尚未实现。列表保留这些业务并显示具体原因，不能用一个空壳页面冒充游戏已启动。逐项结果见仓库 `reports/catalog/`。
+小游戏使用独立的 `GameServer` 与官方 `WAGame.js`，保留 SDK 模块缓存和分包任务。工作台可直接切换四个小游戏，导入目录有 `wxa.game.json` 时，`wxa-runner dev <目录>` 也会自动识别。不会生成假的 App/Page 项目。小游戏诊断入口显示实际加载错误，画面内保留网络流量按钮。
+
+```sh
+node scripts/import-game-catalog.mjs
+WXA_CHROME=/path/to/chrome WXA_CATALOG_URL=http://localhost:3000 node scripts/check-game-catalog.mjs
+```
+
+游戏检查分两部分：所有声明脚本通过 HTTP 读取并核对 SHA256；每个游戏在真实 Chromium 中执行主入口，观察 20 秒并保存截图、绘制次数、实际执行集合和异常。脚本可访问不代表每个分包都已执行；加载画面或大厅也不代表登录和玩法完成。`UnityBundleInfo.js` 是合法的单文件分包，不能按缺失 `game.js` 处理。
+
+目前已接入 Canvas/WebGL、模块与分包、文件读写/复制、下载、音频、基础 WASM/Brotli WASM、code API 登录。引擎会改写浏览器 XHR/DOM，运行器的分包和文件 RPC 会保留原生浏览器方法。code API 尚未配置时不生成假 code。微信开放数据域、原生插件能力及完整 Unity 引擎兼容仍需继续验证。羊了个羊声明 Cocos 2.4.10，而缓存引擎标识为 2.4.8，报告保留该差异。
+
+逐项实际画面、剩余阻塞和处理路径见 [小游戏记录](../reports/catalog/GAMES.md)；小程序的失败单元及建议见 [加载失败记录](../reports/catalog/FAILURES.md)。小游戏的开发者入口为加载诊断与流量面板，尚不支持小程序专用的页面树检查器、热更新和 setup 注入。

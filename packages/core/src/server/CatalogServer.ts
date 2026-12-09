@@ -5,6 +5,7 @@ import express from 'express';
 import { WebSocket, WebSocketServer } from 'ws';
 import { DevServer, DevServerOptions, listen } from './DevServer';
 import type { CodeApiOptions } from './codeApi';
+import { GameServer } from './GameServer';
 import { catalogHtml } from './catalogUi';
 import { prefixRuntimePaths } from './html';
 
@@ -40,7 +41,7 @@ export interface CatalogServerOptions {
 
 /** One public port, isolated project servers and URL spaces. Switching never replaces another tab's project. */
 export class CatalogServer {
-  private readonly instances = new Map<string, Promise<DevServer>>();
+  private readonly instances = new Map<string, Promise<DevServer | GameServer>>();
   private server: http.Server | null = null;
   private readonly sockets = new WebSocketServer({ noServer: true });
   private address = '';
@@ -87,6 +88,8 @@ export class CatalogServer {
             const report = JSON.parse(fs.readFileSync(path.join(this.options.reportDirectory!, appid + '.json'), 'utf8'));
             validation = {
               state: report.state,
+              draws: report.startup?.draws,
+              errors: report.startup?.errors?.length,
               checkedAt: report.checkedAt,
               completedAt: report.completedAt,
               checked: report.packages.length,
@@ -206,11 +209,12 @@ export class CatalogServer {
     return this.address;
   }
 
-  private instance(item: CatalogApp): Promise<DevServer> {
+  private instance(item: CatalogApp): Promise<DevServer | GameServer> {
     let running = this.instances.get(item.appid);
     if (!running) {
       running = (async () => {
-        const server = new DevServer({
+        const Server = item.kind === 'minigame' ? GameServer : DevServer;
+        const server = new Server({
           projectPath: item.projectPath,
           publicPath: `/__apps__/${item.appid}`,
           port: 0,

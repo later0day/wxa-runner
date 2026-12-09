@@ -1,0 +1,29 @@
+{
+  "scope": "实际引擎启动后浏览器点击触发官方 wx.onTouchStart；不计作玩法通过",
+  "results": [
+    {
+      "appid": "wx09a75a3a7bb79b59",
+      "name": "寻道大千",
+      "touches": 1,
+      "passed": true
+    },
+    {
+      "appid": "wx141bfb9b73c970a9",
+      "name": "羊了个羊",
+      "touches": 1,
+      "passed": true
+    },
+    {
+      "appid": "wx7437b500a81a396e",
+      "name": "王者荣耀小游戏",
+      "touches": 1,
+      "passed": true
+    },
+    {
+      "appid": "wxd0e404d795ea6f80",
+      "name": "欢乐斗地主",
+      "touches": 1,
+      "passed": true
+    }
+  ]
+}

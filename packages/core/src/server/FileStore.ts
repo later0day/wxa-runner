@@ -188,7 +188,7 @@ export class FileStore {
   private readonly operations: Record<string, (args: any) => Record<string, any>> = {
     readFile: ({ filePath, encoding }) => {
       const data = this.read(filePath);
-      return encoding === undefined ? { data: decodeText(data, 'base64'), binary: true } : { data: decodeText(data, encoding) };
+      return !encoding ? { data: decodeText(data, 'base64'), binary: true } : { data: decodeText(data, encoding) };
     },
     writeFile: args => this.writeEncoded(args, false),
     appendFile: args => this.writeEncoded(args, true),

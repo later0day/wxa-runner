@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:22:30.472Z",
+  "checkedAt": "2026-12-09T07:41:40.584Z",
   "appid": "wx2672757b4553d5d7",
   "name": "快团团",
   "version": "2731",
@@ -174,7 +174,7 @@
       "routes": 51,
       "file": "packageActivity/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught ReferenceError: REC_UNIVERSAL_SRC is not defined\n    at onError (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3616:57",
+      "error": "page.evaluate: Error: Uncaught ReferenceError: REC_UNIVERSAL_SRC is not defined\n    at onError (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1737:45)\n    at runScript (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1741:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3060:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3008:31)\n    at http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3641:57",
       "missingModuleDefinitions": {}
     },
     {
@@ -367,27 +367,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "packageCheckout/",
-      "target": "packageCheckout/pages/orderCheckout/orderCheckout",
-      "routes": 1,
-      "file": "packageCheckout/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "packageCheckout/app-service.js",
-        "mainAsy/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "packageMall/",
       "target": "packageMall/pages/captainShop/captainShop",
       "routes": 8,
@@ -399,6 +378,27 @@
         "app-service.js",
         "packageMall/app-service.js",
         "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageCheckout/",
+      "target": "packageCheckout/pages/orderCheckout/orderCheckout",
+      "routes": 1,
+      "file": "packageCheckout/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "mainAsy/app-service.js",
+        "packageCheckout/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -451,16 +451,16 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "packageAuth/",
-      "target": "packageAuth/pages/modifyMallMobile/modifyMallMobile",
-      "routes": 5,
-      "file": "packageAuth/app-service.js",
+      "root": "packageCharts/",
+      "target": "packageCharts/pages/groupChatData/groupChatData",
+      "routes": 7,
+      "file": "packageCharts/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 5,
+      "registeredCount": 7,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "packageAuth/app-service.js",
+        "packageCharts/app-service.js",
         "mainAsy/app-service.js"
       ],
       "navigation": {
@@ -472,16 +472,16 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "packageCharts/",
-      "target": "packageCharts/pages/groupChatData/groupChatData",
-      "routes": 7,
-      "file": "packageCharts/app-service.js",
+      "root": "packageAuth/",
+      "target": "packageAuth/pages/modifyMallMobile/modifyMallMobile",
+      "routes": 5,
+      "file": "packageAuth/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 7,
+      "registeredCount": 5,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "packageCharts/app-service.js",
+        "packageAuth/app-service.js",
         "mainAsy/app-service.js"
       ],
       "navigation": {
@@ -574,7 +574,7 @@
     "passed": 682,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:22:49.882Z",
+  "completedAt": "2026-12-09T07:42:01.106Z",
   "archiveSHA256": "0dacf37dadbe0d45bac7cff3bd6e6fbba55927c6516ad6ed24bff957ad0b0b12",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

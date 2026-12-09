@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T06:11:04.420Z",
+  "checkedAt": "2026-12-09T07:48:09.860Z",
   "appid": "wx7e490492b4c23e98",
   "name": "爱回收",
   "version": "1109",
@@ -45,6 +45,57 @@
       "pageErrors": [],
       "runtimeErrors": [
         "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-activity/",
+      "target": "pages-activity/coupon-center/index",
+      "routes": 37,
+      "file": "pages-activity/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 37,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-activity/app-service.js",
+        "pages-funcs/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-recycle/",
+      "target": "pages-recycle/category/category",
+      "routes": 20,
+      "file": "pages-recycle/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 20,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-recycle/app-service.js",
+        "pages-funcs/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
         "[object Object]",
         "[object Object]",
         "[object Object]"
@@ -98,57 +149,6 @@
       "runtimeErrors": [
         "[object Object]",
         "[object Object]",
-        "[object Object]",
-        "[object Object]"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages-recycle/",
-      "target": "pages-recycle/category/category",
-      "routes": 20,
-      "file": "pages-recycle/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 20,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages-recycle/app-service.js",
-        "pages-funcs/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "[object Object]",
-        "[object Object]",
-        "[object Object]"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages-activity/",
-      "target": "pages-activity/coupon-center/index",
-      "routes": 37,
-      "file": "pages-activity/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 37,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages-activity/app-service.js",
-        "pages-funcs/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "[object Object]",
-        "[object Object]",
         "[object Object]"
       ],
       "missingModuleDefinitions": {}
@@ -174,21 +174,21 @@
       "runtimeErrors": [
         "[object Object]",
         "[object Object]",
+        "[object Object]",
         "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages-ai/",
-      "target": "pages-ai/search/index",
-      "routes": 2,
-      "file": "pages-ai/app-service.js",
+      "root": "pages-funcs/",
+      "target": "pages-funcs/city/choose",
+      "routes": 23,
+      "file": "pages-funcs/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 2,
+      "registeredCount": 23,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages-ai/app-service.js",
         "pages-funcs/app-service.js"
       ],
       "navigation": {
@@ -197,7 +197,6 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "[object Object]",
         "[object Object]",
         "[object Object]",
         "[object Object]"
@@ -240,7 +239,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages-aifenlei-extend/app-service.js"
+        "pages-aifenlei-extend/app-service.js",
+        "pages-funcs/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -248,6 +248,33 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-ai/",
+      "target": "pages-ai/search/index",
+      "routes": 2,
+      "file": "pages-ai/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-ai/app-service.js",
+        "pages-funcs/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
         "[object Object]",
         "[object Object]",
         "[object Object]"
@@ -265,31 +292,6 @@
       "loaded": [
         "app-service.js",
         "pages-aifenlei/app-service.js",
-        "pages-funcs/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "[object Object]",
-        "[object Object]",
-        "[object Object]",
-        "[object Object]"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages-funcs/",
-      "target": "pages-funcs/city/choose",
-      "routes": 23,
-      "file": "pages-funcs/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 23,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
         "pages-funcs/app-service.js"
       ],
       "navigation": {
@@ -323,6 +325,29 @@
       "runtimeErrors": [
         "[object Object]",
         "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "dynamic-common-ac/",
+      "routes": 0,
+      "file": "dynamic-common-ac/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "dynamic-common-ac/app-service.js",
+        "pages-funcs/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
         "[object Object]",
         "[object Object]"
       ],
@@ -347,21 +372,20 @@
       "runtimeErrors": [
         "[object Object]",
         "[object Object]",
-        "[object Object]",
         "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
     {
-      "root": "dynamic-common-ac/",
+      "root": "skills/",
       "routes": 0,
-      "file": "dynamic-common-ac/app-service.js",
+      "file": "skills/app-service.js",
       "loadingPassed": true,
       "registeredCount": 0,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "dynamic-common-ac/app-service.js",
+        "skills/app-service.js",
         "pages-funcs/app-service.js"
       ],
       "injection": {
@@ -369,6 +393,7 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
+        "[object Object]",
         "[object Object]",
         "[object Object]",
         "[object Object]"
@@ -398,30 +423,6 @@
         "[object Object]",
         "[object Object]",
         "__wxAppCode__.componentNative/index/index.wxss is not a function"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "skills/",
-      "routes": 0,
-      "file": "skills/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 0,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "skills/app-service.js",
-        "pages-funcs/app-service.js"
-      ],
-      "injection": {
-        "errMsg": "injectSubPackages:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "[object Object]",
-        "[object Object]",
-        "[object Object]",
-        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     }
@@ -475,7 +476,7 @@
     "passed": 234,
     "failed": []
   },
-  "completedAt": "2026-12-09T06:11:15.152Z",
+  "completedAt": "2026-12-09T07:48:24.471Z",
   "archiveSHA256": "2ffeb08477dbef315eb353443b824f20cded7fb9e1ef0c7b71a0b631074a4cd9",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

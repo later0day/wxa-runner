@@ -1,0 +1,126 @@
+{
+  "scope": "real main-entry startup only, not full gameplay; HTTP SHA256 is availability only",
+  "apps": [
+    {
+      "appid": "wx09a75a3a7bb79b59",
+      "name": "寻道大千",
+      "version": "270",
+      "http": {
+        "total": 99,
+        "passed": 99,
+        "failed": []
+      },
+      "draws": 8177,
+      "executed": [
+        "__plugin__/wxaed5ace05d92b218/plugin.js",
+        "game.js",
+        "subpackages/script/game.js"
+      ],
+      "entryExecuted": true,
+      "traffic": {
+        "visible": true,
+        "rows": 15,
+        "toggle": "网络流量 (15)"
+      },
+      "errors": [
+        "[minigamefe KeyValueReporter]: 未传入上报函数。",
+        "sq 微信获取 code fail-----> {\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}"
+      ],
+      "state": "startup-errors"
+    },
+    {
+      "appid": "wx141bfb9b73c970a9",
+      "name": "羊了个羊",
+      "version": "519",
+      "http": {
+        "total": 16,
+        "passed": 16,
+        "failed": []
+      },
+      "draws": 11339,
+      "executed": [
+        "__plugin__/wx7095f7fa398a2f30/plugin.js",
+        "game.js",
+        "subpackages/script-bundle/game.js"
+      ],
+      "entryExecuted": true,
+      "traffic": {
+        "visible": true,
+        "rows": 6,
+        "toggle": "网络流量 (6)"
+      },
+      "errors": [
+        "网络初始化失败 code=-1",
+        "request:fail request:fail timeout",
+        "Error: SystemError (appServiceSDKScriptError)：{\"errMsg\":\"request:fail request:fail timeout\"}"
+      ],
+      "state": "startup-errors"
+    },
+    {
+      "appid": "wx7437b500a81a396e",
+      "name": "王者荣耀小游戏",
+      "version": "51",
+      "http": {
+        "total": 9,
+        "passed": 9,
+        "failed": []
+      },
+      "draws": 3029,
+      "executed": [
+        "__plugin__/wxe5a48f1ed5f544b7/plugin.js",
+        "__plugin__/wxa804f88ab7500362/plugin.js",
+        "game.js",
+        "minigame/wasmcode/game.js",
+        "minigame/wasmcode1/game.js"
+      ],
+      "entryExecuted": true,
+      "traffic": {
+        "visible": true,
+        "rows": 19,
+        "toggle": "网络流量 (19)"
+      },
+      "errors": [
+        "0x8088 [Resources.Load] path 'Config/Revision' not found in ResourceManager (check: path should not contain extension, asset must be under Resources folder)",
+        "0x8088 [Resources.Load] path 'Config/SVN' not found in ResourceManager (check: path should not contain extension, asset must be under Resources folder)",
+        "[GCloud] [ERROR] [1796802716] [UAPConnector_Update.cpp:82] [innerUpdate] [UAPConnector:0x567098]: tuap_api_update ret:-6, reason:failed to connect peer, network:2, url:tcp://update.1212338883-21-1.websvc.gcloudsvcs.com:13840, ip:update.1212338883-21-1.websvc.gcloudsvcs.com",
+        "[GCloud] [ERROR] [1796802717] [UAConnection.cpp:781] [OnConnectProc] [callback] connector:0x5670a4 connect failed! result:201.-6.0",
+        "[GCloud] [ERROR] [1796802717] [UAPConnector_Update.cpp:82] [innerUpdate] [UAPConnector:0x567098]: tuap_api_update ret:-6, reason:failed to connect peer, network:2, url:tcp://update.1212338883-21-1.websvc.gcloudsvcs.com:13840, ip:update.1212338883-21-1.websvc.gcloudsvcs.com",
+        "[GCloud] [ERROR] [1796802717] [DMPConnectionHelper.cpp:77] [ConvertUAError] UA::UAErrno error:202"
+      ],
+      "state": "startup-errors"
+    },
+    {
+      "appid": "wxd0e404d795ea6f80",
+      "name": "欢乐斗地主",
+      "version": "479",
+      "http": {
+        "total": 144,
+        "passed": 144,
+        "failed": []
+      },
+      "draws": 7866,
+      "executed": [
+        "__plugin__/wxe5a48f1ed5f544b7/plugin.js",
+        "__plugin__/wxaed5ace05d92b218/plugin.js",
+        "__plugin__/wxa804f88ab7500362/plugin.js",
+        "__plugin__/wxda43d86614939198/plugin.js",
+        "game.js",
+        "src/MainCocos/game.js",
+        "src/GameBase/game.js"
+      ],
+      "entryExecuted": true,
+      "traffic": {
+        "visible": true,
+        "rows": 1,
+        "toggle": "网络流量 (1)"
+      },
+      "errors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')：    at jp.sendInitRequest (http://localhost:3000/__apps__/wxd0e404d795ea6f80/__baselib__/WACloud.js:1:496827)",
+        "TypeError: Cannot set properties of undefined (setting 'width')：    at window.continueLoadSelectMode (http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:2577:52)",
+        "MiniProgramError：Cannot set properties of undefined (setting 'width')",
+        "TypeError: Cannot read properties of undefined (reading 'uh')：    at Kdb (http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/GameBase/game.js:1166:118)"
+      ],
+      "state": "startup-errors"
+    }
+  ]
+}

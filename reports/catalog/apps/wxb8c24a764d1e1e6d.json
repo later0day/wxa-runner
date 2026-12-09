@@ -1,28 +1,10 @@
 {
-  "checkedAt": "2026-12-09T06:11:29.311Z",
+  "checkedAt": "2026-12-09T07:51:30.710Z",
   "appid": "wxb8c24a764d1e1e6d",
   "name": "七鲜超市",
   "version": "713",
   "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
   "packages": [
-    {
-      "root": "async-components/",
-      "target": "async-components/index",
-      "routes": 1,
-      "file": "async-components/app-service.js",
-      "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'globalData')\n    at onError (http://localhost:3100/__apps__/wxb8c24a764d1e1e6d/__wxa__/runtime/host.js:1721:45)\n    at runScript (http://localhost:3100/__apps__/wxb8c24a764d1e1e6d/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxb8c24a764d1e1e6d/__wxa__/runtime/host.js:1725:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxb8c24a764d1e1e6d/__wxa__/runtime/host.js:3044:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxb8c24a764d1e1e6d/__wxa__/runtime/host.js:2992:31)\n    at http://localhost:3100/__apps__/wxb8c24a764d1e1e6d/__wxa__/runtime/host.js:3625:57",
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/7club/",
-      "target": "pages/7club/club-detail/index",
-      "routes": 13,
-      "file": "pages/7club/app-service.js",
-      "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'globalData')\n    at onError (http://localhost:3100/__apps__/wxb8c24a764d1e1e6d/__wxa__/runtime/host.js:1721:45)\n    at runScript (http://localhost:3100/__apps__/wxb8c24a764d1e1e6d/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxb8c24a764d1e1e6d/__wxa__/runtime/host.js:1725:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxb8c24a764d1e1e6d/__wxa__/runtime/host.js:3044:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxb8c24a764d1e1e6d/__wxa__/runtime/host.js:2992:31)\n    at http://localhost:3100/__apps__/wxb8c24a764d1e1e6d/__wxa__/runtime/host.js:3625:57",
-      "missingModuleDefinitions": {}
-    },
     {
       "root": "__APP__",
       "target": "pages/index/index",
@@ -32,55 +14,14 @@
       "registeredCount": 7,
       "missingRegistrations": [],
       "loaded": [
-        "app-service.js"
-      ],
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "async-lib/",
-      "target": "async-lib/index",
-      "routes": 1,
-      "file": "async-lib/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
         "app-service.js",
-        "async-lib/app-service.js"
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js"
       ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages-b/",
-      "target": "pages-b/order-detail-V2/index",
-      "routes": 6,
-      "file": "pages-b/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 6,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages-b/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -94,6 +35,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages-a/app-service.js"
       ],
       "navigation": {
@@ -102,7 +45,85 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/7club/",
+      "target": "pages/7club/club-detail/index",
+      "routes": 13,
+      "file": "pages/7club/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 13,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/7club/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-b/",
+      "target": "pages-b/order-detail-V2/index",
+      "routes": 6,
+      "file": "pages-b/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages-b/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "async-lib/",
+      "target": "async-lib/index",
+      "routes": 1,
+      "file": "async-lib/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -116,6 +137,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/about/app-service.js"
       ],
       "navigation": {
@@ -124,7 +147,33 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "async-components/",
+      "target": "async-components/index",
+      "routes": 1,
+      "file": "async-components/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "async-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -138,6 +187,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/activity/app-service.js"
       ],
       "navigation": {
@@ -146,7 +197,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -160,6 +213,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/address/app-service.js"
       ],
       "navigation": {
@@ -168,7 +223,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -182,6 +239,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/bill/app-service.js"
       ],
       "navigation": {
@@ -190,7 +249,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -204,6 +265,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/category/sub/app-service.js"
       ],
       "navigation": {
@@ -212,7 +275,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -226,6 +291,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/customer-service/app-service.js"
       ],
       "navigation": {
@@ -234,7 +301,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -248,6 +317,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/cmCode/app-service.js"
       ],
       "navigation": {
@@ -256,7 +327,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -270,6 +343,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/detail/app-service.js"
       ],
       "navigation": {
@@ -278,7 +353,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -292,6 +368,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/mini-detail/app-service.js"
       ],
       "navigation": {
@@ -300,7 +378,10 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -314,6 +395,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/h5share/app-service.js"
       ],
       "navigation": {
@@ -322,29 +405,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/invoice-download/",
-      "target": "pages/invoice-download/index",
-      "routes": 1,
-      "file": "pages/invoice-download/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/invoice-download/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -358,6 +421,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/invoice/app-service.js"
       ],
       "navigation": {
@@ -366,7 +431,36 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/invoice-download/",
+      "target": "pages/invoice-download/index",
+      "routes": 1,
+      "file": "pages/invoice-download/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/invoice-download/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -380,6 +474,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/login/index/app-service.js"
       ],
       "navigation": {
@@ -388,7 +484,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'",
+        "[object Object]",
+        "[object Object]",
         "[object Object]",
         "[object Object]"
       ],
@@ -404,6 +501,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/login/web-view/app-service.js"
       ],
       "navigation": {
@@ -412,7 +511,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -426,6 +526,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/login/secumid/app-service.js"
       ],
       "navigation": {
@@ -434,7 +536,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -448,6 +551,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/luck-red-envelopes/app-service.js"
       ],
       "navigation": {
@@ -456,7 +561,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -470,6 +577,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/my/concern/app-service.js"
       ],
       "navigation": {
@@ -478,7 +587,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -492,6 +603,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/my/gift/app-service.js"
       ],
       "navigation": {
@@ -500,7 +613,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -514,6 +628,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/new-store/app-service.js"
       ],
       "navigation": {
@@ -522,7 +638,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -536,7 +653,10 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/setting/app-service.js"
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/setting/app-service.js",
+        "pages/login/index/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -544,7 +664,10 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -558,6 +681,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/debug/app-service.js"
       ],
       "navigation": {
@@ -566,7 +691,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -580,6 +706,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/pay-setting/app-service.js"
       ],
       "navigation": {
@@ -588,7 +716,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -602,6 +731,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/orderDetailMap/app-service.js"
       ],
       "navigation": {
@@ -610,7 +741,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -624,6 +757,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/orderTrack/app-service.js"
       ],
       "navigation": {
@@ -632,7 +767,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'",
+        "[object Object]",
+        "[object Object]",
         "[object Object]"
       ],
       "missingModuleDefinitions": {}
@@ -647,7 +783,10 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/payCode/app-service.js"
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/payCode/app-service.js",
+        "pages/login/index/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -655,7 +794,10 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -669,6 +811,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/payResult/app-service.js"
       ],
       "navigation": {
@@ -677,7 +821,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -691,6 +836,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/payTip/app-service.js"
       ],
       "navigation": {
@@ -699,7 +846,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -713,6 +861,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/price-desc/app-service.js"
       ],
       "navigation": {
@@ -721,7 +871,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -735,6 +887,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/sales/app-service.js"
       ],
       "navigation": {
@@ -743,7 +897,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -757,6 +913,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/scan-result/app-service.js"
       ],
       "navigation": {
@@ -765,7 +923,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -779,6 +938,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/secondaryActivity/app-service.js"
       ],
       "navigation": {
@@ -787,7 +948,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -801,6 +964,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/select-store/app-service.js"
       ],
       "navigation": {
@@ -809,7 +974,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -823,6 +990,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/solitaire/list/app-service.js"
       ],
       "navigation": {
@@ -831,7 +1000,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -845,6 +1016,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/transition/app-service.js"
       ],
       "navigation": {
@@ -853,7 +1026,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -867,6 +1042,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/web-view/app-service.js"
       ],
       "navigation": {
@@ -875,7 +1052,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'",
+        "[object Object]",
+        "[object Object]",
         "[object Object]"
       ],
       "missingModuleDefinitions": {}
@@ -890,6 +1068,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/wechatpay/app-service.js"
       ],
       "navigation": {
@@ -898,7 +1078,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -912,6 +1093,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/wxpay/app-service.js"
       ],
       "navigation": {
@@ -920,7 +1103,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'",
+        "[object Object]",
+        "[object Object]",
         "[object Object]"
       ],
       "missingModuleDefinitions": {}
@@ -935,6 +1119,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/shareBoost/app-service.js"
       ],
       "navigation": {
@@ -943,7 +1129,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -957,6 +1145,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/shareHistory/app-service.js"
       ],
       "navigation": {
@@ -965,7 +1155,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -979,6 +1170,8 @@
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
         "pages/store-list/app-service.js"
       ],
       "navigation": {
@@ -987,29 +1180,8 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/union/",
-      "target": "pages/union/proxy/proxy",
-      "routes": 1,
-      "file": "pages/union/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/union/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -1025,6 +1197,7 @@
       ],
       "loaded": [
         "app-service.js",
+        "async-lib/app-service.js",
         "pages/jdwebm/app-service.js"
       ],
       "navigation": {
@@ -1033,7 +1206,33 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot assign to read only property 'console' of object '#<Window>'"
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/union/",
+      "target": "pages/union/proxy/proxy",
+      "routes": 1,
+      "file": "pages/union/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "async-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/union/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     }
@@ -1079,24 +1278,27 @@
       "frameName": "wxa-webview-1"
     },
     "loaded": [
-      "app-service.js"
+      "app-service.js",
+      "async-lib/app-service.js",
+      "pages/jdwebm/app-service.js"
     ],
     "loaderInstalled": true,
-    "visibleText": "",
-    "visibleMedia": 0,
+    "visibleText": "绘图区域\n分类\n7CLUB\n购物车\n个人中心",
+    "visibleMedia": 1,
     "runtimeErrors": [
-      "Cannot assign to read only property 'console' of object '#<Window>'"
+      "[object Object]",
+      "[object Object]"
     ],
     "pageErrors": []
   },
-  "state": "startup-blank",
+  "state": "startup-visible",
   "http": {
     "total": 223,
     "checked": 223,
     "passed": 223,
     "failed": []
   },
-  "completedAt": "2026-12-09T06:11:51.847Z",
+  "completedAt": "2026-12-09T07:52:02.535Z",
   "archiveSHA256": "7562eba94716b165a6885bb1387a015da5a8b69f8da13fdcb4118959dfe9225c",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

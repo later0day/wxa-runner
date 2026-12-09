@@ -33,14 +33,15 @@ program
   // 旧名，开发服务器会提示改用 --devtools-login
   .addOption(new Option('--real-login').hideHelp())
   .action(async (projectPath, options) => {
-    const { DevServer } = require('@open-wxa/wxa-runner-core');
+    const { DevServer, GameServer } = require('@open-wxa/wxa-runner-core');
     const resolvedProjectPath = path.resolve(process.cwd(), projectPath);
 
     try {
       const extensions = [];
       for (const name of options.extension) extensions.push(await loadExtension(name, resolvedProjectPath));
       const forward = await resolveForwardConsole(options.forwardConsole);
-      const server = new DevServer({
+      const Server = require('fs').existsSync(path.join(resolvedProjectPath, 'wxa.game.json')) ? GameServer : DevServer;
+      const server = new Server({
         projectPath: resolvedProjectPath,
         extensions,
         port: options.port === undefined ? undefined : parseInt(options.port, 10),

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:22:49.883Z",
+  "checkedAt": "2026-12-09T07:42:01.107Z",
   "appid": "wx32540bd863b27570",
   "name": "拼多多",
   "version": "1878",
@@ -21,26 +21,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "package_a/",
-      "target": "package_a/comment_share/comment_share",
-      "routes": 10,
-      "file": "package_a/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 10,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "package_a/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "package_b/",
       "target": "package_b/bind_phone_number/bind_phone_number",
       "routes": 10,
@@ -51,6 +31,26 @@
       "loaded": [
         "app-service.js",
         "package_b/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_a/",
+      "target": "package_a/comment_share/comment_share",
+      "routes": 10,
+      "file": "package_a/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 10,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_a/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -141,9 +141,7 @@
         "errMsg": "navigateTo:ok"
       },
       "pageErrors": [],
-      "runtimeErrors": [
-        "[object Object]"
-      ],
+      "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
@@ -167,26 +165,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "package_h/vegetables/",
-      "target": "package_h/vegetables/pages/vgt_mall_list/vgt_mall_list",
-      "routes": 8,
-      "file": "package_h/vegetables/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 8,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "package_h/vegetables/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "package_i/welfare/",
       "target": "package_i/welfare/pages/vegsub_native_web/vegsub_native_web",
       "routes": 8,
@@ -197,6 +175,26 @@
       "loaded": [
         "app-service.js",
         "package_i/welfare/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_h/vegetables/",
+      "target": "package_h/vegetables/pages/vgt_mall_list/vgt_mall_list",
+      "routes": 8,
+      "file": "package_h/vegetables/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_h/vegetables/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -252,7 +250,7 @@
       "routes": 4,
       "file": "package_activity/garden/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'mobx')\n    at onError (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3616:57",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'mobx')\n    at onError (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1737:45)\n    at runScript (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1741:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3060:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3008:31)\n    at http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3641:57",
       "missingModuleDefinitions": {}
     },
     {
@@ -373,7 +371,7 @@
       "app-service.js"
     ],
     "loaderInstalled": true,
-    "visibleText": "手机壳\n热门\n食品\n百货\n医药\n母婴\n女装\n鞋包\n车品\n内衣\n电器\n水果\n家纺\n男装\n美妆\n运动\n家装\n家具\n饰品\n手机\n电脑\n海淘\n特殊食品\n限时秒杀\n充值中心\n补贴多人团\n多多果园\n其他\n百亿补贴\n大牌正品\n3200\n6404.8\n7094\n2096\n绘图区域",
+    "visibleText": "耳机\n热门\n食品\n百货\n医药\n母婴\n女装\n鞋包\n车品\n内衣\n电器\n水果\n家纺\n男装\n美妆\n运动\n家装\n家具\n饰品\n手机\n电脑\n海淘\n特殊食品\n限时秒杀\n充值中心\n补贴多人团\n多多果园\n其他\n百亿补贴\n大牌正品\n3200\n6404.8\n8599\n4709\n绘图区域",
     "visibleMedia": 1,
     "runtimeErrors": [],
     "pageErrors": []
@@ -385,7 +383,7 @@
     "passed": 147,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:23:03.283Z",
+  "completedAt": "2026-12-09T07:42:15.510Z",
   "archiveSHA256": "2a0c2f44b54bbc79af7ec6dd8c40da979e2fc676dfe9ec068b630a4ea0245a5a",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

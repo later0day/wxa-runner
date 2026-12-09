@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T06:10:16.523Z",
+  "checkedAt": "2026-12-09T07:39:57.262Z",
   "appid": "wx122ef876a7132eb4",
   "name": "朴朴超市",
   "version": "836",
@@ -26,35 +26,10 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "packages/packageComment/",
-      "target": "packages/packageComment/pages/productDetailBFF/index",
-      "routes": 11,
-      "file": "packages/packageComment/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 11,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/app-service.js",
-        "resources/a/app-service.js",
-        "resources/d/app-service.js",
-        "packages/packageComment/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Dr"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "packages/packageAiDietHelper/",
-      "target": "packages/packageAiDietHelper/pages/aiDietHelper/index",
+      "root": "packages/packageKitchen/",
+      "target": "packages/packageKitchen/pages/kitchen_old/index",
       "routes": 1,
-      "file": "packages/packageAiDietHelper/app-service.js",
+      "file": "packages/packageKitchen/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
@@ -63,7 +38,7 @@
         "pages/app-service.js",
         "resources/a/app-service.js",
         "resources/d/app-service.js",
-        "packages/packageAiDietHelper/app-service.js"
+        "packages/packageKitchen/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -101,36 +76,11 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "packages/packageKitchen/",
-      "target": "packages/packageKitchen/pages/kitchen_old/index",
-      "routes": 1,
-      "file": "packages/packageKitchen/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/app-service.js",
-        "resources/a/app-service.js",
-        "resources/d/app-service.js",
-        "packages/packageKitchen/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Dr"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "packages/packageMarketing/",
       "target": "packages/packageMarketing/pages/search/index",
       "routes": 19,
       "file": "packages/packageMarketing/app-service.js",
-      "loadingPassed": false,
+      "loadingPassed": true,
       "registeredCount": 19,
       "missingRegistrations": [],
       "loaded": [
@@ -155,12 +105,83 @@
         "undefined",
         "undefined",
         "undefined",
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined",
         "undefined"
       ],
+      "runtimeErrors": [
+        "Dr"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packages/packageAiDietHelper/",
+      "target": "packages/packageAiDietHelper/pages/aiDietHelper/index",
+      "routes": 1,
+      "file": "packages/packageAiDietHelper/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/app-service.js",
+        "resources/a/app-service.js",
+        "resources/d/app-service.js",
+        "packages/packageAiDietHelper/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Dr"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packages/packageComment/",
+      "target": "packages/packageComment/pages/productDetailBFF/index",
+      "routes": 11,
+      "file": "packages/packageComment/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 11,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/app-service.js",
+        "resources/a/app-service.js",
+        "resources/d/app-service.js",
+        "packages/packageComment/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Dr"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packages/packageShare/",
+      "target": "packages/packageShare/pages/shareProduct/index",
+      "routes": 2,
+      "file": "packages/packageShare/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/app-service.js",
+        "resources/a/app-service.js",
+        "resources/d/app-service.js",
+        "packages/packageShare/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
       "runtimeErrors": [
         "Dr"
       ],
@@ -185,41 +206,26 @@
         "webviewId": 3,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined"
-      ],
+      "pageErrors": [],
       "runtimeErrors": [
         "Dr"
       ],
       "missingModuleDefinitions": {}
     },
     {
-      "root": "packages/packageShare/",
-      "target": "packages/packageShare/pages/shareProduct/index",
-      "routes": 2,
-      "file": "packages/packageShare/app-service.js",
+      "root": "packages/packageLive/",
+      "target": "packages/packageLive/pages/liveRoom/index",
+      "routes": 1,
+      "file": "packages/packageLive/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 2,
+      "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
         "pages/app-service.js",
         "resources/a/app-service.js",
         "resources/d/app-service.js",
-        "packages/packageShare/app-service.js"
+        "packages/packageLive/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -275,32 +281,16 @@
         "webviewId": 3,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Dr"
+      "pageErrors": [
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined"
       ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "packages/packageLive/",
-      "target": "packages/packageLive/pages/liveRoom/index",
-      "routes": 1,
-      "file": "packages/packageLive/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/app-service.js",
-        "resources/a/app-service.js",
-        "resources/d/app-service.js",
-        "packages/packageLive/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
       "runtimeErrors": [
         "Dr"
       ],
@@ -406,30 +396,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "resources/d/",
-      "target": "resources/d/pages/demo/index",
-      "routes": 1,
-      "file": "resources/d/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/app-service.js",
-        "resources/a/app-service.js",
-        "resources/d/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Dr"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "resources/b/",
       "target": "resources/b/pages/demo/index",
       "routes": 1,
@@ -443,6 +409,30 @@
         "resources/a/app-service.js",
         "resources/d/app-service.js",
         "resources/b/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Dr"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "resources/d/",
+      "target": "resources/d/pages/demo/index",
+      "routes": 1,
+      "file": "resources/d/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/app-service.js",
+        "resources/a/app-service.js",
+        "resources/d/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -497,16 +487,7 @@
         "webviewId": 3,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined",
-        "undefined"
-      ],
+      "pageErrors": [],
       "runtimeErrors": [
         "Dr"
       ],
@@ -769,7 +750,7 @@
       "resources/d/app-service.js"
     ],
     "loaderInstalled": true,
-    "visibleText": "大红西红柿约500g\n炒菜煲汤\n炖煮慢熬\n番茄蛋汤\n¥4.98\n0\n鲜切黑皮冬瓜约800g\n肉质厚实\n冬瓜排骨汤\n可食率高\n¥2.67\n¥1.67/500g\n0\n鲜活基围虾明虾250g/份（16-20只）\n鲜活\n咸淡水养殖\n烹饪简单\n¥12.9\n¥15.9\n0\n金针菇150g\n脆嫩爽口\n味道鲜美\n弹性十足\n¥0.99\n0\n农夫山泉饮用天然水4L（加赠500ml）\n呈弱碱性\n家庭桶装\n天然水源\n¥6.5\n0\n土豆约600g\n基地直采\n新鲜采挖\n鲜香细糯\n¥2.99\n0\n白蘑菇230g\n切根处理\n提鲜增香\n菌肥肉厚\n¥4.47\n¥5.58\n0\n鲜猪肉馅300g（肥瘦约3:7）\n0-4℃鲜肉\n昨天生产\n精细剁制\n¥5.9\n¥7.99\n0\n胡萝卜约600g\n基地直采\n新鲜采摘\n条形匀称\n¥2.99\n¥2.49/500g\n0\n鲜宰猪梅花肉300g\n0-4℃鲜肉\n昨天生产\n精选梅花肉\n¥9.9\n抢购价\n¥11.9\n0\n抢\n已抢 0%\n农夫山泉天然水380ml*12\n呈弱碱性\n小瓶便携\n天然水源\n¥9.9\n每瓶¥0.83\n0\n鲜切南瓜约700g\n香甜软糯\n煮粥焖饭\n南瓜羹\n¥1.99\n0\n西兰花约5",
+    "visibleText": "鲜活基围虾明虾250g/份（16-20只）\n鲜活\n咸淡水养殖\n烹饪简单\n¥12.9\n¥15.9\n0\n大红西红柿约500g\n炒菜煲汤\n炖煮慢熬\n番茄蛋汤\n¥4.98\n0\n金针菇150g\n脆嫩爽口\n味道鲜美\n弹性十足\n¥0.99\n0\n云南生菜约500g\n脆嫩爽口\n色泽青翠\n基地直供\n¥5.49\n0\n去皮红洋葱约600g\n爆炒生香\n凉拌爽脆\n脆嫩多汁\n¥2.99\n0\n白蘑菇230g\n切根处理\n提鲜增香\n菌肥肉厚\n¥4.47\n¥5.58\n0\n优赐可生食级营养谷物蛋1kg（20枚）\n安心鲜蛋\n严控 严检 严管\n可生食级标准\n¥18.9\n抢购价\n¥19.9\n0\n抢\n已抢 0%\n鲜活中号皮皮虾濑尿虾250g/份（15只以内）\n鲜活\n椒盐辣炒\n打氧配送\n¥19.9\n0\n优野普罗旺斯西红柿约500g\n炒菜煲汤\n酸甜可口\n果实圆润\n¥5.8\n0\n黄粒甜玉米约850g\n冷藏\n基地直采\n精心挑选\n¥5.99\n¥3.52/500g\n0\n农夫山泉饮用天然水4L（加赠500ml）\n呈弱碱性\n家庭桶装\n天然水源\n¥6.5\n0\n随滋嫩豆腐400g\n冷藏\n细腻水嫩\n豆味清香\n¥2.98\n0\n西兰花约500g\n凉拌清炒\n花",
     "visibleMedia": 0,
     "runtimeErrors": [
       "Dr"
@@ -783,7 +764,7 @@
     "passed": 226,
     "failed": []
   },
-  "completedAt": "2026-12-09T06:10:35.931Z",
+  "completedAt": "2026-12-09T07:40:22.918Z",
   "archiveSHA256": "5ce15797c433f826869058768fc3cbf78a2af5c8256ebc0c0fba063cbdfe334a",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

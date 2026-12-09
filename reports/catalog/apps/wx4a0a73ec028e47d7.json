@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:25:08.364Z",
+  "checkedAt": "2026-12-09T07:53:24.372Z",
   "appid": "wx4a0a73ec028e47d7",
   "name": "王者荣耀",
   "version": "242",
@@ -125,7 +125,7 @@
       "app-service.js"
     ],
     "loaderInstalled": true,
-    "visibleText": "暂未加入游戏\n进入游戏\n礼包\n游戏圈\n视频\n直播\n加载中\nKPL职业联赛\n东西对决，志竞巅峰！每周三至周日15:00直播！",
+    "visibleText": "暂未加入游戏\n进入游戏\n礼包\n游戏圈\n视频\n直播\n暂无好友动态\nKPL职业联赛\n东西对决，志竞巅峰！每周三至周日15:00直播！",
     "visibleMedia": 0,
     "runtimeErrors": [],
     "pageErrors": []
@@ -137,7 +137,7 @@
     "passed": 54,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:25:13.361Z",
+  "completedAt": "2026-12-09T07:53:29.726Z",
   "archiveSHA256": "2d52f8eff11ab152529eaafd0126b78607a69e111933018219aa953c0a562a75",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

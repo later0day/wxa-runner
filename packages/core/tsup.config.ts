@@ -25,6 +25,7 @@ export default defineConfig([
   // 浏览器端：宿主页面、注入 iframe 的桥、Worker 里的原生接口、在 Network 面板里显示被拦截请求的 Service Worker
   {
     entry: {
+      'runtime/game': 'src/runtime/game.ts',
       'runtime/host': 'src/runtime/host/index.ts',
       'runtime/frame': 'src/runtime/frame.ts',
       'runtime/worker': 'src/runtime/worker.ts',

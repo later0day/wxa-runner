@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:32:18.276Z",
+  "checkedAt": "2026-12-09T07:52:02.536Z",
   "appid": "wxc341b03f979e49ad",
   "name": "美团闪购",
   "version": "440",
@@ -21,23 +21,25 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "dxsdk-adapter/",
-      "target": "dxsdk-adapter/pages/index",
-      "routes": 1,
-      "file": "dxsdk-adapter/app-service.js",
+      "root": "account/account-ext/",
+      "target": "account/account-ext/pages/activate-ok/index",
+      "routes": 10,
+      "file": "account/account-ext/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 1,
+      "registeredCount": 10,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "dxsdk-adapter/app-service.js"
+        "account/account-ext/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
       "pageErrors": [],
-      "runtimeErrors": [],
+      "runtimeErrors": [
+        "[object Object]"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -61,16 +63,16 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "account/account-ext/",
-      "target": "account/account-ext/pages/activate-ok/index",
-      "routes": 10,
-      "file": "account/account-ext/app-service.js",
+      "root": "dxsdk-adapter/",
+      "target": "dxsdk-adapter/pages/index",
+      "routes": 1,
+      "file": "dxsdk-adapter/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 10,
+      "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "account/account-ext/app-service.js"
+        "dxsdk-adapter/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -101,26 +103,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "mtim/",
-      "target": "mtim/pages/yiyao-o2o/pages/c/index",
-      "routes": 11,
-      "file": "mtim/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 11,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "mtim/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "package/",
       "target": "package/addr-add/addr-add",
       "routes": 15,
@@ -131,6 +113,26 @@
       "loaded": [
         "app-service.js",
         "package/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "mtim/",
+      "target": "mtim/pages/yiyao-o2o/pages/c/index",
+      "routes": 11,
+      "file": "mtim/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 11,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "mtim/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -626,7 +628,7 @@
     "passed": 284,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:32:40.063Z",
+  "completedAt": "2026-12-09T07:52:25.687Z",
   "archiveSHA256": "7951847f9a5d3a22d917c3c25a03d5306983b06dc11878049cc935b492e072b7",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

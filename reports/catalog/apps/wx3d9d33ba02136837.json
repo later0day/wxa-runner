@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:24:47.568Z",
+  "checkedAt": "2026-12-09T07:44:04.808Z",
   "appid": "wx3d9d33ba02136837",
   "name": "锅圈商城",
   "version": "503",
@@ -41,6 +41,26 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "pages-account/",
+      "target": "pages-account/selectDeliveryCoupon/index",
+      "routes": 45,
+      "file": "pages-account/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 45,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-account/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "pages-group/",
       "target": "pages-group/status/index",
       "routes": 2,
@@ -54,26 +74,6 @@
         "pages-async-sub/app-service.js",
         "pages-category/app-service.js",
         "pages-async/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages-account/",
-      "target": "pages-account/selectDeliveryCoupon/index",
-      "routes": 45,
-      "file": "pages-account/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 45,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages-account/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -301,26 +301,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages-async/",
-      "target": "pages-async/index/index",
-      "routes": 1,
-      "file": "pages-async/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages-async/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages-member/",
       "target": "pages-member/saving-card/index",
       "routes": 14,
@@ -331,6 +311,26 @@
       "loaded": [
         "app-service.js",
         "pages-member/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-async/",
+      "target": "pages-async/index/index",
+      "routes": 1,
+      "file": "pages-async/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-async/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -473,7 +473,7 @@
     "passed": 232,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:25:01.778Z",
+  "completedAt": "2026-12-09T07:44:18.965Z",
   "archiveSHA256": "447cd15cc592dbb8aac98031af2cf0c2132d1c3f15de09f97668e8ee1df40b69",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

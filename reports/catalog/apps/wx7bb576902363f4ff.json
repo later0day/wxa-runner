@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:27:46.196Z",
+  "checkedAt": "2026-12-09T07:47:12.143Z",
   "appid": "wx7bb576902363f4ff",
   "name": "当当购物",
   "version": "1039",
@@ -41,26 +41,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/feed/",
-      "target": "pages/feed/bookdetail",
-      "routes": 3,
-      "file": "pages/feed/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 3,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/feed/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/ranking/",
       "target": "pages/ranking/ranking",
       "routes": 2,
@@ -81,6 +61,26 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "pages/feed/",
+      "target": "pages/feed/bookdetail",
+      "routes": 3,
+      "file": "pages/feed/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/feed/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "pages/ddReading/",
       "target": "pages/ddReading/videoDetail",
       "routes": 31,
@@ -91,6 +91,26 @@
       "loaded": [
         "app-service.js",
         "pages/ddReading/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/followWechat/",
+      "target": "pages/followWechat/contact",
+      "routes": 2,
+      "file": "pages/followWechat/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/followWechat/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -141,31 +161,11 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/followWechat/",
-      "target": "pages/followWechat/contact",
-      "routes": 2,
-      "file": "pages/followWechat/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 2,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/followWechat/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/getDeposit/",
       "target": "pages/getDeposit/creditStatement",
       "routes": 2,
       "file": "pages/getDeposit/app-service.js",
-      "loadingPassed": false,
+      "loadingPassed": true,
       "registeredCount": 2,
       "missingRegistrations": [],
       "loaded": [
@@ -176,12 +176,8 @@
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [
-        "undefined"
-      ],
-      "runtimeErrors": [
-        "undefined"
-      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
@@ -369,26 +365,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/bookmark/",
-      "target": "pages/bookmark/bookmarkNew",
-      "routes": 4,
-      "file": "pages/bookmark/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 4,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/bookmark/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/postcard/",
       "target": "pages/postcard/doubleEleven",
       "routes": 3,
@@ -399,6 +375,26 @@
       "loaded": [
         "app-service.js",
         "pages/postcard/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/bookmark/",
+      "target": "pages/bookmark/bookmarkNew",
+      "routes": 4,
+      "file": "pages/bookmark/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/bookmark/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -489,6 +485,26 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "pages/shop/",
+      "target": "pages/shop/shop",
+      "routes": 7,
+      "file": "pages/shop/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/shop/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "pages/account/",
       "target": "pages/account/accountList",
       "routes": 2,
@@ -529,26 +545,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/shop/",
-      "target": "pages/shop/shop",
-      "routes": 7,
-      "file": "pages/shop/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 7,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/shop/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/groupBuy/",
       "target": "pages/groupBuy/groupDetail",
       "routes": 7,
@@ -559,46 +555,6 @@
       "loaded": [
         "app-service.js",
         "pages/groupBuy/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/9k9/",
-      "target": "pages/9k9/9k9",
-      "routes": 1,
-      "file": "pages/9k9/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/9k9/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/search/",
-      "target": "pages/search/search",
-      "routes": 9,
-      "file": "pages/search/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 9,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/search/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -629,16 +585,16 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/seckill/",
-      "target": "pages/seckill/seckill",
-      "routes": 2,
-      "file": "pages/seckill/app-service.js",
+      "root": "pages/search/",
+      "target": "pages/search/search",
+      "routes": 9,
+      "file": "pages/search/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 2,
+      "registeredCount": 9,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/seckill/app-service.js"
+        "pages/search/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -649,16 +605,36 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/shopCollect/",
-      "target": "pages/shopCollect/shopCollect",
+      "root": "pages/9k9/",
+      "target": "pages/9k9/9k9",
       "routes": 1,
-      "file": "pages/shopCollect/app-service.js",
+      "file": "pages/9k9/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/shopCollect/app-service.js"
+        "pages/9k9/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/seckill/",
+      "target": "pages/seckill/seckill",
+      "routes": 2,
+      "file": "pages/seckill/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/seckill/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -709,6 +685,26 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "pages/shopCollect/",
+      "target": "pages/shopCollect/shopCollect",
+      "routes": 1,
+      "file": "pages/shopCollect/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/shopCollect/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "pages/addbuy/",
       "target": "pages/addbuy/addbuy",
       "routes": 1,
@@ -749,27 +745,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/collect/",
-      "target": "pages/collect/collect",
-      "routes": 1,
-      "file": "pages/collect/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/collect/app-service.js",
-        "pages/error/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/myHistory/",
       "target": "pages/myHistory/myHistory",
       "routes": 1,
@@ -780,6 +755,26 @@
       "loaded": [
         "app-service.js",
         "pages/myHistory/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/collect/",
+      "target": "pages/collect/collect",
+      "routes": 1,
+      "file": "pages/collect/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/collect/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -830,26 +825,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/giftBook/",
-      "target": "pages/giftBook/bookList",
-      "routes": 2,
-      "file": "pages/giftBook/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 2,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/giftBook/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/myBookshelf/",
       "target": "pages/myBookshelf/myBookshelf",
       "routes": 1,
@@ -860,6 +835,26 @@
       "loaded": [
         "app-service.js",
         "pages/myBookshelf/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/giftBook/",
+      "target": "pages/giftBook/bookList",
+      "routes": 2,
+      "file": "pages/giftBook/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/giftBook/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -990,26 +985,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/depreciate/",
-      "target": "pages/depreciate/depreciate",
-      "routes": 1,
-      "file": "pages/depreciate/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/depreciate/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/authorList/",
       "target": "pages/authorList/authorList",
       "routes": 1,
@@ -1020,6 +995,26 @@
       "loaded": [
         "app-service.js",
         "pages/authorList/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/depreciate/",
+      "target": "pages/depreciate/depreciate",
+      "routes": 1,
+      "file": "pages/depreciate/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/depreciate/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1070,26 +1065,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/returned/",
-      "target": "pages/returned/refundList",
-      "routes": 6,
-      "file": "pages/returned/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 6,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/returned/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/groupCoupon/",
       "target": "pages/groupCoupon/groupCoupon",
       "routes": 1,
@@ -1100,6 +1075,26 @@
       "loaded": [
         "app-service.js",
         "pages/groupCoupon/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/returned/",
+      "target": "pages/returned/refundList",
+      "routes": 6,
+      "file": "pages/returned/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/returned/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1130,26 +1125,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/sesameBlossom/",
-      "target": "pages/sesameBlossom/index",
-      "routes": 2,
-      "file": "pages/sesameBlossom/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 2,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/sesameBlossom/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/myGiftCard/",
       "target": "pages/myGiftCard/bindingCard",
       "routes": 4,
@@ -1160,6 +1135,26 @@
       "loaded": [
         "app-service.js",
         "pages/myGiftCard/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/sesameBlossom/",
+      "target": "pages/sesameBlossom/index",
+      "routes": 2,
+      "file": "pages/sesameBlossom/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/sesameBlossom/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1291,26 +1286,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/certification/",
-      "target": "pages/certification/index",
-      "routes": 1,
-      "file": "pages/certification/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/certification/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/sendCoupon/",
       "target": "pages/sendCoupon/receive",
       "routes": 3,
@@ -1331,17 +1306,16 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/recommend/",
-      "target": "pages/recommend/recommend",
+      "root": "pages/certification/",
+      "target": "pages/certification/index",
       "routes": 1,
-      "file": "pages/recommend/app-service.js",
+      "file": "pages/certification/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/recommend/app-service.js",
-        "pages/error/app-service.js"
+        "pages/certification/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1352,16 +1326,16 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/moreShop/",
-      "target": "pages/moreShop/moreShop",
+      "root": "pages/recommend/",
+      "target": "pages/recommend/recommend",
       "routes": 1,
-      "file": "pages/moreShop/app-service.js",
+      "file": "pages/recommend/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/moreShop/app-service.js"
+        "pages/recommend/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1382,6 +1356,26 @@
       "loaded": [
         "app-service.js",
         "pages/cartFreeFreight/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/moreShop/",
+      "target": "pages/moreShop/moreShop",
+      "routes": 1,
+      "file": "pages/moreShop/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/moreShop/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1452,6 +1446,26 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "pages/answerBook/",
+      "target": "pages/answerBook/index",
+      "routes": 2,
+      "file": "pages/answerBook/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/answerBook/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "pages/helpPay/",
       "target": "pages/helpPay/sendHelp",
       "routes": 2,
@@ -1472,16 +1486,16 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/answerBook/",
-      "target": "pages/answerBook/index",
-      "routes": 2,
-      "file": "pages/answerBook/app-service.js",
+      "root": "pages/garbage/",
+      "target": "pages/garbage/index",
+      "routes": 1,
+      "file": "pages/garbage/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 2,
+      "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/answerBook/app-service.js"
+        "pages/garbage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1552,16 +1566,16 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/garbage/",
-      "target": "pages/garbage/index",
+      "root": "pages/market/",
+      "target": "pages/market/product",
       "routes": 1,
-      "file": "pages/garbage/app-service.js",
+      "file": "pages/market/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/garbage/app-service.js"
+        "pages/market/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1582,26 +1596,6 @@
       "loaded": [
         "app-service.js",
         "pages/freeOrders/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/market/",
-      "target": "pages/market/product",
-      "routes": 1,
-      "file": "pages/market/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/market/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1652,26 +1646,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/marketCC/",
-      "target": "pages/marketCC/index",
-      "routes": 1,
-      "file": "pages/marketCC/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/marketCC/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/readClockIn/",
       "target": "pages/readClockIn/index",
       "routes": 12,
@@ -1682,6 +1656,26 @@
       "loaded": [
         "app-service.js",
         "pages/readClockIn/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketCC/",
+      "target": "pages/marketCC/index",
+      "routes": 1,
+      "file": "pages/marketCC/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/marketCC/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1772,26 +1766,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/wxGoldReduction/",
-      "target": "pages/wxGoldReduction/wxGoldReduction",
-      "routes": 1,
-      "file": "pages/wxGoldReduction/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/wxGoldReduction/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/readingPlanDaily/",
       "target": "pages/readingPlanDaily/index",
       "routes": 10,
@@ -1812,16 +1786,16 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/packetWithdrawal/",
-      "target": "pages/packetWithdrawal/index",
-      "routes": 2,
-      "file": "pages/packetWithdrawal/app-service.js",
+      "root": "pages/wxGoldReduction/",
+      "target": "pages/wxGoldReduction/wxGoldReduction",
+      "routes": 1,
+      "file": "pages/wxGoldReduction/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 2,
+      "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/packetWithdrawal/app-service.js"
+        "pages/wxGoldReduction/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1852,16 +1826,16 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/sceneRank/",
-      "target": "pages/sceneRank/sceneRank",
-      "routes": 1,
-      "file": "pages/sceneRank/app-service.js",
+      "root": "pages/packetWithdrawal/",
+      "target": "pages/packetWithdrawal/index",
+      "routes": 2,
+      "file": "pages/packetWithdrawal/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 1,
+      "registeredCount": 2,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/sceneRank/app-service.js"
+        "pages/packetWithdrawal/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1882,6 +1856,26 @@
       "loaded": [
         "app-service.js",
         "pages/myRedPacket/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/sceneRank/",
+      "target": "pages/sceneRank/sceneRank",
+      "routes": 1,
+      "file": "pages/sceneRank/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/sceneRank/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1970,7 +1964,7 @@
     "passed": 478,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:28:41.857Z",
+  "completedAt": "2026-12-09T07:48:09.858Z",
   "archiveSHA256": "f304fec197fce8787655adb2f4a8d1e8981ae00cc90a23fbcc46e4609987ee63",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

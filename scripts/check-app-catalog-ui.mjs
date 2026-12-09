@@ -20,6 +20,20 @@ try {
       if (app.state !== 'ready') {
         row.state = 'explicitly-unsupported';
         row.passed = (await page.locator('#preview').isHidden()) && (await page.locator('#empty').innerText()).includes('game.js');
+      } else if (app.kind === 'minigame') {
+        await page.waitForFunction(
+          () =>
+            !!document.querySelector('#preview').contentWindow?.__wxa_game__?.entryExecuted ||
+            document.querySelector('#preview').contentWindow?.__wxa_game__?.phase === 'failed',
+          undefined,
+          { timeout: 30000 }
+        );
+        const frame = page.frames().find(frame => frame.parentFrame() === page.mainFrame());
+        row.frame = frame?.url();
+        row.identity = frame && (await frame.evaluate(() => window.__wxa_game__?.appid));
+        row.status = await page.locator('#status').innerText();
+        row.state = 'game-switch-verified';
+        row.passed = row.identity === app.appid && new URL(row.frame).pathname.startsWith(`/__apps__/${app.appid}/`);
       } else {
         await page.waitForFunction(() => document.getElementById('status').textContent !== '启动中', undefined, { timeout: 30000 });
         row.status = await page.locator('#status').innerText();

@@ -1,2026 +1,1803 @@
 {
-  "checkedAt": "2026-12-09T05:33:19.944Z",
   "appid": "wxd0e404d795ea6f80",
   "name": "欢乐斗地主",
   "version": "479",
-  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "kind": "minigame",
+  "checkedAt": "2026-12-09T07:52:03.670Z",
   "packages": [],
-  "state": "unsupported",
-  "error": "主入口是 game.js 的微信小游戏；当前 App/Page 运行时不支持小游戏启动协议",
-  "archiveSHA256": "57316fba902a603066715704ee3f027d51b243a0043a42ea035ba5facac0cd63",
+  "http": {
+    "total": 144,
+    "passed": 144,
+    "failed": []
+  },
   "gameInventory": {
-    "checkedAt": "2026-12-09T05:45:51.405Z",
-    "appid": "wxd0e404d795ea6f80",
-    "name": "欢乐斗地主",
-    "version": "479",
-    "state": "unsupported",
-    "reason": "主入口是 game.js 的微信小游戏；当前 App/Page 运行时不支持小游戏启动协议",
-    "archiveSHA256": "57316fba902a603066715704ee3f027d51b243a0043a42ea035ba5facac0cd63",
-    "main": "general/_468376753_479.wxapkg",
-    "orientation": "landscape",
-    "requiredGamePlugins": {
-      "UnityPlugin": {
-        "version": "1.2.79",
-        "provider": "wxe5a48f1ed5f544b7",
-        "contexts": [
-          {
-            "type": "isolatedContext"
-          }
-        ]
-      },
-      "MiniGameCommon": {
-        "version": "latest",
-        "provider": "wxaed5ace05d92b218",
-        "contexts": [
-          {
-            "type": "isolatedContext"
-          }
-        ]
-      },
-      "qq-wxa-plugin": {
-        "version": "1.0.8",
-        "provider": "wxa804f88ab7500362"
-      },
-      "MiniGamePCHighPerformance": {
-        "version": "0.0.26",
-        "provider": "wxda43d86614939198",
-        "contexts": [
-          {
-            "type": "isolatedContext"
-          }
-        ]
-      }
-    },
-    "engine": [
-      "GameGlobal",
-      "Unity",
-      "Cocos",
-      "WXWebAssembly"
-    ],
-    "codePackages": [
-      {
-        "name": "general/_1234607540_479.wxapkg",
-        "bytes": 532733,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/BundledConfig/game.js"
-        ]
-      },
-      {
-        "name": "general/_1837561997_479.wxapkg",
-        "bytes": 110198,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_PersonalInfo_DDZChallengeAct/game.js"
-        ]
-      },
-      {
-        "name": "general/_-812107763_479.wxapkg",
-        "bytes": 134927,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_DailySign_MysteryShop_SelectCollectionScene_Welfare_GuideToAppLogin/game.js"
-        ]
-      },
-      {
-        "name": "general/_852740682_479.wxapkg",
-        "bytes": 126367,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/ShopPanel2024/game.js"
-        ]
-      },
-      {
-        "name": "general/_-544340270_479.wxapkg",
-        "bytes": 194063,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/SSCW/game.js"
-        ]
-      },
-      {
-        "name": "general/_1963708393_479.wxapkg",
-        "bytes": 45463,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_FourLandlord_GamePromotionActivity_Feedback_RedeemPrizes_CertainlyWinLottery/game.js"
-        ]
-      },
-      {
-        "name": "general/_-29622417_479.wxapkg",
-        "bytes": 103641,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleDuoJin/game.js"
-        ]
-      },
-      {
-        "name": "general/_1334096110_479.wxapkg",
-        "bytes": 1540487,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleHappyMahjong/game.js"
-        ]
-      },
-      {
-        "name": "general/_-189477602_479.wxapkg",
-        "bytes": 96950,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleCardAlgorithmSanGuo/game.js"
-        ]
-      },
-      {
-        "name": "general/_950400889_479.wxapkg",
-        "bytes": 158356,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleCardAlgorithmShuangLongBean/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2140210005_479.wxapkg",
-        "bytes": 109796,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleLiarDice/game.js"
-        ]
-      },
-      {
-        "name": "general/_53256342_479.wxapkg",
-        "bytes": 1311471,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/MainCocos/game.js"
-        ]
-      },
-      {
-        "name": "general/_1252569603_479.wxapkg",
-        "bytes": 1093321,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/GameBase/game.js"
-        ]
-      },
-      {
-        "name": "general/_1817749361_479.wxapkg",
-        "bytes": 133675,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_BattlePass2026_Bag/game.js"
-        ]
-      },
-      {
-        "name": "general/_44144958_479.wxapkg",
-        "bytes": 114745,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_CollapseEntry_HongZhongMaJiang/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1938730031_479.wxapkg",
-        "bytes": 2754,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_Mahjong8Act_GameDesk_RunFast_BeginnerGuide_TwoVTwo/game.js"
-        ]
-      },
-      {
-        "name": "general/_662131781_479.wxapkg",
-        "bytes": 11121,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleActivityRank/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2141848919_479.wxapkg",
-        "bytes": 13473,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleRelationRoom/game.js"
-        ]
-      },
-      {
-        "name": "general/_-410889711_479.wxapkg",
-        "bytes": 23677,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleGiftOfDeparture/game.js"
-        ]
-      },
-      {
-        "name": "general/_-631371710_479.wxapkg",
-        "bytes": 121867,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/SNSFriend/game.js"
-        ]
-      },
-      {
-        "name": "general/_202536007_479.wxapkg",
-        "bytes": 43246,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleActivityIconBase/game.js"
-        ]
-      },
-      {
-        "name": "general/_468376753_479.wxapkg",
-        "bytes": 3390701,
-        "gameEntry": true,
-        "engine": [
-          "GameGlobal",
-          "Unity",
-          "Cocos",
-          "WXWebAssembly"
-        ],
-        "entries": 90,
-        "gameScripts": [
-          "/game.js"
-        ]
-      },
-      {
-        "name": "general/_668699390_479.wxapkg",
-        "bytes": 96343,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_GameCircle_CustomVideoAd_DailySharing_DaLiCardAct_OneYuanGift/game.js"
-        ]
-      },
-      {
-        "name": "general/_532156760_479.wxapkg",
-        "bytes": 139059,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_BackFlow_SelfSelectCard_WSKActivity/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1186569014_479.wxapkg",
-        "bytes": 119134,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/ShopPanel/game.js"
-        ]
-      },
-      {
-        "name": "general/_1926058450_479.wxapkg",
-        "bytes": 109124,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_Setting_ReloginBP_HappyOrchard_BeanBank_SocialTeam/game.js"
-        ]
-      },
-      {
-        "name": "general/_-596235304_479.wxapkg",
-        "bytes": 86351,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/ShareOp/game.js"
-        ]
-      },
-      {
-        "name": "general/_709571917_479.wxapkg",
-        "bytes": 217341,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleCardAlgorithmMahjong/game.js"
-        ]
-      },
-      {
-        "name": "general/_-175553441_479.wxapkg",
-        "bytes": 191600,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleSanGuo/game.js"
-        ]
-      },
-      {
-        "name": "general/_-580136497_479.wxapkg",
-        "bytes": 156258,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleHuNao/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1130577451_479.wxapkg",
-        "bytes": 235229,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleSanYuan/game.js"
-        ]
-      },
-      {
-        "name": "general/_400978107_479.wxapkg",
-        "bytes": 2538726,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Common/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1149524376_479.wxapkg",
-        "bytes": 301090,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Friend/game.js"
-        ]
-      },
-      {
-        "name": "general/_466078532_479.wxapkg",
-        "bytes": 852130,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/OutGameUI/game.js"
-        ]
-      },
-      {
-        "name": "general/_767826955_479.wxapkg",
-        "bytes": 123919,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_BuyBeans_GDY/game.js"
-        ]
-      },
-      {
-        "name": "general/_510116641_479.wxapkg",
-        "bytes": 111771,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleWhoUndercover/game.js"
-        ]
-      },
-      {
-        "name": "general/_1555543856_479.wxapkg",
-        "bytes": 83206,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_LuckyCharm_DailyGift_PersonalInteractive_NewPlayTraining_WishingWell/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1943487159_479.wxapkg",
-        "bytes": 129608,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_MouthlyCard_ThreeVSThree_HongBaoShare/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1117166294_479.wxapkg",
-        "bytes": 155291,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/NewbieAndBackflow/game.js"
-        ]
-      },
-      {
-        "name": "general/_1479678111_479.wxapkg",
-        "bytes": 89749,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleAutoChessAct/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1492312468_479.wxapkg",
-        "bytes": 52010,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleTongXingZheng/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1658550005_479.wxapkg",
-        "bytes": 182278,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/SelectTabPlay/game.js"
-        ]
-      },
-      {
-        "name": "general/_-535414996_479.wxapkg",
-        "bytes": 148747,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_Turnplate_Precious_SwapThreeCard_LuckyGoldenEgg/game.js"
-        ]
-      },
-      {
-        "name": "general/_-866603736_479.wxapkg",
-        "bytes": 46946,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleChasingDreamGold/game.js"
-        ]
-      },
-      {
-        "name": "general/_-885060785_479.wxapkg",
-        "bytes": 1174239,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/framework/game.js"
-        ]
-      },
-      {
-        "name": "general/_1212887198_479.wxapkg",
-        "bytes": 3268463,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleOutGame/game.js"
-        ]
-      },
-      {
-        "name": "general/_436591330_479.wxapkg",
-        "bytes": 182808,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/GVoiceSDKWX/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1926222361_479.wxapkg",
-        "bytes": 11178,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleFriendRoomFight/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2096098018_479.wxapkg",
-        "bytes": 529035,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/HRD/game.js"
-        ]
-      },
-      {
-        "name": "general/_683993629_479.wxapkg",
-        "bytes": 17305,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_ThreeKingdom_LianZha_GoodReputation_DailyBeans_GuideDownList/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2103025393_479.wxapkg",
-        "bytes": 4081393,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleBase/game.js"
-        ]
-      },
-      {
-        "name": "general/_1968553852_479.wxapkg",
-        "bytes": 50470,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleSanGuoActivity2/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2101215706_479.wxapkg",
-        "bytes": 280015,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleDaLi/game.js"
-        ]
-      },
-      {
-        "name": "general/_63611552_479.wxapkg",
-        "bytes": 2711085,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 3,
-        "gameScripts": [
-          "/wasmcode/game.js"
-        ]
-      },
-      {
-        "name": "general/_-620758693_479.wxapkg",
-        "bytes": 314632,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/InGameUI/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2098720206_479.wxapkg",
-        "bytes": 357912,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleGXFC/game.js"
-        ]
-      },
-      {
-        "name": "general/_-524732186_479.wxapkg",
-        "bytes": 9912,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleMahjongHZXL/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1632332470_479.wxapkg",
-        "bytes": 181606,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleLabBattleSystem/game.js"
-        ]
-      },
-      {
-        "name": "general/_-120424831_479.wxapkg",
-        "bytes": 1983601,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/DWCSZ/game.js"
-        ]
-      },
-      {
-        "name": "general/_1086841633_479.wxapkg",
-        "bytes": 163722,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleQDPGemstoneAct/game.js"
-        ]
-      },
-      {
-        "name": "general/_2133787573_479.wxapkg",
-        "bytes": 75781,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleExperienceCardSupply2/game.js"
-        ]
-      },
-      {
-        "name": "general/_1013988870_479.wxapkg",
-        "bytes": 77550,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleCardAlgorithmXiaoPai/game.js"
-        ]
-      },
-      {
-        "name": "general/_-979402873_479.wxapkg",
-        "bytes": 61752,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_PlayModelRule_FirstRecharge_Bankrupt_AdTreasure_ScreenShotShare/game.js"
-        ]
-      },
-      {
-        "name": "general/_1492272419_479.wxapkg",
-        "bytes": 24860,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_BaiBian_SanYuan_CooperationActivities_ChuHanZhengBa_FreeBeansZFB/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1861397218_479.wxapkg",
-        "bytes": 233551,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleJL/game.js"
-        ]
-      },
-      {
-        "name": "general/_-739591383_479.wxapkg",
-        "bytes": 180682,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleDDZ5P/game.js"
-        ]
-      },
-      {
-        "name": "general/_381667533_479.wxapkg",
-        "bytes": 1268739,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleAutoChess/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2113080354_479.wxapkg",
-        "bytes": 85745,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleFightGift/game.js"
-        ]
-      },
-      {
-        "name": "general/_2011777627_479.wxapkg",
-        "bytes": 225015,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModulePartyGameCommon/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1861420158_479.wxapkg",
-        "bytes": 75839,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/Module2P/game.js"
-        ]
-      },
-      {
-        "name": "general/_-442643375_479.wxapkg",
-        "bytes": 402196,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleMoJin/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1946978972_479.wxapkg",
-        "bytes": 133644,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleBaBaPai/game.js"
-        ]
-      },
-      {
-        "name": "general/_1214778272_479.wxapkg",
-        "bytes": 73486,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleFiveTenK/game.js"
-        ]
-      },
-      {
-        "name": "general/_-540842315_479.wxapkg",
-        "bytes": 874342,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleBaseDDZ/game.js"
-        ]
-      },
-      {
-        "name": "general/_1455815879_479.wxapkg",
-        "bytes": 2950,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleJSMinaCPGameRoot/game.js"
-        ]
-      },
-      {
-        "name": "general/_1445637861_479.wxapkg",
-        "bytes": 197459,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleXiaoPai/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1448322810_479.wxapkg",
-        "bytes": 6926,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_WZTF_JWXSL_JumpIOSPay_ActivityCenter_Profile/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2097868087_479.wxapkg",
-        "bytes": 358257,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleLaiCai/game.js"
-        ]
-      },
-      {
-        "name": "general/_58715126_479.wxapkg",
-        "bytes": 21406,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_BombCard_PrivacyCompliance_SelectTeamMode_IncreaseGet_DouXian/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1694930943_479.wxapkg",
-        "bytes": 95648,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleTongXingZhengCommon/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1147794292_479.wxapkg",
-        "bytes": 85413,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleChuDaDi/game.js"
-        ]
-      },
-      {
-        "name": "general/_1971958221_479.wxapkg",
-        "bytes": 2067009,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/wasmcode1/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2095984403_479.wxapkg",
-        "bytes": 211338,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/LLK/game.js"
-        ]
-      },
-      {
-        "name": "general/_932920472_479.wxapkg",
-        "bytes": 96683,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleTiePai/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1754023504_479.wxapkg",
-        "bytes": 623094,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": []
-      },
-      {
-        "name": "general/_-101490713_479.wxapkg",
-        "bytes": 366504,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/ELSFK/game.js"
-        ]
-      },
-      {
-        "name": "general/_49198768_479.wxapkg",
-        "bytes": 376715,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/JTXMG/game.js"
-        ]
-      },
-      {
-        "name": "general/_548273270_479.wxapkg",
-        "bytes": 242907,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleShengJi/game.js"
-        ]
-      },
-      {
-        "name": "general/_-831322569_479.wxapkg",
-        "bytes": 117703,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleShiDianBan/game.js"
-        ]
-      },
-      {
-        "name": "general/_1789475055_479.wxapkg",
-        "bytes": 35033,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Merged_Theme_AdAutoTransformToShare_ShakeCoupon_XunDengJianLi_GuideAHP/game.js"
-        ]
-      },
-      {
-        "name": "general/_1286211800_479.wxapkg",
-        "bytes": 80093,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleChuHanZhengBaAct/game.js"
-        ]
-      },
-      {
-        "name": "general/_-574073723_479.wxapkg",
-        "bytes": 173299,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/RichTrip/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1572669325_479.wxapkg",
-        "bytes": 85103,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleLiarPoker/game.js"
-        ]
-      },
-      {
-        "name": "general/_1481313678_479.wxapkg",
-        "bytes": 85004,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleCardAlgorithmBase/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1081621921_479.wxapkg",
-        "bytes": 524674,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleCardAlgorithm/game.js"
-        ]
-      },
-      {
-        "name": "general/_-647725394_479.wxapkg",
-        "bytes": 1821126,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleFight/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1317572754_479.wxapkg",
-        "bytes": 80042,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleCardAlgorithmBiPai/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1868536991_479.wxapkg",
-        "bytes": 220039,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleQDP/game.js"
-        ]
-      },
-      {
-        "name": "general/_-369755715_479.wxapkg",
-        "bytes": 65506,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleChasingDreamGoldCommon/game.js"
-        ]
-      },
-      {
-        "name": "general/_101327511_479.wxapkg",
-        "bytes": 51043,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleSanYuanAct/game.js"
-        ]
-      },
-      {
-        "name": "general/_667817035_479.wxapkg",
-        "bytes": 105770,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleMahjong8Activity/game.js"
-        ]
-      },
-      {
-        "name": "general/_-532454558_479.wxapkg",
-        "bytes": 41706,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModulePiggyBank/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1562226442_479.wxapkg",
-        "bytes": 57917,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleCardAlgorithmSanYuan/game.js"
-        ]
-      },
-      {
-        "name": "general/_-470891072_479.wxapkg",
-        "bytes": 201339,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleGamePlayActivityCommon/game.js"
-        ]
-      },
-      {
-        "name": "general/_374602083_479.wxapkg",
-        "bytes": 194078,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleBaoHuang/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1759768310_479.wxapkg",
-        "bytes": 292744,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleShuangLong/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2012656767_479.wxapkg",
-        "bytes": 54534,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleCPGame/game.js"
-        ]
-      },
-      {
-        "name": "general/_-333251226_479.wxapkg",
-        "bytes": 128985,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleQiXia/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1561063095_479.wxapkg",
-        "bytes": 161319,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/CPGameNingLuoSi/game.js"
-        ]
-      },
-      {
-        "name": "general/_-629234928_479.wxapkg",
-        "bytes": 60614,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleSanGuoActivity/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1915686501_479.wxapkg",
-        "bytes": 16568,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleExperienceCardAndLoginBpCommon/game.js"
-        ]
-      },
-      {
-        "name": "general/_-540786874_479.wxapkg",
-        "bytes": 12212,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleChallengeActCommon/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1763656010_479.wxapkg",
-        "bytes": 232150,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleDouXian/game.js"
-        ]
-      },
-      {
-        "name": "general/_-550137983_479.wxapkg",
-        "bytes": 273003,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/MJP8/game.js"
-        ]
-      },
-      {
-        "name": "general/_1589845699_479.wxapkg",
-        "bytes": 25612,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/OpenMatrixSDK/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1780512743_479.wxapkg",
-        "bytes": 72554,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleHongZhongMaJiangAct/game.js"
-        ]
-      },
-      {
-        "name": "general/_-427366810_479.wxapkg",
-        "bytes": 60736,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleLabCommon/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1565087784_479.wxapkg",
-        "bytes": 4340992,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleInGameBase/game.js"
-        ]
-      },
-      {
-        "name": "general/_647360064_479.wxapkg",
-        "bytes": 5983,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleActivityBase/game.js"
-        ]
-      },
-      {
-        "name": "general/_1861681534_479.wxapkg",
-        "bytes": 1993,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleDouXianChasingDreamGold/game.js"
-        ]
-      },
-      {
-        "name": "general/_-31910617_479.wxapkg",
-        "bytes": 1986,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleSanGuoChasingDreamGold/game.js"
-        ]
-      },
-      {
-        "name": "general/_2099662295_479.wxapkg",
-        "bytes": 104035,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleCardAlgorithmDouXian/game.js"
-        ]
-      },
-      {
-        "name": "general/_1534791206_479.wxapkg",
-        "bytes": 15566,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleJSMinaRoot/game.js"
-        ]
-      },
-      {
-        "name": "general/_971173767_479.wxapkg",
-        "bytes": 116495,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleFriendRoom/game.js"
-        ]
-      },
-      {
-        "name": "general/_1622847350_479.wxapkg",
-        "bytes": 3478,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleGameUpdateMina/game.js"
-        ]
-      },
-      {
-        "name": "general/_2030090215_479.wxapkg",
-        "bytes": 151780,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/XunBao/game.js"
-        ]
-      },
-      {
-        "name": "general/_-359189756_479.wxapkg",
-        "bytes": 153460,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/PokerTableLottery/game.js"
-        ]
-      },
-      {
-        "name": "general/_1286309295_479.wxapkg",
-        "bytes": 366802,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleChuHanZhengBaDlc/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1939288009_479.wxapkg",
-        "bytes": 183127,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/BagMain/game.js"
-        ]
-      },
-      {
-        "name": "general/_-762934259_479.wxapkg",
-        "bytes": 219743,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleBiPai/game.js"
-        ]
-      },
-      {
-        "name": "general/_1836992940_479.wxapkg",
-        "bytes": 50848,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleBaiBianAct/game.js"
-        ]
-      },
-      {
-        "name": "general/_-147009935_479.wxapkg",
-        "bytes": 329905,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/CYJGZ/game.js"
-        ]
-      },
-      {
-        "name": "general/_-478017645_479.wxapkg",
-        "bytes": 1993,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleSiXiangChasingDreamGold/game.js"
-        ]
-      },
-      {
-        "name": "general/_-540714913_479.wxapkg",
-        "bytes": 193475,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/WPYG/game.js"
-        ]
-      },
-      {
-        "name": "general/_996840725_479.wxapkg",
-        "bytes": 83666,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/DreamGold/game.js"
-        ]
-      },
-      {
-        "name": "general/_-176048744_479.wxapkg",
-        "bytes": 24056,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleJSMinaLiteRoot/game.js"
-        ]
-      },
-      {
-        "name": "general/_1141220908_479.wxapkg",
-        "bytes": 343799,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/ModuleMahjong/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1246739020_479.wxapkg",
-        "bytes": 461752,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/Framework/game.js"
-        ]
-      },
-      {
-        "name": "general/_550830800_479.wxapkg",
-        "bytes": 1717718,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/Unity/CPGameFeiJiDaZhan/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1387136830_479.wxapkg",
-        "bytes": 140638,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 1,
-        "gameScripts": [
-          "/src/GuanDan/game.js"
-        ]
-      }
-    ],
+    "main": "general/_1234607540_479.wxapkg",
+    "codePackages": 140,
     "subpackages": [
       {
+        "name": "BagMain",
         "root": "src/BagMain/",
+        "entry": "src/BagMain/game.js",
         "present": true
       },
       {
+        "name": "BundledConfig",
         "root": "src/BundledConfig/",
+        "entry": "src/BundledConfig/game.js",
         "present": true
       },
       {
+        "name": "CYJGZ",
         "root": "src/CYJGZ/",
+        "entry": "src/CYJGZ/game.js",
         "present": true
       },
       {
+        "name": "Common",
         "root": "src/Common/",
+        "entry": "src/Common/game.js",
         "present": true
       },
       {
+        "name": "DWCSZ",
         "root": "src/DWCSZ/",
+        "entry": "src/DWCSZ/game.js",
         "present": true
       },
       {
+        "name": "DreamGold",
         "root": "src/DreamGold/",
+        "entry": "src/DreamGold/game.js",
         "present": true
       },
       {
+        "name": "ELSFK",
         "root": "src/ELSFK/",
+        "entry": "src/ELSFK/game.js",
         "present": true
       },
       {
+        "name": "Friend",
         "root": "src/Friend/",
+        "entry": "src/Friend/game.js",
         "present": true
       },
       {
+        "name": "GameBase",
         "root": "src/GameBase/",
+        "entry": "src/GameBase/game.js",
         "present": true
       },
       {
+        "name": "GuanDan",
         "root": "src/GuanDan/",
+        "entry": "src/GuanDan/game.js",
         "present": true
       },
       {
+        "name": "HRD",
         "root": "src/HRD/",
+        "entry": "src/HRD/game.js",
         "present": true
       },
       {
+        "name": "InGameUI",
         "root": "src/InGameUI/",
+        "entry": "src/InGameUI/game.js",
         "present": true
       },
       {
+        "name": "JTXMG",
         "root": "src/JTXMG/",
+        "entry": "src/JTXMG/game.js",
         "present": true
       },
       {
+        "name": "LLK",
         "root": "src/LLK/",
+        "entry": "src/LLK/game.js",
         "present": true
       },
       {
+        "name": "MJP8",
         "root": "src/MJP8/",
+        "entry": "src/MJP8/game.js",
         "present": true
       },
       {
+        "name": "MainCocos",
         "root": "src/MainCocos/",
+        "entry": "src/MainCocos/game.js",
         "present": true
       },
       {
+        "name": "NewbieAndBackflow",
         "root": "src/NewbieAndBackflow/",
+        "entry": "src/NewbieAndBackflow/game.js",
         "present": true
       },
       {
+        "name": "OutGameUI",
         "root": "src/OutGameUI/",
+        "entry": "src/OutGameUI/game.js",
         "present": true
       },
       {
+        "name": "PokerTableLottery",
         "root": "src/PokerTableLottery/",
+        "entry": "src/PokerTableLottery/game.js",
         "present": true
       },
       {
+        "name": "RichTrip",
         "root": "src/RichTrip/",
+        "entry": "src/RichTrip/game.js",
         "present": true
       },
       {
+        "name": "SNSFriend",
         "root": "src/SNSFriend/",
+        "entry": "src/SNSFriend/game.js",
         "present": true
       },
       {
+        "name": "SSCW",
         "root": "src/SSCW/",
+        "entry": "src/SSCW/game.js",
         "present": true
       },
       {
+        "name": "SelectTabPlay",
         "root": "src/SelectTabPlay/",
+        "entry": "src/SelectTabPlay/game.js",
         "present": true
       },
       {
+        "name": "ShareOp",
         "root": "src/ShareOp/",
+        "entry": "src/ShareOp/game.js",
         "present": true
       },
       {
+        "name": "ShopPanel",
         "root": "src/ShopPanel/",
+        "entry": "src/ShopPanel/game.js",
         "present": true
       },
       {
+        "name": "ShopPanel2024",
         "root": "src/ShopPanel2024/",
+        "entry": "src/ShopPanel2024/game.js",
         "present": true
       },
       {
+        "name": "WPYG",
         "root": "src/WPYG/",
+        "entry": "src/WPYG/game.js",
         "present": true
       },
       {
+        "name": "XunBao",
         "root": "src/XunBao/",
+        "entry": "src/XunBao/game.js",
         "present": true
       },
       {
+        "name": "wasmcode",
         "root": "wasmcode/",
+        "entry": "wasmcode/game.js",
         "present": true
       },
       {
+        "name": "framework",
         "root": "framework/",
+        "entry": "framework/game.js",
         "present": true
       },
       {
+        "name": "UnityBundleInfo",
         "root": "UnityBundleInfo.js/",
-        "present": false
+        "entry": "UnityBundleInfo.js",
+        "present": true
       },
       {
+        "name": "CPGameFeiJiDaZhan",
         "root": "src/Unity/CPGameFeiJiDaZhan/",
+        "entry": "src/Unity/CPGameFeiJiDaZhan/game.js",
         "present": true
       },
       {
+        "name": "CPGameNingLuoSi",
         "root": "src/Unity/CPGameNingLuoSi/",
+        "entry": "src/Unity/CPGameNingLuoSi/game.js",
         "present": true
       },
       {
+        "name": "Framework",
         "root": "src/Unity/Framework/",
+        "entry": "src/Unity/Framework/game.js",
         "present": true
       },
       {
+        "name": "GVoiceSDKWX",
         "root": "src/Unity/GVoiceSDKWX/",
+        "entry": "src/Unity/GVoiceSDKWX/game.js",
         "present": true
       },
       {
+        "name": "Module2P",
         "root": "src/Unity/Module2P/",
+        "entry": "src/Unity/Module2P/game.js",
         "present": true
       },
       {
+        "name": "ModuleActivityBase",
         "root": "src/Unity/ModuleActivityBase/",
+        "entry": "src/Unity/ModuleActivityBase/game.js",
         "present": true
       },
       {
+        "name": "ModuleActivityIconBase",
         "root": "src/Unity/ModuleActivityIconBase/",
+        "entry": "src/Unity/ModuleActivityIconBase/game.js",
         "present": true
       },
       {
+        "name": "ModuleActivityRank",
         "root": "src/Unity/ModuleActivityRank/",
+        "entry": "src/Unity/ModuleActivityRank/game.js",
         "present": true
       },
       {
+        "name": "ModuleAutoChess",
         "root": "src/Unity/ModuleAutoChess/",
+        "entry": "src/Unity/ModuleAutoChess/game.js",
         "present": true
       },
       {
+        "name": "ModuleAutoChessAct",
         "root": "src/Unity/ModuleAutoChessAct/",
+        "entry": "src/Unity/ModuleAutoChessAct/game.js",
         "present": true
       },
       {
+        "name": "ModuleBaBaPai",
         "root": "src/Unity/ModuleBaBaPai/",
+        "entry": "src/Unity/ModuleBaBaPai/game.js",
         "present": true
       },
       {
+        "name": "ModuleBaiBianAct",
         "root": "src/Unity/ModuleBaiBianAct/",
+        "entry": "src/Unity/ModuleBaiBianAct/game.js",
         "present": true
       },
       {
+        "name": "ModuleBaoHuang",
         "root": "src/Unity/ModuleBaoHuang/",
+        "entry": "src/Unity/ModuleBaoHuang/game.js",
         "present": true
       },
       {
+        "name": "ModuleBase",
         "root": "src/Unity/ModuleBase/",
+        "entry": "src/Unity/ModuleBase/game.js",
         "present": true
       },
       {
+        "name": "ModuleBaseDDZ",
         "root": "src/Unity/ModuleBaseDDZ/",
+        "entry": "src/Unity/ModuleBaseDDZ/game.js",
         "present": true
       },
       {
+        "name": "ModuleBiPai",
         "root": "src/Unity/ModuleBiPai/",
+        "entry": "src/Unity/ModuleBiPai/game.js",
         "present": true
       },
       {
+        "name": "ModuleCPGame",
         "root": "src/Unity/ModuleCPGame/",
+        "entry": "src/Unity/ModuleCPGame/game.js",
         "present": true
       },
       {
+        "name": "ModuleCardAlgorithm",
         "root": "src/Unity/ModuleCardAlgorithm/",
+        "entry": "src/Unity/ModuleCardAlgorithm/game.js",
         "present": true
       },
       {
+        "name": "ModuleCardAlgorithmBase",
         "root": "src/Unity/ModuleCardAlgorithmBase/",
+        "entry": "src/Unity/ModuleCardAlgorithmBase/game.js",
         "present": true
       },
       {
+        "name": "ModuleCardAlgorithmBiPai",
         "root": "src/Unity/ModuleCardAlgorithmBiPai/",
+        "entry": "src/Unity/ModuleCardAlgorithmBiPai/game.js",
         "present": true
       },
       {
+        "name": "ModuleCardAlgorithmDouXian",
         "root": "src/Unity/ModuleCardAlgorithmDouXian/",
+        "entry": "src/Unity/ModuleCardAlgorithmDouXian/game.js",
         "present": true
       },
       {
+        "name": "ModuleCardAlgorithmMahjong",
         "root": "src/Unity/ModuleCardAlgorithmMahjong/",
+        "entry": "src/Unity/ModuleCardAlgorithmMahjong/game.js",
         "present": true
       },
       {
+        "name": "ModuleCardAlgorithmSanGuo",
         "root": "src/Unity/ModuleCardAlgorithmSanGuo/",
+        "entry": "src/Unity/ModuleCardAlgorithmSanGuo/game.js",
         "present": true
       },
       {
+        "name": "ModuleCardAlgorithmSanYuan",
         "root": "src/Unity/ModuleCardAlgorithmSanYuan/",
+        "entry": "src/Unity/ModuleCardAlgorithmSanYuan/game.js",
         "present": true
       },
       {
+        "name": "ModuleCardAlgorithmShuangLongBean",
         "root": "src/Unity/ModuleCardAlgorithmShuangLongBean/",
+        "entry": "src/Unity/ModuleCardAlgorithmShuangLongBean/game.js",
         "present": true
       },
       {
+        "name": "ModuleCardAlgorithmXiaoPai",
         "root": "src/Unity/ModuleCardAlgorithmXiaoPai/",
+        "entry": "src/Unity/ModuleCardAlgorithmXiaoPai/game.js",
         "present": true
       },
       {
+        "name": "ModuleChallengeActCommon",
         "root": "src/Unity/ModuleChallengeActCommon/",
+        "entry": "src/Unity/ModuleChallengeActCommon/game.js",
         "present": true
       },
       {
+        "name": "ModuleChasingDreamGold",
         "root": "src/Unity/ModuleChasingDreamGold/",
+        "entry": "src/Unity/ModuleChasingDreamGold/game.js",
         "present": true
       },
       {
+        "name": "ModuleChasingDreamGoldCommon",
         "root": "src/Unity/ModuleChasingDreamGoldCommon/",
+        "entry": "src/Unity/ModuleChasingDreamGoldCommon/game.js",
         "present": true
       },
       {
+        "name": "ModuleChuDaDi",
         "root": "src/Unity/ModuleChuDaDi/",
+        "entry": "src/Unity/ModuleChuDaDi/game.js",
         "present": true
       },
       {
+        "name": "ModuleChuHanZhengBaAct",
         "root": "src/Unity/ModuleChuHanZhengBaAct/",
+        "entry": "src/Unity/ModuleChuHanZhengBaAct/game.js",
         "present": true
       },
       {
+        "name": "ModuleChuHanZhengBaDlc",
         "root": "src/Unity/ModuleChuHanZhengBaDlc/",
+        "entry": "src/Unity/ModuleChuHanZhengBaDlc/game.js",
         "present": true
       },
       {
+        "name": "ModuleDDZ5P",
         "root": "src/Unity/ModuleDDZ5P/",
+        "entry": "src/Unity/ModuleDDZ5P/game.js",
         "present": true
       },
       {
+        "name": "ModuleDaLi",
         "root": "src/Unity/ModuleDaLi/",
+        "entry": "src/Unity/ModuleDaLi/game.js",
         "present": true
       },
       {
+        "name": "ModuleDouXian",
         "root": "src/Unity/ModuleDouXian/",
+        "entry": "src/Unity/ModuleDouXian/game.js",
         "present": true
       },
       {
+        "name": "ModuleDouXianChasingDreamGold",
         "root": "src/Unity/ModuleDouXianChasingDreamGold/",
+        "entry": "src/Unity/ModuleDouXianChasingDreamGold/game.js",
         "present": true
       },
       {
+        "name": "ModuleDuoJin",
         "root": "src/Unity/ModuleDuoJin/",
+        "entry": "src/Unity/ModuleDuoJin/game.js",
         "present": true
       },
       {
+        "name": "ModuleExperienceCardAndLoginBpCommon",
         "root": "src/Unity/ModuleExperienceCardAndLoginBpCommon/",
+        "entry": "src/Unity/ModuleExperienceCardAndLoginBpCommon/game.js",
         "present": true
       },
       {
+        "name": "ModuleExperienceCardSupply2",
         "root": "src/Unity/ModuleExperienceCardSupply2/",
+        "entry": "src/Unity/ModuleExperienceCardSupply2/game.js",
         "present": true
       },
       {
+        "name": "ModuleFight",
         "root": "src/Unity/ModuleFight/",
+        "entry": "src/Unity/ModuleFight/game.js",
         "present": true
       },
       {
+        "name": "ModuleFightGift",
         "root": "src/Unity/ModuleFightGift/",
+        "entry": "src/Unity/ModuleFightGift/game.js",
         "present": true
       },
       {
+        "name": "ModuleFiveTenK",
         "root": "src/Unity/ModuleFiveTenK/",
+        "entry": "src/Unity/ModuleFiveTenK/game.js",
         "present": true
       },
       {
+        "name": "ModuleFriendRoom",
         "root": "src/Unity/ModuleFriendRoom/",
+        "entry": "src/Unity/ModuleFriendRoom/game.js",
         "present": true
       },
       {
+        "name": "ModuleFriendRoomFight",
         "root": "src/Unity/ModuleFriendRoomFight/",
+        "entry": "src/Unity/ModuleFriendRoomFight/game.js",
         "present": true
       },
       {
+        "name": "ModuleGXFC",
         "root": "src/Unity/ModuleGXFC/",
+        "entry": "src/Unity/ModuleGXFC/game.js",
         "present": true
       },
       {
+        "name": "ModuleGamePlayActivityCommon",
         "root": "src/Unity/ModuleGamePlayActivityCommon/",
+        "entry": "src/Unity/ModuleGamePlayActivityCommon/game.js",
         "present": true
       },
       {
+        "name": "ModuleGameUpdateMina",
         "root": "src/Unity/ModuleGameUpdateMina/",
+        "entry": "src/Unity/ModuleGameUpdateMina/game.js",
         "present": true
       },
       {
+        "name": "ModuleGiftOfDeparture",
         "root": "src/Unity/ModuleGiftOfDeparture/",
+        "entry": "src/Unity/ModuleGiftOfDeparture/game.js",
         "present": true
       },
       {
+        "name": "ModuleHappyMahjong",
         "root": "src/Unity/ModuleHappyMahjong/",
+        "entry": "src/Unity/ModuleHappyMahjong/game.js",
         "present": true
       },
       {
+        "name": "ModuleHongZhongMaJiangAct",
         "root": "src/Unity/ModuleHongZhongMaJiangAct/",
+        "entry": "src/Unity/ModuleHongZhongMaJiangAct/game.js",
         "present": true
       },
       {
+        "name": "ModuleHuNao",
         "root": "src/Unity/ModuleHuNao/",
+        "entry": "src/Unity/ModuleHuNao/game.js",
         "present": true
       },
       {
+        "name": "ModuleInGameBase",
         "root": "src/Unity/ModuleInGameBase/",
+        "entry": "src/Unity/ModuleInGameBase/game.js",
         "present": true
       },
       {
+        "name": "ModuleJL",
         "root": "src/Unity/ModuleJL/",
+        "entry": "src/Unity/ModuleJL/game.js",
         "present": true
       },
       {
+        "name": "ModuleJSMinaCPGameRoot",
         "root": "src/Unity/ModuleJSMinaCPGameRoot/",
+        "entry": "src/Unity/ModuleJSMinaCPGameRoot/game.js",
         "present": true
       },
       {
+        "name": "ModuleJSMinaLiteRoot",
         "root": "src/Unity/ModuleJSMinaLiteRoot/",
+        "entry": "src/Unity/ModuleJSMinaLiteRoot/game.js",
         "present": true
       },
       {
+        "name": "ModuleJSMinaRoot",
         "root": "src/Unity/ModuleJSMinaRoot/",
+        "entry": "src/Unity/ModuleJSMinaRoot/game.js",
         "present": true
       },
       {
+        "name": "ModuleLabBattleSystem",
         "root": "src/Unity/ModuleLabBattleSystem/",
+        "entry": "src/Unity/ModuleLabBattleSystem/game.js",
         "present": true
       },
       {
+        "name": "ModuleLabCommon",
         "root": "src/Unity/ModuleLabCommon/",
+        "entry": "src/Unity/ModuleLabCommon/game.js",
         "present": true
       },
       {
+        "name": "ModuleLaiCai",
         "root": "src/Unity/ModuleLaiCai/",
+        "entry": "src/Unity/ModuleLaiCai/game.js",
         "present": true
       },
       {
+        "name": "ModuleLiarDice",
         "root": "src/Unity/ModuleLiarDice/",
+        "entry": "src/Unity/ModuleLiarDice/game.js",
         "present": true
       },
       {
+        "name": "ModuleLiarPoker",
         "root": "src/Unity/ModuleLiarPoker/",
+        "entry": "src/Unity/ModuleLiarPoker/game.js",
         "present": true
       },
       {
+        "name": "ModuleMahjong",
         "root": "src/Unity/ModuleMahjong/",
+        "entry": "src/Unity/ModuleMahjong/game.js",
         "present": true
       },
       {
+        "name": "ModuleMahjong8Activity",
         "root": "src/Unity/ModuleMahjong8Activity/",
+        "entry": "src/Unity/ModuleMahjong8Activity/game.js",
         "present": true
       },
       {
+        "name": "ModuleMahjongHZXL",
         "root": "src/Unity/ModuleMahjongHZXL/",
+        "entry": "src/Unity/ModuleMahjongHZXL/game.js",
         "present": true
       },
       {
+        "name": "ModuleMoJin",
         "root": "src/Unity/ModuleMoJin/",
+        "entry": "src/Unity/ModuleMoJin/game.js",
         "present": true
       },
       {
+        "name": "ModuleOutGame",
         "root": "src/Unity/ModuleOutGame/",
+        "entry": "src/Unity/ModuleOutGame/game.js",
         "present": true
       },
       {
+        "name": "ModulePartyGameCommon",
         "root": "src/Unity/ModulePartyGameCommon/",
+        "entry": "src/Unity/ModulePartyGameCommon/game.js",
         "present": true
       },
       {
+        "name": "ModulePiggyBank",
         "root": "src/Unity/ModulePiggyBank/",
+        "entry": "src/Unity/ModulePiggyBank/game.js",
         "present": true
       },
       {
+        "name": "ModuleQDP",
         "root": "src/Unity/ModuleQDP/",
+        "entry": "src/Unity/ModuleQDP/game.js",
         "present": true
       },
       {
+        "name": "ModuleQDPGemstoneAct",
         "root": "src/Unity/ModuleQDPGemstoneAct/",
+        "entry": "src/Unity/ModuleQDPGemstoneAct/game.js",
         "present": true
       },
       {
+        "name": "ModuleQiXia",
         "root": "src/Unity/ModuleQiXia/",
+        "entry": "src/Unity/ModuleQiXia/game.js",
         "present": true
       },
       {
+        "name": "ModuleRelationRoom",
         "root": "src/Unity/ModuleRelationRoom/",
+        "entry": "src/Unity/ModuleRelationRoom/game.js",
         "present": true
       },
       {
+        "name": "ModuleSanGuo",
         "root": "src/Unity/ModuleSanGuo/",
+        "entry": "src/Unity/ModuleSanGuo/game.js",
         "present": true
       },
       {
+        "name": "ModuleSanGuoActivity",
         "root": "src/Unity/ModuleSanGuoActivity/",
+        "entry": "src/Unity/ModuleSanGuoActivity/game.js",
         "present": true
       },
       {
+        "name": "ModuleSanGuoActivity2",
         "root": "src/Unity/ModuleSanGuoActivity2/",
+        "entry": "src/Unity/ModuleSanGuoActivity2/game.js",
         "present": true
       },
       {
+        "name": "ModuleSanGuoChasingDreamGold",
         "root": "src/Unity/ModuleSanGuoChasingDreamGold/",
+        "entry": "src/Unity/ModuleSanGuoChasingDreamGold/game.js",
         "present": true
       },
       {
+        "name": "ModuleSanYuan",
         "root": "src/Unity/ModuleSanYuan/",
+        "entry": "src/Unity/ModuleSanYuan/game.js",
         "present": true
       },
       {
+        "name": "ModuleSanYuanAct",
         "root": "src/Unity/ModuleSanYuanAct/",
+        "entry": "src/Unity/ModuleSanYuanAct/game.js",
         "present": true
       },
       {
+        "name": "ModuleShengJi",
         "root": "src/Unity/ModuleShengJi/",
+        "entry": "src/Unity/ModuleShengJi/game.js",
         "present": true
       },
       {
+        "name": "ModuleShiDianBan",
         "root": "src/Unity/ModuleShiDianBan/",
+        "entry": "src/Unity/ModuleShiDianBan/game.js",
         "present": true
       },
       {
+        "name": "ModuleShuangLong",
         "root": "src/Unity/ModuleShuangLong/",
+        "entry": "src/Unity/ModuleShuangLong/game.js",
         "present": true
       },
       {
+        "name": "ModuleSiXiangChasingDreamGold",
         "root": "src/Unity/ModuleSiXiangChasingDreamGold/",
+        "entry": "src/Unity/ModuleSiXiangChasingDreamGold/game.js",
         "present": true
       },
       {
+        "name": "ModuleTiePai",
         "root": "src/Unity/ModuleTiePai/",
+        "entry": "src/Unity/ModuleTiePai/game.js",
         "present": true
       },
       {
+        "name": "ModuleTongXingZheng",
         "root": "src/Unity/ModuleTongXingZheng/",
+        "entry": "src/Unity/ModuleTongXingZheng/game.js",
         "present": true
       },
       {
+        "name": "ModuleTongXingZhengCommon",
         "root": "src/Unity/ModuleTongXingZhengCommon/",
+        "entry": "src/Unity/ModuleTongXingZhengCommon/game.js",
         "present": true
       },
       {
+        "name": "ModuleWhoUndercover",
         "root": "src/Unity/ModuleWhoUndercover/",
+        "entry": "src/Unity/ModuleWhoUndercover/game.js",
         "present": true
       },
       {
+        "name": "ModuleXiaoPai",
         "root": "src/Unity/ModuleXiaoPai/",
+        "entry": "src/Unity/ModuleXiaoPai/game.js",
         "present": true
       },
       {
+        "name": "OpenMatrixSDK",
         "root": "src/Unity/OpenMatrixSDK/",
+        "entry": "src/Unity/OpenMatrixSDK/game.js",
         "present": true
       },
       {
+        "name": "Merged_Mahjong8Act_GameDesk_RunFast_BeginnerGuide_TwoVTwo",
         "root": "src/Merged_Mahjong8Act_GameDesk_RunFast_BeginnerGuide_TwoVTwo/",
+        "entry": "src/Merged_Mahjong8Act_GameDesk_RunFast_BeginnerGuide_TwoVTwo/game.js",
         "present": true
       },
       {
+        "name": "Merged_WZTF_JWXSL_JumpIOSPay_ActivityCenter_Profile",
         "root": "src/Merged_WZTF_JWXSL_JumpIOSPay_ActivityCenter_Profile/",
+        "entry": "src/Merged_WZTF_JWXSL_JumpIOSPay_ActivityCenter_Profile/game.js",
         "present": true
       },
       {
+        "name": "Merged_ThreeKingdom_LianZha_GoodReputation_DailyBeans_GuideDownList",
         "root": "src/Merged_ThreeKingdom_LianZha_GoodReputation_DailyBeans_GuideDownList/",
+        "entry": "src/Merged_ThreeKingdom_LianZha_GoodReputation_DailyBeans_GuideDownList/game.js",
         "present": true
       },
       {
+        "name": "Merged_BombCard_PrivacyCompliance_SelectTeamMode_IncreaseGet_DouXian",
         "root": "src/Merged_BombCard_PrivacyCompliance_SelectTeamMode_IncreaseGet_DouXian/",
+        "entry": "src/Merged_BombCard_PrivacyCompliance_SelectTeamMode_IncreaseGet_DouXian/game.js",
         "present": true
       },
       {
+        "name": "Merged_BaiBian_SanYuan_CooperationActivities_ChuHanZhengBa_FreeBeansZFB",
         "root": "src/Merged_BaiBian_SanYuan_CooperationActivities_ChuHanZhengBa_FreeBeansZFB/",
+        "entry": "src/Merged_BaiBian_SanYuan_CooperationActivities_ChuHanZhengBa_FreeBeansZFB/game.js",
         "present": true
       },
       {
+        "name": "Merged_Theme_AdAutoTransformToShare_ShakeCoupon_XunDengJianLi_GuideAHP",
         "root": "src/Merged_Theme_AdAutoTransformToShare_ShakeCoupon_XunDengJianLi_GuideAHP/",
+        "entry": "src/Merged_Theme_AdAutoTransformToShare_ShakeCoupon_XunDengJianLi_GuideAHP/game.js",
         "present": true
       },
       {
+        "name": "Merged_FourLandlord_GamePromotionActivity_Feedback_RedeemPrizes_CertainlyWinLottery",
         "root": "src/Merged_FourLandlord_GamePromotionActivity_Feedback_RedeemPrizes_CertainlyWinLottery/",
+        "entry": "src/Merged_FourLandlord_GamePromotionActivity_Feedback_RedeemPrizes_CertainlyWinLottery/game.js",
         "present": true
       },
       {
+        "name": "Merged_PlayModelRule_FirstRecharge_Bankrupt_AdTreasure_ScreenShotShare",
         "root": "src/Merged_PlayModelRule_FirstRecharge_Bankrupt_AdTreasure_ScreenShotShare/",
+        "entry": "src/Merged_PlayModelRule_FirstRecharge_Bankrupt_AdTreasure_ScreenShotShare/game.js",
         "present": true
       },
       {
+        "name": "Merged_LuckyCharm_DailyGift_PersonalInteractive_NewPlayTraining_WishingWell",
         "root": "src/Merged_LuckyCharm_DailyGift_PersonalInteractive_NewPlayTraining_WishingWell/",
+        "entry": "src/Merged_LuckyCharm_DailyGift_PersonalInteractive_NewPlayTraining_WishingWell/game.js",
         "present": true
       },
       {
+        "name": "Merged_GameCircle_CustomVideoAd_DailySharing_DaLiCardAct_OneYuanGift",
         "root": "src/Merged_GameCircle_CustomVideoAd_DailySharing_DaLiCardAct_OneYuanGift/",
+        "entry": "src/Merged_GameCircle_CustomVideoAd_DailySharing_DaLiCardAct_OneYuanGift/game.js",
         "present": true
       },
       {
+        "name": "Merged_Setting_ReloginBP_HappyOrchard_BeanBank_SocialTeam",
         "root": "src/Merged_Setting_ReloginBP_HappyOrchard_BeanBank_SocialTeam/",
+        "entry": "src/Merged_Setting_ReloginBP_HappyOrchard_BeanBank_SocialTeam/game.js",
         "present": true
       },
       {
+        "name": "Merged_DailySign_MysteryShop_SelectCollectionScene_Welfare_GuideToAppLogin",
         "root": "src/Merged_DailySign_MysteryShop_SelectCollectionScene_Welfare_GuideToAppLogin/",
+        "entry": "src/Merged_DailySign_MysteryShop_SelectCollectionScene_Welfare_GuideToAppLogin/game.js",
         "present": true
       },
       {
+        "name": "Merged_Turnplate_Precious_SwapThreeCard_LuckyGoldenEgg",
         "root": "src/Merged_Turnplate_Precious_SwapThreeCard_LuckyGoldenEgg/",
+        "entry": "src/Merged_Turnplate_Precious_SwapThreeCard_LuckyGoldenEgg/game.js",
         "present": true
       },
       {
+        "name": "Merged_MouthlyCard_ThreeVSThree_HongBaoShare",
         "root": "src/Merged_MouthlyCard_ThreeVSThree_HongBaoShare/",
+        "entry": "src/Merged_MouthlyCard_ThreeVSThree_HongBaoShare/game.js",
         "present": true
       },
       {
+        "name": "Merged_BackFlow_SelfSelectCard_WSKActivity",
         "root": "src/Merged_BackFlow_SelfSelectCard_WSKActivity/",
+        "entry": "src/Merged_BackFlow_SelfSelectCard_WSKActivity/game.js",
         "present": true
       },
       {
+        "name": "Merged_PersonalInfo_DDZChallengeAct",
         "root": "src/Merged_PersonalInfo_DDZChallengeAct/",
+        "entry": "src/Merged_PersonalInfo_DDZChallengeAct/game.js",
         "present": true
       },
       {
+        "name": "Merged_CollapseEntry_HongZhongMaJiang",
         "root": "src/Merged_CollapseEntry_HongZhongMaJiang/",
+        "entry": "src/Merged_CollapseEntry_HongZhongMaJiang/game.js",
         "present": true
       },
       {
+        "name": "Merged_BuyBeans_GDY",
         "root": "src/Merged_BuyBeans_GDY/",
+        "entry": "src/Merged_BuyBeans_GDY/game.js",
         "present": true
       },
       {
+        "name": "Merged_BattlePass2026_Bag",
         "root": "src/Merged_BattlePass2026_Bag/",
+        "entry": "src/Merged_BattlePass2026_Bag/game.js",
         "present": true
       },
       {
+        "name": "wasmcode1",
         "root": "wasmcode1/",
+        "entry": "wasmcode1/game.js",
         "present": true
       }
     ],
-    "validation": "已核对真实包的主入口、分包入口及引擎/插件配置。没有可用的 WAGame 原生宿主适配，未执行游戏 E2E，不计作启动通过。"
+    "requiredGamePlugins": [
+      {
+        "alias": "UnityPlugin",
+        "provider": "wxe5a48f1ed5f544b7",
+        "requestedVersion": "1.2.79",
+        "cached": true,
+        "package": "general/_658309929_301.wxapkg"
+      },
+      {
+        "alias": "MiniGameCommon",
+        "provider": "wxaed5ace05d92b218",
+        "requestedVersion": "latest",
+        "cached": true,
+        "package": "general/_953756674_66.wxapkg"
+      },
+      {
+        "alias": "qq-wxa-plugin",
+        "provider": "wxa804f88ab7500362",
+        "requestedVersion": "1.0.8",
+        "cached": true,
+        "package": "general/_-619296386_9.wxapkg"
+      },
+      {
+        "alias": "MiniGamePCHighPerformance",
+        "provider": "wxda43d86614939198",
+        "requestedVersion": "0.0.26",
+        "cached": true,
+        "package": "general/_706558719_26.wxapkg"
+      }
+    ]
   },
-  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+  "scriptAvailability": [
+    {
+      "file": "game.js",
+      "status": 200,
+      "sha256": "2aba26dbcd2a8f6b1c950e77564ec020d7b1fe057a43a422e1170cf62bafda46",
+      "passed": true
+    },
+    {
+      "file": "src/BagMain/game.js",
+      "status": 200,
+      "sha256": "07913f584c186028036f2ea9a47faecaf4fd0d6eec24c1a81c906398757b3b7f",
+      "passed": true
+    },
+    {
+      "file": "src/BundledConfig/game.js",
+      "status": 200,
+      "sha256": "138ccf9ed6a8c1067754a17275732f982c2ff48f017eb7eaaabacd84feca0e65",
+      "passed": true
+    },
+    {
+      "file": "src/CYJGZ/game.js",
+      "status": 200,
+      "sha256": "621c32dbe6bd8077a934285de19767828c8de3d2e92628ca1d3ca66b4c46df71",
+      "passed": true
+    },
+    {
+      "file": "src/Common/game.js",
+      "status": 200,
+      "sha256": "6bec3740354882adbc06498ed9b16db570d2e4e7131de2ecfa8839ae8bc8b22a",
+      "passed": true
+    },
+    {
+      "file": "src/DWCSZ/game.js",
+      "status": 200,
+      "sha256": "eadcece0469003f7fefa258269bb214d5f13030a2a7aeab928788afcaca8b2d2",
+      "passed": true
+    },
+    {
+      "file": "src/DreamGold/game.js",
+      "status": 200,
+      "sha256": "1ed29220fc26791e9c374e160d6bef2ec296b7f7b2f068c633e896d0298bb8dd",
+      "passed": true
+    },
+    {
+      "file": "src/ELSFK/game.js",
+      "status": 200,
+      "sha256": "3700151e191ef272ffcbfe2832df06ea26fad038e174f73e32c3bf5bc4485849",
+      "passed": true
+    },
+    {
+      "file": "src/Friend/game.js",
+      "status": 200,
+      "sha256": "e8423b67e2021d9b8339f892df61be16cbff64b462ec57374a1d554dbee8b6f3",
+      "passed": true
+    },
+    {
+      "file": "src/GameBase/game.js",
+      "status": 200,
+      "sha256": "db63f66e6661cba9f306fdfffaa3334c30f45055e0a89e824474a0286ff21018",
+      "passed": true
+    },
+    {
+      "file": "src/GuanDan/game.js",
+      "status": 200,
+      "sha256": "83fe21c8104b7b048fba99726589d0b54180370f027ebad7f5996595a928d12a",
+      "passed": true
+    },
+    {
+      "file": "src/HRD/game.js",
+      "status": 200,
+      "sha256": "9192f357e2cb340818d50e3a736753fd974d636144e308c15115a7f93f6aafec",
+      "passed": true
+    },
+    {
+      "file": "src/InGameUI/game.js",
+      "status": 200,
+      "sha256": "b2adce9d329d8c9bbf13c778ebf8ffbdfc998a8082633591228415f31f87e676",
+      "passed": true
+    },
+    {
+      "file": "src/JTXMG/game.js",
+      "status": 200,
+      "sha256": "2bd3a31aa4e8f17cdd1887ee1b75ef88615e8708a7c33194d232a7a0665c9c0a",
+      "passed": true
+    },
+    {
+      "file": "src/LLK/game.js",
+      "status": 200,
+      "sha256": "a6eac53414fe1d59e614965ca7fe6ce6364f829d00727463a63523731553f369",
+      "passed": true
+    },
+    {
+      "file": "src/MJP8/game.js",
+      "status": 200,
+      "sha256": "45777c194d2097b868ce637866c352fc54393e8815863b0012c9af16a4c27c2a",
+      "passed": true
+    },
+    {
+      "file": "src/MainCocos/game.js",
+      "status": 200,
+      "sha256": "3b271936727dccac16af5e617e0d0920a1ec29d1c3c6406a009e1d1dbfba6392",
+      "passed": true
+    },
+    {
+      "file": "src/NewbieAndBackflow/game.js",
+      "status": 200,
+      "sha256": "4e01e3b36a74943cc3293cc9a7310473b60111669a0c0ff3cc7f3c97a1eee289",
+      "passed": true
+    },
+    {
+      "file": "src/OutGameUI/game.js",
+      "status": 200,
+      "sha256": "00babfaf490889ec9f68cc0c4b71add569fe041dd4ed2255dddd96b4fb45d2b9",
+      "passed": true
+    },
+    {
+      "file": "src/PokerTableLottery/game.js",
+      "status": 200,
+      "sha256": "bbbde3da1969deeffcae567686dc22efcd8cd503fec3a4d997829b542917bcdf",
+      "passed": true
+    },
+    {
+      "file": "src/RichTrip/game.js",
+      "status": 200,
+      "sha256": "4bf9a8b760b93205ac0d37a0c6844f9fcaf5ddafd140257dba49ac1b7325241a",
+      "passed": true
+    },
+    {
+      "file": "src/SNSFriend/game.js",
+      "status": 200,
+      "sha256": "1be25d22d01058d829f2178f3204ddd1c25b7ccbcdb514e6dc7e0ca74ededa0b",
+      "passed": true
+    },
+    {
+      "file": "src/SSCW/game.js",
+      "status": 200,
+      "sha256": "617e294f8c8eec4cb29f58448ec9c86c14e43916eff44935337ddcf6ea601ca9",
+      "passed": true
+    },
+    {
+      "file": "src/SelectTabPlay/game.js",
+      "status": 200,
+      "sha256": "325d1e9728d5e1e62922ae2e00c50872d1da0347ae3936f5106830cdb3abf6be",
+      "passed": true
+    },
+    {
+      "file": "src/ShareOp/game.js",
+      "status": 200,
+      "sha256": "5244af86c38ea549c21446eb898c2dd5a655a8fa32454ea796a4e5593aee7bc9",
+      "passed": true
+    },
+    {
+      "file": "src/ShopPanel/game.js",
+      "status": 200,
+      "sha256": "37ebb66c8d4f3559d228cc1c176975012ec3dde7ce7a921397150527409399fa",
+      "passed": true
+    },
+    {
+      "file": "src/ShopPanel2024/game.js",
+      "status": 200,
+      "sha256": "73634c9435c4549b0c676df88703b4adfcc8d48f1ad34b8799792d41d5d6a1bd",
+      "passed": true
+    },
+    {
+      "file": "src/WPYG/game.js",
+      "status": 200,
+      "sha256": "128480beb4cd603e987a68de56919a4a94b175eb164c84ef0e22c6c919f09a8b",
+      "passed": true
+    },
+    {
+      "file": "src/XunBao/game.js",
+      "status": 200,
+      "sha256": "992e1c81cce96042421668dbcbe2d9c1e2021e38cc49af2f248644ed37db6120",
+      "passed": true
+    },
+    {
+      "file": "wasmcode/game.js",
+      "status": 200,
+      "sha256": "d2d277ba63d143c806b2d2d2c0d10c2843637c0fcf299d69d8f0f1761577f851",
+      "passed": true
+    },
+    {
+      "file": "framework/game.js",
+      "status": 200,
+      "sha256": "f6e462300d26d0ec4eecbad76f4579a2e794be137aced77edc71d185cecdc648",
+      "passed": true
+    },
+    {
+      "file": "UnityBundleInfo.js",
+      "status": 200,
+      "sha256": "6b953ec51683dd71e0bfd21553820b6628aa3a33fc5fd04f277359d75fc5a269",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/CPGameFeiJiDaZhan/game.js",
+      "status": 200,
+      "sha256": "ae396abd939c16b5086cb193270a330468aee6c397d3c9eaadfbccb282f7145c",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/CPGameNingLuoSi/game.js",
+      "status": 200,
+      "sha256": "a9b893162472aa871349cf8223391b3cbabf1b9b12f860ffaaeaa8b2ccb16d34",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/Framework/game.js",
+      "status": 200,
+      "sha256": "6e4636e1a19f08de3e0d9b745e5791af0beb74002f44d04a799a8fd81c0fa115",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/GVoiceSDKWX/game.js",
+      "status": 200,
+      "sha256": "f1480965c2c2ed01df94bf6fc1c3ebb4c9c3ef5b00bff733dda868f2a20b65af",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/Module2P/game.js",
+      "status": 200,
+      "sha256": "bda1f9e57b9293d6e2069b1285859541679757a9d202daf332c122cdbb4a7ed1",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleActivityBase/game.js",
+      "status": 200,
+      "sha256": "84101770e6af3cd3ed67d2ce6879fdc33c2dbd8ff2f6e7263a8dd02e3033a5a1",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleActivityIconBase/game.js",
+      "status": 200,
+      "sha256": "f3cb4650b80bafd20b76d2ea08773c773552e1083704cd37e251163e74870341",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleActivityRank/game.js",
+      "status": 200,
+      "sha256": "99e3d610207a40f4be3dd5b4b65b16e5337fe3f5f02f7f4edef13f4713b7b535",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleAutoChess/game.js",
+      "status": 200,
+      "sha256": "f9e942bb5c378d31637ade0980ad7687fbfcc5660280ce1b8ecd36c8900c9c8d",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleAutoChessAct/game.js",
+      "status": 200,
+      "sha256": "cfd6b27ce2d8e1bd0fa42414cdca660c3d0458a85d0c0508585d8a831551800a",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleBaBaPai/game.js",
+      "status": 200,
+      "sha256": "174dd26a12e2a57780299b15c3a6ead747e46c56701e6b0bd7e040367d1cef92",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleBaiBianAct/game.js",
+      "status": 200,
+      "sha256": "774d41ef1b5728c782dc5a7f2a35970b539e82915f4ed1e6e324a851729d2dbf",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleBaoHuang/game.js",
+      "status": 200,
+      "sha256": "0e6e46d14c4d186a7587ab578d2a9d9e93980839aa069a1c76cd2cfe985e33aa",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleBase/game.js",
+      "status": 200,
+      "sha256": "69b181f2ca55b1ac2df196766dd3247bc5778839e7d0317ecd75aa1f143d09bb",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleBaseDDZ/game.js",
+      "status": 200,
+      "sha256": "ce1d98818a9ace1794f15db54179fd56e4307cf751581d77ff6ff6740c7a105a",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleBiPai/game.js",
+      "status": 200,
+      "sha256": "a144d8da78fe2ac268129726571baa627a02f484c69096c90503d4d60b1174e5",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleCPGame/game.js",
+      "status": 200,
+      "sha256": "9c00f5b2f6310f3e4db009e0ff0399531dbce044ce7534346c5cdc17a13bbaf0",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleCardAlgorithm/game.js",
+      "status": 200,
+      "sha256": "32502ea82d0c64dcec26ca02baf6d48c2242204fff078a1952e332fe89ef4185",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleCardAlgorithmBase/game.js",
+      "status": 200,
+      "sha256": "c7ddbd749ca930f1f9aaac4897d7e52c4a0045e4e7cb2910a5a20ff8721a39dd",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleCardAlgorithmBiPai/game.js",
+      "status": 200,
+      "sha256": "41b2173654b106b1d3ce2492d8ababea3692791b909e34eb3ac6be54d879f2dd",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleCardAlgorithmDouXian/game.js",
+      "status": 200,
+      "sha256": "1e061d88e632b618057c8e9b1ad0f4044c2652485e6f96719db138db438c178c",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleCardAlgorithmMahjong/game.js",
+      "status": 200,
+      "sha256": "f17db27ed9b652bac50036ace9a282785e0142b7fd3d58629ee2e9d85de9e2b4",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleCardAlgorithmSanGuo/game.js",
+      "status": 200,
+      "sha256": "690786bcc8b59310968f5008e27946282972a2061daeee36598dedac218d59bc",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleCardAlgorithmSanYuan/game.js",
+      "status": 200,
+      "sha256": "013076df4045e2fa6076ddfdc962002393da66b90f0a56ac2810ea61d66b0a6e",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleCardAlgorithmShuangLongBean/game.js",
+      "status": 200,
+      "sha256": "9076bdd3f957279f64dcd87a09648b2a450998e43b36d29171c05695609595ae",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleCardAlgorithmXiaoPai/game.js",
+      "status": 200,
+      "sha256": "7b9e8464743f2a3053f216b4477f41c35263fecc6bc3676fff304a48b15c6ea3",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleChallengeActCommon/game.js",
+      "status": 200,
+      "sha256": "5c469ae7269eba2f2cffd9105222012077a659443f875714a77052cdfe1a72e4",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleChasingDreamGold/game.js",
+      "status": 200,
+      "sha256": "dfc115474cdbe62bdb93961e58d4e12d845df79a1cf87359deb37a9ace258292",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleChasingDreamGoldCommon/game.js",
+      "status": 200,
+      "sha256": "1a495abcdcacaafef710eb7b293393e9a92f57a661314331b459d34cba905ec0",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleChuDaDi/game.js",
+      "status": 200,
+      "sha256": "148b62926371d88f3b0f20235f401a17fdf04a952a990f5334cd1e8035479a33",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleChuHanZhengBaAct/game.js",
+      "status": 200,
+      "sha256": "0607a22059674bbfc79c08534f329038056ea92c5fdf7483eb5f7ea8f6d790c4",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleChuHanZhengBaDlc/game.js",
+      "status": 200,
+      "sha256": "1d7818f79e6fbd44f7ede710adc3a28034d185abece07e0e0d9ca30e4682e96e",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleDDZ5P/game.js",
+      "status": 200,
+      "sha256": "53cc5f8b0785f606eaeaeae4e02d7b65395abe5034b8160e68dac4add1e597d6",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleDaLi/game.js",
+      "status": 200,
+      "sha256": "3c6fd6f374562dc6487491540fb45af1d814b579b4601996dfa4e827c95bf7cf",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleDouXian/game.js",
+      "status": 200,
+      "sha256": "acd494adb3fec9af91b472921ddc64de3d3c850d5252d5bb6eaa0e66259f5a9a",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleDouXianChasingDreamGold/game.js",
+      "status": 200,
+      "sha256": "2032e807562cbf3788ff717a4b5ba937ee05c9e829df36bd6f6df3e398e62956",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleDuoJin/game.js",
+      "status": 200,
+      "sha256": "99b30cbdbca45af5b33fe0cbd18cbfc4ade74b28b97b8265e3ba6e78c18d34fe",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleExperienceCardAndLoginBpCommon/game.js",
+      "status": 200,
+      "sha256": "b26750810f52807d90754fb969c7084ae0da99f6df78faff81d82e1a751882a6",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleExperienceCardSupply2/game.js",
+      "status": 200,
+      "sha256": "746c3fed54b24d155814c23db217cef6f387e7ecd4a78f50c27f85e200370dab",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleFight/game.js",
+      "status": 200,
+      "sha256": "62b094c55f5dd38e4e7272dddf7f80d45c40a187fc6ecd7c28b83f221194650f",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleFightGift/game.js",
+      "status": 200,
+      "sha256": "af906a5dbee401cffdacc990cedb24de7055d8bd1598d0680966dce35ad8aef2",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleFiveTenK/game.js",
+      "status": 200,
+      "sha256": "19b4b6ae7844f5fd826bfd625e13fd6c5da25721c5f00dc7ba518f87c394c371",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleFriendRoom/game.js",
+      "status": 200,
+      "sha256": "55cba5e0a182f3f68ec18e3317630719760bfef80f2f0fd8645e60c0ea06b995",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleFriendRoomFight/game.js",
+      "status": 200,
+      "sha256": "e6743685465cb3f7fbfbf48ebcfb3c3a2d58af777033509a5d7340c23d2c6ca3",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleGXFC/game.js",
+      "status": 200,
+      "sha256": "4d2cfacb5053df6d58e6bb1c5c22410cb4b3557e7920efe9ce330d6d23950f71",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleGamePlayActivityCommon/game.js",
+      "status": 200,
+      "sha256": "f569c54338a81ef2dd33ee04e03f2bd6bf8b543ee3a415b16b99f539c01d8366",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleGameUpdateMina/game.js",
+      "status": 200,
+      "sha256": "dfb08a95620d2a5ac81c6950c0c1a64a53afa12a822ca868adbe8b7db10a3dfd",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleGiftOfDeparture/game.js",
+      "status": 200,
+      "sha256": "b124eee4d403e5e87f6bfafc3a2ef59e7b1aabf6009263a1fced4de585aa764e",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleHappyMahjong/game.js",
+      "status": 200,
+      "sha256": "dfc2396bb4d8f818659f355b6e60498ca3df8e4963af557389075cce7d64ec0a",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleHongZhongMaJiangAct/game.js",
+      "status": 200,
+      "sha256": "87f73a52ffea77f85625c767f507a90ea1850edc20f07609cccf6dc4ddd6c3ee",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleHuNao/game.js",
+      "status": 200,
+      "sha256": "955c3601a57b074765052a0c6cc019bea0175827d7d322fab05b47d69ae09064",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleInGameBase/game.js",
+      "status": 200,
+      "sha256": "1696afbb50b118690cdbcf81cb8d00575e5b13cccbb32f995e1826d058783758",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleJL/game.js",
+      "status": 200,
+      "sha256": "86f7264910c8ece3e7affd946aa1deb67edd230b91404e9d3ec0a5c1184d3327",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleJSMinaCPGameRoot/game.js",
+      "status": 200,
+      "sha256": "5fbb7cbfba77db48a0bff7500bf75c4affd44d30d7e91fadbccec480211f9a49",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleJSMinaLiteRoot/game.js",
+      "status": 200,
+      "sha256": "beb69d1a89dce1a6e56d8da88829e3ee8d0c6899e0c56d9f45ea865feeec95ea",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleJSMinaRoot/game.js",
+      "status": 200,
+      "sha256": "49292b64dddcd8a760890e7d172e1bc52892a8399cfadfd9e99e0ebda885e41d",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleLabBattleSystem/game.js",
+      "status": 200,
+      "sha256": "376026cb831946bbab039e0520388eb3364c19b96875bf3dc2a409118c204272",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleLabCommon/game.js",
+      "status": 200,
+      "sha256": "7aa2413116f6b378619f69bc4462eefc551cfb3e9beb6eb446cf4957baaa7b08",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleLaiCai/game.js",
+      "status": 200,
+      "sha256": "051402e9796cbca9a077ac2c5fe5e872d1ab85724837ed876b455ab37cae81de",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleLiarDice/game.js",
+      "status": 200,
+      "sha256": "f1f0766236270a86f7a064cddc5c6f244b18efbd0b17e77abb75ab0dde880d8c",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleLiarPoker/game.js",
+      "status": 200,
+      "sha256": "306f382cdbcf08b8d1d3d11c6c557a9bb1289cf37242a1db9c60aa84a48d5bf2",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleMahjong/game.js",
+      "status": 200,
+      "sha256": "5ddcd90604a3363e903115597052aff283702dd5093d62643a11135a4da409d0",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleMahjong8Activity/game.js",
+      "status": 200,
+      "sha256": "d876d16e6a9f073f24edf5d6739c2e9c9fa3ad6f34011816a67cc72ef071fc03",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleMahjongHZXL/game.js",
+      "status": 200,
+      "sha256": "7f5bcf57c0f580daec27c269e4a4104fb2c9aae383b474d883d2b4706d5e6895",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleMoJin/game.js",
+      "status": 200,
+      "sha256": "6f65bec6eeff0fd31d18ec8688ae02f8ab54c698b2349fec5a4381c96b88bd5b",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleOutGame/game.js",
+      "status": 200,
+      "sha256": "cb03842369c6544d056ef8ec260edd094866503fc75cc3c3071e1f26d5f81335",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModulePartyGameCommon/game.js",
+      "status": 200,
+      "sha256": "00dc191efa84d4e72e9fcdadb16d477006002d8093330637746235897a10e28f",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModulePiggyBank/game.js",
+      "status": 200,
+      "sha256": "73e8d215cfb78a36d0880a8fd9b704abbb263f48c53316c4595cbfe0dbe89b45",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleQDP/game.js",
+      "status": 200,
+      "sha256": "e6657d920dbfa548d22e23dc4b54248f32d93c20702849c59c2732585b096755",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleQDPGemstoneAct/game.js",
+      "status": 200,
+      "sha256": "0d1a455b384493dd5c56a6123f277bf7c8e12e258bf8f90b39eed985f04657f1",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleQiXia/game.js",
+      "status": 200,
+      "sha256": "158a28ca650e52a56c45c95353e89a0fd49b11f61533a2a01ca9662734cbc7dc",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleRelationRoom/game.js",
+      "status": 200,
+      "sha256": "186260f943099b1d7a9a875fd29ca70107ce982de09b6fe32bf223a8305c4b4f",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleSanGuo/game.js",
+      "status": 200,
+      "sha256": "02db825fbcc818c35684989f6f7528135da33e3bbc528ee68d4d5f029f771b85",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleSanGuoActivity/game.js",
+      "status": 200,
+      "sha256": "a83bf767f4b5b8b57c3c360a4fbdc39e8193fda4a864c68e8e9ed800b5f56235",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleSanGuoActivity2/game.js",
+      "status": 200,
+      "sha256": "67c6fcd8cbfcf2a85bba1d9ab7eb800f6cf3ab0f1a06d85cf1beb6229eeec76f",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleSanGuoChasingDreamGold/game.js",
+      "status": 200,
+      "sha256": "64e66d18aa2cc099d748231d76896de8d74213d36410b59e11ec741f6746e6f8",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleSanYuan/game.js",
+      "status": 200,
+      "sha256": "3a37228f55b26f3b4df92503b1caebcf8803a920901e2cf7784f277dfe21cda7",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleSanYuanAct/game.js",
+      "status": 200,
+      "sha256": "c3c392edb1e3b863c96953ab63e182aeb0162d77a614ca258614dbf3c2ec45be",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleShengJi/game.js",
+      "status": 200,
+      "sha256": "25ffc1f89f6a89b817400f6a28280682fbcba0a5987f92f838f14eeb333f9420",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleShiDianBan/game.js",
+      "status": 200,
+      "sha256": "b54732a74b627ec8cbf80a0a3fe9b5babcf27d6d2df4403b485d027c77f0adce",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleShuangLong/game.js",
+      "status": 200,
+      "sha256": "385b1b590b6b406939a9243a9fb10bbfa94a8f59a624aaa9e8399651dada3416",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleSiXiangChasingDreamGold/game.js",
+      "status": 200,
+      "sha256": "f3e4f41d79b34e6d20646c8477404ba4723e558ccd169708f6328872173c8ca5",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleTiePai/game.js",
+      "status": 200,
+      "sha256": "cbf48eff05df2e7866c6974da69739b5d131cb999b9377a7c4625c01e563cfe7",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleTongXingZheng/game.js",
+      "status": 200,
+      "sha256": "d951a377a8fed63a5858ae6c80e356043a015ef06946c4209756c5e0a9b7cd49",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleTongXingZhengCommon/game.js",
+      "status": 200,
+      "sha256": "fe2c0b12af988304b66d41b322a50d82cb69bb27531795dc466ef877d82390e1",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleWhoUndercover/game.js",
+      "status": 200,
+      "sha256": "e26242a682a938ab4772ce10c1280a17e8b9582c7a32fb48711d042ebefe120f",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/ModuleXiaoPai/game.js",
+      "status": 200,
+      "sha256": "4e23763a4e9c5e973d895abe2f82ced34802ab65a66988ce8adb83f88bdaf1c7",
+      "passed": true
+    },
+    {
+      "file": "src/Unity/OpenMatrixSDK/game.js",
+      "status": 200,
+      "sha256": "5dc65db0020ea696a72f811e4390788edb6afee2f8dba0af233a9bb16d5f6760",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_Mahjong8Act_GameDesk_RunFast_BeginnerGuide_TwoVTwo/game.js",
+      "status": 200,
+      "sha256": "7106576f267aa3ec18071c49a9a0749a8e2a51354a8857b95969035d70663d15",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_WZTF_JWXSL_JumpIOSPay_ActivityCenter_Profile/game.js",
+      "status": 200,
+      "sha256": "965af4f25116b778c7cfa78c9ac7fef146712b764d4149715492911ef9ea42c4",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_ThreeKingdom_LianZha_GoodReputation_DailyBeans_GuideDownList/game.js",
+      "status": 200,
+      "sha256": "a3b525bd3f05ba78046f9fbd8392832284bdb4430ab8c91bc9923f1245160dc3",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_BombCard_PrivacyCompliance_SelectTeamMode_IncreaseGet_DouXian/game.js",
+      "status": 200,
+      "sha256": "4798cb1912fe301829a9fc9895a165c0a56d5d578cd22df72013d85f07f3e426",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_BaiBian_SanYuan_CooperationActivities_ChuHanZhengBa_FreeBeansZFB/game.js",
+      "status": 200,
+      "sha256": "50c9e1b3e91e1fc56bcf6820da6e38f06e1a14fba656782c835ba855a40512cd",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_Theme_AdAutoTransformToShare_ShakeCoupon_XunDengJianLi_GuideAHP/game.js",
+      "status": 200,
+      "sha256": "0dc775de96c541069755798f35182b82dd0758709bd54a4bacdf174c978267c7",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_FourLandlord_GamePromotionActivity_Feedback_RedeemPrizes_CertainlyWinLottery/game.js",
+      "status": 200,
+      "sha256": "425a552ac20d9fe94ec9fdb1861bbaaad555d343c33a2aa8546c41f8b8bb9d2e",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_PlayModelRule_FirstRecharge_Bankrupt_AdTreasure_ScreenShotShare/game.js",
+      "status": 200,
+      "sha256": "5fd51010a891fc907494c75babb205fa32f222b975ae949b1427988041137c62",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_LuckyCharm_DailyGift_PersonalInteractive_NewPlayTraining_WishingWell/game.js",
+      "status": 200,
+      "sha256": "02d6b194bcaec37abd8cd0149ae48e3ee91f35a1da53099c902f18463bc08e70",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_GameCircle_CustomVideoAd_DailySharing_DaLiCardAct_OneYuanGift/game.js",
+      "status": 200,
+      "sha256": "03a43d64742dc88fce6417d6b3e8b91713f31f520dabf8ac18f5e7b03f873e5e",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_Setting_ReloginBP_HappyOrchard_BeanBank_SocialTeam/game.js",
+      "status": 200,
+      "sha256": "2b00fbb9ec017a3dd6ff0a7ba07996453158eb68ea23b3d7582398c2f25f59c7",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_DailySign_MysteryShop_SelectCollectionScene_Welfare_GuideToAppLogin/game.js",
+      "status": 200,
+      "sha256": "887c4c3c33ae7b373b96f7ec649dcc37b4fbb36e32713f250745d66a5a23081f",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_Turnplate_Precious_SwapThreeCard_LuckyGoldenEgg/game.js",
+      "status": 200,
+      "sha256": "d42e8c738deaf15db86b07f49a39556ada33632484aebff5f8e1137de808e818",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_MouthlyCard_ThreeVSThree_HongBaoShare/game.js",
+      "status": 200,
+      "sha256": "edd1a39c626244659f2d000dd9fecabe082ff3466189a1f340a1afe541135e43",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_BackFlow_SelfSelectCard_WSKActivity/game.js",
+      "status": 200,
+      "sha256": "e88b0b8f69b89995c5becbcc5831457d4433d1a4894861e07f5fd426d8b01b15",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_PersonalInfo_DDZChallengeAct/game.js",
+      "status": 200,
+      "sha256": "ea090b7371816dadad251439f944a60438b6448db900cdb031dc3b865247a70b",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_CollapseEntry_HongZhongMaJiang/game.js",
+      "status": 200,
+      "sha256": "2daba278cae44554bc097ace2a882a7a0c67f7d2851725ea3dfdb4e0f6df7167",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_BuyBeans_GDY/game.js",
+      "status": 200,
+      "sha256": "7f8f278772ddf97ed0ab443050195e7bf510898049d70a7e6c520cd72b28e28c",
+      "passed": true
+    },
+    {
+      "file": "src/Merged_BattlePass2026_Bag/game.js",
+      "status": 200,
+      "sha256": "71fd07486c1cc9971fa2bcc11f72740e3721acb106e5d88a5cdb390c83a0e76e",
+      "passed": true
+    },
+    {
+      "file": "wasmcode1/game.js",
+      "status": 200,
+      "sha256": "3cc148639fa98fe9704ca3067b4385d3bb87cca67816a261ff28af5a4b21d009",
+      "passed": true
+    },
+    {
+      "file": "__plugin__/wxe5a48f1ed5f544b7/plugin.js",
+      "status": 200,
+      "sha256": "d3d2bc4b1c4285a61448c1544a32e79952ad1af0aba3229aa84f4de3561c362e",
+      "passed": true
+    },
+    {
+      "file": "__plugin__/wxaed5ace05d92b218/plugin.js",
+      "status": 200,
+      "sha256": "17ad9b521fa0571410fbdd4967c570c1f9a33adfd31e62d74197e4aa6fd8542a",
+      "passed": true
+    },
+    {
+      "file": "__plugin__/wxa804f88ab7500362/plugin.js",
+      "status": 200,
+      "sha256": "19121b94587f872a4beab4c388c35573b066ff10c82220bcd6361aef9eaa852e",
+      "passed": true
+    },
+    {
+      "file": "__plugin__/wxda43d86614939198/plugin.js",
+      "status": 200,
+      "sha256": "48a712178c3e4d5ba899e0635c7079f1675e65540ba289c09eeca7ca003e8da2",
+      "passed": true
+    }
+  ],
+  "scope": "真实浏览器启动主入口并观察 20 秒，保存画面和实际执行集合。HTTP SHA256 仅验证所有声明入口原样可访问，不等于全部分包执行通过；未接真实 code API，不计作登录和玩法通过。",
+  "startup": {
+    "phase": "failed",
+    "entryExecuted": true,
+    "draws": 7866,
+    "loaded": [
+      "__plugin__/wxe5a48f1ed5f544b7/plugin.js",
+      "__plugin__/wxaed5ace05d92b218/plugin.js",
+      "__plugin__/wxa804f88ab7500362/plugin.js",
+      "__plugin__/wxda43d86614939198/plugin.js",
+      "game.js",
+      "src/MainCocos/game.js",
+      "src/GameBase/game.js"
+    ],
+    "errors": [
+      "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')：    at jp.sendInitRequest (http://localhost:3000/__apps__/wxd0e404d795ea6f80/__baselib__/WACloud.js:1:496827)",
+      "TypeError: Cannot set properties of undefined (setting 'width')：    at window.continueLoadSelectMode (http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:2577:52)",
+      "MiniProgramError：Cannot set properties of undefined (setting 'width')",
+      "TypeError: Cannot read properties of undefined (reading 'uh')：    at Kdb (http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/GameBase/game.js:1166:118)"
+    ],
+    "errorDetails": [
+      "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__apps__/wxd0e404d795ea6f80/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+      "TypeError: Cannot set properties of undefined (setting 'width')\n    at window.continueLoadSelectMode (http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:2577:52)\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:2577:135\n    at g.z.wm.UJf (http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:554:265)\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:2575:426\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:615:87\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:122:153\n    at Function.<anonymous> (http://localhost:3000/__apps__/wxd0e404d795ea6f80/game.js:6768:19)\n    at <setTimeout callback function>\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/__baselib__/WAGame.js:1:230992\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/__baselib__/WAGame.js:1:171346",
+      "MiniProgramError\nCannot set properties of undefined (setting 'width')\nTypeError: Cannot set properties of undefined (setting 'width')\n    at window.continueLoadSelectMode (http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:2577:52)\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:2577:135\n    at g.z.wm.UJf (http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:554:265)\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:2575:426\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:615:87\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:122:153\n    at Function.<anonymous> (http://localhost:3000/__apps__/wxd0e404d795ea6f80/game.js:6768:19)\n    at <setTimeout callback function>\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/__baselib__/WAGame.js:1:230992\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/__baselib__/WAGame.js:1:171346",
+      "TypeError: Cannot read properties of undefined (reading 'uh')\n    at Kdb (http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/GameBase/game.js:1166:118)\n    at W$.onSwitchInCocos (http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/GameBase/game.js:2503:220)\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/game.js:607:367"
+    ],
+    "missingApis": [
+      "private_getBackgroundFetchData",
+      "hideSplashScreen",
+      "showModal",
+      "checkHandoffEnabled"
+    ],
+    "requestCount": 1,
+    "requestUrls": [
+      "https://hlddz.huanle.qq.com/cfg/version.json"
+    ],
+    "canvases": 1
+  },
+  "state": "startup-errors",
+  "traffic": {
+    "visible": true,
+    "rows": 1,
+    "toggle": "网络流量 (1)"
+  },
+  "screenshot": "wxd0e404d795ea6f80-game.png",
+  "pageErrors": [],
+  "consoleErrors": [
+    "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')\n    at jp.sendInitRequest (http://localhost:3000/__apps__/wxd0e404d795ea6f80/__baselib__/WACloud.js:1:496827)\n    at async Promise.all (index 0)",
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+    "TypeError: MiniProgramError\nCannot set properties of undefined (setting 'width')\n    at window.continueLoadSelectMode (http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:2577:52)\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:2577:135\n    at g.z.wm.UJf (http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:554:265)\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:2575:426\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:615:87\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/MainCocos/game.js:122:153\n    at Function.<anonymous> (http://localhost:3000/__apps__/wxd0e404d795ea6f80/game.js:6768:19)\n    at <setTimeout callback function>\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/__baselib__/WAGame.js:1:230992\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/__baselib__/WAGame.js:1:171346",
+    "TypeError: SystemError (appServiceSDKScriptError)\nCannot read properties of undefined (reading 'uh')\n    at Kdb (http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/GameBase/game.js:1166:118)\n    at W$.onSwitchInCocos (http://localhost:3000/__apps__/wxd0e404d795ea6f80/src/GameBase/game.js:2503:220)\n    at http://localhost:3000/__apps__/wxd0e404d795ea6f80/game.js:607:367"
+  ],
+  "completedAt": "2026-12-09T07:52:25.239Z",
+  "archiveSHA256": "57316fba902a603066715704ee3f027d51b243a0043a42ea035ba5facac0cd63"
 }

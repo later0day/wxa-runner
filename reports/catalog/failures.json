@@ -1,0 +1,1301 @@
+{
+  "generatedAt": "2026-12-09T08:06:57.190Z",
+  "scope": "仅列失败的加载单元。通过单元的 runtimeErrors 仍在逐业务 JSON 中；不代表完整业务 E2E 通过。",
+  "failures": [
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "name": "携程",
+      "root": "pages/bus/",
+      "target": "pages/bus/index/index",
+      "category": "配置页面未注册",
+      "evidence": "[\"pages/bus/obook/obook\",\"pages/bus/book/x\"]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "name": "携程",
+      "root": "__wx__/",
+      "target": "__wx__/functional-page",
+      "category": "配置页面未注册",
+      "evidence": "[\"__wx__/open-api-redirecting-page\",\"__wx__/choose-wifi-credential-page\"]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx1e113254eda17715",
+      "name": "叮咚买菜",
+      "root": "pages/asyncComponentsPages/",
+      "target": "pages/asyncComponentsPages/sizeAlertComp/sizeAlertComp",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'call')\n    at onError (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:1737:45)\n    at runScript (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:1741:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:3060:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:3008:31)\n    at http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:3641:57",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wx2672757b4553d5d7",
+      "name": "快团团",
+      "root": "packageActivity/",
+      "target": "packageActivity/pages/toServicePage/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught ReferenceError: REC_UNIVERSAL_SRC is not defined\n    at onError (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1737:45)\n    at runScript (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1741:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3060:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3008:31)\n    at http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3641:57",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "package_activity/garden/",
+      "target": "package_activity/garden/pages/index/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'mobx')\n    at onError (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1737:45)\n    at runScript (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1741:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3060:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3008:31)\n    at http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3641:57",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "package_activity/farm/",
+      "target": "package_activity/farm/pages/sharetransfer/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "package_activity/ranch/",
+      "target": "package_activity/ranch/pages/index/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "__wx__/",
+      "target": "__wx__/functional-page",
+      "category": "配置页面未注册",
+      "evidence": "[\"__wx__/open-api-redirecting-page\",\"__wx__/choose-wifi-credential-page\"]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/agent/agentHotel/skills/",
+      "category": "导入代码缺少模块定义",
+      "evidence": "injectSubPackages:fail Uncaught Error: module 'page/agent/agentHotel/skills/hotel/apis/getHotelDetail.js' is not defined, require args is '../../../hotel/apis/getHotelDetail'\nmodule 'page/agent/agentHotel/skills/hotel/apis/getHotelDetail.js' is not defined, require args is '../../../hotel/apis/getHotelDetail'",
+      "missingModuleDefinitions": {
+        "page/agent/agentHotel/skills/hotel/apis/getHotelDetail.js": []
+      },
+      "action": "按 missingModuleDefinitions 中的模块 ID 补齐对应版本代码包；不要用空模块顶替。若其他包中存在定义，核对 require.async 的依赖关系。"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flight/asyncpkgs/pkga/",
+      "target": "page/flight/asyncpkgs/pkga/pages/index",
+      "category": "配置页面未注册",
+      "evidence": "Cannot read properties of undefined (reading 'setChanges')",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flight/asyncpkgs/pkgc/",
+      "target": "page/flight/asyncpkgs/pkgc/pages/index",
+      "category": "配置页面未注册",
+      "evidence": "Cannot read properties of undefined (reading 'setChanges')",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flightcommon/async/",
+      "target": "page/flightcommon/async/pages/index/index",
+      "category": "配置页面未注册",
+      "evidence": "Cannot read properties of undefined (reading 'setChanges')",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flightcommon/hometab/",
+      "target": "page/flightcommon/hometab/pages/index/index",
+      "category": "配置页面未注册",
+      "evidence": "Cannot read properties of undefined (reading 'setChanges')",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/hotel/pages/sky/hotel-list-sse/",
+      "target": "page/hotel/pages/sky/hotel-list-sse/index",
+      "category": "导入代码缺少模块定义",
+      "evidence": "page.evaluate: Error: Uncaught Error: module 'page/config/common/agent-handoff.js' is not defined, require args is '../../../../config/common/agent-handoff.js'\n    at onError (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:1737:45)\n    at runScript (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:1741:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3060:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3008:31)\n    at http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3641:57",
+      "missingModuleDefinitions": {
+        "page/config/common/agent-handoff.js": []
+      },
+      "action": "按 missingModuleDefinitions 中的模块 ID 补齐对应版本代码包；不要用空模块顶替。若其他包中存在定义，核对 require.async 的依赖关系。"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/mergeTrain/subGrab/",
+      "target": "page/mergeTrain/subGrab/grab/book/book",
+      "category": "导入代码缺少模块定义",
+      "evidence": "page.evaluate: Error: Uncaught Error: module 'page/mergeTrain/mergeTraincommon/script/tUtil.js' is not defined, require args is '../../../mergeTraincommon/script/tUtil'\n    at onError (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:1737:45)\n    at runScript (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:1741:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3060:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3008:31)\n    at http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3641:57",
+      "missingModuleDefinitions": {
+        "page/mergeTrain/mergeTraincommon/script/tUtil.js": []
+      },
+      "action": "按 missingModuleDefinitions 中的模块 ID 补齐对应版本代码包；不要用空模块顶替。若其他包中存在定义，核对 require.async 的依赖关系。"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/train/12306/",
+      "target": "page/train/12306/setNewPassword/setNewPassword",
+      "category": "配置页面未注册",
+      "evidence": "Cannot read properties of undefined (reading 'setChanges')",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "__wx__/",
+      "target": "__wx__/functional-page",
+      "category": "配置页面未注册",
+      "evidence": "[\"__wx__/open-api-redirecting-page\",\"__wx__/choose-wifi-credential-page\"]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "name": "绿泡泡短剧",
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "category": "配置页面未注册",
+      "evidence": "[\"pages/index/index\",\"pages/feeds/feeds\",\"pages/mine/mine\"]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "name": "绿泡泡短剧",
+      "root": "packages/sub-list/",
+      "target": "packages/sub-list/pages/combine/combine",
+      "category": "配置页面未注册",
+      "evidence": "[\"packages/sub-list/pages/combine/combine\",\"packages/sub-list/pages/calendar/calendar\",\"packages/sub-list/pages/recent/recent\",\"packages/sub-list/pages/interaction/interaction\",\"packages/sub-list/pages/continue/continue\",\"packages/sub-list/pages/rank/rank\"]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "name": "绿泡泡短剧",
+      "root": "packages/cruise/",
+      "target": "packages/cruise/pages/prizes/prizes",
+      "category": "配置页面未注册",
+      "evidence": "[\"packages/cruise/pages/prizes/prizes\"]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "name": "绿泡泡短剧",
+      "root": "packages/functional/",
+      "target": "packages/functional/pages/search/search",
+      "category": "配置页面未注册",
+      "evidence": "[\"packages/functional/pages/search/search\",\"packages/functional/pages/protocol/protocol\"]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "root": "packageMid/",
+      "target": "packageMid/pages/wechatCoupon/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "root": "packageRecorder/",
+      "target": "packageRecorder/pages/record/stream",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\n[object Object]\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "root": "packageSuxiaotuan/",
+      "target": "packageSuxiaotuan/pages/tuike/quan/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "root": "__wx__/",
+      "target": "__wx__/functional-page",
+      "category": "配置页面未注册",
+      "evidence": "[\"__wx__/open-api-redirecting-page\",\"__wx__/choose-wifi-credential-page\"]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx73247c7819d61796",
+      "name": "京东快递",
+      "root": "__wx__/",
+      "target": "__wx__/functional-page",
+      "category": "配置页面未注册",
+      "evidence": "[object Object]\n[object Object]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx799d4d93a341b368",
+      "name": "去哪儿",
+      "root": "pages/travel/",
+      "target": "pages/travel/index/index",
+      "category": "导入代码缺少模块定义",
+      "evidence": "page.evaluate: Error: Uncaught Error: module 'common/utils/date/math.js' is not defined, require args is '../../../common/utils/date/math'\n    at onError (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {
+        "common/utils/date/math.js": []
+      },
+      "action": "按 missingModuleDefinitions 中的模块 ID 补齐对应版本代码包；不要用空模块顶替。若其他包中存在定义，核对 require.async 的依赖关系。"
+    },
+    {
+      "appid": "wx7bb576902363f4ff",
+      "name": "当当购物",
+      "root": "pages/security/",
+      "target": "pages/security/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/order_center/detail/",
+      "target": "pages/order_center/detail/index",
+      "category": "框架初始化依赖",
+      "evidence": "page.evaluate: Error: Uncaught Error: globalThis.__taroRegisterRecursiveComponent is not a function\n    at onError (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "追踪完整堆栈和框架引导文件，核对依赖初始化与冷加载顺序；补宿主兼容或缺失引导代码，不能伪造全局对象。"
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/order_center/list/",
+      "target": "pages/order_center/list/index",
+      "category": "框架初始化依赖",
+      "evidence": "page.evaluate: Error: Uncaught Error: globalThis.__taroRegisterRecursiveComponent is not a function\n    at onError (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "追踪完整堆栈和框架引导文件，核对依赖初始化与冷加载顺序；补宿主兼容或缺失引导代码，不能伪造全局对象。"
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/order_center/shared-async/",
+      "target": "pages/order_center/shared-async/index",
+      "category": "配置页面未注册",
+      "evidence": "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'\nCannot read properties of undefined (reading 'limiter')\n接口返回错误:[object Object]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/content/",
+      "target": "pages/content/mnvideo/pages/index/index",
+      "category": "配置页面未注册",
+      "evidence": "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'\nCannot read properties of undefined (reading 'limiter')\n接口返回错误:[object Object]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/common-components-2/",
+      "target": "pages/common-components-2/count-down/count-down",
+      "category": "配置页面未注册",
+      "evidence": "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'\nCannot read properties of undefined (reading 'limiter')\nCannot read properties of null (reading '_bccd_taskId')\n接口返回错误:[object Object]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/hourly_lbs/",
+      "target": "pages/hourly_lbs/hourly_lbs",
+      "category": "配置页面未注册",
+      "evidence": "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'\nCannot read properties of undefined (reading 'limiter')\n接口返回错误:[object Object]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/common-js-lib/",
+      "target": "pages/common-js-lib/hourly_order/hourly_order",
+      "category": "配置页面未注册",
+      "evidence": "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'\nCannot read properties of undefined (reading 'limiter')\n接口返回错误:[object Object]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/jdwebm/",
+      "target": "pages/jdwebm/index",
+      "category": "配置页面未注册",
+      "evidence": "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'\nCannot read properties of undefined (reading 'limiter')\n接口返回错误:[object Object]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "__wx__/",
+      "target": "__wx__/functional-page",
+      "category": "配置页面未注册",
+      "evidence": "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'\nCannot read properties of undefined (reading 'limiter')\n接口返回错误:[object Object]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/hotStartup/",
+      "target": "asyncPackages/hotStartup/pages/empty/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught Error: module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'\n    at onError (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {
+        "asyncPackages/hotStartup/9e6c.js": [
+          "asyncPackages/hotStartup/app-service.js"
+        ]
+      },
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/hotStartupSecond/",
+      "target": "asyncPackages/hotStartupSecond/pages/empty/index",
+      "category": "配置页面未注册",
+      "evidence": "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/coldStartup/",
+      "target": "asyncPackages/coldStartup/pages/empty/index",
+      "category": "配置页面未注册",
+      "evidence": "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wx9df7443125e6f01a",
+      "name": "转转",
+      "root": "subPages/post/",
+      "target": "subPages/post/post",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: (0 , m.typeCheck) is not a function\n    at onError (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wxb8c24a764d1e1e6d",
+      "name": "七鲜超市",
+      "root": "pages/jdwebm/",
+      "target": "pages/jdwebm/index",
+      "category": "配置页面未注册",
+      "evidence": "[object Object]\n[object Object]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wxca1fe42a16552094",
+      "name": "京喜（京喜自营）",
+      "root": "async-lib/",
+      "target": "async-lib/index",
+      "category": "配置页面未注册",
+      "evidence": "[object Object]\n[object Object]\n11",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "gnc/",
+      "target": "gnc/pages/asked/index",
+      "category": "框架初始化依赖",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:49:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:177:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:149:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/gnc/app-service.js:21904:107)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:155:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
+      "missingModuleDefinitions": {},
+      "action": "追踪完整堆栈和框架引导文件，核对依赖初始化与冷加载顺序；补宿主兼容或缺失引导代码，不能伪造全局对象。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "waimai-mt-sub-101/",
+      "target": "waimai-mt-sub-101/packages/preview/preview",
+      "category": "框架初始化依赖",
+      "evidence": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "追踪完整堆栈和框架引导文件，核对依赖初始化与冷加载顺序；补宿主兼容或缺失引导代码，不能伪造全局对象。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "mobikeDynamic/",
+      "target": "mobikeDynamic/pages/card_sale/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined\nundefined\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nundefined\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "mobike/",
+      "target": "mobike/pages/casher/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined\nundefined\nundefined\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nundefined\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\n[mt-weapp-request failed]: https://pike-lb.dianping.com/loadbalanceV2, Cannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nundefined\nundefined\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo/",
+      "target": "zhenguo/wp-h5-pages/pages/h5/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo-component-filter/",
+      "target": "zhenguo-component-filter/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:49:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:177:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:149:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/zhenguo-component-filter/app-service.js:14:20)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:155:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo-component-product/",
+      "target": "zhenguo-component-product/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:49:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:177:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:149:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/zhenguo-component-product/app-service.js:12:20)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:155:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo-component-booking/",
+      "target": "zhenguo-component-booking/index",
+      "category": "配置页面未注册",
+      "evidence": "Cannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "waimai-mt-sub-1/",
+      "target": "waimai-mt-sub-1/packages/preview/preview",
+      "category": "框架初始化依赖",
+      "evidence": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "追踪完整堆栈和框架引导文件，核对依赖初始化与冷加载顺序；补宿主兼容或缺失引导代码，不能伪造全局对象。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sub_medicine4/",
+      "target": "sub_medicine4/medicine4/pages/msc/store-search-v2/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught Error: module 'sub_medicine4/medicine4/sub-packages/channel/global-search/sub-pages/guide/components/search-message-toast/index.js' is not defined, require args is './sub-pages/guide/components/search-message-toast/index.js'\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {
+        "sub_medicine4/medicine4/sub-packages/channel/global-search/sub-pages/guide/components/search-message-toast/index.js": [
+          "sub_medicine4/app-service.js"
+        ]
+      },
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-main/",
+      "target": "sgmsc-sub-main/pages/index/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-1/",
+      "target": "sgmsc-sub-1/pages/detail-pop/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:49:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:177:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:149:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/sgmsc-sub-1/app-service.js:597:797)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:155:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-2/",
+      "target": "sgmsc-sub-2/pages/spec-pop/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:49:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:177:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:149:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/sgmsc-sub-2/app-service.js:288:85)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:155:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-3/",
+      "target": "sgmsc-sub-3/sub-packages/trade/bigphoto-preview/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:49:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:177:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:149:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/sgmsc-sub-3/app-service.js:403:174)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:155:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-5/",
+      "target": "sgmsc-sub-5/shopcart/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:49:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:177:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:149:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/sgmsc-sub-5/app-service.js:385:20)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:155:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-6/",
+      "target": "sgmsc-sub-6/async-components/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:49:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:177:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:149:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/sgmsc-sub-6/app-service.js:195:17)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:155:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "hotel-list-sub-packages/",
+      "target": "hotel-list-sub-packages/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'onLoad')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "hotel-poi-list/",
+      "target": "hotel-poi-list/pages/mainlist/index",
+      "category": "框架初始化依赖",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "追踪完整堆栈和框架引导文件，核对依赖初始化与冷加载顺序；补宿主兼容或缺失引导代码，不能伪造全局对象。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "hotel-common/",
+      "target": "hotel-common/hotel-common/index",
+      "category": "配置页面未注册",
+      "evidence": "Cannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "gc/",
+      "target": "gc/pages/deal/dealdetail/dealdetail",
+      "category": "框架初始化依赖",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "追踪完整堆栈和框架引导文件，核对依赖初始化与冷加载顺序；补宿主兼容或缺失引导代码，不能伪造全局对象。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "pepper/",
+      "target": "pepper/pages/activities/join-group-assist-activity/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\n[mt-weapp-request failed]: https://peppermall.meituan.com/api/product/city/list?_ver=4.75.0&platform=3, Cannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')\nCannot read properties of undefined (reading 'openId')",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "mc-one-base/",
+      "target": "mc-one-base/components-extra/index",
+      "category": "框架初始化依赖",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "追踪完整堆栈和框架引导文件，核对依赖初始化与冷加载顺序；补宿主兼容或缺失引导代码，不能伪造全局对象。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/package3/",
+      "target": "vipshop/asyncSub/package3/pages/index/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/zhuque/",
+      "target": "vipshop/asyncSub/zhuque/pages/index/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/mqtt/",
+      "target": "vipshop/asyncSub/mqtt/pages/index/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/goodShopping/",
+      "target": "vipshop/goodShopping/pages/goodShoppingMain/goodShoppingMain",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/checkout/",
+      "target": "vipshop/checkout/pages/pay_page/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/public/",
+      "target": "vipshop/public/pages/lowVersion/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/list/",
+      "target": "vipshop/list/pages/searchList/searchList",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/microProductGoodShop/",
+      "target": "vipshop/microProductGoodShop/pages/microProductGoodShop",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/microProductdetail/",
+      "target": "vipshop/microProductdetail/pages/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/gDiamond/",
+      "target": "vipshop/gDiamond/pages/gDiamond/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/address/",
+      "target": "vipshop/address/pages/address_list/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/debugger/",
+      "target": "vipshop/debugger/pages/preview/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/tmp/",
+      "target": "vipshop/tmp/pages/tmp",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/userEducation/",
+      "target": "vipshop/userEducation/pages/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/customer/",
+      "target": "vipshop/customer/pages/landing/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/livePlayer/",
+      "target": "vipshop/livePlayer/pages/home/home",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/robot/",
+      "target": "vipshop/robot/pages/dnm/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/limitedSubsidy/",
+      "target": "vipshop/limitedSubsidy/pages/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareAction/",
+      "target": "vipshop/shareAction/pages/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/complaint/",
+      "target": "vipshop/shareActivity/complaint/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/subBrowerTask/",
+      "target": "vipshop/shareActivity/subBrowerTask/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/shareAct/",
+      "target": "vipshop/shareActivity/shareAct/pages/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/redPackCoverTask/",
+      "target": "vipshop/shareActivity/redPackCoverTask/pages/home/home",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/redPackCoverV2/",
+      "target": "vipshop/shareActivity/redPackCoverV2/pages/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/redPackCoverQun/",
+      "target": "vipshop/shareActivity/redPackCoverQun/pages/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/outlet/",
+      "target": "vipshop/outlet/pages/index/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/liveAsync/",
+      "target": "vipshop/liveAsync/pages/liveSearch/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/candy/",
+      "target": "vipshop/candy/pages/home/home",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/inviteEarnV2/",
+      "target": "vipshop/shareActivity/inviteEarnV2/pages/home/home",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/oldBringNewV2/",
+      "target": "vipshop/shareActivity/oldBringNewV2/pages/home/home",
+      "category": "页面执行或渲染异常",
+      "evidence": "null\nnull",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/groupWelfareCenter/",
+      "target": "vipshop/shareActivity/groupWelfareCenter/pages/home/home",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\ndefaultGetLoginCodeFail\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/communityBuy/",
+      "target": "vipshop/communityBuy/pages/shop/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/cartShare/",
+      "target": "vipshop/shareActivity/cartShare/pages/fight/fight",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "miniprogram_npm/@wxnpm/wx-img-clipper/",
+      "target": "miniprogram_npm/@wxnpm/wx-img-clipper/clipper",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/jimei/",
+      "target": "vipshop/jimei/pages/index/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/wxk/",
+      "target": "vipshop/wxk/pages/index/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/gdTradeUnion/",
+      "target": "vipshop/gdTradeUnion/pages/index/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/awardStepBack/",
+      "target": "vipshop/shareActivity/awardStepBack/pages/home/home",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/posterLogin/",
+      "target": "vipshop/shareActivity/posterLogin/pages/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/fdsPage/",
+      "target": "vipshop/shareActivity/fdsPage/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/faceDetect/",
+      "target": "vipshop/faceDetect/pages/home/home",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/myAssets/",
+      "target": "vipshop/myAssets/pages/myAssets/myAssets",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/shareGetCoupon/",
+      "target": "vipshop/shareActivity/shareGetCoupon/pages/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/productWish/",
+      "target": "vipshop/shareActivity/productWish/pages/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/main/",
+      "target": "vipshop/main/channel/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/goodSaveMoney/",
+      "target": "vipshop/goodSaveMoney/pages/main/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/carbonPlatform/",
+      "target": "vipshop/carbonPlatform/pages/getWxRunPage/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/studentVerify/",
+      "target": "vipshop/studentVerify/pages/verifyPage/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/present/",
+      "target": "vipshop/present/pages/receivePresent/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/aftersale/",
+      "target": "vipshop/aftersale/pages/changeReturn/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/multiTrigger/",
+      "target": "vipshop/multiTrigger/pages/multiTrigger/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/surprice/",
+      "target": "vipshop/surprice/pages/preview/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/productDetailAsync/",
+      "target": "vipshop/productDetailAsync/pages/index/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "skills/",
+      "target": "skills/pages/index/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "independent/",
+      "target": "independent/pages/anniversary/index",
+      "category": "页面执行或渲染异常",
+      "evidence": "undefined\nundefined",
+      "missingModuleDefinitions": {},
+      "action": "按 pageErrors 的具体堆栈检查组件、引擎和原生 API；当前不能仅凭注册成功判定页面可用。"
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "root": "pages/focus_service/",
+      "target": "pages/focus_service/index",
+      "category": "业务脚本的自由变量异常",
+      "evidence": "page.evaluate: Error: Uncaught ReferenceError: app is not defined\n    at onError (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "检查报错位置的 app 变量定义及其编译来源；当前备份代码直接引用未声明变量。需匹配完整构建或修复业务源码后重新打包。"
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "root": "pages/help_home/",
+      "target": "pages/help_home/help_log",
+      "category": "业务脚本的自由变量异常",
+      "evidence": "page.evaluate: Error: Uncaught ReferenceError: app is not defined\n    at onError (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "检查报错位置的 app 变量定义及其编译来源；当前备份代码直接引用未声明变量。需匹配完整构建或修复业务源码后重新打包。"
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "category": "配置页面未注册",
+      "evidence": "Cannot read properties of undefined (reading 'params')\n[object Object]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "pintuan-order/",
+      "target": "pintuan-order/pagesOrder/pages/comfirmOrder/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'toLowerCase')\n    at onError (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "pages-pintuan/",
+      "target": "pages-pintuan/pagesMain/pages/home/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'toLowerCase')\n    at onError (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "elecheck/",
+      "target": "elecheck/pages/index",
+      "category": "配置页面未注册",
+      "evidence": "Cannot read properties of undefined (reading 'params')\n[object Object]",
+      "missingModuleDefinitions": {},
+      "action": "核对 missingRegistrations 对应源代码，区分条件注册、占位路由、遗漏文件和依赖时序；不自动添加假 Page。"
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "ele-order-detail/",
+      "target": "ele-order-detail/pages/index/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading '__moduleCache__')\n    at onError (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "ele-cmp/",
+      "target": "ele-cmp/pages/index/index",
+      "category": "入口执行或路由失败",
+      "evidence": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading '__moduleCache__')\n    at onError (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {},
+      "action": "检查 error、navigation、injection 与加载集合，定位首次异常并补完整依赖，然后重测该冷加载单元。"
+    }
+  ]
+}

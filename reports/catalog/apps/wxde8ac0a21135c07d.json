@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:33:19.944Z",
+  "checkedAt": "2026-12-09T07:53:05.776Z",
   "appid": "wxde8ac0a21135c07d",
   "name": "美团",
   "version": "1599",
@@ -94,10 +94,6 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -149,6 +145,13 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
@@ -290,6 +293,13 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -342,8 +352,8 @@
         "app-service.js",
         "async-common/app-service.js",
         "promotion-h5/app-service.js",
-        "mtpt-async/app-service.js",
-        "debug-panel/app-service.js"
+        "debug-panel/app-service.js",
+        "mtpt-async/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -362,7 +372,8 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')"
+        "Cannot read properties of undefined (reading 'openId')",
+        "[mt-weapp-request failed]: https://portal-portm.sankuai.com/weapp/test/ip, request:fail request:fail getaddrinfo ENOTFOUND portal-portm.sankuai.com"
       ],
       "missingModuleDefinitions": {}
     },
@@ -421,6 +432,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
@@ -580,7 +594,7 @@
       "routes": 13,
       "file": "gnc/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:41:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:91:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:63:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/gnc/app-service.js:21902:107)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:69:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:49:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:177:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:149:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/gnc/app-service.js:21904:107)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:155:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
       "missingModuleDefinitions": {}
     },
     {
@@ -645,7 +659,6 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Framework inner error (expect END descriptor with depth 0 but get FLOW_ALLOC_NODE_ID)",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -656,6 +669,7 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
+        "Framework inner error (expect END descriptor with depth 0 but get FLOW_ALLOC_NODE_ID)",
         "[mt-weapp-request failed]: https://web.meituan.com/novel/homepage/guesslike, Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -733,34 +747,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "lancer-async/",
-      "routes": 0,
-      "file": "lancer-async/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 0,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "async-common/app-service.js",
-        "promotion-h5/app-service.js",
-        "lancer-async/app-service.js",
-        "mtpt-async/app-service.js"
-      ],
-      "injection": {
-        "errMsg": "injectSubPackages:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "index/pages/w/",
       "target": "index/pages/w/a/h5",
       "routes": 9,
@@ -797,6 +783,38 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "lancer-async/",
+      "routes": 0,
+      "file": "lancer-async/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "lancer-async/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "movie/",
       "target": "movie/pages/home/index",
       "routes": 14,
@@ -817,43 +835,13 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "未登录",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://api.maoyan.com/mmdb/floor/tab.json?ci=1&clientType=wechat_small_program&channelId=30000&uuid=1a2594b1e2dc8-158b381eacb3f0-0-0-1a2594b1e2dc8&version=1, Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://wx.maoyan.com/proxy/api/position/detail?ci=1&gpsCi=1&clientType=wechat_small_program&channelId=30000&uuid=1a2594b1e2dc8-158b381eacb3f0-0-0-1a2594b1e2dc8&positionIds=1378&cinemaId=&movieId=, Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://api.maoyan.com/operation/v2/queryAd.json?ci=1&gpsCi=1&clientType=wechat_small_program&channelId=30000&uuid=1a2594b1e2dc8-158b381eacb3f0-0-0-1a2594b1e2dc8, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "mtpt-async/",
-      "routes": 0,
-      "file": "mtpt-async/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 0,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "async-common/app-service.js",
-        "promotion-h5/app-service.js",
-        "mtpt-async/app-service.js"
-      ],
-      "injection": {
-        "errMsg": "injectSubPackages:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
+        "[mt-weapp-request failed]: https://api.maoyan.com/mmdb/floor/tab.json?ci=1&clientType=wechat_small_program&channelId=30000&uuid=1a259cb1682c8-190597540a0bc1-0-0-1a259cb1682c8&version=1, Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
@@ -897,6 +885,30 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "mtpt-async/",
+      "routes": 0,
+      "file": "mtpt-async/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "my-coupon/",
       "target": "my-coupon/pages/coupons/coupons",
       "routes": 2,
@@ -922,14 +934,7 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of null (reading 'unionId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
@@ -977,8 +982,8 @@
         "app-service.js",
         "async-common/app-service.js",
         "promotion-h5/app-service.js",
-        "powerbank/app-service.js",
-        "mtpt-async/app-service.js"
+        "mtpt-async/app-service.js",
+        "powerbank/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1067,10 +1072,6 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -1135,13 +1136,6 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -1423,13 +1417,6 @@
       "runtimeErrors": [
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -1479,7 +1466,7 @@
       "routes": 5,
       "file": "waimai-mt-sub-101/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3616:57",
+      "error": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
       "missingModuleDefinitions": {}
     },
     {
@@ -1509,7 +1496,6 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -1587,38 +1573,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "transit/",
-      "target": "transit/index",
-      "routes": 3,
-      "file": "transit/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 3,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "async-common/app-service.js",
-        "promotion-h5/app-service.js",
-        "transit/app-service.js",
-        "mtpt-async/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "waimai-mt-sub-107/",
       "target": "waimai-mt-sub-107/packages/machpro-restaurant-template/index",
       "routes": 1,
@@ -1654,12 +1608,48 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "transit/",
+      "target": "transit/index",
+      "routes": 3,
+      "file": "transit/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "transit/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -1835,8 +1825,8 @@
         "app-service.js",
         "async-common/app-service.js",
         "promotion-h5/app-service.js",
-        "mtpt-async/app-service.js",
         "waimai-bargain-sub1/app-service.js",
+        "mtpt-async/app-service.js",
         "waimai-bargain-sub3/app-service.js"
       ],
       "navigation": {
@@ -1845,8 +1835,6 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -1876,6 +1864,12 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -1925,8 +1919,6 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -1967,12 +1959,11 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "undefined",
-        "undefined",
-        "undefined",
         "[mt-weapp-request failed]: https://pike-lb.dianping.com/loadbalanceV2, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "undefined",
+        "undefined",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -2045,15 +2036,8 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')"
+        "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
     },
@@ -2063,7 +2047,7 @@
       "routes": 16,
       "file": "zhenguo/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3616:57",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
       "missingModuleDefinitions": {}
     },
     {
@@ -2091,7 +2075,12 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'perf')"
+        "Cannot read properties of undefined (reading 'perf')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
     },
@@ -2101,7 +2090,7 @@
       "routes": 1,
       "file": "zhenguo-component-filter/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:41:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:91:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:63:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/zhenguo-component-filter/app-service.js:12:20)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:69:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:49:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:177:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:149:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/zhenguo-component-filter/app-service.js:14:20)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:155:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
       "missingModuleDefinitions": {}
     },
     {
@@ -2110,7 +2099,7 @@
       "routes": 1,
       "file": "zhenguo-component-product/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:41:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:91:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:63:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/zhenguo-component-product/app-service.js:10:20)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:69:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:49:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:177:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:149:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/zhenguo-component-product/app-service.js:12:20)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:155:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
       "missingModuleDefinitions": {}
     },
     {
@@ -2140,13 +2129,6 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -2157,7 +2139,7 @@
       "routes": 5,
       "file": "waimai-mt-sub-1/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3616:57",
+      "error": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
       "missingModuleDefinitions": {}
     },
     {
@@ -2177,8 +2159,8 @@
         "waimai-mt-sub-7/app-service.js",
         "waimai-mt-sub-6/app-service.js",
         "waimai-mt-sub-13/app-service.js",
-        "mtpt-async/app-service.js",
-        "waimai-mt-sub-9/app-service.js"
+        "waimai-mt-sub-9/app-service.js",
+        "mtpt-async/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -2195,16 +2177,15 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
@@ -2229,8 +2210,7 @@
         "waimai-mt-sub-6/app-service.js",
         "waimai-mt-sub-13/app-service.js",
         "waimai-mt-sub-9/app-service.js",
-        "mtpt-async/app-service.js",
-        "touchmatrix/app-service.js"
+        "mtpt-async/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -2248,16 +2228,9 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+        "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
     },
@@ -2287,6 +2260,7 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -2396,16 +2370,9 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
@@ -2460,6 +2427,7 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -2500,15 +2468,15 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
@@ -2551,15 +2519,19 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')",
+        "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=undefined&ci=&isAll=true&app=waimai_program&version_name=10.48.01&platform=PC, Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
     },
@@ -2599,12 +2571,12 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -2654,15 +2626,14 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -2685,8 +2656,8 @@
         "waimai-mt-sub-7/app-service.js",
         "waimai-mt-sub-6/app-service.js",
         "waimai-mt-sub-13/app-service.js",
-        "waimai-mt-sub-9/app-service.js",
-        "mtpt-async/app-service.js"
+        "mtpt-async/app-service.js",
+        "waimai-mt-sub-9/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -2701,14 +2672,14 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -2755,57 +2726,15 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "waimai-mt-sub-13/",
-      "target": "waimai-mt-sub-13/packages/waimai-selfpick-map/pages/map/map",
-      "routes": 2,
-      "file": "waimai-mt-sub-13/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 2,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "async-common/app-service.js",
-        "promotion-h5/app-service.js",
-        "waimai-mt-sub-13/app-service.js",
-        "waimai-mt/app-service.js",
-        "waimai-mt-sub-4/app-service.js",
-        "waimai-mt-sub-7/app-service.js",
-        "waimai-mt-sub-6/app-service.js",
-        "waimai-mt-sub-9/app-service.js",
-        "mtpt-async/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
@@ -2848,6 +2777,40 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "waimai-mt-sub-13/",
+      "target": "waimai-mt-sub-13/packages/waimai-selfpick-map/pages/map/map",
+      "routes": 2,
+      "file": "waimai-mt-sub-13/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "waimai-mt-sub-13/app-service.js",
+        "waimai-mt/app-service.js",
+        "waimai-mt-sub-4/app-service.js",
+        "waimai-mt-sub-7/app-service.js",
+        "waimai-mt-sub-6/app-service.js",
+        "waimai-mt-sub-9/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "gc-newdeal-skyline/",
       "target": "gc-newdeal-skyline/pages/detail/index",
       "routes": 1,
@@ -2868,7 +2831,6 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -3010,8 +2972,8 @@
         "app-service.js",
         "async-common/app-service.js",
         "promotion-h5/app-service.js",
-        "service-retail-poi/app-service.js",
-        "mtpt-async/app-service.js"
+        "mtpt-async/app-service.js",
+        "service-retail-poi/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -3019,7 +2981,6 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -3041,70 +3002,12 @@
       "routes": 2,
       "file": "sub_medicine4/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught Error: module 'sub_medicine4/medicine4/sub-packages/channel/global-search/sub-pages/guide/components/search-message-toast/index.js' is not defined, require args is './sub-pages/guide/components/search-message-toast/index.js'\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3616:57",
+      "error": "page.evaluate: Error: Uncaught Error: module 'sub_medicine4/medicine4/sub-packages/channel/global-search/sub-pages/guide/components/search-message-toast/index.js' is not defined, require args is './sub-pages/guide/components/search-message-toast/index.js'\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
       "missingModuleDefinitions": {
         "sub_medicine4/medicine4/sub-packages/channel/global-search/sub-pages/guide/components/search-message-toast/index.js": [
           "sub_medicine4/app-service.js"
         ]
       }
-    },
-    {
-      "root": "sub_medicine_pages/",
-      "target": "sub_medicine_pages/medicine/pages/msc/activities-collection/index",
-      "routes": 44,
-      "file": "sub_medicine_pages/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 44,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "async-common/app-service.js",
-        "promotion-h5/app-service.js",
-        "sub_medicine_pages/app-service.js",
-        "waimai-mt/app-service.js",
-        "waimai-mt-sub-4/app-service.js",
-        "waimai-mt-sub-7/app-service.js",
-        "waimai-mt-sub-6/app-service.js",
-        "waimai-mt-sub-13/app-service.js",
-        "mtpt-async/app-service.js",
-        "waimai-mt-sub-9/app-service.js",
-        "sub_medicine2/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "[object Object]",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "[object Object]",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')"
-      ],
-      "missingModuleDefinitions": {}
     },
     {
       "root": "sub_medicine3/",
@@ -3162,6 +3065,65 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "sub_medicine_pages/",
+      "target": "sub_medicine_pages/medicine/pages/msc/activities-collection/index",
+      "routes": 44,
+      "file": "sub_medicine_pages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 44,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "sub_medicine_pages/app-service.js",
+        "waimai-mt/app-service.js",
+        "waimai-mt-sub-4/app-service.js",
+        "waimai-mt-sub-7/app-service.js",
+        "waimai-mt-sub-6/app-service.js",
+        "waimai-mt-sub-13/app-service.js",
+        "mtpt-async/app-service.js",
+        "waimai-mt-sub-9/app-service.js",
+        "sub_medicine2/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "[object Object]",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "[object Object]",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')",
+        "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "sub_medicine2/",
       "target": "sub_medicine2/medicine2/pages/wmp/drug-poi/poi",
       "routes": 27,
@@ -3194,10 +3156,6 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -3226,6 +3184,41 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "offline-promotion/",
+      "target": "offline-promotion/pages/index/index",
+      "routes": 1,
+      "file": "offline-promotion/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mtpt-async/app-service.js",
+        "offline-promotion/app-service.js",
+        "offline-promotion-independent/app-service.js",
+        "mt-mp-component/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -3275,45 +3268,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "offline-promotion/",
-      "target": "offline-promotion/pages/index/index",
-      "routes": 1,
-      "file": "offline-promotion/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "async-common/app-service.js",
-        "promotion-h5/app-service.js",
-        "offline-promotion/app-service.js",
-        "mtpt-async/app-service.js",
-        "offline-promotion-independent/app-service.js",
-        "account/account-ext/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "offline-promotion-independent/",
       "target": "offline-promotion-independent/pages/index/index",
       "routes": 3,
@@ -3327,8 +3281,8 @@
         "promotion-h5/app-service.js",
         "offline-promotion-independent/app-service.js",
         "mtpt-async/app-service.js",
-        "account/account-ext/app-service.js",
-        "mt-mp-component/app-service.js"
+        "mt-mp-component/app-service.js",
+        "account/account-ext/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -3395,7 +3349,7 @@
       "routes": 28,
       "file": "sgmsc-sub-main/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3616:57",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
       "missingModuleDefinitions": {}
     },
     {
@@ -3427,17 +3381,17 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "获取openId失败",
-        "[mt-weapp-request failed]: https://itrip.meituan.com/freetour/api/ad/common?source=weChat_mt&client=weapp&feclient=lvyou_web&sourceKey=red_envelope_index_buoy&token=&selectedCityId=1&uuid=&version=10.6.4&_token=eJxdi0tvgzAQhP%252FLni0FsMGA1AME0jgPUCkiL%252BWQYoQoj0Cw2oaq%252F72O4FBVGu23M7vzDTfGwVYQiB5slVoGtQihRCMagvR%252FRhC83RIP7BOmOjJV7fwIIulPqqrpSCPYOKO%252Fu0akHl9MPoEo0jITs%252FaSZ%252F2saHj2NU5AMLrxUgspkK06li3JcuJlopjYF3kDNmSrT3H3%252FHXuOVuXzykP8%252BuifxGlHpBivalzJRGtjxMs6CIYjDjduYnpzpX3cgiPRdW6sXIQVWN1e2vbrWJn%252BbF8ZhE3CzbsN8quS3gZ3Y%252BH1zq8BxUL%252FLTGcaBj3XFSnxnXJ%252Fj5BTExYLQ%253D&os=iphone, Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://itrip.meituan.com/volga/api/v1/applet/trip/cate/menu?source=weChat_mt&client=weapp&feclient=lvyou_web&cityId=1&version=9.8.0&_token=eJxdi1sLgkAQhf%252FLPC%252Forqubgg9CPWwZSV4IoodSExGlnKWL0X9vQx8iOMw358ycF%252FSyAM8koBA8KlxHuJwLzjgjkP9lts5OfTYHb28Jm8woO3yDrfZ7SplNGLecA%252FndGdf6fkn9BKrOm1IZl2NVolF3RfkYJxAY3XhplRboVpvolmYz8ThRTcS66sCDcvlIYuR4PW%252FXmGTpasZvYXrZqJhGRW7LUHZRmC36%252BGleBxwiFLsU3WBIAxmsLXMzv%252Fs%252BvD%252FOa00v&os=iphone, Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://itrip.meituan.com/volga/api/applet/trip/poi/select/areas?source=weChat_mt&client=weapp&feclient=lvyou_web&selectedCityId=1&cateId=-1&_token=eJxdi0sLwjAQhP%252FLngM26dbagodiReqjojFFKB40rVKioiaKD%252FzvRtqDCMN%252BO7M7L7gkBYQOAaMhpH7Q9gNEHxkyAvIv85DA5pLFEOau75EOZatvMLc%252Bp5R5hKHbXpHfnaHV9yuxT2AqqUrTOq13pW5Vx6K81xMI1K6%252BHIwV2NZhYVuWquG6oWmoq90RQiiH9wVXqPk2m%252BhC0Kxnpk%252BxT8dqn0qJ%252BjzjoyhaPjheuWDuWHjOs69ulXSuIhqkURw4XXh%252FANBWTOo%253D&os=iphone, Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://itrip.meituan.com/aes/applet/trip/home/cate?source=weChat_mt&client=iphone&feclient=lvyou_web&cityId=1&userid=&uuid=1a2594bda67c8-177065d8b557ab-0-0-1a2594bda67c8&requestFrom=zby&version=9.5.0&_token=eJxdi91ugkAQhd9lbruJ7LqwSuKFWNsCRuRHBI0XgBtCCIjLVq1N371r9KJpcjLfnDNzvkHYBzA1BLIHE7OxwcaUMkooQVD8y3QDQS7iVzB3Q6ajESb7exAov8OY6IjQobFHf3dCle5ftnoCWRU1l4MuK3k%252FqNoDvz4mIHi4x6WRSqBaTaRaivWT2ZPyyb4qWzCBO9f4q9bc8jb1fe%252BdfTrVoe5CTys2%252Fey44f7ZvqXutGFh2JHlKsmT9iJi1qY3jZdRRLcvwdrN2aa1qvmQ4sV5feaG13vuonG2Y6FLeTJyK87StLGOizjKwxFNMLkcB2%252BRoDiwae7YgRC8TchyNPvoirDILP2yXmorbZ6eTv5kAj%252B%252F%252BlBsvg%253D%253D&os=iphone, Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://itrip.meituan.com/freetour/api/ad/common?source=weChat_mt&client=weapp&feclient=lvyou_web&cityId=1&userid=&uuid=1a2594bda67c8-177065d8b557ab-0-0-1a2594bda67c8&sourceKey=applet_banner%2Capplet_rt%2Capplet_popup&selectedCityId=1&version=7.9.0&_token=eJxdi1tvgkAQhf%252FLvLqJsCyykPRBCmu8gnaxqcYHcBEp9bYgok3%252Fe9foQ9PkZL45Z%252BZ8g%252BwLcDQEVQmObtkdyybEIphgBOt%252FmUkRJHLugbM0LBNRHa%252FuwUz5pa5jE2FidFbo746J0v2rr56gytdFWrWPcZaW7Xwv0uYxAcHDPS67SglUa8dVS7F4Mn6yerLMsz04kA6aeV76w8u1O52F9MvV7InGhrfrmnF%252BijaR4CJr3Ggu02mNaZDE%252Ftjr0XRMefR5KzuHRlbMq7f2dsKCydDzzkIacdHOaGvRCgcLY2RHb%252Bb76ej6e%252BHLIgmCWkiN2V7oL%252Fi0m8qYuL3a3eq9TYufD8xgowE%252Ff%252BhFESYafh3z7AV%252BfgHTdWxy&os=iphone, Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://itrip.meituan.com/volga/api/applet/local/off/site?source=weChat_mt&client=weapp&feclient=lvyou_web&lat=39.908823&lng=116.39747&cityId=1&userid=&uuid=1a2594bda67c8-177065d8b557ab-0-0-1a2594bda67c8&_token=eJxdi0FvgkAQhf%252FLnDeRXRaoJB5IjUQECbBg1XgQpEgQBRZaV9P%252F3jV6aJq8zDfvzbw7dPMDmAqCnoOJjbFujCk1KKEEQfYv0zUEaZdMwdyqhobeMNk9glD6LcZEQ4Sq%252Bg793QmVenzN5RP0ZVbl%252FajZFzkfledDfn1OQPB0z0vdS4Fs1Uy2JKsX9y%252F2L%252FKyOIMJuXNlEae8%252FQw9zpJYKBXnbEWw6ynctb69U%252BqKeFCXLFCUm0%252BW0%252ByaiC%252FfFXjBurhn6ocfvQvnJnC4ENh3s8bjSdy5wSo6Xk5206zrKKqdzZA6s661tWFtb9p1M6vquhn2TpRe7GBeloFVWTdsHQtrMoGfX62Rafs%253D&os=iphone, Cannot read properties of undefined (reading 'openId')",
+        "[mt-weapp-request failed]: https://itrip.meituan.com/freetour/api/ad/common?source=weChat_mt&client=weapp&feclient=lvyou_web&sourceKey=red_envelope_index_buoy&token=&selectedCityId=1&uuid=&version=10.6.4&_token=eJxdi0lvgzAQhf%252FLnC3FYDCL1AME0jgLqBSRTTmkGCHKEghW21D1v9cRHKpKT%252FPNezPvG26Mg40RiB5sxbCoiVWTKio1EKT%252FMwvB2y3xwD4RQ0emop4fQST9SVFUHakaoWf0d1c1qccXk08girTMxKy95Fk%252FKxqefY0TEIxuvNRCCmSrjmVLspx4mSgm9kXegA3Z6lPcPX%252Bde87W5XODh%252Fl10b%252BIUg%252B0Yr2pc5yI1icJEcYiGGic7tzEdOf4vRzCY1G1bowPomqsbm9tu1XsLD%252BWzyziZsGG%252FQbvuoSX0f14eK3De1CxwE9rEgc60R0n9Rm9PsHPLynrYK4%253D&os=iphone, Cannot read properties of undefined (reading 'openId')",
+        "[mt-weapp-request failed]: https://itrip.meituan.com/volga/api/v1/applet/trip/cate/menu?source=weChat_mt&client=weapp&feclient=lvyou_web&cityId=1&version=9.8.0&_token=eJxdi1sLgkAQhf%252FLPC%252ForrdN8EGohy0jyQuB9FBqIaKos3Qx%252Bu9t6EMEh%252FnmnJnzgkEU4OoEJIJLnYXNdcZtymyHQP6XcUbgPKRLcDPDsQin7PgN9spnlDKLMNOwj%252BR3Z6bS90uoJ5BVXpdS607XErWqLcrHNIHA5KZLI5VAtZpYtRTrmaeZciZW1xZcKNePOEIT%252B8t%252Bi3GabLh5C5JuJyMaFrklAtGGQboaoqfejziG6BwSXPhj4gt%252Fa%252Bi75d3z4P0BxRpNJQ%253D%253D&os=iphone, Cannot read properties of undefined (reading 'openId')",
+        "[mt-weapp-request failed]: https://itrip.meituan.com/volga/api/applet/trip/poi/select/areas?source=weChat_mt&client=weapp&feclient=lvyou_web&selectedCityId=1&cateId=-1&_token=eJxdi0sLwjAQhP%252FLngNN0vRhwUNRkfqoaEwRxIOmtZSoqImiFf%252B7kfYgwrDfzuzOC65JDhFGYDREJOj4IaahT6gfIJB%252FWcgQ7K5ZH6K1G3goJHTzDRbWrwmhHqLM9Tfod6fM6vuV2CcwlVSFcc7bstBOdcqLRzMBQeOay9FYgW0dl7ZlqVpuW5qWuipPEEExeiy5Yprvs6nOBcl6ZlaLQzpRh1RKpi9zPo7j1ZOzGxfUnQgP1wN1ryS%252BiXiYxv0O7sL7A8cFTOA%253D&os=iphone, Cannot read properties of undefined (reading 'openId')",
+        "[mt-weapp-request failed]: https://itrip.meituan.com/aes/applet/trip/home/cate?source=weChat_mt&client=iphone&feclient=lvyou_web&cityId=1&userid=&uuid=1a259cbd45cc8-19ca2b12adc5cb-0-0-1a259cbd45cc8&requestFrom=zby&version=9.5.0&_token=eJxdi19vgjAUxb%252FLfR0JtkrbkexhghhhY4II%252FokPjDYOEXG0OnXZd1%252BNPixLTu7vnnPv%252BYZ2xMHuGKAk2Ig%252BEtbBjCBMqAHFv4wRA97b1AV72aWWwRBeXYNY%252ByVC2DJwr0tWxt8d97SuXyP9BKosKqHMfb4W0ix3XJxuEwy4udulVlqgW3WiW5rVnfmd6k5Zrndgg%252FBP6XkzCL4uz69ROKSL0MkGvsxJ5SUN7yeeJ7M4dOdtdu76AR%252Bj48tHMmPrnMtNE3nEEWLItlaw2LoPPKCqrWfeOLOiCeKlOfaUI7AVHso0jX2HkqLO3or9vpGbQ0OHU%252BrG2HdH0%252Fiyk5T1j5%252BndFLNzUNWCfdY8YD0nuDnFwCBa8w%253D&os=iphone, Cannot read properties of undefined (reading 'openId')",
+        "[mt-weapp-request failed]: https://itrip.meituan.com/freetour/api/ad/common?source=weChat_mt&client=weapp&feclient=lvyou_web&cityId=1&userid=&uuid=1a259cbd45cc8-19ca2b12adc5cb-0-0-1a259cbd45cc8&sourceKey=applet_banner%2Capplet_rt%2Capplet_popup&selectedCityId=1&version=7.9.0&_token=eJxdi0FvgkAQhf%252FLXN0EWBCQxINWVCTSAhtbNR50mZoVRARUStP%252F3jV6aJq8zDfvzbxvKL0EHJVAXYGjWT3TVqltatS0CPB%252FmW0T2JWLEThr3eoSW6ObexBJv9Y02iXU0M0N%252BbtTQ%252Br%252B5cknqAVPsVaK7R4rReQJNo8JBB7ucTnWUiBbRyZbkumT2yfrJyuxz8EBnDULUbr%252B4OCG0ZuSiYwhD9MJW039%252BHrzKDYXl4l4xlO%252FpyR4Wnrz0cTGOXWx06UiWKl6U43VjnE8jz7zId7i6MB5G8Y5Z4WyaApMxamMWqGxwC%252Bm7%252Fqgs%252FT9NrLa10C8GKuhGmLatnhh1%252BXY4ng2so9ieyuD%252BS7J0q%252B3sN%252BHn1%252F01m6E&os=iphone, Cannot read properties of undefined (reading 'openId')",
+        "[mt-weapp-request failed]: https://itrip.meituan.com/volga/api/applet/local/off/site?source=weChat_mt&client=weapp&feclient=lvyou_web&lat=39.908823&lng=116.39747&cityId=1&userid=&uuid=1a259cbd45cc8-19ca2b12adc5cb-0-0-1a259cbd45cc8&_token=eJxVi1tvgkAQhf%252FLvLIJ7C5ye7NgDVBDFUSt8YFbEZCVyrZKmv73rpGHNjmZb86ZOd9wcXOwFAS8BwvrpmYoxNAw0XQE2f%252BMKhRBeokdsPZUnyADk8M9WAm%252Fx5hMEFGpdkB%252Fd6IK3b9c8QS8ypqCy11SFr1csby4PSYgeLjHpeVCIFptJFqCzchkJB%252FZVyUDCwrvFg%252B14h%252Bd6XIZzPXNbGCBy1aRM49PSb7zuqAsa6m0U59uza%252FTNS7MkL8bLHTr1Ht5WzcBN43UzvthQZxic2y1qTQMW4%252Fp4eeslvQn5rNExYsuGqrWzZJdla%252FlNW7OZy%252Bxww8F2zSlpmMuXzs19J%252Fh5xeJAWYm&os=iphone, Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')"
+        "Cannot read properties of undefined (reading 'openId')",
+        "获取openId失败"
       ],
       "missingModuleDefinitions": {}
     },
@@ -3447,7 +3401,7 @@
       "routes": 2,
       "file": "sgmsc-sub-1/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:41:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:91:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:63:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/sgmsc-sub-1/app-service.js:595:797)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:69:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:49:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:177:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:149:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/sgmsc-sub-1/app-service.js:597:797)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:155:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
       "missingModuleDefinitions": {}
     },
     {
@@ -3456,7 +3410,7 @@
       "routes": 1,
       "file": "sgmsc-sub-2/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:41:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:91:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:63:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/sgmsc-sub-2/app-service.js:286:85)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:69:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:49:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:177:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:149:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/sgmsc-sub-2/app-service.js:288:85)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:155:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
       "missingModuleDefinitions": {}
     },
     {
@@ -3465,7 +3419,7 @@
       "routes": 15,
       "file": "sgmsc-sub-3/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:41:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:91:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:63:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/sgmsc-sub-3/app-service.js:401:174)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:69:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:49:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:177:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:149:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/sgmsc-sub-3/app-service.js:403:174)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:155:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
       "missingModuleDefinitions": {}
     },
     {
@@ -3474,7 +3428,7 @@
       "routes": 1,
       "file": "sgmsc-sub-5/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:41:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:91:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:63:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/sgmsc-sub-5/app-service.js:383:20)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:69:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:49:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:177:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:149:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/sgmsc-sub-5/app-service.js:385:20)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:155:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
       "missingModuleDefinitions": {}
     },
     {
@@ -3483,7 +3437,7 @@
       "routes": 1,
       "file": "sgmsc-sub-6/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:41:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:91:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:63:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/sgmsc-sub-6/app-service.js:193:17)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:69:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:49:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:177:9)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:149:23)\n    at define.isPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/sgmsc-sub-6/app-service.js:195:17)\n    at Object.apply (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:155:30)\n    at Module._ (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)",
       "missingModuleDefinitions": {}
     },
     {
@@ -3512,24 +3466,8 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://apimobile.meituan.com/citylist/v2/recommend/aggregation?utm_medium=android&utm_term=undefined&version_name=undefined&uuid=1a2594bea41c8-91186ccd41d02-0-0-1a2594bea41c8&sourceBuId=&sourcePageId=&sourcePageName=, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')"
+        "[mt-weapp-request failed]: https://apimobile.meituan.com/citylist/v2/recommend/aggregation?utm_medium=android&utm_term=undefined&version_name=undefined&uuid=1a259cbe2fac8-332fac794f766a-0-0-1a259cbe2fac8&sourceBuId=&sourcePageId=&sourcePageName=, Cannot read properties of undefined (reading 'openId')"
       ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "hotel-poi-list/",
-      "target": "hotel-poi-list/pages/mainlist/index",
-      "routes": 1,
-      "file": "hotel-poi-list/app-service.js",
-      "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3616:57",
       "missingModuleDefinitions": {}
     },
     {
@@ -3538,7 +3476,16 @@
       "routes": 1,
       "file": "hotel-list-sub-packages/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'onLoad')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3616:57",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'onLoad')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "hotel-poi-list/",
+      "target": "hotel-poi-list/pages/mainlist/index",
+      "routes": 1,
+      "file": "hotel-poi-list/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
       "missingModuleDefinitions": {}
     },
     {
@@ -3603,19 +3550,40 @@
       "runtimeErrors": [
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "hotel/",
+      "target": "hotel/mp-pages/pages/search/search",
+      "routes": 41,
+      "file": "hotel/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 41,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "hotel/app-service.js",
+        "mtpt-async/app-service.js",
+        "hotel-common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://apimobile.meituan.com/group/v1/city/latlng/39.908823,116.39747?tag=1, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
@@ -3697,20 +3665,19 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "hotel/",
-      "target": "hotel/mp-pages/pages/search/search",
-      "routes": 41,
-      "file": "hotel/app-service.js",
+      "root": "magicCouponlist/",
+      "target": "magicCouponlist/pages/weapp",
+      "routes": 1,
+      "file": "magicCouponlist/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 41,
+      "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
         "async-common/app-service.js",
         "promotion-h5/app-service.js",
-        "hotel/app-service.js",
-        "mtpt-async/app-service.js",
-        "hotel-common/app-service.js"
+        "magicCouponlist/app-service.js",
+        "mtpt-async/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -3723,8 +3690,14 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
     },
@@ -3751,43 +3724,6 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "magicCouponlist/",
-      "target": "magicCouponlist/pages/weapp",
-      "routes": 1,
-      "file": "magicCouponlist/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "async-common/app-service.js",
-        "promotion-h5/app-service.js",
-        "magicCouponlist/app-service.js",
-        "mtpt-async/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -3879,19 +3815,21 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "group-buy/",
-      "target": "group-buy/pages/index/index",
-      "routes": 1,
-      "file": "group-buy/app-service.js",
+      "root": "mtim-sync/",
+      "target": "mtim-sync/pages/daozong/pages/index/index",
+      "routes": 2,
+      "file": "mtim-sync/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 1,
+      "registeredCount": 2,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
         "async-common/app-service.js",
         "promotion-h5/app-service.js",
-        "group-buy/app-service.js",
-        "mtpt-async/app-service.js"
+        "mtim-sync/app-service.js",
+        "mtim/app-service.js",
+        "mtpt-async/app-service.js",
+        "account/account-ext/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -3915,21 +3853,19 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "mtim-sync/",
-      "target": "mtim-sync/pages/daozong/pages/index/index",
-      "routes": 2,
-      "file": "mtim-sync/app-service.js",
+      "root": "group-buy/",
+      "target": "group-buy/pages/index/index",
+      "routes": 1,
+      "file": "group-buy/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 2,
+      "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
         "async-common/app-service.js",
         "promotion-h5/app-service.js",
-        "mtim-sync/app-service.js",
-        "mtim/app-service.js",
-        "mtpt-async/app-service.js",
-        "account/account-ext/app-service.js"
+        "group-buy/app-service.js",
+        "mtpt-async/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -4020,8 +3956,8 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -4061,7 +3997,11 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
@@ -4098,7 +4038,14 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+        "Cannot read properties of undefined (reading 'openId')",
+        "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
     },
@@ -4202,15 +4149,8 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://i.meituan.com/uts/train/switches, Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://i.meituan.com/uts/train/switches, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')"
+        "[mt-weapp-request failed]: https://i.meituan.com/uts/train/switches, Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
     },
@@ -4237,6 +4177,10 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -4276,6 +4220,10 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -4307,6 +4255,13 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -4317,7 +4272,7 @@
       "routes": 2,
       "file": "gc/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3616:57",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
       "missingModuleDefinitions": {}
     },
     {
@@ -4339,6 +4294,9 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
@@ -4373,11 +4331,11 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://peppermall.meituan.com/api/product/city/list?_ver=4.75.0&platform=3, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -4397,8 +4355,8 @@
         "app-service.js",
         "async-common/app-service.js",
         "promotion-h5/app-service.js",
-        "mtpt-async/app-service.js",
-        "mtmappoi/app-service.js"
+        "mtmappoi/app-service.js",
+        "mtpt-async/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -4523,13 +4481,6 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -4559,6 +4510,13 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -4584,6 +4542,13 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -4623,10 +4588,6 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -4653,6 +4614,14 @@
       "pageErrors": [],
       "runtimeErrors": [
         "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "[mt-weapp-request failed]: https://i.meituan.com/travel/coach/schedules?coachSource=miniprogram%40wap&platform=iphone&utm_campaign=group_wxapp&uuid=1a259cc37bfc8-71b28dc8cf06f8-0-0-1a259cc37bfc8&departureCity=%E6%88%90%E9%83%BD&departureCityCode=&departureStation=&arrivalCity=%E5%B7%B4%E4%B8%AD&arrivalCityCode=&arrivalStation=&departureDateStr=2026-12-09&mtCityId=1, Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -4686,14 +4655,7 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://nib.meituan.com/nib/trade/gift/c/*/gift/skin/queryTemplates/v1?bizCode=&orderId=&uuid=1a2594c42a9c8-1bb20531cdf9a6-0-0-1a2594c42a9c8&lng=116.39747&lat=39.908823&fingerprint=&appletsFingerprint=WX__ver1.2.0_CCCC_6OcnVcWU1tfBNaRIa%2FDMjl6HBBWKTGOk9tgEaoz1x3gVjy%2BdSSEnYzm0L7Pgdjl7n4TjUKxhky8ROovmTSZamBhdq5eoAese2ND9FADVvXL1gPddTXW%2BHu982m0RDT4E9H0Unrtfv7iYpdBv2g2pS9%2FQxUTggJHu%2B48s%2BEpbNYahv0i8ixetNrIRCNQGhTJ5s0mto9U6xBm5CYOaSnoB4swAxI6ewDWRsNM3X7ctww%2FGQ%2F%2FugJHlc8JX7jG6G%2FPbP3uuVnpgLgT9aHaXMCvwU88ualkToTupQHMW5%2BGklNjE%2FuRlxuFKL3rxWZLQFbp2VFqXr6AT12z5LrZMaSDnUMsBZSNfSAWYxvlzHfEk5P1oB2gqQ2ARMtnmAlHm9Fnc1dCpK8emtYRDF9dPkXvL45XwsMMA50YL9%2FldgC6H5U0AxjAoiVpAyEmHukgbABJQ0LpDU52LqiovXswJJkVR%2BldS1biMqBHIE5I%2F6VXWd%2FYr01MX4B%2BnmgHHzXPfjOUF%2Fq2WyHTAPlN6T%2BHipdhk0Ut0%2B03IlJhF%2BiHbdBX04QCQCKQ3wV8kO1hc9tLTIUUVvX5nDKTVNf1MrlvSBjjpNuG%2BFZa4JNEpmibW7B4H9XOkf34NbPFLcdg9qdS8S%2F4YSzXBPentzEapqAfi3WOcfsd4%2FlchSWu9H1lZEDfO63m7CKY6NaGy5HwtW%2FXZFq2h4CXmNWMoyascMrZ9kHy055ZdUdwtKalk7dC8mss4bwqVLzpKmgvGVIfgSVdf02VfoudYEe%2Bi%2BDknc2SWq5op%2BurmKcEzF9aR9JcNdk6fVAf9Dd0OGXXCzdnlWMdpWP2Y01w2Q6RysHgtSLBjuiUXdUX%2BeaHedKRknf6ybu8A%2F1mQn9IzYsFQkDfyLnw8DFVOJPWOzhGHF%2B%2BF5yjCA5RRvpYDcCwSp%2BR1o%2Fz9IRCm3AnT9hA9tZy7j8RoU5Vwzi49%2Fas6EiI4yPt466GqbL1r2feX0oeLUQ96bDHe5eR2W7KTFqGAr6yjuw53vNWcODGXkesPUGP8Io5%2FYPfoKtfx1VLcCZklY%2FExVqHL%2Fo6mi17v1B9pHS1wCSbepV4TnWyK%2FUd%2B73T3AszGzsTC%2FhJqjCfTzhn6lk4Cwd8nph%2FotpvApq%2FGmHluex5YcQ65M9UkgUiBWelgANmPow2ITvElbpTNW0%2FxSVjzTSQkIZU3sJqIppsxybM4e2IBj5smU6nP9Fil71fGHQ%2BX2yys52jHYisi7AuFdVvM9kxvU5qupvW%2FdwtSU5xWU3PFydTT6A6Asmpo54YBP%2F749hKC49lJrI7xdeC%2BbJDhLgzF8wMikfQ1LpCPFL%2BZr%2BZikCOJCGIdVqCl9iKVkCrCwG5ssC26Zh7HEifbjrn8OTf58rut%2B0L6u8OvItpWc2pwD3wS7bmC%2BH5WSHfQuTATwqidHbiqqqg%2Fn9t4fkJRtvEm%2FfaY4KugGqZplFWaR8M7nNhER5LlgT8uFrJGu3hDJ6IZ9rhWvQ6m3%2BQ96Ttkx%2B4f9BmuEao7Z%2BNjTzfjmr1IxO0fDwJEOcm39SLA36oEq7mELcUfkPeS2mKRXqDvMVRmqQ3VfUFxpIKhTOen8ppHbjD1%2B14tA3ADtBPmkKsNSCfpuD4E%2FVW9l4HtZIe93GJvRq0MlKHk5M%2F19cl%2BdAoGWjPElEzG%2BP2CrydH43aPAkSoEiSwKJRDD1Etn3PUaE7cLMrIY%2BxG5cW8NNAXEjiEYFjfUmcC4ns9z8TBXvGvPuY3Nj%2BA8M7I%2BXgAS1SS5B4WLGYkT5zbvYnxhzYWj95JSc4jVFLTYWdrS24RkwV9QN6sW7sDbwNo%2FayQijk5ZSq9WNvCbg3eB3Y0%2FTpwGa6xcWF7%2BA9arWVWwQ9F1F6vv4heySIDy6RHVP%2B8u4bAAxYhs7%2BhMNrIA%2Bz3XDGkzkiVKQbujR7OGvt5Q8%2B9%2BuhCzQj%2BnZS0jhIj8ZXFeBKnvj2j1gV1ooFPlRLzso3h81SZ3hFPDzKuxqHVJYBy70XBRxgvycw57ZluIDQ9twHRVXZEAnfDHU0Smk%2BldvHuJxU4PFdAdC09aAioYvf8FzRoaxXlwB1QxsN7%2BQBPNUKo9Ae9446LuHk%3D&appid=wxde8ac0a21135c07d&openid=&expoid=&platform=mt&devicePlatform=13&version=8.0.50&cts=1796794501080&bizGroup=5, Cannot read properties of undefined (reading 'openId')"
+        "[mt-weapp-request failed]: https://nib.meituan.com/nib/trade/gift/c/*/gift/skin/queryTemplates/v1?bizCode=&orderId=&uuid=1a259cc3c42c8-a3537cd3904c30-0-0-1a259cc3c42c8&lng=116.39747&lat=39.908823&fingerprint=&appletsFingerprint=WX__ver1.2.0_CCCC_6OcnVcWU1tfBNaRIa%2FDMjl6HBBWKTGOk9tgEaoz1x3gVjy%2BdSSEnYzm0L7Pgdjl7n4TjUKxhky8ROovmTSZamBhdq5eoAese2ND9FADVvXL1gPddTXW%2BHu982m0RDT4E9H0Unrtfv7iYpdBv2g2pS9%2FQxUTggJHu%2B48s%2BEpbNYahv0i8ixetNrIRCNQGhTJ5s0mto9U6xBm5CYOaSnoB4swAxI6ewDWRsNM3X7ctww%2FGQ%2F%2FugJHlc8JX7jG6G%2FPbP3uuVnpgLgT9aHaXMCvwU88ualkToTupQHMW5%2BGklNjE%2FuRlxuFKL3rxWZLQFbp2VFqXr6AT12z5LrZMaSDnUMsBZSNfSAWYxvlzHfEk5P1oB2gqQ2ARMtnmAlHm9Fnc1dCpK8emtYRDF9dPkXvL45XwsMMA50YL9%2FldgC6H5U0AxjAoiVpAyEmHukgbABJQ0LpDU52LqiovXswJJkVR%2BldS1biMqBHIE5I%2F6VXWd%2FYr01MX4B%2BnmgHHzXPfjOUF%2Fq2WyHTAPlN6T%2BHipdhk0Ut0%2B03IlJhF%2BiHbdBX04QCQCKQ3wV8kO1hc9tLTIUUVvX5nDKTVNf1MrlvSBjjpNuG%2BFZa4JNEpmibW7B4H9XOkf34NbPFLcdg9qdS8S%2F4YSzXBPentzEapqAfi3WOcfsd4%2FlchSWu9H1lZEDfO63m7CKY6NaGy5HwtW%2FXZFq2h4CXmNWMoyascMrZ9kHy055ZdUdwtKalk7dC8mss4bwqVLzpKmgvGVIfgSVdf02VfoudYEe%2Bi%2BDknc2SWq5op%2BurmKcEzF9aR9JcNdk6fVAf9Dd0OGXXCzdnlWMdpWP2Y01w2Q6RysHgtSLBjuiUXdUX%2BeaHedKRknf6ybu8A%2F1mQn9IzYsFQkDfyLnw8DFVOJPWOzhGHF%2B%2BF5yjCA5RRvpYDcCwSp%2BR1o%2Fz9IRCm3AnT9hA9tZy7j8RoU5Vwzi49%2Fas6EiI4yPt466GqbL1r2feX0oeLUQ96bDHe5eR2W7KTFqGAr6yjuw53vNWcODGXkesPUGP8Io5%2FYPfoKtfx1VLcCZklY%2FExVqHL%2Fo6mi17v1B9pHS1wCSbepV4TnWyK%2FUd%2B73T3AszGzsTC%2FhJqjCfTzhn6lk4Cwd8nph%2FotpvApq%2FGmHluex5YcQ65M9UkgUiBWelgANmPow2ITvElbpTNW0%2FxSVjzTSQkIZU3sJqIppsxybM4e2IBj5smU6nP9Fil71fGHQ%2BX2yys52jHYisi7AuFdVvM9kxvU5qupvW%2FdwtSU5xWU3PFydTT6A6Asmpo54YBP%2F749hKC49lJrI7xdeC%2BbJDhLgzF8wMikfQ1LpCPFL%2BZr%2BZikCOJCGIdVqCl9iKVkCrCwG5ssC26Zh7HEifbjrn8OTf58rut%2B0L6u8OvItpWc2pwD3wS7bmC%2BH5WSHfQuTATwqidHbiqqqg%2Fn9t4fkJRtvEm%2FfaY4KugGqZplFWaR8M7nNhER5LlgT8uFrJGu3hDJ6IZ9rhWvZuJzlu%2FX%2FmN12uHxV7%2F%2FZEx7UbT8FVirLd01KgFKq0O%2B35J%2BbjnGwohSRBNYWFV4IFN5hKWDOSjRqkx5lBCxSRMAcx2su2%2Boy%2FGK%2F9U%2FF1vJCpvJVWcExVqUaRmY1y%2Foksxg8YwcwJAvb3mXbU7jIn%2BMxfXpsvz%2BkZ23GdsCcrgs7hMQYrarPow%2FOnXfl37V9ecRdY6LmfjgsF38K8G%2Frt2Z47nZlOig75%2BchkMPJWFC0ecsg6UIDqo6lnePWvGdE3w02MFD1kjQTioznQqIMK%2FfURZ7%2BJHzw%2BScGkQ5kb6gUToPqPiNesSICDsXtzbtDBOJxEXPBstHhwYLtjS7Yksz1imHN7X0nIIICfAZHUBhx23KoUq%2BixeTL%2BIVm7PUhmtxJihPEXxJhYUkXHnVkgohpMYCGboSE8q859xDIl7du%2Bp%2FTNmg8tqD0v5q4hn5V8HyyHNbrKd7gi%2BPmi%2BBMjGeC5chCE7oNKbZXCiOsfnWNlOFYfAd7iNJB7VK5NINIMGuJYPbt%2FM%2FvQ38FucRjbOUVTt75kdpqFZFXbIqntABibYP81UD4XjgvpJo7qFaoL1GgXX6KrX%2BOUpq5O850c%3D&appid=wxde8ac0a21135c07d&openid=&expoid=&platform=mt&devicePlatform=13&version=8.0.50&cts=1796802888015&bizGroup=5, Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
     },
@@ -4709,8 +4671,8 @@
         "app-service.js",
         "async-common/app-service.js",
         "promotion-h5/app-service.js",
-        "mtpt-async/app-service.js",
-        "group-buy-search/app-service.js"
+        "group-buy-search/app-service.js",
+        "mtpt-async/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -4799,11 +4761,6 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -4829,6 +4786,13 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -4895,15 +4859,15 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of null (reading 'token')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'lng')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -4944,10 +4908,10 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'lng')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -4992,15 +4956,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "mc-one-base/",
-      "target": "mc-one-base/components-extra/index",
-      "routes": 1,
-      "file": "mc-one-base/app-service.js",
-      "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3616:57",
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "gc-business/",
       "target": "gc-business/pages/deal/orderdetail/orderdetail",
       "routes": 4,
@@ -5028,8 +4983,24 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "mc-one-base/",
+      "target": "mc-one-base/components-extra/index",
+      "routes": 1,
+      "file": "mc-one-base/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')\n    at onError (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3657:57",
       "missingModuleDefinitions": {}
     },
     {
@@ -5053,6 +5024,10 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -5157,6 +5132,13 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -5268,10 +5250,6 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -5305,10 +5283,6 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -5325,8 +5299,8 @@
         "app-service.js",
         "async-common/app-service.js",
         "promotion-h5/app-service.js",
-        "paotui/app-service.js",
         "mtpt-async/app-service.js",
+        "paotui/app-service.js",
         "account/account-ext/app-service.js"
       ],
       "navigation": {
@@ -5338,7 +5312,43 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://fe-config.meituan.com/bm/config/c017c16ea316j538di.js, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "acquiring-wxapp/",
+      "target": "acquiring-wxapp/pages/auth/index",
+      "routes": 1,
+      "file": "acquiring-wxapp/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "acquiring-wxapp/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -5393,42 +5403,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "acquiring-wxapp/",
-      "target": "acquiring-wxapp/pages/auth/index",
-      "routes": 1,
-      "file": "acquiring-wxapp/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "async-common/app-service.js",
-        "promotion-h5/app-service.js",
-        "acquiring-wxapp/app-service.js",
-        "mtpt-async/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "magicalmember/",
       "target": "magicalmember/pages/weapp",
       "routes": 1,
@@ -5467,8 +5441,8 @@
         "app-service.js",
         "async-common/app-service.js",
         "promotion-h5/app-service.js",
-        "mtpt-async/app-service.js",
-        "growth-webview/app-service.js"
+        "growth-webview/app-service.js",
+        "mtpt-async/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -5553,14 +5527,7 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "[mt-weapp-request failed]: https://apitrain.meituan.com/transit/persona/city/list?trafficsource=miniprogram%40wap&coachSource=miniprogram%40wap&train_source=miniprogram%40wap&src=kxmb_wx&fromid=kxmb_wx_iphone&platform=iphone&utm_campaign=group_wxapp&utm_medium=iphone&uuid=1a2594c8295c8-1ca83899b93665-0-0-1a2594c8295c8&businessLine=, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')"
+        "[mt-weapp-request failed]: https://apitrain.meituan.com/transit/persona/city/list?trafficsource=miniprogram%40wap&coachSource=miniprogram%40wap&train_source=miniprogram%40wap&src=kxmb_wx&fromid=kxmb_wx_iphone&platform=iphone&utm_campaign=group_wxapp&utm_medium=iphone&uuid=1a259cc7b16c8-95744754d6f250-0-0-1a259cc7b16c8&businessLine=, Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
     },
@@ -5612,8 +5579,8 @@
         "app-service.js",
         "async-common/app-service.js",
         "promotion-h5/app-service.js",
-        "mtpt-async/app-service.js",
         "hotel-roomCard/app-service.js",
+        "mtpt-async/app-service.js",
         "hotel-roomService/app-service.js",
         "hotel-newRoomCard/app-service.js"
       ],
@@ -5642,8 +5609,7 @@
         "async-common/app-service.js",
         "promotion-h5/app-service.js",
         "game-accompany/app-service.js",
-        "mtpt-async/app-service.js",
-        "account/account-ext/app-service.js"
+        "mtpt-async/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -5723,10 +5689,6 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -5835,6 +5797,13 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')"
       ],
       "missingModuleDefinitions": {}
@@ -5901,17 +5870,8 @@
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
         "[mt-weapp-request failed]: https://report.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
-        "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
         "Cannot read properties of undefined (reading 'openId')",
@@ -6007,15 +5967,9 @@
       "mtpt-async/app-service.js"
     ],
     "loaderInstalled": true,
-    "visibleText": "北京\n一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n景点门票\n宠物\n结婚/摄影\n租房/短租\n亲子/乐园\n火车/机票\n买酒\n游泳/健身\n汽车票\n养车/用车\n蔬菜水果\n答题领红包\n母婴服务\n免费领鸡蛋\n家居装修\n周边游\n学习培训\n免费看小说\n娱乐大厅\n借钱\n努力加载中...\n袋鼠饱饱\n我的",
+    "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
     "visibleMedia": 0,
     "runtimeErrors": [
-      "Cannot read properties of undefined (reading 'openId')",
-      "Cannot read properties of undefined (reading 'openId')",
-      "Cannot read properties of undefined (reading 'openId')",
-      "Cannot read properties of undefined (reading 'openId')",
-      "Cannot read properties of undefined (reading 'openId')",
-      "Cannot read properties of undefined (reading 'openId')",
       "Cannot read properties of undefined (reading 'openId')",
       "Cannot read properties of undefined (reading 'openId')",
       "Cannot read properties of undefined (reading 'openId')",
@@ -6030,7 +5984,7 @@
     "passed": 1737,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:35:24.675Z",
+  "completedAt": "2026-12-09T07:55:11.315Z",
   "archiveSHA256": "6bcd1e70e37460dbb3f808145344342a4dc17e4f409e9b65850293f12f937719",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

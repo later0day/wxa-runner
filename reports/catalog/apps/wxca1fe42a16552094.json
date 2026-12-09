@@ -1,58 +1,10 @@
 {
-  "checkedAt": "2026-12-09T06:11:51.848Z",
+  "checkedAt": "2026-12-09T07:52:39.951Z",
   "appid": "wxca1fe42a16552094",
   "name": "京喜（京喜自营）",
   "version": "799",
   "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
   "packages": [
-    {
-      "root": "async-lib/",
-      "target": "async-lib/index",
-      "routes": 1,
-      "file": "async-lib/app-service.js",
-      "loadingPassed": false,
-      "registeredCount": 0,
-      "missingRegistrations": [
-        "async-lib/index"
-      ],
-      "loaded": [
-        "app-service.js",
-        "async-lib/app-service.js",
-        "pages/privacy/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "[object Object]",
-        "[object Object]",
-        "11"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "__APP__",
-      "target": "pages/pingou/index/index",
-      "routes": 8,
-      "file": "app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 8,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/privacy/app-service.js",
-        "async-lib/app-service.js"
-      ],
-      "pageErrors": [],
-      "runtimeErrors": [
-        "[object Object]",
-        "[object Object]",
-        "11"
-      ],
-      "missingModuleDefinitions": {}
-    },
     {
       "root": "pages/login/",
       "target": "pages/login/secumid/index",
@@ -90,6 +42,80 @@
       "loaded": [
         "app-service.js",
         "pages/pingou/detail/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "__APP__",
+      "target": "pages/pingou/index/index",
+      "routes": 8,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "async-lib/",
+      "target": "async-lib/index",
+      "routes": 1,
+      "file": "async-lib/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [
+        "async-lib/index"
+      ],
+      "loaded": [
+        "app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pay/",
+      "target": "pages/pay/index/index",
+      "routes": 3,
+      "file": "pages/pay/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/pay/app-service.js",
         "async-lib/app-service.js",
         "pages/privacy/app-service.js"
       ],
@@ -116,37 +142,11 @@
       "loaded": [
         "app-service.js",
         "pages/suc_pp/app-service.js",
-        "async-lib/app-service.js",
-        "pages/privacy/app-service.js"
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "[object Object]",
-        "[object Object]",
-        "11"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/pay/",
-      "target": "pages/pay/index/index",
-      "routes": 3,
-      "file": "pages/pay/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 3,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/privacy/app-service.js",
-        "async-lib/app-service.js",
-        "pages/pay/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
         "errMsg": "navigateTo:ok"
       },
       "pageErrors": [],
@@ -262,18 +262,18 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/item/",
-      "target": "pages/item/pingou/pingou",
-      "routes": 2,
-      "file": "pages/item/app-service.js",
+      "root": "pages/item_v3/",
+      "target": "pages/item_v3/detail/detail",
+      "routes": 1,
+      "file": "pages/item_v3/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 2,
+      "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/item/app-service.js",
-        "async-lib/app-service.js",
-        "pages/privacy/app-service.js"
+        "pages/item_v3/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -288,18 +288,18 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/item_v3/",
-      "target": "pages/item_v3/detail/detail",
-      "routes": 1,
-      "file": "pages/item_v3/app-service.js",
+      "root": "pages/item/",
+      "target": "pages/item/pingou/pingou",
+      "routes": 2,
+      "file": "pages/item/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 1,
+      "registeredCount": 2,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/item_v3/app-service.js",
-        "async-lib/app-service.js",
-        "pages/privacy/app-service.js"
+        "pages/item/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -340,32 +340,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/yuyueitem/",
-      "target": "pages/yuyueitem/index",
-      "routes": 1,
-      "file": "pages/yuyueitem/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/yuyueitem/app-service.js",
-        "pages/privacy/app-service.js",
-        "async-lib/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "[object Object]",
-        "[object Object]",
-        "11"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/shop/",
       "target": "pages/shop/index/index",
       "routes": 1,
@@ -392,6 +366,32 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "pages/yuyueitem/",
+      "target": "pages/yuyueitem/index",
+      "routes": 1,
+      "file": "pages/yuyueitem/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/yuyueitem/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "pages/order/",
       "target": "pages/order/list/list",
       "routes": 4,
@@ -402,8 +402,8 @@
       "loaded": [
         "app-service.js",
         "pages/order/app-service.js",
-        "async-lib/app-service.js",
-        "pages/privacy/app-service.js"
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -428,8 +428,8 @@
       "loaded": [
         "app-service.js",
         "pages/union/app-service.js",
-        "async-lib/app-service.js",
-        "pages/privacy/app-service.js"
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -470,19 +470,18 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/recharge/",
-      "target": "pages/recharge/pingou/pingou",
+      "root": "pages/recharge_v3/",
+      "target": "pages/recharge_v3/index",
       "routes": 1,
-      "file": "pages/recharge/app-service.js",
+      "file": "pages/recharge_v3/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/recharge/app-service.js",
         "pages/recharge_v3/app-service.js",
-        "async-lib/app-service.js",
-        "pages/privacy/app-service.js"
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -497,18 +496,19 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/recharge_v3/",
-      "target": "pages/recharge_v3/index",
+      "root": "pages/recharge/",
+      "target": "pages/recharge/pingou/pingou",
       "routes": 1,
-      "file": "pages/recharge_v3/app-service.js",
+      "file": "pages/recharge/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
+        "pages/recharge/app-service.js",
         "pages/recharge_v3/app-service.js",
-        "pages/privacy/app-service.js",
-        "async-lib/app-service.js"
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -576,18 +576,19 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/search_photo/",
-      "target": "pages/search_photo/result/result",
+      "root": "pages/search/",
+      "target": "pages/search/subPackages/coupon/coupon",
       "routes": 1,
-      "file": "pages/search_photo/app-service.js",
+      "file": "pages/search/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/search_photo/app-service.js",
-        "pages/privacy/app-service.js",
-        "async-lib/app-service.js"
+        "pages/search/app-service.js",
+        "pages/search_copr/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -602,19 +603,18 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/search/",
-      "target": "pages/search/subPackages/coupon/coupon",
+      "root": "pages/search_photo/",
+      "target": "pages/search_photo/result/result",
       "routes": 1,
-      "file": "pages/search/app-service.js",
+      "file": "pages/search_photo/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/search/app-service.js",
+        "pages/search_photo/app-service.js",
         "async-lib/app-service.js",
-        "pages/privacy/app-service.js",
-        "pages/search_copr/app-service.js"
+        "pages/privacy/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -691,8 +691,8 @@
       "loaded": [
         "app-service.js",
         "pages/subscribe/app-service.js",
-        "async-lib/app-service.js",
-        "pages/privacy/app-service.js"
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -733,32 +733,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/pingou/message_center/",
-      "target": "pages/pingou/message_center/index/index",
-      "routes": 1,
-      "file": "pages/pingou/message_center/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/pingou/message_center/app-service.js",
-        "async-lib/app-service.js",
-        "pages/privacy/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "[object Object]",
-        "[object Object]",
-        "11"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/promote/",
       "target": "pages/promote/signinhb/index/index",
       "routes": 6,
@@ -782,6 +756,32 @@
         "[object Object]",
         "11",
         "i.setLoading is not a function"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pingou/message_center/",
+      "target": "pages/pingou/message_center/index/index",
+      "routes": 1,
+      "file": "pages/pingou/message_center/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/pingou/message_center/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
       ],
       "missingModuleDefinitions": {}
     },
@@ -1032,9 +1032,9 @@
       "path": "pages/privacy/confirm_agreement/index",
       "query": {
         "appCode": "msc9ed9e31",
-        "__pid": "Pxdaagw52ejw",
+        "__pid": "Pxjsoacwh120c",
         "referer": "https%3A%2F%2Fwq.jd.com%2Fwxapp%2Fpages%2Fpingou%2Findex%2Findex",
-        "navStart": "1796796713650",
+        "navStart": "1796802761893",
         "__navVer": "1"
       },
       "frameName": "wxa-webview-2"
@@ -1061,7 +1061,7 @@
     "passed": 174,
     "failed": []
   },
-  "completedAt": "2026-12-09T06:12:12.010Z",
+  "completedAt": "2026-12-09T07:53:05.775Z",
   "archiveSHA256": "219ad3f9dad072ccef7a3f518ef0c1208cddda423b3855b3cb859b3960184179",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

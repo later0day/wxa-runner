@@ -2,7 +2,10 @@
   {
     "appid": "wx09a75a3a7bb79b59",
     "name": "寻道大千",
-    "state": "explicitly-unsupported",
+    "frame": "http://localhost:3000/__apps__/wx09a75a3a7bb79b59/",
+    "identity": "wx09a75a3a7bb79b59",
+    "status": "小游戏加载异常，查看画面内详情",
+    "state": "game-switch-verified",
     "passed": true
   },
   {
@@ -17,7 +20,7 @@
   {
     "appid": "wx122ef876a7132eb4",
     "name": "朴朴超市",
-    "status": "已启动 · 部分加载检查未通过",
+    "status": "已启动",
     "frame": "http://localhost:3000/__apps__/wx122ef876a7132eb4/?path=pages%2Findex%2Findex",
     "identity": "wx122ef876a7132eb4",
     "state": "switch-verified",
@@ -26,7 +29,10 @@
   {
     "appid": "wx141bfb9b73c970a9",
     "name": "羊了个羊",
-    "state": "explicitly-unsupported",
+    "frame": "http://localhost:3000/__apps__/wx141bfb9b73c970a9/",
+    "identity": "wx141bfb9b73c970a9",
+    "status": "小游戏入口已执行 · 画面待验证",
+    "state": "game-switch-verified",
     "passed": true
   },
   {
@@ -87,7 +93,7 @@
     "appid": "wx3d9d33ba02136837",
     "name": "锅圈商城",
     "status": "已启动",
-    "frame": "http://localhost:3000/__apps__/wx3d9d33ba02136837/?path=pages%2FhomePage%2FhomePage",
+    "frame": "http://localhost:3000/__apps__/wx3d9d33ba02136837/?path=pages%2FlicenseAgreement%2Findex",
     "identity": "wx3d9d33ba02136837",
     "state": "switch-verified",
     "passed": true
@@ -104,7 +110,7 @@
   {
     "appid": "wx4a0a73ec028e47d7",
     "name": "王者荣耀",
-    "status": "已启动",
+    "status": "已启动 · 部分加载检查未通过",
     "frame": "http://localhost:3000/__apps__/wx4a0a73ec028e47d7/?path=pages%2Fmain%2Fmain",
     "identity": "wx4a0a73ec028e47d7",
     "state": "switch-verified",
@@ -149,7 +155,10 @@
   {
     "appid": "wx7437b500a81a396e",
     "name": "王者荣耀小游戏",
-    "state": "explicitly-unsupported",
+    "frame": "http://localhost:3000/__apps__/wx7437b500a81a396e/",
+    "identity": "wx7437b500a81a396e",
+    "status": "启动中",
+    "state": "game-switch-verified",
     "passed": true
   },
   {
@@ -264,7 +273,7 @@
     "appid": "wxca1fe42a16552094",
     "name": "京喜（京喜自营）",
     "status": "已启动 · 部分加载检查未通过",
-    "frame": "http://localhost:3000/__apps__/wxca1fe42a16552094/?path=pages%2Fpingou%2Findex%2Findex",
+    "frame": "http://localhost:3000/__apps__/wxca1fe42a16552094/?path=pages%2Fprivacy%2Fconfirm_agreement%2Findex&appCode=msc9ed9e31&__pid=Px8mfbs20139v&referer=https%253A%252F%252Fwq.jd.com%252Fwxapp%252Fpages%252Fpingou%252Findex%252Findex&navStart=1796802543997&__navVer=1",
     "identity": "wxca1fe42a16552094",
     "state": "switch-verified",
     "passed": true
@@ -272,7 +281,10 @@
   {
     "appid": "wxd0e404d795ea6f80",
     "name": "欢乐斗地主",
-    "state": "explicitly-unsupported",
+    "frame": "http://localhost:3000/__apps__/wxd0e404d795ea6f80/",
+    "identity": "wxd0e404d795ea6f80",
+    "status": "小游戏加载异常，查看画面内详情",
+    "state": "game-switch-verified",
     "passed": true
   },
   {

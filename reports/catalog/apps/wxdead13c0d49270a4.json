@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:35:24.678Z",
+  "checkedAt": "2026-12-09T07:55:11.318Z",
   "appid": "wxdead13c0d49270a4",
   "name": "快乐猴",
   "version": "99",
@@ -16,6 +16,26 @@
       "loaded": [
         "app-service.js"
       ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/order/",
+      "target": "pages/order/list/index",
+      "routes": 4,
+      "file": "pages/order/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/order/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
       "pageErrors": [],
       "runtimeErrors": [],
       "missingModuleDefinitions": {}
@@ -61,26 +81,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/order/",
-      "target": "pages/order/list/index",
-      "routes": 4,
-      "file": "pages/order/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 4,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/order/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "subPackages/order/",
       "target": "subPackages/order/pages/orderDetail/index",
       "routes": 2,
@@ -92,26 +92,6 @@
         "app-service.js",
         "subPackages/order/app-service.js",
         "pages/login/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/trade/",
-      "target": "pages/trade/cart-landing/index",
-      "routes": 2,
-      "file": "pages/trade/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 2,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/trade/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -152,6 +132,26 @@
       "loaded": [
         "app-service.js",
         "pages/refund/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/trade/",
+      "target": "pages/trade/cart-landing/index",
+      "routes": 2,
+      "file": "pages/trade/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/trade/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -415,7 +415,7 @@
     "passed": 93,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:35:38.177Z",
+  "completedAt": "2026-12-09T07:55:25.093Z",
   "archiveSHA256": "b6c2f32ac8d69ef1e0d3f078592544b990d7b8c8677dc2eaf685052477ab321a",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

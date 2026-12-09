@@ -20,6 +20,7 @@ describe('FileStore 的浏览器兼容性', () => {
     first.execute('writeFile', { filePath: '/a', data: '中文' });
     second.execute('writeFile', { filePath: '/a', data: '中文' });
     expect(first.execute('readFile', { filePath: '/a' })).toEqual({ data: '5Lit5paH', binary: true });
+    expect(first.execute('readFile', { filePath: '/a', encoding: '' })).toEqual({ data: '5Lit5paH', binary: true });
     expect(first.stat('/a')!.etag).not.toBe(second.stat('/a')!.etag);
     const etag = first.stat('/a')!.etag;
     first.execute('appendFile', { filePath: '/a', data: 'IQ==', binary: true });

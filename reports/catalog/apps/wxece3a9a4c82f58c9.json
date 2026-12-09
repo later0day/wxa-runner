@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T06:12:12.011Z",
+  "checkedAt": "2026-12-09T07:57:06.277Z",
   "appid": "wxece3a9a4c82f58c9",
   "name": "淘宝闪购",
   "version": "841",
@@ -19,30 +19,6 @@
         "app-service.js",
         "elecheck/app-service.js"
       ],
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'params')",
-        "[object Object]"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/api-debug/",
-      "target": "pages/api-debug/index",
-      "routes": 1,
-      "file": "pages/api-debug/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "elecheck/app-service.js",
-        "pages/api-debug/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
       "pageErrors": [],
       "runtimeErrors": [
         "Cannot read properties of undefined (reading 'params')",
@@ -86,6 +62,80 @@
         "app-service.js",
         "elecheck/app-service.js",
         "404/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'params')",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/api-debug/",
+      "target": "pages/api-debug/index",
+      "routes": 1,
+      "file": "pages/api-debug/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "pages/api-debug/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'params')",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/newretail/",
+      "target": "pages/newretail/h5pay/index",
+      "routes": 1,
+      "file": "pages/newretail/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "pages/newretail/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'params')",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/address/",
+      "target": "pages/address/address",
+      "routes": 1,
+      "file": "pages/address/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "pages/address/app-service.js",
+        "king-home-alipay/app-service.js",
+        "pages-poi/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -152,43 +202,17 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/address/",
-      "target": "pages/address/address",
+      "root": "pages/order/",
+      "target": "pages/order/detail/order-detail",
       "routes": 1,
-      "file": "pages/address/app-service.js",
+      "file": "pages/order/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
         "elecheck/app-service.js",
-        "pages/address/app-service.js",
-        "king-home-alipay/app-service.js",
-        "pages-poi/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'params')",
-        "[object Object]"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/newretail/",
-      "target": "pages/newretail/h5pay/index",
-      "routes": 1,
-      "file": "pages/newretail/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "elecheck/app-service.js",
-        "pages/newretail/app-service.js"
+        "pages/order/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -250,17 +274,17 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/order/",
-      "target": "pages/order/detail/order-detail",
+      "root": "pages/pay/",
+      "target": "pages/pay/index",
       "routes": 1,
-      "file": "pages/order/app-service.js",
+      "file": "pages/pay/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
         "elecheck/app-service.js",
-        "pages/order/app-service.js"
+        "pages/pay/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -274,17 +298,17 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/pay/",
-      "target": "pages/pay/index",
+      "root": "pages/wxpay/",
+      "target": "pages/wxpay/index",
       "routes": 1,
-      "file": "pages/pay/app-service.js",
+      "file": "pages/wxpay/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
         "elecheck/app-service.js",
-        "pages/pay/app-service.js"
+        "pages/wxpay/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -323,30 +347,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/wxpay/",
-      "target": "pages/wxpay/index",
-      "routes": 1,
-      "file": "pages/wxpay/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "elecheck/app-service.js",
-        "pages/wxpay/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'params')",
-        "[object Object]"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/redirect-miniapp/",
       "target": "pages/redirect-miniapp/index",
       "routes": 1,
@@ -358,39 +358,6 @@
         "app-service.js",
         "elecheck/app-service.js",
         "pages/redirect-miniapp/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'params')",
-        "[object Object]"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages-pintuan/",
-      "target": "pages-pintuan/pagesMain/pages/home/index",
-      "routes": 9,
-      "file": "pages-pintuan/app-service.js",
-      "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'toLowerCase')\n    at onError (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1721:45)\n    at runScript (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1725:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3044:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:2992:31)\n    at http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3625:57",
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/auth/",
-      "target": "pages/auth/index",
-      "routes": 1,
-      "file": "pages/auth/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "elecheck/app-service.js",
-        "pages/auth/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -435,7 +402,40 @@
       "routes": 6,
       "file": "pintuan-order/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'toLowerCase')\n    at onError (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1721:45)\n    at runScript (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1725:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3044:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:2992:31)\n    at http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3625:57",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'toLowerCase')\n    at onError (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/auth/",
+      "target": "pages/auth/index",
+      "routes": 1,
+      "file": "pages/auth/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "pages/auth/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'params')",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-pintuan/",
+      "target": "pages-pintuan/pagesMain/pages/home/index",
+      "routes": 9,
+      "file": "pages-pintuan/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'toLowerCase')\n    at onError (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3657:57",
       "missingModuleDefinitions": {}
     },
     {
@@ -489,17 +489,18 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "shangou-skill/",
-      "target": "shangou-skill/pages/index",
+      "root": "fans-qrcode/",
+      "target": "fans-qrcode/pages/index/index",
       "routes": 1,
-      "file": "shangou-skill/app-service.js",
+      "file": "fans-qrcode/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
         "elecheck/app-service.js",
-        "shangou-skill/app-service.js"
+        "fans-qrcode/app-service.js",
+        "pages/auth/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -537,18 +538,17 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "fans-qrcode/",
-      "target": "fans-qrcode/pages/index/index",
+      "root": "shangou-skill/",
+      "target": "shangou-skill/pages/index",
       "routes": 1,
-      "file": "fans-qrcode/app-service.js",
+      "file": "shangou-skill/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
         "elecheck/app-service.js",
-        "fans-qrcode/app-service.js",
-        "pages/auth/app-service.js"
+        "shangou-skill/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -562,19 +562,16 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "etstore/",
-      "target": "etstore/pages/home",
+      "root": "etstore_c/",
+      "target": "etstore_c/pages/placeholder/placeholder",
       "routes": 1,
-      "file": "etstore/app-service.js",
+      "file": "etstore_c/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
         "elecheck/app-service.js",
-        "etstore/app-service.js",
-        "etstore_a/app-service.js",
-        "etstore_b/app-service.js",
         "etstore_c/app-service.js"
       ],
       "navigation": {
@@ -584,8 +581,7 @@
       "pageErrors": [],
       "runtimeErrors": [
         "Cannot read properties of undefined (reading 'params')",
-        "[object Object]",
-        "Cannot read properties of undefined (reading 'havana')"
+        "[object Object]"
       ],
       "missingModuleDefinitions": {}
     },
@@ -638,12 +634,40 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "etstore/",
+      "target": "etstore/pages/home",
+      "routes": 1,
+      "file": "etstore/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "etstore/app-service.js",
+        "etstore_a/app-service.js",
+        "etstore_b/app-service.js",
+        "etstore_c/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'params')",
+        "[object Object]",
+        "Cannot read properties of undefined (reading 'havana')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "ele-order-detail/",
       "target": "ele-order-detail/pages/index/index",
       "routes": 6,
       "file": "ele-order-detail/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading '__moduleCache__')\n    at onError (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1721:45)\n    at runScript (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1725:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3044:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:2992:31)\n    at http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3625:57",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading '__moduleCache__')\n    at onError (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3657:57",
       "missingModuleDefinitions": {}
     },
     {
@@ -667,30 +691,6 @@
       "runtimeErrors": [
         "Cannot read properties of undefined (reading 'params')",
         "[object Object]",
-        "[object Object]"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "etstore_c/",
-      "target": "etstore_c/pages/placeholder/placeholder",
-      "routes": 1,
-      "file": "etstore_c/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "elecheck/app-service.js",
-        "etstore_c/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'params')",
         "[object Object]"
       ],
       "missingModuleDefinitions": {}
@@ -885,7 +885,7 @@
       "routes": 1,
       "file": "ele-cmp/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading '__moduleCache__')\n    at onError (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1721:45)\n    at runScript (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1725:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3044:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:2992:31)\n    at http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3625:57",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading '__moduleCache__')\n    at onError (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3657:57",
       "missingModuleDefinitions": {}
     },
     {
@@ -937,30 +937,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "growth-subpackages/",
-      "target": "growth-subpackages/settings/pages/index/index",
-      "routes": 11,
-      "file": "growth-subpackages/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 11,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "elecheck/app-service.js",
-        "growth-subpackages/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'params')",
-        "[object Object]"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "ad-bdlm-sub/",
       "target": "ad-bdlm-sub/pages/wh-coupon-guide/index",
       "routes": 10,
@@ -988,6 +964,30 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "growth-subpackages/",
+      "target": "growth-subpackages/settings/pages/index/index",
+      "routes": 11,
+      "file": "growth-subpackages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 11,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "growth-subpackages/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'params')",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "taoke/",
       "target": "taoke/pages/shopping-guide/index",
       "routes": 1,
@@ -1001,57 +1001,6 @@
         "taoke/app-service.js",
         "commercialize/app-service.js",
         "ad-comps/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'params')",
-        "[object Object]"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "ele-evaluate-order/",
-      "target": "ele-evaluate-order/pages/ele-debug/index",
-      "routes": 7,
-      "file": "ele-evaluate-order/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 7,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "elecheck/app-service.js",
-        "ele-evaluate-order/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'params')",
-        "[object Object]"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "ele-istore/",
-      "target": "ele-istore/ele-takeout-index/ele-takeout-index",
-      "routes": 3,
-      "file": "ele-istore/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 3,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "elecheck/app-service.js",
-        "ele-istore/app-service.js",
-        "ele-estore/app-service.js",
-        "ele-order-detail/app-service.js",
-        "ele-cmp/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -1091,6 +1040,30 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "ele-evaluate-order/",
+      "target": "ele-evaluate-order/pages/ele-debug/index",
+      "routes": 7,
+      "file": "ele-evaluate-order/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "ele-evaluate-order/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'params')",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "ele-pindan/",
       "target": "ele-pindan/pages/ele-pindan-bill/index",
       "routes": 2,
@@ -1102,6 +1075,33 @@
         "app-service.js",
         "elecheck/app-service.js",
         "ele-pindan/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'params')",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "ele-istore/",
+      "target": "ele-istore/ele-takeout-index/ele-takeout-index",
+      "routes": 3,
+      "file": "ele-istore/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "ele-istore/app-service.js",
+        "ele-estore/app-service.js",
+        "ele-order-detail/app-service.js",
+        "ele-cmp/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -1163,17 +1163,17 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "commercialize/",
-      "target": "commercialize/pages/route-middle-page/index",
-      "routes": 10,
-      "file": "commercialize/app-service.js",
+      "root": "fan-benefits/",
+      "target": "fan-benefits/pages/home/index",
+      "routes": 13,
+      "file": "fan-benefits/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 10,
+      "registeredCount": 13,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
         "elecheck/app-service.js",
-        "commercialize/app-service.js",
+        "fan-benefits/app-service.js",
         "pages/auth/app-service.js"
       ],
       "navigation": {
@@ -1188,17 +1188,17 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "fan-benefits/",
-      "target": "fan-benefits/pages/home/index",
-      "routes": 13,
-      "file": "fan-benefits/app-service.js",
+      "root": "commercialize/",
+      "target": "commercialize/pages/route-middle-page/index",
+      "routes": 10,
+      "file": "commercialize/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 13,
+      "registeredCount": 10,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
         "elecheck/app-service.js",
-        "fan-benefits/app-service.js",
+        "commercialize/app-service.js",
         "pages/auth/app-service.js"
       ],
       "navigation": {
@@ -1262,31 +1262,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "ele-voucher/",
-      "target": "ele-voucher/pages/index/index",
-      "routes": 14,
-      "file": "ele-voucher/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 14,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "elecheck/app-service.js",
-        "ele-voucher/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'params')",
-        "[object Object]",
-        "Cannot read properties of undefined (reading 'getPageId')"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "ele-search/",
       "target": "ele-search/pages/search/search",
       "routes": 2,
@@ -1309,6 +1284,31 @@
         "[object Object]",
         "[object Object]",
         "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "ele-voucher/",
+      "target": "ele-voucher/pages/index/index",
+      "routes": 14,
+      "file": "ele-voucher/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 14,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "ele-voucher/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'params')",
+        "[object Object]",
+        "Cannot read properties of undefined (reading 'getPageId')"
       ],
       "missingModuleDefinitions": {}
     },
@@ -1411,7 +1411,7 @@
     "passed": 336,
     "failed": []
   },
-  "completedAt": "2026-12-09T06:12:42.495Z",
+  "completedAt": "2026-12-09T07:57:46.779Z",
   "archiveSHA256": "6915346ae75b985aa18bafd39f8c8a22fa8655c0e0d7153a38da9f9c7ea5aca5",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

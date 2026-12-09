@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:35:42.620Z",
+  "checkedAt": "2026-12-09T07:55:29.562Z",
   "appid": "wxe9714e742209d35f",
   "name": "唯品会",
   "version": "1418",
@@ -61,42 +61,11 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "vipshop/asyncSub/package/",
-      "target": "vipshop/asyncSub/package/pages/index/index",
-      "routes": 1,
-      "file": "vipshop/asyncSub/package/app-service.js",
-      "loadingPassed": false,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "vipshop/asyncSub/mqtt/app-service.js",
-        "vipshop/asyncSub/smartMate/app-service.js",
-        "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
-        "vipshop/asyncSub/package/app-service.js",
-        "vipshop/debugger/app-service.js",
-        "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [
-        "undefined"
-      ],
-      "runtimeErrors": [
-        "undefined"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "vipshop/asyncSub/package2/",
       "target": "vipshop/asyncSub/package2/pages/index/index",
       "routes": 1,
       "file": "vipshop/asyncSub/package2/app-service.js",
-      "loadingPassed": false,
+      "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -115,20 +84,16 @@
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [
-        "undefined"
-      ],
-      "runtimeErrors": [
-        "undefined"
-      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
-      "root": "vipshop/asyncSub/zhuque/",
-      "target": "vipshop/asyncSub/zhuque/pages/index/index",
+      "root": "vipshop/asyncSub/package/",
+      "target": "vipshop/asyncSub/package/pages/index/index",
       "routes": 1,
-      "file": "vipshop/asyncSub/zhuque/app-service.js",
-      "loadingPassed": false,
+      "file": "vipshop/asyncSub/package/app-service.js",
+      "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -137,8 +102,8 @@
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
         "vipshop/asyncSub/zhuque/app-service.js",
-        "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
+        "vipshop/debugger/app-service.js",
         "vipshop/asynPackage/app-service.js",
         "vipshop/asyncSub/homepage/app-service.js"
       ],
@@ -146,17 +111,15 @@
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [
-        "undefined"
-      ],
+      "pageErrors": [],
       "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
-      "root": "vipshop/asyncSub/qqmap/",
-      "target": "vipshop/asyncSub/qqmap/pages/index/index",
+      "root": "vipshop/asyncSub/zhuque/",
+      "target": "vipshop/asyncSub/zhuque/pages/index/index",
       "routes": 1,
-      "file": "vipshop/asyncSub/qqmap/app-service.js",
+      "file": "vipshop/asyncSub/zhuque/app-service.js",
       "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
@@ -204,15 +167,17 @@
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
       "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
-      "root": "vipshop/asyncSub/mqtt/",
-      "target": "vipshop/asyncSub/mqtt/pages/index/index",
+      "root": "vipshop/asyncSub/qqmap/",
+      "target": "vipshop/asyncSub/qqmap/pages/index/index",
       "routes": 1,
-      "file": "vipshop/asyncSub/mqtt/app-service.js",
+      "file": "vipshop/asyncSub/qqmap/app-service.js",
       "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
@@ -222,6 +187,64 @@
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
         "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "vipshop/asyncSub/mqtt/",
+      "target": "vipshop/asyncSub/mqtt/pages/index/index",
+      "routes": 1,
+      "file": "vipshop/asyncSub/mqtt/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "vipshop/asyncSub/cart/",
+      "target": "vipshop/asyncSub/cart/pages/index/index",
+      "routes": 1,
+      "file": "vipshop/asyncSub/cart/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/asyncSub/cart/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
@@ -248,73 +271,12 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/asyncSub/common/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
         "vipshop/asyncSub/homepage/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [
-        "undefined"
-      ],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "vipshop/asyncSub/cart/",
-      "target": "vipshop/asyncSub/cart/pages/index/index",
-      "routes": 1,
-      "file": "vipshop/asyncSub/cart/app-service.js",
-      "loadingPassed": false,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "vipshop/asyncSub/mqtt/app-service.js",
-        "vipshop/asyncSub/smartMate/app-service.js",
-        "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
-        "vipshop/asyncSub/cart/app-service.js",
-        "vipshop/debugger/app-service.js",
-        "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [
-        "undefined"
-      ],
-      "runtimeErrors": [
-        "undefined"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "vipshop/asyncSub/homepage/",
-      "target": "vipshop/asyncSub/homepage/pages/index/index",
-      "routes": 1,
-      "file": "vipshop/asyncSub/homepage/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "vipshop/asyncSub/mqtt/app-service.js",
-        "vipshop/asyncSub/smartMate/app-service.js",
-        "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js",
-        "vipshop/debugger/app-service.js",
-        "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -353,12 +315,12 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "vipshop/asynPackage/",
-      "target": "vipshop/asynPackage/pages/index/index",
-      "routes": 5,
-      "file": "vipshop/asynPackage/app-service.js",
-      "loadingPassed": false,
-      "registeredCount": 5,
+      "root": "vipshop/asyncSub/homepage/",
+      "target": "vipshop/asyncSub/homepage/pages/index/index",
+      "routes": 1,
+      "file": "vipshop/asyncSub/homepage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
@@ -366,9 +328,90 @@
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
         "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "vipshop/asynPackage/",
+      "target": "vipshop/asynPackage/pages/index/index",
+      "routes": 5,
+      "file": "vipshop/asynPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
         "vipshop/asynPackage/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "miniprogram_npm/@lightart/wxapp/platforms/wxapp/asyncSub/",
+      "target": "miniprogram_npm/@lightart/wxapp/platforms/wxapp/asyncSub/pages/index/index",
+      "routes": 1,
+      "file": "miniprogram_npm/@lightart/wxapp/platforms/wxapp/asyncSub/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "miniprogram_npm/@lightart/wxapp/platforms/wxapp/asyncSub/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "vipshop/goodShopping/",
+      "target": "vipshop/goodShopping/pages/goodShoppingMain/goodShoppingMain",
+      "routes": 4,
+      "file": "vipshop/goodShopping/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/goodShopping/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
         "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
@@ -412,67 +455,11 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "vipshop/goodShopping/",
-      "target": "vipshop/goodShopping/pages/goodShoppingMain/goodShoppingMain",
-      "routes": 4,
-      "file": "vipshop/goodShopping/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 4,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "vipshop/asyncSub/mqtt/app-service.js",
-        "vipshop/asyncSub/smartMate/app-service.js",
-        "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
-        "vipshop/goodShopping/app-service.js",
-        "vipshop/debugger/app-service.js",
-        "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "miniprogram_npm/@lightart/wxapp/platforms/wxapp/asyncSub/",
-      "target": "miniprogram_npm/@lightart/wxapp/platforms/wxapp/asyncSub/pages/index/index",
-      "routes": 1,
-      "file": "miniprogram_npm/@lightart/wxapp/platforms/wxapp/asyncSub/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "vipshop/asyncSub/mqtt/app-service.js",
-        "vipshop/asyncSub/smartMate/app-service.js",
-        "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
-        "miniprogram_npm/@lightart/wxapp/platforms/wxapp/asyncSub/app-service.js",
-        "vipshop/debugger/app-service.js",
-        "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "vipshop/user/",
       "target": "vipshop/user/pages/coinDetailList/coinDetailList",
       "routes": 16,
       "file": "vipshop/user/app-service.js",
-      "loadingPassed": false,
+      "loadingPassed": true,
       "registeredCount": 16,
       "missingRegistrations": [],
       "loaded": [
@@ -480,25 +467,19 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/user/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js",
         "vipshop/coin/app-service.js",
-        "vipshop/login/app-service.js"
+        "vipshop/asyncSub/zhuque/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [
-        "undefined"
-      ],
-      "runtimeErrors": [
-        "undefined"
-      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
@@ -506,7 +487,7 @@
       "target": "vipshop/shop/pages/addFitOrder/addFitOrder",
       "routes": 1,
       "file": "vipshop/shop/app-service.js",
-      "loadingPassed": false,
+      "loadingPassed": true,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -519,7 +500,39 @@
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
-        "vipshop/list/app-service.js"
+        "vipshop/asyncSub/homepage/app-service.js",
+        "vipshop/list/app-service.js",
+        "vipshop/productDetail/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "vipshop/checkout/",
+      "target": "vipshop/checkout/pages/pay_page/index",
+      "routes": 9,
+      "file": "vipshop/checkout/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 9,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/checkout/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js",
+        "vipshop/login/app-service.js",
+        "vipshop/address/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -560,40 +573,7 @@
       "pageErrors": [
         "undefined"
       ],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "vipshop/checkout/",
-      "target": "vipshop/checkout/pages/pay_page/index",
-      "routes": 9,
-      "file": "vipshop/checkout/app-service.js",
-      "loadingPassed": false,
-      "registeredCount": 9,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "vipshop/asyncSub/mqtt/app-service.js",
-        "vipshop/asyncSub/smartMate/app-service.js",
-        "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
-        "vipshop/checkout/app-service.js",
-        "vipshop/debugger/app-service.js",
-        "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js",
-        "vipshop/login/app-service.js",
-        "vipshop/address/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [
-        "undefined"
-      ],
       "runtimeErrors": [
-        "网络异常，请稍后再试！",
         "undefined"
       ],
       "missingModuleDefinitions": {}
@@ -657,38 +637,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "vipshop/login/",
-      "target": "vipshop/login/pages/loginWx/loginWx",
-      "routes": 8,
-      "file": "vipshop/login/app-service.js",
-      "loadingPassed": false,
-      "registeredCount": 8,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "vipshop/asyncSub/mqtt/app-service.js",
-        "vipshop/asyncSub/smartMate/app-service.js",
-        "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
-        "vipshop/login/app-service.js",
-        "vipshop/debugger/app-service.js",
-        "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [
-        "undefined"
-      ],
-      "runtimeErrors": [
-        "undefined"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "vipshop/filterlist/",
       "target": "vipshop/filterlist/pages/filter/index",
       "routes": 1,
@@ -717,12 +665,12 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "vipshop/microProductGoodShop/",
-      "target": "vipshop/microProductGoodShop/pages/microProductGoodShop",
-      "routes": 1,
-      "file": "vipshop/microProductGoodShop/app-service.js",
+      "root": "vipshop/login/",
+      "target": "vipshop/login/pages/loginWx/loginWx",
+      "routes": 8,
+      "file": "vipshop/login/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 1,
+      "registeredCount": 8,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
@@ -730,7 +678,7 @@
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
         "vipshop/asyncSub/zhuque/app-service.js",
-        "vipshop/microProductGoodShop/app-service.js",
+        "vipshop/login/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
@@ -749,7 +697,7 @@
       "target": "vipshop/list/pages/searchList/searchList",
       "routes": 22,
       "file": "vipshop/list/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 22,
       "missingRegistrations": [],
       "loaded": [
@@ -770,15 +718,19 @@
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
-      "runtimeErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
-      "root": "vipshop/microProductdetail/",
-      "target": "vipshop/microProductdetail/pages/index",
+      "root": "vipshop/microProductGoodShop/",
+      "target": "vipshop/microProductGoodShop/pages/microProductGoodShop",
       "routes": 1,
-      "file": "vipshop/microProductdetail/app-service.js",
+      "file": "vipshop/microProductGoodShop/app-service.js",
       "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
@@ -788,12 +740,11 @@
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
         "vipshop/asyncSub/zhuque/app-service.js",
-        "vipshop/microProductdetail/app-service.js",
+        "vipshop/microProductGoodShop/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js",
-        "vipshop/asyncSub/package2/app-service.js"
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -831,17 +782,19 @@
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
       "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
-      "root": "vipshop/searchbypic/",
-      "target": "vipshop/searchbypic/pages/searchByPic",
-      "routes": 2,
-      "file": "vipshop/searchbypic/app-service.js",
+      "root": "vipshop/microProductdetail/",
+      "target": "vipshop/microProductdetail/pages/index",
+      "routes": 1,
+      "file": "vipshop/microProductdetail/app-service.js",
       "loadingPassed": false,
-      "registeredCount": 2,
+      "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
@@ -849,12 +802,12 @@
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
         "vipshop/asyncSub/zhuque/app-service.js",
-        "vipshop/searchbypic/app-service.js",
+        "vipshop/microProductdetail/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
         "vipshop/asyncSub/homepage/app-service.js",
-        "vipshop/list/app-service.js"
+        "vipshop/asyncSub/package2/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -895,16 +848,14 @@
       "pageErrors": [
         "undefined"
       ],
-      "runtimeErrors": [
-        "undefined"
-      ],
+      "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
-      "root": "vipshop/address/",
-      "target": "vipshop/address/pages/address_list/index",
+      "root": "vipshop/searchbypic/",
+      "target": "vipshop/searchbypic/pages/searchByPic",
       "routes": 2,
-      "file": "vipshop/address/app-service.js",
+      "file": "vipshop/searchbypic/app-service.js",
       "loadingPassed": true,
       "registeredCount": 2,
       "missingRegistrations": [],
@@ -914,18 +865,48 @@
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
         "vipshop/asyncSub/zhuque/app-service.js",
-        "vipshop/address/app-service.js",
+        "vipshop/searchbypic/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
-        "vipshop/login/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js"
+        "vipshop/asyncSub/homepage/app-service.js",
+        "vipshop/list/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
       "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "vipshop/address/",
+      "target": "vipshop/address/pages/address_list/index",
+      "routes": 2,
+      "file": "vipshop/address/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/address/app-service.js",
+        "vipshop/login/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [
+        "undefined"
+      ],
       "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
@@ -962,7 +943,7 @@
       "target": "vipshop/coin/pages/coinDetailList/coinDetailList",
       "routes": 3,
       "file": "vipshop/coin/app-service.js",
-      "loadingPassed": false,
+      "loadingPassed": true,
       "registeredCount": 3,
       "missingRegistrations": [],
       "loaded": [
@@ -972,10 +953,11 @@
         "vipshop/asyncSub/qqmap/app-service.js",
         "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/coin/app-service.js",
+        "vipshop/login/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
-        "vipshop/login/app-service.js"
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -984,39 +966,6 @@
       "pageErrors": [
         "undefined"
       ],
-      "runtimeErrors": [
-        "undefined"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "vipshop/tmp/",
-      "target": "vipshop/tmp/pages/tmp",
-      "routes": 2,
-      "file": "vipshop/tmp/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 2,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "vipshop/asyncSub/mqtt/app-service.js",
-        "vipshop/asyncSub/smartMate/app-service.js",
-        "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
-        "vipshop/tmp/app-service.js",
-        "vipshop/debugger/app-service.js",
-        "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js",
-        "vipshop/checkout/app-service.js",
-        "vipshop/coupon/app-service.js",
-        "vipshop/address/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
       "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
@@ -1033,11 +982,44 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
         "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "vipshop/tmp/",
+      "target": "vipshop/tmp/pages/tmp",
+      "routes": 2,
+      "file": "vipshop/tmp/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/tmp/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js",
+        "vipshop/checkout/app-service.js",
+        "vipshop/coupon/app-service.js",
+        "vipshop/address/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1078,10 +1060,7 @@
       "pageErrors": [
         "undefined"
       ],
-      "runtimeErrors": [
-        "undefined",
-        "{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}"
-      ],
+      "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
@@ -1089,7 +1068,7 @@
       "target": "vipshop/msgCenter/pages/categoryList/index",
       "routes": 2,
       "file": "vipshop/msgCenter/app-service.js",
-      "loadingPassed": false,
+      "loadingPassed": true,
       "registeredCount": 2,
       "missingRegistrations": [],
       "loaded": [
@@ -1108,12 +1087,8 @@
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [
-        "undefined"
-      ],
-      "runtimeErrors": [
-        "undefined"
-      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
@@ -1213,7 +1188,7 @@
       "target": "vipshop/allowance/pages/shareEntry/index",
       "routes": 5,
       "file": "vipshop/allowance/app-service.js",
-      "loadingPassed": false,
+      "loadingPassed": true,
       "registeredCount": 5,
       "missingRegistrations": [],
       "loaded": [
@@ -1223,22 +1198,18 @@
         "vipshop/asyncSub/qqmap/app-service.js",
         "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/allowance/app-service.js",
-        "vipshop/login/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js"
+        "vipshop/asyncSub/homepage/app-service.js",
+        "vipshop/login/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [
-        "undefined"
-      ],
-      "runtimeErrors": [
-        "undefined"
-      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
@@ -1278,7 +1249,7 @@
       "target": "vipshop/robot/pages/dnm/index",
       "routes": 1,
       "file": "vipshop/robot/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -1300,7 +1271,9 @@
       "pageErrors": [
         "undefined"
       ],
-      "runtimeErrors": [],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -1321,45 +1294,14 @@
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js"
+        "vipshop/asyncSub/homepage/app-service.js",
+        "vipshop/asyncSub/package2/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [
-        "undefined"
-      ],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "vipshop/limitedSubsidy/",
-      "target": "vipshop/limitedSubsidy/pages/index",
-      "routes": 1,
-      "file": "vipshop/limitedSubsidy/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "vipshop/asyncSub/mqtt/app-service.js",
-        "vipshop/asyncSub/smartMate/app-service.js",
-        "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
-        "vipshop/limitedSubsidy/app-service.js",
-        "vipshop/debugger/app-service.js",
-        "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [
-        "undefined"
-      ],
+      "pageErrors": [],
       "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
@@ -1394,11 +1336,43 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "vipshop/limitedSubsidy/",
+      "target": "vipshop/limitedSubsidy/pages/index",
+      "routes": 1,
+      "file": "vipshop/limitedSubsidy/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/limitedSubsidy/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "vipshop/shareAction/",
       "target": "vipshop/shareAction/pages/index",
       "routes": 1,
       "file": "vipshop/shareAction/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -1417,8 +1391,12 @@
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
-      "runtimeErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -1426,7 +1404,7 @@
       "target": "vipshop/inviteEarn/pages/inviteEarn/index",
       "routes": 2,
       "file": "vipshop/inviteEarn/app-service.js",
-      "loadingPassed": false,
+      "loadingPassed": true,
       "registeredCount": 2,
       "missingRegistrations": [],
       "loaded": [
@@ -1435,7 +1413,35 @@
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
         "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
         "vipshop/inviteEarn/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "vipshop/shareActivity/subPage/",
+      "target": "vipshop/shareActivity/subPage/index",
+      "routes": 1,
+      "file": "vipshop/shareActivity/subPage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/shareActivity/subPage/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
@@ -1445,12 +1451,8 @@
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [
-        "undefined"
-      ],
-      "runtimeErrors": [
-        "undefined"
-      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
@@ -1480,36 +1482,6 @@
       "pageErrors": [
         "undefined"
       ],
-      "runtimeErrors": [
-        "undefined"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "vipshop/shareActivity/subPage/",
-      "target": "vipshop/shareActivity/subPage/index",
-      "routes": 1,
-      "file": "vipshop/shareActivity/subPage/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "vipshop/asyncSub/mqtt/app-service.js",
-        "vipshop/asyncSub/smartMate/app-service.js",
-        "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
-        "vipshop/shareActivity/subPage/app-service.js",
-        "vipshop/debugger/app-service.js",
-        "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
       "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
@@ -1518,7 +1490,7 @@
       "target": "vipshop/shareActivity/subBrowerTask/index",
       "routes": 1,
       "file": "vipshop/shareActivity/subBrowerTask/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -1537,8 +1509,12 @@
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
-      "runtimeErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -1568,9 +1544,7 @@
       "pageErrors": [
         "undefined"
       ],
-      "runtimeErrors": [
-        "undefined"
-      ],
+      "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
@@ -1726,7 +1700,7 @@
       "target": "vipshop/shareActivity/redPackCoverV2/pages/index",
       "routes": 1,
       "file": "vipshop/shareActivity/redPackCoverV2/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -1748,7 +1722,9 @@
       "pageErrors": [
         "undefined"
       ],
-      "runtimeErrors": [],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -1756,7 +1732,7 @@
       "target": "vipshop/shareActivity/redPackCoverQun/pages/index",
       "routes": 1,
       "file": "vipshop/shareActivity/redPackCoverQun/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -1778,7 +1754,9 @@
       "pageErrors": [
         "undefined"
       ],
-      "runtimeErrors": [],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -1814,39 +1792,11 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "vipshop/candy/",
-      "target": "vipshop/candy/pages/home/home",
-      "routes": 5,
-      "file": "vipshop/candy/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 5,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "vipshop/asyncSub/mqtt/app-service.js",
-        "vipshop/asyncSub/smartMate/app-service.js",
-        "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
-        "vipshop/candy/app-service.js",
-        "vipshop/debugger/app-service.js",
-        "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "vipshop/liveAsync/",
       "target": "vipshop/liveAsync/pages/liveSearch/index",
       "routes": 1,
       "file": "vipshop/liveAsync/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -1868,7 +1818,41 @@
       "pageErrors": [
         "undefined"
       ],
-      "runtimeErrors": [],
+      "runtimeErrors": [
+        "undefined"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "vipshop/candy/",
+      "target": "vipshop/candy/pages/home/home",
+      "routes": 5,
+      "file": "vipshop/candy/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/candy/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -1905,7 +1889,7 @@
       "target": "vipshop/shareActivity/inviteEarnV2/pages/home/home",
       "routes": 2,
       "file": "vipshop/shareActivity/inviteEarnV2/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 2,
       "missingRegistrations": [],
       "loaded": [
@@ -1913,18 +1897,20 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/shareActivity/inviteEarnV2/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
       "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
@@ -1953,12 +1939,10 @@
         "errMsg": "navigateTo:ok"
       },
       "pageErrors": [
-        "null",
-        "undefined"
+        "null"
       ],
       "runtimeErrors": [
-        "null",
-        "undefined"
+        "null"
       ],
       "missingModuleDefinitions": {}
     },
@@ -1996,7 +1980,7 @@
       "target": "vipshop/shareActivity/groupWelfareCenter/pages/home/home",
       "routes": 1,
       "file": "vipshop/shareActivity/groupWelfareCenter/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -2009,7 +1993,8 @@
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js"
+        "vipshop/asyncSub/homepage/app-service.js",
+        "vipshop/asyncSub/package2/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -2019,7 +2004,8 @@
         "undefined"
       ],
       "runtimeErrors": [
-        "defaultGetLoginCodeFail"
+        "defaultGetLoginCodeFail",
+        "undefined"
       ],
       "missingModuleDefinitions": {}
     },
@@ -2036,19 +2022,53 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/shareActivity/operation/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
-        "vipshop/shareActivity/operation/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
       "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "vipshop/communityBuy/",
+      "target": "vipshop/communityBuy/pages/shop/index",
+      "routes": 2,
+      "file": "vipshop/communityBuy/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/communityBuy/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -2056,7 +2076,7 @@
       "target": "vipshop/shareActivity/cartShare/pages/fight/fight",
       "routes": 2,
       "file": "vipshop/shareActivity/cartShare/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 2,
       "missingRegistrations": [],
       "loaded": [
@@ -2078,7 +2098,9 @@
       "pageErrors": [
         "undefined"
       ],
-      "runtimeErrors": [],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -2110,40 +2132,11 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "vipshop/communityBuy/",
-      "target": "vipshop/communityBuy/pages/shop/index",
-      "routes": 2,
-      "file": "vipshop/communityBuy/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 2,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "vipshop/asyncSub/mqtt/app-service.js",
-        "vipshop/asyncSub/smartMate/app-service.js",
-        "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js",
-        "vipshop/communityBuy/app-service.js",
-        "vipshop/debugger/app-service.js",
-        "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js",
-        "vipshop/wxk/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "miniprogram_npm/@wxnpm/wx-img-clipper/",
       "target": "miniprogram_npm/@wxnpm/wx-img-clipper/clipper",
       "routes": 1,
       "file": "miniprogram_npm/@wxnpm/wx-img-clipper/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -2165,7 +2158,9 @@
       "pageErrors": [
         "undefined"
       ],
-      "runtimeErrors": [],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -2205,7 +2200,7 @@
       "target": "vipshop/wxk/pages/index/index",
       "routes": 8,
       "file": "vipshop/wxk/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 8,
       "missingRegistrations": [],
       "loaded": [
@@ -2291,7 +2286,7 @@
       "target": "vipshop/gdTradeUnion/pages/index/index",
       "routes": 3,
       "file": "vipshop/gdTradeUnion/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 3,
       "missingRegistrations": [],
       "loaded": [
@@ -2303,15 +2298,18 @@
         "vipshop/gdTradeUnion/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js"
+        "vipshop/asynPackage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
-      "runtimeErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -2327,6 +2325,7 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/shareActivity/awardStepBack/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
@@ -2350,7 +2349,7 @@
       "target": "vipshop/shareActivity/posterLogin/pages/index",
       "routes": 1,
       "file": "vipshop/shareActivity/posterLogin/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -2358,18 +2357,24 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/shareActivity/posterLogin/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js",
         "vipshop/login/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
-      "runtimeErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -2385,10 +2390,12 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/calendar/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
-        "vipshop/calendar/app-service.js"
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -2403,7 +2410,7 @@
       "target": "vipshop/shareActivity/fdsPage/index",
       "routes": 1,
       "file": "vipshop/shareActivity/fdsPage/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -2411,17 +2418,23 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/shareActivity/fdsPage/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js"
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
-      "runtimeErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -2429,7 +2442,7 @@
       "target": "vipshop/faceDetect/pages/home/home",
       "routes": 7,
       "file": "vipshop/faceDetect/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 7,
       "missingRegistrations": [],
       "loaded": [
@@ -2437,17 +2450,23 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/faceDetect/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js"
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
-      "runtimeErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -2455,7 +2474,7 @@
       "target": "vipshop/myAssets/pages/myAssets/myAssets",
       "routes": 1,
       "file": "vipshop/myAssets/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -2463,18 +2482,24 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/myAssets/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
-        "vipshop/login/app-service.js"
+        "vipshop/login/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
-      "runtimeErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -2482,7 +2507,7 @@
       "target": "vipshop/shareActivity/shareGetCoupon/pages/index",
       "routes": 1,
       "file": "vipshop/shareActivity/shareGetCoupon/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -2490,17 +2515,23 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/shareActivity/shareGetCoupon/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js"
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
-      "runtimeErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -2508,7 +2539,7 @@
       "target": "vipshop/shareActivity/productWish/pages/index",
       "routes": 1,
       "file": "vipshop/shareActivity/productWish/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -2516,18 +2547,20 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/shareActivity/productWish/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js"
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
       "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
@@ -2536,7 +2569,7 @@
       "target": "vipshop/main/channel/index",
       "routes": 1,
       "file": "vipshop/main/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -2544,17 +2577,23 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/main/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js"
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
-      "runtimeErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -2562,7 +2601,7 @@
       "target": "vipshop/goodSaveMoney/pages/main/index",
       "routes": 1,
       "file": "vipshop/goodSaveMoney/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -2570,17 +2609,23 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/goodSaveMoney/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js"
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
-      "runtimeErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -2588,7 +2633,7 @@
       "target": "vipshop/carbonPlatform/pages/getWxRunPage/index",
       "routes": 1,
       "file": "vipshop/carbonPlatform/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -2596,17 +2641,23 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/carbonPlatform/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js"
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
-      "runtimeErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -2622,7 +2673,40 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/studentVerify/app-service.js",
+        "vipshop/debugger/app-service.js",
+        "vipshop/asyncSub/package/app-service.js",
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "vipshop/present/",
+      "target": "vipshop/present/pages/receivePresent/index",
+      "routes": 2,
+      "file": "vipshop/present/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "vipshop/asyncSub/mqtt/app-service.js",
+        "vipshop/asyncSub/smartMate/app-service.js",
+        "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/present/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
@@ -2645,7 +2729,7 @@
       "target": "vipshop/aftersale/pages/changeReturn/index",
       "routes": 15,
       "file": "vipshop/aftersale/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 15,
       "missingRegistrations": [],
       "loaded": [
@@ -2653,19 +2737,24 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/aftersale/app-service.js",
         "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/aftersale/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js",
         "vipshop/login/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
-      "runtimeErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -2681,6 +2770,7 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/productShare/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
@@ -2689,32 +2779,6 @@
         "vipshop/asyncSub/package2/app-service.js",
         "vipshop/asyncSub/package3/app-service.js",
         "vipshop/checkout/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "vipshop/present/",
-      "target": "vipshop/present/pages/receivePresent/index",
-      "routes": 2,
-      "file": "vipshop/present/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 2,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "vipshop/asyncSub/mqtt/app-service.js",
-        "vipshop/asyncSub/smartMate/app-service.js",
-        "vipshop/asyncSub/qqmap/app-service.js",
-        "vipshop/present/app-service.js",
-        "vipshop/debugger/app-service.js",
-        "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -2738,9 +2802,11 @@
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
         "vipshop/virtualFitting/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js"
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -2789,7 +2855,7 @@
       "target": "vipshop/surprice/pages/preview/index",
       "routes": 2,
       "file": "vipshop/surprice/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 2,
       "missingRegistrations": [],
       "loaded": [
@@ -2797,18 +2863,20 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/surprice/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js"
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
       "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
@@ -2828,13 +2896,17 @@
         "vipshop/content/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js"
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
       "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
@@ -2843,7 +2915,7 @@
       "target": "vipshop/productDetailAsync/pages/index/index",
       "routes": 2,
       "file": "vipshop/productDetailAsync/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 2,
       "missingRegistrations": [],
       "loaded": [
@@ -2851,18 +2923,23 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/productDetailAsync/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js"
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
         "errMsg": "navigateTo:ok"
       },
-      "pageErrors": [],
-      "runtimeErrors": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -2878,10 +2955,12 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/channel/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
-        "vipshop/asynPackage/app-service.js"
+        "vipshop/asynPackage/app-service.js",
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -2904,12 +2983,12 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "vipshop/asyncSub/listPackage/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/homepage/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js"
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -2932,6 +3011,7 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "skills/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
@@ -2955,7 +3035,7 @@
       "target": "independent/pages/anniversary/index",
       "routes": 1,
       "file": "independent/app-service.js",
-      "loadingPassed": true,
+      "loadingPassed": false,
       "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
@@ -2963,11 +3043,12 @@
         "vipshop/asyncSub/mqtt/app-service.js",
         "vipshop/asyncSub/smartMate/app-service.js",
         "vipshop/asyncSub/qqmap/app-service.js",
+        "vipshop/asyncSub/zhuque/app-service.js",
         "independent/app-service.js",
         "vipshop/debugger/app-service.js",
         "vipshop/asyncSub/package/app-service.js",
         "vipshop/asynPackage/app-service.js",
-        "vipshop/asyncSub/zhuque/app-service.js"
+        "vipshop/asyncSub/homepage/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -2976,7 +3057,9 @@
       "pageErrors": [
         "undefined"
       ],
-      "runtimeErrors": [],
+      "runtimeErrors": [
+        "undefined"
+      ],
       "missingModuleDefinitions": {}
     }
   ],
@@ -3034,11 +3117,11 @@
       "vipshop/debugger/app-service.js",
       "vipshop/asyncSub/package/app-service.js",
       "vipshop/asynPackage/app-service.js",
-      "vipshop/asyncSub/zhuque/app-service.js",
-      "vipshop/asyncSub/homepage/app-service.js"
+      "vipshop/asyncSub/homepage/app-service.js",
+      "vipshop/asyncSub/zhuque/app-service.js"
     ],
     "loaderInstalled": true,
-    "visibleText": "阿迪达斯adios\n阿迪达斯鞋秋冬款\n阿迪达斯adios鞋子\n阿迪达斯百搭\n耐克force1\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类\n288\n元\n童装童鞋\n品质大牌\n母婴用品\n¥8100\n中国珠宝\n¥149\n1001夜\n¥88\nQNXEEY\n¥64\n真维斯\n40\n元\n服饰鞋包券\n15\n元\n全品类券\n55\n元\n2.1折\nUmbro\n2.9折\nadidas\n¥115\n逸阳\n¥83\nFIVE PLUS\n元\n满60可用\n服饰鞋包券\n40\n元\n满60可用\n全品类券\n15\n限时领\n00\n00\n:\n:\n00\n00\n20\n0\n9\n8\n7\n6\n5\n4\n3\n2\n1\n元\n55",
+    "visibleText": "阿迪达斯adios\n耐克板鞋少年\nelite\n耐克黑武士运动鞋\n阿迪达斯百搭\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类\n288\n元\n童装童鞋\n品质大牌\n母婴用品\n¥68\n帕兰朵\n¥8100\n中国珠宝\n¥149\n1001夜\n¥31\n回力\n2.1折\nUmbro\n2.9折\nadidas\n¥115\n逸阳\n¥83\nFIVE PLUS\n芬腾可安宽松家居服\n天天低价\n600+上新\n丝塔芙\n20+享买赠\n回力\n天天低价\n4000+上新\n都市丽人3D立体杯\n0.7折起\n800+上新\n安踏\n1.2折起\n新人9.5折起\n好物橱窗\n日用品囤货合集\n1290万+人加购\n1.5折起\n小米\n天天低价\n300+上新\n特步\n1.1折起\n200+上新\n好物橱窗\n特价洗发水\n今冬加购390万+\n1.9折起\n安睡宝床上用品\n10万+人收藏\n3000+上新\n努力加载中",
     "visibleMedia": 0,
     "runtimeErrors": [],
     "pageErrors": []
@@ -3050,7 +3133,7 @@
     "passed": 577,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:36:50.852Z",
+  "completedAt": "2026-12-09T07:56:44.229Z",
   "archiveSHA256": "dacd786c5e322e8db6c6b614bf9ac4cba9f36ea9abce09a6cd0709e61ccfb38c",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

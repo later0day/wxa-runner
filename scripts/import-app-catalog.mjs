@@ -39,7 +39,10 @@ for (const appid of fs.readdirSync(sourceRoot).filter(name => /^wx[\da-f]{16}$/.
     if (mains.length !== 1) {
       if (!mains.length && candidates.some(pkg => pkg.game)) {
         row.kind = 'minigame';
-        throw new Error('主入口是 game.js 的微信小游戏；当前 App/Page 运行时不支持小游戏启动协议');
+        row.state = 'pending-game-import';
+        row.projectPath = path.relative(path.dirname(output), row.projectPath);
+        apps.push(row);
+        continue;
       }
       throw new Error(`无法唯一定位主包（候选 ${mains.length}；pagesidx ${indexedPages ? '存在' : '缺失'}）`);
     }
@@ -114,3 +117,6 @@ for (const appid of fs.readdirSync(sourceRoot).filter(name => /^wx[\da-f]{16}$/.
 }
 fs.mkdirSync(path.dirname(output), { recursive: true });
 fs.writeFileSync(output, JSON.stringify({ format: 1, apps }, null, 2) + '\n');
+
+if (apps.some(app => app.kind === 'minigame'))
+  execFileSync(process.execPath, ['scripts/import-game-catalog.mjs', output, sourceRoot, projectRoot], { stdio: 'inherit' });

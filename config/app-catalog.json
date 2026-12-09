@@ -7,9 +7,12 @@
       "version": "270",
       "projectPath": "../../apps/catalog/wx09a75a3a7bb79b59",
       "kind": "minigame",
-      "state": "blocked",
-      "error": "主入口是 game.js 的微信小游戏；当前 App/Page 运行时不支持小游戏启动协议",
-      "archiveSHA256": "a22c5d53c642a2555db1e49ee0e5996d38f7b77a6f970a2008df390af080967b"
+      "state": "ready",
+      "archiveSHA256": "a22c5d53c642a2555db1e49ee0e5996d38f7b77a6f970a2008df390af080967b",
+      "pages": 0,
+      "subpackages": 97,
+      "cachedPlugins": 1,
+      "declaredPlugins": 1
     },
     {
       "appid": "wx0e6ed4f51db9d078",
@@ -43,9 +46,12 @@
       "version": "519",
       "projectPath": "../../apps/catalog/wx141bfb9b73c970a9",
       "kind": "minigame",
-      "state": "blocked",
-      "error": "主入口是 game.js 的微信小游戏；当前 App/Page 运行时不支持小游戏启动协议",
-      "archiveSHA256": "44232ef9d054cc716624fa3abb46c88b74ba01105340e038ab4120ff0f54636e"
+      "state": "ready",
+      "archiveSHA256": "44232ef9d054cc716624fa3abb46c88b74ba01105340e038ab4120ff0f54636e",
+      "pages": 0,
+      "subpackages": 14,
+      "cachedPlugins": 1,
+      "declaredPlugins": 1
     },
     {
       "appid": "wx16c83f8f6cc85e69",
@@ -222,9 +228,12 @@
       "version": "51",
       "projectPath": "../../apps/catalog/wx7437b500a81a396e",
       "kind": "minigame",
-      "state": "blocked",
-      "error": "主入口是 game.js 的微信小游戏；当前 App/Page 运行时不支持小游戏启动协议",
-      "archiveSHA256": "4147dc911c68b3fbb25fd511b22cb8fb81db633b619188383f231abf3e214af6"
+      "state": "ready",
+      "archiveSHA256": "4147dc911c68b3fbb25fd511b22cb8fb81db633b619188383f231abf3e214af6",
+      "pages": 0,
+      "subpackages": 6,
+      "cachedPlugins": 2,
+      "declaredPlugins": 2
     },
     {
       "appid": "wx799d4d93a341b368",
@@ -401,9 +410,12 @@
       "version": "479",
       "projectPath": "../../apps/catalog/wxd0e404d795ea6f80",
       "kind": "minigame",
-      "state": "blocked",
-      "error": "主入口是 game.js 的微信小游戏；当前 App/Page 运行时不支持小游戏启动协议",
-      "archiveSHA256": "57316fba902a603066715704ee3f027d51b243a0043a42ea035ba5facac0cd63"
+      "state": "ready",
+      "archiveSHA256": "57316fba902a603066715704ee3f027d51b243a0043a42ea035ba5facac0cd63",
+      "pages": 0,
+      "subpackages": 139,
+      "cachedPlugins": 4,
+      "declaredPlugins": 4
     },
     {
       "appid": "wxde8ac0a21135c07d",

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:36:50.855Z",
+  "checkedAt": "2026-12-09T07:56:44.231Z",
   "appid": "wxeb5d1f826d7998df",
   "name": "什么值得买",
   "version": "215",
@@ -244,6 +244,15 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "pages/focus_service/",
+      "target": "pages/focus_service/index",
+      "routes": 1,
+      "file": "pages/focus_service/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught ReferenceError: app is not defined\n    at onError (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "pages/xuangou/",
       "target": "pages/xuangou/xuangou",
       "routes": 1,
@@ -261,15 +270,6 @@
       },
       "pageErrors": [],
       "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/focus_service/",
-      "target": "pages/focus_service/index",
-      "routes": 1,
-      "file": "pages/focus_service/app-service.js",
-      "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught ReferenceError: app is not defined\n    at onError (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3616:57",
       "missingModuleDefinitions": {}
     },
     {
@@ -322,7 +322,27 @@
       "routes": 3,
       "file": "pages/help_home/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught ReferenceError: app is not defined\n    at onError (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3616:57",
+      "error": "page.evaluate: Error: Uncaught ReferenceError: app is not defined\n    at onError (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3657:57",
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/subsidy/",
+      "target": "pages/subsidy/subsidy",
+      "routes": 1,
+      "file": "pages/subsidy/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/subsidy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
@@ -345,26 +365,6 @@
       "runtimeErrors": [
         "[object Object]"
       ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/subsidy/",
-      "target": "pages/subsidy/subsidy",
-      "routes": 1,
-      "file": "pages/subsidy/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/subsidy/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
       "missingModuleDefinitions": {}
     },
     {
@@ -428,26 +428,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/go_group_dynamic/",
-      "target": "pages/go_group_dynamic/go_group_dynamic",
-      "routes": 1,
-      "file": "pages/go_group_dynamic/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/go_group_dynamic/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/wx_focus/",
       "target": "pages/wx_focus/wx_focus",
       "routes": 1,
@@ -458,6 +438,26 @@
       "loaded": [
         "app-service.js",
         "pages/wx_focus/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/go_group_dynamic/",
+      "target": "pages/go_group_dynamic/go_group_dynamic",
+      "routes": 1,
+      "file": "pages/go_group_dynamic/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/go_group_dynamic/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -508,26 +508,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/user_settings/",
-      "target": "pages/user_settings/user_settings",
-      "routes": 2,
-      "file": "pages/user_settings/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 2,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/user_settings/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/follow-guide/",
       "target": "pages/follow-guide/follow-guide",
       "routes": 1,
@@ -538,6 +518,26 @@
       "loaded": [
         "app-service.js",
         "pages/follow-guide/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/user_settings/",
+      "target": "pages/user_settings/user_settings",
+      "routes": 2,
+      "file": "pages/user_settings/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/user_settings/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -588,26 +588,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pagesA/",
-      "target": "pagesA/wiki/detail",
-      "routes": 1,
-      "file": "pagesA/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pagesA/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "pages/cash_gift_webview/",
       "target": "pages/cash_gift_webview/cash_gift_webview",
       "routes": 1,
@@ -618,6 +598,26 @@
       "loaded": [
         "app-service.js",
         "pages/cash_gift_webview/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pagesA/",
+      "target": "pagesA/wiki/detail",
+      "routes": 1,
+      "file": "pagesA/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pagesA/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -732,7 +732,7 @@
       "app-service.js"
     ],
     "loaderInstalled": true,
-    "visibleText": "洗衣粉\n用户推荐真实分享实时监测全网比价\n搜商品找好价\n等多商城搜好价\n洗衣粉\n 推荐好价 \n 优选好文 \n京东\n拼多多\n唯品会\n苏宁易购\n茅台 316钢保温随行杯 男女士杯子大容量茶杯便携\n精选\n34天新低\n1元（需用券）\n京东\n12-08\n82\n20%\n今日必买：都乐 智利车厘子2J级当季鲜果5斤礼盒装\n精选\n低于常卖价\n101.5元\n拼多多\n12-07\n2.7k\n97%\n20点开始：鸭溪窖 55度 浓香型白酒 500mL 单瓶装 贵州名酒 口粮酒囤货\n精选\n9.9元\n京东\n12-08\n124\n45%\n手慢无清风 就你系列抽纸3层100抽300张30包整箱装\n精选\n70天新低\n21.91元返120积分后\n京东\n12-08\n250\n94%\n京觅 超大号德昌草莓黔莓 2.4斤300g*4盒 单果23g+\n精选\n比上次发布低34%\n52.99元（需用券）\n京东\n12-07\n330\n90%\n绝对值京觅 德昌奶油草莓 净重2.4斤/300g*4盒 单果15g+\n精选\n低于常卖价\n43.9元\n京东\n10:07\n180\n91%\n绝对值再降价！：京觅 云南高山花香蓝莓 特大果 100g/盒*12 ",
+    "visibleText": "洗衣粉\n用户推荐真实分享实时监测全网比价\n搜商品找好价\n等多商城搜好价\n洗衣粉\n 推荐好价 \n 优选好文 \n京东\n拼多多\n唯品会\n苏宁易购\n茅台 316钢保温随行杯 男女士杯子大容量茶杯便携\n精选\n34天新低\n1元（需用券）\n京东\n12-08\n83\n19%\n今日必买：都乐 智利车厘子2J级当季鲜果5斤礼盒装\n精选\n低于常卖价\n101.5元\n拼多多\n12-07\n2.8k\n97%\n20点开始：鸭溪窖 55度 浓香型白酒 500mL 单瓶装 贵州名酒 口粮酒囤货\n精选\n9.9元\n京东\n12-08\n129\n45%\n手慢无清风 就你系列抽纸3层100抽300张30包整箱装\n精选\n70天新低\n21.91元返120积分后\n京东\n15:06\n268\n94%\n绝对值京觅 德昌奶油草莓 净重2.4斤/300g*4盒 单果15g+\n精选\n低于常卖价\n43.9元\n京东\n10:07\n202\n92%\n京觅 超大号德昌草莓黔莓 2.4斤300g*4盒 单果23g+\n精选\n比上次发布低34%\n52.99元（需用券）\n京东\n12-07\n330\n90%\n绝对值再降价！：京觅 云南高山花香蓝莓 特大果 100g/盒*12 ",
     "visibleMedia": 0,
     "runtimeErrors": [],
     "pageErrors": []
@@ -744,7 +744,7 @@
     "passed": 136,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:37:12.877Z",
+  "completedAt": "2026-12-09T07:57:06.276Z",
   "archiveSHA256": "3295f27461dcac03031c100b35c3acf2d762c4d82ae502345438ea7fd328825e",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

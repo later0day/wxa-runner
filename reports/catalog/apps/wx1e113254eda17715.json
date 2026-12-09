@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:21:27.771Z",
+  "checkedAt": "2026-12-09T07:40:27.930Z",
   "appid": "wx1e113254eda17715",
   "name": "叮咚买菜",
   "version": "868",
@@ -57,8 +57,8 @@
       "loaded": [
         "app-service.js",
         "pages/shuaiGuoPackage/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -82,8 +82,7 @@
         "app-service.js",
         "pages/productDetail/app-service.js",
         "pages/productPackage/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -106,7 +105,8 @@
       "loaded": [
         "app-service.js",
         "pages/recipesDetail/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -153,9 +153,9 @@
       "loaded": [
         "app-service.js",
         "pages/spellLuckRedPacket/app-service.js",
+        "pages/redPacketPackage/app-service.js",
         "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js",
-        "pages/redPacketPackage/app-service.js"
+        "pages/common/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -226,8 +226,8 @@
       "loaded": [
         "app-service.js",
         "pages/lotteryPackage/app-service.js",
-        "pages/common/app-service.js",
-        "pages/AsyncPagesHome/app-service.js"
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -250,8 +250,8 @@
       "loaded": [
         "app-service.js",
         "pages/redPacketPackage/app-service.js",
-        "pages/common/app-service.js",
-        "pages/AsyncPagesHome/app-service.js"
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -297,30 +297,6 @@
       "loaded": [
         "app-service.js",
         "pages/redirectPackage/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'call')"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/addressPackage/",
-      "target": "pages/addressPackage/addressCreate/addressCreate",
-      "routes": 5,
-      "file": "pages/addressPackage/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 5,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/addressPackage/app-service.js",
         "pages/common/app-service.js",
         "pages/AsyncPagesHome/app-service.js"
       ],
@@ -348,6 +324,30 @@
         "pages/common/app-service.js",
         "pages/AsyncPagesHome/app-service.js",
         "pages/asyncComponentsPages/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/addressPackage/",
+      "target": "pages/addressPackage/addressCreate/addressCreate",
+      "routes": 5,
+      "file": "pages/addressPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/addressPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -394,8 +394,8 @@
       "loaded": [
         "app-service.js",
         "pages/vipPackage/app-service.js",
-        "pages/common/app-service.js",
-        "pages/AsyncPagesHome/app-service.js"
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -418,36 +418,10 @@
       "loaded": [
         "app-service.js",
         "pages/tradeProductPackage/app-service.js",
-        "pages/common/app-service.js",
         "pages/AsyncPagesHome/app-service.js",
         "pages/asyncPageFooterCart/app-service.js",
-        "pages/asyncComponentsPages/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'call')"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/productPackage/",
-      "target": "pages/productPackage/productDetail/productDetail",
-      "routes": 6,
-      "file": "pages/productPackage/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 6,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/productPackage/app-service.js",
-        "pages/common/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
         "pages/asyncComponentsPages/app-service.js",
-        "pages/AsyncNewHgComp/app-service.js"
+        "pages/common/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -470,8 +444,34 @@
       "loaded": [
         "app-service.js",
         "pages/questionsPackage/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/productPackage/",
+      "target": "pages/productPackage/productDetail/productDetail",
+      "routes": 6,
+      "file": "pages/productPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/productPackage/app-service.js",
+        "pages/asyncComponentsPages/app-service.js",
+        "pages/AsyncNewHgComp/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -494,8 +494,8 @@
       "loaded": [
         "app-service.js",
         "pages/minePackage/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -518,8 +518,8 @@
       "loaded": [
         "app-service.js",
         "pages/fmsPackage/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -542,8 +542,8 @@
       "loaded": [
         "app-service.js",
         "pages/mobileAuthPackage/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -566,10 +566,10 @@
       "loaded": [
         "app-service.js",
         "pages/paymentPassPackage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
         "pages/common/app-service.js",
         "pages/asyncPageCustomHeader/app-service.js",
-        "pages/asyncComponentsPages/app-service.js",
-        "pages/AsyncPagesHome/app-service.js"
+        "pages/asyncComponentsPages/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -592,8 +592,8 @@
       "loaded": [
         "app-service.js",
         "pages/userInfoPackage/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -616,8 +616,8 @@
       "loaded": [
         "app-service.js",
         "pages/afterSalePackage/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -737,8 +737,8 @@
       "loaded": [
         "app-service.js",
         "pages/orderNotePackage/app-service.js",
-        "pages/common/app-service.js",
-        "pages/AsyncPagesHome/app-service.js"
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -785,9 +785,10 @@
       "loaded": [
         "app-service.js",
         "pages/orderPayResultPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
         "pages/asyncPagesOrder/app-service.js",
-        "pages/asyncComponentsPages/app-service.js",
-        "pages/common/app-service.js"
+        "pages/asyncComponentsPages/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -810,8 +811,8 @@
       "loaded": [
         "app-service.js",
         "pages/orderCommentPackage/app-service.js",
-        "pages/common/app-service.js",
-        "pages/AsyncPagesHome/app-service.js"
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -834,8 +835,8 @@
       "loaded": [
         "app-service.js",
         "pages/orderPackage/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
         "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
         "pages/asyncPagePickerTime/app-service.js",
         "pages/asyncPagesOrder/app-service.js",
         "pages/asyncPagesCoupon/app-service.js",
@@ -862,8 +863,8 @@
       "loaded": [
         "app-service.js",
         "pages/orderOperatePackage/app-service.js",
-        "pages/common/app-service.js",
         "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js",
         "pages/asyncPagePickerTime/app-service.js",
         "pages/asyncPagesOrder/app-service.js",
         "pages/asyncComponentsPages/app-service.js"
@@ -903,16 +904,16 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/invoicePackage/",
-      "target": "pages/invoicePackage/scan/scan",
-      "routes": 5,
-      "file": "pages/invoicePackage/app-service.js",
+      "root": "pages/groupPackage/",
+      "target": "pages/groupPackage/groupList/groupList",
+      "routes": 3,
+      "file": "pages/groupPackage/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 5,
+      "registeredCount": 3,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/invoicePackage/app-service.js",
+        "pages/groupPackage/app-service.js",
         "pages/common/app-service.js",
         "pages/AsyncPagesHome/app-service.js"
       ],
@@ -927,18 +928,18 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/groupPackage/",
-      "target": "pages/groupPackage/groupList/groupList",
-      "routes": 3,
-      "file": "pages/groupPackage/app-service.js",
+      "root": "pages/invoicePackage/",
+      "target": "pages/invoicePackage/scan/scan",
+      "routes": 5,
+      "file": "pages/invoicePackage/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 3,
+      "registeredCount": 5,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
-        "pages/groupPackage/app-service.js",
-        "pages/common/app-service.js",
-        "pages/AsyncPagesHome/app-service.js"
+        "pages/invoicePackage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -986,9 +987,9 @@
       "loaded": [
         "app-service.js",
         "pages/combinationProduct/app-service.js",
-        "pages/asyncComponentsPages/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
         "pages/common/app-service.js",
-        "pages/AsyncPagesHome/app-service.js"
+        "pages/asyncComponentsPages/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1063,8 +1064,8 @@
       "loaded": [
         "app-service.js",
         "pages/productChannel/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1111,8 +1112,7 @@
       "loaded": [
         "app-service.js",
         "pages/pickUp/app-service.js",
-        "pages/common/app-service.js",
-        "pages/AsyncPagesHome/app-service.js"
+        "pages/common/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1159,8 +1159,8 @@
       "loaded": [
         "app-service.js",
         "pages/payAppPackage/app-service.js",
-        "pages/common/app-service.js",
-        "pages/AsyncPagesHome/app-service.js"
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1184,8 +1184,8 @@
         "app-service.js",
         "pages/friendPaymentPackage/app-service.js",
         "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js",
-        "pages/asyncPageCustomHeader/app-service.js"
+        "pages/asyncPageCustomHeader/app-service.js",
+        "pages/common/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1208,8 +1208,8 @@
       "loaded": [
         "app-service.js",
         "pages/asyncPagesCoupon/app-service.js",
-        "pages/common/app-service.js",
-        "pages/AsyncPagesHome/app-service.js"
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1280,8 +1280,8 @@
       "loaded": [
         "app-service.js",
         "pages/AsyncCouponPackagePop/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1399,8 +1399,8 @@
       "loaded": [
         "app-service.js",
         "pages/AsyncPagesCart/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1423,8 +1423,8 @@
       "loaded": [
         "app-service.js",
         "pages/asyncPageRankComp/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1447,8 +1447,8 @@
       "loaded": [
         "app-service.js",
         "pages/asyncPagesProductComp/app-service.js",
-        "pages/common/app-service.js",
-        "pages/AsyncPagesHome/app-service.js"
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1495,7 +1495,8 @@
       "loaded": [
         "app-service.js",
         "pages/asyncPageAddMiniProgram/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1518,6 +1519,7 @@
       "loaded": [
         "app-service.js",
         "pages/asyncPageRefund/app-service.js",
+        "pages/common/app-service.js",
         "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
@@ -1541,8 +1543,8 @@
       "loaded": [
         "app-service.js",
         "pages/asyncPageCustomHeader/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1565,7 +1567,8 @@
       "loaded": [
         "app-service.js",
         "pages/asyncPageFoodList/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1612,8 +1615,8 @@
       "loaded": [
         "app-service.js",
         "pages/asyncPageImageHeader/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1636,7 +1639,8 @@
       "loaded": [
         "app-service.js",
         "pages/asyncPagePickerTime/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1683,8 +1687,8 @@
       "loaded": [
         "app-service.js",
         "pages/asyncPagePopConfirmBoxVip/app-service.js",
-        "pages/common/app-service.js",
-        "pages/AsyncPagesHome/app-service.js"
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1731,8 +1735,8 @@
       "loaded": [
         "app-service.js",
         "pages/asyncPageNewProduct/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1779,6 +1783,7 @@
       "loaded": [
         "app-service.js",
         "pages/AsyncTabBarCatePage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
         "pages/common/app-service.js",
         "pages/asyncComponentsPages/app-service.js",
         "pages/asyncPagesSearch/app-service.js",
@@ -1854,54 +1859,8 @@
       "loaded": [
         "app-service.js",
         "pages/asyncShareHelp/app-service.js",
-        "pages/common/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'call')"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/AsyncPagesMine/",
-      "target": "pages/AsyncPagesMine/TextSizeAdjustToFit/TextSizeAdjustToFit",
-      "routes": 3,
-      "file": "pages/AsyncPagesMine/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 3,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/AsyncPagesMine/app-service.js",
-        "pages/common/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "Cannot read properties of undefined (reading 'call')"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/asyncMakeOrderPage/",
-      "target": "pages/asyncMakeOrderPage/RemarkOptAlert/RemarkOptAlert",
-      "routes": 1,
-      "file": "pages/asyncMakeOrderPage/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/asyncMakeOrderPage/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1924,8 +1883,8 @@
       "loaded": [
         "app-service.js",
         "pages/asyncGuideModal/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1948,8 +1907,8 @@
       "loaded": [
         "app-service.js",
         "pages/AsyncNewHgComp/app-service.js",
-        "pages/AsyncPagesHome/app-service.js",
-        "pages/common/app-service.js"
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1967,7 +1926,57 @@
       "routes": 67,
       "file": "pages/asyncComponentsPages/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'call')\n    at onError (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:3616:57",
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'call')\n    at onError (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:1737:45)\n    at runScript (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:1741:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:3060:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:3008:31)\n    at http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:3641:57",
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/AsyncPagesMine/",
+      "checkedAt": "2026-12-09T07:55:45.357Z",
+      "target": "pages/AsyncPagesMine/TextSizeAdjustToFit/TextSizeAdjustToFit",
+      "routes": 3,
+      "file": "pages/AsyncPagesMine/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncPagesMine/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncMakeOrderPage/",
+      "checkedAt": "2026-12-09T07:55:45.358Z",
+      "target": "pages/asyncMakeOrderPage/RemarkOptAlert/RemarkOptAlert",
+      "routes": 1,
+      "file": "pages/asyncMakeOrderPage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncMakeOrderPage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
       "missingModuleDefinitions": {}
     }
   ],
@@ -1988,12 +1997,12 @@
   },
   "startup": {
     "current": {
-      "webviewId": 2,
+      "webviewId": 3,
       "path": "pages/common/loginChoose/loginChoose",
       "query": {
         "source": ""
       },
-      "frameName": "wxa-webview-2"
+      "frameName": "wxa-webview-3"
     },
     "loaded": [
       "app-service.js",
@@ -2015,7 +2024,18 @@
     "passed": 503,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:22:30.470Z",
+  "completedAt": "2026-12-09T07:41:40.582Z",
+  "rechecks": [
+    {
+      "checkedAt": "2026-12-09T07:55:36.586Z",
+      "completedAt": "2026-12-09T07:55:48.127Z",
+      "roots": [
+        "pages/AsyncPagesMine/",
+        "pages/asyncMakeOrderPage/"
+      ],
+      "reason": "全量巡检期间新增失败，单独冷启动复测；仍失败的保留失败。"
+    }
+  ],
   "archiveSHA256": "b8fe9a3cc358efc2698accea4202f234e9157d006a8c450875d6fbc445af317d",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

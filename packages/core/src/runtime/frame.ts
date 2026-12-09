@@ -33,6 +33,8 @@ g.__global = g;
 if (!subContextId) g.__wxConfig.env.USER_DATA_PATH = `${location.origin}${appUrl('/__wxa__/usr/')}${fileSession()}`;
 
 if (kind === 'service') {
+  // SDK performance APIs also run in the logical main context on recent base libraries.
+  g.NativeGlobal = { performanceNowUs: () => (performance.timeOrigin + performance.now()) * 1000 };
   Object.assign(g, {
     __wxAppData: {},
     __wxRoute: undefined,

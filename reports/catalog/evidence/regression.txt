@@ -1,0 +1,5 @@
+WXA_CHROME=/root/.cache/ms-playwright/chromium-1248/chrome-linux64/chrome pnpm exec vitest run
+Test Files  92 passed (92)
+      Tests  1141 passed (1141)
+   Start at  16:12:55
+   Duration  220.56s (transform 36.08s, setup 3ms, collect 98.84s, tests 487.78s, environment 15ms, prepare 14.31s)

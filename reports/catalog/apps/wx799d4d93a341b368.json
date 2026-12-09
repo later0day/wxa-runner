@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:27:09.527Z",
+  "checkedAt": "2026-12-09T07:46:35.597Z",
   "appid": "wx799d4d93a341b368",
   "name": "去哪儿",
   "version": "3064",
@@ -482,7 +482,7 @@
       "routes": 7,
       "file": "pages/travel/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught Error: module 'common/utils/date/math.js' is not defined, require args is '../../../common/utils/date/math'\n    at onError (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:3616:57",
+      "error": "page.evaluate: Error: Uncaught Error: module 'common/utils/date/math.js' is not defined, require args is '../../../common/utils/date/math'\n    at onError (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:1753:45)\n    at runScript (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:1757:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:3076:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:3024:31)\n    at http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:3657:57",
       "missingModuleDefinitions": {
         "common/utils/date/math.js": []
       }
@@ -649,6 +649,26 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "pages/hotel_order/",
+      "target": "pages/hotel_order/hotel-order-info/index",
+      "routes": 7,
+      "file": "pages/hotel_order/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/hotel_order/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "pages/hotel/",
       "target": "pages/hotel/hotel-list-cn/index",
       "routes": 4,
@@ -660,26 +680,6 @@
         "app-service.js",
         "pages/hotel/app-service.js",
         "pages/alonePlatform/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "pages/hotel_order/",
-      "target": "pages/hotel_order/hotel-order-info/index",
-      "routes": 7,
-      "file": "pages/hotel_order/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 7,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/hotel_order/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -734,7 +734,7 @@
     "passed": 370,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:27:35.202Z",
+  "completedAt": "2026-12-09T07:47:01.311Z",
   "archiveSHA256": "bf6421213e63f1a8aff9eb8b947496cc674e4ee0ee11485f4a4cb502e1d1c4a9",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

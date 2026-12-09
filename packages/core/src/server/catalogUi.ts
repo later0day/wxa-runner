@@ -30,13 +30,18 @@ function catalogClient() {
       const info = document.createElement('small');
       info.textContent =
         app.state === 'ready'
-          ? 'v' + app.version + ' · ' + app.pages + ' 页'
+          ? 'v' + app.version + (app.kind === 'minigame' ? ' · 小游戏' : ' · ' + app.pages + ' 页')
           : '待处理 · ' + (app.kind === 'minigame' ? '小游戏' : '包不完整');
       button.append(name, info);
       if (app.declaredPlugins > app.cachedPlugins) {
         const plugins = document.createElement('small');
         plugins.textContent = '插件缓存 ' + app.cachedPlugins + '/' + app.declaredPlugins + '，仍缺代码';
         button.append(plugins);
+      }
+      if (app.kind === 'minigame' && app.validation) {
+        const check = document.createElement('small');
+        check.textContent = (app.validation.draws ? '已绘制画面' : '尚未绘制画面') + ' · 异常 ' + (app.validation.errors || 0);
+        button.append(check);
       }
       if (app.validation?.total) {
         const check = document.createElement('small');
@@ -87,6 +92,18 @@ function catalogClient() {
         if (id !== generation) return;
         if ((preview.contentWindow as any)?.__wxaStartupError) {
           $('status').textContent = '启动失败';
+          return;
+        }
+        const game = (preview.contentWindow as any)?.__wxa_game__;
+        if (info.kind === 'minigame' && game) {
+          $('status').textContent = game.errors.length
+            ? '小游戏加载异常，查看画面内详情'
+            : game.entryExecuted
+              ? game.draws
+                ? '小游戏已绘制画面'
+                : '小游戏入口已执行 · 画面待验证'
+              : '小游戏启动中';
+          if (Date.now() < deadline) setTimeout(check, 500);
           return;
         }
         const api = (preview.contentWindow as any)?.__wxa_test_api__;

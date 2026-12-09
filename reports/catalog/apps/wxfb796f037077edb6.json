@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:37:52.595Z",
+  "checkedAt": "2026-12-09T07:57:46.780Z",
   "appid": "wxfb796f037077edb6",
   "name": "拍机堂",
   "version": "35",
@@ -52,7 +52,7 @@
     "passed": 16,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:37:56.996Z",
+  "completedAt": "2026-12-09T07:57:51.194Z",
   "archiveSHA256": "c59485643d87584772c75ef9f7a4e10d4a6c89b9e5d0b7ee7648aab33a8495c0",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

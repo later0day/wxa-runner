@@ -1,4 +1,5 @@
 /** 发布包按需注入。白名单来自导入时的文件索引；每个 JS 上下文只执行一次。 */
+import { compiledScriptScope } from '../project/compiledScript';
 import { readSync, runScript } from './syncScript';
 
 /** Webpack can register a Page after its module factory returned, when another
@@ -138,7 +139,7 @@ export function injectCompiledPackages(win: Window, roots: string[], files: stri
     };
     win.addEventListener('error', onError);
     try {
-      runScript(win, '/' + file, readSync('/' + file));
+      runScript(win, '/' + file, compiledScriptScope(readSync('/' + file)));
       if (executionError) throw executionError;
     } catch (error) {
       loaded.delete(file);

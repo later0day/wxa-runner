@@ -1,8 +1,9 @@
 /** 开发模式的 wx.request 流量面板，记录真实请求和 setup 拦截的响应。 */
 export function installTrafficPanel() {
+  const createElement = document.createElement.bind(document);
   const records = new Map<number, any>();
   let selected: number | undefined;
-  const panel = document.createElement('section');
+  const panel = createElement('section');
   panel.setAttribute('aria-label', '网络流量');
   panel.innerHTML = `<style>
 .wxa-traffic{position:fixed;right:12px;top:12px;bottom:12px;width:min(560px,48vw);z-index:10000;background:#fff;color:#18181b;border:1px solid #ddd;border-radius:10px;box-shadow:0 8px 35px #0002;font:13px system-ui;display:flex;flex-direction:column;overflow:hidden}
@@ -10,16 +11,24 @@ export function installTrafficPanel() {
 </style><header><strong>网络流量</strong><input aria-label="过滤请求" placeholder="过滤 URL / 方法"><button type="button">清空</button></header><div class="wxa-traffic-list"></div><pre>等待 wx.request 请求。包含真实请求和 Mock 请求；响应文本最多显示 256 KiB。</pre>`;
   panel.className = 'wxa-traffic';
   panel.hidden = true;
-  const toggle = document.createElement('button');
+  const toggle = createElement('button');
   toggle.className = 'wxa-traffic-toggle';
   toggle.textContent = '网络流量 (0)';
-  toggle.onclick = () => { panel.hidden = !panel.hidden; };
+  toggle.onclick = () => {
+    panel.hidden = !panel.hidden;
+  };
   document.body.append(panel, toggle);
   const list = panel.querySelector('.wxa-traffic-list')!;
   const filter = panel.querySelector('input')!;
   const details = panel.querySelector('pre')!;
   const format = (value: unknown): string => {
-    if (typeof value === 'string') { try { return JSON.stringify(JSON.parse(value), null, 2); } catch { return value; } }
+    if (typeof value === 'string') {
+      try {
+        return JSON.stringify(JSON.parse(value), null, 2);
+      } catch {
+        return value;
+      }
+    }
     if (value instanceof ArrayBuffer) return `[二进制 ${value.byteLength} 字节]`;
     return JSON.stringify(value ?? '', null, 2);
   };
@@ -28,20 +37,36 @@ export function installTrafficPanel() {
     list.replaceChildren();
     for (const row of records.values()) {
       if (!`${row.method} ${row.url}`.toLowerCase().includes(filter.value.toLowerCase())) continue;
-      const button = document.createElement('button');
+      const button = createElement('button');
       button.className = 'wxa-traffic-row';
       button.setAttribute('aria-selected', String(selected === row.id));
-      for (const value of [row.method, row.statusCode ?? (row.state === 'fail' ? '失败' : '…'), row.url, row.duration === undefined ? '' : `${row.duration}ms`]) {
-        const span = document.createElement('span'); span.textContent = String(value); button.append(span);
+      for (const value of [
+        row.method,
+        row.statusCode ?? (row.state === 'fail' ? '失败' : '…'),
+        row.url,
+        row.duration === undefined ? '' : `${row.duration}ms`
+      ]) {
+        const span = createElement('span');
+        span.textContent = String(value);
+        button.append(span);
       }
-      button.onclick = () => { selected = row.id; render(); };
+      button.onclick = () => {
+        selected = row.id;
+        render();
+      };
       list.append(button);
     }
     const row = selected === undefined ? undefined : records.get(selected);
-    details.textContent = row ? `${row.method} ${row.url}\n${row.routedBy ? 'Mock: ' + row.routedBy : '真实请求'}\n\n请求头\n${format(row.header)}\n\n请求体\n${format(row.data)}\n\n响应头\n${format(row.responseHeader)}\n\n响应体\n${format(row.error ?? row.response ?? '等待响应…')}` : '选择请求查看详情。记录最近 500 条 wx.request，刷新后清空。';
+    details.textContent = row
+      ? `${row.method} ${row.url}\n${row.routedBy ? 'Mock: ' + row.routedBy : '真实请求'}\n\n请求头\n${format(row.header)}\n\n请求体\n${format(row.data)}\n\n响应头\n${format(row.responseHeader)}\n\n响应体\n${format(row.error ?? row.response ?? '等待响应…')}`
+      : '选择请求查看详情。记录最近 500 条 wx.request，刷新后清空。';
   }
   filter.oninput = render;
-  panel.querySelector('header button')!.addEventListener('click', () => { records.clear(); selected = undefined; render(); });
+  panel.querySelector('header button')!.addEventListener('click', () => {
+    records.clear();
+    selected = undefined;
+    render();
+  });
   window.addEventListener('wxa:traffic', event => {
     const detail = (event as CustomEvent).detail;
     if (!records.has(detail.id) && detail.state !== 'pending') return;

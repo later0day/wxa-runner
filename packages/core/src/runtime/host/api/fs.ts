@@ -8,7 +8,7 @@ import { fileSession } from '../../fileSession';
 
 type FileRequest = (operation: string, args: Record<string, any>, sync: boolean) => Record<string, any> | Promise<Record<string, any>>;
 
-function requestFile(operation: string, args: Record<string, any>, sync: boolean) {
+function requestFile(operation: string, args: Record<string, any>, sync: boolean, NativeXHR: typeof XMLHttpRequest) {
   const url = appUrl('/__wxa__/fs/') + fileSession();
   const body = JSON.stringify({ operation, args });
   if (!sync)
@@ -17,7 +17,7 @@ function requestFile(operation: string, args: Record<string, any>, sync: boolean
       headers: { 'content-type': 'application/json' },
       body
     }).then(async response => fileResult(response.status, await response.text()));
-  const request = new XMLHttpRequest();
+  const request = new NativeXHR();
   request.open('POST', url, false);
   request.setRequestHeader('content-type', 'application/json');
   request.send(body);
@@ -35,7 +35,11 @@ function fileResult(status: number, text: string): Record<string, any> {
   return result;
 }
 
-export function createFileSystemApis(request: FileRequest = requestFile): Record<string, ApiHandler> {
+export function createFileSystemApis(customRequest?: FileRequest): Record<string, ApiHandler> {
+  // Engine adapters replace global XMLHttpRequest after boot. File RPCs must keep
+  // using the browser constructor, including synchronous reads during Unity init.
+  const NativeXHR = globalThis.XMLHttpRequest;
+  const request: FileRequest = customRequest || ((operation, args, sync) => requestFile(operation, args, sync, NativeXHR));
   const apis: Record<string, ApiHandler> = {};
   for (const operation of [
     'access',
@@ -106,7 +110,7 @@ export function createFileSystemApis(request: FileRequest = requestFile): Record
  * @throws 文件不存在，或 encoding 不是 utf8
  */
 async function readPackageFile(filePath: string, encoding: unknown): Promise<string | ArrayBuffer> {
-  if (encoding !== undefined && encoding !== 'utf8' && encoding !== 'utf-8') {
+  if (encoding && encoding !== 'utf8' && encoding !== 'utf-8') {
     throw new Error(`读取代码包里的文件只支持 utf8 编码，或不指定编码得到 ArrayBuffer，不支持 ${encoding}`);
   }
   // encodeURI 不编码 # 和 ?，文件名里有的话会被当成地址的片段和查询

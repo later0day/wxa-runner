@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:26:39.430Z",
+  "checkedAt": "2026-12-09T07:46:05.213Z",
   "appid": "wx73247c7819d61796",
   "name": "京东快递",
   "version": "971",
@@ -20,6 +20,33 @@
       ],
       "pageErrors": [],
       "runtimeErrors": [
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/sendFresh/",
+      "target": "pages/sendFresh/sendFresh",
+      "routes": 1,
+      "file": "pages/sendFresh/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageSub/async-lib/sgm-mp/app-service.js",
+        "packageSub/firstAgree/app-service.js",
+        "pages/sendFresh/app-service.js",
+        "pages/send/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
         "[object Object]",
         "[object Object]"
       ],
@@ -78,33 +105,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "pages/sendFresh/",
-      "target": "pages/sendFresh/sendFresh",
-      "routes": 1,
-      "file": "pages/sendFresh/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "packageSub/async-lib/sgm-mp/app-service.js",
-        "packageSub/firstAgree/app-service.js",
-        "pages/sendFresh/app-service.js",
-        "pages/send/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "[object Object]",
-        "[object Object]",
-        "[object Object]"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "packageB/",
       "target": "packageB/myGifts/myGifts",
       "routes": 21,
@@ -124,6 +124,33 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packagePrefab/",
+      "target": "packagePrefab/prefabPage/prefabPage",
+      "routes": 1,
+      "file": "packagePrefab/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageSub/async-lib/sgm-mp/app-service.js",
+        "packageSub/firstAgree/app-service.js",
+        "packagePrefab/app-service.js",
+        "pages/login/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
         "[object Object]",
         "[object Object]"
       ],
@@ -181,33 +208,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "packagePrefab/",
-      "target": "packagePrefab/prefabPage/prefabPage",
-      "routes": 1,
-      "file": "packagePrefab/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "packageSub/async-lib/sgm-mp/app-service.js",
-        "packageSub/firstAgree/app-service.js",
-        "packagePrefab/app-service.js",
-        "pages/login/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "[object Object]",
-        "[object Object]",
-        "[object Object]"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "packageElder/",
       "target": "packageElder/packageElder/index",
       "routes": 2,
@@ -220,32 +220,6 @@
         "packageSub/async-lib/sgm-mp/app-service.js",
         "packageSub/firstAgree/app-service.js",
         "packageElder/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "[object Object]",
-        "[object Object]"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "packageSub/packageOrder/",
-      "target": "packageSub/packageOrder/order/orderDetail",
-      "routes": 4,
-      "file": "packageSub/packageOrder/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 4,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "packageSub/async-lib/sgm-mp/app-service.js",
-        "packageSub/firstAgree/app-service.js",
-        "packageSub/packageOrder/app-service.js",
-        "pages/login/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -272,6 +246,32 @@
       ],
       "injection": {
         "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageSub/packageOrder/",
+      "target": "packageSub/packageOrder/order/orderDetail",
+      "routes": 4,
+      "file": "packageSub/packageOrder/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageSub/async-lib/sgm-mp/app-service.js",
+        "packageSub/firstAgree/app-service.js",
+        "packageSub/packageOrder/app-service.js",
+        "pages/login/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
       },
       "pageErrors": [],
       "runtimeErrors": [
@@ -352,6 +352,7 @@
       },
       "pageErrors": [],
       "runtimeErrors": [
+        "[object Object]",
         "[object Object]",
         "[object Object]"
       ],
@@ -458,18 +459,18 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "packageSub/signCode/",
-      "target": "packageSub/signCode/signQRCode/signQRCode",
-      "routes": 3,
-      "file": "packageSub/signCode/app-service.js",
+      "root": "packageSub/monthSettlement/",
+      "target": "packageSub/monthSettlement/monthsettlement/monthsettlement",
+      "routes": 1,
+      "file": "packageSub/monthSettlement/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 3,
+      "registeredCount": 1,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
         "packageSub/async-lib/sgm-mp/app-service.js",
         "packageSub/firstAgree/app-service.js",
-        "packageSub/signCode/app-service.js"
+        "packageSub/monthSettlement/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -483,18 +484,18 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "packageSub/monthSettlement/",
-      "target": "packageSub/monthSettlement/monthsettlement/monthsettlement",
-      "routes": 1,
-      "file": "packageSub/monthSettlement/app-service.js",
+      "root": "packageSub/signCode/",
+      "target": "packageSub/signCode/signQRCode/signQRCode",
+      "routes": 3,
+      "file": "packageSub/signCode/app-service.js",
       "loadingPassed": true,
-      "registeredCount": 1,
+      "registeredCount": 3,
       "missingRegistrations": [],
       "loaded": [
         "app-service.js",
         "packageSub/async-lib/sgm-mp/app-service.js",
         "packageSub/firstAgree/app-service.js",
-        "packageSub/monthSettlement/app-service.js"
+        "packageSub/signCode/app-service.js"
       ],
       "navigation": {
         "webviewId": 3,
@@ -633,6 +634,31 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "packageSub/transferPage/",
+      "target": "packageSub/transferPage/transferPage",
+      "routes": 1,
+      "file": "packageSub/transferPage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageSub/async-lib/sgm-mp/app-service.js",
+        "packageSub/firstAgree/app-service.js",
+        "packageSub/transferPage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "packageSub/payFinish/",
       "target": "packageSub/payFinish/payFinish",
       "routes": 1,
@@ -678,31 +704,6 @@
       "pageErrors": [],
       "runtimeErrors": [
         "[object Object]",
-        "[object Object]",
-        "[object Object]"
-      ],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "packageSub/transferPage/",
-      "target": "packageSub/transferPage/transferPage",
-      "routes": 1,
-      "file": "packageSub/transferPage/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "packageSub/async-lib/sgm-mp/app-service.js",
-        "packageSub/firstAgree/app-service.js",
-        "packageSub/transferPage/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 3,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
         "[object Object]",
         "[object Object]"
       ],
@@ -1033,7 +1034,7 @@
     "passed": 187,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:27:09.525Z",
+  "completedAt": "2026-12-09T07:46:35.596Z",
   "archiveSHA256": "5988cdf62dac4ad51dee0c8f1a6f6e1a5cf579ed0b5cea170e1efa0b4414a734",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

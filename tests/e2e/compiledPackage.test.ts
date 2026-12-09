@@ -24,7 +24,7 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
         workers: 'workers',
         plugins: { cached: { provider: PLUGIN, version: '1.0.0' } }
       },
-      'app.js': 'App({});',
+      'app.js': 'console=Object.assign({},console);App({});',
       'queued/page.wxml': '<view id="queued">{{late}}</view>',
       'queued/page.js': `const runtime={pending:[],O(result,chunks,callback){if(callback)this.pending.push(callback);else this.pending.splice(0).forEach(fn=>fn());}};
         wx.__fixtureChunks__=wx.__fixtureChunks__||[];
@@ -35,7 +35,8 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
       [MAIN + '.js']:
         `Page({data:{batch:'',value:''},onLoad(){wx.batchSetStorageSync([{key:'zero',value:0},{key:'false',value:false}]);this.setData({batch:JSON.stringify(wx.batchGetStorageSync(['zero','missing','false']))});},load(){require.async('../../part/value.js').then(value=>this.setData({value}));},auth(name){return new Promise(resolve=>wx[name]({complete:resolve}));},startWorker(){this.worker=wx.createWorker('workers/index.js');this.worker.onMessage(reply=>this.setData({reply:JSON.stringify(reply)}));this.worker.postMessage({value:21});},onUnload(){if(this.worker)this.worker.terminate();}});`,
       [DETAIL + '.wxml']: '<view id="detail">compiled detail</view>',
-      [DETAIL + '.js']: 'const value=require("../../../shared/value.js");globalThis.compiledShared=value;Page({data:{value}});',
+      [DETAIL + '.js']:
+        'console=Object.assign({},console);const value=require("../../../shared/value.js");globalThis.compiledShared=value;Page({data:{value}});',
       'part/value.js': 'module.exports="loaded from compiled subpackage";',
       'workers/index.js': "const twice=require('./twice.js');worker.onMessage(message=>worker.postMessage({value:twice(message.value)}));",
       'workers/twice.js': 'module.exports=value=>value*2;'

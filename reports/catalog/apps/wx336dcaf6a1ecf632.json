@@ -1,27 +1,10 @@
 {
-  "checkedAt": "2026-12-09T05:23:03.284Z",
+  "checkedAt": "2026-12-09T07:42:15.511Z",
   "appid": "wx336dcaf6a1ecf632",
   "name": "同程旅行",
   "version": "965",
   "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
   "packages": [
-    {
-      "root": "__APP__",
-      "target": "page/home/index/index",
-      "routes": 18,
-      "file": "app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 18,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "page/home/subPackages/finger/app-service.js",
-        "page/home/subPackages/mall/app-service.js"
-      ],
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
     {
       "root": "page/agent/agentSearch/skills/",
       "routes": 0,
@@ -38,6 +21,23 @@
       "injection": {
         "errMsg": "injectSubPackages:ok"
       },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "__APP__",
+      "target": "page/home/index/index",
+      "routes": 18,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 18,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
       "pageErrors": [],
       "runtimeErrors": [],
       "missingModuleDefinitions": {}
@@ -216,6 +216,26 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "page/agent/agentTravel/skills/",
+      "routes": 0,
+      "file": "page/agent/agentTravel/skills/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/agent/agentTravel/skills/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "page/agent/agentTrain/pages/",
       "target": "page/agent/agentTrain/pages/concat-list/index",
       "routes": 8,
@@ -238,26 +258,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "page/agent/agentTravel/skills/",
-      "routes": 0,
-      "file": "page/agent/agentTravel/skills/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 0,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "page/home/subPackages/finger/app-service.js",
-        "page/agent/agentTravel/skills/app-service.js",
-        "page/home/subPackages/mall/app-service.js"
-      ],
-      "injection": {
-        "errMsg": "injectSubPackages:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "page/agent/agentTravel/pages/",
       "target": "page/agent/agentTravel/pages/plan-list/index",
       "routes": 2,
@@ -269,6 +269,28 @@
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
         "page/agent/agentTravel/pages/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/common/",
+      "target": "page/common/realname/index",
+      "routes": 7,
+      "file": "page/common/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/common/app-service.js",
         "page/home/subPackages/mall/app-service.js"
       ],
       "navigation": {
@@ -303,28 +325,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "page/common/",
-      "target": "page/common/realname/index",
-      "routes": 7,
-      "file": "page/common/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 7,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "page/home/subPackages/finger/app-service.js",
-        "page/common/app-service.js",
-        "page/home/subPackages/mall/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "page/flight/views/",
       "target": "page/flight/views/book1/book1",
       "routes": 3,
@@ -337,28 +337,6 @@
         "page/home/subPackages/finger/app-service.js",
         "page/flight/views/app-service.js",
         "page/flight/sky/app-service.js",
-        "page/home/subPackages/mall/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "page/flight/previews/",
-      "target": "page/flight/previews/views/vbook2/vbook2",
-      "routes": 4,
-      "file": "page/flight/previews/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 4,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "page/home/subPackages/finger/app-service.js",
-        "page/flight/previews/app-service.js",
         "page/home/subPackages/mall/app-service.js"
       ],
       "navigation": {
@@ -384,6 +362,28 @@
         "page/home/subPackages/mall/app-service.js",
         "page/flight/asyncpkgs/pkgc/app-service.js",
         "page/flightcommon/async/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/flight/previews/",
+      "target": "page/flight/previews/views/vbook2/vbook2",
+      "routes": 4,
+      "file": "page/flight/previews/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/flight/previews/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -542,28 +542,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "page/flightcommonPages/",
-      "target": "page/flightcommonPages/pages/giftlist/giftlist",
-      "routes": 8,
-      "file": "page/flightcommonPages/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 8,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "page/home/subPackages/finger/app-service.js",
-        "page/flightcommonPages/app-service.js",
-        "page/home/subPackages/mall/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "page/flightcommon/hometab/",
       "target": "page/flightcommon/hometab/pages/index/index",
       "routes": 1,
@@ -601,6 +579,28 @@
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
         "page/home/subPackages/pub/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/flightcommonPages/",
+      "target": "page/flightcommonPages/pages/giftlist/giftlist",
+      "routes": 8,
+      "file": "page/flightcommonPages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/flightcommonPages/app-service.js",
         "page/home/subPackages/mall/app-service.js"
       ],
       "navigation": {
@@ -796,9 +796,9 @@
       "loaded": [
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
         "page/home/mallhome/app-service.js",
         "page/home/mallassist/app-service.js",
-        "page/home/subPackages/mall/app-service.js",
         "page/home/mallstore/app-service.js"
       ],
       "navigation": {
@@ -807,6 +807,31 @@
       },
       "pageErrors": [],
       "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/ordernew/",
+      "target": "page/home/ordernew/order",
+      "routes": 15,
+      "file": "page/home/ordernew/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 15,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/ordernew/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/home/news/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "get unionid fail"
+      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -843,8 +868,9 @@
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
         "page/home/mallshop/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
         "page/home/mallassist/app-service.js",
-        "page/home/subPackages/mall/app-service.js"
+        "page/home/mallstore/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -852,31 +878,6 @@
       },
       "pageErrors": [],
       "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "page/home/ordernew/",
-      "target": "page/home/ordernew/order",
-      "routes": 15,
-      "file": "page/home/ordernew/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 15,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "page/home/subPackages/finger/app-service.js",
-        "page/home/ordernew/app-service.js",
-        "page/home/subPackages/mall/app-service.js",
-        "page/home/news/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [
-        "get unionid fail"
-      ],
       "missingModuleDefinitions": {}
     },
     {
@@ -983,11 +984,11 @@
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
         "page/hotel/pages/inlandnew/vitalviews/newlistfuture/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
         "page/hotel/asyncmod/app-service.js",
         "page/hotel/pages/common/app-service.js",
         "page/hotel/pages/sky/list/app-service.js",
-        "page/hotel/pages/sky/commonlist/app-service.js",
-        "page/home/subPackages/mall/app-service.js"
+        "page/hotel/pages/sky/commonlist/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -1057,8 +1058,8 @@
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
         "page/hotel/pages/webcore/app-service.js",
-        "page/hotel/asyncmod/app-service.js",
         "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
         "page/hotel/pages/sky/list/app-service.js",
         "page/hotel/pages/sky/commonlist/app-service.js",
         "page/hotel/pages/common/app-service.js"
@@ -1110,8 +1111,8 @@
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
         "page/hotel/pages/pay/app-service.js",
-        "page/hotel/asyncmod/app-service.js",
         "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
         "page/hotel/pages/sky/list/app-service.js",
         "page/hotel/pages/sky/commonlist/app-service.js",
         "page/hotel/pages/common/app-service.js"
@@ -1188,9 +1189,9 @@
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
         "page/hotel/pages/sky/sug/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
         "page/hotel/asyncmod/app-service.js",
         "page/hotel/pages/sky/sugs/app-service.js",
-        "page/home/subPackages/mall/app-service.js",
         "page/hotel/pages/sky/list/app-service.js",
         "page/hotel/pages/sky/commonlist/app-service.js",
         "page/hotel/pages/common/app-service.js"
@@ -1293,9 +1294,9 @@
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
         "page/hotel/pages/sky/listmap/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
         "page/hotel/asyncmod/app-service.js",
         "page/hotel/pages/sky/listmapv2/app-service.js",
-        "page/home/subPackages/mall/app-service.js",
         "page/hotel/pages/sky/list/app-service.js",
         "page/hotel/pages/sky/commonlist/app-service.js",
         "page/hotel/pages/common/app-service.js"
@@ -1448,9 +1449,9 @@
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
         "page/hotel/pages/inlandnew/vitalviews/newlistmap/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
         "page/hotel/asyncmod/app-service.js",
         "page/hotel/pages/sky/listmapv2/app-service.js",
-        "page/home/subPackages/mall/app-service.js",
         "page/hotel/pages/sky/list/app-service.js",
         "page/hotel/pages/sky/commonlist/app-service.js",
         "page/hotel/pages/common/app-service.js"
@@ -1501,6 +1502,7 @@
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
         "page/hotel/pages/inlandnew/vitalviews/detail/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
         "page/hotel/asyncmod/app-service.js",
         "page/hotel/pages/sky/detail/app-service.js"
       ],
@@ -1587,30 +1589,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "page/hotel/pages/inland/",
-      "target": "page/hotel/pages/inland/detail/index",
-      "routes": 17,
-      "file": "page/hotel/pages/inland/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 17,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "page/home/subPackages/finger/app-service.js",
-        "page/hotel/pages/inland/app-service.js",
-        "page/home/subPackages/mall/app-service.js",
-        "page/hotel/asyncmod/app-service.js",
-        "page/hotel/pages/sky/detail/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "page/hotel/pages/promotions/",
       "target": "page/hotel/pages/promotions/allhotelcross/index",
       "routes": 4,
@@ -1637,6 +1615,30 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "page/hotel/pages/inland/",
+      "target": "page/hotel/pages/inland/detail/index",
+      "routes": 17,
+      "file": "page/hotel/pages/inland/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 17,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/inland/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/detail/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "page/hotel/pages/outland/",
       "target": "page/hotel/pages/outland/list/index",
       "routes": 3,
@@ -1648,8 +1650,8 @@
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
         "page/hotel/pages/outland/app-service.js",
-        "page/home/subPackages/mall/app-service.js",
         "page/hotel/asyncmod/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
         "page/hotel/pages/sky/list/app-service.js",
         "page/hotel/pages/sky/commonlist/app-service.js",
         "page/hotel/pages/common/app-service.js"
@@ -1818,8 +1820,8 @@
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
         "page/hotel/pages/sky/aiassistant/app-service.js",
-        "page/hotel/asyncmod/app-service.js",
         "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
         "page/hotel/pages/sky/list/app-service.js",
         "page/hotel/pages/sky/commonlist/app-service.js",
         "page/hotel/pages/common/app-service.js"
@@ -1844,8 +1846,8 @@
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
         "page/hotel/pages/sky/ai/app-service.js",
-        "page/hotel/asyncmod/app-service.js",
         "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
         "page/hotel/pages/sky/list/app-service.js",
         "page/hotel/pages/sky/commonlist/app-service.js",
         "page/hotel/pages/common/app-service.js"
@@ -1890,7 +1892,7 @@
       "routes": 1,
       "file": "page/hotel/pages/sky/hotel-list-sse/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught Error: module 'page/config/common/agent-handoff.js' is not defined, require args is '../../../../config/common/agent-handoff.js'\n    at onError (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3616:57",
+      "error": "page.evaluate: Error: Uncaught Error: module 'page/config/common/agent-handoff.js' is not defined, require args is '../../../../config/common/agent-handoff.js'\n    at onError (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:1737:45)\n    at runScript (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:1741:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3060:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3008:31)\n    at http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3641:57",
       "missingModuleDefinitions": {
         "page/config/common/agent-handoff.js": []
       }
@@ -2291,7 +2293,7 @@
       "routes": 2,
       "file": "page/mergeTrain/subGrab/app-service.js",
       "loadingPassed": false,
-      "error": "page.evaluate: Error: Uncaught Error: module 'page/mergeTrain/mergeTraincommon/script/tUtil.js' is not defined, require args is '../../../mergeTraincommon/script/tUtil'\n    at onError (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3616:57",
+      "error": "page.evaluate: Error: Uncaught Error: module 'page/mergeTrain/mergeTraincommon/script/tUtil.js' is not defined, require args is '../../../mergeTraincommon/script/tUtil'\n    at onError (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:1737:45)\n    at runScript (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:1741:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3060:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3008:31)\n    at http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3641:57",
       "missingModuleDefinitions": {
         "page/mergeTrain/mergeTraincommon/script/tUtil.js": []
       }
@@ -2587,28 +2589,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "page/newusecar/",
-      "target": "page/newusecar/webview/webview",
-      "routes": 18,
-      "file": "page/newusecar/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 18,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "page/home/subPackages/finger/app-service.js",
-        "page/newusecar/app-service.js",
-        "page/home/subPackages/mall/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "page/newbus/",
       "target": "page/newbus/src/pages/book1/book1",
       "routes": 8,
@@ -2620,6 +2600,28 @@
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
         "page/newbus/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/newusecar/",
+      "target": "page/newusecar/webview/webview",
+      "routes": 18,
+      "file": "page/newusecar/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 18,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/newusecar/app-service.js",
         "page/home/subPackages/mall/app-service.js"
       ],
       "navigation": {
@@ -2697,28 +2699,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "page/ship/",
-      "target": "page/ship/pages/list/list",
-      "routes": 1,
-      "file": "page/ship/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "page/home/subPackages/finger/app-service.js",
-        "page/ship/app-service.js",
-        "page/home/subPackages/mall/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "page/search/",
       "target": "page/search/searchMain/search",
       "routes": 2,
@@ -2764,6 +2744,28 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "page/ship/",
+      "target": "page/ship/pages/list/list",
+      "routes": 1,
+      "file": "page/ship/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/ship/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "page/techcenter/",
       "target": "page/techcenter/sub/pages/shareAndGain/shareAndGain",
       "routes": 16,
@@ -2775,6 +2777,29 @@
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
         "page/techcenter/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/train/detail/",
+      "target": "page/train/detail/detail",
+      "routes": 1,
+      "file": "page/train/detail/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/train/detail/app-service.js",
+        "page/mergeTrain/detail/app-service.js",
         "page/home/subPackages/mall/app-service.js"
       ],
       "navigation": {
@@ -2809,29 +2834,6 @@
       "missingModuleDefinitions": {}
     },
     {
-      "root": "page/train/detail/",
-      "target": "page/train/detail/detail",
-      "routes": 1,
-      "file": "page/train/detail/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 1,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "page/home/subPackages/finger/app-service.js",
-        "page/train/detail/app-service.js",
-        "page/mergeTrain/detail/app-service.js",
-        "page/home/subPackages/mall/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
       "root": "page/train/webapp/",
       "target": "page/train/webapp/list/list",
       "routes": 5,
@@ -2843,8 +2845,13 @@
         "app-service.js",
         "page/home/subPackages/finger/app-service.js",
         "page/train/webapp/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
         "page/mergeTrain/preload/app-service.js",
-        "page/home/subPackages/mall/app-service.js"
+        "page/mergeTrain/wisdomcomponets/app-service.js",
+        "page/flightcommon/async/app-service.js",
+        "page/mergeTrain/subtrain/app-service.js",
+        "page/mergeTrain/detail/app-service.js",
+        "page/mergeTrain/wisdomnew/book/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -2948,6 +2955,29 @@
       "missingModuleDefinitions": {}
     },
     {
+      "root": "page/usecar/",
+      "target": "page/usecar/webview/webview",
+      "routes": 10,
+      "file": "page/usecar/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 10,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/usecar/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/newusecar/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
       "root": "__wx__/",
       "target": "__wx__/functional-page",
       "routes": 3,
@@ -2963,29 +2993,6 @@
         "page/home/subPackages/finger/app-service.js",
         "__wx__/app-service.js",
         "page/home/subPackages/mall/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
-    {
-      "root": "page/usecar/",
-      "target": "page/usecar/webview/webview",
-      "routes": 10,
-      "file": "page/usecar/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 10,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "page/home/subPackages/finger/app-service.js",
-        "page/usecar/app-service.js",
-        "page/home/subPackages/mall/app-service.js",
-        "page/newusecar/app-service.js"
       ],
       "navigation": {
         "webviewId": 2,
@@ -3090,7 +3097,7 @@
     "passed": 795,
     "failed": []
   },
-  "completedAt": "2026-12-09T05:24:34.878Z",
+  "completedAt": "2026-12-09T07:43:52.153Z",
   "archiveSHA256": "68c750438f675ee2bfd7c1d4901f86e2265b9355e6b92e65af92070c0a73752d",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }

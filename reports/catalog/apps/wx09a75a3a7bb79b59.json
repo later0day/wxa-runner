@@ -1,1414 +1,1264 @@
 {
-  "checkedAt": "2026-12-09T05:20:04.452Z",
   "appid": "wx09a75a3a7bb79b59",
   "name": "寻道大千",
   "version": "270",
-  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "kind": "minigame",
+  "checkedAt": "2026-12-09T07:50:58.278Z",
   "packages": [],
-  "state": "unsupported",
-  "error": "主入口是 game.js 的微信小游戏；当前 App/Page 运行时不支持小游戏启动协议",
-  "archiveSHA256": "a22c5d53c642a2555db1e49ee0e5996d38f7b77a6f970a2008df390af080967b",
+  "http": {
+    "total": 99,
+    "passed": 99,
+    "failed": []
+  },
   "gameInventory": {
-    "checkedAt": "2026-12-09T05:45:51.324Z",
-    "appid": "wx09a75a3a7bb79b59",
-    "name": "寻道大千",
-    "version": "270",
-    "state": "unsupported",
-    "reason": "主入口是 game.js 的微信小游戏；当前 App/Page 运行时不支持小游戏启动协议",
-    "archiveSHA256": "a22c5d53c642a2555db1e49ee0e5996d38f7b77a6f970a2008df390af080967b",
-    "main": "general/_1764912573_270.wxapkg",
-    "orientation": "portrait",
-    "requiredGamePlugins": {
-      "MiniGameCommon": {
-        "version": "latest",
-        "provider": "wxaed5ace05d92b218",
-        "contexts": [
-          {
-            "type": "isolatedContext"
-          }
-        ]
-      }
-    },
-    "engine": [
-      "GameGlobal",
-      "Cocos"
-    ],
-    "codePackages": [
-      {
-        "name": "general/_1021803693_270.wxapkg",
-        "bytes": 276806,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remotePaintingFairyland/game.js"
-        ]
-      },
-      {
-        "name": "general/_1693420728_270.wxapkg",
-        "bytes": 97675,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteUnionCeremony/game.js"
-        ]
-      },
-      {
-        "name": "general/_806308425_270.wxapkg",
-        "bytes": 200445,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remotePddGift/game.js"
-        ]
-      },
-      {
-        "name": "general/_1540357725_270.wxapkg",
-        "bytes": 809528,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/destinyFight/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1903512632_270.wxapkg",
-        "bytes": 139419,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteFanRenFund/game.js"
-        ]
-      },
-      {
-        "name": "general/_216766096_270.wxapkg",
-        "bytes": 509520,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteRewardPreview/game.js"
-        ]
-      },
-      {
-        "name": "general/_1089718113_270.wxapkg",
-        "bytes": 118560,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteUnionHonorHall/game.js"
-        ]
-      },
-      {
-        "name": "general/_1344301915_270.wxapkg",
-        "bytes": 502714,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remotePupil/game.js"
-        ]
-      },
-      {
-        "name": "general/_44455974_270.wxapkg",
-        "bytes": 470862,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteMagicShop/game.js"
-        ]
-      },
-      {
-        "name": "general/_1764912573_270.wxapkg",
-        "bytes": 3752156,
-        "gameEntry": true,
-        "engine": [
-          "GameGlobal",
-          "Cocos"
-        ],
-        "entries": 25,
-        "gameScripts": [
-          "/game.js"
-        ]
-      },
-      {
-        "name": "general/_-693724738_270.wxapkg",
-        "bytes": 121273,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remotePharmacyThree/game.js"
-        ]
-      },
-      {
-        "name": "general/_-620961669_270.wxapkg",
-        "bytes": 564556,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteSkyPresent/game.js"
-        ]
-      },
-      {
-        "name": "general/_-866831777_270.wxapkg",
-        "bytes": 451508,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteRoadDefend/game.js"
-        ]
-      },
-      {
-        "name": "general/_-493470265_270.wxapkg",
-        "bytes": 368162,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteSpchamp/game.js"
-        ]
-      },
-      {
-        "name": "general/_-139570453_270.wxapkg",
-        "bytes": 447245,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteAssistant/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1740585430_270.wxapkg",
-        "bytes": 16737,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteMeituanSubscribe/game.js"
-        ]
-      },
-      {
-        "name": "general/_1209108363_270.wxapkg",
-        "bytes": 31013,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteLinkageInvitation/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1653883465_270.wxapkg",
-        "bytes": 23941,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteFriend/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1588814314_270.wxapkg",
-        "bytes": 457140,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteHolyLand/game.js"
-        ]
-      },
-      {
-        "name": "general/_-444088406_270.wxapkg",
-        "bytes": 301979,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remotePlanesTrial/game.js"
-        ]
-      },
-      {
-        "name": "general/_1765744860_270.wxapkg",
-        "bytes": 1389944,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteAccumulateDays/game.js"
-        ]
-      },
-      {
-        "name": "general/_587713501_270.wxapkg",
-        "bytes": 609986,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteLiveShowActivity/game.js"
-        ]
-      },
-      {
-        "name": "general/_-172966297_270.wxapkg",
-        "bytes": 306249,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteGuardFairyTree/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1840198462_270.wxapkg",
-        "bytes": 185049,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteVientiane/game.js"
-        ]
-      },
-      {
-        "name": "general/_544441133_270.wxapkg",
-        "bytes": 64081,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/zfb/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1456986545_270.wxapkg",
-        "bytes": 606024,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteRebornTrial/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1515482364_270.wxapkg",
-        "bytes": 278027,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteTreasureBowl/game.js"
-        ]
-      },
-      {
-        "name": "general/_1720894434_270.wxapkg",
-        "bytes": 463561,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteShuraBattle/game.js"
-        ]
-      },
-      {
-        "name": "general/_1822133149_270.wxapkg",
-        "bytes": 133546,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/demonTower/game.js"
-        ]
-      },
-      {
-        "name": "general/_934926857_270.wxapkg",
-        "bytes": 1013209,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remotePupilRogue/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1397187005_270.wxapkg",
-        "bytes": 583519,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteDragonHome/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1030617830_270.wxapkg",
-        "bytes": 318319,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteLimitTimeGroupBuy/game.js"
-        ]
-      },
-      {
-        "name": "general/_2055374884_270.wxapkg",
-        "bytes": 299426,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteDiscountGift/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1027632007_270.wxapkg",
-        "bytes": 14515,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remotePharmacyInvite/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2136535795_270.wxapkg",
-        "bytes": 380577,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteFanRen/game.js"
-        ]
-      },
-      {
-        "name": "general/_-705272426_270.wxapkg",
-        "bytes": 15350,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteFundMallBuyPopup/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1117560892_270.wxapkg",
-        "bytes": 112201,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remotePharmacyEnter/game.js"
-        ]
-      },
-      {
-        "name": "general/_755628084_270.wxapkg",
-        "bytes": 365180,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/godDemonBattle/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2083386864_270.wxapkg",
-        "bytes": 247027,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remotePharmacyTwo/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2098491445_270.wxapkg",
-        "bytes": 648201,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteCastSword/game.js"
-        ]
-      },
-      {
-        "name": "general/_952069064_270.wxapkg",
-        "bytes": 556678,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/luckyWheel/game.js"
-        ]
-      },
-      {
-        "name": "general/_2090636158_270.wxapkg",
-        "bytes": 1168010,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteWarSeason/game.js"
-        ]
-      },
-      {
-        "name": "general/_28385188_270.wxapkg",
-        "bytes": 66538,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteRecall/game.js"
-        ]
-      },
-      {
-        "name": "general/_-303249471_270.wxapkg",
-        "bytes": 543710,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/yard/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1325251333_270.wxapkg",
-        "bytes": 548210,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteUniverses/game.js"
-        ]
-      },
-      {
-        "name": "general/_1429409817_270.wxapkg",
-        "bytes": 759998,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteProfession/game.js"
-        ]
-      },
-      {
-        "name": "general/_89186040_270.wxapkg",
-        "bytes": 154696,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteComposeBall/game.js"
-        ]
-      },
-      {
-        "name": "general/_-284757463_270.wxapkg",
-        "bytes": 1460450,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteGodPetBorn/game.js"
-        ]
-      },
-      {
-        "name": "general/_215356380_270.wxapkg",
-        "bytes": 218775,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteUnionBountys/game.js"
-        ]
-      },
-      {
-        "name": "general/_1058793507_270.wxapkg",
-        "bytes": 501104,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteLawLooks/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1890044178_270.wxapkg",
-        "bytes": 252752,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteYueBao/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1398977028_270.wxapkg",
-        "bytes": 853368,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/douro/game.js"
-        ]
-      },
-      {
-        "name": "general/_-247017593_270.wxapkg",
-        "bytes": 577652,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteDestinyCard/game.js"
-        ]
-      },
-      {
-        "name": "general/_1174844622_270.wxapkg",
-        "bytes": 29870,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteSignInFund/game.js"
-        ]
-      },
-      {
-        "name": "general/_1403804020_270.wxapkg",
-        "bytes": 70193,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteRegression/game.js"
-        ]
-      },
-      {
-        "name": "general/_1003743040_270.wxapkg",
-        "bytes": 190606,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteDivineInsight/game.js"
-        ]
-      },
-      {
-        "name": "general/_-102599788_270.wxapkg",
-        "bytes": 137875,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/skyWar/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1703416956_270.wxapkg",
-        "bytes": 280073,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remotePeachBanquet/game.js"
-        ]
-      },
-      {
-        "name": "general/_922194878_270.wxapkg",
-        "bytes": 921491,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remotePupilRank1/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1253491085_270.wxapkg",
-        "bytes": 420244,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteUnionPeakFight/game.js"
-        ]
-      },
-      {
-        "name": "general/_1044781738_270.wxapkg",
-        "bytes": 462927,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 3,
-        "gameScripts": [
-          "/subpackages/remoteBlessFrog/game.js"
-        ]
-      },
-      {
-        "name": "general/_1165153538_270.wxapkg",
-        "bytes": 614031,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteKunlunWar/game.js"
-        ]
-      },
-      {
-        "name": "general/_1623999462_270.wxapkg",
-        "bytes": 618723,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteElderScrollers/game.js"
-        ]
-      },
-      {
-        "name": "general/_184809363_270.wxapkg",
-        "bytes": 1062458,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteMonopolyEx/game.js"
-        ]
-      },
-      {
-        "name": "general/_-748832078_270.wxapkg",
-        "bytes": 497813,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteSkyTrade/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2024458470_270.wxapkg",
-        "bytes": 613740,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteFairyRabbit/game.js"
-        ]
-      },
-      {
-        "name": "general/_1151782602_270.wxapkg",
-        "bytes": 13454,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteBigMonsterDetail/game.js"
-        ]
-      },
-      {
-        "name": "general/_2035782607_270.wxapkg",
-        "bytes": 592949,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteRuleTrial/game.js"
-        ]
-      },
-      {
-        "name": "general/_1386720796_270.wxapkg",
-        "bytes": 93967,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteRenew/game.js"
-        ]
-      },
-      {
-        "name": "general/_-626969585_270.wxapkg",
-        "bytes": 396787,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/bodyTrial/game.js"
-        ]
-      },
-      {
-        "name": "general/_-465343898_270.wxapkg",
-        "bytes": 939416,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteSoulLiquid/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1123485219_270.wxapkg",
-        "bytes": 9085,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteQQPcTask/game.js"
-        ]
-      },
-      {
-        "name": "general/_1179270271_270.wxapkg",
-        "bytes": 730658,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteHaoLuckyDraw/game.js"
-        ]
-      },
-      {
-        "name": "general/_-486093254_270.wxapkg",
-        "bytes": 45188,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteRenewTreasureEx/game.js"
-        ]
-      },
-      {
-        "name": "general/_1996959997_270.wxapkg",
-        "bytes": 843836,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 3,
-        "gameScripts": [
-          "/subpackages/remoteAuspiciousBless/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2092676746_270.wxapkg",
-        "bytes": 139903,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteToTheTop/game.js"
-        ]
-      },
-      {
-        "name": "general/_631469225_270.wxapkg",
-        "bytes": 190674,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteFairyLand/game.js"
-        ]
-      },
-      {
-        "name": "general/_-843242965_270.wxapkg",
-        "bytes": 153341,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteUnionTreasure/game.js"
-        ]
-      },
-      {
-        "name": "general/_-848977524_270.wxapkg",
-        "bytes": 847295,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteElementalBonds/game.js"
-        ]
-      },
-      {
-        "name": "general/_-405584958_270.wxapkg",
-        "bytes": 581347,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteHeavenBattle/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1651389366_270.wxapkg",
-        "bytes": 141412,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteValentinesDay/game.js"
-        ]
-      },
-      {
-        "name": "general/_-234976901_270.wxapkg",
-        "bytes": 35049,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteCommonRedPacket/game.js"
-        ]
-      },
-      {
-        "name": "general/_1561573723_270.wxapkg",
-        "bytes": 1120103,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteXiYou/game.js"
-        ]
-      },
-      {
-        "name": "general/_-236621738_270.wxapkg",
-        "bytes": 527167,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteExplore/game.js"
-        ]
-      },
-      {
-        "name": "general/_110067502_270.wxapkg",
-        "bytes": 131835,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteAncientPet/game.js"
-        ]
-      },
-      {
-        "name": "general/_-212928697_270.wxapkg",
-        "bytes": 1129709,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteMatch3/game.js"
-        ]
-      },
-      {
-        "name": "general/_-337546928_270.wxapkg",
-        "bytes": 15086384,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 6,
-        "gameScripts": [
-          "/subpackages/script/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2083544778_270.wxapkg",
-        "bytes": 179333,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remotePharmacyOne/game.js"
-        ]
-      },
-      {
-        "name": "general/_-888782528_270.wxapkg",
-        "bytes": 844202,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteMemoryCollect/game.js"
-        ]
-      },
-      {
-        "name": "general/_-707233875_270.wxapkg",
-        "bytes": 185041,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/suppressDemon/game.js"
-        ]
-      },
-      {
-        "name": "general/_-849077423_270.wxapkg",
-        "bytes": 263700,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteChaoticPet/game.js"
-        ]
-      },
-      {
-        "name": "general/_-2012019556_270.wxapkg",
-        "bytes": 264228,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/unionDuel/game.js"
-        ]
-      },
-      {
-        "name": "general/_-1068559845_270.wxapkg",
-        "bytes": 782494,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteWorldRule/game.js"
-        ]
-      },
-      {
-        "name": "general/_-902667372_270.wxapkg",
-        "bytes": 154750,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteYellowMountain/game.js"
-        ]
-      },
-      {
-        "name": "general/_1142993464_270.wxapkg",
-        "bytes": 626972,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteGoldPeach/game.js"
-        ]
-      },
-      {
-        "name": "general/_530017128_270.wxapkg",
-        "bytes": 120460,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteUnionAssemble/game.js"
-        ]
-      },
-      {
-        "name": "general/_-527004094_270.wxapkg",
-        "bytes": 17942,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/commonActivityFundMallBuyPopup/game.js"
-        ]
-      },
-      {
-        "name": "general/_730967426_270.wxapkg",
-        "bytes": 668799,
-        "gameEntry": false,
-        "engine": [],
-        "entries": 2,
-        "gameScripts": [
-          "/subpackages/remoteWeYound/game.js"
-        ]
-      }
-    ],
+    "main": "general/_1021803693_270.wxapkg",
+    "codePackages": 98,
     "subpackages": [
       {
+        "name": "script",
         "root": "subpackages/script/",
+        "entry": "subpackages/script/game.js",
         "present": true
       },
       {
+        "name": "bodyTrial",
         "root": "subpackages/bodyTrial/",
+        "entry": "subpackages/bodyTrial/game.js",
         "present": true
       },
       {
+        "name": "commonActivityFundMallBuyPopup",
         "root": "subpackages/commonActivityFundMallBuyPopup/",
+        "entry": "subpackages/commonActivityFundMallBuyPopup/game.js",
         "present": true
       },
       {
+        "name": "demonTower",
         "root": "subpackages/demonTower/",
+        "entry": "subpackages/demonTower/game.js",
         "present": true
       },
       {
+        "name": "destinyFight",
         "root": "subpackages/destinyFight/",
+        "entry": "subpackages/destinyFight/game.js",
         "present": true
       },
       {
+        "name": "douro",
         "root": "subpackages/douro/",
+        "entry": "subpackages/douro/game.js",
         "present": true
       },
       {
+        "name": "godDemonBattle",
         "root": "subpackages/godDemonBattle/",
+        "entry": "subpackages/godDemonBattle/game.js",
         "present": true
       },
       {
+        "name": "luckyWheel",
         "root": "subpackages/luckyWheel/",
+        "entry": "subpackages/luckyWheel/game.js",
         "present": true
       },
       {
+        "name": "remoteAccumulateDays",
         "root": "subpackages/remoteAccumulateDays/",
+        "entry": "subpackages/remoteAccumulateDays/game.js",
         "present": true
       },
       {
+        "name": "remoteAncientPet",
         "root": "subpackages/remoteAncientPet/",
+        "entry": "subpackages/remoteAncientPet/game.js",
         "present": true
       },
       {
+        "name": "remoteAssistant",
         "root": "subpackages/remoteAssistant/",
+        "entry": "subpackages/remoteAssistant/game.js",
         "present": true
       },
       {
+        "name": "remoteAuspiciousBless",
         "root": "subpackages/remoteAuspiciousBless/",
+        "entry": "subpackages/remoteAuspiciousBless/game.js",
         "present": true
       },
       {
+        "name": "remoteBigMonsterDetail",
         "root": "subpackages/remoteBigMonsterDetail/",
+        "entry": "subpackages/remoteBigMonsterDetail/game.js",
         "present": true
       },
       {
+        "name": "remoteBlessFrog",
         "root": "subpackages/remoteBlessFrog/",
+        "entry": "subpackages/remoteBlessFrog/game.js",
         "present": true
       },
       {
+        "name": "remoteCastSword",
         "root": "subpackages/remoteCastSword/",
+        "entry": "subpackages/remoteCastSword/game.js",
         "present": true
       },
       {
+        "name": "remoteChaoticPet",
         "root": "subpackages/remoteChaoticPet/",
+        "entry": "subpackages/remoteChaoticPet/game.js",
         "present": true
       },
       {
+        "name": "remoteCommonRedPacket",
         "root": "subpackages/remoteCommonRedPacket/",
+        "entry": "subpackages/remoteCommonRedPacket/game.js",
         "present": true
       },
       {
+        "name": "remoteComposeBall",
         "root": "subpackages/remoteComposeBall/",
+        "entry": "subpackages/remoteComposeBall/game.js",
         "present": true
       },
       {
+        "name": "remoteDestinyCard",
         "root": "subpackages/remoteDestinyCard/",
+        "entry": "subpackages/remoteDestinyCard/game.js",
         "present": true
       },
       {
+        "name": "remoteDiscountGift",
         "root": "subpackages/remoteDiscountGift/",
+        "entry": "subpackages/remoteDiscountGift/game.js",
         "present": true
       },
       {
+        "name": "remoteDivineInsight",
         "root": "subpackages/remoteDivineInsight/",
+        "entry": "subpackages/remoteDivineInsight/game.js",
         "present": true
       },
       {
+        "name": "remoteDragonHome",
         "root": "subpackages/remoteDragonHome/",
+        "entry": "subpackages/remoteDragonHome/game.js",
         "present": true
       },
       {
+        "name": "remoteElderScrollers",
         "root": "subpackages/remoteElderScrollers/",
+        "entry": "subpackages/remoteElderScrollers/game.js",
         "present": true
       },
       {
+        "name": "remoteElementalBonds",
         "root": "subpackages/remoteElementalBonds/",
+        "entry": "subpackages/remoteElementalBonds/game.js",
         "present": true
       },
       {
+        "name": "remoteExplore",
         "root": "subpackages/remoteExplore/",
+        "entry": "subpackages/remoteExplore/game.js",
         "present": true
       },
       {
+        "name": "remoteFairyLand",
         "root": "subpackages/remoteFairyLand/",
+        "entry": "subpackages/remoteFairyLand/game.js",
         "present": true
       },
       {
+        "name": "remoteFairyRabbit",
         "root": "subpackages/remoteFairyRabbit/",
+        "entry": "subpackages/remoteFairyRabbit/game.js",
         "present": true
       },
       {
+        "name": "remoteFanRen",
         "root": "subpackages/remoteFanRen/",
+        "entry": "subpackages/remoteFanRen/game.js",
         "present": true
       },
       {
+        "name": "remoteFanRenFund",
         "root": "subpackages/remoteFanRenFund/",
+        "entry": "subpackages/remoteFanRenFund/game.js",
         "present": true
       },
       {
+        "name": "remoteFriend",
         "root": "subpackages/remoteFriend/",
+        "entry": "subpackages/remoteFriend/game.js",
         "present": true
       },
       {
+        "name": "remoteFundMallBuyPopup",
         "root": "subpackages/remoteFundMallBuyPopup/",
+        "entry": "subpackages/remoteFundMallBuyPopup/game.js",
         "present": true
       },
       {
+        "name": "remoteGodPetBorn",
         "root": "subpackages/remoteGodPetBorn/",
+        "entry": "subpackages/remoteGodPetBorn/game.js",
         "present": true
       },
       {
+        "name": "remoteGoldPeach",
         "root": "subpackages/remoteGoldPeach/",
+        "entry": "subpackages/remoteGoldPeach/game.js",
         "present": true
       },
       {
+        "name": "remoteGuardFairyTree",
         "root": "subpackages/remoteGuardFairyTree/",
+        "entry": "subpackages/remoteGuardFairyTree/game.js",
         "present": true
       },
       {
+        "name": "remoteHaoLuckyDraw",
         "root": "subpackages/remoteHaoLuckyDraw/",
+        "entry": "subpackages/remoteHaoLuckyDraw/game.js",
         "present": true
       },
       {
+        "name": "remoteHeavenBattle",
         "root": "subpackages/remoteHeavenBattle/",
+        "entry": "subpackages/remoteHeavenBattle/game.js",
         "present": true
       },
       {
+        "name": "remoteHolyLand",
         "root": "subpackages/remoteHolyLand/",
+        "entry": "subpackages/remoteHolyLand/game.js",
         "present": true
       },
       {
+        "name": "remoteKunlunWar",
         "root": "subpackages/remoteKunlunWar/",
+        "entry": "subpackages/remoteKunlunWar/game.js",
         "present": true
       },
       {
+        "name": "remoteLawLooks",
         "root": "subpackages/remoteLawLooks/",
+        "entry": "subpackages/remoteLawLooks/game.js",
         "present": true
       },
       {
+        "name": "remoteLimitTimeGroupBuy",
         "root": "subpackages/remoteLimitTimeGroupBuy/",
+        "entry": "subpackages/remoteLimitTimeGroupBuy/game.js",
         "present": true
       },
       {
+        "name": "remoteLinkageInvitation",
         "root": "subpackages/remoteLinkageInvitation/",
+        "entry": "subpackages/remoteLinkageInvitation/game.js",
         "present": true
       },
       {
+        "name": "remoteLiveShowActivity",
         "root": "subpackages/remoteLiveShowActivity/",
+        "entry": "subpackages/remoteLiveShowActivity/game.js",
         "present": true
       },
       {
+        "name": "remoteMagicShop",
         "root": "subpackages/remoteMagicShop/",
+        "entry": "subpackages/remoteMagicShop/game.js",
         "present": true
       },
       {
+        "name": "remoteMatch3",
         "root": "subpackages/remoteMatch3/",
+        "entry": "subpackages/remoteMatch3/game.js",
         "present": true
       },
       {
+        "name": "remoteMeituanSubscribe",
         "root": "subpackages/remoteMeituanSubscribe/",
+        "entry": "subpackages/remoteMeituanSubscribe/game.js",
         "present": true
       },
       {
+        "name": "remoteMemoryCollect",
         "root": "subpackages/remoteMemoryCollect/",
+        "entry": "subpackages/remoteMemoryCollect/game.js",
         "present": true
       },
       {
+        "name": "remoteMonopolyEx",
         "root": "subpackages/remoteMonopolyEx/",
+        "entry": "subpackages/remoteMonopolyEx/game.js",
         "present": true
       },
       {
+        "name": "remotePaintingFairyland",
         "root": "subpackages/remotePaintingFairyland/",
+        "entry": "subpackages/remotePaintingFairyland/game.js",
         "present": true
       },
       {
+        "name": "remotePddGift",
         "root": "subpackages/remotePddGift/",
+        "entry": "subpackages/remotePddGift/game.js",
         "present": true
       },
       {
+        "name": "remotePeachBanquet",
         "root": "subpackages/remotePeachBanquet/",
+        "entry": "subpackages/remotePeachBanquet/game.js",
         "present": true
       },
       {
+        "name": "remotePharmacyEnter",
         "root": "subpackages/remotePharmacyEnter/",
+        "entry": "subpackages/remotePharmacyEnter/game.js",
         "present": true
       },
       {
+        "name": "remotePharmacyInvite",
         "root": "subpackages/remotePharmacyInvite/",
+        "entry": "subpackages/remotePharmacyInvite/game.js",
         "present": true
       },
       {
+        "name": "remotePharmacyOne",
         "root": "subpackages/remotePharmacyOne/",
+        "entry": "subpackages/remotePharmacyOne/game.js",
         "present": true
       },
       {
+        "name": "remotePharmacyThree",
         "root": "subpackages/remotePharmacyThree/",
+        "entry": "subpackages/remotePharmacyThree/game.js",
         "present": true
       },
       {
+        "name": "remotePharmacyTwo",
         "root": "subpackages/remotePharmacyTwo/",
+        "entry": "subpackages/remotePharmacyTwo/game.js",
         "present": true
       },
       {
+        "name": "remotePlanesTrial",
         "root": "subpackages/remotePlanesTrial/",
+        "entry": "subpackages/remotePlanesTrial/game.js",
         "present": true
       },
       {
+        "name": "remoteProfession",
         "root": "subpackages/remoteProfession/",
+        "entry": "subpackages/remoteProfession/game.js",
         "present": true
       },
       {
+        "name": "remotePupil",
         "root": "subpackages/remotePupil/",
+        "entry": "subpackages/remotePupil/game.js",
         "present": true
       },
       {
+        "name": "remotePupilRank1",
         "root": "subpackages/remotePupilRank1/",
+        "entry": "subpackages/remotePupilRank1/game.js",
         "present": true
       },
       {
+        "name": "remotePupilRogue",
         "root": "subpackages/remotePupilRogue/",
+        "entry": "subpackages/remotePupilRogue/game.js",
         "present": true
       },
       {
+        "name": "remoteQQPcTask",
         "root": "subpackages/remoteQQPcTask/",
+        "entry": "subpackages/remoteQQPcTask/game.js",
         "present": true
       },
       {
+        "name": "remoteRebornTrial",
         "root": "subpackages/remoteRebornTrial/",
+        "entry": "subpackages/remoteRebornTrial/game.js",
         "present": true
       },
       {
+        "name": "remoteRecall",
         "root": "subpackages/remoteRecall/",
+        "entry": "subpackages/remoteRecall/game.js",
         "present": true
       },
       {
+        "name": "remoteRegression",
         "root": "subpackages/remoteRegression/",
+        "entry": "subpackages/remoteRegression/game.js",
         "present": true
       },
       {
+        "name": "remoteRenew",
         "root": "subpackages/remoteRenew/",
+        "entry": "subpackages/remoteRenew/game.js",
         "present": true
       },
       {
+        "name": "remoteRenewTreasureEx",
         "root": "subpackages/remoteRenewTreasureEx/",
+        "entry": "subpackages/remoteRenewTreasureEx/game.js",
         "present": true
       },
       {
+        "name": "remoteRewardPreview",
         "root": "subpackages/remoteRewardPreview/",
+        "entry": "subpackages/remoteRewardPreview/game.js",
         "present": true
       },
       {
+        "name": "remoteRoadDefend",
         "root": "subpackages/remoteRoadDefend/",
+        "entry": "subpackages/remoteRoadDefend/game.js",
         "present": true
       },
       {
+        "name": "remoteRuleTrial",
         "root": "subpackages/remoteRuleTrial/",
+        "entry": "subpackages/remoteRuleTrial/game.js",
         "present": true
       },
       {
+        "name": "remoteShuraBattle",
         "root": "subpackages/remoteShuraBattle/",
+        "entry": "subpackages/remoteShuraBattle/game.js",
         "present": true
       },
       {
+        "name": "remoteSignInFund",
         "root": "subpackages/remoteSignInFund/",
+        "entry": "subpackages/remoteSignInFund/game.js",
         "present": true
       },
       {
+        "name": "remoteSkyPresent",
         "root": "subpackages/remoteSkyPresent/",
+        "entry": "subpackages/remoteSkyPresent/game.js",
         "present": true
       },
       {
+        "name": "remoteSkyTrade",
         "root": "subpackages/remoteSkyTrade/",
+        "entry": "subpackages/remoteSkyTrade/game.js",
         "present": true
       },
       {
+        "name": "remoteSoulLiquid",
         "root": "subpackages/remoteSoulLiquid/",
+        "entry": "subpackages/remoteSoulLiquid/game.js",
         "present": true
       },
       {
+        "name": "remoteSpchamp",
         "root": "subpackages/remoteSpchamp/",
+        "entry": "subpackages/remoteSpchamp/game.js",
         "present": true
       },
       {
+        "name": "remoteToTheTop",
         "root": "subpackages/remoteToTheTop/",
+        "entry": "subpackages/remoteToTheTop/game.js",
         "present": true
       },
       {
+        "name": "remoteTreasureBowl",
         "root": "subpackages/remoteTreasureBowl/",
+        "entry": "subpackages/remoteTreasureBowl/game.js",
         "present": true
       },
       {
+        "name": "remoteUnionAssemble",
         "root": "subpackages/remoteUnionAssemble/",
+        "entry": "subpackages/remoteUnionAssemble/game.js",
         "present": true
       },
       {
+        "name": "remoteUnionBountys",
         "root": "subpackages/remoteUnionBountys/",
+        "entry": "subpackages/remoteUnionBountys/game.js",
         "present": true
       },
       {
+        "name": "remoteUnionCeremony",
         "root": "subpackages/remoteUnionCeremony/",
+        "entry": "subpackages/remoteUnionCeremony/game.js",
         "present": true
       },
       {
+        "name": "remoteUnionHonorHall",
         "root": "subpackages/remoteUnionHonorHall/",
+        "entry": "subpackages/remoteUnionHonorHall/game.js",
         "present": true
       },
       {
+        "name": "remoteUnionPeakFight",
         "root": "subpackages/remoteUnionPeakFight/",
+        "entry": "subpackages/remoteUnionPeakFight/game.js",
         "present": true
       },
       {
+        "name": "remoteUnionTreasure",
         "root": "subpackages/remoteUnionTreasure/",
+        "entry": "subpackages/remoteUnionTreasure/game.js",
         "present": true
       },
       {
+        "name": "remoteUniverses",
         "root": "subpackages/remoteUniverses/",
+        "entry": "subpackages/remoteUniverses/game.js",
         "present": true
       },
       {
+        "name": "remoteValentinesDay",
         "root": "subpackages/remoteValentinesDay/",
+        "entry": "subpackages/remoteValentinesDay/game.js",
         "present": true
       },
       {
+        "name": "remoteVientiane",
         "root": "subpackages/remoteVientiane/",
+        "entry": "subpackages/remoteVientiane/game.js",
         "present": true
       },
       {
+        "name": "remoteWarSeason",
         "root": "subpackages/remoteWarSeason/",
+        "entry": "subpackages/remoteWarSeason/game.js",
         "present": true
       },
       {
+        "name": "remoteWeYound",
         "root": "subpackages/remoteWeYound/",
+        "entry": "subpackages/remoteWeYound/game.js",
         "present": true
       },
       {
+        "name": "remoteWorldRule",
         "root": "subpackages/remoteWorldRule/",
+        "entry": "subpackages/remoteWorldRule/game.js",
         "present": true
       },
       {
+        "name": "remoteXiYou",
         "root": "subpackages/remoteXiYou/",
+        "entry": "subpackages/remoteXiYou/game.js",
         "present": true
       },
       {
+        "name": "remoteYellowMountain",
         "root": "subpackages/remoteYellowMountain/",
+        "entry": "subpackages/remoteYellowMountain/game.js",
         "present": true
       },
       {
+        "name": "remoteYueBao",
         "root": "subpackages/remoteYueBao/",
+        "entry": "subpackages/remoteYueBao/game.js",
         "present": true
       },
       {
+        "name": "skyWar",
         "root": "subpackages/skyWar/",
+        "entry": "subpackages/skyWar/game.js",
         "present": true
       },
       {
+        "name": "suppressDemon",
         "root": "subpackages/suppressDemon/",
+        "entry": "subpackages/suppressDemon/game.js",
         "present": true
       },
       {
+        "name": "unionDuel",
         "root": "subpackages/unionDuel/",
+        "entry": "subpackages/unionDuel/game.js",
         "present": true
       },
       {
+        "name": "yard",
         "root": "subpackages/yard/",
+        "entry": "subpackages/yard/game.js",
         "present": true
       },
       {
+        "name": "zfb",
         "root": "subpackages/zfb/",
+        "entry": "subpackages/zfb/game.js",
         "present": true
       }
     ],
-    "validation": "已核对真实包的主入口、分包入口及引擎/插件配置。没有可用的 WAGame 原生宿主适配，未执行游戏 E2E，不计作启动通过。"
+    "requiredGamePlugins": [
+      {
+        "alias": "MiniGameCommon",
+        "provider": "wxaed5ace05d92b218",
+        "requestedVersion": "latest",
+        "cached": true,
+        "package": "general/_953756674_66.wxapkg"
+      }
+    ]
   },
-  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+  "scriptAvailability": [
+    {
+      "file": "game.js",
+      "status": 200,
+      "sha256": "6047480833a067c23912a3e83cf4bf79bbbea057a4f8bffed8ffd42d8649008b",
+      "passed": true
+    },
+    {
+      "file": "subpackages/script/game.js",
+      "status": 200,
+      "sha256": "f4efa35fd3b72128735bd30e9a2a9914cd6da63bc5bf71b5861920850abf0c6a",
+      "passed": true
+    },
+    {
+      "file": "subpackages/bodyTrial/game.js",
+      "status": 200,
+      "sha256": "cfe9cd70bd716df55263728a65ff0fdcb4e521fcc2d8d920d895edc452c20c1c",
+      "passed": true
+    },
+    {
+      "file": "subpackages/commonActivityFundMallBuyPopup/game.js",
+      "status": 200,
+      "sha256": "398445cc4b7bd2f366fde200703c9a82c23258f7f0ae282d8cacd60cc1840cc9",
+      "passed": true
+    },
+    {
+      "file": "subpackages/demonTower/game.js",
+      "status": 200,
+      "sha256": "1472439a05772e531fe2afded1cc22ff2c4d965d29c6a7639154d05a9f18bb62",
+      "passed": true
+    },
+    {
+      "file": "subpackages/destinyFight/game.js",
+      "status": 200,
+      "sha256": "7e1e751846eeb4f125cf556994734b7cd9057028d53c82f75b3128c988ba337c",
+      "passed": true
+    },
+    {
+      "file": "subpackages/douro/game.js",
+      "status": 200,
+      "sha256": "d381e5e3ed2636d252009b169a62ef690d499f9931942f84d4f83ad243d467bb",
+      "passed": true
+    },
+    {
+      "file": "subpackages/godDemonBattle/game.js",
+      "status": 200,
+      "sha256": "a56cb86af666b50bdf3156edb54113609bf080d94a532752a00b768d40b7b72c",
+      "passed": true
+    },
+    {
+      "file": "subpackages/luckyWheel/game.js",
+      "status": 200,
+      "sha256": "f01d82291f7c6ea9191451effa2289c8df8ab40188929dc0cb1c9c24879a05a8",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteAccumulateDays/game.js",
+      "status": 200,
+      "sha256": "b613f20350dd0b88a14948225f03a9f86b25937501b8cc23622bb2bbd0b709ef",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteAncientPet/game.js",
+      "status": 200,
+      "sha256": "2bbdce8c9d52c684e137cb2b6cc7488f3a191a6b1ea8b039f906e09b2d2a8f50",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteAssistant/game.js",
+      "status": 200,
+      "sha256": "4c864d01b562dc761d350b08e83ad827095ae5cd94051a3be074b72d11c8fc56",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteAuspiciousBless/game.js",
+      "status": 200,
+      "sha256": "7d1394beda5945a8d81a633859c6999fcf7bd943e079f4011f296727d1ffef90",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteBigMonsterDetail/game.js",
+      "status": 200,
+      "sha256": "848e980a1ecb844d61ab31fa854909c52f8dc34df7010ef09a20ea086c3bcb7e",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteBlessFrog/game.js",
+      "status": 200,
+      "sha256": "4116885ffa55214bc9ee31aca77ee66bbbccd552748a378010627992718086b2",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteCastSword/game.js",
+      "status": 200,
+      "sha256": "5939744a130c24859cc5059254f489d9c8ab644093e93d975cd11bbc9eb524b8",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteChaoticPet/game.js",
+      "status": 200,
+      "sha256": "1621cacd5978d6aafe988408a8f3abfee6e8f55b785059b285fea1b7a5842eda",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteCommonRedPacket/game.js",
+      "status": 200,
+      "sha256": "6501ffed76a23c08b3bc7c9a518ef71fc6525227e735fd97fa503d2a62620c37",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteComposeBall/game.js",
+      "status": 200,
+      "sha256": "0662d1c6c74cfc86b725a7764610ed8176c31b79159fb4e2a998617e1509a4b8",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteDestinyCard/game.js",
+      "status": 200,
+      "sha256": "fb2d0cbf7c8925f413ae0b96bb631a0d6eb316d5ef5b154524fd5e2922f7ff83",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteDiscountGift/game.js",
+      "status": 200,
+      "sha256": "082b5171ff5fbede02a2a37b519a6cba37f7562f0c65085494a704cf4fa08e00",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteDivineInsight/game.js",
+      "status": 200,
+      "sha256": "21fa7684654d54d42ae8578a235ad816db2f017b6fc065f7c00435115ae6f177",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteDragonHome/game.js",
+      "status": 200,
+      "sha256": "4640b3e3d2336ba73c11186f0d1dff0af9118505564169c94574589d04dc441c",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteElderScrollers/game.js",
+      "status": 200,
+      "sha256": "8c07ef72debf66eb50bb6f8b116efc3865ab5859c84f4cab83b5782eda27f95c",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteElementalBonds/game.js",
+      "status": 200,
+      "sha256": "66e0561fdf12b24807932241974e758d45ea0983bd87db974ca057f2b03637db",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteExplore/game.js",
+      "status": 200,
+      "sha256": "1d9f59e185ce3ba0bbfa58fa8e393678225f93894d7591697009e6b57f02a965",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteFairyLand/game.js",
+      "status": 200,
+      "sha256": "4016fda81d23441214a524f6201222e413833636e4c84b879435f74edf63e06e",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteFairyRabbit/game.js",
+      "status": 200,
+      "sha256": "147d0f2c65498d0e76250ef1f194b1fd9561cac963844ba5a5c98909b1c12eca",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteFanRen/game.js",
+      "status": 200,
+      "sha256": "77f532fb362913b4ecb58af5ea525d4a253617249adf8e4042b7980655e10226",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteFanRenFund/game.js",
+      "status": 200,
+      "sha256": "011dfb7ebfcec5bb359062b3aa28bb15c3c4d6887ee8a1704178f5777069f2ac",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteFriend/game.js",
+      "status": 200,
+      "sha256": "e31901e6179788fa479c641e47345a5d28cc702d70f5ff8c51fafee728ba562b",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteFundMallBuyPopup/game.js",
+      "status": 200,
+      "sha256": "0e57f27b4d7e6fa96d1e92298a6ff71a3da5c6a79c4a9e6e0de283ca8535312f",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteGodPetBorn/game.js",
+      "status": 200,
+      "sha256": "b2d1fca43f9538e4e568be69e325455dca6be218576ac9ecce1549360dedb7b3",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteGoldPeach/game.js",
+      "status": 200,
+      "sha256": "cd0aa99d06fd00344849db3e05e6f687473ea18d19bac860fd25e61617a464f7",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteGuardFairyTree/game.js",
+      "status": 200,
+      "sha256": "8a34dcdad2fb883117a721602e968c72bd5b10abaabd1fcd202ceeacc4f6c37a",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteHaoLuckyDraw/game.js",
+      "status": 200,
+      "sha256": "53a77949a588899e59e6f05c38b995afb74520c7f7a1490158b0a152bae440e9",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteHeavenBattle/game.js",
+      "status": 200,
+      "sha256": "66af82e2de4ebbe912b57539cc3960dce2e6a4af69199c1790ef2577693f9de5",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteHolyLand/game.js",
+      "status": 200,
+      "sha256": "f0805900f57246c8da799dc1adc406667b5df5ec19f2222cd5d67f0c8e535131",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteKunlunWar/game.js",
+      "status": 200,
+      "sha256": "1910ea19ab8280e296edff3902d88aa92c368a4d2d16b4ea27423db23f6f778b",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteLawLooks/game.js",
+      "status": 200,
+      "sha256": "fa70c85201e34956a0f3c100d831b7179eff4a21817697a9c11e1cb313a8d8d7",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteLimitTimeGroupBuy/game.js",
+      "status": 200,
+      "sha256": "d5a57581c1d15a8fac4fa289bfa4648476573955a1b6e11ae191a1bce9b472e8",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteLinkageInvitation/game.js",
+      "status": 200,
+      "sha256": "7464da4b5079ea0043eaed63318766d873f21b777f6476e68498fe915316e76a",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteLiveShowActivity/game.js",
+      "status": 200,
+      "sha256": "77a62fa684be9c6496ed9d60afb32e6ab6ddb6c2c84d74a3b9c03df2b46ed33a",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteMagicShop/game.js",
+      "status": 200,
+      "sha256": "8e85f3e1a36282e0137b3a674dde863834d0c45ec23612917a7ed3de9e283386",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteMatch3/game.js",
+      "status": 200,
+      "sha256": "5d8b873f1efc19721808166c30a0770d6f05e5af94296867fdf4d753b67c7fee",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteMeituanSubscribe/game.js",
+      "status": 200,
+      "sha256": "39c169e8c22b0e7c2a89d0fc12377e37c5f4cdf20f15a5da11709ff516681277",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteMemoryCollect/game.js",
+      "status": 200,
+      "sha256": "c24ecaa0d8f7fb5e3eb2b367df3aaebb8fe7ad113803c64b70182b6e77e8505a",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteMonopolyEx/game.js",
+      "status": 200,
+      "sha256": "024e32e4793a4ccf131c35b79800149004fa5c9ed57a6cbcc331e2d030be6c31",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remotePaintingFairyland/game.js",
+      "status": 200,
+      "sha256": "a03af8ea64c91096f95a0e18579bc13856284a2e3c662f38e6d50107d91453da",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remotePddGift/game.js",
+      "status": 200,
+      "sha256": "c1180033c19bffa778586c604b81710151eec0c4bd793718dd15c8a25e224a7d",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remotePeachBanquet/game.js",
+      "status": 200,
+      "sha256": "f775e95de05d625bbe6ea95f53ff64fd48ff7c151e13f23654e0ec16b8eac18f",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remotePharmacyEnter/game.js",
+      "status": 200,
+      "sha256": "29b5e61ae12946d061f7948c9f08337ca37cdc05c1b56412eaab6bc90e971d15",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remotePharmacyInvite/game.js",
+      "status": 200,
+      "sha256": "298506d91ff5d5d7c6b85d22f8175e90cdc93920a170490f3cd69eac76101115",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remotePharmacyOne/game.js",
+      "status": 200,
+      "sha256": "7d0d9c40063330c7ce0ed023c0cb0de0bb33a6fd18889d7fece50691e9e50f71",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remotePharmacyThree/game.js",
+      "status": 200,
+      "sha256": "e7111f5f664b1fc50ca64066cacf5fc7c80bff728eedb1b34baad8e230163eca",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remotePharmacyTwo/game.js",
+      "status": 200,
+      "sha256": "5650621c7809b8a4ef795cf5027395c6f5bfa8e6da26139b6cb7b299b25513a3",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remotePlanesTrial/game.js",
+      "status": 200,
+      "sha256": "73204b230941bfc71598747bd4ec9f70589490b7e9057ef0fc27f40755e546e3",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteProfession/game.js",
+      "status": 200,
+      "sha256": "f3eb03cd6fefb645f890fda322cf950a296db6adffbc3bb1ed9c16e2c87edce9",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remotePupil/game.js",
+      "status": 200,
+      "sha256": "b8ae7fce96644d53bee162ec34016af1f4db2531fad99724d40cf7e253a5de64",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remotePupilRank1/game.js",
+      "status": 200,
+      "sha256": "51af6db0f1bd0e9250124ce8c123a1996d18a24c1ba3a75f45991a07bba5db12",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remotePupilRogue/game.js",
+      "status": 200,
+      "sha256": "db2df41fefb22918f966a4f9c6e9ee484bac79fe2b307defebabea21fe681fa2",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteQQPcTask/game.js",
+      "status": 200,
+      "sha256": "029579fa00de01a0d975bedb99075356f4e196ae7f1fba91110d5dde33a2e526",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteRebornTrial/game.js",
+      "status": 200,
+      "sha256": "036187b46ca9d240211684a2afb688395f3f737bb62c81e0f74ebdd609fa4b50",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteRecall/game.js",
+      "status": 200,
+      "sha256": "2f12f728f32d7e582ca2fd74d0167f75aa942ab29d0bc6565cdb60a33a1fcae4",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteRegression/game.js",
+      "status": 200,
+      "sha256": "99284dfdf3a480f5d4c091f0341a44e46ff772f1026be2b728c6de80a43dadfe",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteRenew/game.js",
+      "status": 200,
+      "sha256": "c76a4fc32570576d1db9ccb9d40f41349f77fb506055f3f4a521a1d586b1fc98",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteRenewTreasureEx/game.js",
+      "status": 200,
+      "sha256": "1391733492bc3d38a567acdda078d2d99f51cb9221ee7054e911f4a93b457640",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteRewardPreview/game.js",
+      "status": 200,
+      "sha256": "0b7f6476531644ad218e166a849db1396b5afc9f84c8f2662ca7e7612ddb4799",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteRoadDefend/game.js",
+      "status": 200,
+      "sha256": "0e7cf723f45421882892feab7858cefc46ba655978a0af71735355975ef327dd",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteRuleTrial/game.js",
+      "status": 200,
+      "sha256": "3dffa11383ef9b63ccf1d6ad23cd2b8975e050e4defbc79f904d1dbbe91e5e7f",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteShuraBattle/game.js",
+      "status": 200,
+      "sha256": "908c6b019aee029549c6512fd13d0c022237076ea963dd285a2c9ac628ec835e",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteSignInFund/game.js",
+      "status": 200,
+      "sha256": "51c7fd4442335f217a639ca3cf48fd0310c72fee0a7a94b34e26cb8005edd625",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteSkyPresent/game.js",
+      "status": 200,
+      "sha256": "e66331f223e6080c3fdcc60299cca5d05e0a7dcd36a578307b52b2cb60b5c957",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteSkyTrade/game.js",
+      "status": 200,
+      "sha256": "a1955a9579c5b307aac8c2912af865a751ff1efc7a195a112e15e73b4f998355",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteSoulLiquid/game.js",
+      "status": 200,
+      "sha256": "83b5f3f68b8fa7c971b1865bc98ebea7e70108b2043953d644bcce5272aadd4b",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteSpchamp/game.js",
+      "status": 200,
+      "sha256": "6edbfd6deac0ee88aa464cef2184130a4ac4b64baacb9aadb5458bcafb66bc3f",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteToTheTop/game.js",
+      "status": 200,
+      "sha256": "f908283ae9458ad8116d70f7010a2be0ba4356da55e0e5d4073f92d2c76ebae3",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteTreasureBowl/game.js",
+      "status": 200,
+      "sha256": "b65fbc31d31865bc4d6d3dcc38bbba9c6564a58237a33724302cd6bc605c5370",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteUnionAssemble/game.js",
+      "status": 200,
+      "sha256": "b424f42050972a57e9075162a18310f1213ab4b5c02cd0ef6db21fbb9c08bccc",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteUnionBountys/game.js",
+      "status": 200,
+      "sha256": "fc85929467fe832165f06d2758bdbd253653f0d3706df2e68890f323990c8687",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteUnionCeremony/game.js",
+      "status": 200,
+      "sha256": "48fc21a35f43d91769b0ee11086aa13ea104768e4cae075b82ed2de88bad65f9",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteUnionHonorHall/game.js",
+      "status": 200,
+      "sha256": "ca017a4ed0107ba05ddc264cb4ffcd17ac6039d48466ded6e66054cdcd8df6e7",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteUnionPeakFight/game.js",
+      "status": 200,
+      "sha256": "9349c7eb6fef77555d23a53c1d237f125840f3f2572069d3db0515dd8a36510c",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteUnionTreasure/game.js",
+      "status": 200,
+      "sha256": "6586eb1135f39517c7b1ada7dd6351aeadeb817248586ab114b21c06610c2fde",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteUniverses/game.js",
+      "status": 200,
+      "sha256": "fe13a2b96b11bbc56da95ba948d9e862c1736bec8bab206329b23b887e5d77b0",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteValentinesDay/game.js",
+      "status": 200,
+      "sha256": "a53c82a7bb146f1b796ca679899dd0e052260e9f234a781fabe902900bfcbeb7",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteVientiane/game.js",
+      "status": 200,
+      "sha256": "4a728fca0954f7a298cb12abde1a403cf8ef00cc511cc529d33e190551c2e9cb",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteWarSeason/game.js",
+      "status": 200,
+      "sha256": "d8bd9a48b9717953e8a4f2758ab8244bd055907522e4dd084f9c20b69c6387f0",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteWeYound/game.js",
+      "status": 200,
+      "sha256": "81ea9ba15405a955711d397da30173f2ee17ebd6e3ca4d26c27e551ddd7795b3",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteWorldRule/game.js",
+      "status": 200,
+      "sha256": "bac884eb5dba495f05f06c64a090eed84b7c782f4dde085b5f0e8f1168481393",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteXiYou/game.js",
+      "status": 200,
+      "sha256": "8ddd5c1be00d60517f3e3d6576410197acb7a12a9b10bf83b5e9c2bbf118b9f3",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteYellowMountain/game.js",
+      "status": 200,
+      "sha256": "06eeb3d5f0e142548e3f0c3d46e325393238ec360bd441cd9eac3d04eafd9756",
+      "passed": true
+    },
+    {
+      "file": "subpackages/remoteYueBao/game.js",
+      "status": 200,
+      "sha256": "a8186fb5c5d49528fca618782903d509bacb4e2abd52ebd219be64cebdb5c5d9",
+      "passed": true
+    },
+    {
+      "file": "subpackages/skyWar/game.js",
+      "status": 200,
+      "sha256": "dd6ac37be234b96bc8a910af68e0b3cd846c86e48bdeec5a88011731ea54a957",
+      "passed": true
+    },
+    {
+      "file": "subpackages/suppressDemon/game.js",
+      "status": 200,
+      "sha256": "4220c8cf3947bdb10fc45b97e48144bd577bbd8a9fbfe0bc5f372fd5b8278eed",
+      "passed": true
+    },
+    {
+      "file": "subpackages/unionDuel/game.js",
+      "status": 200,
+      "sha256": "010b7ebc5581d4a058c19e5124e842b7d4e633cc056289049230c769c46cb5ef",
+      "passed": true
+    },
+    {
+      "file": "subpackages/yard/game.js",
+      "status": 200,
+      "sha256": "d5e314919caf00cbb12cd1fbf982f92bc8ac975c1b9ff4ce41015fbee4577bee",
+      "passed": true
+    },
+    {
+      "file": "subpackages/zfb/game.js",
+      "status": 200,
+      "sha256": "e10b5b76d99cb5122c77fdc4ae3216595cb42948e7f197d06ce341cf7a468fd3",
+      "passed": true
+    },
+    {
+      "file": "__plugin__/wxaed5ace05d92b218/plugin.js",
+      "status": 200,
+      "sha256": "17ad9b521fa0571410fbdd4967c570c1f9a33adfd31e62d74197e4aa6fd8542a",
+      "passed": true
+    }
+  ],
+  "scope": "真实浏览器启动主入口并观察 20 秒，保存画面和实际执行集合。HTTP SHA256 仅验证所有声明入口原样可访问，不等于全部分包执行通过；未接真实 code API，不计作登录和玩法通过。",
+  "startup": {
+    "phase": "failed",
+    "entryExecuted": true,
+    "draws": 8177,
+    "loaded": [
+      "__plugin__/wxaed5ace05d92b218/plugin.js",
+      "game.js",
+      "subpackages/script/game.js"
+    ],
+    "errors": [
+      "[minigamefe KeyValueReporter]: 未传入上报函数。",
+      "sq 微信获取 code fail-----> {\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}"
+    ],
+    "errorDetails": [
+      "[minigamefe KeyValueReporter]: 未传入上报函数。",
+      "sq 微信获取 code fail-----> {\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}"
+    ],
+    "missingApis": [
+      "showShareTimelineMenu",
+      "listenDownloadTaskStateChange",
+      "checkHandoffEnabled"
+    ],
+    "requestCount": 15,
+    "requestUrls": [
+      "https://api.datanexus.qq.com/data-nexus-config/v1/sdk/config/get",
+      "https://datain.shangxuannet.com/api/v1/gn/sqw/app_event_analytics?apikey=b5a84f7090d75e9e7c30ab116f1558f0",
+      "https://gapigameh5.bgim6.com/api/v1/domain/toggle",
+      "https://logclient-xddq.hdnd01.com/log/clientCollect",
+      "https://logclient-xddq.hdnd01.com/log/clientCollect",
+      "https://logclient-xddq.hdnd01.com/log/clientCollect",
+      "https://logclient-xddq.hdnd01.com/log/clientCollect",
+      "https://logclient-xddq.hdnd01.com/log/clientCollect",
+      "https://logclient-xddq.hdnd01.com/log/clientCollect",
+      "https://logclient-xddq.hdnd01.com/log/clientCollect",
+      "https://datain.shangxuannet.com/api/v1/gn/sqw/app_event_analytics?apikey=b5a84f7090d75e9e7c30ab116f1558f0",
+      "https://logclient-xddq.hdnd01.com/log/clientCollect",
+      "https://datain.shangxuannet.com/api/v1/gn/sqw/app_event_analytics?apikey=b5a84f7090d75e9e7c30ab116f1558f0",
+      "https://logclient-xddq.hdnd01.com/log/clientCollect",
+      "https://logclient-xddq.hdnd01.com/log/clientCollect"
+    ],
+    "canvases": 1
+  },
+  "state": "startup-errors",
+  "traffic": {
+    "visible": true,
+    "rows": 15,
+    "toggle": "网络流量 (15)"
+  },
+  "screenshot": "wx09a75a3a7bb79b59-game.png",
+  "pageErrors": [],
+  "consoleErrors": [
+    "[minigamefe KeyValueReporter]: 未传入上报函数。",
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+    "sq 微信获取 code fail-----> {errMsg: login:fail 尚未配置 code API 服务地址}"
+  ],
+  "completedAt": "2026-12-09T07:51:19.736Z",
+  "archiveSHA256": "a22c5d53c642a2555db1e49ee0e5996d38f7b77a6f970a2008df390af080967b"
 }

@@ -1,31 +1,10 @@
 {
-  "checkedAt": "2026-12-09T06:11:15.153Z",
+  "checkedAt": "2026-12-09T07:50:56.007Z",
   "appid": "wx964d834db5f50879",
   "name": "京东健康",
   "version": "139",
   "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
   "packages": [
-    {
-      "root": "pages/pageA/",
-      "target": "pages/pageA/guidedInspection/index",
-      "routes": 15,
-      "file": "pages/pageA/app-service.js",
-      "loadingPassed": true,
-      "registeredCount": 15,
-      "missingRegistrations": [],
-      "loaded": [
-        "app-service.js",
-        "pages/pageA/app-service.js",
-        "pages/im/app-service.js"
-      ],
-      "navigation": {
-        "webviewId": 2,
-        "errMsg": "navigateTo:ok"
-      },
-      "pageErrors": [],
-      "runtimeErrors": [],
-      "missingModuleDefinitions": {}
-    },
     {
       "root": "__APP__",
       "target": "pages/index/index",
@@ -53,6 +32,27 @@
       "loaded": [
         "app-service.js",
         "pages/pageB/app-service.js",
+        "pages/im/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pageA/",
+      "target": "pages/pageA/guidedInspection/index",
+      "routes": 15,
+      "file": "pages/pageA/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 15,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/pageA/app-service.js",
         "pages/im/app-service.js"
       ],
       "navigation": {
@@ -144,7 +144,7 @@
     "passed": 72,
     "failed": []
   },
-  "completedAt": "2026-12-09T06:11:20.609Z",
+  "completedAt": "2026-12-09T07:51:03.113Z",
   "archiveSHA256": "5b00a5b44fcb804398c8ad30ea61588dff40bdf90dd139c45896e99cce4d61e7",
   "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
 }
