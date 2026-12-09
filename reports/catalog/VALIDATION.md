@@ -1,6 +1,6 @@
 # 0.11 恢复基线的验证证据
 
-最新运行器加载修复与 1,512 单元复测见 [LOADING_REPAIRS_3.md](LOADING_REPAIRS_3.md)。下文保留原始基线，不代表本轮当前结果。
+最新 4 项修复、264 单元复测和 50 项未解决问题见 [LOADING_REPAIRS_4.md](LOADING_REPAIRS_4.md)。上一轮 1512 单元全量巡检及下文原始基线均保留为历史结果。
 
 以下保留 HTTP-only 前的完整历史基线。当前部署、1,152 项回归和原 128 项失败复测见 [HTTP_ONLY.md](HTTP_ONLY.md) 与 [最新验证数据](http-only/validation.json)。
 

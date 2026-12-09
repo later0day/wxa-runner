@@ -1,0 +1,103 @@
+{
+  "startupAttempts": [
+    {
+      "appid": "wx2672757b4553d5d7",
+      "source": "logs/catalog/remaining-data-4/wx2672757b4553d5d7.json",
+      "state": "startup-failed",
+      "error": "主包启动超时",
+      "checkedAt": "2026-12-09T13:49:00.095Z"
+    }
+  ],
+  "unitAttempts": [
+    {
+      "key": "wxde8ac0a21135c07d:expenses/",
+      "firstAttempts": [
+        {
+          "source": "logs/catalog/affected-data-4/wxde8ac0a21135c07d.json",
+          "row": {
+            "root": "expenses/",
+            "checkedAt": "2026-12-09T13:50:33.321Z",
+            "routes": 2,
+            "target": "expenses/pages/index/index",
+            "file": "expenses/app-service.js",
+            "error": "主包启动超时",
+            "pageErrors": [],
+            "browserExceptions": [],
+            "passed": false
+          }
+        }
+      ],
+      "latest": {
+        "source": "logs/catalog/expenses-retry-data-4/wxde8ac0a21135c07d.json",
+        "row": {
+          "root": "expenses/",
+          "checkedAt": "2026-12-09T13:59:51.163Z",
+          "routes": 2,
+          "target": "expenses/pages/index/index",
+          "file": "expenses/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "index/pages/mt/mt",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "async-common/app-service.js",
+              "promotion-h5/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "expenses/pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "componentFramework": "exparser",
+            "loaded": [
+              "app-service.js",
+              "async-common/app-service.js",
+              "promotion-h5/app-service.js",
+              "expenses/app-service.js",
+              "mtpt-async/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "[mt-weapp-request failed]: https://mgm.meituan.com/marketing/unLoginapi/pgy_sdk/ad/getAdxAd, Cannot read properties of undefined (reading 'openId')"
+            ]
+          },
+          "pageErrors": [],
+          "registered": [
+            "expenses/pages/index/index",
+            "expenses/pages/transition/index"
+          ],
+          "registrationFrameworks": {
+            "expenses/pages/index/index": "exparser",
+            "expenses/pages/transition/index": "exparser"
+          },
+          "targetFrameworkMatches": true,
+          "missingRegistrations": [],
+          "passed": true
+        }
+      }
+    }
+  ]
+}

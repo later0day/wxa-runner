@@ -1,0 +1,3922 @@
+{
+  "generatedAt": "2026-12-09T14:03:45.481Z",
+  "stats": {
+    "recheckedApps": 16,
+    "recheckedUnits": 264,
+    "passed": 217,
+    "failed": 47,
+    "previousFailures": 54,
+    "repaired": 4,
+    "intermittentUnresolved": 3,
+    "unresolved": 50,
+    "newFailures": 0
+  },
+  "policy": "一次复测通过不清除历史间歇异常；passed 字段保留旧失败快照，latestObservation 记录本轮结果。",
+  "failures": [
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "name": "携程",
+      "root": "pages/bus/",
+      "checkedAt": "2026-12-09T12:46:31.011Z",
+      "routes": 16,
+      "target": "pages/bus/index/index",
+      "file": "pages/bus/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/home/homepage",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "个人信息保护指引\n感谢您使用携程旅行！\n我们非常重视您的个人信息和隐私保护。依据最新法律法规要求，我们更新了《个人信息保护指引》。\n为向您提供更好的旅行服务，在使用我们的产品前，请您阅读完整版《服务协议》和《个人信息保护指引》的所有条款，包括：\n1、为向您提供包括账户注册、旅游服务预订、交易支付在内的基本功能，我们可能会基于具体业务场景收集您的个人信息；\n2、我们会基于您的授权来为您提供更好的旅行服务，这些授权包括定位（为您精确推荐附近的优质旅游资源）、设备信息（为实现信息推送，保障账户和交易安全，获取必要的设备识别符）、存储权限（更改头像、发送社区动态、保存图片到本地等），您有权拒绝或取消这些授权；\n3、我们会基于先进的技术和管理措施保护您个人信息的安全；\n4、未经您的同意，我们不会将您的个人信息共享给第三方；\n5、为向您提供更好的携程网络会员服务，您同意提供及时、详尽及准确的个人资料；\n6、您在享用携程网络会员服务的同时，授权并同意接受携程向您的电子邮件、手机、通信地址等发送商业信息，包括不限于最新的携程产品信息、促销信息等。若您选择不接受携程提供的各类信息服务，您可以按照携程提供的相应设置拒绝该类信息服务。\n同意并继续\n暂不同意，进入浏览模式\n不同意，退出应用\nBOSS直播爆款\n点击\"...\"添加到我的小程序，下次使用更方便\n酒店\n机票\n火车票\n旅游\n攻略/景点\n民宿/客栈\n航班助手\n汽车/船票\n门票/活动\n美食\n特价/爆款\n接送机/包车\n租车\n签证/换外币\n购物/免税\n一日游\n包车游\n定制游\n邮轮游\n鸿鹄逸游\n保险\n境外上网\n外币兑换\n旅游地图\n携程门店\n旅拍/跟拍\n团建\n航班助手\n携程农庄\n演出/展览\n借钱\n礼品卡\n企业差旅\n加盟合作\n老友会\n加载中...\n资质与规则",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "pages/bus/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "pages/bus/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "汽车票 • 船票\n点击“...”添加到我的小程序，购票更方便\n汽车票\n船票\n旅游专线\n机场专线\n出发城市\n到达城市\n12月10日 周四 明天\n查询\n我的订单\n我的优惠券\n我的积分\n我的订单\n我的优惠券\n玩游戏赢礼品\n我的积分",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "pages/bus/index/index",
+        "pages/bus/list/list",
+        "pages/bus/router/index",
+        "pages/bus/passenger/passenger",
+        "pages/bus/book/book",
+        "pages/bus/orderdetail/orderdetail",
+        "pages/bus/web/index",
+        "pages/bus/webview/index",
+        "pages/bus/city/index",
+        "pages/bus/coupon/coupon",
+        "pages/bus/taro/list/index",
+        "pages/bus/taro/book/index",
+        "pages/bus/taro/passenger/index",
+        "pages/bus/taro/coffeebean/index"
+      ],
+      "registrationFrameworks": {
+        "pages/bus/index/index": "exparser",
+        "pages/bus/list/list": "exparser",
+        "pages/bus/router/index": "exparser",
+        "pages/bus/obook/obook": null,
+        "pages/bus/passenger/passenger": "exparser",
+        "pages/bus/book/book": "exparser",
+        "pages/bus/book/x": null,
+        "pages/bus/orderdetail/orderdetail": "exparser",
+        "pages/bus/web/index": "exparser",
+        "pages/bus/webview/index": "exparser",
+        "pages/bus/city/index": "exparser",
+        "pages/bus/coupon/coupon": "exparser",
+        "pages/bus/taro/list/index": "exparser",
+        "pages/bus/taro/book/index": "exparser",
+        "pages/bus/taro/passenger/index": "exparser",
+        "pages/bus/taro/coffeebean/index": "exparser"
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "pages/bus/obook/obook",
+        "pages/bus/book/x"
+      ],
+      "passed": false,
+      "causeGroup": "empty-page-factory",
+      "nextAction": "空工厂未实现页面；使用真实业务入口检查工具代码，或提供匹配版本页面实现。页面导航继续失败，不添加假 Page。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/bus/obook/obook",
+          "pages/bus/book/x"
+        ],
+        "registered": 14,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/bus/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:48:47.926Z"
+      }
+    },
+    {
+      "appid": "wx122ef876a7132eb4",
+      "name": "朴朴超市",
+      "root": "packages/packageLive/",
+      "checkedAt": "2026-12-09T12:46:08.989Z",
+      "routes": 1,
+      "target": "packages/packageLive/pages/liveRoom/index",
+      "file": "packages/packageLive/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "app-service.js",
+          "pages/app-service.js",
+          "resources/a/app-service.js",
+          "resources/d/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Dr"
+        ]
+      },
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 3,
+          "path": "packages/packageLive/pages/liveRoom/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "pages/app-service.js",
+          "resources/a/app-service.js",
+          "resources/d/app-service.js",
+          "packages/packageLive/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "网络开小差啦，请检查网络后重新进入直播间\n重新进入",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Dr",
+          "[object Object]",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined"
+      ],
+      "registered": [
+        "packages/packageLive/pages/liveRoom/index"
+      ],
+      "registrationFrameworks": {
+        "packages/packageLive/pages/liveRoom/index": "exparser"
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [],
+      "passed": false,
+      "causeGroup": "pupu-live-request-rejection",
+      "nextAction": "原生 CDP：initLiveRoom 请求失败 catch 后再次 throw；无 room_id 的巡检路由，旧构建也复现 undefined。需带真实 room_id 和有效业务状态复测；保留本次失败。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "intermittent-unresolved",
+      "latestObservation": {
+        "passed": true,
+        "pageErrors": [],
+        "missingRegistrations": [],
+        "registered": 1,
+        "current": {
+          "webviewId": 3,
+          "path": "packages/packageLive/pages/liveRoom/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:48:56.790Z"
+      }
+    },
+    {
+      "appid": "wx2672757b4553d5d7",
+      "name": "快团团",
+      "root": "packageActivity/",
+      "checkedAt": "2026-12-09T12:49:13.038Z",
+      "routes": 51,
+      "target": "packageActivity/pages/toServicePage/index",
+      "file": "packageActivity/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "packageMain/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "error": "page.evaluate: Error: Uncaught ReferenceError: REC_UNIVERSAL_SRC is not defined\n    at onError (http://localhost:3103/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3804:57",
+      "passed": false,
+      "causeGroup": "kuaituantuan-build-constant",
+      "nextAction": "包中引用了未定义的构建常量 REC_UNIVERSAL_SRC。检查原始编译产物和打包注入；只有能从同版本配置确认值时才补构建定义，否则重新提供匹配版本包。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught ReferenceError: REC_UNIVERSAL_SRC is not defined\n    at onError (http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T13:54:36.500Z"
+      }
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "package_activity/garden/",
+      "checkedAt": "2026-12-09T12:49:53.769Z",
+      "routes": 4,
+      "target": "package_activity/garden/pages/index/index",
+      "file": "package_activity/garden/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索你要的商品\n绘图区域",
+        "visibleMedia": 1,
+        "runtimeErrors": []
+      },
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'mobx')\n    at onError (http://localhost:3103/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3804:57",
+      "passed": false,
+      "causeGroup": "pdd-mobx-bootstrap",
+      "nextAction": "真实栈读取 getApp().cartoon.mobx；缺少 cartoon 宿主初始化。继续追踪真实 provider/初始化数据，不能换成空 mobx 对象。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'mobx')\n    at onError (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T13:49:42.085Z"
+      }
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "package_activity/farm/",
+      "checkedAt": "2026-12-09T12:49:55.230Z",
+      "routes": 15,
+      "target": "package_activity/farm/pages/sharetransfer/index",
+      "file": "package_activity/farm/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索你要的商品\n绘图区域",
+        "visibleMedia": 1,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 3,
+          "path": "pages/auth/auth",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "package_activity/farm/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "登录后即可继续当前操作\n登录后可购物，参加活动还可领优惠券、现金等好礼\n查看拼多多用户协议",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "package_activity/farm/pages/sharetransfer/index",
+        "package_activity/farm/pages/boottransfer/index",
+        "package_activity/farm/pages/webviewboot/index",
+        "package_activity/farm/pages/launchapptransfer/index",
+        "package_activity/farm/pages/codetransfer/index",
+        "package_activity/farm/pages/drivetransfer/index",
+        "package_activity/farm/pages/wzb/index",
+        "package_activity/farm/pages/wzt/index",
+        "package_activity/farm/pages/edft/index",
+        "package_activity/farm/pages/grt/index",
+        "package_activity/farm/pages/jtt/index",
+        "package_activity/farm/pages/klt/index",
+        "package_activity/farm/pages/szyt/index",
+        "package_activity/farm/pages/wyt/index",
+        "package_activity/farm/pages/ylt/index"
+      ],
+      "registrationFrameworks": {
+        "package_activity/farm/pages/sharetransfer/index": "exparser",
+        "package_activity/farm/pages/boottransfer/index": "exparser",
+        "package_activity/farm/pages/webviewboot/index": "exparser",
+        "package_activity/farm/pages/launchapptransfer/index": "exparser",
+        "package_activity/farm/pages/codetransfer/index": "exparser",
+        "package_activity/farm/pages/drivetransfer/index": "exparser",
+        "package_activity/farm/pages/wzb/index": "exparser",
+        "package_activity/farm/pages/wzt/index": "exparser",
+        "package_activity/farm/pages/edft/index": "exparser",
+        "package_activity/farm/pages/grt/index": "exparser",
+        "package_activity/farm/pages/jtt/index": "exparser",
+        "package_activity/farm/pages/klt/index": "exparser",
+        "package_activity/farm/pages/szyt/index": "exparser",
+        "package_activity/farm/pages/wyt/index": "exparser",
+        "package_activity/farm/pages/ylt/index": "exparser"
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [],
+      "passed": false,
+      "causeGroup": "login-chain-promise-rejection",
+      "nextAction": "CDP 与原始源码已定位到 doLoginS/checkLogin、requireLogin/prepareWeapp、getIndWxLogin/getOpenId 身份链拒绝。code API 当前未配置，接入真实服务后复测；不制造 code、openId 或账号会话，也不吞业务拒绝。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 15,
+        "current": {
+          "webviewId": 3,
+          "path": "pages/auth/auth",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:49:42.085Z"
+      }
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "package_activity/ranch/",
+      "checkedAt": "2026-12-09T12:49:55.587Z",
+      "routes": 1,
+      "target": "package_activity/ranch/pages/index/index",
+      "file": "package_activity/ranch/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索你要的商品\n绘图区域",
+        "visibleMedia": 1,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 3,
+          "path": "pages/auth/auth",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "package_activity/ranch/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "登录后即可继续当前操作\n登录后可购物，参加活动还可领优惠券、现金等好礼\n查看拼多多用户协议",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "package_activity/ranch/pages/index/index"
+      ],
+      "registrationFrameworks": {
+        "package_activity/ranch/pages/index/index": "exparser"
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [],
+      "passed": false,
+      "causeGroup": "login-chain-promise-rejection",
+      "nextAction": "CDP 与原始源码已定位到 doLoginS/checkLogin、requireLogin/prepareWeapp、getIndWxLogin/getOpenId 身份链拒绝。code API 当前未配置，接入真实服务后复测；不制造 code、openId 或账号会话，也不吞业务拒绝。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 1,
+        "current": {
+          "webviewId": 3,
+          "path": "pages/auth/auth",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:49:44.712Z"
+      }
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "__wx__/",
+      "checkedAt": "2026-12-09T12:49:57.378Z",
+      "routes": 3,
+      "target": "__wx__/functional-page",
+      "file": "__wx__/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索你要的商品\n绘图区域",
+        "visibleMedia": 1,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "__wx__/functional-page",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "app-service.js",
+          "__wx__/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "功能页不存在，请检查功能页 name 是否已正确设置。\n返回",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "__wx__/functional-page"
+      ],
+      "registrationFrameworks": {
+        "__wx__/functional-page": "exparser",
+        "__wx__/open-api-redirecting-page": null,
+        "__wx__/choose-wifi-credential-page": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "__wx__/open-api-redirecting-page",
+        "__wx__/choose-wifi-credential-page"
+      ],
+      "passed": false,
+      "causeGroup": "wechat-native-built-in-route",
+      "nextAction": "这些是微信客户端内置功能页（例如 open-api-redirecting-page/choose-wifi-credential-page），并非普通业务源码页面。区分平台能力与用户页面，明确支持的能力适配；不伪造 Page 注册以消除失败数。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "__wx__/open-api-redirecting-page",
+          "__wx__/choose-wifi-credential-page"
+        ],
+        "registered": 1,
+        "current": {
+          "webviewId": 2,
+          "path": "__wx__/functional-page",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:49:45.399Z"
+      }
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flight/asyncpkgs/pkga/",
+      "checkedAt": "2026-12-09T12:46:37.476Z",
+      "routes": 1,
+      "target": "page/flight/asyncpkgs/pkga/pages/index",
+      "file": "page/flight/asyncpkgs/pkga/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "page/home/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n首页\n里程商城\n订单\n我的\n目的地\n您有优惠券待领取",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "page/flight/asyncpkgs/pkga/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/flight/asyncpkgs/pkga/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'setChanges')"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [],
+      "registrationFrameworks": {
+        "page/flight/asyncpkgs/pkga/pages/index": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "page/flight/asyncpkgs/pkga/pages/index"
+      ],
+      "passed": false,
+      "causeGroup": "empty-page-factory",
+      "nextAction": "空工厂未实现页面；使用真实业务入口检查工具代码，或提供匹配版本页面实现。页面导航继续失败，不添加假 Page。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "page/flight/asyncpkgs/pkga/pages/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "page/flight/asyncpkgs/pkga/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:05.353Z"
+      }
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flight/asyncpkgs/pkgc/",
+      "checkedAt": "2026-12-09T12:46:37.848Z",
+      "routes": 1,
+      "target": "page/flight/asyncpkgs/pkgc/pages/index",
+      "file": "page/flight/asyncpkgs/pkgc/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "page/home/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n首页\n里程商城\n订单\n我的\n目的地\n您有优惠券待领取",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "page/flight/asyncpkgs/pkgc/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/flight/asyncpkgs/pkgc/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'setChanges')"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [],
+      "registrationFrameworks": {
+        "page/flight/asyncpkgs/pkgc/pages/index": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "page/flight/asyncpkgs/pkgc/pages/index"
+      ],
+      "passed": false,
+      "causeGroup": "empty-page-factory",
+      "nextAction": "空工厂未实现页面；使用真实业务入口检查工具代码，或提供匹配版本页面实现。页面导航继续失败，不添加假 Page。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "page/flight/asyncpkgs/pkgc/pages/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "page/flight/asyncpkgs/pkgc/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:05.355Z"
+      }
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flightcommon/async/",
+      "checkedAt": "2026-12-09T12:46:40.368Z",
+      "routes": 6,
+      "target": "page/flightcommon/async/pages/index/index",
+      "file": "page/flightcommon/async/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "page/home/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n首页\n里程商城\n订单\n我的\n目的地\n您有优惠券待领取",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "page/flightcommon/async/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/flightcommon/async/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'setChanges')"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [
+        "page/flightcommon/async/pages/passenger/edit/edit",
+        "page/flightcommon/async/pages/passenger/passportScan/passportScan",
+        "page/flightcommon/async/pages/passenger/idScan/idScan",
+        "page/flightcommon/async/pages/inlandPassenger/edit/edit",
+        "page/flightcommon/async/pages/inlandPassenger/certScan/certScan"
+      ],
+      "registrationFrameworks": {
+        "page/flightcommon/async/pages/index/index": null,
+        "page/flightcommon/async/pages/passenger/edit/edit": "exparser",
+        "page/flightcommon/async/pages/passenger/passportScan/passportScan": "exparser",
+        "page/flightcommon/async/pages/passenger/idScan/idScan": "exparser",
+        "page/flightcommon/async/pages/inlandPassenger/edit/edit": "exparser",
+        "page/flightcommon/async/pages/inlandPassenger/certScan/certScan": "exparser"
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "page/flightcommon/async/pages/index/index"
+      ],
+      "passed": false,
+      "causeGroup": "empty-page-factory",
+      "nextAction": "空工厂未实现页面；使用真实业务入口检查工具代码，或提供匹配版本页面实现。页面导航继续失败，不添加假 Page。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "page/flightcommon/async/pages/index/index"
+        ],
+        "registered": 5,
+        "current": {
+          "webviewId": 2,
+          "path": "page/flightcommon/async/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:07.675Z"
+      }
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flightcommon/hometab/",
+      "checkedAt": "2026-12-09T12:46:42.517Z",
+      "routes": 1,
+      "target": "page/flightcommon/hometab/pages/index/index",
+      "file": "page/flightcommon/hometab/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "page/home/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n首页\n里程商城\n订单\n我的\n目的地\n您有优惠券待领取",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "page/flightcommon/hometab/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/flightcommon/hometab/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'setChanges')"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [],
+      "registrationFrameworks": {
+        "page/flightcommon/hometab/pages/index/index": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "page/flightcommon/hometab/pages/index/index"
+      ],
+      "passed": false,
+      "causeGroup": "empty-page-factory",
+      "nextAction": "空工厂未实现页面；使用真实业务入口检查工具代码，或提供匹配版本页面实现。页面导航继续失败，不添加假 Page。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "page/flightcommon/hometab/pages/index/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "page/flightcommon/hometab/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:07.774Z"
+      }
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/train/12306/",
+      "checkedAt": "2026-12-09T12:49:08.196Z",
+      "routes": 1,
+      "target": "page/train/12306/setNewPassword/setNewPassword",
+      "file": "page/train/12306/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "page/home/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n首页\n里程商城\n订单\n我的\n目的地\n您有优惠券待领取",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "page/train/12306/setNewPassword/setNewPassword",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/train/12306/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'setChanges')"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [],
+      "registrationFrameworks": {
+        "page/train/12306/setNewPassword/setNewPassword": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "page/train/12306/setNewPassword/setNewPassword"
+      ],
+      "passed": false,
+      "causeGroup": "empty-page-factory",
+      "nextAction": "空工厂未实现页面；使用真实业务入口检查工具代码，或提供匹配版本页面实现。页面导航继续失败，不添加假 Page。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "page/train/12306/setNewPassword/setNewPassword"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "page/train/12306/setNewPassword/setNewPassword",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:10.107Z"
+      }
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "root": "packageSuxiaotuan/",
+      "checkedAt": "2026-12-09T12:51:05.806Z",
+      "routes": 2,
+      "target": "packageSuxiaotuan/pages/tuike/quan/index",
+      "file": "packageSuxiaotuan/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "推荐\n云店\nCE",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "packageSuxiaotuan/pages/tuike/quan/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "packageSuxiaotuan/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "packageSuxiaotuan/pages/tuike/quan/index",
+        "packageSuxiaotuan/pages/tuike/get-coupons/get-coupons"
+      ],
+      "registrationFrameworks": {
+        "packageSuxiaotuan/pages/tuike/quan/index": "exparser",
+        "packageSuxiaotuan/pages/tuike/get-coupons/get-coupons": "exparser"
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [],
+      "passed": false,
+      "causeGroup": "login-chain-promise-rejection",
+      "nextAction": "CDP 与原始源码已定位到 doLoginS/checkLogin、requireLogin/prepareWeapp、getIndWxLogin/getOpenId 身份链拒绝。code API 当前未配置，接入真实服务后复测；不制造 code、openId 或账号会话，也不吞业务拒绝。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "intermittent-unresolved",
+      "latestObservation": {
+        "passed": true,
+        "pageErrors": [],
+        "missingRegistrations": [],
+        "registered": 2,
+        "current": {
+          "webviewId": 3,
+          "path": "packageDream/pages/private/private",
+          "query": {
+            "hasLogin": "false",
+            "from": "%2FpackageSuxiaotuan%2Fpages%2Ftuike%2Fquan%2Findex"
+          },
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:50:20.531Z"
+      }
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "root": "__wx__/",
+      "checkedAt": "2026-12-09T12:51:39.678Z",
+      "routes": 3,
+      "target": "__wx__/functional-page",
+      "file": "__wx__/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "推荐\n云店\nCE",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "__wx__/functional-page",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "app-service.js",
+          "__wx__/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "功能页不存在，请检查功能页 name 是否已正确设置。\n返回",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "__wx__/functional-page"
+      ],
+      "registrationFrameworks": {
+        "__wx__/functional-page": "exparser",
+        "__wx__/open-api-redirecting-page": null,
+        "__wx__/choose-wifi-credential-page": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "__wx__/open-api-redirecting-page",
+        "__wx__/choose-wifi-credential-page"
+      ],
+      "passed": false,
+      "causeGroup": "wechat-native-built-in-route",
+      "nextAction": "这些是微信客户端内置功能页（例如 open-api-redirecting-page/choose-wifi-credential-page），并非普通业务源码页面。区分平台能力与用户页面，明确支持的能力适配；不伪造 Page 注册以消除失败数。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "__wx__/open-api-redirecting-page",
+          "__wx__/choose-wifi-credential-page"
+        ],
+        "registered": 1,
+        "current": {
+          "webviewId": 2,
+          "path": "__wx__/functional-page",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:20.531Z"
+      }
+    },
+    {
+      "appid": "wx7bb576902363f4ff",
+      "name": "当当购物",
+      "root": "pages/getDeposit/",
+      "checkedAt": "2026-12-09T12:51:55.693Z",
+      "routes": 2,
+      "target": "pages/getDeposit/creditStatement",
+      "file": "pages/getDeposit/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "pages/getDeposit/creditStatement",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "pages/getDeposit/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "我的银铃铛\n0\n银铃铛流水\n全部\n收入\n支出\n近1年内没有任何流水变化哦~",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "pages/getDeposit/creditStatement",
+        "pages/getDeposit/getDeposit"
+      ],
+      "registrationFrameworks": {
+        "pages/getDeposit/creditStatement": "exparser",
+        "pages/getDeposit/getDeposit": "exparser"
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [],
+      "passed": false,
+      "causeGroup": "reappeared-async-error",
+      "nextAction": "getDeposit/security 在更早的 102 项快照已经失败，本轮再次出现 undefined；原生 CDP 已保存请求/业务异步链，继续核对实际会话和响应。保留失败，不算新修复。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 2,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/getDeposit/creditStatement",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:27.671Z"
+      }
+    },
+    {
+      "appid": "wx7bb576902363f4ff",
+      "name": "当当购物",
+      "root": "pages/security/",
+      "checkedAt": "2026-12-09T12:52:00.228Z",
+      "routes": 2,
+      "target": "pages/security/index",
+      "file": "pages/security/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "pages/security/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "pages/security/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "安全中心\n昵称\n设置\n头像\n为保证展示效果，请上传1:1尺寸头像\n手机号\n绑定\n支付密码\n设置\n允许个性化推荐\n注销账号\n注销账号将清空所有虚拟资产\n申请注销\n隐私规则说明\n退出登录\n京ICP备17043473号-8X",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "pages/security/index",
+        "pages/security/setting"
+      ],
+      "registrationFrameworks": {
+        "pages/security/index": "exparser",
+        "pages/security/setting": "exparser"
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [],
+      "passed": false,
+      "causeGroup": "reappeared-async-error",
+      "nextAction": "getDeposit/security 在更早的 102 项快照已经失败，本轮再次出现 undefined；原生 CDP 已保存请求/业务异步链，继续核对实际会话和响应。保留失败，不算新修复。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 2,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/security/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:27.672Z"
+      }
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/order_center/shared-async/",
+      "checkedAt": "2026-12-09T12:54:25.376Z",
+      "routes": 1,
+      "target": "pages/order_center/shared-async/index",
+      "file": "pages/order_center/shared-async/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "pages/union/app-service.js",
+          "app-service.js",
+          "pages/common-js-lib/app-service.js",
+          "pages/jdwebm/app-service.js",
+          "pages/hourly_lbs/app-service.js",
+          "pages/common-components-2/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "pages/order_center/shared-async/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "pages/union/app-service.js",
+          "app-service.js",
+          "pages/common-js-lib/app-service.js",
+          "pages/jdwebm/app-service.js",
+          "pages/hourly_lbs/app-service.js",
+          "pages/common-components-2/app-service.js",
+          "pages/order_center/shared-async/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'limiter')",
+          "接口返回错误:[object Object]"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [],
+      "registrationFrameworks": {
+        "pages/order_center/shared-async/index": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "pages/order_center/shared-async/index"
+      ],
+      "passed": false,
+      "causeGroup": "configured-route-not-registered",
+      "nextAction": "配置存在但该轮 SDK 注册表中缺页面。按下面路由的精确定义定位工厂，核对条件注册、组件/页面类型、模板与延迟 chunk；若依赖此前已报错，先修首个错误再复测。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/order_center/shared-async/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/order_center/shared-async/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:48.898Z"
+      }
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/content/",
+      "checkedAt": "2026-12-09T12:55:29.669Z",
+      "routes": 8,
+      "target": "pages/content/mnvideo/pages/index/index",
+      "file": "pages/content/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "pages/union/app-service.js",
+          "app-service.js",
+          "pages/common-js-lib/app-service.js",
+          "pages/jdwebm/app-service.js",
+          "pages/hourly_lbs/app-service.js",
+          "pages/common-components-2/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "pages/content/mnvideo/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "pages/union/app-service.js",
+          "app-service.js",
+          "pages/common-js-lib/app-service.js",
+          "pages/jdwebm/app-service.js",
+          "pages/hourly_lbs/app-service.js",
+          "pages/common-components-2/app-service.js",
+          "pages/content/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'limiter')",
+          "接口返回错误:[object Object]"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [
+        "pages/content/mnvideo/pages/index/index",
+        "pages/content/mnvideo/pages/commentdetail/index",
+        "pages/content/jumpPage/index",
+        "pages/content/center/pages/index/index",
+        "pages/content/center/pages/tabspage/index",
+        "pages/content/cpvideo/index",
+        "pages/content/miniDrama/index"
+      ],
+      "registrationFrameworks": {
+        "pages/content/mnvideo/pages/index/index": "exparser",
+        "pages/content/mnvideo/pages/commentdetail/index": "exparser",
+        "pages/content/jumpPage/index": "exparser",
+        "pages/content/center/pages/index/index": "exparser",
+        "pages/content/center/pages/tabspage/index": "exparser",
+        "pages/content/cpvideo/index": "exparser",
+        "pages/content/miniDrama/index": "exparser",
+        "pages/content/preload/index": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "pages/content/preload/index"
+      ],
+      "passed": false,
+      "causeGroup": "configured-route-not-registered",
+      "nextAction": "配置存在但该轮 SDK 注册表中缺页面。按下面路由的精确定义定位工厂，核对条件注册、组件/页面类型、模板与延迟 chunk；若依赖此前已报错，先修首个错误再复测。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/content/preload/index"
+        ],
+        "registered": 7,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/content/mnvideo/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:48.899Z"
+      }
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/common-components-2/",
+      "checkedAt": "2026-12-09T12:56:40.889Z",
+      "routes": 4,
+      "target": "pages/common-components-2/count-down/count-down",
+      "file": "pages/common-components-2/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "pages/union/app-service.js",
+          "app-service.js",
+          "pages/common-js-lib/app-service.js",
+          "pages/jdwebm/app-service.js",
+          "pages/hourly_lbs/app-service.js",
+          "pages/common-components-2/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "pages/common-components-2/count-down/count-down",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "pages/union/app-service.js",
+          "app-service.js",
+          "pages/common-js-lib/app-service.js",
+          "pages/jdwebm/app-service.js",
+          "pages/hourly_lbs/app-service.js",
+          "pages/common-components-2/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'limiter')",
+          "Cannot read properties of null (reading '_bccd_taskId')",
+          "接口返回错误:[object Object]"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [
+        "pages/common-components-2/count-down/count-down",
+        "pages/common-components-2/modify-nickname/modify-nickname",
+        "pages/common-components-2/topic-square/topic-square"
+      ],
+      "registrationFrameworks": {
+        "pages/common-components-2/count-down/count-down": "exparser",
+        "pages/common-components-2/modify-nickname/modify-nickname": "exparser",
+        "pages/common-components-2/first_reportuv/first_reportuv_sdk": null,
+        "pages/common-components-2/topic-square/topic-square": "exparser"
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "pages/common-components-2/first_reportuv/first_reportuv_sdk"
+      ],
+      "passed": false,
+      "causeGroup": "configured-route-not-registered",
+      "nextAction": "配置存在但该轮 SDK 注册表中缺页面。按下面路由的精确定义定位工厂，核对条件注册、组件/页面类型、模板与延迟 chunk；若依赖此前已报错，先修首个错误再复测。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/common-components-2/first_reportuv/first_reportuv_sdk"
+        ],
+        "registered": 3,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/common-components-2/count-down/count-down",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:53.308Z"
+      }
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/hourly_lbs/",
+      "checkedAt": "2026-12-09T12:56:49.070Z",
+      "routes": 1,
+      "target": "pages/hourly_lbs/hourly_lbs",
+      "file": "pages/hourly_lbs/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "pages/union/app-service.js",
+          "app-service.js",
+          "pages/common-js-lib/app-service.js",
+          "pages/jdwebm/app-service.js",
+          "pages/hourly_lbs/app-service.js",
+          "pages/common-components-2/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "pages/hourly_lbs/hourly_lbs",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "pages/union/app-service.js",
+          "app-service.js",
+          "pages/common-js-lib/app-service.js",
+          "pages/jdwebm/app-service.js",
+          "pages/hourly_lbs/app-service.js",
+          "pages/common-components-2/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'limiter')",
+          "接口返回错误:[object Object]"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [],
+      "registrationFrameworks": {
+        "pages/hourly_lbs/hourly_lbs": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "pages/hourly_lbs/hourly_lbs"
+      ],
+      "passed": false,
+      "causeGroup": "configured-route-not-registered",
+      "nextAction": "配置存在但该轮 SDK 注册表中缺页面。按下面路由的精确定义定位工厂，核对条件注册、组件/页面类型、模板与延迟 chunk；若依赖此前已报错，先修首个错误再复测。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/hourly_lbs/hourly_lbs"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/hourly_lbs/hourly_lbs",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:53.362Z"
+      }
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/common-js-lib/",
+      "checkedAt": "2026-12-09T12:56:51.712Z",
+      "routes": 6,
+      "target": "pages/common-js-lib/hourly_order/hourly_order",
+      "file": "pages/common-js-lib/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "pages/union/app-service.js",
+          "app-service.js",
+          "pages/common-js-lib/app-service.js",
+          "pages/jdwebm/app-service.js",
+          "pages/hourly_lbs/app-service.js",
+          "pages/common-components-2/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "pages/common-js-lib/hourly_order/hourly_order",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "pages/union/app-service.js",
+          "app-service.js",
+          "pages/common-js-lib/app-service.js",
+          "pages/jdwebm/app-service.js",
+          "pages/hourly_lbs/app-service.js",
+          "pages/common-components-2/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'limiter')",
+          "接口返回错误:[object Object]"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [],
+      "registrationFrameworks": {
+        "pages/common-js-lib/hourly_order/hourly_order": null,
+        "pages/common-js-lib/plugins/index": null,
+        "pages/common-js-lib/sdk/apm": null,
+        "pages/common-js-lib/ad/index": null,
+        "pages/common-js-lib/message_center/message_center": null,
+        "pages/common-js-lib/set_gid/set_gid": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "pages/common-js-lib/hourly_order/hourly_order",
+        "pages/common-js-lib/plugins/index",
+        "pages/common-js-lib/sdk/apm",
+        "pages/common-js-lib/ad/index",
+        "pages/common-js-lib/message_center/message_center",
+        "pages/common-js-lib/set_gid/set_gid"
+      ],
+      "passed": false,
+      "causeGroup": "configured-route-not-registered",
+      "nextAction": "配置存在但该轮 SDK 注册表中缺页面。按下面路由的精确定义定位工厂，核对条件注册、组件/页面类型、模板与延迟 chunk；若依赖此前已报错，先修首个错误再复测。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/common-js-lib/hourly_order/hourly_order",
+          "pages/common-js-lib/plugins/index",
+          "pages/common-js-lib/sdk/apm",
+          "pages/common-js-lib/ad/index",
+          "pages/common-js-lib/message_center/message_center",
+          "pages/common-js-lib/set_gid/set_gid"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/common-js-lib/hourly_order/hourly_order",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:55.750Z"
+      }
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/jdwebm/",
+      "checkedAt": "2026-12-09T12:56:51.829Z",
+      "routes": 1,
+      "target": "pages/jdwebm/index",
+      "file": "pages/jdwebm/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "pages/union/app-service.js",
+          "app-service.js",
+          "pages/common-js-lib/app-service.js",
+          "pages/jdwebm/app-service.js",
+          "pages/hourly_lbs/app-service.js",
+          "pages/common-components-2/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "pages/jdwebm/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "pages/union/app-service.js",
+          "app-service.js",
+          "pages/common-js-lib/app-service.js",
+          "pages/jdwebm/app-service.js",
+          "pages/hourly_lbs/app-service.js",
+          "pages/common-components-2/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'limiter')",
+          "接口返回错误:[object Object]"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [],
+      "registrationFrameworks": {
+        "pages/jdwebm/index": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "pages/jdwebm/index"
+      ],
+      "passed": false,
+      "causeGroup": "configured-route-not-registered",
+      "nextAction": "配置存在但该轮 SDK 注册表中缺页面。按下面路由的精确定义定位工厂，核对条件注册、组件/页面类型、模板与延迟 chunk；若依赖此前已报错，先修首个错误再复测。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/jdwebm/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/jdwebm/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:55.869Z"
+      }
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/hotStartup/",
+      "checkedAt": "2026-12-09T12:54:06.440Z",
+      "routes": 1,
+      "target": "asyncPackages/hotStartup/pages/empty/index",
+      "file": "asyncPackages/hotStartup/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "asyncPackages/coldStartupSecond/app-service.js",
+          "asyncMPE/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "定位中...\n搜索\n搜索",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "asyncPackages/hotStartup/pages/empty/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "asyncPackages/coldStartupSecond/app-service.js",
+          "asyncMPE/app-service.js",
+          "asyncPackages/hotStartup/app-service.js",
+          "asyncPackages/coldStartup/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [],
+      "registrationFrameworks": {
+        "asyncPackages/hotStartup/pages/empty/index": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "asyncPackages/hotStartup/pages/empty/index"
+      ],
+      "passed": false,
+      "causeGroup": "empty-page-factory",
+      "nextAction": "空工厂未实现页面；使用真实业务入口检查工具代码，或提供匹配版本页面实现。页面导航继续失败，不添加假 Page。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "asyncPackages/hotStartup/pages/empty/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "asyncPackages/hotStartup/pages/empty/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:51:03.905Z"
+      }
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/hotStartupSecond/",
+      "checkedAt": "2026-12-09T12:54:08.721Z",
+      "routes": 1,
+      "target": "asyncPackages/hotStartupSecond/pages/empty/index",
+      "file": "asyncPackages/hotStartupSecond/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "asyncPackages/coldStartupSecond/app-service.js",
+          "asyncMPE/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "定位中...\n搜索\n搜索",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "asyncPackages/hotStartupSecond/pages/empty/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "asyncPackages/coldStartupSecond/app-service.js",
+          "asyncMPE/app-service.js",
+          "asyncPackages/hotStartupSecond/app-service.js",
+          "asyncPackages/hotStartup/app-service.js",
+          "asyncPackages/coldStartup/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [],
+      "registrationFrameworks": {
+        "asyncPackages/hotStartupSecond/pages/empty/index": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "asyncPackages/hotStartupSecond/pages/empty/index"
+      ],
+      "passed": false,
+      "causeGroup": "empty-page-factory",
+      "nextAction": "空工厂未实现页面；使用真实业务入口检查工具代码，或提供匹配版本页面实现。页面导航继续失败，不添加假 Page。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "asyncPackages/hotStartupSecond/pages/empty/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "asyncPackages/hotStartupSecond/pages/empty/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:51:03.905Z"
+      }
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/coldStartup/",
+      "checkedAt": "2026-12-09T12:54:08.795Z",
+      "routes": 1,
+      "target": "asyncPackages/coldStartup/pages/empty/index",
+      "file": "asyncPackages/coldStartup/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "asyncPackages/coldStartupSecond/app-service.js",
+          "asyncMPE/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "定位中...\n搜索\n搜索",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "asyncPackages/coldStartup/pages/empty/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "asyncPackages/coldStartupSecond/app-service.js",
+          "asyncMPE/app-service.js",
+          "asyncPackages/coldStartup/app-service.js",
+          "asyncPackages/hotStartup/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [],
+      "registrationFrameworks": {
+        "asyncPackages/coldStartup/pages/empty/index": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "asyncPackages/coldStartup/pages/empty/index"
+      ],
+      "passed": false,
+      "causeGroup": "empty-page-factory",
+      "nextAction": "空工厂未实现页面；使用真实业务入口检查工具代码，或提供匹配版本页面实现。页面导航继续失败，不添加假 Page。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "asyncPackages/coldStartup/pages/empty/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "asyncPackages/coldStartup/pages/empty/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:51:05.980Z"
+      }
+    },
+    {
+      "appid": "wx9df7443125e6f01a",
+      "name": "转转",
+      "root": "subPages/post/",
+      "checkedAt": "2026-12-09T12:51:16.665Z",
+      "routes": 5,
+      "target": "subPages/post/post",
+      "file": "subPages/post/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/home",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "开发工具",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "error": "page.evaluate: Error: Uncaught TypeError: (0 , m.typeCheck) is not a function\n    at onError (http://localhost:3103/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3804:57",
+      "passed": false,
+      "causeGroup": "zhuanzhuan-export",
+      "nextAction": "Webpack 模块 0be8 重导出 fac0/bc6d/1e5a，当前真实模块没有 typeCheck，而 post 页面调用该导出。需要匹配版本的装饰器实现，不能使用无操作装饰器。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: (0 , m.typeCheck) is not a function\n    at onError (http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T13:51:12.264Z"
+      }
+    },
+    {
+      "appid": "wxb8c24a764d1e1e6d",
+      "name": "七鲜超市",
+      "root": "pages/jdwebm/",
+      "checkedAt": "2026-12-09T12:52:17.604Z",
+      "routes": 1,
+      "target": "pages/jdwebm/index",
+      "file": "pages/jdwebm/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-lib/app-service.js",
+          "pages/jdwebm/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "[object Object]",
+          "[object Object]"
+        ]
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "pages/jdwebm/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-lib/app-service.js",
+          "pages/jdwebm/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "[object Object]",
+          "[object Object]"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [],
+      "registrationFrameworks": {
+        "pages/jdwebm/index": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "pages/jdwebm/index"
+      ],
+      "passed": false,
+      "causeGroup": "configured-route-not-registered",
+      "nextAction": "配置存在但该轮 SDK 注册表中缺页面。按下面路由的精确定义定位工厂，核对条件注册、组件/页面类型、模板与延迟 chunk；若依赖此前已报错，先修首个错误再复测。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/jdwebm/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/jdwebm/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:51:17.695Z"
+      }
+    },
+    {
+      "appid": "wxca1fe42a16552094",
+      "name": "京喜（京喜自营）",
+      "root": "async-lib/",
+      "checkedAt": "2026-12-09T12:57:37.756Z",
+      "routes": 1,
+      "target": "async-lib/index",
+      "file": "async-lib/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/pingou/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "[object Object]",
+          "[object Object]",
+          "11"
+        ]
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 3,
+          "path": "pages/privacy/confirm_agreement/index",
+          "query": {
+            "appCode": "msc9ed9e31",
+            "__pid": "Pxt8h3sm7e7c",
+            "referer": "https%3A%2F%2Fwq.jd.com%2Fwxapp%2Fasync-lib%2Findex",
+            "navStart": "1796821059695",
+            "__navVer": "1"
+          },
+          "frameName": "wxa-webview-3"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-lib/app-service.js",
+          "pages/privacy/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "京喜小程序隐私协议\n亲爱的用户，感谢您信任并使用京喜！\n京喜非常重视用户的隐私和个人信息保护，您在使用我们的产品/服务时，我们可能收集、使用或共享您个人信息的情形，详见《京东用户服务协议》、《京喜小程序隐私协议》全文，请您认真阅读并充分理解，如您同意我们的政策内容，请点击同意并继续使用本软件。为便于您直观、简明地了解我们如何保护您的隐私，现提供《隐私政策（简要版）》供您参考。\n1、为提供服务收集使用的个人信息：为了实现账户注册、登录与验证，我们可能需要收集账号、密码、手机号；为了实现网络身份识别，我们可能需要收集昵称、性别、生日及其他；为了实现实名认证，我们可能需要收集证件信息、姓名；为了实现商品或服务展示，我们可能需要收集设备信息、浏览器类型；为了实现下单交易，我们可能需要收集下单商品、下单时间、支付信息；为了实现交付配送，我们可能需要收集收货人姓名、收货地址以及手机号码；为了实现客服与售后，我们可能需要收集账号信息、订单信息、联系方式及其他；为了实现安全风控，我们可能需要收集设备信息、历史上网记录、日志信息、订单信息及其他必要信息。\n2、用户个人信息权益保障：可通过个性化开关、账号注销及其他页面提示方式撤回授权。\n3、未经您的授权同意，我们不会将上信息共享给第三方或用于您未授权的其他用户\n拒绝\n同意",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "[object Object]",
+          "[object Object]",
+          "11"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [],
+      "registrationFrameworks": {
+        "async-lib/index": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "async-lib/index"
+      ],
+      "passed": false,
+      "causeGroup": "configured-route-not-registered",
+      "nextAction": "配置存在但该轮 SDK 注册表中缺页面。按下面路由的精确定义定位工厂，核对条件注册、组件/页面类型、模板与延迟 chunk；若依赖此前已报错，先修首个错误再复测。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "async-lib/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 3,
+          "path": "pages/privacy/confirm_agreement/index",
+          "query": {
+            "appCode": "msc9ed9e31",
+            "__pid": "Pxmxur7f2fk",
+            "referer": "https%3A%2F%2Fwq.jd.com%2Fwxapp%2Fasync-lib%2Findex",
+            "navStart": "1796824285128",
+            "__navVer": "1"
+          },
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:51:23.559Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "waimai-mt-sub-101/",
+      "checkedAt": "2026-12-09T12:54:27.804Z",
+      "routes": 5,
+      "target": "waimai-mt-sub-101/packages/preview/preview",
+      "file": "waimai-mt-sub-101/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "error": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+      "passed": false,
+      "causeGroup": "meituan-mix-bootstrap",
+      "nextAction": "定位 mix 的调用和赋值上下文，确认原生插件/公共包注入契约。若完整包有初始化，补确定的依赖顺序；若没有，需匹配版本构建，不能把 mix 伪造成全局空对象。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T13:52:06.793Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "mobikeDynamic/",
+      "checkedAt": "2026-12-09T12:54:45.544Z",
+      "routes": 16,
+      "target": "mobikeDynamic/pages/card_sale/index",
+      "file": "mobikeDynamic/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 3,
+          "path": "account/account-ext/pages/entry/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "mobikeDynamic/app-service.js",
+          "mtpt-async/app-service.js",
+          "account/account-ext/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "手机号一键登录\n其它手机号登录\n我已阅读并同意\n美团用户服务协议\n、\n隐私政策\n暂不登录",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "undefined",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')"
+        ]
+      },
+      "pageErrors": [
+        "undefined",
+        "undefined"
+      ],
+      "registered": [
+        "mobikeDynamic/pages/card_sale/index",
+        "mobikeDynamic/pages/page_transfer/index",
+        "mobikeDynamic/pages/system_guide/index",
+        "mobikeDynamic/pages/near_fencing/index",
+        "mobikeDynamic/pages/face_transfer/index",
+        "mobikeDynamic/pages/face_auth/index",
+        "mobikeDynamic/subPackages/activity/pages/invite_coupon/index",
+        "mobikeDynamic/subPackages/activity/pages/invite/index",
+        "mobikeDynamic/subPackages/poiList/pages/index/index",
+        "mobikeDynamic/subPackages/marketing/pages/order/index",
+        "mobikeDynamic/pages/camera_page/index",
+        "mobikeDynamic/pages/casher/index",
+        "mobikeDynamic/subPackages/marketing/pages/full_map/index",
+        "mobikeDynamic/subPackages/marketing/pages/subscribe_msg/index",
+        "mobikeDynamic/subPackages/search_point/pages/index/index",
+        "mobikeDynamic/subPackages/verify_mpsdk/index/index"
+      ],
+      "registrationFrameworks": {
+        "mobikeDynamic/pages/card_sale/index": "exparser",
+        "mobikeDynamic/pages/page_transfer/index": "exparser",
+        "mobikeDynamic/pages/system_guide/index": "exparser",
+        "mobikeDynamic/pages/near_fencing/index": "exparser",
+        "mobikeDynamic/pages/face_transfer/index": "exparser",
+        "mobikeDynamic/pages/face_auth/index": "exparser",
+        "mobikeDynamic/subPackages/activity/pages/invite_coupon/index": "exparser",
+        "mobikeDynamic/subPackages/activity/pages/invite/index": "exparser",
+        "mobikeDynamic/subPackages/poiList/pages/index/index": "exparser",
+        "mobikeDynamic/subPackages/marketing/pages/order/index": "exparser",
+        "mobikeDynamic/pages/camera_page/index": "exparser",
+        "mobikeDynamic/pages/casher/index": "exparser",
+        "mobikeDynamic/subPackages/marketing/pages/full_map/index": "exparser",
+        "mobikeDynamic/subPackages/marketing/pages/subscribe_msg/index": "exparser",
+        "mobikeDynamic/subPackages/search_point/pages/index/index": "exparser",
+        "mobikeDynamic/subPackages/verify_mpsdk/index/index": "exparser"
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [],
+      "passed": false,
+      "causeGroup": "login-chain-promise-rejection",
+      "nextAction": "CDP 与原始源码已定位到 doLoginS/checkLogin、requireLogin/prepareWeapp、getIndWxLogin/getOpenId 身份链拒绝。code API 当前未配置，接入真实服务后复测；不制造 code、openId 或账号会话，也不吞业务拒绝。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [
+          "undefined",
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 16,
+        "current": {
+          "webviewId": 3,
+          "path": "account/account-ext/pages/entry/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:52:46.710Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "mobike/",
+      "checkedAt": "2026-12-09T12:54:45.356Z",
+      "routes": 19,
+      "target": "mobike/pages/casher/index",
+      "file": "mobike/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 3,
+          "path": "mobikeDynamic/pages/casher/index",
+          "query": {
+            "dynamicStartTime": "1796820888061"
+          },
+          "frameName": "wxa-webview-3"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "mobike/app-service.js",
+          "mtpt-async/app-service.js",
+          "mobikeDynamic/app-service.js",
+          "account/account-ext/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "支付",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "undefined",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "[mt-weapp-request failed]: https://pike-lb.dianping.com/loadbalanceV2, Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "undefined",
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined",
+        "undefined",
+        "undefined"
+      ],
+      "registered": [
+        "mobike/pages/casher/index",
+        "mobike/pages/face_transfer/index",
+        "mobike/pages/index/index",
+        "mobike/pages/home/index",
+        "mobike/pages/logout/index",
+        "mobike/pages/riding/index",
+        "mobike/pages/near_fencing/index",
+        "mobike/pages/network_err/index",
+        "mobike/pages/search_point/index",
+        "mobike/pages/system_guide/index",
+        "mobike/pages/transfer/index",
+        "mobike/pages/card_sale/index",
+        "mobike/pages/web/index",
+        "mobike/pages/page_transfer/index",
+        "mobike/subPackages/activity/pages/invite_coupon/index",
+        "mobike/pages/big_map/index",
+        "mobike/pages/face_auth/index",
+        "mobike/pages/camera_page/index",
+        "mobike/pages/riding_new/index"
+      ],
+      "registrationFrameworks": {
+        "mobike/pages/casher/index": "exparser",
+        "mobike/pages/face_transfer/index": "exparser",
+        "mobike/pages/index/index": "exparser",
+        "mobike/pages/home/index": "exparser",
+        "mobike/pages/logout/index": "exparser",
+        "mobike/pages/riding/index": "exparser",
+        "mobike/pages/near_fencing/index": "exparser",
+        "mobike/pages/network_err/index": "exparser",
+        "mobike/pages/search_point/index": "exparser",
+        "mobike/pages/system_guide/index": "exparser",
+        "mobike/pages/transfer/index": "exparser",
+        "mobike/pages/card_sale/index": "exparser",
+        "mobike/pages/web/index": "exparser",
+        "mobike/pages/page_transfer/index": "exparser",
+        "mobike/subPackages/activity/pages/invite_coupon/index": "exparser",
+        "mobike/pages/big_map/index": "exparser",
+        "mobike/pages/face_auth/index": "exparser",
+        "mobike/pages/camera_page/index": "exparser",
+        "mobike/pages/riding_new/index": "exparser"
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [],
+      "passed": false,
+      "causeGroup": "login-chain-promise-rejection",
+      "nextAction": "CDP 与原始源码已定位到 doLoginS/checkLogin、requireLogin/prepareWeapp、getIndWxLogin/getOpenId 身份链拒绝。code API 当前未配置，接入真实服务后复测；不制造 code、openId 或账号会话，也不吞业务拒绝。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [
+          "undefined",
+          "undefined",
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 19,
+        "current": {
+          "webviewId": 3,
+          "path": "mobikeDynamic/pages/casher/index",
+          "query": {
+            "dynamicStartTime": "1796824366378"
+          },
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:52:43.941Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo/",
+      "checkedAt": "2026-12-09T12:54:50.868Z",
+      "routes": 16,
+      "target": "zhenguo/wp-h5-pages/pages/h5/index",
+      "file": "zhenguo/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+      "passed": false,
+      "causeGroup": "meituan-perf-bootstrap",
+      "nextAction": "追踪榛果公共运行时提供 perf 的对象；区分宿主原生性能 API 与业务依赖未初始化。仅实现已确认的宿主契约，或者补真实公共包入口。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T13:52:54.155Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo-component-filter/",
+      "checkedAt": "2026-12-09T12:54:52.933Z",
+      "routes": 1,
+      "target": "zhenguo-component-filter/index",
+      "file": "zhenguo-component-filter/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/zhenguo-component-filter/app-service.js:21:20)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+      "passed": false,
+      "causeGroup": "meituan-perf-bootstrap",
+      "nextAction": "追踪榛果公共运行时提供 perf 的对象；区分宿主原生性能 API 与业务依赖未初始化。仅实现已确认的宿主契约，或者补真实公共包入口。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/zhenguo-component-filter/app-service.js:21:20)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T13:52:58.385Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo-component-product/",
+      "checkedAt": "2026-12-09T12:54:54.120Z",
+      "routes": 1,
+      "target": "zhenguo-component-product/index",
+      "file": "zhenguo-component-product/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/zhenguo-component-product/app-service.js:19:20)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+      "passed": false,
+      "causeGroup": "meituan-perf-bootstrap",
+      "nextAction": "追踪榛果公共运行时提供 perf 的对象；区分宿主原生性能 API 与业务依赖未初始化。仅实现已确认的宿主契约，或者补真实公共包入口。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/zhenguo-component-product/app-service.js:19:20)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T13:53:00.183Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo-component-booking/",
+      "checkedAt": "2026-12-09T12:54:55.420Z",
+      "routes": 1,
+      "target": "zhenguo-component-booking/index",
+      "file": "zhenguo-component-booking/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "zhenguo-component-booking/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "glass-easel",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "zhenguo-component-booking/app-service.js",
+          "mtpt-async/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [],
+      "registrationFrameworks": {
+        "zhenguo-component-booking/index": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "zhenguo-component-booking/index"
+      ],
+      "passed": false,
+      "causeGroup": "empty-page-factory",
+      "nextAction": "空工厂未实现页面；使用真实业务入口检查工具代码，或提供匹配版本页面实现。页面导航继续失败，不添加假 Page。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "zhenguo-component-booking/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "zhenguo-component-booking/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:53:02.035Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "waimai-mt-sub-1/",
+      "checkedAt": "2026-12-09T12:54:57.867Z",
+      "routes": 5,
+      "target": "waimai-mt-sub-1/packages/preview/preview",
+      "file": "waimai-mt-sub-1/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "error": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+      "passed": false,
+      "causeGroup": "meituan-mix-bootstrap",
+      "nextAction": "定位 mix 的调用和赋值上下文，确认原生插件/公共包注入契约。若完整包有初始化，补确定的依赖顺序；若没有，需匹配版本构建，不能把 mix 伪造成全局空对象。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T13:53:07.408Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-main/",
+      "checkedAt": "2026-12-09T12:55:47.328Z",
+      "routes": 28,
+      "target": "sgmsc-sub-main/pages/index/index",
+      "file": "sgmsc-sub-main/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+      "passed": false,
+      "causeGroup": "meituan-host-adapter-missing",
+      "nextAction": "已找到并实测 shangou/app.js 创建真实 sgAdapter.Cat；继续加载会报 Widget 未定义。该初始化实验未部署，需恢复 Widget 的真实提供链后再验证六包。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T13:54:40.141Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-1/",
+      "checkedAt": "2026-12-09T12:55:49.385Z",
+      "routes": 2,
+      "target": "sgmsc-sub-1/pages/detail-pop/index",
+      "file": "sgmsc-sub-1/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/sgmsc-sub-1/app-service.js:604:797)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+      "passed": false,
+      "causeGroup": "meituan-host-adapter-missing",
+      "nextAction": "已找到并实测 shangou/app.js 创建真实 sgAdapter.Cat；继续加载会报 Widget 未定义。该初始化实验未部署，需恢复 Widget 的真实提供链后再验证六包。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-1/app-service.js:604:797)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T13:54:41.779Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-2/",
+      "checkedAt": "2026-12-09T12:55:49.677Z",
+      "routes": 1,
+      "target": "sgmsc-sub-2/pages/spec-pop/index",
+      "file": "sgmsc-sub-2/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/sgmsc-sub-2/app-service.js:295:85)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+      "passed": false,
+      "causeGroup": "meituan-host-adapter-missing",
+      "nextAction": "已找到并实测 shangou/app.js 创建真实 sgAdapter.Cat；继续加载会报 Widget 未定义。该初始化实验未部署，需恢复 Widget 的真实提供链后再验证六包。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-2/app-service.js:295:85)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T13:54:43.477Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-3/",
+      "checkedAt": "2026-12-09T12:55:51.544Z",
+      "routes": 15,
+      "target": "sgmsc-sub-3/sub-packages/trade/bigphoto-preview/index",
+      "file": "sgmsc-sub-3/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/sgmsc-sub-3/app-service.js:410:174)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+      "passed": false,
+      "causeGroup": "meituan-host-adapter-missing",
+      "nextAction": "已找到并实测 shangou/app.js 创建真实 sgAdapter.Cat；继续加载会报 Widget 未定义。该初始化实验未部署，需恢复 Widget 的真实提供链后再验证六包。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-3/app-service.js:410:174)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T13:54:45.158Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-5/",
+      "checkedAt": "2026-12-09T12:55:51.808Z",
+      "routes": 1,
+      "target": "sgmsc-sub-5/shopcart/index",
+      "file": "sgmsc-sub-5/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/sgmsc-sub-5/app-service.js:392:20)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+      "passed": false,
+      "causeGroup": "meituan-host-adapter-missing",
+      "nextAction": "已找到并实测 shangou/app.js 创建真实 sgAdapter.Cat；继续加载会报 Widget 未定义。该初始化实验未部署，需恢复 Widget 的真实提供链后再验证六包。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-5/app-service.js:392:20)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T13:54:46.837Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-6/",
+      "checkedAt": "2026-12-09T12:55:53.626Z",
+      "routes": 1,
+      "target": "sgmsc-sub-6/async-components/index",
+      "file": "sgmsc-sub-6/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/sgmsc-sub-6/app-service.js:202:17)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+      "passed": false,
+      "causeGroup": "meituan-host-adapter-missing",
+      "nextAction": "已找到并实测 shangou/app.js 创建真实 sgAdapter.Cat；继续加载会报 Widget 未定义。该初始化实验未部署，需恢复 Widget 的真实提供链后再验证六包。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-6/app-service.js:202:17)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T13:54:48.530Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "hotel-list-sub-packages/",
+      "checkedAt": "2026-12-09T12:55:58.601Z",
+      "routes": 1,
+      "target": "hotel-list-sub-packages/index",
+      "file": "hotel-list-sub-packages/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'onLoad')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+      "passed": false,
+      "causeGroup": "configured-route-not-registered",
+      "nextAction": "配置存在但该轮 SDK 注册表中缺页面。按下面路由的精确定义定位工厂，核对条件注册、组件/页面类型、模板与延迟 chunk；若依赖此前已报错，先修首个错误再复测。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'onLoad')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T13:54:57.801Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "hotel-common/",
+      "checkedAt": "2026-12-09T12:56:06.011Z",
+      "routes": 2,
+      "target": "hotel-common/hotel-common/index",
+      "file": "hotel-common/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "hotel-common/hotel-common/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "hotel-common/app-service.js",
+          "mtpt-async/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [
+        "hotel-common/hotel-common/index"
+      ],
+      "registrationFrameworks": {
+        "hotel-common/hotel-common/index": "exparser",
+        "hotel-common/alita-sub/alita-common/enter/index": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "hotel-common/alita-sub/alita-common/enter/index"
+      ],
+      "passed": false,
+      "causeGroup": "configured-route-not-registered",
+      "nextAction": "配置存在但该轮 SDK 注册表中缺页面。按下面路由的精确定义定位工厂，核对条件注册、组件/页面类型、模板与延迟 chunk；若依赖此前已报错，先修首个错误再复测。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "hotel-common/alita-sub/alita-common/enter/index"
+        ],
+        "registered": 1,
+        "current": {
+          "webviewId": 2,
+          "path": "hotel-common/hotel-common/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:55:12.158Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "pepper/",
+      "checkedAt": "2026-12-09T12:56:30.058Z",
+      "routes": 24,
+      "target": "pepper/pages/activities/join-group-assist-activity/index",
+      "file": "pepper/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "pepper/pages/activities/join-group-assist-activity/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "pepper/app-service.js",
+          "mtpt-async/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "活动已下线，请前往首页查看更多商品",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "[mt-weapp-request failed]: https://peppermall.meituan.com/api/product/city/list?_ver=4.75.0&platform=3, Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')",
+          "Cannot read properties of undefined (reading 'openId')"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "pepper/pages/activities/join-group-assist-activity/index",
+        "pepper/pages/activities/join-group-assist-activity/pages/group-assist-activity-info/index",
+        "pepper/pages/activities/join-group-assist-activity/pages/join-group-assistance-history/index",
+        "pepper/pages/activities/join-group-assist-activity/pages/qw-all-task-award-list/index",
+        "pepper/pages/debug/index",
+        "pepper/pages/goodDetail/index",
+        "pepper/pages/goodDetail/pages/recommendDish/index",
+        "pepper/pages/goodDetail/pages/shopList/index",
+        "pepper/pages/goodDetail/pages/ourShopDeals/index",
+        "pepper/pages/index/index",
+        "pepper/pages/activityShare/index",
+        "pepper/pages/order/pages/orderDetail/index",
+        "pepper/pages/search/index",
+        "pepper/pages/user/pages/join-group-assist-activity/index",
+        "pepper/pages/user/pages/join-group-assist-activity/pages/group-assist-activity-info/index",
+        "pepper/pages/user/pages/join-group-assist-activity/pages/qw-all-task-award-list/index",
+        "pepper/pages/web/index",
+        "pepper/pages/qrCodeMiddle/index",
+        "pepper/pages/middlePage/index",
+        "pepper/subPackages/pages/user/promotion/avaliableGoods/index",
+        "pepper/subPackages/pages/group/pages/addHelper/index",
+        "pepper/subPackages/pages/group/pages/goGroup/index",
+        "pepper/subPackages/pages/channelMiddle/index",
+        "pepper/pages/shareMiddlePage/index"
+      ],
+      "registrationFrameworks": {
+        "pepper/pages/activities/join-group-assist-activity/index": "exparser",
+        "pepper/pages/activities/join-group-assist-activity/pages/group-assist-activity-info/index": "exparser",
+        "pepper/pages/activities/join-group-assist-activity/pages/join-group-assistance-history/index": "exparser",
+        "pepper/pages/activities/join-group-assist-activity/pages/qw-all-task-award-list/index": "exparser",
+        "pepper/pages/debug/index": "exparser",
+        "pepper/pages/goodDetail/index": "exparser",
+        "pepper/pages/goodDetail/pages/recommendDish/index": "exparser",
+        "pepper/pages/goodDetail/pages/shopList/index": "exparser",
+        "pepper/pages/goodDetail/pages/ourShopDeals/index": "exparser",
+        "pepper/pages/index/index": "exparser",
+        "pepper/pages/activityShare/index": "exparser",
+        "pepper/pages/order/pages/orderDetail/index": "exparser",
+        "pepper/pages/search/index": "exparser",
+        "pepper/pages/user/pages/join-group-assist-activity/index": "exparser",
+        "pepper/pages/user/pages/join-group-assist-activity/pages/group-assist-activity-info/index": "exparser",
+        "pepper/pages/user/pages/join-group-assist-activity/pages/qw-all-task-award-list/index": "exparser",
+        "pepper/pages/web/index": "exparser",
+        "pepper/pages/qrCodeMiddle/index": "exparser",
+        "pepper/pages/middlePage/index": "exparser",
+        "pepper/subPackages/pages/user/promotion/avaliableGoods/index": "exparser",
+        "pepper/subPackages/pages/group/pages/addHelper/index": "exparser",
+        "pepper/subPackages/pages/group/pages/goGroup/index": "exparser",
+        "pepper/subPackages/pages/channelMiddle/index": "exparser",
+        "pepper/pages/shareMiddlePage/index": "exparser"
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [],
+      "passed": false,
+      "causeGroup": "login-chain-promise-rejection",
+      "nextAction": "CDP 与原始源码已定位到 doLoginS/checkLogin、requireLogin/prepareWeapp、getIndWxLogin/getOpenId 身份链拒绝。code API 当前未配置，接入真实服务后复测；不制造 code、openId 或账号会话，也不吞业务拒绝。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 24,
+        "current": {
+          "webviewId": 2,
+          "path": "pepper/pages/activities/join-group-assist-activity/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:55:55.439Z"
+      }
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/checkout/",
+      "checkedAt": "2026-12-09T12:55:28.361Z",
+      "routes": 9,
+      "target": "vipshop/checkout/pages/pay_page/index",
+      "file": "vipshop/checkout/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 3,
+          "path": "vipshop/login/pages/loginWx/loginWx",
+          "query": {
+            "formRoute": "vipshop%2Fcheckout%2Fpages%2Fpay_page%2Findex",
+            "loginKey": "VjS7K"
+          },
+          "frameName": "wxa-webview-3"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/checkout/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js",
+          "vipshop/login/app-service.js",
+          "vipshop/address/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "登录\n手机号登录\n账号密码登录",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "网络异常，请稍后再试！",
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/checkout/pages/pay_page/index",
+        "vipshop/checkout/pages/invoice/invoice/index",
+        "vipshop/checkout/pages/invoice/detail/index",
+        "vipshop/checkout/pages/pay/pay",
+        "vipshop/checkout/pages/payAfterSale/payAfterSale",
+        "vipshop/checkout/pages/unionPay/unionPay",
+        "vipshop/checkout/pages/paySuccess/paySuccess",
+        "vipshop/checkout/pages/daifu/index",
+        "vipshop/checkout/pages/signPay/index"
+      ],
+      "registrationFrameworks": {
+        "vipshop/checkout/pages/pay_page/index": "exparser",
+        "vipshop/checkout/pages/invoice/invoice/index": "exparser",
+        "vipshop/checkout/pages/invoice/detail/index": "exparser",
+        "vipshop/checkout/pages/pay/pay": "exparser",
+        "vipshop/checkout/pages/payAfterSale/payAfterSale": "exparser",
+        "vipshop/checkout/pages/unionPay/unionPay": "exparser",
+        "vipshop/checkout/pages/paySuccess/paySuccess": "exparser",
+        "vipshop/checkout/pages/daifu/index": "exparser",
+        "vipshop/checkout/pages/signPay/index": "exparser"
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [],
+      "passed": false,
+      "causeGroup": "checkout-data-rejection",
+      "nextAction": "原生 CDP 定位到 checkout/getAmount 与支付页数据初始化的 Promise 拒绝；需要有效订单入参和真实金额响应，不填假订单或吞拒绝。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "intermittent-unresolved",
+      "latestObservation": {
+        "passed": true,
+        "pageErrors": [],
+        "missingRegistrations": [],
+        "registered": 9,
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/checkout/pages/pay_page/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:52:02.978Z"
+      }
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/sharePrice/",
+      "checkedAt": "2026-12-09T12:56:03.629Z",
+      "routes": 1,
+      "target": "vipshop/sharePrice/pages/index",
+      "file": "vipshop/sharePrice/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/sharePrice/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/sharePrice/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js",
+          "vipshop/asyncSub/package2/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "¥\n¥\n即将恢复\n我也要解锁优惠",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "null"
+        ]
+      },
+      "pageErrors": [
+        "null"
+      ],
+      "registered": [
+        "vipshop/sharePrice/pages/index"
+      ],
+      "registrationFrameworks": {
+        "vipshop/sharePrice/pages/index": "exparser"
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [],
+      "passed": false,
+      "causeGroup": "vip-page-data-or-request-error",
+      "nextAction": "原生 CDP 已捕获 checkLoginStatus 的 fail→reject(null)，另有 getProductRank 读取缺失 goodsList。真实 code API/业务会话、有效活动参数及响应分别核对。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [
+          "null"
+        ],
+        "missingRegistrations": [],
+        "registered": 1,
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/sharePrice/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:52:02.979Z"
+      }
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/outlet/",
+      "checkedAt": "2026-12-09T12:56:21.745Z",
+      "routes": 38,
+      "target": "vipshop/outlet/pages/index/index",
+      "file": "vipshop/outlet/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 3,
+          "path": "vipshop/outlet/subpages/zone/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/outlet/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "当前位置\n获取定位\n唯品会城市奥莱",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/outlet/pages/index/index",
+        "vipshop/outlet/pages/parking/index",
+        "vipshop/outlet/pages/parking/payrecords",
+        "vipshop/outlet/pages/parking/result",
+        "vipshop/outlet/pages/parking/myCar/index",
+        "vipshop/outlet/pages/parking/bindCar/index",
+        "vipshop/outlet/subpages/checkout/index",
+        "vipshop/outlet/subpages/coupon/center/index",
+        "vipshop/outlet/subpages/coupon/invalid/index",
+        "vipshop/outlet/subpages/electronicInvoice/index",
+        "vipshop/outlet/subpages/electronicInvoice/detail",
+        "vipshop/outlet/subpages/memberCenter/index",
+        "vipshop/outlet/subpages/memberCenter/integral/index",
+        "vipshop/outlet/subpages/memberCenter/integral/detail",
+        "vipshop/outlet/subpages/memberCenter/integral/exchangeDetail",
+        "vipshop/outlet/subpages/order/pages/orderDetail",
+        "vipshop/outlet/subpages/order/pages/orderList",
+        "vipshop/outlet/subpages/order/logisticsDetail/index",
+        "vipshop/outlet/subpages/productDetail/productDetail",
+        "vipshop/outlet/subpages/seckill/index",
+        "vipshop/outlet/subpages/shop/index",
+        "vipshop/outlet/subpages/brand/index",
+        "vipshop/outlet/subpages/brandNavigation/index",
+        "vipshop/outlet/subpages/paySuccess/index",
+        "vipshop/outlet/subpages/onePrice/index",
+        "vipshop/outlet/subpages/virtualCoupon/index",
+        "vipshop/outlet/subpages/brandNavigation/storeMap/index",
+        "vipshop/outlet/subpages/brandNavigation/storeDetail/index",
+        "vipshop/outlet/subpages/brandNavigation/searchStore/index",
+        "vipshop/outlet/subpages/productDetail/couponDetail",
+        "vipshop/outlet/subpages/coupon/communityCoupon/index",
+        "vipshop/outlet/subpages/coupon/newCommunityCoupon/index",
+        "vipshop/outlet/subpages/newVirtualCoupon/index",
+        "vipshop/outlet/subpages/seckillActivity/index",
+        "vipshop/outlet/subpages/coupon/iceCreamCoupon/index",
+        "vipshop/outlet/subpages/coupon/couponManage/index",
+        "vipshop/outlet/subpages/coupon/couponManage/couponManageLcp/index",
+        "vipshop/outlet/subpages/zone/index"
+      ],
+      "registrationFrameworks": {
+        "vipshop/outlet/pages/index/index": "exparser",
+        "vipshop/outlet/pages/parking/index": "exparser",
+        "vipshop/outlet/pages/parking/payrecords": "exparser",
+        "vipshop/outlet/pages/parking/result": "exparser",
+        "vipshop/outlet/pages/parking/myCar/index": "exparser",
+        "vipshop/outlet/pages/parking/bindCar/index": "exparser",
+        "vipshop/outlet/subpages/checkout/index": "exparser",
+        "vipshop/outlet/subpages/coupon/center/index": "exparser",
+        "vipshop/outlet/subpages/coupon/invalid/index": "exparser",
+        "vipshop/outlet/subpages/electronicInvoice/index": "exparser",
+        "vipshop/outlet/subpages/electronicInvoice/detail": "exparser",
+        "vipshop/outlet/subpages/memberCenter/index": "exparser",
+        "vipshop/outlet/subpages/memberCenter/integral/index": "exparser",
+        "vipshop/outlet/subpages/memberCenter/integral/detail": "exparser",
+        "vipshop/outlet/subpages/memberCenter/integral/exchangeDetail": "exparser",
+        "vipshop/outlet/subpages/order/pages/orderDetail": "exparser",
+        "vipshop/outlet/subpages/order/pages/orderList": "exparser",
+        "vipshop/outlet/subpages/order/logisticsDetail/index": "exparser",
+        "vipshop/outlet/subpages/productDetail/productDetail": "exparser",
+        "vipshop/outlet/subpages/seckill/index": "exparser",
+        "vipshop/outlet/subpages/shop/index": "exparser",
+        "vipshop/outlet/subpages/brand/index": "exparser",
+        "vipshop/outlet/subpages/brandNavigation/index": "exparser",
+        "vipshop/outlet/subpages/paySuccess/index": "exparser",
+        "vipshop/outlet/subpages/onePrice/index": "exparser",
+        "vipshop/outlet/subpages/virtualCoupon/index": "exparser",
+        "vipshop/outlet/subpages/brandNavigation/storeMap/index": "exparser",
+        "vipshop/outlet/subpages/brandNavigation/storeDetail/index": "exparser",
+        "vipshop/outlet/subpages/brandNavigation/searchStore/index": "exparser",
+        "vipshop/outlet/subpages/productDetail/couponDetail": "exparser",
+        "vipshop/outlet/subpages/coupon/communityCoupon/index": "exparser",
+        "vipshop/outlet/subpages/coupon/newCommunityCoupon/index": "exparser",
+        "vipshop/outlet/subpages/newVirtualCoupon/index": "exparser",
+        "vipshop/outlet/subpages/seckillActivity/index": "exparser",
+        "vipshop/outlet/subpages/coupon/iceCreamCoupon/index": "exparser",
+        "vipshop/outlet/subpages/coupon/couponManage/index": "exparser",
+        "vipshop/outlet/subpages/coupon/couponManage/couponManageLcp/index": "exparser",
+        "vipshop/outlet/subpages/zone/index": "exparser"
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [],
+      "passed": false,
+      "causeGroup": "vip-page-data-or-request-error",
+      "nextAction": "原生 CDP 指向 initOnShowData→vipshop/outlet/modules/auth.promise() 的拒绝；真实业务认证链尚未完成，不吞拒绝。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 38,
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/outlet/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:52:05.537Z"
+      }
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/oldBringNewV2/",
+      "checkedAt": "2026-12-09T12:56:28.265Z",
+      "routes": 2,
+      "target": "vipshop/shareActivity/oldBringNewV2/pages/home/home",
+      "file": "vipshop/shareActivity/oldBringNewV2/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/shareActivity/oldBringNewV2/pages/home/home",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/shareActivity/oldBringNewV2/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "邀好友得券包\n请先登录~\n马上登录",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "null"
+        ]
+      },
+      "pageErrors": [
+        "null"
+      ],
+      "registered": [
+        "vipshop/shareActivity/oldBringNewV2/pages/home/home",
+        "vipshop/shareActivity/oldBringNewV2/pages/fight/fight"
+      ],
+      "registrationFrameworks": {
+        "vipshop/shareActivity/oldBringNewV2/pages/home/home": "exparser",
+        "vipshop/shareActivity/oldBringNewV2/pages/fight/fight": "exparser"
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [],
+      "passed": false,
+      "causeGroup": "vip-page-data-or-request-error",
+      "nextAction": "首页节点查询绑定已经修复。此项仍有独立业务 Promise/数据错误，继续核对实际请求、参数和页面栈；不将其归为旧的 header 查询问题。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [
+          "null"
+        ],
+        "missingRegistrations": [],
+        "registered": 2,
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/shareActivity/oldBringNewV2/pages/home/home",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:52:05.719Z"
+      }
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "elecheck/",
+      "checkedAt": "2026-12-09T12:57:46.467Z",
+      "routes": 1,
+      "target": "elecheck/pages/index",
+      "file": "elecheck/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 2,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "elecheck/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'params')",
+          "[object Object]"
+        ]
+      },
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 3,
+          "path": "elecheck/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "elecheck/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "Cannot read properties of undefined (reading 'params')",
+          "[object Object]"
+        ]
+      },
+      "pageErrors": [],
+      "registered": [],
+      "registrationFrameworks": {
+        "elecheck/pages/index": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "elecheck/pages/index"
+      ],
+      "passed": false,
+      "causeGroup": "configured-route-not-registered",
+      "nextAction": "estore 两个消费者已单独修复；此项仍需真实 baxiaMiniprogram/Arsenal.systemInfo 初始化链，不能用 app 或空缓存占位。",
+      "scope": "Loading/registration check; real account E2E not claimed",
+      "status": "still-failing",
+      "latestObservation": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "elecheck/pages/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 3,
+          "path": "elecheck/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:54:06.580Z"
+      }
+    }
+  ]
+}

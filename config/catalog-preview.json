@@ -70,6 +70,18 @@
             {
               "from": ".getWx(\"gnc\",{privacyMode:!0}).mc_one_runtime.transformCustomStyle;",
               "to": ".getWx(\"gnc\",{privacyMode:!0}).mc_one_base_runtime.transformCustomStyle;"
+            },
+            {
+              "from": "\"use strict\";require(\"../submitorder-hub/index.js\");",
+              "to": "\"use strict\";require(\"../submitorder-hub/index.js\")();"
+            },
+            {
+              "from": "r=1,i=2,s=10,d=11,l=12;a({data:{orderData:",
+              "to": "r=1,i=2,s=10,d=11,l=12;module.exports=function(){return a({data:{orderData:"
+            },
+            {
+              "from": "}catch(t){console.error(t)}}});\n},{isPage:true,isComponent:true,currentFile:'gnc/pages/submitorder-hub/index.js'});require(\"gnc/pages/submitorder-hub/index.js\");",
+              "to": "}catch(t){console.error(t)}}});};\n},{isPage:true,isComponent:true,currentFile:'gnc/pages/submitorder-hub/index.js'});define(\"gnc/pages/submitorder-hub/__wxa_entry__.js\",function(require){require(\"./index.js\")();});require(\"gnc/pages/submitorder-hub/__wxa_entry__.js\");"
             }
           ]
         },
@@ -138,7 +150,39 @@
         "ele-cmp": [
           "ele-estore"
         ]
-      }
+      },
+      "servicePatches": [
+        {
+          "file": "pages-pintuan/app-service.js",
+          "sha256": "d8cd14ca2cbb9e516207cee514bc04a080252d5dda7c9e836c94081c4ac556d4",
+          "replacements": [
+            {
+              "from": "\"YjX+\":function(e,t,r,n){r.d(t,{Ap:function(){return s},Dt:function(){return c},Qg:function(){return u},gn:function(){return l},w5:function(){return a}});var o=r(\"8CVH\"),i=r.n(o),a=function(){return\"alipay\"===i()().systemInfo.app.toLowerCase()},s=function(){return\"wx\"===i()().systemInfo.app.toLowerCase()},u=function(){return\"elmc\"===i()().systemInfo.app.toLowerCase()},c=function(){var e;return\"android\"===(null===(e=i()().systemInfo.platform)||void 0===e?void 0:e.toLowerCase())},l=function(){var e;return\"ios\"===(null===(e=i()().systemInfo.platform)||void 0===e?void 0:e.toLowerCase())}}",
+              "to": "\"YjX+\":function(e,t,r,n){r.d(t,{Ap:function(){return s},Dt:function(){return c},Qg:function(){return u},gn:function(){return l},w5:function(){return a}});var o=r(\"8CVH\"),i=r.n(o),__wxaReadSystemInfo=function(){var e=i()();return e.systemInfo&&e.systemInfo.app?e.systemInfo:e.sys.getDataSync()},a=function(){return\"alipay\"===__wxaReadSystemInfo().app.toLowerCase()},s=function(){return\"wx\"===__wxaReadSystemInfo().app.toLowerCase()},u=function(){return\"elmc\"===__wxaReadSystemInfo().app.toLowerCase()},c=function(){var e;return\"android\"===(null===(e=__wxaReadSystemInfo().platform)||void 0===e?void 0:e.toLowerCase())},l=function(){var e;return\"ios\"===(null===(e=__wxaReadSystemInfo().platform)||void 0===e?void 0:e.toLowerCase())}}"
+            }
+          ]
+        },
+        {
+          "file": "pintuan-order/app-service.js",
+          "sha256": "e541744b6359a677557e7187be88ff298bd6bcb47a4a91b3375bd12d03dc39e8",
+          "replacements": [
+            {
+              "from": "\"YjX+\":function(e,t,r,n){r.d(t,{Ap:function(){return s},Qg:function(){return u},gn:function(){return c},w5:function(){return a}});var o=r(\"8CVH\"),i=r.n(o),a=function(){return\"alipay\"===i()().systemInfo.app.toLowerCase()},s=function(){return\"wx\"===i()().systemInfo.app.toLowerCase()},u=function(){return\"elmc\"===i()().systemInfo.app.toLowerCase()},c=function(){var e;return\"ios\"===(null===(e=i()().systemInfo.platform)||void 0===e?void 0:e.toLowerCase())}}",
+              "to": "\"YjX+\":function(e,t,r,n){r.d(t,{Ap:function(){return s},Qg:function(){return u},gn:function(){return c},w5:function(){return a}});var o=r(\"8CVH\"),i=r.n(o),__wxaReadSystemInfo=function(){var e=i()();return e.systemInfo&&e.systemInfo.app?e.systemInfo:e.sys.getDataSync()},a=function(){return\"alipay\"===__wxaReadSystemInfo().app.toLowerCase()},s=function(){return\"wx\"===__wxaReadSystemInfo().app.toLowerCase()},u=function(){return\"elmc\"===__wxaReadSystemInfo().app.toLowerCase()},c=function(){var e;return\"ios\"===(null===(e=__wxaReadSystemInfo().platform)||void 0===e?void 0:e.toLowerCase())}}"
+            }
+          ]
+        },
+        {
+          "file": "app-service.js",
+          "sha256": "08e42e6bbcd7e92c2a9b0931537e51b4bcb51515b802ba1d6fa57908af8b1d15",
+          "replacements": [
+            {
+              "from": "getApp().baxiaMiniprogram.params",
+              "to": "getApp().$ele().mtop.mtop.config.$baxiaMiniprogram.params"
+            }
+          ]
+        }
+      ]
     }
   }
 }

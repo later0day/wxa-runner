@@ -1,6 +1,6 @@
 # 加载失败项与处理路径
 
-最新运行器加载修复与 1,512 单元复测见 [LOADING_REPAIRS_3.md](LOADING_REPAIRS_3.md)。下文保留原始基线，不代表本轮当前结果。
+最新 4 项修复、264 单元复测和 50 项未解决问题见 [LOADING_REPAIRS_4.md](LOADING_REPAIRS_4.md)。上一轮 1512 单元全量巡检及下文原始基线均保留为历史结果。
 
 逐项源码索引、精确定义和同名候选、修复方向及验收步骤已补充到 [REPAIR_PLAN.md](REPAIR_PLAN.md) 与 [repair-plan.json](repair-plan.json)。下文保留原失败快照的分类；部分“缺模块”在重新索引后发现已有定义，应按新清单调查执行顺序/上下文，不能直接归为下载不完整。
 

@@ -1,0 +1,808 @@
+{
+  "capturedBeforeFix": true,
+  "apps": [
+    {
+      "appid": "wx4a0a73ec028e47d7",
+      "target": "",
+      "current": {
+        "webviewId": 1,
+        "path": "pages/main/main",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "pageErrors": [],
+      "visibleText": "暂未加入游戏\n进入游戏\n礼包\n游戏圈\n视频\n直播\n暂无好友动态\nKPL职业联赛\n东西对决，志竞巅峰！每周三至周日15:00直播！",
+      "requestCount": 25,
+      "evidence": [
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/gameweappauthwap/login",
+          "queryKeys": [],
+          "status": 400,
+          "code": 47001,
+          "message": "missing required fields: code"
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/gameweappauthwap/login",
+          "queryKeys": [],
+          "status": 400,
+          "code": 47001,
+          "message": "missing required fields: code"
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/gameweappauthwap/login",
+          "queryKeys": [],
+          "status": 400,
+          "code": 47001,
+          "message": "missing required fields: code"
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/gameweappauthwap/login",
+          "queryKeys": [],
+          "status": 400,
+          "code": 47001,
+          "message": "missing required fields: code"
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/gameweappauthwap/login",
+          "queryKeys": [],
+          "status": 400,
+          "code": 47001,
+          "message": "missing required fields: code"
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/gameweappauthwap/login",
+          "queryKeys": [],
+          "status": 400,
+          "code": 47001,
+          "message": "missing required fields: code"
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/gameweappauthwap/login",
+          "queryKeys": [],
+          "status": 400,
+          "code": 47001,
+          "message": "missing required fields: code"
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/gameweappwap/getsmobassistantindex",
+          "queryKeys": [
+            "session_id",
+            "openid"
+          ],
+          "status": 401,
+          "code": 40001,
+          "message": "invalid credential"
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/gameweappauthwap/login",
+          "queryKeys": [],
+          "status": 400,
+          "code": 47001,
+          "message": "missing required fields: code"
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/gameweappauthwap/login",
+          "queryKeys": [],
+          "status": 400,
+          "code": 47001,
+          "message": "missing required fields: code"
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/gamefeeds/getcommonpolyfeeds",
+          "queryKeys": [
+            "session_id",
+            "bind_appid",
+            "date_ts",
+            "last_openid"
+          ],
+          "status": 401,
+          "code": 40001,
+          "message": "invalid credential"
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/gameweappauthwap/login",
+          "queryKeys": [],
+          "status": 400,
+          "code": 47001,
+          "message": "missing required fields: code"
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/comm/pagestat",
+          "queryKeys": [
+            "op",
+            "auth_type",
+            "session_id"
+          ],
+          "status": 401,
+          "message": "ok",
+          "topLevelFields": [
+            "ret",
+            "msg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/gameweappwap/getsmobassistantindex",
+          "queryKeys": [
+            "session_id",
+            "openid"
+          ],
+          "status": 401,
+          "code": 40001,
+          "message": "invalid credential"
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/gamefeeds/getcommonpolyfeeds",
+          "queryKeys": [
+            "session_id",
+            "bind_appid",
+            "date_ts",
+            "last_openid"
+          ],
+          "status": 401,
+          "code": 40001,
+          "message": "invalid credential"
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/gameweappwap/getsmobassistantindex",
+          "queryKeys": [
+            "session_id",
+            "openid"
+          ],
+          "status": 401,
+          "code": 40001,
+          "message": "invalid credential"
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/gamefeeds/getcommonpolyfeeds",
+          "queryKeys": [
+            "session_id",
+            "bind_appid",
+            "date_ts",
+            "last_openid"
+          ],
+          "status": 401,
+          "code": 40001,
+          "message": "invalid credential"
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/comm/pagestat",
+          "queryKeys": [
+            "op",
+            "auth_type",
+            "session_id"
+          ],
+          "status": 401,
+          "message": "ok",
+          "topLevelFields": [
+            "ret",
+            "msg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/comm/pagestat",
+          "queryKeys": [
+            "op",
+            "auth_type",
+            "session_id"
+          ],
+          "status": 401,
+          "message": "ok",
+          "topLevelFields": [
+            "ret",
+            "msg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx4a0a73ec028e47d7/__wxa__/proxy/https/game.weixin.qq.com/cgi-bin/comm/pagestat",
+          "queryKeys": [
+            "op",
+            "auth_type",
+            "session_id"
+          ],
+          "status": 401,
+          "message": "ok",
+          "topLevelFields": [
+            "ret",
+            "msg"
+          ]
+        }
+      ]
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "target": "",
+      "current": {
+        "webviewId": 1,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "pageErrors": [],
+      "visibleText": "获取列表异常\n重试",
+      "requestCount": 0,
+      "evidence": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "target": "vipshop/checkout/pages/pay_page/index",
+      "current": {
+        "webviewId": 3,
+        "path": "vipshop/login/pages/loginWx/loginWx",
+        "query": {
+          "formRoute": "vipshop%2Fcheckout%2Fpages%2Fpay_page%2Findex",
+          "loginKey": "fipxj"
+        },
+        "frameName": "wxa-webview-3"
+      },
+      "pageErrors": [],
+      "visibleText": "登录\n手机号登录\n账号密码登录",
+      "requestCount": 10,
+      "evidence": []
+    },
+    {
+      "appid": "wx7bb576902363f4ff",
+      "target": "pages/security/index",
+      "current": {
+        "webviewId": 2,
+        "path": "pages/security/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "visibleText": "安全中心\n昵称\n设置\n头像\n为保证展示效果，请上传1:1尺寸头像\n手机号\n绑定\n支付密码\n设置\n允许个性化推荐\n注销账号\n注销账号将清空所有虚拟资产\n申请注销\n隐私规则说明\n退出登录\n京ICP备17043473号-8X",
+      "requestCount": 31,
+      "evidence": [
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/databack.dangdang.com/miniprogram.php",
+          "queryKeys": [],
+          "status": 200,
+          "code": 0,
+          "message": "",
+          "topLevelFields": [
+            "errorCode",
+            "status",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/jmapi/jsfActivityData/content",
+          "queryKeys": [
+            "user_client",
+            "ct",
+            "cv",
+            "tc",
+            "ts",
+            "udid",
+            "permanent_id",
+            "ua",
+            "mini_cv",
+            "global_province_id",
+            "is_support_ebook_buy",
+            "bizSerialNo"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "data",
+            "errorCode",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/jmapi/cms/homeData",
+          "queryKeys": [
+            "user_client",
+            "ct",
+            "cv",
+            "tc",
+            "ts",
+            "udid",
+            "permanent_id",
+            "ua",
+            "mini_cv",
+            "global_province_id",
+            "is_support_ebook_buy"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "data",
+            "errorCode",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/mapi/mina/index.php",
+          "queryKeys": [
+            "action",
+            "user_client",
+            "client_version",
+            "time_code",
+            "timestamp",
+            "udid",
+            "permanent_id",
+            "mini_cv",
+            "ua",
+            "global_province_id",
+            "is_support_ebook_buy"
+          ],
+          "status": 200,
+          "code": 96,
+          "message": "请先登录"
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/mapi7/mina/index.php",
+          "queryKeys": [
+            "c",
+            "a",
+            "user_client",
+            "client_version",
+            "time_code",
+            "timestamp",
+            "udid",
+            "permanent_id",
+            "mini_cv",
+            "ua",
+            "global_province_id",
+            "is_support_ebook_buy"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "data",
+            "errorCode",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/mapi7/mina/index.php",
+          "queryKeys": [
+            "c",
+            "a",
+            "user_client",
+            "client_version",
+            "time_code",
+            "timestamp",
+            "udid",
+            "permanent_id",
+            "mini_cv",
+            "ua",
+            "global_province_id",
+            "is_support_ebook_buy",
+            "iconPage",
+            "pg"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "data",
+            "errorCode",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/mapi7/mina/index.php",
+          "queryKeys": [
+            "c",
+            "a",
+            "user_client",
+            "client_version",
+            "time_code",
+            "timestamp",
+            "udid",
+            "permanent_id",
+            "mini_cv",
+            "ua",
+            "global_province_id",
+            "is_support_ebook_buy",
+            "page_name"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "data",
+            "errorCode",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/mapi7/mina/index.php",
+          "queryKeys": [
+            "c",
+            "a",
+            "user_client",
+            "client_version",
+            "time_code",
+            "timestamp",
+            "udid",
+            "permanent_id",
+            "mini_cv",
+            "ua",
+            "global_province_id",
+            "is_support_ebook_buy"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "conf",
+            "errorCode",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/jmapi/cms/indexData",
+          "queryKeys": [
+            "user_client",
+            "ct",
+            "cv",
+            "tc",
+            "ts",
+            "udid",
+            "permanent_id",
+            "ua",
+            "mini_cv",
+            "global_province_id",
+            "is_support_ebook_buy",
+            "pageFloorId"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "data",
+            "errorCode",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/jmapi/cms/indexData",
+          "queryKeys": [
+            "user_client",
+            "ct",
+            "cv",
+            "tc",
+            "ts",
+            "udid",
+            "permanent_id",
+            "ua",
+            "mini_cv",
+            "global_province_id",
+            "is_support_ebook_buy",
+            "pageFloorId"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "data",
+            "errorCode",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/jmapi/cms/indexData",
+          "queryKeys": [
+            "user_client",
+            "ct",
+            "cv",
+            "tc",
+            "ts",
+            "udid",
+            "permanent_id",
+            "ua",
+            "mini_cv",
+            "global_province_id",
+            "is_support_ebook_buy",
+            "pageFloorId"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "data",
+            "errorCode",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/jmapi/cms/indexData",
+          "queryKeys": [
+            "user_client",
+            "ct",
+            "cv",
+            "tc",
+            "ts",
+            "udid",
+            "permanent_id",
+            "ua",
+            "mini_cv",
+            "global_province_id",
+            "is_support_ebook_buy",
+            "pageFloorId"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "data",
+            "errorCode",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/jmapi/cms/indexData",
+          "queryKeys": [
+            "user_client",
+            "ct",
+            "cv",
+            "tc",
+            "ts",
+            "udid",
+            "permanent_id",
+            "ua",
+            "mini_cv",
+            "global_province_id",
+            "is_support_ebook_buy",
+            "pageFloorId"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "data",
+            "errorCode",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/jmapi/cms/indexData",
+          "queryKeys": [
+            "user_client",
+            "ct",
+            "cv",
+            "tc",
+            "ts",
+            "udid",
+            "permanent_id",
+            "ua",
+            "mini_cv",
+            "global_province_id",
+            "is_support_ebook_buy",
+            "pageFloorId"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "data",
+            "errorCode",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/jmapi/cms/indexData",
+          "queryKeys": [
+            "user_client",
+            "ct",
+            "cv",
+            "tc",
+            "ts",
+            "udid",
+            "permanent_id",
+            "ua",
+            "mini_cv",
+            "global_province_id",
+            "is_support_ebook_buy",
+            "pageFloorId"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "data",
+            "errorCode",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/jmapi/cms/indexData",
+          "queryKeys": [
+            "user_client",
+            "ct",
+            "cv",
+            "tc",
+            "ts",
+            "udid",
+            "permanent_id",
+            "ua",
+            "mini_cv",
+            "global_province_id",
+            "is_support_ebook_buy",
+            "pageFloorId"
+          ],
+          "status": 200
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/jmapi/cms/indexData",
+          "queryKeys": [
+            "user_client",
+            "ct",
+            "cv",
+            "tc",
+            "ts",
+            "udid",
+            "permanent_id",
+            "ua",
+            "mini_cv",
+            "global_province_id",
+            "is_support_ebook_buy",
+            "pageFloorId"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "data",
+            "errorCode",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/jmapi/cms/indexData",
+          "queryKeys": [
+            "user_client",
+            "ct",
+            "cv",
+            "tc",
+            "ts",
+            "udid",
+            "permanent_id",
+            "ua",
+            "mini_cv",
+            "global_province_id",
+            "is_support_ebook_buy",
+            "pageFloorId"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "data",
+            "errorCode",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/jmapi/cms/indexData",
+          "queryKeys": [
+            "user_client",
+            "ct",
+            "cv",
+            "tc",
+            "ts",
+            "udid",
+            "permanent_id",
+            "ua",
+            "mini_cv",
+            "global_province_id",
+            "is_support_ebook_buy",
+            "pageFloorId"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "data",
+            "errorCode",
+            "errorMsg"
+          ]
+        },
+        {
+          "path": "/__apps__/wx7bb576902363f4ff/__wxa__/proxy/https/api.dangdang.com/jmapi/cms/indexData",
+          "queryKeys": [
+            "user_client",
+            "ct",
+            "cv",
+            "tc",
+            "ts",
+            "udid",
+            "permanent_id",
+            "ua",
+            "mini_cv",
+            "global_province_id",
+            "is_support_ebook_buy",
+            "pageFloorId"
+          ],
+          "status": 200,
+          "code": 0,
+          "message": "成功",
+          "topLevelFields": [
+            "data",
+            "errorCode",
+            "errorMsg"
+          ]
+        }
+      ]
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "target": "",
+      "current": {
+        "webviewId": 2,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "pageErrors": [],
+      "visibleText": "",
+      "requestCount": 2,
+      "evidence": []
+    }
+  ],
+  "greenNativePipe": {
+    "sourceModule": "utils/operate-wx-data.js",
+    "api": "wx.operateWXData",
+    "pipe": "webapi_wxahotdrama",
+    "httpRequests": 0,
+    "limitation": "微信内部数据管道，没有普通 HTTP 网关；不是填入 login code 即可直接转 HTTP。"
+  },
+  "baxiaProvider": {
+    "matches": 1,
+    "errors": [],
+    "result": {
+      "current": {
+        "webviewId": 2,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "text": "",
+      "registered": true,
+      "baxiaAppAssigned": false,
+      "providerParams": [
+        "onLoad",
+        "onHide",
+        "onUnload",
+        "onMessage",
+        "bindGetUserInfo",
+        "bindGetUserProfile"
+      ],
+      "privacy": "FAIL",
+      "errors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ]
+    }
+  },
+  "kingMissingPlugin": {
+    "alias": "wgfe_plugin",
+    "provider": "wx52ee71ed810744ed",
+    "version": "1.3.0",
+    "cachedPlugins": 3,
+    "declaredPlugins": 4,
+    "archiveManifestContainsProvider": false,
+    "firstPartyScan": [
+      {
+        "name": "_-1048292402_10.wxapkg",
+        "entry": "/appservice.js",
+        "provider": "wxa16657d57059e0f0"
+      },
+      {
+        "name": "_-1048292402_8.wxapkg",
+        "entry": "/appservice.js",
+        "provider": "wxa16657d57059e0f0"
+      }
+    ]
+  }
+}

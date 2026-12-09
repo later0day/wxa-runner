@@ -1,0 +1,1737 @@
+{
+  "stats": {
+    "recheckedApps": 16,
+    "recheckedUnits": 264,
+    "passed": 217,
+    "failed": 47,
+    "previousFailures": 54,
+    "repaired": 4,
+    "intermittentUnresolved": 3,
+    "unresolved": 50,
+    "newFailures": 0
+  },
+  "comparison": [
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "name": "携程",
+      "root": "pages/bus/",
+      "causeGroup": "empty-page-factory",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/bus/obook/obook",
+          "pages/bus/book/x"
+        ],
+        "registered": 14,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/bus/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:46:31.011Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/bus/obook/obook",
+          "pages/bus/book/x"
+        ],
+        "registered": 14,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/bus/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:48:47.926Z"
+      }
+    },
+    {
+      "appid": "wx122ef876a7132eb4",
+      "name": "朴朴超市",
+      "root": "packages/packageLive/",
+      "causeGroup": "pupu-live-request-rejection",
+      "status": "intermittent-unresolved",
+      "before": {
+        "passed": false,
+        "pageErrors": [
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined",
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 1,
+        "current": {
+          "webviewId": 3,
+          "path": "packages/packageLive/pages/liveRoom/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T12:46:08.989Z"
+      },
+      "after": {
+        "passed": true,
+        "pageErrors": [],
+        "missingRegistrations": [],
+        "registered": 1,
+        "current": {
+          "webviewId": 3,
+          "path": "packages/packageLive/pages/liveRoom/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:48:56.790Z"
+      }
+    },
+    {
+      "appid": "wx2672757b4553d5d7",
+      "name": "快团团",
+      "root": "packageActivity/",
+      "causeGroup": "kuaituantuan-build-constant",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught ReferenceError: REC_UNIVERSAL_SRC is not defined\n    at onError (http://localhost:3103/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T12:49:13.038Z"
+      },
+      "after": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught ReferenceError: REC_UNIVERSAL_SRC is not defined\n    at onError (http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T13:54:36.500Z"
+      }
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "package_activity/garden/",
+      "causeGroup": "pdd-mobx-bootstrap",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'mobx')\n    at onError (http://localhost:3103/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T12:49:53.769Z"
+      },
+      "after": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'mobx')\n    at onError (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T13:49:42.085Z"
+      }
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "package_activity/farm/",
+      "causeGroup": "login-chain-promise-rejection",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 15,
+        "current": {
+          "webviewId": 3,
+          "path": "pages/auth/auth",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T12:49:55.230Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 15,
+        "current": {
+          "webviewId": 3,
+          "path": "pages/auth/auth",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:49:42.085Z"
+      }
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "package_activity/ranch/",
+      "causeGroup": "login-chain-promise-rejection",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 1,
+        "current": {
+          "webviewId": 3,
+          "path": "pages/auth/auth",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T12:49:55.587Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 1,
+        "current": {
+          "webviewId": 3,
+          "path": "pages/auth/auth",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:49:44.712Z"
+      }
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "__wx__/",
+      "causeGroup": "wechat-native-built-in-route",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "__wx__/open-api-redirecting-page",
+          "__wx__/choose-wifi-credential-page"
+        ],
+        "registered": 1,
+        "current": {
+          "webviewId": 2,
+          "path": "__wx__/functional-page",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:49:57.378Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "__wx__/open-api-redirecting-page",
+          "__wx__/choose-wifi-credential-page"
+        ],
+        "registered": 1,
+        "current": {
+          "webviewId": 2,
+          "path": "__wx__/functional-page",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:49:45.399Z"
+      }
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flight/asyncpkgs/pkga/",
+      "causeGroup": "empty-page-factory",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "page/flight/asyncpkgs/pkga/pages/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "page/flight/asyncpkgs/pkga/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:46:37.476Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "page/flight/asyncpkgs/pkga/pages/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "page/flight/asyncpkgs/pkga/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:05.353Z"
+      }
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flight/asyncpkgs/pkgc/",
+      "causeGroup": "empty-page-factory",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "page/flight/asyncpkgs/pkgc/pages/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "page/flight/asyncpkgs/pkgc/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:46:37.848Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "page/flight/asyncpkgs/pkgc/pages/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "page/flight/asyncpkgs/pkgc/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:05.355Z"
+      }
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flightcommon/async/",
+      "causeGroup": "empty-page-factory",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "page/flightcommon/async/pages/index/index"
+        ],
+        "registered": 5,
+        "current": {
+          "webviewId": 2,
+          "path": "page/flightcommon/async/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:46:40.368Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "page/flightcommon/async/pages/index/index"
+        ],
+        "registered": 5,
+        "current": {
+          "webviewId": 2,
+          "path": "page/flightcommon/async/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:07.675Z"
+      }
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flightcommon/hometab/",
+      "causeGroup": "empty-page-factory",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "page/flightcommon/hometab/pages/index/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "page/flightcommon/hometab/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:46:42.517Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "page/flightcommon/hometab/pages/index/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "page/flightcommon/hometab/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:07.774Z"
+      }
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/train/12306/",
+      "causeGroup": "empty-page-factory",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "page/train/12306/setNewPassword/setNewPassword"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "page/train/12306/setNewPassword/setNewPassword",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:49:08.196Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "page/train/12306/setNewPassword/setNewPassword"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "page/train/12306/setNewPassword/setNewPassword",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:10.107Z"
+      }
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "root": "packageSuxiaotuan/",
+      "causeGroup": "login-chain-promise-rejection",
+      "status": "intermittent-unresolved",
+      "before": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 2,
+        "current": {
+          "webviewId": 2,
+          "path": "packageSuxiaotuan/pages/tuike/quan/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:51:05.806Z"
+      },
+      "after": {
+        "passed": true,
+        "pageErrors": [],
+        "missingRegistrations": [],
+        "registered": 2,
+        "current": {
+          "webviewId": 3,
+          "path": "packageDream/pages/private/private",
+          "query": {
+            "hasLogin": "false",
+            "from": "%2FpackageSuxiaotuan%2Fpages%2Ftuike%2Fquan%2Findex"
+          },
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:50:20.531Z"
+      }
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "root": "__wx__/",
+      "causeGroup": "wechat-native-built-in-route",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "__wx__/open-api-redirecting-page",
+          "__wx__/choose-wifi-credential-page"
+        ],
+        "registered": 1,
+        "current": {
+          "webviewId": 2,
+          "path": "__wx__/functional-page",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:51:39.678Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "__wx__/open-api-redirecting-page",
+          "__wx__/choose-wifi-credential-page"
+        ],
+        "registered": 1,
+        "current": {
+          "webviewId": 2,
+          "path": "__wx__/functional-page",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:20.531Z"
+      }
+    },
+    {
+      "appid": "wx7bb576902363f4ff",
+      "name": "当当购物",
+      "root": "pages/getDeposit/",
+      "causeGroup": "reappeared-async-error",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 2,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/getDeposit/creditStatement",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:51:55.693Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 2,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/getDeposit/creditStatement",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:27.671Z"
+      }
+    },
+    {
+      "appid": "wx7bb576902363f4ff",
+      "name": "当当购物",
+      "root": "pages/security/",
+      "causeGroup": "reappeared-async-error",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 2,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/security/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:52:00.228Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 2,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/security/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:27.672Z"
+      }
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/order_center/shared-async/",
+      "causeGroup": "configured-route-not-registered",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/order_center/shared-async/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/order_center/shared-async/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:54:25.376Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/order_center/shared-async/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/order_center/shared-async/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:48.898Z"
+      }
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/content/",
+      "causeGroup": "configured-route-not-registered",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/content/preload/index"
+        ],
+        "registered": 7,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/content/mnvideo/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:55:29.669Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/content/preload/index"
+        ],
+        "registered": 7,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/content/mnvideo/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:48.899Z"
+      }
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/common-components-2/",
+      "causeGroup": "configured-route-not-registered",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/common-components-2/first_reportuv/first_reportuv_sdk"
+        ],
+        "registered": 3,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/common-components-2/count-down/count-down",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:56:40.889Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/common-components-2/first_reportuv/first_reportuv_sdk"
+        ],
+        "registered": 3,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/common-components-2/count-down/count-down",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:53.308Z"
+      }
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/hourly_lbs/",
+      "causeGroup": "configured-route-not-registered",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/hourly_lbs/hourly_lbs"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/hourly_lbs/hourly_lbs",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:56:49.070Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/hourly_lbs/hourly_lbs"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/hourly_lbs/hourly_lbs",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:53.362Z"
+      }
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/common-js-lib/",
+      "causeGroup": "configured-route-not-registered",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/common-js-lib/hourly_order/hourly_order",
+          "pages/common-js-lib/plugins/index",
+          "pages/common-js-lib/sdk/apm",
+          "pages/common-js-lib/ad/index",
+          "pages/common-js-lib/message_center/message_center",
+          "pages/common-js-lib/set_gid/set_gid"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/common-js-lib/hourly_order/hourly_order",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:56:51.712Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/common-js-lib/hourly_order/hourly_order",
+          "pages/common-js-lib/plugins/index",
+          "pages/common-js-lib/sdk/apm",
+          "pages/common-js-lib/ad/index",
+          "pages/common-js-lib/message_center/message_center",
+          "pages/common-js-lib/set_gid/set_gid"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/common-js-lib/hourly_order/hourly_order",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:55.750Z"
+      }
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/jdwebm/",
+      "causeGroup": "configured-route-not-registered",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/jdwebm/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/jdwebm/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:56:51.829Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/jdwebm/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/jdwebm/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:50:55.869Z"
+      }
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/hotStartup/",
+      "causeGroup": "empty-page-factory",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "asyncPackages/hotStartup/pages/empty/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "asyncPackages/hotStartup/pages/empty/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:54:06.440Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "asyncPackages/hotStartup/pages/empty/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "asyncPackages/hotStartup/pages/empty/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:51:03.905Z"
+      }
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/hotStartupSecond/",
+      "causeGroup": "empty-page-factory",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "asyncPackages/hotStartupSecond/pages/empty/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "asyncPackages/hotStartupSecond/pages/empty/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:54:08.721Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "asyncPackages/hotStartupSecond/pages/empty/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "asyncPackages/hotStartupSecond/pages/empty/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:51:03.905Z"
+      }
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/coldStartup/",
+      "causeGroup": "empty-page-factory",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "asyncPackages/coldStartup/pages/empty/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "asyncPackages/coldStartup/pages/empty/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:54:08.795Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "asyncPackages/coldStartup/pages/empty/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "asyncPackages/coldStartup/pages/empty/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:51:05.980Z"
+      }
+    },
+    {
+      "appid": "wx9df7443125e6f01a",
+      "name": "转转",
+      "root": "subPages/post/",
+      "causeGroup": "zhuanzhuan-export",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: (0 , m.typeCheck) is not a function\n    at onError (http://localhost:3103/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T12:51:16.665Z"
+      },
+      "after": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: (0 , m.typeCheck) is not a function\n    at onError (http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T13:51:12.264Z"
+      }
+    },
+    {
+      "appid": "wxb8c24a764d1e1e6d",
+      "name": "七鲜超市",
+      "root": "pages/jdwebm/",
+      "causeGroup": "configured-route-not-registered",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/jdwebm/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/jdwebm/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:52:17.604Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/jdwebm/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/jdwebm/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:51:17.695Z"
+      }
+    },
+    {
+      "appid": "wxca1fe42a16552094",
+      "name": "京喜（京喜自营）",
+      "root": "async-lib/",
+      "causeGroup": "configured-route-not-registered",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "async-lib/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 3,
+          "path": "pages/privacy/confirm_agreement/index",
+          "query": {
+            "appCode": "msc9ed9e31",
+            "__pid": "Pxt8h3sm7e7c",
+            "referer": "https%3A%2F%2Fwq.jd.com%2Fwxapp%2Fasync-lib%2Findex",
+            "navStart": "1796821059695",
+            "__navVer": "1"
+          },
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T12:57:37.756Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "async-lib/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 3,
+          "path": "pages/privacy/confirm_agreement/index",
+          "query": {
+            "appCode": "msc9ed9e31",
+            "__pid": "Pxmxur7f2fk",
+            "referer": "https%3A%2F%2Fwq.jd.com%2Fwxapp%2Fasync-lib%2Findex",
+            "navStart": "1796824285128",
+            "__navVer": "1"
+          },
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:51:23.559Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "gnc/",
+      "causeGroup": "meituan-gnc-page-registration",
+      "status": "repaired",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "gnc/pages/submitorder-hub/index"
+        ],
+        "registered": 12,
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "checkedAt": "2026-12-09T12:53:40.280Z"
+      },
+      "after": {
+        "passed": true,
+        "pageErrors": [],
+        "missingRegistrations": [],
+        "registered": 13,
+        "current": {
+          "webviewId": 1,
+          "path": "index/pages/mt/mt",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "checkedAt": "2026-12-09T13:50:58.235Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "waimai-mt-sub-101/",
+      "causeGroup": "meituan-mix-bootstrap",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T12:54:27.804Z"
+      },
+      "after": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T13:52:06.793Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "mobikeDynamic/",
+      "causeGroup": "login-chain-promise-rejection",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [
+          "undefined",
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 16,
+        "current": {
+          "webviewId": 3,
+          "path": "account/account-ext/pages/entry/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T12:54:45.544Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [
+          "undefined",
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 16,
+        "current": {
+          "webviewId": 3,
+          "path": "account/account-ext/pages/entry/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:52:46.710Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "mobike/",
+      "causeGroup": "login-chain-promise-rejection",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [
+          "undefined",
+          "undefined",
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 19,
+        "current": {
+          "webviewId": 3,
+          "path": "mobikeDynamic/pages/casher/index",
+          "query": {
+            "dynamicStartTime": "1796820888061"
+          },
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T12:54:45.356Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [
+          "undefined",
+          "undefined",
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 19,
+        "current": {
+          "webviewId": 3,
+          "path": "mobikeDynamic/pages/casher/index",
+          "query": {
+            "dynamicStartTime": "1796824366378"
+          },
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:52:43.941Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo/",
+      "causeGroup": "meituan-perf-bootstrap",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T12:54:50.868Z"
+      },
+      "after": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T13:52:54.155Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo-component-filter/",
+      "causeGroup": "meituan-perf-bootstrap",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/zhenguo-component-filter/app-service.js:21:20)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T12:54:52.933Z"
+      },
+      "after": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/zhenguo-component-filter/app-service.js:21:20)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T13:52:58.385Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo-component-product/",
+      "causeGroup": "meituan-perf-bootstrap",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/zhenguo-component-product/app-service.js:19:20)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T12:54:54.120Z"
+      },
+      "after": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/zhenguo-component-product/app-service.js:19:20)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T13:53:00.183Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo-component-booking/",
+      "causeGroup": "empty-page-factory",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "zhenguo-component-booking/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "zhenguo-component-booking/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:54:55.420Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "zhenguo-component-booking/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 2,
+          "path": "zhenguo-component-booking/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:53:02.035Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "waimai-mt-sub-1/",
+      "causeGroup": "meituan-mix-bootstrap",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T12:54:57.867Z"
+      },
+      "after": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T13:53:07.408Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-main/",
+      "causeGroup": "meituan-host-adapter-missing",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T12:55:47.328Z"
+      },
+      "after": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T13:54:40.141Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-1/",
+      "causeGroup": "meituan-host-adapter-missing",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/sgmsc-sub-1/app-service.js:604:797)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T12:55:49.385Z"
+      },
+      "after": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-1/app-service.js:604:797)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T13:54:41.779Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-2/",
+      "causeGroup": "meituan-host-adapter-missing",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/sgmsc-sub-2/app-service.js:295:85)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T12:55:49.677Z"
+      },
+      "after": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-2/app-service.js:295:85)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T13:54:43.477Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-3/",
+      "causeGroup": "meituan-host-adapter-missing",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/sgmsc-sub-3/app-service.js:410:174)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T12:55:51.544Z"
+      },
+      "after": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-3/app-service.js:410:174)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T13:54:45.158Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-5/",
+      "causeGroup": "meituan-host-adapter-missing",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/sgmsc-sub-5/app-service.js:392:20)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T12:55:51.808Z"
+      },
+      "after": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-5/app-service.js:392:20)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T13:54:46.837Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-6/",
+      "causeGroup": "meituan-host-adapter-missing",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/sgmsc-sub-6/app-service.js:202:17)\n    at Object.apply (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T12:55:53.626Z"
+      },
+      "after": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-6/app-service.js:202:17)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)",
+        "checkedAt": "2026-12-09T13:54:48.530Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "hotel-list-sub-packages/",
+      "causeGroup": "configured-route-not-registered",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'onLoad')\n    at onError (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T12:55:58.601Z"
+      },
+      "after": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'onLoad')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T13:54:57.801Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "hotel-common/",
+      "causeGroup": "configured-route-not-registered",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "hotel-common/alita-sub/alita-common/enter/index"
+        ],
+        "registered": 1,
+        "current": {
+          "webviewId": 2,
+          "path": "hotel-common/hotel-common/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:56:06.011Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "hotel-common/alita-sub/alita-common/enter/index"
+        ],
+        "registered": 1,
+        "current": {
+          "webviewId": 2,
+          "path": "hotel-common/hotel-common/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:55:12.158Z"
+      }
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "pepper/",
+      "causeGroup": "login-chain-promise-rejection",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 24,
+        "current": {
+          "webviewId": 2,
+          "path": "pepper/pages/activities/join-group-assist-activity/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:56:30.058Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 24,
+        "current": {
+          "webviewId": 2,
+          "path": "pepper/pages/activities/join-group-assist-activity/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:55:55.439Z"
+      }
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/checkout/",
+      "causeGroup": "checkout-data-rejection",
+      "status": "intermittent-unresolved",
+      "before": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 9,
+        "current": {
+          "webviewId": 3,
+          "path": "vipshop/login/pages/loginWx/loginWx",
+          "query": {
+            "formRoute": "vipshop%2Fcheckout%2Fpages%2Fpay_page%2Findex",
+            "loginKey": "VjS7K"
+          },
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T12:55:28.361Z"
+      },
+      "after": {
+        "passed": true,
+        "pageErrors": [],
+        "missingRegistrations": [],
+        "registered": 9,
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/checkout/pages/pay_page/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:52:02.978Z"
+      }
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/sharePrice/",
+      "causeGroup": "vip-page-data-or-request-error",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [
+          "null"
+        ],
+        "missingRegistrations": [],
+        "registered": 1,
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/sharePrice/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:56:03.629Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [
+          "null"
+        ],
+        "missingRegistrations": [],
+        "registered": 1,
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/sharePrice/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:52:02.979Z"
+      }
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/outlet/",
+      "causeGroup": "vip-page-data-or-request-error",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 38,
+        "current": {
+          "webviewId": 3,
+          "path": "vipshop/outlet/subpages/zone/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T12:56:21.745Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [
+          "undefined"
+        ],
+        "missingRegistrations": [],
+        "registered": 38,
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/outlet/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:52:05.537Z"
+      }
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/oldBringNewV2/",
+      "causeGroup": "vip-page-data-or-request-error",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [
+          "null"
+        ],
+        "missingRegistrations": [],
+        "registered": 2,
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/shareActivity/oldBringNewV2/pages/home/home",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:56:28.265Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [
+          "null"
+        ],
+        "missingRegistrations": [],
+        "registered": 2,
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/shareActivity/oldBringNewV2/pages/home/home",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:52:05.719Z"
+      }
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "__APP__",
+      "causeGroup": "configured-route-not-registered",
+      "status": "repaired",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "pages/baxia/webview/index"
+        ],
+        "registered": 9,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T12:57:23.454Z"
+      },
+      "after": {
+        "passed": true,
+        "pageErrors": [],
+        "missingRegistrations": [],
+        "registered": 10,
+        "current": {
+          "webviewId": 2,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "checkedAt": "2026-12-09T13:53:28.948Z"
+      }
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "pages-pintuan/",
+      "causeGroup": "taobao-component-name",
+      "status": "repaired",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'toLowerCase')\n    at onError (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T12:57:44.183Z"
+      },
+      "after": {
+        "passed": true,
+        "pageErrors": [],
+        "missingRegistrations": [],
+        "registered": 9,
+        "current": {
+          "webviewId": 3,
+          "path": "pages-pintuan/pagesMain/pages/home/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:54:02.100Z"
+      }
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "pintuan-order/",
+      "causeGroup": "taobao-component-name",
+      "status": "repaired",
+      "before": {
+        "passed": false,
+        "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'toLowerCase')\n    at onError (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3804:57",
+        "checkedAt": "2026-12-09T12:57:46.419Z"
+      },
+      "after": {
+        "passed": true,
+        "pageErrors": [],
+        "missingRegistrations": [],
+        "registered": 6,
+        "current": {
+          "webviewId": 3,
+          "path": "pintuan-order/pagesOrder/pages/comfirmOrder/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:54:04.376Z"
+      }
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "elecheck/",
+      "causeGroup": "configured-route-not-registered",
+      "status": "still-failing",
+      "before": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "elecheck/pages/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 3,
+          "path": "elecheck/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T12:57:46.467Z"
+      },
+      "after": {
+        "passed": false,
+        "pageErrors": [],
+        "missingRegistrations": [
+          "elecheck/pages/index"
+        ],
+        "registered": 0,
+        "current": {
+          "webviewId": 3,
+          "path": "elecheck/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-3"
+        },
+        "checkedAt": "2026-12-09T13:54:06.580Z"
+      }
+    }
+  ]
+}

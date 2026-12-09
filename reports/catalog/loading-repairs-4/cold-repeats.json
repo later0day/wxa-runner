@@ -1,0 +1,1274 @@
+{
+  "candidate": [
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gnc/",
+      "target": "gnc/pages/asked/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base/app-service.js",
+        "gnc/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "registered": true,
+      "sharedPages": [
+        {
+          "path": "gnc/pages/createorder-hub/index",
+          "registered": true
+        },
+        {
+          "path": "gnc/pages/submitorder-hub/index",
+          "registered": true
+        }
+      ],
+      "baxiaRegistered": false,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "index/pages/mt/mt",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "北京\n一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n景点门票\n宠物\n结婚/摄影\n租房/短租\n亲子/乐园\n火车/机票\n买酒\n游泳/健身\n汽车票\n养车/用车\n蔬菜水果\n答题领红包\n母婴服务\n免费领鸡蛋\n家居装修\n周边游\n学习培训\n免费看小说\n娱乐大厅\n借钱\n努力加载中...\n袋鼠饱饱\n我的",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": false
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gnc/",
+      "target": "gnc/pages/asked/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base/app-service.js",
+        "gnc/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "registered": true,
+      "sharedPages": [
+        {
+          "path": "gnc/pages/createorder-hub/index",
+          "registered": true
+        },
+        {
+          "path": "gnc/pages/submitorder-hub/index",
+          "registered": true
+        }
+      ],
+      "baxiaRegistered": false,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "index/pages/mt/mt",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "北京\n一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n景点门票\n宠物\n结婚/摄影\n租房/短租\n亲子/乐园\n火车/机票\n买酒\n游泳/健身\n汽车票\n养车/用车\n蔬菜水果\n答题领红包\n母婴服务\n免费领鸡蛋\n家居装修\n周边游\n学习培训\n免费看小说\n娱乐大厅\n借钱\n努力加载中...\n袋鼠饱饱\n我的",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3103/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": false
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gnc/",
+      "target": "gnc/pages/asked/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "mc-one-base/app-service.js",
+        "gnc/app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js"
+      ],
+      "registered": true,
+      "sharedPages": [
+        {
+          "path": "gnc/pages/createorder-hub/index",
+          "registered": true
+        },
+        {
+          "path": "gnc/pages/submitorder-hub/index",
+          "registered": true
+        }
+      ],
+      "baxiaRegistered": false,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "gnc/pages/asked/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "￥\n门市价：￥",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "pages-pintuan/",
+      "target": "pages-pintuan/pagesMain/pages/home/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "pages-pintuan/app-service.js",
+        "pintuan-order/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages-pintuan/pagesMain/pages/home/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "首页\n订单\n我的",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'getSpmB')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'getSpmB')\n    at ui.<anonymous> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:3839:992)\n    at http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:305:2652\n    at Object.next (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:305:2757)\n    at http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:305:1694\n    at new Promise (<anonymous>)\n    at p (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:305:1439)\n    at ui.show (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:3839:456)\n    at o.safeCallback (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__baselib__/WASubContext.js:1:221361)\n    at o.call (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__baselib__/WASubContext.js:1:221238)\n    at E (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__baselib__/WASubContext.js:1:267109)"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "n(...).$ele(...).isEmpty is not a function",
+          "stack": "TypeError: n(...).$ele(...).isEmpty is not a function\n    at ui.initSource (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:11285:21041)\n    at ui.<anonymous> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:11285:15904)\n    at http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:8207\n    at Object.next (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:8312)\n    at http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:7155\n    at new Promise (<anonymous>)\n    at v (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:6900)\n    at Object.task (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:11285:15819)\n    at t.<anonymous> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:11285:10404)\n    at http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:8207"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'setBaseInfo')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'setBaseInfo')\n    at http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:261:78236"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "pages-pintuan/",
+      "target": "pages-pintuan/pagesMain/pages/home/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "pages-pintuan/app-service.js",
+        "pintuan-order/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages-pintuan/pagesMain/pages/home/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "首页\n订单\n我的",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'getSpmB')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'getSpmB')\n    at ui.<anonymous> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:3839:992)\n    at http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:305:2652\n    at Object.next (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:305:2757)\n    at http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:305:1694\n    at new Promise (<anonymous>)\n    at p (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:305:1439)\n    at ui.show (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:3839:456)\n    at o.safeCallback (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__baselib__/WASubContext.js:1:221361)\n    at o.call (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__baselib__/WASubContext.js:1:221238)\n    at E (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/__baselib__/WASubContext.js:1:267109)"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "n(...).$ele(...).isEmpty is not a function",
+          "stack": "TypeError: n(...).$ele(...).isEmpty is not a function\n    at ui.initSource (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:11285:21041)\n    at ui.<anonymous> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:11285:15904)\n    at http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:8207\n    at Object.next (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:8312)\n    at http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:7155\n    at new Promise (<anonymous>)\n    at v (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:6900)\n    at Object.task (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:11285:15819)\n    at t.<anonymous> (http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:11285:10404)\n    at http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:8207"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'setBaseInfo')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'setBaseInfo')\n    at http://localhost:3103/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:261:78236"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "pages-pintuan/",
+      "target": "pages-pintuan/pagesMain/pages/home/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages-pintuan/app-service.js",
+        "elecheck/app-service.js",
+        "pintuan-order/app-service.js",
+        "aife/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages/baxia/webview/index",
+        "query": {
+          "redirectUrl": "https%3A%2F%2Fbaxia.f09qgja1.com%2Fh5%2Fmtop.ele.waimai.channel.pinchannelfacade.querypinchannelhome%2F1.0%2F2.0%2F_____tmd_____%2Fpunish%3Fx5secdata%3Dxg2b1c4dd393192af4ja3b0039779abf321b3c48894af0c85dee1796824570a1444856688a-967375873abaac3iaedrag33b4bb2c77b217c7cd8f4e867309cc6a0c7__bx__alsc-buy2.ele.me%3A443%2Fh5%2Fmtop.ele.waimai.channel.pinchannelfacade.querypinchannelhome%2F1.0%2F2.0%26x5step%3D2%26platform%3Dwx",
+          "subType": "drag"
+        },
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": false
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "pintuan-order/",
+      "target": "pintuan-order/pagesOrder/pages/comfirmOrder/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "pintuan-order/app-service.js",
+        "pages-pintuan/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pintuan-order/pagesOrder/pages/comfirmOrder/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "确认订单",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "pintuan-order/",
+      "target": "pintuan-order/pagesOrder/pages/comfirmOrder/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "pintuan-order/app-service.js",
+        "pages-pintuan/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pintuan-order/pagesOrder/pages/comfirmOrder/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "确认订单",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "pintuan-order/",
+      "target": "pintuan-order/pagesOrder/pages/comfirmOrder/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pintuan-order/app-service.js",
+        "elecheck/app-service.js",
+        "pages/auth/app-service.js",
+        "pages-pintuan/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages/auth/index",
+        "query": {
+          "actionFrom": "auth_api",
+          "failEvent": "LOGIN_AUTH_PAGE_FAIL",
+          "successEvent": "LOGIN_AUTH_PAGE_SUCCESS"
+        },
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "手机号快速验证\n手机号码登录\n我已阅读并同意《用户服务协议》《隐私权政策》，未注册手机号在登录后将自动为您创建淘宝闪购账号。",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": false
+    }
+  ],
+  "production": [
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gnc/",
+      "target": "gnc/pages/asked/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base/app-service.js",
+        "gnc/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "registered": true,
+      "sharedPages": [
+        {
+          "path": "gnc/pages/createorder-hub/index",
+          "registered": true
+        },
+        {
+          "path": "gnc/pages/submitorder-hub/index",
+          "registered": true
+        }
+      ],
+      "baxiaRegistered": false,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "index/pages/mt/mt",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "北京\n一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n景点门票\n宠物\n结婚/摄影\n租房/短租\n亲子/乐园\n火车/机票\n买酒\n游泳/健身\n汽车票\n养车/用车\n蔬菜水果\n答题领红包\n母婴服务\n免费领鸡蛋\n家居装修\n周边游\n学习培训\n免费看小说\n娱乐大厅\n借钱\n努力加载中...\n袋鼠饱饱\n我的",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": false
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gnc/",
+      "target": "gnc/pages/asked/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js",
+        "mc-one-base/app-service.js",
+        "gnc/app-service.js",
+        "mtpt-async/app-service.js"
+      ],
+      "registered": true,
+      "sharedPages": [
+        {
+          "path": "gnc/pages/createorder-hub/index",
+          "registered": true
+        },
+        {
+          "path": "gnc/pages/submitorder-hub/index",
+          "registered": true
+        }
+      ],
+      "baxiaRegistered": false,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "index/pages/mt/mt",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "北京\n一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n景点门票\n宠物\n结婚/摄影\n租房/短租\n亲子/乐园\n火车/机票\n买酒\n游泳/健身\n汽车票\n养车/用车\n蔬菜水果\n答题领红包\n母婴服务\n免费领鸡蛋\n家居装修\n周边游\n学习培训\n免费看小说\n娱乐大厅\n借钱\n努力加载中...\n袋鼠饱饱\n我的",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'openId')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=1:2674:2168"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": false
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "gnc/",
+      "target": "gnc/pages/asked/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "mc-one-base/app-service.js",
+        "gnc/app-service.js",
+        "async-common/app-service.js",
+        "promotion-h5/app-service.js"
+      ],
+      "registered": true,
+      "sharedPages": [
+        {
+          "path": "gnc/pages/createorder-hub/index",
+          "registered": true
+        },
+        {
+          "path": "gnc/pages/submitorder-hub/index",
+          "registered": true
+        }
+      ],
+      "baxiaRegistered": false,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 1,
+        "path": "gnc/pages/asked/index",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      },
+      "visibleText": "￥\n门市价：￥",
+      "runtimeErrors": [],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 2,
+        "path": "pages/index/index",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "pages-pintuan/",
+      "target": "pages-pintuan/pagesMain/pages/home/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "pages-pintuan/app-service.js",
+        "pintuan-order/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages-pintuan/pagesMain/pages/home/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "首页\n订单\n我的",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'getSpmB')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'getSpmB')\n    at ui.<anonymous> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:3839:992)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:305:2652\n    at Object.next (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:305:2757)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:305:1694\n    at new Promise (<anonymous>)\n    at p (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:305:1439)\n    at ui.show (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:3839:456)\n    at o.safeCallback (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__baselib__/WASubContext.js:1:221361)\n    at o.call (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__baselib__/WASubContext.js:1:221238)\n    at E (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__baselib__/WASubContext.js:1:267109)"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "n(...).$ele(...).isEmpty is not a function",
+          "stack": "TypeError: n(...).$ele(...).isEmpty is not a function\n    at ui.initSource (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:11285:21041)\n    at ui.<anonymous> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:11285:15904)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:8207\n    at Object.next (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:8312)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:7155\n    at new Promise (<anonymous>)\n    at v (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:6900)\n    at Object.task (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:11285:15819)\n    at t.<anonymous> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:11285:10404)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:8207"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'setBaseInfo')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'setBaseInfo')\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:261:78236"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "pages-pintuan/",
+      "target": "pages-pintuan/pagesMain/pages/home/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "pages-pintuan/app-service.js",
+        "pintuan-order/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages-pintuan/pagesMain/pages/home/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "首页\n订单\n我的",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'getSpmB')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'getSpmB')\n    at ui.<anonymous> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:3839:992)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:305:2652\n    at Object.next (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:305:2757)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:305:1694\n    at new Promise (<anonymous>)\n    at p (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:305:1439)\n    at ui.show (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:3839:456)\n    at o.safeCallback (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__baselib__/WASubContext.js:1:221361)\n    at o.call (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__baselib__/WASubContext.js:1:221238)\n    at E (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/__baselib__/WASubContext.js:1:267109)"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "n(...).$ele(...).isEmpty is not a function",
+          "stack": "TypeError: n(...).$ele(...).isEmpty is not a function\n    at ui.initSource (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:11285:21041)\n    at ui.<anonymous> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:11285:15904)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:8207\n    at Object.next (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:8312)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:7155\n    at new Promise (<anonymous>)\n    at v (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:6900)\n    at Object.task (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:11285:15819)\n    at t.<anonymous> (http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:11285:10404)\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:311:8207"
+        },
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "Cannot read properties of undefined (reading 'setBaseInfo')",
+          "stack": "TypeError: Cannot read properties of undefined (reading 'setBaseInfo')\n    at http://localhost:3000/__apps__/wxece3a9a4c82f58c9/pages-pintuan/app-service.js:261:78236"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "pages-pintuan/",
+      "target": "pages-pintuan/pagesMain/pages/home/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pages-pintuan/app-service.js",
+        "elecheck/app-service.js",
+        "pintuan-order/app-service.js",
+        "aife/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages/baxia/webview/index",
+        "query": {
+          "redirectUrl": "https%3A%2F%2Fbaxia.f09qgja1.com%2Fh5%2Fmtop.ele.waimai.channel.pinchannelfacade.querypinchannelhome%2F1.0%2F2.0%2F_____tmd_____%2Fpunish%3Fx5secdata%3Dxg06b1680fb920085eja57c0abc371845e0f160f5318564d4feb1796824728a1444856688a-967375873abaac3iaedrag33be6a9f8cf68266c27319e239386c5febe__bx__alsc-buy2.ele.me%3A443%2Fh5%2Fmtop.ele.waimai.channel.pinchannelfacade.querypinchannelhome%2F1.0%2F2.0%26x5step%3D2%26platform%3Dwx",
+          "subType": "drag"
+        },
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": false
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "pintuan-order/",
+      "target": "pintuan-order/pagesOrder/pages/comfirmOrder/index",
+      "method": "navigate-1",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "pintuan-order/app-service.js",
+        "pages-pintuan/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pintuan-order/pagesOrder/pages/comfirmOrder/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "确认订单",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "pintuan-order/",
+      "target": "pintuan-order/pagesOrder/pages/comfirmOrder/index",
+      "method": "navigate-2",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "elecheck/app-service.js",
+        "pintuan-order/app-service.js",
+        "pages-pintuan/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pintuan-order/pagesOrder/pages/comfirmOrder/index",
+        "query": {},
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "确认订单",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "root": "pintuan-order/",
+      "target": "pintuan-order/pagesOrder/pages/comfirmOrder/index",
+      "method": "direct",
+      "pageErrors": [],
+      "loaded": [
+        "app-service.js",
+        "pintuan-order/app-service.js",
+        "elecheck/app-service.js",
+        "pages/auth/app-service.js",
+        "pages-pintuan/app-service.js"
+      ],
+      "registered": true,
+      "baxiaRegistered": true,
+      "expectedFramework": "exparser",
+      "activeFramework": "exparser",
+      "frameworkMatches": true,
+      "current": {
+        "webviewId": 3,
+        "path": "pages/auth/index",
+        "query": {
+          "actionFrom": "auth_api",
+          "failEvent": "LOGIN_AUTH_PAGE_FAIL",
+          "successEvent": "LOGIN_AUTH_PAGE_SUCCESS"
+        },
+        "frameName": "wxa-webview-3"
+      },
+      "visibleText": "手机号快速验证\n手机号码登录\n我已阅读并同意《用户服务协议》《隐私权政策》，未注册手机号在登录后将自动为您创建淘宝闪购账号。",
+      "runtimeErrors": [
+        {
+          "kind": "service",
+          "webviewId": 0,
+          "message": "[object Object]"
+        }
+      ],
+      "loadingPassed": true,
+      "passed": false
+    }
+  ]
+}
