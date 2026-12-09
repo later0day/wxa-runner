@@ -433,6 +433,21 @@ export class Host implements HostApi {
         .filter(prefix => path.startsWith(prefix))
         .map(prefix => prefix || '__APP__');
       injectCompiledPackages(this.serviceWindow()!, roots, compiled.serviceFiles);
+      const entries = (this.serviceWindow() as any).__wxaCompiledPageEntries as Map<string, () => unknown> | undefined;
+      const entry = entries?.get(path);
+      if (entry) {
+        try {
+          entry();
+        } catch (error) {
+          // Compiled runtimes may cache partial exports after a factory throws. Retain
+          // this failure so a second navigation cannot silently open a blank page.
+          entries!.set(path, () => {
+            throw error;
+          });
+          throw error;
+        }
+        entries!.delete(path);
+      }
     }
 
     const page = new PageView(this.nextWebviewId++, path, query, this.shell.pages, this.info.version, this.navigationFor(path));

@@ -1,0 +1,50 @@
+{
+  "before": [
+    {
+      "attempt": 1,
+      "error": "page.evaluate: TypeError: (0 , m.typeCheck) is not a function\n    at Object.b671 (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1520:10630)\n    at i (http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D\n    at Module.c96f (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1520:11473)\n    at i (http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D\n    at 9f44 (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1520:1447)\n    at i (http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D\n    at Object.<anonymous> (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1520:1753)\n    at Object.a1df (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1520:1817)\n    at i (http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D\n    at n (http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+      "current": {
+        "webviewId": 1,
+        "path": "pages/index/home",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      }
+    },
+    {
+      "attempt": 2,
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "current": {
+        "webviewId": 2,
+        "path": "subPages/post/postparams",
+        "query": {},
+        "frameName": "wxa-webview-2"
+      }
+    }
+  ],
+  "after": [
+    {
+      "attempt": 1,
+      "error": "page.evaluate: TypeError: (0 , m.typeCheck) is not a function\n    at Object.b671 (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1520:10630)\n    at i (http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D\n    at Module.c96f (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1520:11473)\n    at i (http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D\n    at 9f44 (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1520:1447)\n    at i (http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D\n    at Object.<anonymous> (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1520:1753)\n    at Object.a1df (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1520:1817)\n    at i (http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D\n    at n (http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+      "current": {
+        "webviewId": 1,
+        "path": "pages/index/home",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      }
+    },
+    {
+      "attempt": 2,
+      "error": "page.evaluate: TypeError: (0 , m.typeCheck) is not a function\n    at Object.b671 (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1520:10630)\n    at i (http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D\n    at Module.c96f (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1520:11473)\n    at i (http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D\n    at 9f44 (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1520:1447)\n    at i (http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D\n    at Object.<anonymous> (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1520:1753)\n    at Object.a1df (http://localhost:3000/__apps__/wx9df7443125e6f01a/subPages/post/app-service.js:1520:1817)\n    at i (http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D\n    at n (http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+      "current": {
+        "webviewId": 1,
+        "path": "pages/index/home",
+        "query": {},
+        "frameName": "wxa-webview-1"
+      }
+    }
+  ],
+  "fixtureRegression": "regression.txt"
+}

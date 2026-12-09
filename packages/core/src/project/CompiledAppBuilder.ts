@@ -17,6 +17,7 @@ export class CompiledAppBuilder extends AppBuilder {
   private readonly chunkGlobals: string[];
   private readonly services = new Map<string, string>();
   private readonly patchedServices = new Map<string, string>();
+  private readonly lazyPages: string[];
 
   constructor(
     project: MiniProgram,
@@ -43,6 +44,9 @@ export class CompiledAppBuilder extends AppBuilder {
       this.patchedServices.set(patch.file, source);
     }
     const roots = new Set(this.serviceFiles.map(file => (file.includes('/') ? file.slice(0, file.lastIndexOf('/')) : '__APP__')));
+    for (const root of options.lazyPageEntries || []) {
+      if (!roots.has(root)) throw new Error(`发布包按需页面配置包含未声明分包：${root}`);
+    }
     for (const [root, dependencies] of Object.entries(options.dependencies || {})) {
       if (!roots.has(root) || dependencies.some(dependency => !roots.has(dependency)))
         throw new Error(`发布包依赖配置包含未声明分包：${root}`);
@@ -68,6 +72,11 @@ export class CompiledAppBuilder extends AppBuilder {
       ...new Set([...project.readText('app-service.js').matchAll(/\bwx\.([\w$]+)\s*=\s*wx\.\1\s*\|\|\s*\[\]/g)].map(match => match[1]))
     ];
     const config = JSON.parse(project.readText('app-config.json'));
+    this.lazyPages = config.pages.filter((page: string) =>
+      (options.lazyPageEntries || []).some(root =>
+        root === '__APP__' ? ![...roots].some(other => other !== '__APP__' && page.startsWith(other + '/')) : page.startsWith(root + '/')
+      )
+    );
     // 手机包把整个 Worker 目录编译成 workers.js，app-config.json 可能不再保留 workers 字段。
     const workerModules = fs.existsSync(path.join(project.root, 'workers.js')) ? ['workers.js'] : [];
     const defaults = createWxConfig({
@@ -153,7 +162,7 @@ export class CompiledAppBuilder extends AppBuilder {
     if (this.services.has(file)) return this.services.get(file)!;
     const source = this.patchedServices.get(file) ?? this.project.readText(file);
     const key = JSON.stringify(file);
-    const script = `${this.prepare()}\nvar __wxaCompiledLoaded = globalThis.__wxaCompiledLoaded || (globalThis.__wxaCompiledLoaded = new Set());\nif (!__wxaCompiledLoaded.has(${key})) {\nconst loading=globalThis.__wxaCompiledLoading || (globalThis.__wxaCompiledLoading=new Set());const alreadyLoading=loading.has(${key});loading.add(${key});\ntry {\nglobalThis.__wxaLoadCompiledDependencies?.(${key});\n${compiledScriptScope(deferCompiledRequires(source, this.options.initializers?.[file.includes('/') ? file.slice(0, file.lastIndexOf('/')) : '__APP__']))}\n__wxaCompiledLoaded.add(${key});\n} finally {if(!alreadyLoading)loading.delete(${key});}\n}`;
+    const script = `${this.prepare()}\nvar __wxaCompiledLoaded = globalThis.__wxaCompiledLoaded || (globalThis.__wxaCompiledLoaded = new Set());\nif (!__wxaCompiledLoaded.has(${key})) {\nconst loading=globalThis.__wxaCompiledLoading || (globalThis.__wxaCompiledLoading=new Set());const alreadyLoading=loading.has(${key});loading.add(${key});\ntry {\nglobalThis.__wxaLoadCompiledDependencies?.(${key});\n${compiledScriptScope(deferCompiledRequires(source, this.options.initializers?.[file.includes('/') ? file.slice(0, file.lastIndexOf('/')) : '__APP__'], this.lazyPages))}\n__wxaCompiledLoaded.add(${key});\n} finally {if(!alreadyLoading)loading.delete(${key});}\n}`;
     this.services.set(file, script);
     return script;
   }

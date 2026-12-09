@@ -1,0 +1,1122 @@
+{
+  "scope": "诊断候选端追踪实际 Page() 调用及路由标记，不改原始包；单独核对 SDK 组件空间。",
+  "trace": [
+    {
+      "appid": "wx32540bd863b27570",
+      "states": [
+        {
+          "route": "__wx__/functional-page",
+          "nav": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "trace": [
+              {
+                "at": "before",
+                "id": "__wx__/functional-page.js",
+                "route": "__wx__/functional-page",
+                "begin": true,
+                "file": "__wx__/functional-page.js",
+                "page": "function(...r){try{return e.apply(e,r)}catch(e){return b(e,t),()=>{}}}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/functional-page.js",
+                "route": "__wx__/functional-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/functional-page",
+                    true
+                  ],
+                  [
+                    "wx://functional-page",
+                    true
+                  ]
+                ]
+              },
+              {
+                "at": "before",
+                "id": "__wx__/open-api-redirecting-page.js",
+                "route": "__wx__/open-api-redirecting-page",
+                "begin": true,
+                "file": "__wx__/open-api-redirecting-page.js",
+                "page": "function(...r){try{return e.apply(e,r)}catch(e){return b(e,t),()=>{}}}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/open-api-redirecting-page.js",
+                "route": "__wx__/open-api-redirecting-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/open-api-redirecting-page",
+                    false
+                  ],
+                  [
+                    "wx://open-api-redirecting-page",
+                    false
+                  ]
+                ]
+              },
+              {
+                "at": "before",
+                "id": "__wx__/choose-wifi-credential-page.js",
+                "route": "__wx__/choose-wifi-credential-page",
+                "begin": true,
+                "file": "__wx__/choose-wifi-credential-page.js",
+                "page": "function(...r){try{return e.apply(e,r)}catch(e){return b(e,t),()=>{}}}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/choose-wifi-credential-page.js",
+                "route": "__wx__/choose-wifi-credential-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/choose-wifi-credential-page",
+                    false
+                  ],
+                  [
+                    "wx://choose-wifi-credential-page",
+                    false
+                  ]
+                ]
+              }
+            ],
+            "current": {
+              "webviewId": 2,
+              "path": "__wx__/functional-page",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/functional-pages/common/data_util.js",
+              "__wx__/functional-pages/common/request.js",
+              "__wx__/functional-pages/common/url_util.js",
+              "__wx__/functional-pages/config/app_config.js",
+              "__wx__/functional-pages/libs/anti_robot.js",
+              "__wx__/functional-pages/request-payment.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js",
+              "__wx__/choose-wifi-credential-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        },
+        {
+          "route": "__wx__/open-api-redirecting-page",
+          "nav": {
+            "webviewId": 3,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "trace": [
+              {
+                "at": "before",
+                "id": "__wx__/functional-page.js",
+                "route": "__wx__/functional-page",
+                "begin": true,
+                "file": "__wx__/functional-page.js",
+                "page": "function(...r){try{return e.apply(e,r)}catch(e){return b(e,t),()=>{}}}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/functional-page.js",
+                "route": "__wx__/functional-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/functional-page",
+                    true
+                  ],
+                  [
+                    "wx://functional-page",
+                    true
+                  ]
+                ]
+              },
+              {
+                "at": "before",
+                "id": "__wx__/open-api-redirecting-page.js",
+                "route": "__wx__/open-api-redirecting-page",
+                "begin": true,
+                "file": "__wx__/open-api-redirecting-page.js",
+                "page": "function(...r){try{return e.apply(e,r)}catch(e){return b(e,t),()=>{}}}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/open-api-redirecting-page.js",
+                "route": "__wx__/open-api-redirecting-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/open-api-redirecting-page",
+                    false
+                  ],
+                  [
+                    "wx://open-api-redirecting-page",
+                    false
+                  ]
+                ]
+              },
+              {
+                "at": "before",
+                "id": "__wx__/choose-wifi-credential-page.js",
+                "route": "__wx__/choose-wifi-credential-page",
+                "begin": true,
+                "file": "__wx__/choose-wifi-credential-page.js",
+                "page": "function(...r){try{return e.apply(e,r)}catch(e){return b(e,t),()=>{}}}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/choose-wifi-credential-page.js",
+                "route": "__wx__/choose-wifi-credential-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/choose-wifi-credential-page",
+                    false
+                  ],
+                  [
+                    "wx://choose-wifi-credential-page",
+                    false
+                  ]
+                ]
+              }
+            ],
+            "current": {
+              "webviewId": 3,
+              "path": "__wx__/open-api-redirecting-page",
+              "query": {},
+              "frameName": "wxa-webview-3"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/functional-pages/common/data_util.js",
+              "__wx__/functional-pages/common/request.js",
+              "__wx__/functional-pages/common/url_util.js",
+              "__wx__/functional-pages/config/app_config.js",
+              "__wx__/functional-pages/libs/anti_robot.js",
+              "__wx__/functional-pages/request-payment.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js",
+              "__wx__/choose-wifi-credential-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        },
+        {
+          "route": "__wx__/choose-wifi-credential-page",
+          "nav": {
+            "webviewId": 4,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "trace": [
+              {
+                "at": "before",
+                "id": "__wx__/functional-page.js",
+                "route": "__wx__/functional-page",
+                "begin": true,
+                "file": "__wx__/functional-page.js",
+                "page": "function(...r){try{return e.apply(e,r)}catch(e){return b(e,t),()=>{}}}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/functional-page.js",
+                "route": "__wx__/functional-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/functional-page",
+                    true
+                  ],
+                  [
+                    "wx://functional-page",
+                    true
+                  ]
+                ]
+              },
+              {
+                "at": "before",
+                "id": "__wx__/open-api-redirecting-page.js",
+                "route": "__wx__/open-api-redirecting-page",
+                "begin": true,
+                "file": "__wx__/open-api-redirecting-page.js",
+                "page": "function(...r){try{return e.apply(e,r)}catch(e){return b(e,t),()=>{}}}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/open-api-redirecting-page.js",
+                "route": "__wx__/open-api-redirecting-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/open-api-redirecting-page",
+                    false
+                  ],
+                  [
+                    "wx://open-api-redirecting-page",
+                    false
+                  ]
+                ]
+              },
+              {
+                "at": "before",
+                "id": "__wx__/choose-wifi-credential-page.js",
+                "route": "__wx__/choose-wifi-credential-page",
+                "begin": true,
+                "file": "__wx__/choose-wifi-credential-page.js",
+                "page": "function(...r){try{return e.apply(e,r)}catch(e){return b(e,t),()=>{}}}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/choose-wifi-credential-page.js",
+                "route": "__wx__/choose-wifi-credential-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/choose-wifi-credential-page",
+                    false
+                  ],
+                  [
+                    "wx://choose-wifi-credential-page",
+                    false
+                  ]
+                ]
+              }
+            ],
+            "current": {
+              "webviewId": 4,
+              "path": "__wx__/choose-wifi-credential-page",
+              "query": {},
+              "frameName": "wxa-webview-4"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/functional-pages/common/data_util.js",
+              "__wx__/functional-pages/common/request.js",
+              "__wx__/functional-pages/common/url_util.js",
+              "__wx__/functional-pages/config/app_config.js",
+              "__wx__/functional-pages/libs/anti_robot.js",
+              "__wx__/functional-pages/request-payment.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js",
+              "__wx__/choose-wifi-credential-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "states": [
+        {
+          "route": "__wx__/functional-page",
+          "nav": {
+            "webviewId": 3,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "trace": [
+              {
+                "at": "before",
+                "id": "__wx__/choose-wifi-credential-page.js",
+                "route": "__wx__/choose-wifi-credential-page",
+                "begin": true,
+                "file": "__wx__/choose-wifi-credential-page.js",
+                "page": "function(e){e=F(e),n&&n.call(this,e)}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/choose-wifi-credential-page.js",
+                "route": "__wx__/choose-wifi-credential-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/choose-wifi-credential-page",
+                    false
+                  ],
+                  [
+                    "wx://choose-wifi-credential-page",
+                    false
+                  ]
+                ]
+              },
+              {
+                "at": "before",
+                "id": "__wx__/functional-page.js",
+                "route": "__wx__/functional-page",
+                "begin": true,
+                "file": "__wx__/functional-page.js",
+                "page": "function(e){e=F(e),n&&n.call(this,e)}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/functional-page.js",
+                "route": "__wx__/functional-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/functional-page",
+                    true
+                  ],
+                  [
+                    "wx://functional-page",
+                    true
+                  ]
+                ]
+              },
+              {
+                "at": "before",
+                "id": "__wx__/open-api-redirecting-page.js",
+                "route": "__wx__/open-api-redirecting-page",
+                "begin": true,
+                "file": "__wx__/open-api-redirecting-page.js",
+                "page": "function(e){e=F(e),n&&n.call(this,e)}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/open-api-redirecting-page.js",
+                "route": "__wx__/open-api-redirecting-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/open-api-redirecting-page",
+                    false
+                  ],
+                  [
+                    "wx://open-api-redirecting-page",
+                    false
+                  ]
+                ]
+              }
+            ],
+            "current": {
+              "webviewId": 3,
+              "path": "__wx__/functional-page",
+              "query": {},
+              "frameName": "wxa-webview-3"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/choose-wifi-credential-page.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        },
+        {
+          "route": "__wx__/open-api-redirecting-page",
+          "nav": {
+            "webviewId": 4,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "trace": [
+              {
+                "at": "before",
+                "id": "__wx__/choose-wifi-credential-page.js",
+                "route": "__wx__/choose-wifi-credential-page",
+                "begin": true,
+                "file": "__wx__/choose-wifi-credential-page.js",
+                "page": "function(e){e=F(e),n&&n.call(this,e)}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/choose-wifi-credential-page.js",
+                "route": "__wx__/choose-wifi-credential-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/choose-wifi-credential-page",
+                    false
+                  ],
+                  [
+                    "wx://choose-wifi-credential-page",
+                    false
+                  ]
+                ]
+              },
+              {
+                "at": "before",
+                "id": "__wx__/functional-page.js",
+                "route": "__wx__/functional-page",
+                "begin": true,
+                "file": "__wx__/functional-page.js",
+                "page": "function(e){e=F(e),n&&n.call(this,e)}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/functional-page.js",
+                "route": "__wx__/functional-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/functional-page",
+                    true
+                  ],
+                  [
+                    "wx://functional-page",
+                    true
+                  ]
+                ]
+              },
+              {
+                "at": "before",
+                "id": "__wx__/open-api-redirecting-page.js",
+                "route": "__wx__/open-api-redirecting-page",
+                "begin": true,
+                "file": "__wx__/open-api-redirecting-page.js",
+                "page": "function(e){e=F(e),n&&n.call(this,e)}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/open-api-redirecting-page.js",
+                "route": "__wx__/open-api-redirecting-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/open-api-redirecting-page",
+                    false
+                  ],
+                  [
+                    "wx://open-api-redirecting-page",
+                    false
+                  ]
+                ]
+              }
+            ],
+            "current": {
+              "webviewId": 4,
+              "path": "__wx__/open-api-redirecting-page",
+              "query": {},
+              "frameName": "wxa-webview-4"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/choose-wifi-credential-page.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        },
+        {
+          "route": "__wx__/choose-wifi-credential-page",
+          "nav": {
+            "webviewId": 5,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "trace": [
+              {
+                "at": "before",
+                "id": "__wx__/choose-wifi-credential-page.js",
+                "route": "__wx__/choose-wifi-credential-page",
+                "begin": true,
+                "file": "__wx__/choose-wifi-credential-page.js",
+                "page": "function(e){e=F(e),n&&n.call(this,e)}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/choose-wifi-credential-page.js",
+                "route": "__wx__/choose-wifi-credential-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/choose-wifi-credential-page",
+                    false
+                  ],
+                  [
+                    "wx://choose-wifi-credential-page",
+                    false
+                  ]
+                ]
+              },
+              {
+                "at": "before",
+                "id": "__wx__/functional-page.js",
+                "route": "__wx__/functional-page",
+                "begin": true,
+                "file": "__wx__/functional-page.js",
+                "page": "function(e){e=F(e),n&&n.call(this,e)}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/functional-page.js",
+                "route": "__wx__/functional-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/functional-page",
+                    true
+                  ],
+                  [
+                    "wx://functional-page",
+                    true
+                  ]
+                ]
+              },
+              {
+                "at": "before",
+                "id": "__wx__/open-api-redirecting-page.js",
+                "route": "__wx__/open-api-redirecting-page",
+                "begin": true,
+                "file": "__wx__/open-api-redirecting-page.js",
+                "page": "function(e){e=F(e),n&&n.call(this,e)}"
+              },
+              {
+                "at": "after",
+                "id": "__wx__/open-api-redirecting-page.js",
+                "route": "__wx__/open-api-redirecting-page",
+                "begin": false,
+                "aliases": [
+                  [
+                    "__wx__/open-api-redirecting-page",
+                    false
+                  ],
+                  [
+                    "wx://open-api-redirecting-page",
+                    false
+                  ]
+                ]
+              }
+            ],
+            "current": {
+              "webviewId": 5,
+              "path": "__wx__/choose-wifi-credential-page",
+              "query": {},
+              "frameName": "wxa-webview-5"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/choose-wifi-credential-page.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        }
+      ]
+    }
+  ],
+  "caughtExceptions": [
+    {
+      "reason": "promiseRejection",
+      "data": {
+        "type": "object",
+        "subtype": "error",
+        "className": "Error",
+        "description": "Error: no such file or directory wxfile://sdk/session3d0_t_1\n    at fileResult (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:436:22)\n    at http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:426:35",
+        "objectId": "-3661954355612176910.3.1",
+        "uncaught": false
+      },
+      "frames": [
+        {
+          "name": "fileResult",
+          "location": {
+            "scriptId": "4",
+            "lineNumber": 435,
+            "columnNumber": 15
+          },
+          "url": ""
+        },
+        {
+          "name": "",
+          "location": {
+            "scriptId": "4",
+            "lineNumber": 425,
+            "columnNumber": 34
+          },
+          "url": ""
+        }
+      ]
+    },
+    {
+      "reason": "promiseRejection",
+      "data": {
+        "type": "object",
+        "subtype": "error",
+        "className": "Error",
+        "description": "Error: 尚未配置 code API 服务地址\n    at postDevServer (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:855:38)\n    at async login.options.codeApiLogin.async.api.api (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:804:16)",
+        "objectId": "-3661954355612176910.3.8",
+        "uncaught": true
+      },
+      "frames": [
+        {
+          "name": "postDevServer",
+          "location": {
+            "scriptId": "4",
+            "lineNumber": 854,
+            "columnNumber": 31
+          },
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "appSpace": {
+    "envKeys": [
+      "codeSpaceMap",
+      "libSpace",
+      "styleScopeManager",
+      "codeManager",
+      "pages",
+      "appBarManager",
+      "tabBarManager",
+      "randomPageIdCallbacks",
+      "globalUsings",
+      "compatiblePlugins",
+      "markDefAsFinal"
+    ],
+    "envMethods": [
+      "constructor",
+      "getCodeManager",
+      "getLibSpace",
+      "getComponentPath",
+      "createCodeSpace",
+      "getCodeSpace",
+      "getOwnerCodeSpace",
+      "hasCodeSpace",
+      "getComponentSpaceId",
+      "forEachRenderRoot",
+      "forEachSpace",
+      "getAdapterPage",
+      "newAdapterPage",
+      "getPageRenderer",
+      "removeAdapterPage",
+      "getRandomPageIdSync",
+      "getRandomPageId",
+      "getAllPageIds",
+      "isVirtualPage",
+      "getPageStack",
+      "totalStaticConfigCount",
+      "getComponentDomainPath",
+      "setGlobalUsingComponent",
+      "updateGlobalUsingComponent",
+      "getComponentStaticConfig",
+      "startGroupRegister",
+      "endGroupRegister",
+      "setPluginCompatible",
+      "isInnerPage",
+      "isComponentGlassEaselCompatible"
+    ],
+    "csKeys": [
+      "_$env",
+      "id",
+      "_$isMainSpace",
+      "_$isLibSpace",
+      "spaces",
+      "staticConfigMap",
+      "styleScopeNameMap",
+      "compiledTemplateMap",
+      "compiledScripts",
+      "waitingAliasMap",
+      "polyfill",
+      "polyfillInitiator",
+      "targetSubContext",
+      "_$sharedStyleScope",
+      "libStyleScope",
+      "styleIsolationMap",
+      "rawStyleIsolationMap",
+      "_$templateDependencies",
+      "_$codeChunkComponents",
+      "_$codeChunk",
+      "_$codeChunkEnabled",
+      "runtimeGlobals",
+      "_$hasRuntimeGlobal",
+      "_$groupRegisterDepth",
+      "componentPathToAlias",
+      "componentAliasToPath",
+      "pendingComponentAliasRewrite"
+    ],
+    "spaceKeys": [
+      "_$behaviorList",
+      "_$pubBehaviorList",
+      "_$list",
+      "_$pubList",
+      "_$using",
+      "_$importedSpaces",
+      "_$listWaiting",
+      "_$pubListWaiting",
+      "_$groupingListWaiting",
+      "_$componentWaitingListener",
+      "_$allowUnusedNativeNode",
+      "_$sharedStyleScope",
+      "hooks",
+      "_$defaultComponent",
+      "_$componentOptions",
+      "styleScopeManager",
+      "_$id"
+    ],
+    "spaceMethods": [
+      "constructor",
+      "updateComponentOptions",
+      "getComponentOptions",
+      "setSharedStyleScope",
+      "setGlobalUsingComponent",
+      "importSpace",
+      "getComponentByUrl",
+      "getComponentByUrlWithoutDefault",
+      "getComponent",
+      "getDefaultComponent",
+      "isDefaultComponent",
+      "getGlobalUsingComponent",
+      "getBehaviorByUrl",
+      "_$getBehavior",
+      "defineComponent",
+      "defineBehavior",
+      "define",
+      "defineWithMethodCaller",
+      "registerComponent",
+      "_$registerBehavior",
+      "startGroupRegister",
+      "endGroupRegister",
+      "groupRegister",
+      "exportComponent",
+      "getExportedComponent",
+      "getExportedBehavior",
+      "exportBehavior",
+      "_$componentWaitingList",
+      "setComponentWaitingListener",
+      "createComponentByUrl",
+      "defineTraitBehavior"
+    ],
+    "results": {
+      "__wx__/open-api-redirecting-page": {
+        "found": false,
+        "keys": null
+      },
+      "wx://open-api-redirecting-page": {
+        "found": false,
+        "keys": null
+      },
+      "__wx__/choose-wifi-credential-page": {
+        "found": false,
+        "keys": null
+      },
+      "wx://choose-wifi-credential-page": {
+        "found": false,
+        "keys": null
+      },
+      "__wx__/functional-page": {
+        "found": false,
+        "keys": null
+      }
+    },
+    "_$behaviorList": {
+      "keys": []
+    },
+    "_$pubBehaviorList": {
+      "keys": []
+    },
+    "_$list": {
+      "keys": []
+    },
+    "_$pubList": {
+      "keys": []
+    },
+    "_$using": {
+      "keys": []
+    },
+    "_$importedSpaces": {
+      "keys": [
+        "wx://"
+      ]
+    },
+    "_$listWaiting": {
+      "keys": []
+    },
+    "_$pubListWaiting": {
+      "keys": []
+    },
+    "hooks": {
+      "type": "Object",
+      "keys": []
+    },
+    "_$componentOptions": {
+      "type": "Object",
+      "keys": []
+    },
+    "styleScopeManager": {
+      "type": "te",
+      "keys": []
+    }
+  },
+  "librarySpace": {
+    "envKeys": [
+      "codeSpaceMap",
+      "libSpace",
+      "styleScopeManager",
+      "codeManager",
+      "pages",
+      "appBarManager",
+      "tabBarManager",
+      "randomPageIdCallbacks",
+      "globalUsings",
+      "compatiblePlugins",
+      "markDefAsFinal"
+    ],
+    "envMethods": [
+      "constructor",
+      "getCodeManager",
+      "getLibSpace",
+      "getComponentPath",
+      "createCodeSpace",
+      "getCodeSpace",
+      "getOwnerCodeSpace",
+      "hasCodeSpace",
+      "getComponentSpaceId",
+      "forEachRenderRoot",
+      "forEachSpace",
+      "getAdapterPage",
+      "newAdapterPage",
+      "getPageRenderer",
+      "removeAdapterPage",
+      "getRandomPageIdSync",
+      "getRandomPageId",
+      "getAllPageIds",
+      "isVirtualPage",
+      "getPageStack",
+      "totalStaticConfigCount",
+      "getComponentDomainPath",
+      "setGlobalUsingComponent",
+      "updateGlobalUsingComponent",
+      "getComponentStaticConfig",
+      "startGroupRegister",
+      "endGroupRegister",
+      "setPluginCompatible",
+      "isInnerPage",
+      "isComponentGlassEaselCompatible"
+    ],
+    "csKeys": [
+      "_$env",
+      "id",
+      "_$isMainSpace",
+      "_$isLibSpace",
+      "spaces",
+      "staticConfigMap",
+      "styleScopeNameMap",
+      "compiledTemplateMap",
+      "compiledScripts",
+      "waitingAliasMap",
+      "polyfill",
+      "polyfillInitiator",
+      "targetSubContext",
+      "_$sharedStyleScope",
+      "libStyleScope",
+      "styleIsolationMap",
+      "rawStyleIsolationMap",
+      "_$templateDependencies",
+      "_$codeChunkComponents",
+      "_$codeChunk",
+      "_$codeChunkEnabled",
+      "runtimeGlobals",
+      "_$hasRuntimeGlobal",
+      "_$groupRegisterDepth",
+      "componentPathToAlias",
+      "componentAliasToPath",
+      "pendingComponentAliasRewrite"
+    ],
+    "spaceKeys": [
+      "_$behaviorList",
+      "_$pubBehaviorList",
+      "_$list",
+      "_$pubList",
+      "_$using",
+      "_$importedSpaces",
+      "_$listWaiting",
+      "_$pubListWaiting",
+      "_$groupingListWaiting",
+      "_$componentWaitingListener",
+      "_$allowUnusedNativeNode",
+      "_$sharedStyleScope",
+      "hooks",
+      "_$defaultComponent",
+      "_$componentOptions",
+      "styleScopeManager",
+      "_$id"
+    ],
+    "spaceMethods": [
+      "constructor",
+      "updateComponentOptions",
+      "getComponentOptions",
+      "setSharedStyleScope",
+      "setGlobalUsingComponent",
+      "importSpace",
+      "getComponentByUrl",
+      "getComponentByUrlWithoutDefault",
+      "getComponent",
+      "getDefaultComponent",
+      "isDefaultComponent",
+      "getGlobalUsingComponent",
+      "getBehaviorByUrl",
+      "_$getBehavior",
+      "defineComponent",
+      "defineBehavior",
+      "define",
+      "defineWithMethodCaller",
+      "registerComponent",
+      "_$registerBehavior",
+      "startGroupRegister",
+      "endGroupRegister",
+      "groupRegister",
+      "exportComponent",
+      "getExportedComponent",
+      "getExportedBehavior",
+      "exportBehavior",
+      "_$componentWaitingList",
+      "setComponentWaitingListener",
+      "createComponentByUrl",
+      "defineTraitBehavior"
+    ],
+    "results": {
+      "__wx__/open-api-redirecting-page": {
+        "found": false,
+        "keys": null
+      },
+      "wx://open-api-redirecting-page": {
+        "found": false,
+        "keys": null
+      },
+      "__wx__/choose-wifi-credential-page": {
+        "found": false,
+        "keys": null
+      },
+      "wx://choose-wifi-credential-page": {
+        "found": false,
+        "keys": null
+      },
+      "__wx__/functional-page": {
+        "found": false,
+        "keys": null
+      }
+    },
+    "_$behaviorList": {
+      "keys": []
+    },
+    "_$pubBehaviorList": {
+      "keys": []
+    },
+    "_$list": {
+      "keys": []
+    },
+    "_$pubList": {
+      "keys": []
+    },
+    "_$using": {
+      "keys": []
+    },
+    "_$importedSpaces": {
+      "keys": []
+    },
+    "_$listWaiting": {
+      "keys": []
+    },
+    "_$pubListWaiting": {
+      "keys": []
+    },
+    "hooks": {
+      "type": "Object",
+      "keys": []
+    },
+    "_$componentOptions": {
+      "type": "Object",
+      "keys": []
+    },
+    "styleScopeManager": {
+      "type": "te",
+      "keys": []
+    }
+  }
+}

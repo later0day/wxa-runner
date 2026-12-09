@@ -30,7 +30,11 @@ describe.skipIf(!e2eReady)('compiled pages sharing a registration factory', () =
     const entry = (id: string) =>
       `__wxRoute=${JSON.stringify(id)};__wxRouteBegin=true;__wxAppCurrentFile__=${JSON.stringify(id + '.js')};require(${JSON.stringify(id + '.js')});`;
     // Match phone output: the alias executes before the provider is defined.
-    const sub = builder.getModuleScript(ALIAS + '.js') + entry(ALIAS) + builder.getModuleScript(PROVIDER + '.js') + entry(PROVIDER);
+    const moduleScript = (id: string) =>
+      builder
+        .getModuleScript(id + '.js')
+        .replace(/\}\);\s*$/, `},{isPage:true,isComponent:true,currentFile:${JSON.stringify(id + '.js')}});`);
+    const sub = moduleScript(ALIAS) + entry(ALIAS) + moduleScript(PROVIDER) + entry(PROVIDER);
     const fragment = (id: string) =>
       `<script>document.dispatchEvent(new CustomEvent('generateFuncReady',{detail:{generateFunc:$gwx('./${id}.wxml')}}));</script>`;
     root = createProject({

@@ -232,9 +232,9 @@ try {
             const routes = config.pages.filter(route => rootOf(route) === root && !route.includes('__plugin__/'));
             const file = root === '__APP__' ? 'app-service.js' : root + 'app-service.js';
             const row = { root, checkedAt: new Date().toISOString(), routes: routes.length, target: routes[0], file };
-            let context;
+            let context, opened;
             try {
-              const opened = await open(app);
+              opened = await open(app);
               context = opened.context;
               const page = opened.page;
               row.before = await inspect(page);
@@ -261,7 +261,7 @@ try {
               row.observationCompletedAt = new Date().toISOString();
               row.after = await inspect(page);
               const registration = await page.evaluate(
-                ({ routes, target }) => {
+                ({ routes, target, root }) => {
                   const win = window.__wxaHost.serviceWindow();
                   const sdk = win?.__virtualDOM__;
                   const glass = win?.__glassEaselAdapter__?.getEnv().getCodeSpace('/').getComponentSpace('webview');
@@ -277,18 +277,32 @@ try {
                     }
                   });
                   const current = window.__wxa_test_api__.currentPage();
+                  const components = Object.entries(win.__wxAppCode__ || {})
+                    .filter(([id, config]) => id.startsWith(root) && id.endsWith('.json') && config?.component === true)
+                    .map(([id]) => id.slice(0, -5));
+                  const registeredComponents = components.filter(
+                    id => sdk?.componentExists(id) || glass?.getComponentByUrlWithoutDefault(id, '')
+                  );
                   return {
                     registered,
                     frameworks,
+                    deferred: routes.filter(route => win.__wxaCompiledPageEntries?.has(route)),
+                    components: {
+                      expected: components,
+                      registered: registeredComponents,
+                      missing: components.filter(id => !registeredComponents.includes(id))
+                    },
                     targetFrameworkMatches:
                       frameworks[target] !== 'glass-easel' ||
                       current?.path !== target ||
                       win.__appServiceEngine__.getComponentFramework(current.webviewId) === 'glass-easel'
                   };
                 },
-                { routes, target: row.target }
+                { routes, target: row.target, root: root === '__APP__' ? '' : root }
               );
               row.registered = registration.registered;
+              row.deferredRegistrations = registration.deferred;
+              row.components = registration.components;
               row.registrationFrameworks = registration.frameworks;
               row.targetFrameworkMatches = registration.targetFrameworkMatches;
               row.missingRegistrations = routes.filter(route => !row.registered.includes(route));
@@ -304,8 +318,9 @@ try {
                 !row.after.runtimeErrors.length;
             } catch (error) {
               row.error = redact(error.message);
-              row.pageErrors = error.pageErrors;
-              row.browserExceptions = error.browserExceptions;
+              row.pageErrors = error.pageErrors || (opened && [...opened.errors]);
+              row.browserExceptions = error.browserExceptions || (opened?.browserExceptions && [...opened.browserExceptions]);
+              if (opened) row.after = await inspect(opened.page).catch(() => undefined);
               row.passed = false;
             } finally {
               await context?.close();

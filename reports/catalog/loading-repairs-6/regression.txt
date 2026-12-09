@@ -1,0 +1,17 @@
+The CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.
+
+ RUN  v1.6.1 /root/wxa/wxa-runner
+
+ ✓ tests/unit/compiledFactoryRoutes.test.ts  (1 test) 3ms
+ ✓ tests/unit/compiledChunks.test.ts  (3 tests) 4ms
+ ✓ tests/unit/compiledRequires.test.ts  (7 tests) 25ms
+ ✓ tests/unit/compiledOptions.test.ts  (7 tests) 53ms
+ ✓ tests/e2e/compiledLazyPages.test.ts  (3 tests) 2238ms
+ ✓ tests/e2e/compiledPageAliases.test.ts  (2 tests) 2140ms
+ ✓ tests/e2e/compiledPackage.test.ts  (17 tests) 6004ms
+ ✓ tests/e2e/compiledGlass.test.ts  (2 tests) 2039ms
+
+ Test Files  8 passed (8)
+      Tests  42 passed (42)
+   Start at  23:47:44
+   Duration  10.25s (transform 1.24s, setup 0ms, collect 3.97s, tests 12.51s, environment 1ms, prepare 2.53s)

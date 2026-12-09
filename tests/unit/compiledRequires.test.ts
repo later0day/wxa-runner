@@ -4,7 +4,7 @@ import { compiledScriptScope } from '../../packages/core/src/project/compiledScr
 import { deferCompiledRequires } from '../../packages/core/src/project/compiledRequires';
 
 describe('phone entry registration order', () => {
-  function run(code: string, options: { priority?: string; initializers?: string[] } = {}) {
+  function run(code: string, options: { priority?: string; initializers?: string[]; lazyPages?: string[] } = {}) {
     const scope: any = { __wxaCompiledRequestedModule: options.priority, console, factories: {}, cache: {}, seen: [] };
     scope.define = (id: string, factory: Function) => (scope.factories[id] = factory);
     scope.require = (id: string): any => {
@@ -15,7 +15,7 @@ describe('phone entry registration order', () => {
       scope.factories[id](scope.require, module, module.exports);
       return (scope.cache[id] = module.exports);
     };
-    vm.runInNewContext(compiledScriptScope(deferCompiledRequires(code, options.initializers)), scope);
+    vm.runInNewContext(compiledScriptScope(deferCompiledRequires(code, options.initializers, options.lazyPages)), scope);
     return scope;
   }
   it('forward dependency exists before its first factory executes; Page route is preserved', () => {
@@ -69,5 +69,24 @@ describe('phone entry registration order', () => {
     expect(() => run(code)).toThrow('not initialized');
     expect(run(code, { priority: 'provider' }).seen).toEqual(['provider', 'consumer']);
     expect(run(code, { initializers: ['provider'] }).seen).toEqual(['provider', 'consumer']);
+  });
+  it('retains real failures for a requested lazy page without executing unrelated pages', () => {
+    const result = run(
+      `
+      __wxRoute='part/broken';__wxRouteBegin=true;__wxAppCurrentFile__='part/broken.js';
+      define('part/broken.js',function(){throw new Error('broken page')});require('part/broken.js');
+      __wxRoute='part/good';__wxRouteBegin=true;__wxAppCurrentFile__='part/good.js';
+      define('part/good.js',function(){seen.push([__wxRoute,__wxRouteBegin,__wxAppCurrentFile__])});require('part/good.js');
+      define('helper',function(){seen.push('helper')});require('helper');
+    `,
+      { lazyPages: ['part/broken', 'part/good'] }
+    );
+    expect(result.seen).toEqual(['helper']);
+    result.__wxRoute = 'caller';
+    result.__wxaCompiledPageEntries.get('part/good')();
+    expect(result.seen).toEqual(['helper', ['part/good', true, 'part/good.js']]);
+    expect(result.__wxRoute).toBe('caller');
+    expect(() => result.__wxaCompiledPageEntries.get('part/broken')()).toThrow('broken page');
+    expect(result.__wxRoute).toBe('caller');
   });
 });

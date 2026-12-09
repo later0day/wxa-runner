@@ -49,6 +49,9 @@
         ],
         "mc-one-base-skyline": [
           "mc-one-base-skyline/max-mini-sdk/max-mini-sdk.js"
+        ],
+        "shangou": [
+          "shangou/app.js"
         ]
       },
       "dependencies": {
@@ -60,6 +63,24 @@
         ],
         "hotel-poi-list": [
           "mc-one-base-skyline"
+        ],
+        "sgmsc-sub-main": [
+          "shangou"
+        ],
+        "sgmsc-sub-1": [
+          "shangou"
+        ],
+        "sgmsc-sub-2": [
+          "shangou"
+        ],
+        "sgmsc-sub-3": [
+          "shangou"
+        ],
+        "sgmsc-sub-5": [
+          "shangou"
+        ],
+        "sgmsc-sub-6": [
+          "shangou"
         ]
       },
       "servicePatches": [
@@ -104,7 +125,28 @@
               "to": "\n\"use strict\";exports.__esModule=!0,exports.default=void 0;var e,t=Object.defineProperty,n=new(e=function(){function e(){}return e.prototype.init=function(e,t,n,i,o){this.minaName=e.minaName,this.rcfToken=e.rcfToken,this.sdks=t,this.systemInfo=n,this.page=i,this.component=o},e}(),t(e,\"name\",{value:\"H5Dependence\",configurable:!0}));exports.default=n;require(\"../core/auth.js\");var __wxaZhenguoSDK=require(\"../npm/sdk.js\"),__wxaZhenguoApp=getApp();n.init({minaName:\"wxapp-zhenguo\",rcfToken:require(\"../helpers/rcf.js\").getPerfToken()},{perf:__wxaZhenguoSDK.metrics,lx:__wxaZhenguoSDK.lx,accountSDK:__wxaZhenguoApp.$zhenguo.loginSdk,citySDK:__wxaZhenguoApp.citySDK,owl:__wxaZhenguoSDK.owl,finger:__wxaZhenguoApp.finger,event:__wxaZhenguoSDK.event},null,__wxaZhenguoSDK.metricsPage);\n"
             }
           ]
+        },
+        {
+          "file": "sgmsc-sub-3/app-service.js",
+          "sha256": "df883dc6c424fb46cf39abf310151c817dd5f8e2b567dc462d34424a634fde1c",
+          "replacements": [
+            {
+              "from": "i=require(\"../../../../../../sgmsc-sub-main/mt-app-adaptor.js\").wx;(0,t.withComponent)",
+              "to": "i=require(\"../../../../../../sgmsc-sub-main/adapter/index.js\").BaseContext;(0,t.withComponent)"
+            }
+          ]
         }
+      ],
+      "lazyPageEntries": [
+        "waimai-mt-sub-101",
+        "waimai-mt-sub-1",
+        "sgmsc-sub-main",
+        "sgmsc-sub-1",
+        "sgmsc-sub-2",
+        "sgmsc-sub-3",
+        "sgmsc-sub-5",
+        "sgmsc-sub-6",
+        "hotel-list-sub-packages"
       ]
     },
     "wxeb5d1f826d7998df": {
@@ -192,6 +234,12 @@
             }
           ]
         }
+      ]
+    },
+    "wx9df7443125e6f01a": {
+      "version": "1391",
+      "lazyPageEntries": [
+        "subPages/post"
       ]
     }
   }

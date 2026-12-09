@@ -4,7 +4,7 @@ import path from 'node:path';
 /** Phone packages interleave define() with eager entry require() calls. Register
  * all factories first, then execute those entries in their original route scope.
  * Calls inside factories and calls whose return value is used stay synchronous. */
-export function deferCompiledRequires(code: string, initializers: string[] = []): string {
+export function deferCompiledRequires(code: string, initializers: string[] = [], lazyPages: string[] = []): string {
   let program;
   try {
     program = parse(code, { ecmaVersion: 'latest', allowReturnOutsideFunction: true });
@@ -87,7 +87,9 @@ export function deferCompiledRequires(code: string, initializers: string[] = [])
   });
   for (const [index, entry] of [...entries.entries()].reverse()) {
     const expression = code.slice(entry.start, entry.end).replace(/;\s*$/, '');
-    code = code.slice(0, entry.start) + `__wxaQueueEntry(()=>${expression},${index});` + code.slice(entry.end);
+    const id = (entry.expression as any).arguments[0].value as string;
+    const page = lazyPages.includes(id.replace(/\.js$/, '')) ? id.replace(/\.js$/, '') : null;
+    code = code.slice(0, entry.start) + `__wxaQueueEntry(()=>${expression},${index},${JSON.stringify(page)});` + code.slice(entry.end);
   }
-  return `const __wxaEntries=[];const __wxaInitializers=${JSON.stringify(initializers)};const __wxaPriority=globalThis.__wxaCompiledRequestedModule;const __wxaRoute=()=>({__wxRoute:globalThis.__wxRoute,__wxRouteBegin:globalThis.__wxRouteBegin,__wxAppCurrentFile__:globalThis.__wxAppCurrentFile__});const __wxaQueueEntry=(call,index)=>{if(!__wxaPriority&&!__wxaInitializers.length&&(${firstForwardEntry}<0||index<${firstForwardEntry}))return call();const route=__wxaRoute();__wxaEntries.push(()=>{const previous=__wxaRoute();Object.assign(globalThis,route);try{return call();}finally{Object.assign(globalThis,previous);}});};\n${code}\nfor(const id of [...__wxaInitializers,...(__wxaPriority?[__wxaPriority]:[])])require(id);for(const entry of __wxaEntries)entry();`;
+  return `const __wxaEntries=[];const __wxaInitializers=${JSON.stringify(initializers)};const __wxaPriority=globalThis.__wxaCompiledRequestedModule;const __wxaRoute=()=>({__wxRoute:globalThis.__wxRoute,__wxRouteBegin:globalThis.__wxRouteBegin,__wxAppCurrentFile__:globalThis.__wxAppCurrentFile__});const __wxaQueueEntry=(call,index,page)=>{const route=__wxaRoute();const scoped=()=>{const previous=__wxaRoute();Object.assign(globalThis,route);try{return call();}finally{Object.assign(globalThis,previous);}};if(page){const pages=globalThis.__wxaCompiledPageEntries||(globalThis.__wxaCompiledPageEntries=new Map());pages.set(page,scoped);return;}if(!__wxaPriority&&!__wxaInitializers.length&&(${firstForwardEntry}<0||index<${firstForwardEntry}))return call();__wxaEntries.push(scoped);};\n${code}\nfor(const id of [...__wxaInitializers,...(__wxaPriority?[__wxaPriority]:[])])require(id);for(const entry of __wxaEntries)entry();`;
 }

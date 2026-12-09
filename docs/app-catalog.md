@@ -85,6 +85,10 @@ node scripts/import-app-catalog.mjs /root/wxa/downloads/catalog /root/wxa/apps/c
 
 对交错的 `define` / 顶层 `require`，服务器分析静态依赖，只延后遇到尚未定义依赖的入口及其后续入口；保留此前的 App 初始化，并在执行入口时恢复其页面路由。跨包请求先初始化实际请求的模块，再执行该包其他入口，避免组件早于运行时初始化。
 
+带有 `isPage` / `isComponent` 元信息的工厂使用自己的模块路径注册。一个组件提前引用另一个组件的导出时，被引用组件也按自己的路径注册；执行后恢复调用者上下文，继续使用基础库的缓存和循环依赖处理。
+
+对需要按页面执行的已核对发布包，可配置 `lazyPageEntries: ["分包根路径"]`。注入时定义全部工厂、执行公共模块和组件；清单内的页面入口在导航创建渲染层之前自动执行，并在成功后移出待执行集合。同包未访问页面的异常不会阻断当前页；实际访问该错误页面仍会收到原始异常。未设置此项的包保持原执行方式。此配置不补造空入口页面，也不代表账号业务通过。
+
 原始包存在错误路径或未声明的公共初始化依赖时，可在 `compiledByApp` 配置已核对的同版本修复，例如：
 
 ```json
@@ -123,6 +127,8 @@ WXA_CHROME=/path/to/chrome WXA_CATALOG_URL=http://localhost:3000 node scripts/ch
 
 注册检查分别读取 SDK 的 exparser 和 Glass Easel 注册表，并保存 `registrationFrameworks`。仅有 Glass Easel 定义的目标页还要核对实际路由框架（`targetFrameworkMatches`）；组件虽已注册、路由仍按 exparser 创建的白屏继续判失败。
 
+报告还记录 `deferredRegistrations` 和组件的 `components.expected/registered/missing`。尚未导航的按需页面与真实组件分别列出；原有严格通过判定仍检查全部配置页面和运行错误。导航异常时保留已捕获的浏览器异常及服务层状态，避免只剩一条宿主报错。
+
 通过 `WXA_APP_FILTER=appid` 限定重测应用，`WXA_PACKAGE_FILTER` 限定分包根路径（生成部分报告，不能冒充全应用检查），`WXA_CATALOG_OUTPUT` 指定输出目录；默认输出 `logs/catalog/apps/`。第二个脚本实际点击全部业务切换按钮，验证 appid/路径隔离以及开发者面板、WebSocket 和流量面板。检查脚本发现未支持、白屏或加载失败会以非零状态退出。
 
 对保存的失败清单可用 `WXA_FAILURES_FILE=reports/catalog/failures.json` 逐项复测，并指定独立输出目录，保留完整历史检查。`node scripts/plan-catalog-repairs.mjs` 重新索引各业务真实 `define`，生成 [128 项逐分包修复方案](../reports/catalog/REPAIR_PLAN.md) 与机器可读的 `repair-plan.json`；方案不等于已修复或已验证。
@@ -144,4 +150,4 @@ WXA_CHROME=/path/to/chrome WXA_CATALOG_URL=http://localhost:3000 node scripts/ch
 
 逐项实际画面、剩余阻塞和处理路径见 [小游戏记录](../reports/catalog/GAMES.md)；小程序的失败单元及建议见 [加载失败记录](../reports/catalog/FAILURES.md)。小游戏的开发者入口为加载诊断与流量面板，尚不支持小程序专用的页面树检查器、热更新和 setup 注入。
 
-当前 50 项的逐项源码、真实响应、6 秒复测及民宿初始化部分修复见 [最新排查报告](../reports/catalog/LOADING_REPAIRS_5.md)。[前一轮报告](../reports/catalog/LOADING_REPAIRS_4.md)记录 4 项修复和 264 单元复测；更早的 1512 单元巡检及旧 128 项方案均保留为历史快照。
+当前 50 项的完整复测、逐页执行和组件注册修复见 [最新排查报告](../reports/catalog/LOADING_REPAIRS_6.md)。[第 5 轮报告](../reports/catalog/LOADING_REPAIRS_5.md)保留源码、真实响应及民宿初始化修复；更早的 1512 单元巡检及旧 128 项方案均保留为历史快照。

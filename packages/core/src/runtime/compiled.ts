@@ -153,6 +153,7 @@ export function compiledDefine(win: Window, define: Function, files: string[]): 
   return new Proxy(define, {
     apply(target, receiver, args) {
       const moduleId = String(args[0]);
+      const ownsComponent = args[2]?.isComponent || args[2]?.isPage;
       if (typeof args[1] === 'function') {
         args[1] = new Proxy(args[1], {
           apply(factory, self, params) {
@@ -187,7 +188,21 @@ export function compiledDefine(win: Window, define: Function, files: string[]): 
                 }
               });
             }
-            return Reflect.apply(factory, self, params);
+            if (!ownsComponent) return Reflect.apply(factory, self, params);
+            // A component can be required by another component before its own
+            // eager entry. Register it under its declared file, not the caller.
+            const scope = win as any;
+            const previous = {
+              __wxRoute: scope.__wxRoute,
+              __wxRouteBegin: scope.__wxRouteBegin,
+              __wxAppCurrentFile__: scope.__wxAppCurrentFile__
+            };
+            Object.assign(scope, { __wxRoute: moduleId.replace(/\.js$/, ''), __wxRouteBegin: true, __wxAppCurrentFile__: moduleId });
+            try {
+              return Reflect.apply(factory, self, params);
+            } finally {
+              Object.assign(scope, previous);
+            }
           }
         });
       }

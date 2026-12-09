@@ -21,6 +21,9 @@ describe('versioned compiled build repairs', () => {
   it('requires actual declared dependency packages', () => {
     expect(() => new CompiledAppBuilder(new MiniProgram(root), { dependencies: { part: ['absent'] } })).toThrow('未声明分包');
   });
+  it('rejects unknown packages for lazy page entries', () => {
+    expect(() => new CompiledAppBuilder(new MiniProgram(root), { lazyPageEntries: ['absent'] })).toThrow('未声明分包');
+  });
   it('requires real module definitions for alias targets, not similar basenames', () => {
     expect(() => new CompiledAppBuilder(new MiniProgram(root), { moduleAliases: { 'old.js': 'missing/value.js' } })).toThrow(
       '没有真实模块定义'

@@ -1,0 +1,207 @@
+{
+  "checkedAt": "2026-12-09T15:46:16.258Z",
+  "appid": "wx92916b3adca84096",
+  "name": "小象超市",
+  "version": "704",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packageFilter": "hotStartupSecond",
+  "selectionFile": null,
+  "observationMs": 6000,
+  "packages": [
+    {
+      "root": "asyncPackages/hotStartupSecond/",
+      "checkedAt": "2026-12-09T15:46:21.837Z",
+      "routes": 1,
+      "target": "asyncPackages/hotStartupSecond/pages/empty/index",
+      "file": "asyncPackages/hotStartupSecond/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "asyncPackages/coldStartupSecond/app-service.js",
+          "asyncMPE/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "定位中...\n搜索\n搜索",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "observationStartedAt": "2026-12-09T15:46:23.655Z",
+      "observationCompletedAt": "2026-12-09T15:46:29.655Z",
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "asyncPackages/hotStartupSecond/pages/empty/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "componentFramework": "exparser",
+        "loaded": [
+          "app-service.js",
+          "asyncPackages/coldStartupSecond/app-service.js",
+          "asyncMPE/app-service.js",
+          "asyncPackages/hotStartupSecond/app-service.js",
+          "asyncPackages/hotStartup/app-service.js",
+          "asyncPackages/coldStartup/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "registered": [],
+      "deferredRegistrations": [],
+      "components": {
+        "expected": [
+          "asyncPackages/hotStartupSecond/0004",
+          "asyncPackages/hotStartupSecond/11e6",
+          "asyncPackages/hotStartupSecond/17f3",
+          "asyncPackages/hotStartupSecond/18ff",
+          "asyncPackages/hotStartupSecond/1a94",
+          "asyncPackages/hotStartupSecond/2786",
+          "asyncPackages/hotStartupSecond/28f5",
+          "asyncPackages/hotStartupSecond/29df",
+          "asyncPackages/hotStartupSecond/3423",
+          "asyncPackages/hotStartupSecond/39d0",
+          "asyncPackages/hotStartupSecond/3e99",
+          "asyncPackages/hotStartupSecond/4138",
+          "asyncPackages/hotStartupSecond/4df1",
+          "asyncPackages/hotStartupSecond/55c7",
+          "asyncPackages/hotStartupSecond/5a73",
+          "asyncPackages/hotStartupSecond/5f13",
+          "asyncPackages/hotStartupSecond/6253",
+          "asyncPackages/hotStartupSecond/699e",
+          "asyncPackages/hotStartupSecond/731e",
+          "asyncPackages/hotStartupSecond/7650",
+          "asyncPackages/hotStartupSecond/7667",
+          "asyncPackages/hotStartupSecond/7825",
+          "asyncPackages/hotStartupSecond/8a17",
+          "asyncPackages/hotStartupSecond/8f41",
+          "asyncPackages/hotStartupSecond/935b",
+          "asyncPackages/hotStartupSecond/aaf5",
+          "asyncPackages/hotStartupSecond/ab59",
+          "asyncPackages/hotStartupSecond/ace5",
+          "asyncPackages/hotStartupSecond/b1f5",
+          "asyncPackages/hotStartupSecond/c2a9",
+          "asyncPackages/hotStartupSecond/cb58",
+          "asyncPackages/hotStartupSecond/cb87",
+          "asyncPackages/hotStartupSecond/cda1",
+          "asyncPackages/hotStartupSecond/d539",
+          "asyncPackages/hotStartupSecond/db7b",
+          "asyncPackages/hotStartupSecond/db96",
+          "asyncPackages/hotStartupSecond/dce0",
+          "asyncPackages/hotStartupSecond/de23",
+          "asyncPackages/hotStartupSecond/e0a1",
+          "asyncPackages/hotStartupSecond/e6c7",
+          "asyncPackages/hotStartupSecond/e7fd",
+          "asyncPackages/hotStartupSecond/ec6b",
+          "asyncPackages/hotStartupSecond/f397",
+          "asyncPackages/hotStartupSecond/fa41"
+        ],
+        "registered": [
+          "asyncPackages/hotStartupSecond/0004",
+          "asyncPackages/hotStartupSecond/11e6",
+          "asyncPackages/hotStartupSecond/17f3",
+          "asyncPackages/hotStartupSecond/18ff",
+          "asyncPackages/hotStartupSecond/1a94",
+          "asyncPackages/hotStartupSecond/2786",
+          "asyncPackages/hotStartupSecond/28f5",
+          "asyncPackages/hotStartupSecond/29df",
+          "asyncPackages/hotStartupSecond/3423",
+          "asyncPackages/hotStartupSecond/39d0",
+          "asyncPackages/hotStartupSecond/3e99",
+          "asyncPackages/hotStartupSecond/4138",
+          "asyncPackages/hotStartupSecond/4df1",
+          "asyncPackages/hotStartupSecond/55c7",
+          "asyncPackages/hotStartupSecond/5a73",
+          "asyncPackages/hotStartupSecond/5f13",
+          "asyncPackages/hotStartupSecond/6253",
+          "asyncPackages/hotStartupSecond/699e",
+          "asyncPackages/hotStartupSecond/731e",
+          "asyncPackages/hotStartupSecond/7650",
+          "asyncPackages/hotStartupSecond/7667",
+          "asyncPackages/hotStartupSecond/7825",
+          "asyncPackages/hotStartupSecond/8a17",
+          "asyncPackages/hotStartupSecond/8f41",
+          "asyncPackages/hotStartupSecond/935b",
+          "asyncPackages/hotStartupSecond/aaf5",
+          "asyncPackages/hotStartupSecond/ab59",
+          "asyncPackages/hotStartupSecond/ace5",
+          "asyncPackages/hotStartupSecond/b1f5",
+          "asyncPackages/hotStartupSecond/c2a9",
+          "asyncPackages/hotStartupSecond/cb58",
+          "asyncPackages/hotStartupSecond/cb87",
+          "asyncPackages/hotStartupSecond/cda1",
+          "asyncPackages/hotStartupSecond/d539",
+          "asyncPackages/hotStartupSecond/db7b",
+          "asyncPackages/hotStartupSecond/db96",
+          "asyncPackages/hotStartupSecond/dce0",
+          "asyncPackages/hotStartupSecond/de23",
+          "asyncPackages/hotStartupSecond/e0a1",
+          "asyncPackages/hotStartupSecond/e6c7",
+          "asyncPackages/hotStartupSecond/e7fd",
+          "asyncPackages/hotStartupSecond/ec6b",
+          "asyncPackages/hotStartupSecond/f397",
+          "asyncPackages/hotStartupSecond/fa41"
+        ],
+        "missing": []
+      },
+      "registrationFrameworks": {
+        "asyncPackages/hotStartupSecond/pages/empty/index": null
+      },
+      "targetFrameworkMatches": true,
+      "missingRegistrations": [
+        "asyncPackages/hotStartupSecond/pages/empty/index"
+      ],
+      "pageErrors": [],
+      "passed": false
+    }
+  ],
+  "inventory": {
+    "pages": 160,
+    "subpackages": 75,
+    "serviceFiles": 76,
+    "frameFiles": 76,
+    "missingTemplates": [],
+    "plugins": []
+  },
+  "startup": {
+    "current": {
+      "webviewId": 1,
+      "path": "pages/index/index",
+      "query": {},
+      "frameName": "wxa-webview-1"
+    },
+    "componentFramework": "exparser",
+    "loaded": [
+      "app-service.js",
+      "asyncPackages/coldStartupSecond/app-service.js",
+      "asyncMPE/app-service.js",
+      "asyncPackages/hotStartup/app-service.js",
+      "asyncPackages/coldStartup/app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "定位中...\n搜索\n搜索",
+    "visibleMedia": 0,
+    "runtimeErrors": [],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 312,
+    "checked": 312,
+    "passed": 312,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T15:46:29.674Z"
+}
