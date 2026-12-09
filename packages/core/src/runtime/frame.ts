@@ -189,6 +189,7 @@ function createBridge(): FrameBridge & Record<string, unknown> {
       try {
         listener(data, id);
       } catch (error) {
+        host.reportError(kind, webviewId, error);
         console.error(`[wxa-runner] ${event} 处理出错`, error);
       }
     }

@@ -407,6 +407,17 @@ export class Host implements HostApi {
       return this.tabPages.get(path)!;
     }
 
+    // 源码项目已注册全部页面；发布包仅加载了启动入口。
+    // 原生路由直接进分包时也要先注册页面，不能依赖业务事先调用 require.async。
+    const compiled = this.info.wxConfig.__wxaCompiled;
+    if (compiled) {
+      const roots = (compiled.serviceFiles as string[])
+        .map(file => file.slice(0, file.lastIndexOf('/') + 1))
+        .filter(prefix => path.startsWith(prefix))
+        .map(prefix => prefix || '__APP__');
+      injectCompiledPackages(this.serviceWindow()!, roots, compiled.serviceFiles);
+    }
+
     const page = new PageView(
       this.nextWebviewId++,
       path,

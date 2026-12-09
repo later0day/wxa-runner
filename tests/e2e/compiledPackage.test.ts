@@ -133,6 +133,16 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
     expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
   });
 
+  it('未先调用 require.async 时也能从主包导航到分包页面', async () => {
+    await runner.open('/');
+    expect(await runner.page.evaluate(url => window.__wxa_test_api__.navigateTo(url), '/' + DETAIL)).toMatchObject({
+      errMsg: 'navigateTo:ok'
+    });
+    const current = (await runner.page.evaluate(() => window.__wxa_test_api__.currentPage()))!;
+    await expectText(runner.page.frame({ name: current.frameName })!, '#detail', 'compiled detail');
+    expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
+  });
+
   it('require.async 真正注入分包，分包页面可导航', async () => {
     const frame = await runner.open('/');
     await frame.click('#load');

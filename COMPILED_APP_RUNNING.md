@@ -72,7 +72,7 @@ with tarfile.open(root / 'full.tar.gz', 'r:gz') as archive:
 
 包内使用 Skyline 的页面切换为 WebView 预览，继续使用随包提供的模板。这不等同于微信原生 Skyline 的行为；动画、原生组件和所有 527 个页面尚未逐页验证。当前发布包入口用于 `dev` 预览，未验证热更新或 wxapack 导出。发布包 Worker 已补齐加载，并验证包内酒店压缩 Worker 的实际返回。
 
-- 完整 Vitest：87 个文件、1103 项通过，0 失败、0 跳过。日志 `logs/compiled-regression.log`。
+- 首次导入后完整 Vitest：87 个文件、1103 项通过，0 失败、0 跳过。日志 `logs/compiled-regression.log`。
 - 发布包浏览器 E2E 扩展为 6 项，另覆盖未配置 code 时明确失败、自定义登录覆盖、缺少 workers 配置时的编译 Worker 加载与模块通信。
 - 新增导入边界：6 项通过，覆盖输出目录保护、包内及 manifest 越界、失败清理、缺失页面。
 - 新增批量缓存单元验证：1 项通过。
@@ -86,6 +86,8 @@ pnpm test:miniapp
 WXA_TARGET_URL=http://localhost:3000 pnpm test:miniapp
 # 酒店城市页停留 30 秒，断言请求稳定、无假 code 请求、包内 Worker 实际压缩可用
 pnpm test:miniapp:stability
+# 必须通过首页真实点击进入城市页，并验证选城返回、再次进入
+pnpm test:miniapp:navigation
 ```
 
 ## 登录和剩余限制
@@ -93,6 +95,8 @@ pnpm test:miniapp:stability
 “缺少开发者票据”来自原有 `--devtools-login` 通道，它借微信开发者工具的登录凭证向微信取 code、下载插件。当前启动命令没有开启该通道，票据不再是启动前提。发布包预览的 `wx.login`、`wx.checkSession` 在未配置 code 来源时明确失败，不再生成 mock code。源码示例的默认 mock 行为保留。新版 SDK 的原生 `refreshSession` 也经过同一套 checkSession 覆盖，避免错误地返回会话有效。
 
 用户指定后续由独立 API 接收 `wxid + appid` 返回 code；本次未连接该接口，也未把 mock code 当作真实登录通过。真实手机号、服务市场、账号授权及购买流程尚未验证。
+
+备份仍缺少 3 个声明插件的缓存：WechatSI、contactPlugin、wx-invoice。已导入 7 个插件的代码可加载，不代表它们的在线授权、全部组件或服务调用已验证。当前点击检查还记录到 getScreenRecordingState、getBackgroundFetchData、getConnectedWifi、getLocalIPAddress 四个未实现的原生接口提示；这些不是基础库缺失。
 
 ## 请求循环修复
 
@@ -106,4 +110,14 @@ pnpm test:miniapp:stability
 
 修复后的 8 步点击复测仍可切换全部展示页、打开检查器和流量按钮；进入账号/订单相关页面会记录 `get unionid fail`，真实账号业务仍待 code 接入。该错误也保留在报告的 `navigationSmoke.runtimeErrors` 中。
 
-备份仍缺少 3 个声明插件的缓存：WechatSI、contactPlugin、wx-invoice。已导入 7 个插件的代码可加载，不代表它们的在线授权、全部组件或服务调用已验证。当前点击检查还记录到 getScreenRecordingState、getBackgroundFetchData、getConnectedWifi、getLocalIPAddress 四个未实现的原生接口提示；这些不是基础库缺失。
+## 酒店城市页点击进入时白屏
+
+2026-12-09 后续复现用户实际操作：首页 → 酒店 → 北京城市入口。页面 URL 的 `__routeIndex__=3`，渲染层正文为空，控制台出现 `vdSyncBatch … Cannot read properties of undefined (reading 'setChanges')`。相同 URL 在新会话直接打开可以正常显示；此前的直达停留检查没有覆盖这个入口路径。
+
+发布包构建只给首次启动页面预加载分包逻辑。后续从主包跳转到尚未加载的分包时，渲染层已经加载，但逻辑层缺少该页面的注册。现在 `Host.openPage` 在创建页面前按目标路径注入对应分包逻辑，使用已加载集合去重。该入口同时用于 navigateTo、redirectTo、reLaunch 和 switchTab；源码项目的构建方式无需此注入。
+
+新增未预先调用 require.async 的分包导航 E2E：修复前超时失败，修复后通过。同时修复桥接消息异常只打印到控制台的问题，渲染消息处理异常现在会记录到 `errors()` 并转发到终端，新增对应 E2E。
+
+真实点击脚本 `pnpm test:miniapp:navigation` 已验证：首页进入城市页 → 可见的热门城市列表 → 选择上海返回酒店面板 → 再次进入 → 选择深圳返回。断言包含可见布局、页面路由、选中城市更新和渲染错误记录；不能只检查地址或 DOM 中存在“北京”文字。修复后直达检查也改成检查可见城市列表。复现及复测记录见 `reports/compiled-app/city-navigation-2026-12-09.json`，截图位于 `logs/miniapp/city-navigation-北京.png`、`logs/miniapp/city-navigation-上海.png`。
+
+本次修复后的全量回归：87 个测试文件、1107 项全部通过，0 失败、0 跳过；包含 7 项发布包 E2E 和 10 项测试 API E2E。构建、lint 通过。日志见 `logs/white-screen/regression.log`；1107 项是运行器回归，不能据此把全部业务页或真实账号业务标为已验证。

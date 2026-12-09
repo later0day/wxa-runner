@@ -63,7 +63,8 @@ try {
   const current = await page.evaluate(() => window.__wxa_test_api__.currentPage());
   assert.equal(current.path, path);
   const frame = page.frame({ name: current.frameName });
-  assert.ok((await frame.locator('body').innerText()).includes('北京'), '城市列表未渲染');
+  await frame.getByText('热门城市', { exact: true }).filter({ visible: true }).first().waitFor({ state: 'visible' });
+  await frame.getByText('北京', { exact: true }).filter({ visible: true }).first().waitFor({ state: 'visible' });
 
   // 调用包内真实压缩 Worker，与业务页面走同一套基础库和 Worker 入口。
   const worker = await page.evaluate(

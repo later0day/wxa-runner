@@ -100,6 +100,23 @@ describe.skipIf(!e2eReady)('测试 API：读取页面与请求', () => {
   const send = (url: string, data: object) =>
     runner.page.evaluate(([u, d]) => window.__wxa_test_api__.callPageMethod('send', u, d), [url, data] as const) as Promise<any>;
 
+  it('渲染层消息处理抛错会记入 errors，不再只有控制台输出', async () => {
+    const frame = await runner.open('/');
+    await frame.evaluate(() => {
+      (window as any).__wxaBridge.on('wxa-render-error-test', () => {
+        throw new Error('渲染消息处理失败');
+      });
+    });
+    await runner.page.evaluate(() => {
+      const current = window.__wxa_test_api__.currentPage()!;
+      (window as any).__wxaHost.emitToWebview(current.webviewId, 'wxa-render-error-test', {});
+    });
+    await runner.page.waitForFunction(() => window.__wxa_test_api__.errors().some(error => error.message === '渲染消息处理失败'));
+    expect(
+      await runner.page.evaluate(() => window.__wxa_test_api__.errors().filter(error => error.message === '渲染消息处理失败'))
+    ).toMatchObject([{ kind: 'webview', message: '渲染消息处理失败' }]);
+  });
+
   it('测试读到当前页的 data，跳转后读到新页面的；传路径时读页面栈里的那一页', async () => {
     const { page } = runner;
     await runner.open('/?path=pages/index/index');
@@ -108,7 +125,10 @@ describe.skipIf(!e2eReady)('测试 API：读取页面与请求', () => {
     await page.evaluate(() => window.__wxa_test_api__.navigateTo('/pages/detail/detail?id=7'));
     await page.waitForFunction(() => window.__wxa_test_api__.pageData()?.id === '7');
     expect(await page.evaluate(() => window.__wxa_test_api__.pageData())).toEqual({ id: '7' });
-    expect(await page.evaluate(() => window.__wxa_test_api__.pageData('pages/index/index'))).toEqual({ count: 0, user: { name: 'Tom', tags: [] } });
+    expect(await page.evaluate(() => window.__wxa_test_api__.pageData('pages/index/index'))).toEqual({
+      count: 0,
+      user: { name: 'Tom', tags: [] }
+    });
     expect(await page.evaluate(() => window.__wxa_test_api__.pageData('/pages/missing/missing'))).toBeNull();
   });
 

@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-09",
+  "appid": "wx336dcaf6a1ecf632",
+  "appVersion": "965",
+  "runnerVersion": "0.11.0",
+  "baseLibVersion": "3.18.2",
+  "before": {
+    "steps": [
+      "首页",
+      "酒店",
+      "北京城市入口"
+    ],
+    "path": "page/hotel/pages/sky/sugs/index",
+    "query": {
+      "__method__": "push",
+      "__preloadType__": "1",
+      "__referer__": "page%2Fhome%2Findex%2Findex",
+      "__routeIndex__": "3",
+      "ch": "city",
+      "cityId": "0101",
+      "cityName": "%E5%8C%97%E4%BA%AC",
+      "isListV2": "1",
+      "isOutLand": "0",
+      "isSkyline": "true",
+      "isgat": "0",
+      "showTab": "true",
+      "sourceType": "city",
+      "type": "0"
+    },
+    "bodyText": "",
+    "consoleError": "[wxa-runner] vdSyncBatch 处理出错 TypeError: Cannot read properties of undefined (reading 'setChanges')",
+    "runtimeErrors": [],
+    "runtimeErrorsExplanation": "桥接消息异常此前只写入控制台，因此 errors() 为空并不能证明渲染成功。",
+    "directLaunchRendered": true,
+    "log": "logs/white-screen/probe-nav-visible.log",
+    "regression": {
+      "test": "未先调用 require.async 时也能从主包导航到分包页面",
+      "failed": 1,
+      "passed": 6,
+      "log": "logs/white-screen/compiled-before.log"
+    }
+  },
+  "fix": [
+    "Host.openPage 在创建页面前同步注入目标路径对应的发布包逻辑，复用已加载集合去重。",
+    "桥接消息处理异常记录至 Host.errors()，使渲染失败可被测试 API 检测。",
+    "新增真实点击导航脚本；停留检查改用可见城市列表断言。"
+  ],
+  "after": {
+    "navigation": {
+      "checkedAt": "2026-12-09T03:16:36.026Z",
+      "origin": "http://localhost:3000",
+      "appid": "wx336dcaf6a1ecf632",
+      "baseLibVersion": "3.18.2",
+      "checks": [
+        {
+          "scenario": "首页点击进入城市分包",
+          "path": "page/hotel/pages/sky/sugs/index",
+          "query": {
+            "__method__": "push",
+            "__preloadType__": "1",
+            "__referer__": "page%2Fhome%2Findex%2Findex",
+            "__routeIndex__": "3",
+            "ch": "city",
+            "cityId": "0101",
+            "cityName": "%E5%8C%97%E4%BA%AC",
+            "isListV2": "1",
+            "isOutLand": "0",
+            "isSkyline": "true",
+            "isgat": "0",
+            "showTab": "true",
+            "sourceType": "city",
+            "type": "0"
+          },
+          "passed": true
+        },
+        {
+          "scenario": "选择上海并返回酒店面板",
+          "path": "page/home/index/index",
+          "passed": true
+        },
+        {
+          "scenario": "选城返回后再次进入",
+          "path": "page/hotel/pages/sky/sugs/index",
+          "query": {
+            "__method__": "push",
+            "__preloadType__": "1",
+            "__referer__": "page%2Fhome%2Findex%2Findex",
+            "__routeIndex__": "7",
+            "ch": "city",
+            "cityId": "0201",
+            "cityName": "%E4%B8%8A%E6%B5%B7",
+            "isListV2": "1",
+            "isOutLand": "0",
+            "isSkyline": "true",
+            "isgat": "0",
+            "showTab": "true",
+            "sourceType": "city",
+            "type": "0"
+          },
+          "passed": true
+        },
+        {
+          "scenario": "选择深圳并返回酒店面板",
+          "path": "page/home/index/index",
+          "passed": true
+        }
+      ],
+      "renderErrors": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    "screenshots": [
+      "logs/miniapp/city-navigation-北京.png",
+      "logs/miniapp/city-navigation-上海.png"
+    ],
+    "directLaunchStability": {
+      "checkedAt": "2026-12-09T03:19:03.277Z",
+      "origin": "http://localhost:3000",
+      "entryStatus": 200,
+      "appid": "wx336dcaf6a1ecf632",
+      "baseLibVersion": "3.18.2",
+      "path": "page/hotel/pages/sky/sugs/index",
+      "observationSeconds": 30,
+      "samples": [
+        {
+          "seconds": 5,
+          "requests": 26
+        },
+        {
+          "seconds": 10,
+          "requests": 27
+        },
+        {
+          "seconds": 15,
+          "requests": 27
+        },
+        {
+          "seconds": 20,
+          "requests": 27
+        },
+        {
+          "seconds": 25,
+          "requests": 27
+        },
+        {
+          "seconds": 30,
+          "requests": 27
+        }
+      ],
+      "requestsByEndpoint": {
+        "https://wx.17u.cn/wireless/monitor/wx/common/compressevent": 6,
+        "https://wx.17u.cn/homemarketapi/aggregator/index": 1,
+        "https://xlog.elong.com/log/batch": 2,
+        "https://wx.17u.cn/wireless/monitor/wx/common/compresspageview": 1,
+        "https://quic-xlog-txy.elong.com/log/xcx": 1,
+        "https://quic-hotel.17u.cn/api/sub/flow/hotconfig/global": 2,
+        "https://xlog.elong.com/log/xcx": 1,
+        "https://quic-hotel.17u.cn/api/sub/flow/sugs/intelligentRecommend": 1,
+        "https://quic-hotel.17u.cn/api/sub/flow/city/all": 1,
+        "https://quic-hotel.17u.cn/api/sub/flow/city/letters": 1,
+        "https://quic-hotel.17u.cn/api/sub/flow/city/letterIdx": 1,
+        "https://quic-hotel.17u.cn/api/sub/flow/sug/secondpages": 1,
+        "https://quic-hotel.17u.cn/api/sub/flow/city/hot": 2,
+        "https://quic-hotel.17u.cn/api/sub/flow/city/continent": 1,
+        "https://quic-hotel.17u.cn/api/main/flow/hotel/sugrely": 1,
+        "https://quic-hotel.17u.cn/api/main/flow/map/mixpoi": 1,
+        "https://quic-hotel.17u.cn/api/main/flow/application/env": 1,
+        "https://wx.17u.cn/trendapi/wxstart": 1,
+        "https://quic-hotel.17u.cn/api/sub/flow/sugs/nearby-poi": 1
+      },
+      "lateRequests": 0,
+      "worker": {
+        "passed": true,
+        "dataLen": 20,
+        "compressedDataLen": 36
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "resourceErrors": [
+        {
+          "url": "http://localhost:3000/saaa_config.json",
+          "status": 404
+        }
+      ],
+      "consoleErrors": [
+        "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    "regression": {
+      "command": "WXA_CHROME=/root/.cache/ms-playwright/chromium-1248/chrome-linux64/chrome pnpm exec vitest run --reporter=default",
+      "filesPassed": 87,
+      "testsPassed": 1107,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 214.31,
+      "log": "logs/white-screen/regression.log"
+    },
+    "checks": {
+      "build": "passed",
+      "lint": "passed",
+      "compiledPackageE2E": "7 passed",
+      "testApiE2E": "10 passed"
+    }
+  },
+  "scope": [
+    "真实小程序复测为首页进入城市页、选择上海返回、再次进入并选择深圳返回。",
+    "1107 项为运行器全量回归，不代表全部 527 个业务页面逐页通过。",
+    "已知云开发初始化错误和 saaa_config.json 404 保留在停留检查结果中；本次定位的白屏由未注册分包页面触发。",
+    "真实账号登录、手机号、服务市场及线上插件授权仍未实测，后续接入独立 code API。"
+  ]
+}
