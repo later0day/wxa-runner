@@ -2,6 +2,7 @@
 export function installTrafficPanel() {
   const createElement = document.createElement.bind(document);
   const records = new Map<number, any>();
+  const buttons = new Map<number, HTMLButtonElement>();
   let selected: number | undefined;
   const panel = createElement('section');
   panel.setAttribute('aria-label', '网络流量');
@@ -16,11 +17,17 @@ export function installTrafficPanel() {
   toggle.textContent = '网络流量 (0)';
   toggle.onclick = () => {
     panel.hidden = !panel.hidden;
+    if (!panel.hidden) render();
+    else {
+      list.replaceChildren();
+      buttons.clear();
+    }
   };
   document.body.append(panel, toggle);
   const list = panel.querySelector('.wxa-traffic-list')!;
   const filter = panel.querySelector('input')!;
   const details = panel.querySelector('pre')!;
+  let shown: any;
   const format = (value: unknown): string => {
     if (typeof value === 'string') {
       try {
@@ -34,29 +41,47 @@ export function installTrafficPanel() {
   };
   function render() {
     toggle.textContent = `网络流量 (${records.size})`;
-    list.replaceChildren();
+    // 请求仍然记录；关闭面板时不为每条请求反复创建最多 500 行 DOM。
+    if (panel.hidden) return;
+    const visible = new Set<number>();
+    let previous: Element | null = null;
     for (const row of records.values()) {
       if (!`${row.method} ${row.url}`.toLowerCase().includes(filter.value.toLowerCase())) continue;
-      const button = createElement('button');
-      button.className = 'wxa-traffic-row';
+      visible.add(row.id);
+      let button = buttons.get(row.id);
+      if (!button) {
+        button = createElement('button');
+        button.className = 'wxa-traffic-row';
+        for (let i = 0; i < 4; i++) button.append(createElement('span'));
+        button.onclick = () => {
+          selected = row.id;
+          render();
+        };
+        buttons.set(row.id, button);
+      }
+      if (!button.parentNode || button.previousElementSibling !== previous)
+        list.insertBefore(button, previous ? previous.nextSibling : list.firstChild);
+      previous = button;
       button.setAttribute('aria-selected', String(selected === row.id));
-      for (const value of [
+      const values = [
         row.method,
         row.degraded ? '已降级' : (row.statusCode ?? (row.state === 'fail' ? '失败' : '…')),
         row.url,
         row.duration === undefined ? '' : `${row.duration}ms`
-      ]) {
-        const span = createElement('span');
-        span.textContent = String(value);
-        button.append(span);
-      }
-      button.onclick = () => {
-        selected = row.id;
-        render();
-      };
-      list.append(button);
+      ];
+      values.forEach((value, index) => {
+        const span = button!.children[index];
+        if (span.textContent !== String(value)) span.textContent = String(value);
+      });
+    }
+    for (const [id, button] of buttons) {
+      if (visible.has(id)) continue;
+      button.remove();
+      buttons.delete(id);
     }
     const row = selected === undefined ? undefined : records.get(selected);
+    if (shown === row) return;
+    shown = row;
     details.textContent = row
       ? `${row.method} ${row.url}\n${row.degraded ? '非 HTTP 传输已禁用，等待业务自身 HTTP 回退' : row.routedBy ? 'Mock: ' + row.routedBy : '真实请求'}\n\n请求头\n${format(row.header)}\n\n请求体\n${format(row.data)}\n\n响应头\n${format(row.responseHeader)}\n\n响应体\n${format(row.error ?? row.response ?? '等待响应…')}`
       : '选择请求查看详情。记录最近 500 条 wx.request，刷新后清空。';

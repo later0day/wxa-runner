@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-09T17:13:26.295Z",
+  "origin": "http://localhost:3000",
+  "heapLimitMb": 256,
+  "crashed": true,
+  "scope": "工作台切换、应用身份、当前画面信号、流量面板；不代表每个业务流程全部通过",
+  "rounds": 3,
+  "expectedSwitches": 117,
+  "total": 14,
+  "switchPassed": 13,
+  "withoutCurrentScreenContent": [
+    {
+      "appid": "wx2672757b4553d5d7",
+      "name": "快团团",
+      "status": "已启动 · 当前页面为空"
+    }
+  ],
+  "inspectorPassed": false,
+  "browsingPassed": false,
+  "completed": false
+}

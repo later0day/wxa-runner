@@ -1,6 +1,7 @@
 import fs from 'fs';
 import http from 'http';
 import { AddressInfo } from 'net';
+import { gunzipSync } from 'zlib';
 import { chromium, Browser, Page } from 'playwright';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { CatalogServer } from '../../packages/core/src/server/CatalogServer';
@@ -31,13 +32,15 @@ describe.skipIf(!e2eReady)('业务快切：应用路径隔离和统一 code API'
       projects.push(
         createProject({
           'project.config.json': { appid },
-          'app.json': { pages: ['pages/index/index', 'part/detail/detail'], workers: 'workers' },
+          'app.json': { pages: ['pages/index/index', 'part/detail/detail', 'blank/empty'], workers: 'workers' },
           'app.js': 'App({});',
           'value.txt': 'asset-' + index,
           'pages/index/index.wxml': '<view id="business">{{name}}</view><view id="code">{{code}}</view><view id="result">{{result}}</view>',
           'pages/index/index.js': `Page({data:{name:'business-${index}',code:'',result:''},login(){return new Promise(resolve=>wx.login({complete:r=>{this.setData({code:r.code||r.errMsg});resolve(r)}}))},store(value){wx.setStorageSync('shared-key',value)},read(){return wx.getStorageSync('shared-key')},files(){const fs=wx.getFileSystemManager(),p=wx.env.USER_DATA_PATH+'/catalog.txt';fs.writeFileSync(p,'file-${index}','utf8');return fs.readFileSync(p,'utf8')},asset(){return new Promise(resolve=>wx.getFileSystemManager().readFile({filePath:'/value.txt',encoding:'utf8',success:r=>resolve(r.data),fail:resolve}))},worker(){return new Promise(resolve=>{const w=wx.createWorker('workers/index.js');w.onMessage(r=>{w.terminate();resolve(r)});w.postMessage(21)})}});`,
           'part/detail/detail.wxml': '<view id="detail">detail-' + index + '</view>',
           'part/detail/detail.js': 'Page({});',
+          'blank/empty.wxml': '<view></view>',
+          'blank/empty.js': 'Page({});',
           'workers/index.js': 'worker.onMessage(value=>worker.postMessage(value*2));'
         })
       );
@@ -48,6 +51,7 @@ describe.skipIf(!e2eReady)('业务快切：应用路径隔离和统一 code API'
         apps: ids.map((appid, index) => ({ appid, name: '业务 ' + index, projectPath: projects[index], state: 'ready', pages: 2 }))
       },
       port: 0,
+      runtimeDir: process.env.WXA_RUNTIME_DIR,
       baseLibVersion: '3.18.2',
       networkTransport: 'http-only',
       codeApi: { url: `http://127.0.0.1:${(upstream.address() as AddressInfo).port}/login`, headers: { Authorization: 'fixture-secret' } },
@@ -84,8 +88,13 @@ describe.skipIf(!e2eReady)('业务快切：应用路径隔离和统一 code API'
     await new Promise<void>(resolve => upstream?.close(() => resolve()));
     projects.forEach(project => fs.rmSync(project, { recursive: true, force: true }));
   });
-  const ready = async () => {
-    await page.waitForFunction(() => document.getElementById('status')?.textContent === '已启动');
+  const ready = async (appid?: string) => {
+    await page.waitForFunction(
+      id =>
+        document.getElementById('status')?.textContent === '已启动' &&
+        (!id || document.getElementById('identity')?.textContent.startsWith(id)),
+      appid
+    );
     const host = page.frameLocator('#preview');
     await host.locator('iframe[data-current]').waitFor();
     return page.frames().find(frame => frame.name() === 'wxa-webview-1')!;
@@ -94,6 +103,9 @@ describe.skipIf(!e2eReady)('业务快切：应用路径隔离和统一 code API'
   it('点击业务切换和切回；数据按 appid 隔离，旧标签不串包', async () => {
     await page.goto(base + '/?app=' + ids[0]);
     await expectText(await ready(), '#business', 'business-0');
+    await page.evaluate(() => {
+      (window as any).__oldWorkbench = true;
+    });
     const frame = page.frameLocator('#preview');
     await frame.locator('body').evaluate(() => (window as any).__wxa_test_api__.callPageMethod('store', 'saved-in-first'));
     const other = await page.context().newPage();
@@ -101,11 +113,12 @@ describe.skipIf(!e2eReady)('业务快切：应用路径隔离和统一 code API'
     await other.waitForFunction(() => !!(window as any).__wxa_test_api__);
     await other.evaluate(() => (window as any).__wxa_test_api__.ready);
     await page.locator(`button[data-appid="${ids[1]}"]`).click();
-    await expectText(await ready(), '#business', 'business-1');
+    await expectText(await ready(ids[1]), '#business', 'business-1');
+    expect(await page.evaluate(() => (window as any).__oldWorkbench)).toBeUndefined();
     expect(await frame.locator('body').evaluate(() => (window as any).__wxa_test_api__.callPageMethod('read'))).toBe('');
     expect((await (await other.request.get(base + '/__apps__/' + ids[0] + '/__wxa__/app-info.json')).json()).appid).toBe(ids[0]);
     await page.locator(`button[data-appid="${ids[0]}"]`).click();
-    await expectText(await ready(), '#business', 'business-0');
+    await expectText(await ready(ids[0]), '#business', 'business-0');
     expect(await frame.locator('body').evaluate(() => (window as any).__wxa_test_api__.callPageMethod('read'))).toBe('saved-in-first');
     await other.close();
   });
@@ -151,6 +164,57 @@ describe.skipIf(!e2eReady)('业务快切：应用路径隔离和统一 code API'
   it('未知业务不能启动，缺少 wxid 时明确失败', async () => {
     expect((await page.request.get(base + '/__apps__/wxffffffffffffffff/')).status()).toBe(404);
     expect((await page.request.post(base + '/__apps__/' + ids[0] + '/__wxa__/api/code-login', { data: {} })).status()).toBe(503);
+  });
+
+  it('启动脚本下载失败时工作台显示具体错误，刷新后可以重试', async () => {
+    await page.route('**/__wxa__/service-bootstrap.js*', route => route.abort());
+    try {
+      await page.goto(base + '/?app=' + ids[0]);
+      await page.waitForFunction(() => document.getElementById('status')?.textContent === '启动失败');
+      expect(await page.locator('#empty').isVisible()).toBe(true);
+      expect(await page.locator('#empty').innerText()).toContain('service-bootstrap.js');
+    } finally {
+      await page.unrouteAll();
+    }
+    await page.locator('#refresh').click();
+    await expectText(await ready(), '#business', 'business-0');
+  });
+
+  it('指定页没有内容时保留空白提示，不按历史报告认定首屏正常', async () => {
+    await page.goto(base + '/?app=' + ids[0]);
+    await ready();
+    await page.locator('#route').fill('blank/empty');
+    await page.locator('#open-route').click();
+    await page.waitForFunction(() => document.getElementById('status')?.textContent === '已启动 · 当前页面为空');
+    expect(await page.locator('#empty').isVisible()).toBe(true);
+    expect(await page.locator('#empty').innerText()).toContain('当前页面没有可见内容');
+    await page.locator('#refresh').click();
+    await expectText(await ready(), '#business', 'business-0');
+  });
+
+  it('转发运行器 JS 时提供 gzip；禁用 gzip 时保留原文', async () => {
+    const html = await (await page.request.get(base + '/__apps__/' + ids[0] + '/')).text();
+    expect(html).toMatch(/runtime\/host\.js\?runtime=[a-z0-9]+/);
+    const url = base + '/__apps__/' + ids[0] + '/__wxa__/runtime/host.js';
+    const get = (encoding: string) =>
+      new Promise<{ headers: http.IncomingHttpHeaders; body: Buffer }>((resolve, reject) => {
+        http
+          .get(url, { headers: { 'accept-encoding': encoding } }, res => {
+            const chunks: Buffer[] = [];
+            res.on('data', chunk => chunks.push(chunk));
+            res.on('end', () => resolve({ headers: res.headers, body: Buffer.concat(chunks) }));
+            res.on('error', reject);
+          })
+          .on('error', reject);
+      });
+    const plain = await get('gzip;q=0, identity');
+    const compressed = await get('gzip');
+    expect(plain.headers['content-encoding']).toBeUndefined();
+    expect(compressed.headers['content-encoding']).toBe('gzip');
+    expect(compressed.headers['cache-control']).toBe('no-cache');
+    expect(compressed.headers.vary).toContain('Accept-Encoding');
+    expect(gunzipSync(compressed.body)).toEqual(plain.body);
+    expect(compressed.body.length).toBeLessThan(plain.body.length / 2);
   });
 
   it('扩展页面、内嵌预览和 WebSocket 都保持在当前业务；流量面板可打开', async () => {

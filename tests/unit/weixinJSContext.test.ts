@@ -17,6 +17,7 @@ interface FakeElement {
   text?: string;
   removed?: boolean;
   onload?: () => void;
+  onerror?: () => void;
   remove(): void;
 }
 
@@ -38,7 +39,13 @@ function fakeWindow(): any {
     loaded,
     scripts: () => appended.filter(el => el.tag === 'script').map(el => el.src ?? el.text),
     document: {
-      createElement: (tag: string): FakeElement => ({ tag, style: {}, remove() { this.removed = true; } }),
+      createElement: (tag: string): FakeElement => ({
+        tag,
+        style: {},
+        remove() {
+          this.removed = true;
+        }
+      }),
       head: { appendChild: append },
       documentElement: { appendChild: append }
     }
@@ -74,14 +81,17 @@ function install(options: { hot?: boolean; appServiceScripts?: string[] } = {}) 
 
 beforeEach(() => {
   vi.stubGlobal('location', { href: 'http://localhost:3000/__wxa__/service.html' });
-  vi.stubGlobal('XMLHttpRequest', class {
-    status = 200;
-    responseText = '';
-    open(_method: string, url: string) {
-      this.responseText = `/* ${url} */`;
+  vi.stubGlobal(
+    'XMLHttpRequest',
+    class {
+      status = 200;
+      responseText = '';
+      open(_method: string, url: string) {
+        this.responseText = `/* ${url} */`;
+      }
+      send() {}
     }
-    send() {}
-  });
+  );
 });
 
 afterEach(() => {
@@ -141,7 +151,10 @@ describe('WeixinJSContext 启动业务代码', () => {
     await flush();
 
     // 外部脚本 async = false 时浏览器按插入顺序执行
-    expect(win.appended.map((el: FakeElement) => [el.src, el.async])).toEqual([['/app/a.js', false], ['/app/b.js', false]]);
+    expect(win.appended.map((el: FakeElement) => [el.src, el.async])).toEqual([
+      ['/app/a.js', false],
+      ['/app/b.js', false]
+    ]);
     expect(loadedWhenDone).toEqual(['/app/a.js', '/app/b.js']);
     expect(done).toHaveBeenCalledTimes(1);
     expect(host.frameLoaded).toHaveBeenCalledTimes(1);
@@ -157,6 +170,26 @@ describe('WeixinJSContext 启动业务代码', () => {
     native.evaluateScriptFile(id, 'app-service.js', done);
     expect(done).toHaveBeenCalledTimes(1);
     expect(host.frameLoaded).toHaveBeenCalledTimes(1);
+  });
+
+  it('业务脚本下载失败时把失败传给宿主，不回调基础库为加载成功', async () => {
+    const error = vi.spyOn(console, 'error').mockImplementation(() => {});
+    try {
+      const { native, host, loadSubContext } = install();
+      const win = loadSubContext(native.alloc('app'));
+      const append = win.document.head.appendChild;
+      win.document.head.appendChild = (el: FakeElement) => {
+        if (el.src === '/app/b.js') queueMicrotask(() => el.onerror?.());
+        else append(el);
+      };
+      const done = vi.fn();
+      native.evaluateScriptFile(2, 'app-service.js', done);
+      await flush();
+      expect(done).not.toHaveBeenCalled();
+      expect(host.frameLoaded).toHaveBeenCalledWith('service', 0, expect.objectContaining({ message: '[wxa-runner] 加载 /app/b.js 失败' }));
+    } finally {
+      error.mockRestore();
+    }
   });
 
   it('子上下文还没加载完时收到的执行请求，等加载完再执行', async () => {
@@ -178,10 +211,7 @@ describe('WeixinJSContext 启动业务代码', () => {
     const win = loadSubContext(id);
 
     expect(native.evaluateScriptFile(id, 'app-service.js')).toBe(1);
-    expect(win.scripts()).toEqual([
-      expect.stringContaining('/* /app/a.js */'),
-      expect.stringContaining('/* /app/b.js */')
-    ]);
+    expect(win.scripts()).toEqual([expect.stringContaining('/* /app/a.js */'), expect.stringContaining('/* /app/b.js */')]);
     expect(host.frameLoaded).toHaveBeenCalledTimes(1);
   });
 
@@ -279,7 +309,7 @@ describe('WeixinJSContext 的失败结果', () => {
     expect(() => main.__wxaContexts.prepare(1, fakeWindow())).toThrow(/未知的子上下文 1/);
   });
 
-  it('逻辑层 10 秒内没有就绪时报告停在哪一步，照常通知宿主就绪', () => {
+  it('慢速下载不在 10 秒提前放行；60 秒仍未就绪时通知宿主启动失败', () => {
     vi.useFakeTimers();
     const error = vi.spyOn(console, 'error').mockImplementation(() => {});
     const { native, host, loadSubContext } = install();
@@ -287,16 +317,37 @@ describe('WeixinJSContext 的失败结果', () => {
     loadSubContext(id);
 
     vi.advanceTimersByTime(10000);
-    expect(host.reportError).toHaveBeenCalledWith('service', 0, expect.objectContaining({
-      message: expect.stringContaining('没有执行业务代码入口 app-service.js')
-    }));
+    expect(host.frameLoaded).not.toHaveBeenCalled();
+    expect(host.reportError).not.toHaveBeenCalled();
+    vi.advanceTimersByTime(50000);
+    expect(host.reportError).toHaveBeenCalledWith(
+      'service',
+      0,
+      expect.objectContaining({
+        message: expect.stringContaining('没有执行业务代码入口 app-service.js')
+      })
+    );
     expect(host.frameLoaded).toHaveBeenCalledTimes(1);
+    expect(host.frameLoaded).toHaveBeenCalledWith('service', 0, expect.any(Error));
 
     // 超时之后业务代码才执行完，不再重复通知
     native.evaluateScriptFile(id, 'app-service.js');
     expect(host.frameLoaded).toHaveBeenCalledTimes(1);
     expect(host.reportError).toHaveBeenCalledTimes(1);
     error.mockRestore();
+  });
+
+  it('业务脚本下载超过 10 秒后完成，仍按正常启动通知宿主', () => {
+    vi.useFakeTimers();
+    const { native, host, loadSubContext } = install();
+    const id = native.alloc('app');
+    loadSubContext(id);
+    vi.advanceTimersByTime(20000);
+    native.evaluateScriptFile(id, 'app-service.js');
+    vi.advanceTimersByTime(60000);
+    expect(host.frameLoaded).toHaveBeenCalledTimes(1);
+    expect(host.frameLoaded).toHaveBeenCalledWith('service', 0);
+    expect(host.reportError).not.toHaveBeenCalled();
   });
 });
 

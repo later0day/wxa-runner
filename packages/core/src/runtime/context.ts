@@ -22,7 +22,7 @@ const APP_CONTEXT_NAME = 'app';
 /** 基础库要执行的业务代码入口，对应构建出的 define 脚本和 bootstrap */
 const APP_SERVICE_ENTRY = 'app-service.js';
 /** 从基础库开始执行到业务代码执行完的最长时间 */
-const BOOT_TIMEOUT = 10000;
+const BOOT_TIMEOUT = 60000;
 
 type Callback = () => void;
 
@@ -133,9 +133,9 @@ class JsContexts {
     if (done) {
       context.whenReady(() => {
         this.startApp(context);
-        loadScripts(context.win!, urls, () => {
-          done();
-          this.boot.finish();
+        loadScripts(context.win!, urls, error => {
+          if (!error) done();
+          this.boot.finish(error);
         });
       });
     } else {
@@ -237,7 +237,8 @@ type BootStage = keyof typeof BOOT_STAGES;
 /**
  * 业务代码的启动过程，每一步都依赖基础库的内部行为：
  * 创建业务子上下文 → 子上下文加载完 → 派发 onSubPackageReady → 基础库执行业务入口 → 业务代码执行完。
- * 任何一步没发生，宿主都会一直等逻辑层就绪，所以超时后报告停在哪一步，照常结束启动
+ * 远程预览还要下载基础库和业务脚本，不能按本机加载速度提前放行路由。
+ * 超时后报告停在哪一步，并让宿主明确结束为启动失败。
  */
 class AppBoot {
   private stage: BootStage = 'alloc';
@@ -263,13 +264,15 @@ class AppBoot {
       console.error(error.message);
       this.host.reportError('service', 0, error);
     }
-    this.host.frameLoaded('service', 0);
+    if (error) this.host.frameLoaded('service', 0, error);
+    else this.host.frameLoaded('service', 0);
   }
 }
 
 /** 按顺序加载外部脚本（保留文件名和行号，便于在 DevTools 里调试），全部执行完后回调 */
-function loadScripts(win: Window, urls: string[], done: Callback) {
+function loadScripts(win: Window, urls: string[], done: (error?: Error) => void) {
   let remaining = urls.length;
+  let failed: Error | undefined;
   if (remaining === 0) {
     done();
     return;
@@ -279,11 +282,12 @@ function loadScripts(win: Window, urls: string[], done: Callback) {
     script.async = false;
     script.src = url;
     const settle = () => {
-      if (--remaining === 0) done();
+      if (--remaining === 0) done(failed);
     };
     script.onload = settle;
     script.onerror = () => {
-      console.error(`[wxa-runner] 加载 ${url} 失败`);
+      failed ||= new Error(`[wxa-runner] 加载 ${url} 失败`);
+      console.error(failed.message);
       settle();
     };
     win.document.head.appendChild(script);

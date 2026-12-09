@@ -1,6 +1,7 @@
 import fs from 'fs';
 import http from 'http';
 import path from 'path';
+import { createGzip } from 'zlib';
 import express from 'express';
 import { WebSocket, WebSocketServer } from 'ws';
 import { DevServer, DevServerOptions, listen } from './DevServer';
@@ -47,6 +48,7 @@ export class CatalogServer {
   private server: http.Server | null = null;
   private readonly sockets = new WebSocketServer({ noServer: true });
   private address = '';
+  private readonly runtimeRevision = Date.now().toString(36);
   readonly apps: CatalogApp[];
 
   constructor(private readonly options: CatalogServerOptions) {
@@ -147,14 +149,15 @@ export class CatalogServer {
       try {
         const upstream = await this.instance(item);
         const request = http.request(new URL(upstream.url + match[2]), { method: req.method, headers: req.headers }, response => {
-          if (
-            String(response.headers['content-type']).includes('text/html') &&
-            upstream.extensionEntries.some(entry => match[2].startsWith(entry.path))
-          ) {
+          if (String(response.headers['content-type']).includes('text/html') && !response.headers['content-encoding']) {
             const chunks: Buffer[] = [];
             response.on('data', chunk => chunks.push(Buffer.from(chunk)));
             response.on('end', () => {
-              const body = prefixRuntimePaths(Buffer.concat(chunks).toString(), `/__apps__/${item.appid}`);
+              let body = Buffer.concat(chunks).toString();
+              if (upstream.extensionEntries.some(entry => match[2].startsWith(entry.path)))
+                body = prefixRuntimePaths(body, `/__apps__/${item.appid}`);
+              // 构建版本可能仍为 v=1；服务重启后不能继续复用浏览器里旧的宿主和桥。
+              body = body.replace(/(\/__wxa__\/runtime\/(?:host|frame|game)\.js)(?=["'])/g, `$1?runtime=${this.runtimeRevision}`);
               const headers = { ...response.headers };
               delete headers['content-length'];
               delete headers['transfer-encoding'];
@@ -162,10 +165,45 @@ export class CatalogServer {
               res.writeHead(response.statusCode || 200, headers);
               res.end(body);
             });
+            response.on('error', () => res.destroy());
+            res.on('close', () => response.destroy());
             return;
           }
-          res.writeHead(response.statusCode || 502, response.headers);
-          response.pipe(res);
+          if (match[2].startsWith('/__wxa__/runtime/')) response.headers['cache-control'] = 'no-cache';
+          // 同程首屏的基础库和业务 JS 超过 10 MB。远程转发同样需要压缩，
+          // 只处理运行器脚本，业务代理响应和 Range 请求保持原协议。
+          const script =
+            /^\/(?:__baselib__\/|__plugin__\/|__wxa__\/(?:runtime\/|service-|page-|compiled-service\/|module\/|plugin\/))/.test(match[2]);
+          if (script) res.vary('Accept-Encoding');
+          const compress =
+            script &&
+            req.method === 'GET' &&
+            response.statusCode === 200 &&
+            /(?:javascript|text\/css)/i.test(String(response.headers['content-type'])) &&
+            !response.headers['content-encoding'] &&
+            !req.get('range') &&
+            !!req.get('accept-encoding') &&
+            !!req.acceptsEncodings('gzip');
+          if (compress) {
+            const headers = { ...response.headers, 'content-encoding': 'gzip' };
+            delete headers['content-length'];
+            res.vary('Accept-Encoding');
+            if (headers.vary) headers.vary += ', Accept-Encoding';
+            else headers.vary = 'Accept-Encoding';
+            res.writeHead(response.statusCode!, headers);
+            const gzip = createGzip({ level: 1 });
+            gzip.on('error', () => res.destroy());
+            response.on('error', () => gzip.destroy());
+            res.on('close', () => {
+              gzip.destroy();
+              response.destroy();
+            });
+            response.pipe(gzip).pipe(res);
+          } else {
+            res.writeHead(response.statusCode || 502, response.headers);
+            response.on('error', () => res.destroy());
+            response.pipe(res);
+          }
         });
         request.on('error', () => {
           if (!res.headersSent) res.status(502).end('业务预览连接失败');

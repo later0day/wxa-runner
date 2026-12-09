@@ -1,0 +1,2399 @@
+[
+  {
+    "round": 1,
+    "appid": "wx09a75a3a7bb79b59",
+    "name": "寻道大千",
+    "frame": "http://localhost:3000/__apps__/wx09a75a3a7bb79b59/",
+    "identity": "wx09a75a3a7bb79b59",
+    "status": "小游戏加载异常，查看画面内详情",
+    "state": "game-switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "metrics": {
+      "Documents": 2,
+      "Nodes": 662,
+      "JSHeapUsedSize": 19160036
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx0e6ed4f51db9d078",
+    "name": "携程",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx0e6ed4f51db9d078/?path=pages%2Fhome%2Fhomepage",
+    "identity": "wx0e6ed4f51db9d078",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 751,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 3492,
+      "JSHeapUsedSize": 73935272
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx122ef876a7132eb4",
+    "name": "朴朴超市",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx122ef876a7132eb4/?path=pages%2Fredirect%2Findex&userAgreeStatus=false",
+    "identity": "wx122ef876a7132eb4",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 115,
+      "graphics": 0,
+      "runtimeErrors": 1
+    },
+    "metrics": {
+      "Documents": 9,
+      "Nodes": 1636,
+      "JSHeapUsedSize": 86259184
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx141bfb9b73c970a9",
+    "name": "羊了个羊",
+    "frame": "http://localhost:3000/__apps__/wx141bfb9b73c970a9/",
+    "identity": "wx141bfb9b73c970a9",
+    "status": "小游戏入口已执行 · 画面待验证",
+    "state": "game-switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "metrics": {
+      "Documents": 17,
+      "Nodes": 1965,
+      "JSHeapUsedSize": 107841524
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx16c83f8f6cc85e69",
+    "name": "微盟（官网）",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx16c83f8f6cc85e69/?path=website%2Findex",
+    "identity": "wx16c83f8f6cc85e69",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 80,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 21,
+      "Nodes": 2735,
+      "JSHeapUsedSize": 129960532
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx1e113254eda17715",
+    "name": "叮咚买菜",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx1e113254eda17715/?path=pages%2FmainPackage%2Fhome%2Fhome",
+    "identity": "wx1e113254eda17715",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 17,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 2393,
+      "JSHeapUsedSize": 135495600
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx2672757b4553d5d7",
+    "name": "快团团",
+    "status": "已启动 · 当前页面为空",
+    "frame": "http://localhost:3000/__apps__/wx2672757b4553d5d7/?path=packageMain%2Fpages%2Findex%2Findex",
+    "identity": "wx2672757b4553d5d7",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 0,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 3589,
+      "JSHeapUsedSize": 142422388
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx32540bd863b27570",
+    "name": "拼多多",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx32540bd863b27570/?path=pages%2Findex%2Findex",
+    "identity": "wx32540bd863b27570",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 12,
+      "graphics": 1,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 26,
+      "Nodes": 5137,
+      "JSHeapUsedSize": 193055520
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx336dcaf6a1ecf632",
+    "name": "同程旅行",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/?path=page%2Fhome%2Findex%2Findex",
+    "identity": "wx336dcaf6a1ecf632",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 172,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 4062,
+      "JSHeapUsedSize": 198257028
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx3c12cdd0ae8b1a7b",
+    "name": "得物App",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx3c12cdd0ae8b1a7b/?path=pages%2Findex%2Findex",
+    "identity": "wx3c12cdd0ae8b1a7b",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 43,
+      "graphics": 3,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 10,
+      "Nodes": 2655,
+      "JSHeapUsedSize": 209834104
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx3d9d33ba02136837",
+    "name": "锅圈商城",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx3d9d33ba02136837/?path=pages%2FlicenseAgreement%2Findex",
+    "identity": "wx3d9d33ba02136837",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 378,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 31,
+      "Nodes": 4484,
+      "JSHeapUsedSize": 266929784
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx404dde55fb12df78",
+    "name": "绿泡泡短剧",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx404dde55fb12df78/?path=pages%2Findex%2Findex",
+    "identity": "wx404dde55fb12df78",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 9,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 44,
+      "Nodes": 4266,
+      "JSHeapUsedSize": 287442308
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx4a0a73ec028e47d7",
+    "name": "王者荣耀",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx4a0a73ec028e47d7/?path=pages%2Fmain%2Fmain",
+    "identity": "wx4a0a73ec028e47d7",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 61,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 63,
+      "Nodes": 5348,
+      "JSHeapUsedSize": 324539280
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx55996449c48dd8c7",
+    "name": "永旺(永旺到家)",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx55996449c48dd8c7/?path=home%2Fpages%2Fflash%2Fflash",
+    "identity": "wx55996449c48dd8c7",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 324,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 57,
+      "Nodes": 7109,
+      "JSHeapUsedSize": 378699544
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx5a686db3cd9dd459",
+    "name": "京东电器/京东MALL",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx5a686db3cd9dd459/?path=container%2Fhome%2Findex",
+    "identity": "wx5a686db3cd9dd459",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 28,
+      "graphics": 0,
+      "runtimeErrors": 1
+    },
+    "metrics": {
+      "Documents": 9,
+      "Nodes": 1598,
+      "JSHeapUsedSize": 300013932
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx681b1e78da02dd16",
+    "name": "苏宁易购",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx681b1e78da02dd16/?path=pages%2Findex%2Findex",
+    "identity": "wx681b1e78da02dd16",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 264,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 28,
+      "Nodes": 4338,
+      "JSHeapUsedSize": 332300968
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx73247c7819d61796",
+    "name": "京东快递",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx73247c7819d61796/?path=packageSub%2FfirstAgree%2FfirstAgree",
+    "identity": "wx73247c7819d61796",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 600,
+      "graphics": 0,
+      "runtimeErrors": 2
+    },
+    "metrics": {
+      "Documents": 49,
+      "Nodes": 6453,
+      "JSHeapUsedSize": 381857916
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx7437b500a81a396e",
+    "name": "王者荣耀小游戏",
+    "frame": "http://localhost:3000/__apps__/wx7437b500a81a396e/",
+    "identity": "wx7437b500a81a396e",
+    "status": "小游戏已绘制画面",
+    "state": "game-switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "metrics": {
+      "Documents": 17,
+      "Nodes": 2085,
+      "JSHeapUsedSize": 363309128
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx799d4d93a341b368",
+    "name": "去哪儿",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx799d4d93a341b368/?path=pages%2Fplatform%2FindexWx%2Findex",
+    "identity": "wx799d4d93a341b368",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 138,
+      "graphics": 2,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 2867,
+      "JSHeapUsedSize": 368102220
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx79d6f2cfc2e818dc",
+    "name": "天猫优品",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx79d6f2cfc2e818dc/?path=pages%2Findex%2Findex",
+    "identity": "wx79d6f2cfc2e818dc",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 104,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 27,
+      "Nodes": 10665,
+      "JSHeapUsedSize": 405323760
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx7bb576902363f4ff",
+    "name": "当当购物",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx7bb576902363f4ff/?path=pages%2Findex%2Findex",
+    "identity": "wx7bb576902363f4ff",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 1850,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 7121,
+      "JSHeapUsedSize": 419440700
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx7e490492b4c23e98",
+    "name": "爱回收",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx7e490492b4c23e98/?path=pages-funcs%2Fcity%2Fchoose",
+    "identity": "wx7e490492b4c23e98",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 1746,
+      "graphics": 0,
+      "runtimeErrors": 3
+    },
+    "metrics": {
+      "Documents": 12,
+      "Nodes": 4664,
+      "JSHeapUsedSize": 433558688
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx91d27dbf599dff74",
+    "name": "京东",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx91d27dbf599dff74/?path=pages%2Findex%2Findex",
+    "identity": "wx91d27dbf599dff74",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 19,
+      "graphics": 0,
+      "runtimeErrors": 2
+    },
+    "metrics": {
+      "Documents": 11,
+      "Nodes": 2344,
+      "JSHeapUsedSize": 449161256
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx92916b3adca84096",
+    "name": "小象超市",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx92916b3adca84096/?path=pages%2Findex%2Findex",
+    "identity": "wx92916b3adca84096",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 12,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 1823,
+      "JSHeapUsedSize": 458052980
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx964d834db5f50879",
+    "name": "京东健康",
+    "status": "已启动 · 当前页面为空",
+    "frame": "http://localhost:3000/__apps__/wx964d834db5f50879/?path=pages%2Fim%2Findex",
+    "identity": "wx964d834db5f50879",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 0,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 10,
+      "Nodes": 984,
+      "JSHeapUsedSize": 473107924
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx9882f2a891880616",
+    "name": "闲鱼",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx9882f2a891880616/?path=pages%2Fhome%2Findex",
+    "identity": "wx9882f2a891880616",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 79,
+      "graphics": 0,
+      "runtimeErrors": 2
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 1604,
+      "JSHeapUsedSize": 490807416
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wx9df7443125e6f01a",
+    "name": "转转",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx9df7443125e6f01a/?path=pages%2Findex%2Fhome",
+    "identity": "wx9df7443125e6f01a",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 4,
+      "graphics": 1,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 1686,
+      "JSHeapUsedSize": 506980992
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wxb8c24a764d1e1e6d",
+    "name": "七鲜超市",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxb8c24a764d1e1e6d/?path=pages%2Findex%2Findex",
+    "identity": "wxb8c24a764d1e1e6d",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 22,
+      "graphics": 1,
+      "runtimeErrors": 2
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 1399,
+      "JSHeapUsedSize": 43862244
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wxc341b03f979e49ad",
+    "name": "美团闪购",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxc341b03f979e49ad/?path=pages%2Findex%2Findex",
+    "identity": "wxc341b03f979e49ad",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 4,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 2233,
+      "JSHeapUsedSize": 50101772
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wxc9cf7c95499ee604",
+    "name": "永辉生活+",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxc9cf7c95499ee604/?path=pages%2Fscanbuyhome%2Findex",
+    "identity": "wxc9cf7c95499ee604",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 17,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 1867,
+      "JSHeapUsedSize": 79166396
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wxca1fe42a16552094",
+    "name": "京喜（京喜自营）",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxca1fe42a16552094/?path=pages%2Fprivacy%2Fconfirm_agreement%2Findex&appCode=msc9ed9e31&__pid=Pxbh76c90wuj&referer=https%253A%252F%252Fwq.jd.com%252Fwxapp%252Fpages%252Fpingou%252Findex%252Findex&navStart=1796836335445&__navVer=1",
+    "identity": "wxca1fe42a16552094",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 560,
+      "graphics": 0,
+      "runtimeErrors": 3
+    },
+    "metrics": {
+      "Documents": 10,
+      "Nodes": 1311,
+      "JSHeapUsedSize": 117732304
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wxd0e404d795ea6f80",
+    "name": "欢乐斗地主",
+    "frame": "http://localhost:3000/__apps__/wxd0e404d795ea6f80/",
+    "identity": "wxd0e404d795ea6f80",
+    "status": "小游戏加载异常，查看画面内详情",
+    "state": "game-switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "metrics": {
+      "Documents": 2,
+      "Nodes": 421,
+      "JSHeapUsedSize": 99586084
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wxde8ac0a21135c07d",
+    "name": "美团",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/?path=index%2Fpages%2Fmt%2Fmt",
+    "identity": "wxde8ac0a21135c07d",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 95,
+      "graphics": 0,
+      "runtimeErrors": 3
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 6883,
+      "JSHeapUsedSize": 135875844
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wxdead13c0d49270a4",
+    "name": "快乐猴",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxdead13c0d49270a4/?path=pages%2Findex%2Findex",
+    "identity": "wxdead13c0d49270a4",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 11,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 11,
+      "Nodes": 1182,
+      "JSHeapUsedSize": 148664188
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wxe417c6951d540ef0",
+    "name": "京东金融/京东白条分期",
+    "status": "已启动 · 当前页面为空",
+    "frame": "http://localhost:3000/__apps__/wxe417c6951d540ef0/?path=pages%2Findex%2Findex",
+    "identity": "wxe417c6951d540ef0",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 0,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 837,
+      "JSHeapUsedSize": 158516600
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wxe9714e742209d35f",
+    "name": "唯品会",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxe9714e742209d35f/?path=pages%2Findex%2Findex",
+    "identity": "wxe9714e742209d35f",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 66,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 20,
+      "Nodes": 4540,
+      "JSHeapUsedSize": 219406072
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wxeb5d1f826d7998df",
+    "name": "什么值得买",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxeb5d1f826d7998df/?path=pages%2Findex%2Findex",
+    "identity": "wxeb5d1f826d7998df",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 7,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 31,
+      "Nodes": 7395,
+      "JSHeapUsedSize": 241659716
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wxece3a9a4c82f58c9",
+    "name": "淘宝闪购",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxece3a9a4c82f58c9/?path=pages%2Findex%2Findex",
+    "identity": "wxece3a9a4c82f58c9",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 0,
+      "graphics": 3,
+      "runtimeErrors": 1
+    },
+    "metrics": {
+      "Documents": 10,
+      "Nodes": 2535,
+      "JSHeapUsedSize": 227273324
+    }
+  },
+  {
+    "round": 1,
+    "appid": "wxfb796f037077edb6",
+    "name": "拍机堂",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxfb796f037077edb6/?path=pages%2Fhome%2Findex",
+    "identity": "wxfb796f037077edb6",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 157,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 33,
+      "Nodes": 3556,
+      "JSHeapUsedSize": 252214156
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx09a75a3a7bb79b59",
+    "name": "寻道大千",
+    "frame": "http://localhost:3000/__apps__/wx09a75a3a7bb79b59/",
+    "identity": "wx09a75a3a7bb79b59",
+    "status": "小游戏加载异常，查看画面内详情",
+    "state": "game-switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "metrics": {
+      "Documents": 42,
+      "Nodes": 4011,
+      "JSHeapUsedSize": 277725832
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx0e6ed4f51db9d078",
+    "name": "携程",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx0e6ed4f51db9d078/?path=pages%2Fhome%2Fhomepage",
+    "identity": "wx0e6ed4f51db9d078",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 751,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 43,
+      "Nodes": 7203,
+      "JSHeapUsedSize": 325563904
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx122ef876a7132eb4",
+    "name": "朴朴超市",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx122ef876a7132eb4/?path=pages%2Fredirect%2Findex&userAgreeStatus=false",
+    "identity": "wx122ef876a7132eb4",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 941,
+      "graphics": 0,
+      "runtimeErrors": 1
+    },
+    "metrics": {
+      "Documents": 12,
+      "Nodes": 8418,
+      "JSHeapUsedSize": 326663748
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx141bfb9b73c970a9",
+    "name": "羊了个羊",
+    "frame": "http://localhost:3000/__apps__/wx141bfb9b73c970a9/",
+    "identity": "wx141bfb9b73c970a9",
+    "status": "小游戏入口已执行 · 画面待验证",
+    "state": "game-switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "metrics": {
+      "Documents": 21,
+      "Nodes": 8989,
+      "JSHeapUsedSize": 337962340
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx16c83f8f6cc85e69",
+    "name": "微盟（官网）",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx16c83f8f6cc85e69/?path=website%2Findex",
+    "identity": "wx16c83f8f6cc85e69",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 80,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 11,
+      "Nodes": 907,
+      "JSHeapUsedSize": 301747716
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx1e113254eda17715",
+    "name": "叮咚买菜",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx1e113254eda17715/?path=pages%2FmainPackage%2Fhome%2Fhome",
+    "identity": "wx1e113254eda17715",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 17,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 32,
+      "Nodes": 3764,
+      "JSHeapUsedSize": 378978548
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx2672757b4553d5d7",
+    "name": "快团团",
+    "status": "已启动 · 当前页面为空",
+    "frame": "http://localhost:3000/__apps__/wx2672757b4553d5d7/?path=packageMain%2Fpages%2Findex%2Findex",
+    "identity": "wx2672757b4553d5d7",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 0,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 9,
+      "Nodes": 3915,
+      "JSHeapUsedSize": 352240912
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx32540bd863b27570",
+    "name": "拼多多",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx32540bd863b27570/?path=pages%2Findex%2Findex",
+    "identity": "wx32540bd863b27570",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 12,
+      "graphics": 1,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 9,
+      "Nodes": 1483,
+      "JSHeapUsedSize": 381074752
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx336dcaf6a1ecf632",
+    "name": "同程旅行",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/?path=page%2Fhome%2Findex%2Findex",
+    "identity": "wx336dcaf6a1ecf632",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 172,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 28,
+      "Nodes": 5546,
+      "JSHeapUsedSize": 434241592
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx3c12cdd0ae8b1a7b",
+    "name": "得物App",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx3c12cdd0ae8b1a7b/?path=pages%2Findex%2Findex",
+    "identity": "wx3c12cdd0ae8b1a7b",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 43,
+      "graphics": 3,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 12,
+      "Nodes": 2670,
+      "JSHeapUsedSize": 414211180
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx3d9d33ba02136837",
+    "name": "锅圈商城",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx3d9d33ba02136837/?path=pages%2FlicenseAgreement%2Findex",
+    "identity": "wx3d9d33ba02136837",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 378,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 20,
+      "Nodes": 3382,
+      "JSHeapUsedSize": 460726932
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx404dde55fb12df78",
+    "name": "绿泡泡短剧",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx404dde55fb12df78/?path=pages%2Findex%2Findex",
+    "identity": "wx404dde55fb12df78",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 9,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 10,
+      "Nodes": 827,
+      "JSHeapUsedSize": 435971452
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx4a0a73ec028e47d7",
+    "name": "王者荣耀",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx4a0a73ec028e47d7/?path=pages%2Fmain%2Fmain",
+    "identity": "wx4a0a73ec028e47d7",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 61,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 11,
+      "Nodes": 981,
+      "JSHeapUsedSize": 450053184
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx55996449c48dd8c7",
+    "name": "永旺(永旺到家)",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx55996449c48dd8c7/?path=home%2Fpages%2Fflash%2Fflash",
+    "identity": "wx55996449c48dd8c7",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 324,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 1941,
+      "JSHeapUsedSize": 485422424
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx5a686db3cd9dd459",
+    "name": "京东电器/京东MALL",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx5a686db3cd9dd459/?path=container%2Fhome%2Findex",
+    "identity": "wx5a686db3cd9dd459",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 28,
+      "graphics": 0,
+      "runtimeErrors": 1
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 1578,
+      "JSHeapUsedSize": 501448368
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx681b1e78da02dd16",
+    "name": "苏宁易购",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx681b1e78da02dd16/?path=pages%2Findex%2Findex",
+    "identity": "wx681b1e78da02dd16",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 8,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 2608,
+      "JSHeapUsedSize": 510257252
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx73247c7819d61796",
+    "name": "京东快递",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx73247c7819d61796/?path=packageSub%2FfirstAgree%2FfirstAgree",
+    "identity": "wx73247c7819d61796",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 600,
+      "graphics": 0,
+      "runtimeErrors": 1
+    },
+    "metrics": {
+      "Documents": 9,
+      "Nodes": 2013,
+      "JSHeapUsedSize": 48718532
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx7437b500a81a396e",
+    "name": "王者荣耀小游戏",
+    "frame": "http://localhost:3000/__apps__/wx7437b500a81a396e/",
+    "identity": "wx7437b500a81a396e",
+    "status": "小游戏已绘制画面",
+    "state": "game-switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "metrics": {
+      "Documents": 17,
+      "Nodes": 1471,
+      "JSHeapUsedSize": 38029044
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx799d4d93a341b368",
+    "name": "去哪儿",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx799d4d93a341b368/?path=pages%2Fplatform%2FindexWx%2Findex",
+    "identity": "wx799d4d93a341b368",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 138,
+      "graphics": 2,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 2453,
+      "JSHeapUsedSize": 57532400
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx79d6f2cfc2e818dc",
+    "name": "天猫优品",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx79d6f2cfc2e818dc/?path=pages%2Findex%2Findex",
+    "identity": "wx79d6f2cfc2e818dc",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 110,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 7620,
+      "JSHeapUsedSize": 84666464
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx7bb576902363f4ff",
+    "name": "当当购物",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx7bb576902363f4ff/?path=pages%2Findex%2Findex",
+    "identity": "wx7bb576902363f4ff",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 1816,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 8279,
+      "JSHeapUsedSize": 113505156
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx7e490492b4c23e98",
+    "name": "爱回收",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx7e490492b4c23e98/?path=pages%2Findex%2Findex",
+    "identity": "wx7e490492b4c23e98",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 7,
+      "graphics": 0,
+      "runtimeErrors": 4
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 1911,
+      "JSHeapUsedSize": 112256592
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx91d27dbf599dff74",
+    "name": "京东",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx91d27dbf599dff74/?path=pages%2Findex%2Findex",
+    "identity": "wx91d27dbf599dff74",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 19,
+      "graphics": 0,
+      "runtimeErrors": 2
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 2315,
+      "JSHeapUsedSize": 161595136
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx92916b3adca84096",
+    "name": "小象超市",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx92916b3adca84096/?path=pages%2Findex%2Findex",
+    "identity": "wx92916b3adca84096",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 12,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 1831,
+      "JSHeapUsedSize": 177368772
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx964d834db5f50879",
+    "name": "京东健康",
+    "status": "已启动 · 当前页面为空",
+    "frame": "http://localhost:3000/__apps__/wx964d834db5f50879/?path=pages%2Fim%2Findex",
+    "identity": "wx964d834db5f50879",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 0,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 10,
+      "Nodes": 981,
+      "JSHeapUsedSize": 192404412
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx9882f2a891880616",
+    "name": "闲鱼",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx9882f2a891880616/?path=pages%2Fhome%2Findex",
+    "identity": "wx9882f2a891880616",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 79,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 1534,
+      "JSHeapUsedSize": 201206596
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wx9df7443125e6f01a",
+    "name": "转转",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx9df7443125e6f01a/?path=pages%2Findex%2Fhome",
+    "identity": "wx9df7443125e6f01a",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 223,
+      "graphics": 1,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 2016,
+      "JSHeapUsedSize": 215502232
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wxb8c24a764d1e1e6d",
+    "name": "七鲜超市",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxb8c24a764d1e1e6d/?path=pages%2Findex%2Findex",
+    "identity": "wxb8c24a764d1e1e6d",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 22,
+      "graphics": 1,
+      "runtimeErrors": 2
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 1273,
+      "JSHeapUsedSize": 234999028
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wxc341b03f979e49ad",
+    "name": "美团闪购",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxc341b03f979e49ad/?path=pages%2Findex%2Findex",
+    "identity": "wxc341b03f979e49ad",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 4,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 26,
+      "Nodes": 3702,
+      "JSHeapUsedSize": 281496260
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wxc9cf7c95499ee604",
+    "name": "永辉生活+",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxc9cf7c95499ee604/?path=pages%2Fscanbuyhome%2Findex",
+    "identity": "wxc9cf7c95499ee604",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 17,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 2174,
+      "JSHeapUsedSize": 299820008
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wxca1fe42a16552094",
+    "name": "京喜（京喜自营）",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxca1fe42a16552094/?path=pages%2Fprivacy%2Fconfirm_agreement%2Findex&appCode=msc9ed9e31&__pid=Pxx2heb44jeis&referer=https%253A%252F%252Fwq.jd.com%252Fwxapp%252Fpages%252Fpingou%252Findex%252Findex&navStart=1796836426432&__navVer=1",
+    "identity": "wxca1fe42a16552094",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 560,
+      "graphics": 0,
+      "runtimeErrors": 1
+    },
+    "metrics": {
+      "Documents": 10,
+      "Nodes": 1288,
+      "JSHeapUsedSize": 314650236
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wxd0e404d795ea6f80",
+    "name": "欢乐斗地主",
+    "frame": "http://localhost:3000/__apps__/wxd0e404d795ea6f80/",
+    "identity": "wxd0e404d795ea6f80",
+    "status": "小游戏加载异常，查看画面内详情",
+    "state": "game-switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "metrics": {
+      "Documents": 19,
+      "Nodes": 1753,
+      "JSHeapUsedSize": 342869256
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wxde8ac0a21135c07d",
+    "name": "美团",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/?path=index%2Fpages%2Fmt%2Fmt",
+    "identity": "wxde8ac0a21135c07d",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 95,
+      "graphics": 0,
+      "runtimeErrors": 3
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 6881,
+      "JSHeapUsedSize": 352382956
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wxdead13c0d49270a4",
+    "name": "快乐猴",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxdead13c0d49270a4/?path=pages%2Findex%2Findex",
+    "identity": "wxdead13c0d49270a4",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 11,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 27,
+      "Nodes": 8440,
+      "JSHeapUsedSize": 388974504
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wxe417c6951d540ef0",
+    "name": "京东金融/京东白条分期",
+    "status": "已启动 · 当前页面为空",
+    "frame": "http://localhost:3000/__apps__/wxe417c6951d540ef0/?path=pages%2Findex%2Findex",
+    "identity": "wxe417c6951d540ef0",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 0,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 836,
+      "JSHeapUsedSize": 362477968
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wxe9714e742209d35f",
+    "name": "唯品会",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxe9714e742209d35f/?path=pages%2Findex%2Findex",
+    "identity": "wxe9714e742209d35f",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 201,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 4745,
+      "JSHeapUsedSize": 415850692
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wxeb5d1f826d7998df",
+    "name": "什么值得买",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxeb5d1f826d7998df/?path=pages%2Findex%2Findex",
+    "identity": "wxeb5d1f826d7998df",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 7,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 11,
+      "Nodes": 3644,
+      "JSHeapUsedSize": 409681460
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wxece3a9a4c82f58c9",
+    "name": "淘宝闪购",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxece3a9a4c82f58c9/?path=pages%2Findex%2Findex",
+    "identity": "wxece3a9a4c82f58c9",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 0,
+      "graphics": 3,
+      "runtimeErrors": 1
+    },
+    "metrics": {
+      "Documents": 22,
+      "Nodes": 3583,
+      "JSHeapUsedSize": 448953196
+    }
+  },
+  {
+    "round": 2,
+    "appid": "wxfb796f037077edb6",
+    "name": "拍机堂",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxfb796f037077edb6/?path=pages%2Fhome%2Findex",
+    "identity": "wxfb796f037077edb6",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 157,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 13,
+      "Nodes": 964,
+      "JSHeapUsedSize": 427256400
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx09a75a3a7bb79b59",
+    "name": "寻道大千",
+    "frame": "http://localhost:3000/__apps__/wx09a75a3a7bb79b59/",
+    "identity": "wx09a75a3a7bb79b59",
+    "status": "小游戏加载异常，查看画面内详情",
+    "state": "game-switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "metrics": {
+      "Documents": 22,
+      "Nodes": 1419,
+      "JSHeapUsedSize": 447652088
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx0e6ed4f51db9d078",
+    "name": "携程",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx0e6ed4f51db9d078/?path=pages%2Fhome%2Fhomepage",
+    "identity": "wx0e6ed4f51db9d078",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 751,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 22,
+      "Nodes": 5292,
+      "JSHeapUsedSize": 488985764
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx122ef876a7132eb4",
+    "name": "朴朴超市",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx122ef876a7132eb4/?path=pages%2Fredirect%2Findex&userAgreeStatus=false",
+    "identity": "wx122ef876a7132eb4",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 941,
+      "graphics": 0,
+      "runtimeErrors": 1
+    },
+    "metrics": {
+      "Documents": 9,
+      "Nodes": 5123,
+      "JSHeapUsedSize": 515855304
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx141bfb9b73c970a9",
+    "name": "羊了个羊",
+    "frame": "http://localhost:3000/__apps__/wx141bfb9b73c970a9/",
+    "identity": "wx141bfb9b73c970a9",
+    "status": "小游戏入口已执行 · 画面待验证",
+    "state": "game-switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "metrics": {
+      "Documents": 11,
+      "Nodes": 5316,
+      "JSHeapUsedSize": 520984860
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx16c83f8f6cc85e69",
+    "name": "微盟（官网）",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx16c83f8f6cc85e69/?path=website%2Findex",
+    "identity": "wx16c83f8f6cc85e69",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 80,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 11,
+      "Nodes": 909,
+      "JSHeapUsedSize": 506837960
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx1e113254eda17715",
+    "name": "叮咚买菜",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx1e113254eda17715/?path=pages%2FmainPackage%2Fhome%2Fhome",
+    "identity": "wx1e113254eda17715",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 17,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 10,
+      "Nodes": 2668,
+      "JSHeapUsedSize": 63628008
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx2672757b4553d5d7",
+    "name": "快团团",
+    "status": "已启动 · 当前页面为空",
+    "frame": "http://localhost:3000/__apps__/wx2672757b4553d5d7/?path=packageMain%2Fpages%2Findex%2Findex",
+    "identity": "wx2672757b4553d5d7",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 0,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 3677,
+      "JSHeapUsedSize": 62929944
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx32540bd863b27570",
+    "name": "拼多多",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx32540bd863b27570/?path=pages%2Findex%2Findex",
+    "identity": "wx32540bd863b27570",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 12,
+      "graphics": 1,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 9,
+      "Nodes": 1483,
+      "JSHeapUsedSize": 89947088
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx336dcaf6a1ecf632",
+    "name": "同程旅行",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/?path=page%2Fhome%2Findex%2Findex",
+    "identity": "wx336dcaf6a1ecf632",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 172,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 3994,
+      "JSHeapUsedSize": 128545768
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx3c12cdd0ae8b1a7b",
+    "name": "得物App",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx3c12cdd0ae8b1a7b/?path=pages%2Findex%2Findex",
+    "identity": "wx3c12cdd0ae8b1a7b",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 43,
+      "graphics": 3,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 11,
+      "Nodes": 2672,
+      "JSHeapUsedSize": 123346056
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx3d9d33ba02136837",
+    "name": "锅圈商城",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx3d9d33ba02136837/?path=pages%2FlicenseAgreement%2Findex",
+    "identity": "wx3d9d33ba02136837",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 378,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 11,
+      "Nodes": 1745,
+      "JSHeapUsedSize": 154059140
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx404dde55fb12df78",
+    "name": "绿泡泡短剧",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx404dde55fb12df78/?path=pages%2Findex%2Findex",
+    "identity": "wx404dde55fb12df78",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 9,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 13,
+      "Nodes": 914,
+      "JSHeapUsedSize": 153362592
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx4a0a73ec028e47d7",
+    "name": "王者荣耀",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx4a0a73ec028e47d7/?path=pages%2Fmain%2Fmain",
+    "identity": "wx4a0a73ec028e47d7",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 61,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 11,
+      "Nodes": 980,
+      "JSHeapUsedSize": 158892876
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx55996449c48dd8c7",
+    "name": "永旺(永旺到家)",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx55996449c48dd8c7/?path=home%2Fpages%2Fflash%2Fflash",
+    "identity": "wx55996449c48dd8c7",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 324,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 2008,
+      "JSHeapUsedSize": 193461380
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx5a686db3cd9dd459",
+    "name": "京东电器/京东MALL",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx5a686db3cd9dd459/?path=container%2Fhome%2Findex",
+    "identity": "wx5a686db3cd9dd459",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 733,
+      "graphics": 0,
+      "runtimeErrors": 1
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 1544,
+      "JSHeapUsedSize": 207767852
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx681b1e78da02dd16",
+    "name": "苏宁易购",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx681b1e78da02dd16/?path=pages%2Findex%2Findex",
+    "identity": "wx681b1e78da02dd16",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 264,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 26,
+      "Nodes": 4284,
+      "JSHeapUsedSize": 245238792
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx73247c7819d61796",
+    "name": "京东快递",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx73247c7819d61796/?path=packageSub%2FfirstAgree%2FfirstAgree",
+    "identity": "wx73247c7819d61796",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 600,
+      "graphics": 0,
+      "runtimeErrors": 1
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 1544,
+      "JSHeapUsedSize": 240638600
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx7437b500a81a396e",
+    "name": "王者荣耀小游戏",
+    "frame": "http://localhost:3000/__apps__/wx7437b500a81a396e/",
+    "identity": "wx7437b500a81a396e",
+    "status": "小游戏已绘制画面",
+    "state": "game-switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "metrics": {
+      "Documents": 17,
+      "Nodes": 2008,
+      "JSHeapUsedSize": 243345952
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx799d4d93a341b368",
+    "name": "去哪儿",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx799d4d93a341b368/?path=pages%2Fplatform%2FindexWx%2Findex",
+    "identity": "wx799d4d93a341b368",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 138,
+      "graphics": 2,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 21,
+      "Nodes": 3371,
+      "JSHeapUsedSize": 289460080
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx79d6f2cfc2e818dc",
+    "name": "天猫优品",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx79d6f2cfc2e818dc/?path=pages%2Findex%2Findex",
+    "identity": "wx79d6f2cfc2e818dc",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 104,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 7693,
+      "JSHeapUsedSize": 292018604
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx7bb576902363f4ff",
+    "name": "当当购物",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx7bb576902363f4ff/?path=pages%2Findex%2Findex",
+    "identity": "wx7bb576902363f4ff",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 12,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 26,
+      "Nodes": 11277,
+      "JSHeapUsedSize": 343596624
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx7e490492b4c23e98",
+    "name": "爱回收",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx7e490492b4c23e98/?path=pages%2Findex%2Findex",
+    "identity": "wx7e490492b4c23e98",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 367,
+      "graphics": 0,
+      "runtimeErrors": 4
+    },
+    "metrics": {
+      "Documents": 12,
+      "Nodes": 4205,
+      "JSHeapUsedSize": 341556208
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx91d27dbf599dff74",
+    "name": "京东",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx91d27dbf599dff74/?path=pages%2Findex%2Findex",
+    "identity": "wx91d27dbf599dff74",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 19,
+      "graphics": 0,
+      "runtimeErrors": 2
+    },
+    "metrics": {
+      "Documents": 17,
+      "Nodes": 5067,
+      "JSHeapUsedSize": 393306036
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx92916b3adca84096",
+    "name": "小象超市",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx92916b3adca84096/?path=pages%2Findex%2Findex",
+    "identity": "wx92916b3adca84096",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 12,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 36,
+      "Nodes": 6762,
+      "JSHeapUsedSize": 438710956
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx964d834db5f50879",
+    "name": "京东健康",
+    "status": "已启动 · 当前页面为空",
+    "frame": "http://localhost:3000/__apps__/wx964d834db5f50879/?path=pages%2Fim%2Findex",
+    "identity": "wx964d834db5f50879",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 0,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 11,
+      "Nodes": 1018,
+      "JSHeapUsedSize": 382450692
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx9882f2a891880616",
+    "name": "闲鱼",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx9882f2a891880616/?path=pages%2Fhome%2Findex",
+    "identity": "wx9882f2a891880616",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 79,
+      "graphics": 0,
+      "runtimeErrors": 2
+    },
+    "metrics": {
+      "Documents": 17,
+      "Nodes": 2497,
+      "JSHeapUsedSize": 421638224
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wx9df7443125e6f01a",
+    "name": "转转",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx9df7443125e6f01a/?path=pages%2Findex%2Fhome",
+    "identity": "wx9df7443125e6f01a",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 223,
+      "graphics": 1,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 2001,
+      "JSHeapUsedSize": 426687964
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wxb8c24a764d1e1e6d",
+    "name": "七鲜超市",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxb8c24a764d1e1e6d/?path=pages%2Findex%2Findex",
+    "identity": "wxb8c24a764d1e1e6d",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 22,
+      "graphics": 1,
+      "runtimeErrors": 2
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 1404,
+      "JSHeapUsedSize": 450418352
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wxc341b03f979e49ad",
+    "name": "美团闪购",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxc341b03f979e49ad/?path=pages%2Findex%2Findex",
+    "identity": "wxc341b03f979e49ad",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 4,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 2345,
+      "JSHeapUsedSize": 462536536
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wxc9cf7c95499ee604",
+    "name": "永辉生活+",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxc9cf7c95499ee604/?path=pages%2Fscanbuyhome%2Findex",
+    "identity": "wxc9cf7c95499ee604",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 17,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 2172,
+      "JSHeapUsedSize": 497059872
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wxca1fe42a16552094",
+    "name": "京喜（京喜自营）",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxca1fe42a16552094/?path=pages%2Fprivacy%2Fconfirm_agreement%2Findex&appCode=msc9ed9e31&__pid=Px9hbidvjsasg&referer=https%253A%252F%252Fwq.jd.com%252Fwxapp%252Fpages%252Fpingou%252Findex%252Findex&navStart=1796836516806&__navVer=1",
+    "identity": "wxca1fe42a16552094",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 560,
+      "graphics": 0,
+      "runtimeErrors": 1
+    },
+    "metrics": {
+      "Documents": 9,
+      "Nodes": 1250,
+      "JSHeapUsedSize": 511330892
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wxd0e404d795ea6f80",
+    "name": "欢乐斗地主",
+    "frame": "http://localhost:3000/__apps__/wxd0e404d795ea6f80/",
+    "identity": "wxd0e404d795ea6f80",
+    "status": "小游戏加载异常，查看画面内详情",
+    "state": "game-switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "metrics": {
+      "Documents": 2,
+      "Nodes": 422,
+      "JSHeapUsedSize": 510730688
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wxde8ac0a21135c07d",
+    "name": "美团",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/?path=index%2Fpages%2Fmt%2Fmt",
+    "identity": "wxde8ac0a21135c07d",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 95,
+      "graphics": 0,
+      "runtimeErrors": 3
+    },
+    "metrics": {
+      "Documents": 7,
+      "Nodes": 6619,
+      "JSHeapUsedSize": 52256788
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wxdead13c0d49270a4",
+    "name": "快乐猴",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxdead13c0d49270a4/?path=pages%2Findex%2Findex",
+    "identity": "wxdead13c0d49270a4",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 11,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 1162,
+      "JSHeapUsedSize": 50300212
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wxe417c6951d540ef0",
+    "name": "京东金融/京东白条分期",
+    "status": "已启动 · 当前页面为空",
+    "frame": "http://localhost:3000/__apps__/wxe417c6951d540ef0/?path=pages%2Findex%2Findex",
+    "identity": "wxe417c6951d540ef0",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 0,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 8,
+      "Nodes": 836,
+      "JSHeapUsedSize": 67370332
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wxe9714e742209d35f",
+    "name": "唯品会",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxe9714e742209d35f/?path=pages%2Findex%2Findex",
+    "identity": "wxe9714e742209d35f",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 201,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 16,
+      "Nodes": 5242,
+      "JSHeapUsedSize": 104147152
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wxeb5d1f826d7998df",
+    "name": "什么值得买",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxeb5d1f826d7998df/?path=pages%2Findex%2Findex",
+    "identity": "wxeb5d1f826d7998df",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 9,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 9,
+      "Nodes": 1501,
+      "JSHeapUsedSize": 106224668
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wxece3a9a4c82f58c9",
+    "name": "淘宝闪购",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxece3a9a4c82f58c9/?path=pages%2Findex%2Findex",
+    "identity": "wxece3a9a4c82f58c9",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 0,
+      "graphics": 3,
+      "runtimeErrors": 1
+    },
+    "metrics": {
+      "Documents": 10,
+      "Nodes": 2199,
+      "JSHeapUsedSize": 136352944
+    }
+  },
+  {
+    "round": 3,
+    "appid": "wxfb796f037077edb6",
+    "name": "拍机堂",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxfb796f037077edb6/?path=pages%2Fhome%2Findex",
+    "identity": "wxfb796f037077edb6",
+    "state": "switch-verified",
+    "passed": true,
+    "switchPassed": true,
+    "currentScreen": {
+      "textCharacters": 157,
+      "graphics": 0,
+      "runtimeErrors": 0
+    },
+    "metrics": {
+      "Documents": 13,
+      "Nodes": 963,
+      "JSHeapUsedSize": 135276236
+    }
+  }
+]

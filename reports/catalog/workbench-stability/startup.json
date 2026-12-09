@@ -1,0 +1,545 @@
+{
+  "checkedAt": "2026-12-09T17:20:12.920Z",
+  "origin": "http://localhost:3000",
+  "appid": "wx336dcaf6a1ecf632",
+  "bytesPerSecond": 500000,
+  "latencyMs": 100,
+  "observationMs": 180000,
+  "crashed": false,
+  "samples": [
+    {
+      "elapsedMs": 6,
+      "status": "",
+      "textCharacters": 0,
+      "trafficRows": 0,
+      "serviceWorker": false,
+      "metrics": {
+        "Documents": 6,
+        "Nodes": 108,
+        "JSHeapUsedSize": 1746808
+      }
+    },
+    {
+      "elapsedMs": 5008,
+      "status": "启动中",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 0,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 16,
+        "Nodes": 2718,
+        "JSHeapUsedSize": 16087044
+      }
+    },
+    {
+      "elapsedMs": 10010,
+      "status": "启动中",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 0,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 6,
+        "Nodes": 2687,
+        "JSHeapUsedSize": 36937264
+      }
+    },
+    {
+      "elapsedMs": 15013,
+      "status": "启动中",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 0,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 8,
+        "Nodes": 2751,
+        "JSHeapUsedSize": 40091580
+      }
+    },
+    {
+      "elapsedMs": 20015,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 172,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 3539,
+        "JSHeapUsedSize": 57186084
+      }
+    },
+    {
+      "elapsedMs": 25017,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4771,
+        "JSHeapUsedSize": 82508696
+      }
+    },
+    {
+      "elapsedMs": 30019,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4784,
+        "JSHeapUsedSize": 69487960
+      }
+    },
+    {
+      "elapsedMs": 35021,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4110,
+        "JSHeapUsedSize": 60808216
+      }
+    },
+    {
+      "elapsedMs": 40023,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4101,
+        "JSHeapUsedSize": 60147352
+      }
+    },
+    {
+      "elapsedMs": 45025,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4114,
+        "JSHeapUsedSize": 61489164
+      }
+    },
+    {
+      "elapsedMs": 50027,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4127,
+        "JSHeapUsedSize": 62617620
+      }
+    },
+    {
+      "elapsedMs": 55029,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4140,
+        "JSHeapUsedSize": 64982752
+      }
+    },
+    {
+      "elapsedMs": 60030,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4155,
+        "JSHeapUsedSize": 65078280
+      }
+    },
+    {
+      "elapsedMs": 65033,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4106,
+        "JSHeapUsedSize": 65275692
+      }
+    },
+    {
+      "elapsedMs": 70035,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4119,
+        "JSHeapUsedSize": 62387580
+      }
+    },
+    {
+      "elapsedMs": 75037,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4133,
+        "JSHeapUsedSize": 65115076
+      }
+    },
+    {
+      "elapsedMs": 80039,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4147,
+        "JSHeapUsedSize": 68796240
+      }
+    },
+    {
+      "elapsedMs": 85041,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4025,
+        "JSHeapUsedSize": 60951072
+      }
+    },
+    {
+      "elapsedMs": 90043,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4038,
+        "JSHeapUsedSize": 68937136
+      }
+    },
+    {
+      "elapsedMs": 95044,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4052,
+        "JSHeapUsedSize": 65043592
+      }
+    },
+    {
+      "elapsedMs": 100047,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4065,
+        "JSHeapUsedSize": 72645700
+      }
+    },
+    {
+      "elapsedMs": 105048,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4079,
+        "JSHeapUsedSize": 70270124
+      }
+    },
+    {
+      "elapsedMs": 110050,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4092,
+        "JSHeapUsedSize": 67425668
+      }
+    },
+    {
+      "elapsedMs": 115051,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4106,
+        "JSHeapUsedSize": 75260244
+      }
+    },
+    {
+      "elapsedMs": 120053,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4119,
+        "JSHeapUsedSize": 72285176
+      }
+    },
+    {
+      "elapsedMs": 125055,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4024,
+        "JSHeapUsedSize": 61121284
+      }
+    },
+    {
+      "elapsedMs": 130056,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4037,
+        "JSHeapUsedSize": 69032704
+      }
+    },
+    {
+      "elapsedMs": 135058,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4051,
+        "JSHeapUsedSize": 65050100
+      }
+    },
+    {
+      "elapsedMs": 140061,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4064,
+        "JSHeapUsedSize": 72767780
+      }
+    },
+    {
+      "elapsedMs": 145063,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4032,
+        "JSHeapUsedSize": 66671124
+      }
+    },
+    {
+      "elapsedMs": 150065,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4046,
+        "JSHeapUsedSize": 74948800
+      }
+    },
+    {
+      "elapsedMs": 155066,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4060,
+        "JSHeapUsedSize": 82986792
+      }
+    },
+    {
+      "elapsedMs": 160068,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4073,
+        "JSHeapUsedSize": 67033516
+      }
+    },
+    {
+      "elapsedMs": 165070,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4086,
+        "JSHeapUsedSize": 74886668
+      }
+    },
+    {
+      "elapsedMs": 170072,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4100,
+        "JSHeapUsedSize": 82849436
+      }
+    },
+    {
+      "elapsedMs": 175074,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4114,
+        "JSHeapUsedSize": 69663840
+      }
+    },
+    {
+      "elapsedMs": 180076,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4127,
+        "JSHeapUsedSize": 77184488
+      }
+    },
+    {
+      "elapsedMs": 185077,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4140,
+        "JSHeapUsedSize": 84466312
+      }
+    },
+    {
+      "elapsedMs": 190078,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4153,
+        "JSHeapUsedSize": 91933084
+      }
+    },
+    {
+      "elapsedMs": 195080,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4030,
+        "JSHeapUsedSize": 67876304
+      }
+    },
+    {
+      "elapsedMs": 200082,
+      "status": "已启动 · 部分加载检查未通过",
+      "appid": "wx336dcaf6a1ecf632",
+      "textCharacters": 625,
+      "trafficRows": 0,
+      "serviceWorker": true,
+      "metrics": {
+        "Documents": 7,
+        "Nodes": 4030,
+        "JSHeapUsedSize": 75604516
+      }
+    }
+  ],
+  "pageErrors": [],
+  "passed": true
+}

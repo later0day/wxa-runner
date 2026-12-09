@@ -80,7 +80,7 @@ describe.skipIf(!e2eReady)('恢复分支的流量面板与元素检查器', () =
       projectPath: project,
       port: 0,
       watch: true,
-      runtimeDir: path.join(REPO_ROOT, 'packages/core/dist/runtime'),
+      runtimeDir: process.env.WXA_RUNTIME_DIR || path.join(REPO_ROOT, 'packages/core/dist/runtime'),
       logger: { log() {}, warn() {}, error() {} },
       extensions: [
         inspector({
@@ -231,6 +231,38 @@ describe.skipIf(!e2eReady)('恢复分支的流量面板与元素检查器', () =
     expect(await page.locator('.wxa-traffic-toggle').innerText()).toBe('网络流量 (0)');
     expect(await page.locator('.wxa-traffic').isVisible()).toBe(false);
   }, 60000);
+
+  it('关闭流量面板时突发请求不创建列表 DOM，打开后更新复用原行', async () => {
+    await page.locator('.wxa-traffic-toggle').click();
+    await page.evaluate(() => {
+      for (let id = 1; id <= 1000; id++) {
+        window.dispatchEvent(
+          new CustomEvent('wxa:traffic', { detail: { id, state: 'pending', method: 'GET', url: 'https://example.invalid/burst/' + id } })
+        );
+        window.dispatchEvent(new CustomEvent('wxa:traffic', { detail: { id, state: 'success', statusCode: 200 } }));
+      }
+    });
+    expect(await rows().count()).toBe(0);
+    expect(await page.locator('.wxa-traffic-toggle').innerText()).toBe('网络流量 (500)');
+    await page.locator('.wxa-traffic-toggle').click();
+    expect(await rows().count()).toBe(500);
+    expect(await rows().first().innerText()).toContain('/501');
+    const original = await rows().last().elementHandle();
+    await page.evaluate(() =>
+      window.dispatchEvent(new CustomEvent('wxa:traffic', { detail: { id: 1000, state: 'fail', statusCode: 503 } }))
+    );
+    expect(
+      await rows()
+        .last()
+        .evaluate((node, old) => node === old, original)
+    ).toBe(true);
+    expect(await rows().last().innerText()).toContain('503');
+    await page.getByLabel('过滤请求').fill('/1000');
+    expect(await rows().count()).toBe(1);
+    await page.getByLabel('过滤请求').fill('');
+    expect(await rows().first().innerText()).toContain('/501');
+    expect(await rows().last().innerText()).toContain('/1000');
+  });
 
   it('检查器可高亮源码位置、调用编辑器适配器、退出后正常点击，内部仍可打开流量面板', async () => {
     await page.goto(base + '/__wxa-inspector__/');

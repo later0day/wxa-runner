@@ -27,7 +27,7 @@ export interface HostApi {
   registerAppContext(win: Window | null): void;
   invoke(kind: FrameKind, win: Window, api: string, args: unknown, callback?: InvokeCallback): void;
   publish(kind: FrameKind, win: Window, event: string, data: unknown, webviewIds?: number[]): void;
-  frameLoaded(kind: FrameKind, webviewId: number): void;
+  frameLoaded(kind: FrameKind, webviewId: number, error?: Error): void;
   reportError(kind: FrameKind, webviewId: number, error: unknown): void;
   /** iframe 里的 console.warn / console.error，开启转发时才会调用 */
   reportConsole(kind: FrameKind, webviewId: number, level: 'warn' | 'error', args: unknown[]): void;

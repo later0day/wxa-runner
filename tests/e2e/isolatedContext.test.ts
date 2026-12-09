@@ -51,8 +51,19 @@ describe.skipIf(!e2eReady)('新版基础库的隔离上下文', () => {
     expect(await launch(version)).toEqual({ data: { text: '来自子上下文' }, errors: [] });
   });
 
-  it('基础库没有创建业务子上下文时，启动不会一直挂起：报告停在哪一步，照常结束启动', async () => {
-    const { errors } = await launch(FAKE_BASELIBS.noAppContext.version);
-    expect(errors).toEqual([expect.stringMatching(/没有创建业务子上下文/)]);
+  it('基础库没有创建业务子上下文时显示启动错误，不把空页面报告为就绪', async () => {
+    const runner = await startRunner(files, { baseLibVersion: FAKE_BASELIBS.noAppContext.version, baseLibCacheDir });
+    try {
+      await runner.page.clock.install();
+      await runner.page.goto(runner.base);
+      await runner.page.waitForFunction(
+        () => !!(document.querySelector('iframe[name=wxa-appservice]') as HTMLIFrameElement)?.contentWindow?.__wxaContexts
+      );
+      await runner.page.clock.fastForward(60001);
+      await runner.page.waitForFunction(() => !!(window as any).__wxaStartupError);
+      expect(await runner.page.locator('body').innerText()).toMatch(/启动失败.*没有创建业务子上下文/);
+    } finally {
+      await runner.close();
+    }
   });
 });

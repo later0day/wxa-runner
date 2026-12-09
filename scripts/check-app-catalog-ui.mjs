@@ -5,18 +5,37 @@ import { chromium } from 'playwright';
 const origin = process.env.WXA_CATALOG_URL || 'http://localhost:3000';
 const output = path.resolve(process.env.WXA_CATALOG_OUTPUT || 'logs/catalog/ui');
 fs.mkdirSync(output, { recursive: true });
-const browser = await chromium.launch({ executablePath: process.env.WXA_CHROME || chromium.executablePath() });
+const heapMb = Number(process.env.WXA_BROWSER_HEAP_MB || 0);
+const browser = await chromium.launch({
+  executablePath: process.env.WXA_CHROME || chromium.executablePath(),
+  args: heapMb >= 64 ? ['--js-flags=--max-old-space-size=' + Math.floor(heapMb)] : []
+});
 const context = await browser.newContext({ viewport: { width: 1440, height: 1000 } });
+// 日常浏览器会注册网络面板的 Service Worker，快切检查也覆盖这条路径。
+if (process.env.WXA_REAL_BROWSER !== '0')
+  await context.addInitScript(() => Object.defineProperty(Navigator.prototype, 'webdriver', { get: () => false }));
 const page = await context.newPage();
+const rounds = Math.max(1, Math.floor(Number(process.env.WXA_SWITCH_ROUNDS || 1)));
 const results = [];
+let expectedSwitches = 0;
+const checks = { inspectorPassed: false, browsingPassed: false, completed: false };
+let crashed = false;
+page.on('crash', () => {
+  crashed = true;
+});
+const cdp = await context.newCDPSession(page);
+await cdp.send('Performance.enable');
 try {
   await page.goto(origin);
   await page.locator('button[data-appid]').first().waitFor();
   const apps = (await (await page.request.get(origin + '/__catalog__/apps')).json()).apps;
-  for (const app of apps) {
-    const row = { appid: app.appid, name: app.name };
+  expectedSwitches = apps.length * rounds;
+  const switches = Array.from({ length: rounds }, (_, round) => apps.map(app => ({ app, round: round + 1 }))).flat();
+  for (const { app, round } of switches) {
+    const row = { round, appid: app.appid, name: app.name };
     try {
       await page.locator(`button[data-appid="${app.appid}"]`).click();
+      await page.waitForFunction(id => document.getElementById('identity')?.textContent.startsWith(id), app.appid);
       if (app.state !== 'ready') {
         row.state = 'explicitly-unsupported';
         row.passed = (await page.locator('#preview').isHidden()) && (await page.locator('#empty').innerText()).includes('game.js');
@@ -46,6 +65,26 @@ try {
           new URL(row.frame).pathname.startsWith(`/__apps__/${app.appid}/`) &&
           row.status.startsWith('已启动');
       }
+      row.switchPassed = row.passed;
+      const frame = page.frames().find(frame => frame.parentFrame() === page.mainFrame());
+      if (frame && app.kind !== 'minigame') {
+        row.currentScreen = await frame.evaluate(() => {
+          const view = document.querySelector('iframe[data-current]')?.contentDocument;
+          return {
+            textCharacters: view?.body?.innerText?.trim().length || 0,
+            graphics: Array.from(view?.querySelectorAll('img,canvas,svg') || []).filter(el => {
+              const rect = el.getBoundingClientRect();
+              return rect.width > 1 && rect.height > 1;
+            }).length,
+            runtimeErrors: window.__wxa_test_api__?.errors().filter(error => !error.api).length || 0
+          };
+        });
+      }
+      row.metrics = Object.fromEntries(
+        (await cdp.send('Performance.getMetrics')).metrics
+          .filter(metric => ['JSHeapUsedSize', 'Documents', 'Nodes'].includes(metric.name))
+          .map(metric => [metric.name, metric.value])
+      );
     } catch (error) {
       row.passed = false;
       row.error = String(error.message).slice(0, 500);
@@ -53,8 +92,10 @@ try {
     results.push(row);
     fs.writeFileSync(path.join(output, 'switches.json'), JSON.stringify(results, null, 2) + '\n');
     console.log(JSON.stringify(row));
+    if (crashed) throw new Error('工作台页面崩溃，停止后续切换');
   }
   await page.locator('button[data-appid="wx122ef876a7132eb4"]').click();
+  await page.waitForFunction(() => document.getElementById('identity')?.textContent.startsWith('wx122ef876a7132eb4'));
   await page.waitForFunction(() => document.getElementById('status').textContent.startsWith('已启动'));
   const business = page.frameLocator('#preview').frameLocator('iframe[data-current]');
   await business.getByText('不同意，进入浏览模式', { exact: true }).last().click({ timeout: 15000 });
@@ -69,6 +110,7 @@ try {
   await page.screenshot({ path: path.join(output, 'pupu-browsing.png') });
   const appid = 'wx336dcaf6a1ecf632';
   await page.locator(`button[data-appid="${appid}"]`).click();
+  await page.waitForFunction(id => document.getElementById('identity')?.textContent.startsWith(id), appid);
   await page.waitForFunction(() => document.getElementById('status').textContent.startsWith('已启动'));
   await page.locator('#validation').click();
   await page.waitForFunction(() => document.getElementById('report').textContent.includes('checkedAt'));
@@ -103,7 +145,32 @@ try {
     evidence.identity === appid && evidence.trafficVisible && webSockets.some(url => url.includes(`/__apps__/${appid}/__wxa__/ws`));
   fs.writeFileSync(path.join(output, 'inspector.json'), JSON.stringify(evidence, null, 2));
   await inspector.screenshot({ path: path.join(output, 'inspector.png') });
-  if (results.some(row => !row.passed) || !evidence.passed || !browsing.passed) process.exitCode = 1;
+  checks.inspectorPassed = evidence.passed;
+  checks.browsingPassed = browsing.passed;
+  checks.completed = true;
+  if (crashed || results.some(row => !row.passed) || !evidence.passed || !browsing.passed) process.exitCode = 1;
 } finally {
+  fs.writeFileSync(
+    path.join(output, 'summary.json'),
+    JSON.stringify(
+      {
+        checkedAt: new Date().toISOString(),
+        origin,
+        heapLimitMb: heapMb || null,
+        crashed,
+        scope: '工作台切换、应用身份、当前画面信号、流量面板；不代表每个业务流程全部通过',
+        rounds,
+        expectedSwitches,
+        total: results.length,
+        switchPassed: results.filter(row => row.passed && row.switchPassed).length,
+        withoutCurrentScreenContent: results
+          .filter(row => row.currentScreen && !row.currentScreen.textCharacters && !row.currentScreen.graphics)
+          .map(row => ({ appid: row.appid, name: row.name, status: row.status })),
+        ...checks
+      },
+      null,
+      2
+    )
+  );
   await browser.close();
 }

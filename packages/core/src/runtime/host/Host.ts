@@ -51,7 +51,7 @@ export interface FrameError {
 }
 
 const ROUTE_DONE_DELAY = 300;
-const PAGE_LOAD_TIMEOUT = 15000;
+const PAGE_LOAD_TIMEOUT = 60000;
 /** 基础库建在逻辑层里、要搬进页面的画布类型；旧版 canvas-id 画布在渲染层里画 */
 const BINDING_CANVAS_TYPES = new Set(['2d', 'webgl', 'webgl2']);
 /** placeCanvas 探测用的 top，不会是真实位置。读回 style.top 时浏览器只保留 6 位有效数字，所以用位数少的整数 */
@@ -92,6 +92,7 @@ export class Host implements HostApi {
   /** 新版基础库的业务子上下文；旧版基础库业务代码直接在逻辑层 iframe 里 */
   private appContext: Window | null = null;
   private serviceLoaded!: () => void;
+  private serviceError?: Error;
   private readonly serviceReady = new Promise<void>(resolve => {
     this.serviceLoaded = resolve;
   });
@@ -154,6 +155,7 @@ export class Host implements HostApi {
     });
 
     await this.serviceReady;
+    if (this.serviceError) throw this.serviceError;
     await this.enqueueRoute(() => this.launch(target));
   }
 
@@ -199,9 +201,11 @@ export class Host implements HostApi {
     }
   }
 
-  frameLoaded(kind: FrameKind, webviewId: number) {
-    if (kind === 'service') this.serviceLoaded();
-    else this.pages.get(webviewId)?.loaded();
+  frameLoaded(kind: FrameKind, webviewId: number, error?: Error) {
+    if (kind === 'service') {
+      this.serviceError = error;
+      this.serviceLoaded();
+    } else this.pages.get(webviewId)?.loaded();
   }
 
   invoke(kind: FrameKind, win: Window, api: string, args: unknown, callback?: InvokeCallback) {
@@ -457,14 +461,19 @@ export class Host implements HostApi {
     if (isTab) this.tabPages.set(path, page);
 
     let timer: ReturnType<typeof setTimeout> | undefined;
-    const timedOut = new Promise<void>(resolve => {
+    const timedOut = new Promise<void>((_resolve, reject) => {
       timer = setTimeout(() => {
-        console.error(`[wxa-runner] 页面 ${path} 的渲染层 ${PAGE_LOAD_TIMEOUT}ms 内没有加载完成，请检查控制台报错`);
-        resolve();
+        reject(new Error(`[wxa-runner] 页面 ${path} 的渲染层 ${PAGE_LOAD_TIMEOUT}ms 内没有加载完成`));
       }, PAGE_LOAD_TIMEOUT);
     });
-    await Promise.race([page.ready, timedOut]);
-    clearTimeout(timer);
+    try {
+      await Promise.race([page.ready, timedOut]);
+    } catch (error) {
+      this.closePage(page, { keepTab: false });
+      throw error;
+    } finally {
+      clearTimeout(timer);
+    }
     return page;
   }
 

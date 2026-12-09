@@ -1,0 +1,26 @@
+[
+  {
+    "path": "/__baselib__/WAServiceMainContext.js",
+    "encoding": "gzip",
+    "wireBytes": 1086121,
+    "originalBytes": 3270960
+  },
+  {
+    "path": "/__baselib__/WASubContext.js",
+    "encoding": "gzip",
+    "wireBytes": 187081,
+    "originalBytes": 531143
+  },
+  {
+    "path": "/__baselib__/WAWebview.js",
+    "encoding": "gzip",
+    "wireBytes": 1457697,
+    "originalBytes": 4721692
+  },
+  {
+    "path": "/__wxa__/service-bootstrap.js?v=1",
+    "encoding": "gzip",
+    "wireBytes": 741958,
+    "originalBytes": 2601918
+  }
+]
