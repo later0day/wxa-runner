@@ -1,0 +1,1078 @@
+{
+  "scope": "50 项对应 64 个目标/缺失路由工厂的原文片段、长度、SHA256；没有修改原包。",
+  "items": [
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "name": "携程",
+      "root": "pages/bus/",
+      "target": "pages/bus/index/index",
+      "file": "pages/bus/app-service.js",
+      "sha256": "7741000d8e5cc678646a03f91eb21a46a84cc7118ec20b0b3411eaf5c055d585",
+      "factories": [
+        {
+          "route": "pages/bus/index/index",
+          "module": "pages/bus/index/index.js",
+          "found": true,
+          "sourceLength": 38422,
+          "sourceSHA256": "89bb1fc7d8816be9178fa3c339e395d47fd0f00180be87c18429244297f85850",
+          "empty": false,
+          "excerpt": "\"use strict\";var t,e=require(\"../../../@babel/runtime/helpers/interopRequireDefault\").default,o=require(\"../../../@babel/runtime/helpers/regeneratorRuntime\"),i=require(\"../../../@babel/runtime/helpers/asyncToGenerator\"),a=require(\"../../../@babel/runtime/helpers/objectSpread2\"),n=require(\"../index.js\"),s=e(require(\"../common/template/Debug\")),r=e(require(\"../common/template/tipMask\")),c=e(require(\"../common/extend\")),u=(n.cwx.bus,null),h=null,d=n.cwx.getSystemInfoSync();(0,n.CPage)({customStyle:{frontColor:\"#000000\"},pageId:\"10320614135\",_DAY1:[\"周日\",\"周一\",\"周二\",\"周三\",\"周四\",\"周五\",\"周六\"],data:{navbarData:{customBack:!0,customHome:!0,showCapsule:!0,showBack:!1,showColor:!1,navigationBarColor:\"#ffffff\"},showCustomNaviBar:(0,n.showCustomNaviBar)(),sta"
+        },
+        {
+          "route": "pages/bus/obook/obook",
+          "module": "pages/bus/obook/obook.js",
+          "found": true,
+          "sourceLength": 13,
+          "sourceSHA256": "5ecf2f4d83e6260dabd6ec48e76d8ddebccf956563f34072221bf960d3b8c255",
+          "empty": true,
+          "excerpt": "\"use strict\";"
+        },
+        {
+          "route": "pages/bus/book/x",
+          "module": "pages/bus/book/x.js",
+          "found": true,
+          "sourceLength": 13,
+          "sourceSHA256": "5ecf2f4d83e6260dabd6ec48e76d8ddebccf956563f34072221bf960d3b8c255",
+          "empty": true,
+          "excerpt": "\"use strict\";"
+        }
+      ]
+    },
+    {
+      "appid": "wx122ef876a7132eb4",
+      "name": "朴朴超市",
+      "root": "packages/packageLive/",
+      "target": "packages/packageLive/pages/liveRoom/index",
+      "file": "packages/packageLive/app-service.js",
+      "sha256": "56492826d2b8987377b838b97fb38b7233bc79249f60632b61ef925f152c7a78",
+      "factories": [
+        {
+          "route": "packages/packageLive/pages/liveRoom/index",
+          "module": "packages/packageLive/pages/liveRoom/index.js",
+          "found": true,
+          "sourceLength": 834673,
+          "sourceSHA256": "8904fec9b7d0fd40f1a09d4a51106ee5111d7124782e233c72201cbf159e6acf",
+          "empty": false,
+          "excerpt": "\"use strict\";require(\"../../sub-vendors.js\"),require(\"../../sub-common/76ce6ff75fda29a25c6ff65ac1c98d4f.js\"),require(\"../../sub-common/c7c6bd2ffb7ac06bc372f6226cec43aa.js\"),require(\"../../sub-common/c8bd28a2295e56edb8973a3e0857a711.js\"),(wx.__opNext__=wx.__opNext__||[]).push([[17515],{62702:function(e,t,n){var o,s,a=n(75164).window,i=n(75164).document,r=n(75164).URL,c=n(34645).default;!function(a,i){\"object\"==c(t)?e.exports=i():void 0===(s=\"function\"==typeof(o=i)?o.call(t,n,t,e):o)||(e.exports=s)}(0,(function(){function e(e,t){var n=Object.keys(e);if(Object.getOwnPropertySymbols){var o=Object.getOwnPropertySymbols(e);t&&(o=o.filter((function(t){return Object.getOwnPropertyDescriptor(e,t).enumerable}))),n.push.apply(n,o)}return n}function t("
+        }
+      ]
+    },
+    {
+      "appid": "wx2672757b4553d5d7",
+      "name": "快团团",
+      "root": "packageActivity/",
+      "target": "packageActivity/pages/toServicePage/index",
+      "file": "packageActivity/app-service.js",
+      "sha256": "a78fd4330db209c214882a51c816157bd86f7d92c6761416314f2c7ce7e5b6da",
+      "factories": [
+        {
+          "route": "packageActivity/pages/toServicePage/index",
+          "module": "packageActivity/pages/toServicePage/index.js",
+          "found": true,
+          "sourceLength": 182,
+          "sourceSHA256": "07b7bfed09cc4fbdc84c7be0351f15a715e5718d9fb72f6c3093204138c76946",
+          "empty": false,
+          "excerpt": "\"use strict\";var e=require(\"../../$/a5\"),r=require(\"../../../c\"),a=require(\"../../c\");(0,e.p)({pageProperties:a.aV,data:{showStatus:!1},openContactLog(){(0,r.y)({page_el_sn:123})}});"
+        }
+      ]
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "package_activity/garden/",
+      "target": "package_activity/garden/pages/index/index",
+      "file": "package_activity/garden/app-service.js",
+      "sha256": "db470b17f92ee8d3da39f0f2eab1e5aa368c53d99216d3aa8373d2ba402898c3",
+      "factories": [
+        {
+          "route": "package_activity/garden/pages/index/index",
+          "module": "package_activity/garden/pages/index/index.js",
+          "found": true,
+          "sourceLength": 1214,
+          "sourceSHA256": "a6c8f49fde95c2714d85c5ca70f05da05ff83cb2a4dc71834e60e0d920090394",
+          "empty": false,
+          "excerpt": "\"use strict\";require(\"../../runtime\"),require(\"../../common\"),require(\"../../vendors\"),require(\"../../taro\"),(wx.jsonpGarden=wx.jsonpGarden||[]).push([[167],{339:function(t,e,n){n.r(e);var r,o,s,a=n(4),i=n.n(a),c=n(6),p=n.n(c),u=n(5),_=n.n(u),h=n(9),l=n.n(h),f=n(7),d=n.n(f),m=n(17),v=n(1),y=n.n(v),g=n(140),$=Object(m.observer)((s=o=function(t){function e(){var t,n,r,o;i()(this,e);for(var s=arguments.length,a=Array(s),c=0;c<s;c++)a[c]=arguments[c];return n=r=_()(this,(t=e.__proto__||Object.getPrototypeOf(e)).call.apply(t,[this].concat(a))),r.$usedState=[],r.config={navigationBarTitleText:\"多多果园\",navigationStyle:\"custom\",disableScroll:!0},r.customComponents=[\"IndexComp\"],o=n,_()(r,o)}return d()(e,t),p()(e,[{key:\"_constructor\",value:function(t)"
+        }
+      ]
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "package_activity/farm/",
+      "target": "package_activity/farm/pages/sharetransfer/index",
+      "file": "package_activity/farm/app-service.js",
+      "sha256": "6b55ddbf864287d4d167abe6902c4ee52319e9266d7a7eec21ae35cbc3d81afa",
+      "factories": [
+        {
+          "route": "package_activity/farm/pages/sharetransfer/index",
+          "module": "package_activity/farm/pages/sharetransfer/index.js",
+          "found": true,
+          "sourceLength": 15373,
+          "sourceSHA256": "289909eae6077dfdb5ad8f1cce6b65a9695397b8752be72ce950fb7465b21419",
+          "empty": false,
+          "excerpt": "\"use strict\";var e=require(\"../../../../_/helpers/typeof\");require(\"../../runtime\"),require(\"../../common\"),require(\"../../vendors\"),require(\"../../taro\"),(wx.farmWJsonp=wx.farmWJsonp||[]).push([[24],{201:function(e,t,r){},239:function(t,r,a){a.r(r);var o=a(15),i=a.n(o),n=a(6),s=a.n(n),c=a(4),h=a.n(c),d=a(5),p=a.n(d),l=a(3),m=a.n(l),u=a(10),_=a.n(u),f=a(8),g=a.n(f),y=a(1),v=a.n(y),b=a(0),S=a.n(b),w=a(75),T=(a(91),a(37)),O=a(7),k=a(77),I=a(12),j=a(59),x=(a(201),a(13)),C=a(14),U=a(26),Q=a(44),L=a(45),N=a(17),q=\"/\",R={},P={garden:{share_link:\"https://mobile.yangkeduo.com/garden_chongyang0.html\",template:{native:{big_title:\"种树得水果，包邮送到家\",small_title:\"种树得水果，包邮送到家\",pic_url:\"https://pinduoduoimg.yangkeduo.com/cartoon_activity/fruiter/wx_share_gain_"
+        }
+      ]
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "package_activity/ranch/",
+      "target": "package_activity/ranch/pages/index/index",
+      "file": "package_activity/ranch/app-service.js",
+      "sha256": "5c26d19bfb6781a3905fb93ab46ab621bb135f2aabad0d8bd8053a669444d22e",
+      "factories": [
+        {
+          "route": "package_activity/ranch/pages/index/index",
+          "module": "package_activity/ranch/pages/index/index.js",
+          "found": true,
+          "sourceLength": 813517,
+          "sourceSHA256": "7d61c68fb2221f62354bba2a2949e60cb2bc4d1a15edf323f7784fd2e550077d",
+          "empty": false,
+          "excerpt": "\"use strict\";require(\"../../../../_/helpers/Objectentries\"),require(\"../../../../_/helpers/Arrayincludes\"),require(\"../../../../_/helpers/Objectvalues\");var e=require(\"../../../../_/helpers/typeof\");require(\"../../wxApp\"),(wx.ranchWJsonp=wx.ranchWJsonp||[]).push([[6],[,,,,,function(e,t,a){function n(e,t,a,n,r){var o={};return Object.keys(n).forEach((function(e){o[e]=n[e]})),o.enumerable=!!o.enumerable,o.configurable=!!o.configurable,(\"value\"in o||o.initializer)&&(o.writable=!0),o=a.slice().reverse().reduce((function(a,n){return n(e,t,a)||a}),o),r&&void 0!==o.initializer&&(o.value=o.initializer?o.initializer.call(r):void 0,o.initializer=void 0),void 0===o.initializer&&(Object.defineProperty(e,t,o),o=null),o}a.d(t,\"a\",(function(){return n}))}"
+        }
+      ]
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "__wx__/",
+      "target": "__wx__/functional-page",
+      "file": "__wx__/app-service.js",
+      "sha256": "cb55cdd40cc65db260a60b4c3fa1e42d9296c8942b47eefd3452f61cee94641c",
+      "factories": [
+        {
+          "route": "__wx__/functional-page",
+          "module": "__wx__/functional-page.js",
+          "found": true,
+          "sourceLength": 8,
+          "sourceSHA256": "7c252012f2eb1cfc086696d9a6836dcebc1f520a5dcacb0d6be5929a3cae7643",
+          "empty": false,
+          "excerpt": "Page({})"
+        },
+        {
+          "route": "__wx__/open-api-redirecting-page",
+          "module": "__wx__/open-api-redirecting-page.js",
+          "found": true,
+          "sourceLength": 8,
+          "sourceSHA256": "7c252012f2eb1cfc086696d9a6836dcebc1f520a5dcacb0d6be5929a3cae7643",
+          "empty": false,
+          "excerpt": "Page({})"
+        },
+        {
+          "route": "__wx__/choose-wifi-credential-page",
+          "module": "__wx__/choose-wifi-credential-page.js",
+          "found": true,
+          "sourceLength": 8,
+          "sourceSHA256": "7c252012f2eb1cfc086696d9a6836dcebc1f520a5dcacb0d6be5929a3cae7643",
+          "empty": false,
+          "excerpt": "Page({})"
+        }
+      ]
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flight/asyncpkgs/pkga/",
+      "target": "page/flight/asyncpkgs/pkga/pages/index",
+      "file": "page/flight/asyncpkgs/pkga/app-service.js",
+      "sha256": "2ffa19b4754d93db0754cbf17f18b41897a7f51505269afc676c6c0f8e3d8cb9",
+      "factories": [
+        {
+          "route": "page/flight/asyncpkgs/pkga/pages/index",
+          "module": "page/flight/asyncpkgs/pkga/pages/index.js",
+          "found": true,
+          "sourceLength": 13,
+          "sourceSHA256": "5ecf2f4d83e6260dabd6ec48e76d8ddebccf956563f34072221bf960d3b8c255",
+          "empty": true,
+          "excerpt": "\"use strict\";"
+        }
+      ]
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flight/asyncpkgs/pkgc/",
+      "target": "page/flight/asyncpkgs/pkgc/pages/index",
+      "file": "page/flight/asyncpkgs/pkgc/app-service.js",
+      "sha256": "fefb44648d643a46b9fe1a1cacbc57f5b8236df06fd00ebd63d71c7a4ac5604e",
+      "factories": [
+        {
+          "route": "page/flight/asyncpkgs/pkgc/pages/index",
+          "module": "page/flight/asyncpkgs/pkgc/pages/index.js",
+          "found": true,
+          "sourceLength": 13,
+          "sourceSHA256": "5ecf2f4d83e6260dabd6ec48e76d8ddebccf956563f34072221bf960d3b8c255",
+          "empty": true,
+          "excerpt": "\"use strict\";"
+        }
+      ]
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flightcommon/async/",
+      "target": "page/flightcommon/async/pages/index/index",
+      "file": "page/flightcommon/async/app-service.js",
+      "sha256": "2a18864875dc3607745f4a737ebb36004e97f098ba3ddd4d80f321a9f7ad0b68",
+      "factories": [
+        {
+          "route": "page/flightcommon/async/pages/index/index",
+          "module": "page/flightcommon/async/pages/index/index.js",
+          "found": true,
+          "sourceLength": 31,
+          "sourceSHA256": "599636f7ffb72e004d23cc5b658050f6f13d09114fdf73ad017d42975bd8eae0",
+          "empty": true,
+          "excerpt": "\"use strict\";module.exports={};"
+        }
+      ]
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flightcommon/hometab/",
+      "target": "page/flightcommon/hometab/pages/index/index",
+      "file": "page/flightcommon/hometab/app-service.js",
+      "sha256": "f139ec1ddaacb76ece341ee91a72b8acb40e2aef622a3b373883fcc73a2478ce",
+      "factories": [
+        {
+          "route": "page/flightcommon/hometab/pages/index/index",
+          "module": "page/flightcommon/hometab/pages/index/index.js",
+          "found": true,
+          "sourceLength": 31,
+          "sourceSHA256": "599636f7ffb72e004d23cc5b658050f6f13d09114fdf73ad017d42975bd8eae0",
+          "empty": true,
+          "excerpt": "\"use strict\";module.exports={};"
+        }
+      ]
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/train/12306/",
+      "target": "page/train/12306/setNewPassword/setNewPassword",
+      "file": "page/train/12306/app-service.js",
+      "sha256": "184796831cb9bc540ff025793314d21cb20295908741eba0678e370896d6bb7a",
+      "factories": [
+        {
+          "route": "page/train/12306/setNewPassword/setNewPassword",
+          "module": "page/train/12306/setNewPassword/setNewPassword.js",
+          "found": true,
+          "sourceLength": 13,
+          "sourceSHA256": "5ecf2f4d83e6260dabd6ec48e76d8ddebccf956563f34072221bf960d3b8c255",
+          "empty": true,
+          "excerpt": "\"use strict\";"
+        }
+      ]
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "root": "packageSuxiaotuan/",
+      "target": "packageSuxiaotuan/pages/tuike/quan/index",
+      "file": "packageSuxiaotuan/app-service.js",
+      "sha256": "7f40792afc74084d09a4708734341aed799e438d093b566a158dbb0cab3daa8c",
+      "factories": [
+        {
+          "route": "packageSuxiaotuan/pages/tuike/quan/index",
+          "module": "packageSuxiaotuan/pages/tuike/quan/index.js",
+          "found": true,
+          "sourceLength": 5287,
+          "sourceSHA256": "89574ad905ac1975b524d0e139e90f5db32945807cb3f9d6263d87afd48f14e8",
+          "empty": false,
+          "excerpt": "\"use strict\";var t,e=require(\"../../../../@babel/runtime/helpers/interopRequireDefault\").default,o=require(\"../../../../@babel/runtime/helpers/defineProperty\"),n=require(\"../../../../@babel/runtime/helpers/regeneratorRuntime\"),a=require(\"../../../../@babel/runtime/helpers/asyncToGenerator\"),i=e(require(\"../../../../utils/rob-build.js\")),r=require(\"../../../../utils/sa_wxmp\"),c=require(\"../../../../utils/util\"),s=e(require(\"../../utils/api\")),d=e(require(\"../component/smsVerify/smsVerify\")),u=require(\"../../utils/utils\"),p=require(\"../../../../config/api\"),l=require(\"../../../../config/host\"),h=require(\"../../../../utils/geo\").getCityCode;Page((o(t={data:{pageid:\"ATKr1haaAA\",goodsInfo:{},cityLESId:\"\",options:{},ui:\"\",network:\"2\",cityId:\"\",no"
+        }
+      ]
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "root": "__wx__/",
+      "target": "__wx__/functional-page",
+      "file": "__wx__/app-service.js",
+      "sha256": "63738a4d0c6cba933954c37532c74c55d00e33667988b2acf1f6c90c674e018a",
+      "factories": [
+        {
+          "route": "__wx__/functional-page",
+          "module": "__wx__/functional-page.js",
+          "found": true,
+          "sourceLength": 8,
+          "sourceSHA256": "7c252012f2eb1cfc086696d9a6836dcebc1f520a5dcacb0d6be5929a3cae7643",
+          "empty": false,
+          "excerpt": "Page({})"
+        },
+        {
+          "route": "__wx__/open-api-redirecting-page",
+          "module": "__wx__/open-api-redirecting-page.js",
+          "found": true,
+          "sourceLength": 8,
+          "sourceSHA256": "7c252012f2eb1cfc086696d9a6836dcebc1f520a5dcacb0d6be5929a3cae7643",
+          "empty": false,
+          "excerpt": "Page({})"
+        },
+        {
+          "route": "__wx__/choose-wifi-credential-page",
+          "module": "__wx__/choose-wifi-credential-page.js",
+          "found": true,
+          "sourceLength": 8,
+          "sourceSHA256": "7c252012f2eb1cfc086696d9a6836dcebc1f520a5dcacb0d6be5929a3cae7643",
+          "empty": false,
+          "excerpt": "Page({})"
+        }
+      ]
+    },
+    {
+      "appid": "wx7bb576902363f4ff",
+      "name": "当当购物",
+      "root": "pages/getDeposit/",
+      "target": "pages/getDeposit/creditStatement",
+      "file": "pages/getDeposit/app-service.js",
+      "sha256": "d38d32d28559bfd1500e2757cc5e795a9a8654a75c83534a1732f6b2282945c1",
+      "factories": [
+        {
+          "route": "pages/getDeposit/creditStatement",
+          "module": "pages/getDeposit/creditStatement.js",
+          "found": true,
+          "sourceLength": 3669,
+          "sourceSHA256": "728695975ce23f5e9988558cd643f8dc9fd9ad8bb13cb9afe09050f1da7ba598",
+          "empty": false,
+          "excerpt": "\"use strict\";var t=require(\"../../@babel/runtime/helpers/regeneratorRuntime\"),e=require(\"../../@babel/runtime/helpers/asyncToGenerator\");require(\"../../uni-bootstrap.js\"),(global.webpackJsonp__Z5jaPl=global.webpackJsonp__Z5jaPl||[]).push([[\"pages/getDeposit/creditStatement\"],{\"039e\":function(t,e,n){var i=n(\"9081\");n.n(i).a},\"43bd\":function(n,i,a){(function(n){var o=a(\"4ea4\");Object.defineProperty(i,\"__esModule\",{value:!0}),i.default=void 0;var s,r=o(a(\"448a\")),c=a(\"5bcb\"),u=o(a(\"351f\")),l=o(a(\"59a1\")),d=a(\"5b75\"),f={name:\"CreditStatement\",components:{MinaLogin:function(){Promise.all([a.e(\"common/vendor\"),a.e(\"components/minaLogin/index\")]).then(function(){return resolve(a(\"c219\"))}.bind(null,a)).catch(a.oe)},Layout:function(){Promise.all([a"
+        }
+      ]
+    },
+    {
+      "appid": "wx7bb576902363f4ff",
+      "name": "当当购物",
+      "root": "pages/security/",
+      "target": "pages/security/index",
+      "file": "pages/security/app-service.js",
+      "sha256": "6ada8ed6633c1fae146cdc964d85d4deff235c8b1f28005df33f455b0170ac3f",
+      "factories": [
+        {
+          "route": "pages/security/index",
+          "module": "pages/security/index.js",
+          "found": true,
+          "sourceLength": 8771,
+          "sourceSHA256": "e78e014684ea0a5ff1bb538ac25a76e7913ba97f377bd0b67c4f29883af65ac4",
+          "empty": false,
+          "excerpt": "\"use strict\";var e=require(\"../../@babel/runtime/helpers/regeneratorRuntime\"),t=require(\"../../@babel/runtime/helpers/asyncToGenerator\");require(\"../../uni-bootstrap.js\"),(global.webpackJsonp__Z5jaPl=global.webpackJsonp__Z5jaPl||[]).push([[\"pages/security/index\"],{1753:function(e,t,n){var o=n(\"4b20\");n.n(o).a},\"25df\":function(n,o,r){(function(n){var a=r(\"4ea4\");Object.defineProperty(o,\"__esModule\",{value:!0}),o.default=void 0;var i,s,c,u,d=r(\"58c8\"),f=r(\"b0eb\"),l=r(\"f9ae\"),h=a(r(\"d882\")),p=r(\"e510\"),g=r(\"fa7d\"),m=a(r(\"01ea\")),v={components:{dIcon:function(){r.e(\"components/d-icon/d-icon\").then(function(){return resolve(r(\"2fd5\"))}.bind(null,r)).catch(r.oe)},dEmpty:function(){r.e(\"components/d-empty/d-empty\").then(function(){return resolve(r"
+        }
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/order_center/shared-async/",
+      "target": "pages/order_center/shared-async/index",
+      "file": "pages/order_center/shared-async/app-service.js",
+      "sha256": "9bc72dc18ae8223445c47dcf335727868fd50e19f6edf66bba0de21045610685",
+      "factories": [
+        {
+          "route": "pages/order_center/shared-async/index",
+          "module": "pages/order_center/shared-async/index.js",
+          "found": true,
+          "sourceLength": 224,
+          "sourceSHA256": "381d6d2062385ada13203fbeaf04a71cb997a72c3b25ee227c81cf6a4cb913ea",
+          "empty": false,
+          "excerpt": "\"use strict\";require(\"./async-AfterPurchasePopup.js\"),require(\"./async-CustomDialog.js\"),require(\"./async-PayBox.js\"),require(\"./async-PicturePreviewContainer.js\"),require(\"./async-PopCustom.js\"),require(\"./async-Share.js\");"
+        }
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/content/",
+      "target": "pages/content/mnvideo/pages/index/index",
+      "file": "pages/content/app-service.js",
+      "sha256": "ee9d8924affb027b4e199d8bf2defb4b482ce37e8b6b0f8b2bd0d4a9bdef4a01",
+      "factories": [
+        {
+          "route": "pages/content/mnvideo/pages/index/index",
+          "module": "pages/content/mnvideo/pages/index/index.js",
+          "found": true,
+          "sourceLength": 84398,
+          "sourceSHA256": "3310f8ec4c9112e9f8f50873d718f4e94951284ef00eaf9bcaf812b2e1c39909",
+          "empty": false,
+          "excerpt": "\"use strict\";var e=\"function\"==typeof Symbol&&\"symbol\"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&\"function\"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?\"symbol\":typeof e};require(\"../../../taro3/app\"),(wx._mnvideo=wx._mnvideo||[]).push([[\"pages/content/mnvideo/pages/index/index\"],{\"/4FI\":function(e,t,i){e.exports={customerCommentStat:\"index-module__customerCommentStat___22uqa\",noPriceTips:\"index-module__noPriceTips___1OU1G\",productBottomArea:\"index-module__productBottomArea___3t_xw\",buttonArea:\"index-module__buttonArea___1sLhD\",viewButton:\"index-module__viewButton___15vMB\",buttonIcon:\"index-module__buttonIcon___2H9MA\",buyButton:\"index-module__buyButton___2PDwd\",richShopCard:\"index-module__ri"
+        },
+        {
+          "route": "pages/content/preload/index",
+          "module": "pages/content/preload/index.js",
+          "found": true,
+          "sourceLength": 141,
+          "sourceSHA256": "3b5196ee329e4b5ab2b872000687c1b53862868340125fc99e2020b0982d096c",
+          "empty": false,
+          "excerpt": "\"use strict\";var e=function(e){return e&&e.__esModule?e:{default:e}}(require(\"./preload.js\"));console.log(\"引入了触发预加载代码配置文件preload\",e.default);"
+        }
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/common-components-2/",
+      "target": "pages/common-components-2/count-down/count-down",
+      "file": "pages/common-components-2/app-service.js",
+      "sha256": "72d7788dc982d9cf9de727aa8358f47c543ffe06ef8590bd906f14e628afc689",
+      "factories": [
+        {
+          "route": "pages/common-components-2/count-down/count-down",
+          "module": "pages/common-components-2/count-down/count-down.js",
+          "found": true,
+          "sourceLength": 543,
+          "sourceSHA256": "11254e5d1dca70d4b607ec504dc22a34bbe8fcdef9ca39763e04dd0f4c636762",
+          "empty": false,
+          "excerpt": "\"use strict\";var e=Object.assign||function(e){for(var t=1;t<arguments.length;t++){var r=arguments[t];for(var i in r)Object.prototype.hasOwnProperty.call(r,i)&&(e[i]=r[i])}return e},t=require(\"../../../bases/component.js\");require(\"./utils/sdk\");var r=require(\"./extends/index\"),i=require(\"./data/index\"),s=require(\"./lifetimes/index\");new t.JDComponent({properties:i.properties,data:i.data,lifetimes:s.componentLifetimes,pageLifetimes:s.pageLifetimes,methods:e({},r.backupMethods,r.timerMethods,r.eventMethods,r.touchMethods,r.resetMethods)});"
+        },
+        {
+          "route": "pages/common-components-2/first_reportuv/first_reportuv_sdk",
+          "module": "pages/common-components-2/first_reportuv/first_reportuv_sdk.js",
+          "found": true,
+          "sourceLength": 1092,
+          "sourceSHA256": "81c67fb9a2f49dc2bdd4759bdfe17c30b19016c86b79840dc6c865161fe38a66",
+          "empty": false,
+          "excerpt": "\"use strict\";Object.defineProperty(exports,\"__esModule\",{value:!0}),exports.initReportPv=void 0;var t=Object.assign||function(t){for(var e=1;e<arguments.length;e++){var o=arguments[e];for(var r in o)Object.prototype.hasOwnProperty.call(o,r)&&(t[r]=o[r])}return t},e=require(\"../../../common/request/request.js\"),o=require(\"../../../common/localStorage.js\"),r=\"develop\"==wx.getAccountInfoSync().miniProgram.envVersion?\"https://beta-api.m.jd.com/\":\"https://api.m.jd.com/\",n=function(t){return{url:\"\"+r+t.path,channel:\"http-direct\",data:{functionId:t.functionId,appid:\"hot_channel\",loginType:11,body:JSON.stringify(t.params)}}};exports.initReportPv=function(r){var i=(0,o.getSync)(\"hasReportPvDate\")||\"\";i&&i>Date.now()?console.log(\"initReportPv 当天已经上报过首访"
+        }
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/hourly_lbs/",
+      "target": "pages/hourly_lbs/hourly_lbs",
+      "file": "pages/hourly_lbs/app-service.js",
+      "sha256": "b5031a3033f445a097bb2c31e479e2faf1a98f3c66482032d99a2e81fc3b5622",
+      "factories": [
+        {
+          "route": "pages/hourly_lbs/hourly_lbs",
+          "module": "pages/hourly_lbs/hourly_lbs.js",
+          "found": true,
+          "sourceLength": 20091,
+          "sourceSHA256": "768752530a0cb2dfb8b09ec659123fd697ddbf3b2c11024313f6d4bf14555ba1",
+          "empty": false,
+          "excerpt": "\"use strict\";function e(e){if(e&&e.__esModule)return e;var s={};if(null!=e)for(var t in e)Object.prototype.hasOwnProperty.call(e,t)&&(s[t]=e[t]);return s.default=e,s}function s(e){return function(){var s=e.apply(this,arguments);return new Promise(function(e,t){function r(d,o){try{var n=s[d](o),a=n.value}catch(e){return void t(e)}if(!n.done)return Promise.resolve(a).then(function(e){r(\"next\",e)},function(e){r(\"throw\",e)});e(a)}return r(\"next\")})}}function t(e,s){if(!(e instanceof s))throw new TypeError(\"Cannot call a class as a function\")}function r(){var e=wx&&wx.getAccountInfoSync&&wx.getAccountInfoSync(),s=e&&e.miniProgram&&e.miniProgram.appId;return s===v.JINGGOU?O.JINGGOU:s===v.WAIAMI?O.WAIMAI:void 0}function d(){if(r()){if(r()===O.JING"
+        }
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/common-js-lib/",
+      "target": "pages/common-js-lib/hourly_order/hourly_order",
+      "file": "pages/common-js-lib/app-service.js",
+      "sha256": "597bbdfb6d7ed61462005b7970cb56644d71ad68490a86043b7d7e952a8150a7",
+      "factories": [
+        {
+          "route": "pages/common-js-lib/hourly_order/hourly_order",
+          "module": "pages/common-js-lib/hourly_order/hourly_order.js",
+          "found": true,
+          "sourceLength": 5996,
+          "sourceSHA256": "c093800e17408812a210d52072080237f5c0ea645853420e4da5b906c5925a41",
+          "empty": false,
+          "excerpt": "\"use strict\";function e(e,r){if(!(e instanceof r))throw new TypeError(\"Cannot call a class as a function\")}function r(e,r){var o=(\"develop\"===wx.getAccountInfoSync().miniProgram.envVersion?\"https://beta-api.m.jd.com/\":\"https://api.m.jd.com/\")+e;return!r||r.params,new Promise(function(t,i){var s={url:o,method:r.method||\"GET\",timeout:1e4,data:n({appid:\"nearby_channel_wx\",functionId:e,sign:\"\",t:Date.now()},r.params),verifyCode:r.verifyCode||\"\",color:!0,channel:\"http-direct\"};(0,a.request)(s).then(function(e){var r=e.body;r.code&&\"0\"==r.code&&r.body&&r.body.errorCode&&\"0\"!=r.body.errorCode&&r.body.errorCode,t(r)}).catch(function(e){console.log(\"color--api--error\",e,e.message),i({message:e.message})})})}function o(e,r){var o=60*r*1e3;return Math"
+        },
+        {
+          "route": "pages/common-js-lib/plugins/index",
+          "module": "pages/common-js-lib/plugins/index.js",
+          "found": true,
+          "sourceLength": 191,
+          "sourceSHA256": "4e45ec3907c20211bc4c38d5a7607b581b1d241bad1878a3e07bc1b48a75ff79",
+          "empty": false,
+          "excerpt": "\"use strict\";Object.defineProperty(exports,\"__esModule\",{value:!0});var e=function(e){return e&&e.__esModule?e:{default:e}}(require(\"./WechatSI\")),t={};t.WechatSI=e.default,exports.default=t;"
+        },
+        {
+          "route": "pages/common-js-lib/sdk/apm",
+          "module": "pages/common-js-lib/sdk/apm.js",
+          "found": true,
+          "sourceLength": 598,
+          "sourceSHA256": "b01308afee148b319c52f297331f0439210c16cf23386fbe41d006e683454ffe",
+          "empty": false,
+          "excerpt": "\"use strict\";Object.defineProperty(exports,\"__esModule\",{value:!0});var e=require(\"./apm.sdk.js\"),o=function(e){if(e&&e.__esModule)return e;var o={};if(null!=e)for(var i in e)Object.prototype.hasOwnProperty.call(e,i)&&(o[i]=e[i]);return o.default=e,o}(require(\"../../../common/cookie-v2/cookie.js\")),i=null,t=o.getCookie(\"wxapp_openid\")||\"\",r=o.getCookie(\"wq_unionid\")||\"\",n=o.getCookie(\"wxapp_version\")||\"\",a=o.getCookie(\"pin\")||\"\";(i=new e.ClientWechat).init({aid:\"9139c410ab816e71fff1268887f94f04\"}),i.start(),i.update({open_id:t,union_id:r,user_id:a,context:{app_version:n}}),exports.default=i;"
+        },
+        {
+          "route": "pages/common-js-lib/ad/index",
+          "module": "pages/common-js-lib/ad/index.js",
+          "found": true,
+          "sourceLength": 204,
+          "sourceSHA256": "2c8b1c77f8a9a12020674fc56e1d91f5fd9527777bde9ac4bdca86231f5d713a",
+          "empty": false,
+          "excerpt": "\"use strict\";Object.defineProperty(exports,\"__esModule\",{value:!0});var e=function(e){return e&&e.__esModule?e:{default:e}}(require(\"./adReport\")).default.getInstance();e.initAdReport(),exports.default=e;"
+        },
+        {
+          "route": "pages/common-js-lib/message_center/message_center",
+          "module": "pages/common-js-lib/message_center/message_center.js",
+          "found": true,
+          "sourceLength": 1547,
+          "sourceSHA256": "b45468bb600c2925be5fdcb83f3c15015f2d4705629c1c5a8100da62b20144c6",
+          "empty": false,
+          "excerpt": "\"use strict\";function e(e,t){if(!(e instanceof t))throw new TypeError(\"Cannot call a class as a function\")}Object.defineProperty(exports,\"__esModule\",{value:!0}),exports.messageCenter=void 0;var t=function(){function e(e,t){for(var n=0;n<t.length;n++){var r=t[n];r.enumerable=r.enumerable||!1,r.configurable=!0,\"value\"in r&&(r.writable=!0),Object.defineProperty(e,r.key,r)}}return function(t,n,r){return n&&e(t.prototype,n),r&&e(t,r),t}}(),n=require(\"../../../common/request/request\"),r=function(){var e=\"develop\"===getApp().env?\"https://beta-api.m.jd.com/client.action\":\"https://api.m.jd.com/client.action\",t={appId:\"wx91d27dbf599dff74\",tenantCode:\"jgminise\",bizModelCode:\"6\",bizModeClientType:\"WxMiniProgram\",source:\"boot\"};return n.request.get({ur"
+        },
+        {
+          "route": "pages/common-js-lib/set_gid/set_gid",
+          "module": "pages/common-js-lib/set_gid/set_gid.js",
+          "found": true,
+          "sourceLength": 4565,
+          "sourceSHA256": "7731e77108bad294472f88b655fe714f427433c45f0e7bfd60fa658f7124e6e7",
+          "empty": false,
+          "excerpt": "\"use strict\";function o(o){console.log(\"[setGid] 清空群信息, 原因:\",o||\"未知\"),r.default.setAppData({open_gid:\"\"}),(0,c.set)(a,\"\"),(0,c.set)(f,\"\")}function e(e,n,i){console.log(\"[setGid] getGid 调用 wx.getGroupEnterInfo, openid:\",e,\", isRetry:\",n),wx.getGroupEnterInfo({allowSingleChat:!0,needGroupOpenID:!0,success:function(){var d=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},l=d.encryptedData,G=void 0===l?\"\":l,w=d.iv,x=void 0===w?\"\":w;console.log(\"[setGid] wx.getGroupEnterInfo 成功，请求后端 wxgroup_getGroupEnterInfo\"),(0,s.request)({url:g+\"/setGid/wxgroup_getGroupEnterInfo\",color:!0,data:{appid:p,functionId:\"wxgroup_getGroupEnterInfo\",body:JSON.stringify({appid:u,encryptedData:G,iv:x,openid:e})}}).then(function(){var e=(arguments.length>0&&void"
+        }
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/jdwebm/",
+      "target": "pages/jdwebm/index",
+      "file": "pages/jdwebm/app-service.js",
+      "sha256": "31925b3dac89a10c3b1d28c6132a211ef82ff7532f6f815a45553bf670fd3bc3",
+      "factories": [
+        {
+          "route": "pages/jdwebm/index",
+          "module": "pages/jdwebm/index.js",
+          "found": true,
+          "sourceLength": 115,
+          "sourceSHA256": "d7cb842593d1615b286c785e4c854173d8e16ae04d77b5df341e20ce6157b1ee",
+          "empty": false,
+          "excerpt": "\"use strict\";var e=function(e){return e&&e.__esModule?e:{default:e}}(require(\"./loadWebm\"));console.log(e.default);"
+        }
+      ]
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/hotStartup/",
+      "target": "asyncPackages/hotStartup/pages/empty/index",
+      "file": "asyncPackages/hotStartup/app-service.js",
+      "sha256": "79813eab6a27c023fb00c26c6f4cb60117fce6e0d3fa29aacc8022f69a56344a",
+      "factories": [
+        {
+          "route": "asyncPackages/hotStartup/pages/empty/index",
+          "module": "asyncPackages/hotStartup/pages/empty/index.js",
+          "found": true,
+          "sourceLength": 0,
+          "empty": true,
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/hotStartupSecond/",
+      "target": "asyncPackages/hotStartupSecond/pages/empty/index",
+      "file": "asyncPackages/hotStartupSecond/app-service.js",
+      "sha256": "48762c2ca6278d1846e779c68f38ddbed09f4b1bc53ad22192029dcc251981bc",
+      "factories": [
+        {
+          "route": "asyncPackages/hotStartupSecond/pages/empty/index",
+          "module": "asyncPackages/hotStartupSecond/pages/empty/index.js",
+          "found": true,
+          "sourceLength": 0,
+          "empty": true,
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/coldStartup/",
+      "target": "asyncPackages/coldStartup/pages/empty/index",
+      "file": "asyncPackages/coldStartup/app-service.js",
+      "sha256": "d99a2d84ad01996df258d631c755ae9a9050540797b598528b8c716ea58e21b6",
+      "factories": [
+        {
+          "route": "asyncPackages/coldStartup/pages/empty/index",
+          "module": "asyncPackages/coldStartup/pages/empty/index.js",
+          "found": true,
+          "sourceLength": 0,
+          "empty": true,
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "appid": "wx9df7443125e6f01a",
+      "name": "转转",
+      "root": "subPages/post/",
+      "target": "subPages/post/post",
+      "file": "subPages/post/app-service.js",
+      "sha256": "799a6efb0fdb2f7d4df8dda7bf619b45378aa35924219a454a92bedbd54bc9fe",
+      "factories": [
+        {
+          "route": "subPages/post/post",
+          "module": "subPages/post/post.js",
+          "found": true,
+          "sourceLength": 47410,
+          "sourceSHA256": "fe9f56633d651b43d53a11d6325f36ca7d88d45e47084a3b9b5c61618c733931",
+          "empty": false,
+          "excerpt": "require(\"./common/vendor.js\"),(global.webpackJsonp=global.webpackJsonp||[]).push([[\"subPages/post/post\"],{\"0838\":function(e,t,a){\"use strict\";a.d(t,\"b\",(function(){return n})),a.d(t,\"c\",(function(){return i})),a.d(t,\"a\",(function(){}));var n=function(){var e=this,t=(e.$createElement,e._self._c,JSON.stringify(e.schemeVal));e.$mp.data=Object.assign({},{$root:{g0:t}})},i=[]},\"34a6\":function(e,t,a){\"use strict\";a.r(t);var n=a(\"544b\"),i=a(\"7192\");for(var r in i)[\"default\"].indexOf(r)<0&&function(e){a.d(t,e,(function(){return i[e]}))}(r);a(\"9648\"),a(\"deb5\");var s=a(\"f0c5\"),o=Object(s.a)(i.default,n.b,n.c,!1,null,\"939e8144\",null,!1,n.a,undefined);t.default=o.exports},\"3fcc\":function(e,t,a){},\"45e5\":function(e,t,a){\"use strict\";(function(e,t){var n"
+        }
+      ]
+    },
+    {
+      "appid": "wxb8c24a764d1e1e6d",
+      "name": "七鲜超市",
+      "root": "pages/jdwebm/",
+      "target": "pages/jdwebm/index",
+      "file": "pages/jdwebm/app-service.js",
+      "sha256": "36e02b752aaa571e89dbf61fcafaf925f7ce7c948df73fd585d1af7ebc74bc75",
+      "factories": [
+        {
+          "route": "pages/jdwebm/index",
+          "module": "pages/jdwebm/index.js",
+          "found": true,
+          "sourceLength": 40823,
+          "sourceSHA256": "874009d6d8fd058af3c8c06d82d744b57d3cbd7cdefe6c79ba70be7a788550e0",
+          "empty": false,
+          "excerpt": "\"use strict\";require(\"../../@babel/runtime/helpers/Arrayincludes\"),require(\"../../@babel/runtime/helpers/Objectentries\");var e=require(\"../../@babel/runtime/helpers/toConsumableArray\"),t=require(\"../../@babel/runtime/helpers/classCallCheck\"),n=require(\"../../@babel/runtime/helpers/createClass\"),r=require(\"../../@babel/runtime/helpers/createForOfIteratorHelper\"),o=require(\"../../@babel/runtime/helpers/typeof\");(wx.webpackJsonp=wx.webpackJsonp||[]).push([[19716],{37737:function(e,t,n){n.r(t),n.d(t,{del:function(){return g},get:function(){return y},getCookieStr:function(){return d},set:function(){return v},setCookies:function(){return h}});var r=n(8882);function i(e){return\"array\"===Object.prototype.toString.call(e).match(/^\\[object\\s(.*)\\]$/)"
+        }
+      ]
+    },
+    {
+      "appid": "wxca1fe42a16552094",
+      "name": "京喜（京喜自营）",
+      "root": "async-lib/",
+      "target": "async-lib/index",
+      "file": "async-lib/app-service.js",
+      "sha256": "207c3c95c1ae7e76c3f84feeccbdef75e6c2c69259417eca57dfe39510821bc0",
+      "factories": [
+        {
+          "route": "async-lib/index",
+          "module": "async-lib/index.js",
+          "found": true,
+          "sourceLength": 104,
+          "sourceSHA256": "8e6df5e69d23fe39fc05bc8a7db9be4cc24ba3c795f089e0d6dfdfcfe55b4976",
+          "empty": false,
+          "excerpt": "\"use strict\";Object.defineProperty(exports,\"__esModule\",{value:!0}),require(\"./api\"),exports.default={};"
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "waimai-mt-sub-101/",
+      "target": "waimai-mt-sub-101/packages/preview/preview",
+      "file": "waimai-mt-sub-101/app-service.js",
+      "sha256": "8b18e3428bcb6ecb34f76aef62e61ffa72facbec548bc8cb70742ba62413c907",
+      "factories": [
+        {
+          "route": "waimai-mt-sub-101/packages/preview/preview",
+          "module": "waimai-mt-sub-101/packages/preview/preview.js",
+          "found": true,
+          "sourceLength": 1005,
+          "sourceSHA256": "1349052b7cbb9006d90418ac38e1f80c037631fe3e0fdc4821b65bd36d96c614",
+          "empty": false,
+          "excerpt": "\"use strict\";var e=require(\"../../../waimai-mt/mt-app-adaptor.js\").wx,a=require(\"../../../waimai-mt/npm/babel/runtime7_2_0/helpers/interopRequireDefault.js\")(require(\"../../../waimai-mt/npm/babel/runtime7_2_0/regenerator/index.js\")),r=require(\"../../../waimai-mt/npm/wmfe/mp-perf1_0_9/index.js\"),i=require(\"../../../waimai-mt/utils/mix.js\"),t={pageName:\"preview\",data:{},onShareAppMessage:function(){return{title:\"美团外卖，送啥都快\",path:\"/pages/index/index?from=from_share_preview\",imageUrl:\"https://p0.meituan.net/travelcube/f722637dc1686b4cdc27a9614d84863c52486.png@420w_340h_1e_1c_1l\"}},onLoad:function(a){var r=require(\"../../../waimai-mt/utils/param.js\");return e.redirectTo({url:\"/packages/trade/pages/preview/index?\"+r(a)})},onShow:function(){return "
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "mobikeDynamic/",
+      "target": "mobikeDynamic/pages/card_sale/index",
+      "file": "mobikeDynamic/app-service.js",
+      "sha256": "701b42c761dd9483985acf7bf81380b68ad3b47b3b243a564cafe6012bca30da",
+      "factories": [
+        {
+          "route": "mobikeDynamic/pages/card_sale/index",
+          "module": "mobikeDynamic/pages/card_sale/index.js",
+          "found": true,
+          "sourceLength": 69629,
+          "sourceSHA256": "98e51d6d750ad5f17baa1add7e0ac0735dee0c565b6308cf90108b2a44607ec0",
+          "empty": false,
+          "excerpt": "\"use strict\";require(\"../../../@babel/runtime/helpers/Arrayincludes\");var e,t,a=require(\"../../../npm/@mtfe/archer/dist/es6/index.js\").page,o=(require(\"../../../npm/@mtfe/mt-weapp-monitor/lib/index.js\").default.getInstance().page,require(\"../../npm/@bike/mozzy-pt/dist/mozzy.pt.js\").wx),i=require(\"../../npm/@bike/mozzy-pt/dist/mozzy.pt.js\").getApp,n=require(\"../../npm/@babel/runtime/helpers/interopRequireDefault.js\").default,s=n(require(\"../../npm/@babel/runtime/helpers/defineProperty.js\")),r=n(require(\"../../npm/@babel/runtime/helpers/objectWithoutProperties.js\")),d=n(require(\"../../npm/@babel/runtime/helpers/slicedToArray.js\")),c=n(require(\"../../npm/@babel/runtime/helpers/objectSpread2.js\")),u=require(\"../../utils/main\"),l=require(\"../../"
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "mobike/",
+      "target": "mobike/pages/casher/index",
+      "file": "mobike/app-service.js",
+      "sha256": "2ff550f91693291dcc6f21efd7c70aaeb4b85edf72f441998c7e306d6e18d350",
+      "factories": [
+        {
+          "route": "mobike/pages/casher/index",
+          "module": "mobike/pages/casher/index.js",
+          "found": true,
+          "sourceLength": 242,
+          "sourceSHA256": "32969081d9814cff6f2dfde0549e304e0ba65667dfaaff98793fb3d3ac39da9d",
+          "empty": false,
+          "excerpt": "\"use strict\";var e=require(\"../../utils/main\");(0,e.MPage)({name:\"casher\",onLoad:function(r){e.ticker.page.reportRedirectDynamic(\"casher\"),console.error(\"casher页面开始重定向到新页面路径\",r),(0,e.dynamicRedirect)(r,\"/mobikeDynamic/pages/casher/index\")}});"
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo/",
+      "target": "zhenguo/wp-h5-pages/pages/h5/index",
+      "file": "zhenguo/app-service.js",
+      "sha256": "77f2148cf017c4daeacbc013ad64ee17fc9711a58712c8e2524ab5f4fb6d237f",
+      "factories": [
+        {
+          "route": "zhenguo/wp-h5-pages/pages/h5/index",
+          "module": "zhenguo/wp-h5-pages/pages/h5/index.js",
+          "found": true,
+          "sourceLength": 301,
+          "sourceSHA256": "3bf80275f921d8b6fd7869078abd8a3dcd1fca4b83d64e6dd461ac44cbe4eb81",
+          "empty": false,
+          "excerpt": "\"use strict\";var e,r,i=require(\"../../../../npm/@mtfe/archer/dist/es6/index.js\").page,n=(e=require(\"../../index\"))&&e.__esModule?e:{default:e},u=require(\"../h5-common\"),t=require(\"../../zhenguoExtension\");(null!==(r=n.default.page)&&void 0!==r?r:i)((0,t.extendWithZhenguo)((0,u.getH5Base)(\"common\")));"
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo-component-filter/",
+      "target": "zhenguo-component-filter/index",
+      "file": "zhenguo-component-filter/app-service.js",
+      "sha256": "244eee2d2752ff1ee6debd4a451b7187dbdf14563ea2027541a3a252e46dc586",
+      "factories": [
+        {
+          "route": "zhenguo-component-filter/index",
+          "module": "zhenguo-component-filter/index.js",
+          "found": true,
+          "sourceLength": 13,
+          "sourceSHA256": "5ecf2f4d83e6260dabd6ec48e76d8ddebccf956563f34072221bf960d3b8c255",
+          "empty": true,
+          "excerpt": "\"use strict\";"
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo-component-product/",
+      "target": "zhenguo-component-product/index",
+      "file": "zhenguo-component-product/app-service.js",
+      "sha256": "b4d53f1f05d0dc2c15efb717a3731b8611dc904f58f35105b8e4ece48a71887c",
+      "factories": [
+        {
+          "route": "zhenguo-component-product/index",
+          "module": "zhenguo-component-product/index.js",
+          "found": true,
+          "sourceLength": 13,
+          "sourceSHA256": "5ecf2f4d83e6260dabd6ec48e76d8ddebccf956563f34072221bf960d3b8c255",
+          "empty": true,
+          "excerpt": "\"use strict\";"
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo-component-booking/",
+      "target": "zhenguo-component-booking/index",
+      "file": "zhenguo-component-booking/app-service.js",
+      "sha256": "d64585a77bac03208b0204ff7916121fd111c70eaa0139c2f2710116ef71870c",
+      "factories": [
+        {
+          "route": "zhenguo-component-booking/index",
+          "module": "zhenguo-component-booking/index.js",
+          "found": true,
+          "sourceLength": 13,
+          "sourceSHA256": "5ecf2f4d83e6260dabd6ec48e76d8ddebccf956563f34072221bf960d3b8c255",
+          "empty": true,
+          "excerpt": "\"use strict\";"
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "waimai-mt-sub-1/",
+      "target": "waimai-mt-sub-1/packages/preview/preview",
+      "file": "waimai-mt-sub-1/app-service.js",
+      "sha256": "097108ce477491e69c2d39cdd0f16080d22d1abf94b2891dcc7044880a68bc32",
+      "factories": [
+        {
+          "route": "waimai-mt-sub-1/packages/preview/preview",
+          "module": "waimai-mt-sub-1/packages/preview/preview.js",
+          "found": true,
+          "sourceLength": 986,
+          "sourceSHA256": "f10b04efbd90d34ea3d37bcd9b2fb718b49f9c162a6b017e5b42b6bc2ddb3d4d",
+          "empty": false,
+          "excerpt": "\"use strict\";var e=require(\"../../../waimai-mt/mt-app-adaptor.js\").wx,a=require(\"../../../waimai-mt/npm/babel/runtime7_2_0/helpers/interopRequireDefault.js\")(require(\"../../../waimai-mt/npm/babel/runtime7_2_0/regenerator/index.js\")),r=require(\"../../../waimai-mt/npm/wmfe/mp-perf1_0_9/index.js\"),i=require(\"../../../waimai-mt/utils/mix.js\"),t={pageName:\"preview\",data:{},onShareAppMessage:function(){return{title:\"美团外卖，送啥都快\",path:\"/pages/index/index?from=from_share_preview\",imageUrl:\"https://p0.meituan.net/travelcube/f722637dc1686b4cdc27a9614d84863c52486.png@420w_340h_1e_1c_1l\"}},onLoad:function(a){var r=require(\"../../../waimai-mt/utils/param.js\");return e.redirectTo({url:\"/packages/trade/pages/preview/index?\"+r(a)})},onShow:function(){return "
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-main/",
+      "target": "sgmsc-sub-main/pages/index/index",
+      "file": "sgmsc-sub-main/app-service.js",
+      "sha256": "8557d6e5bea8ca0b3b05b17422bfdccca6bca3436672d18730d6de159b683935",
+      "factories": [
+        {
+          "route": "sgmsc-sub-main/pages/index/index",
+          "module": "sgmsc-sub-main/pages/index/index.js",
+          "found": true,
+          "sourceLength": 995,
+          "sourceSHA256": "3a35d35245357623b6c90baeee4aeb609096cfb75b23c4a8f8588f2916bf5ff7",
+          "empty": false,
+          "excerpt": "\"use strict\";var a=(0,require(\"../../../@babel/runtime/helpers/interopRequireDefault\").default)(require(\"../../utils/base/page.js\")),e=require(\"../../mt-app-adaptor.js\").wx;(0,a.default)({data:{subPackages:[{rootName:\"虚拟主包\",root:\"/sgmsc-sub-main\",pages:[{path:\"/pages/index/index\"},{path:\"/pages/store/index\"},{path:\"/pages/detail-pop/index\"},{path:\"/pages/media-preview/index\"},{path:\"/pages/store-album/index\"},{path:\"/pages/add-shopcart-pop/index\"},{path:\"/pages/spec-pop/index\"},{path:\"/pages/bigphoto-preview/index\"},{path:\"/pages/store-info-comment/index\"},{path:\"/pages/comment-picture-landing-v2/index\"}]}],currentPath:\"/sgmsc-sub-main/pages/info-dialog/index\",currentParams:\"\"},changeParams:function(a){var e=a.detail.value;this.setData({cur"
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-1/",
+      "target": "sgmsc-sub-1/pages/detail-pop/index",
+      "file": "sgmsc-sub-1/app-service.js",
+      "sha256": "d9de58f2549b964d4dc5dd4f415a18dfff2f6e0675081f054c3bd206a1c691ea",
+      "factories": [
+        {
+          "route": "sgmsc-sub-1/pages/detail-pop/index",
+          "module": "sgmsc-sub-1/pages/detail-pop/index.js",
+          "found": true,
+          "sourceLength": 100139,
+          "sourceSHA256": "4ad0664690290cfbf892acc4cfb6331ce9efd3453dc82ec8d70c8e3850022836",
+          "empty": false,
+          "excerpt": "\"use strict\";var e=require(\"../../../@babel/runtime/helpers/interopRequireWildcard\").default,t=require(\"../../../@babel/runtime/helpers/interopRequireDefault\").default;require(\"../../../@babel/runtime/helpers/Arrayincludes\");var a,i,o,n=require(\"../../../@babel/runtime/helpers/defineProperty\"),r=require(\"../../../@babel/runtime/helpers/toConsumableArray\"),s=require(\"../../../@babel/runtime/helpers/objectWithoutProperties\"),l=require(\"../../../@babel/runtime/helpers/createForOfIteratorHelper\"),d=require(\"../../../@babel/runtime/helpers/slicedToArray\"),u=require(\"../../../@babel/runtime/helpers/typeof\"),c=require(\"../../../@babel/runtime/helpers/regeneratorRuntime\"),p=require(\"../../../@babel/runtime/helpers/asyncToGenerator\"),h=require(\"../."
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-2/",
+      "target": "sgmsc-sub-2/pages/spec-pop/index",
+      "file": "sgmsc-sub-2/app-service.js",
+      "sha256": "616e4b1c46362311673f7f600ff374445950d08699d1e0ff100823ce9e38ce9f",
+      "factories": [
+        {
+          "route": "sgmsc-sub-2/pages/spec-pop/index",
+          "module": "sgmsc-sub-2/pages/spec-pop/index.js",
+          "found": true,
+          "sourceLength": 729,
+          "sourceSHA256": "85844ea7523e0b84e4438f443c9e76f4fcfe052df77c28fad831f1973c815ad0",
+          "empty": false,
+          "excerpt": "\"use strict\";var e=require(\"../../../@babel/runtime/helpers/interopRequireDefault\").default,t=require(\"../../../sgmsc-sub-main/utils/base/component.js\"),s=require(\"./spec-pop-component-behavior.js\"),i=e(require(\"../../../sgmsc-sub-main/utils/spec-pop/wx-component-manage.js\")),o=require(\"../../../sgmsc-sub-main/mt-app-adaptor.js\").wx;(0,t.withComponent)({behaviors:[s.specPopComponentBehavior],pageLifetimes:{show:function(){this.visible()}},lifetimes:{attached:function(){var e=i.default.getSpecPopComponentData();e&&(o.setPageStyle({style:{overflow:\"hidden\"}}),this.setup(e),this.visible())},detached:function(){o.setPageStyle({style:{overflow:\"auto\"}}),this.destory()}},properties:{noPageContianer:{type:Boolean,value:!1}}});"
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-3/",
+      "target": "sgmsc-sub-3/sub-packages/trade/bigphoto-preview/index",
+      "file": "sgmsc-sub-3/app-service.js",
+      "sha256": "df883dc6c424fb46cf39abf310151c817dd5f8e2b567dc462d34424a634fde1c",
+      "factories": [
+        {
+          "route": "sgmsc-sub-3/sub-packages/trade/bigphoto-preview/index",
+          "module": "sgmsc-sub-3/sub-packages/trade/bigphoto-preview/index.js",
+          "found": true,
+          "sourceLength": 6135,
+          "sourceSHA256": "a91d1bdefea4a806691be1444ffc7e70c7163297ef9ff700f0d3a05190cb01f4",
+          "empty": false,
+          "excerpt": "\"use strict\";var t,e,i=require(\"../../../../@babel/runtime/helpers/regeneratorRuntime\"),a=require(\"../../../../@babel/runtime/helpers/asyncToGenerator\"),l=require(\"../../../../sgmsc-sub-main/adapter/index.js\"),n=require(\"./api/index.js\"),u=require(\"../../../../sgmsc-sub-main/utils/sku-changed-cache-manager/sku-render-helper.js\");(0,require(\"../../../../sgmsc-sub-main/mt-app-adaptor.js\").Page)({data:{publicParams:{},itemData:{},picData:[],currentPos:0,lastPos:0,firstPos:-1,finshload:!1,showInfo:!0,currentScale:1,currentDirection:\"none\",maxScale:3,duration:null!==l.BaseContext&&void 0!==l.BaseContext&&l.BaseContext.isAndroid?void 0:0,topDistance:null!==l.BaseContext&&void 0!==l.BaseContext&&l.BaseContext.isAndroid?0:null!==(t=null===(e=l.Base"
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-5/",
+      "target": "sgmsc-sub-5/shopcart/index",
+      "file": "sgmsc-sub-5/app-service.js",
+      "sha256": "0a359953795272f54a12908f0fd7692c573c66a9583de9672ee8df24066e5c66",
+      "factories": [
+        {
+          "route": "sgmsc-sub-5/shopcart/index",
+          "module": "sgmsc-sub-5/shopcart/index.js",
+          "found": true,
+          "sourceLength": 76,
+          "sourceSHA256": "d2142316bd4f09883c3f1f1ec2a095479c2d7896254f4cb7efff563e628094c5",
+          "empty": false,
+          "excerpt": "\"use strict\";(0,require(\"../../sgmsc-sub-main/mt-app-adaptor.js\").Page)({});"
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-6/",
+      "target": "sgmsc-sub-6/async-components/index",
+      "file": "sgmsc-sub-6/app-service.js",
+      "sha256": "917850a662bcf5f52c66a8539772e5dc51b02c458d9b854d3bf91dfc14082a16",
+      "factories": [
+        {
+          "route": "sgmsc-sub-6/async-components/index",
+          "module": "sgmsc-sub-6/async-components/index.js",
+          "found": true,
+          "sourceLength": 76,
+          "sourceSHA256": "d2142316bd4f09883c3f1f1ec2a095479c2d7896254f4cb7efff563e628094c5",
+          "empty": false,
+          "excerpt": "\"use strict\";(0,require(\"../../sgmsc-sub-main/mt-app-adaptor.js\").Page)({});"
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "hotel-list-sub-packages/",
+      "target": "hotel-list-sub-packages/index",
+      "file": "hotel-list-sub-packages/app-service.js",
+      "sha256": "d886c2924e8b19ee516ef4f0aa29c5c056e6751f35d3fd08cd6bcc1d6699a035",
+      "factories": [
+        {
+          "route": "hotel-list-sub-packages/index",
+          "module": "hotel-list-sub-packages/index.js",
+          "found": true,
+          "sourceLength": 141,
+          "sourceSHA256": "b07c4ee4776ba0f3cf3691e4e05aeb0db5a5829992a9631d4a96c6144c2fa76b",
+          "empty": false,
+          "excerpt": "\"use strict\";var e=require(\"../npm/@mtfe/archer/dist/es6/index.js\").page;require(\"./mtpt-async-entry.js\"),require(\"./asyncLoadEntry.js\"),e();"
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "hotel-common/",
+      "target": "hotel-common/hotel-common/index",
+      "file": "hotel-common/app-service.js",
+      "sha256": "8fb3280cb2779ffd71718faaf3c2535d7fd11b94eb4136a86ec2960fa775dae8",
+      "factories": [
+        {
+          "route": "hotel-common/hotel-common/index",
+          "module": "hotel-common/hotel-common/index.js",
+          "found": true,
+          "sourceLength": 78,
+          "sourceSHA256": "23f3712f5db1b5116adaa2dbc1192529c30af050eb4df0017da4ac60133c518d",
+          "empty": false,
+          "excerpt": "\"use strict\";(0,require(\"../../npm/@mtfe/archer/dist/es6/index.js\").page)({});"
+        },
+        {
+          "route": "hotel-common/alita-sub/alita-common/enter/index",
+          "module": "hotel-common/alita-sub/alita-common/enter/index.js",
+          "found": true,
+          "sourceLength": 186,
+          "sourceSHA256": "83a83c8ffd6e6c3741a1fbbb32e10a20ab6e3da94b6582256f97949c1b4cdf44",
+          "empty": false,
+          "excerpt": "\"use strict\";exports.__esModule=!0;var e=require(\"../index\");Object.keys(e).forEach((function(r){\"default\"!==r&&\"__esModule\"!==r&&(r in exports&&exports[r]===e[r]||(exports[r]=e[r]))}));"
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "pepper/",
+      "target": "pepper/pages/activities/join-group-assist-activity/index",
+      "file": "pepper/app-service.js",
+      "sha256": "2f337448132227915cb0bce3c2ab65fd976372a6ba35803c943d20342d924344",
+      "factories": [
+        {
+          "route": "pepper/pages/activities/join-group-assist-activity/index",
+          "module": "pepper/pages/activities/join-group-assist-activity/index.js",
+          "found": true,
+          "sourceLength": 227,
+          "sourceSHA256": "6e2372c5dc1cbb6975f297a77eb86997ebf907024a5cadd56eab1ded2a6581bc",
+          "empty": false,
+          "excerpt": "\"use strict\";var e=require(\"../../../../npm/@mtfe/mt-weapp-api/dist/index.js\").getWx(\"pepper\",{privacyMode:!0});(0,require(\"../../../../npm/@mtfe/archer/dist/es6/index.js\").page)({data:{},onLoad:function(){e.hideShareMenu()}});"
+        }
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/checkout/",
+      "target": "vipshop/checkout/pages/pay_page/index",
+      "file": "vipshop/checkout/app-service.js",
+      "sha256": "427c93f3dc5111ec7e8674b0c648140bc19f8d1860a8889208e2420527c19764",
+      "factories": [
+        {
+          "route": "vipshop/checkout/pages/pay_page/index",
+          "module": "vipshop/checkout/pages/pay_page/index.js",
+          "found": true,
+          "sourceLength": 8683,
+          "sourceSHA256": "387e35c20b04ff1dccb7ce9cd5d6744a7386d39de8453139d4b3acf7cb458e14",
+          "empty": false,
+          "excerpt": "\"use strict\";var e=require(\"../../../../@babel/runtime/helpers/interopRequireDefault\").default,t=require(\"../../../../framework/index\"),n=require(\"../../../../utils/routerUtil\"),i=e(require(\"../../../../common/intersectionObserver\")),o=require(\"../../../../common/router\"),a=require(\"../../../../utils/sessionStorage\"),s=require(\"./PayNormal\"),r=require(\"./PayNow\"),c=getApp().globalData,l=require(\"../../../../base/ui/vipLoading.js\"),h=require(\"../../../../modules/user/userType\"),u=require(\"../../../../model/coupon\"),d=require(\"../../../../modules/checkout/checkoutUtils\"),p=require(\"../../../../utils/storage.js\"),y=require(\"../../../../utils/lodash.throttle\"),f=require(\"../../../../common/util\");(0,t.VPage)({compatible:!0,instance:null,behavio"
+        }
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/sharePrice/",
+      "target": "vipshop/sharePrice/pages/index",
+      "file": "vipshop/sharePrice/app-service.js",
+      "sha256": "2fc604a730e7b586f731dec91216a9e76c36662b7757bec13d2bff0606dd95fd",
+      "factories": [
+        {
+          "route": "vipshop/sharePrice/pages/index",
+          "module": "vipshop/sharePrice/pages/index.js",
+          "found": true,
+          "sourceLength": 6025,
+          "sourceSHA256": "2bfdf18e4da5f44605b9af9efc2854a36ac7ec0d3f99fb4fa42d53d284b8bd91",
+          "empty": false,
+          "excerpt": "\"use strict\";var t=require(\"../../../@babel/runtime/helpers/interopRequireDefault\").default,i=require(\"../../../@babel/runtime/helpers/objectSpread2\"),e=require(\"../modules/interceptor\"),o=t(require(\"../../../modules/login/index.js\")),a=t(require(\"../../../utils/timeFormat\")),s=require(\"../../../utils/userInfo\"),n=t(require(\"../../../utils/lodash.throttle\")),c=require(\"../model/api\"),g=require(\"../../../modules/subscribeMessage/index\"),u=t(require(\"../../../utils/onfire.js\")),r=t(require(\"../../../modules/getUserInfo/index\")),h=t(require(\"../modules/couponField\")),d=require(\"../../../utils/report\").report;(0,e.actPage)({data:{couponList:[],status:0,isShowFixCoupon:!1,mid:\"\",isFK:!1,landingStyleType:0,couponField:h.default},pageId:\"R2cftiXFF"
+        }
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/outlet/",
+      "target": "vipshop/outlet/pages/index/index",
+      "file": "vipshop/outlet/app-service.js",
+      "sha256": "fd4f2a1ed2dbfd4075da86cff29d54e235e95bf096593ccf4e394f901f534ca7",
+      "factories": [
+        {
+          "route": "vipshop/outlet/pages/index/index",
+          "module": "vipshop/outlet/pages/index/index.js",
+          "found": true,
+          "sourceLength": 19091,
+          "sourceSHA256": "fb6e3cb0ac490214931a154863ac742e13aefdc83a01e594cda725f70c2ad9f7",
+          "empty": false,
+          "excerpt": "\"use strict\";var t,e=require(\"../../../../@babel/runtime/helpers/interopRequireDefault\").default,n=require(\"../../../../@babel/runtime/helpers/regeneratorRuntime\"),a=require(\"../../../../@babel/runtime/helpers/objectSpread2\"),o=require(\"../../../../@babel/runtime/helpers/asyncToGenerator\"),r=require(\"../../../../framework/index\"),s=require(\"../../utils/utils\"),i=require(\"../../../../common/util\"),u=require(\"../../model/common\"),c=require(\"../../model/shop\"),l=e(require(\"../../../../modules/login/index\")),d=e(require(\"../../modules/auth\")),p=e(require(\"../../model/coupon\")),h=require(\"../../model/seckill\"),g=require(\"../../utils/helpers\"),f=e(require(\"../../../../config/index\")),m=e(require(\"../../utils/libs/weapp.qrcode.min.js\")),w=e(requir"
+        }
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/oldBringNewV2/",
+      "target": "vipshop/shareActivity/oldBringNewV2/pages/home/home",
+      "file": "vipshop/shareActivity/oldBringNewV2/app-service.js",
+      "sha256": "865d4ceb2c17b8bf29dbddbebb19dede0ffd676623d074eba13bece1e426717e",
+      "factories": [
+        {
+          "route": "vipshop/shareActivity/oldBringNewV2/pages/home/home",
+          "module": "vipshop/shareActivity/oldBringNewV2/pages/home/home.js",
+          "found": true,
+          "sourceLength": 6919,
+          "sourceSHA256": "fae97e9a5e6105394940de413d0cedb760d6d2fc9a558706805fd3e3e9ac4955",
+          "empty": false,
+          "excerpt": "\"use strict\";var t=require(\"../../../../../@babel/runtime/helpers/interopRequireDefault\").default;require(\"../../../../../@babel/runtime/helpers/Arrayincludes\");var e=require(\"../../../commonAct/interceptor\"),i=t(require(\"../../../../../modules/login/index.js\")),a=require(\"../../../../../modules/subscribeFrequent/index\"),n=t(require(\"../../../../../utils/onfire.js\")),o=t(require(\"../../../../../utils/storage\")),s=t(require(\"../../../../../common/router\")),r=require(\"../../../../../common/util\"),c=require(\"../../modules/api\");(0,e.actPage)({data:{allowShow:!1,actId:\"\",launchId:\"\",isUnLogin:!1,isActEnd:!1,summaryListActiveIdx:0,errTipsDialogInfo:{},isShowReceiveDialog:!1,isShowErrTipsDialog:!1,isShowSvipRewardDialog:!1,svipRewardData:{},front"
+        }
+      ]
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "elecheck/",
+      "target": "elecheck/pages/index",
+      "file": "elecheck/app-service.js",
+      "sha256": "dee202c93496898398321e524f7cf7a6b530771870ff6ec4dab3ddb4e1d28a07",
+      "factories": [
+        {
+          "route": "elecheck/pages/index",
+          "module": "elecheck/pages/index.js",
+          "found": true,
+          "sourceLength": 214,
+          "sourceSHA256": "a253141ea841962fa2d9a08509995ae141e7d76298ff930fef8b7380679d219a",
+          "empty": false,
+          "excerpt": "\"use strict\";require(\"../mor.i.js\"),(wx.mor_modules_s_mor_subpackage_elecheck=wx.mor_modules_s_mor_subpackage_elecheck||[]).push([[405],{IhZC:function(e,s,r,u){require(\"../index.js\")}},function(e){e(e.s=\"IhZC\")}]);"
+        }
+      ]
+    }
+  ]
+}

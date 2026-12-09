@@ -1,0 +1,1032 @@
+{
+  "candidate": [
+    {
+      "origin": "http://localhost:3102/",
+      "mode": "navigation",
+      "attempt": 1,
+      "observationMs": 6000,
+      "state": {
+        "current": {
+          "webviewId": 2,
+          "path": "zhenguo/wp-h5-pages/pages/h5/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "zhenguo/app-service.js",
+          "mtpt-async/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=%5Bredacted%5D&openid=%5Bredacted%5D&ci=%5Bredacted%5D&isAll=%5Bredacted%5D&app=%5Bredacted%5D&version_name=%5Bredacted%5D&platform=%5Bredacted%5D Cannot read properties of undefined (reading 'openId')",
+            "stack": "Error: [mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=%5Bredacted%5D&openid=%5Bredacted%5D&ci=%5Bredacted%5D&isAll=%5Bredacted%5D&app=%5Bredacted%5D&version_name=%5Bredacted%5D&platform=%5Bredacted%5D Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          }
+        ],
+        "providers": {
+          "perf": true,
+          "lx": true,
+          "account": true,
+          "city": true,
+          "finger": true,
+          "event": true,
+          "page": true
+        }
+      },
+      "pageErrors": [],
+      "passed": false
+    },
+    {
+      "origin": "http://localhost:3102/",
+      "mode": "navigation",
+      "attempt": 2,
+      "observationMs": 6000,
+      "state": {
+        "current": {
+          "webviewId": 2,
+          "path": "zhenguo/wp-h5-pages/pages/h5/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "zhenguo/app-service.js",
+          "mtpt-async/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=%5Bredacted%5D&openid=%5Bredacted%5D&ci=%5Bredacted%5D&isAll=%5Bredacted%5D&app=%5Bredacted%5D&version_name=%5Bredacted%5D&platform=%5Bredacted%5D Cannot read properties of undefined (reading 'openId')",
+            "stack": "Error: [mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=%5Bredacted%5D&openid=%5Bredacted%5D&ci=%5Bredacted%5D&isAll=%5Bredacted%5D&app=%5Bredacted%5D&version_name=%5Bredacted%5D&platform=%5Bredacted%5D Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          }
+        ],
+        "providers": {
+          "perf": true,
+          "lx": true,
+          "account": true,
+          "city": true,
+          "finger": true,
+          "event": true,
+          "page": true
+        }
+      },
+      "pageErrors": [],
+      "passed": false
+    },
+    {
+      "origin": "http://localhost:3102/",
+      "mode": "navigation",
+      "attempt": 3,
+      "observationMs": 6000,
+      "state": {
+        "current": {
+          "webviewId": 2,
+          "path": "zhenguo/wp-h5-pages/pages/h5/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "zhenguo/app-service.js",
+          "mtpt-async/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=%5Bredacted%5D&openid=%5Bredacted%5D&ci=%5Bredacted%5D&isAll=%5Bredacted%5D&app=%5Bredacted%5D&version_name=%5Bredacted%5D&platform=%5Bredacted%5D Cannot read properties of undefined (reading 'openId')",
+            "stack": "Error: [mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=%5Bredacted%5D&openid=%5Bredacted%5D&ci=%5Bredacted%5D&isAll=%5Bredacted%5D&app=%5Bredacted%5D&version_name=%5Bredacted%5D&platform=%5Bredacted%5D Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          }
+        ],
+        "providers": {
+          "perf": true,
+          "lx": true,
+          "account": true,
+          "city": true,
+          "finger": true,
+          "event": true,
+          "page": true
+        }
+      },
+      "pageErrors": [],
+      "passed": false
+    },
+    {
+      "origin": "http://localhost:3102/",
+      "mode": "direct",
+      "attempt": 1,
+      "observationMs": 6000,
+      "state": {
+        "current": {
+          "webviewId": 1,
+          "path": "zhenguo/wp-h5-pages/pages/h5/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "zhenguo/app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=%5Bredacted%5D&openid=%5Bredacted%5D&ci=%5Bredacted%5D&isAll=%5Bredacted%5D&app=%5Bredacted%5D&version_name=%5Bredacted%5D&platform=%5Bredacted%5D Cannot read properties of undefined (reading 'openId')",
+            "stack": "Error: [mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=%5Bredacted%5D&openid=%5Bredacted%5D&ci=%5Bredacted%5D&isAll=%5Bredacted%5D&app=%5Bredacted%5D&version_name=%5Bredacted%5D&platform=%5Bredacted%5D Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          }
+        ],
+        "providers": {
+          "perf": true,
+          "lx": true,
+          "account": true,
+          "city": true,
+          "finger": true,
+          "event": true,
+          "page": true
+        }
+      },
+      "pageErrors": [],
+      "passed": false
+    },
+    {
+      "origin": "http://localhost:3102/",
+      "mode": "direct",
+      "attempt": 2,
+      "observationMs": 6000,
+      "state": {
+        "current": {
+          "webviewId": 1,
+          "path": "zhenguo/wp-h5-pages/pages/h5/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "zhenguo/app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          }
+        ],
+        "providers": {
+          "perf": true,
+          "lx": true,
+          "account": true,
+          "city": true,
+          "finger": true,
+          "event": true,
+          "page": true
+        }
+      },
+      "pageErrors": [],
+      "passed": false
+    },
+    {
+      "origin": "http://localhost:3102/",
+      "mode": "direct",
+      "attempt": 3,
+      "observationMs": 6000,
+      "state": {
+        "current": {
+          "webviewId": 1,
+          "path": "zhenguo/wp-h5-pages/pages/h5/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "zhenguo/app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3102/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          }
+        ],
+        "providers": {
+          "perf": true,
+          "lx": true,
+          "account": true,
+          "city": true,
+          "finger": true,
+          "event": true,
+          "page": true
+        }
+      },
+      "pageErrors": [],
+      "passed": false
+    }
+  ],
+  "production": [
+    {
+      "origin": "http://localhost:3000/",
+      "mode": "navigation",
+      "attempt": 1,
+      "observationMs": 6000,
+      "state": {
+        "current": {
+          "webviewId": 2,
+          "path": "zhenguo/wp-h5-pages/pages/h5/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "zhenguo/app-service.js",
+          "mtpt-async/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=%5Bredacted%5D&openid=%5Bredacted%5D&ci=%5Bredacted%5D&isAll=%5Bredacted%5D&app=%5Bredacted%5D&version_name=%5Bredacted%5D&platform=%5Bredacted%5D Cannot read properties of undefined (reading 'openId')",
+            "stack": "Error: [mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=%5Bredacted%5D&openid=%5Bredacted%5D&ci=%5Bredacted%5D&isAll=%5Bredacted%5D&app=%5Bredacted%5D&version_name=%5Bredacted%5D&platform=%5Bredacted%5D Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          }
+        ],
+        "providers": {
+          "perf": true,
+          "lx": true,
+          "account": true,
+          "city": true,
+          "finger": true,
+          "event": true,
+          "page": true
+        }
+      },
+      "pageErrors": [],
+      "passed": false
+    },
+    {
+      "origin": "http://localhost:3000/",
+      "mode": "navigation",
+      "attempt": 2,
+      "observationMs": 6000,
+      "state": {
+        "current": {
+          "webviewId": 2,
+          "path": "zhenguo/wp-h5-pages/pages/h5/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "zhenguo/app-service.js",
+          "mtpt-async/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=%5Bredacted%5D&openid=%5Bredacted%5D&ci=%5Bredacted%5D&isAll=%5Bredacted%5D&app=%5Bredacted%5D&version_name=%5Bredacted%5D&platform=%5Bredacted%5D Cannot read properties of undefined (reading 'openId')",
+            "stack": "Error: [mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=%5Bredacted%5D&openid=%5Bredacted%5D&ci=%5Bredacted%5D&isAll=%5Bredacted%5D&app=%5Bredacted%5D&version_name=%5Bredacted%5D&platform=%5Bredacted%5D Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          }
+        ],
+        "providers": {
+          "perf": true,
+          "lx": true,
+          "account": true,
+          "city": true,
+          "finger": true,
+          "event": true,
+          "page": true
+        }
+      },
+      "pageErrors": [],
+      "passed": false
+    },
+    {
+      "origin": "http://localhost:3000/",
+      "mode": "navigation",
+      "attempt": 3,
+      "observationMs": 6000,
+      "state": {
+        "current": {
+          "webviewId": 2,
+          "path": "zhenguo/wp-h5-pages/pages/h5/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "zhenguo/app-service.js",
+          "mtpt-async/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=%5Bredacted%5D&openid=%5Bredacted%5D&ci=%5Bredacted%5D&isAll=%5Bredacted%5D&app=%5Bredacted%5D&version_name=%5Bredacted%5D&platform=%5Bredacted%5D Cannot read properties of undefined (reading 'openId')",
+            "stack": "Error: [mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=%5Bredacted%5D&openid=%5Bredacted%5D&ci=%5Bredacted%5D&isAll=%5Bredacted%5D&app=%5Bredacted%5D&version_name=%5Bredacted%5D&platform=%5Bredacted%5D Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          }
+        ],
+        "providers": {
+          "perf": true,
+          "lx": true,
+          "account": true,
+          "city": true,
+          "finger": true,
+          "event": true,
+          "page": true
+        }
+      },
+      "pageErrors": [],
+      "passed": false
+    },
+    {
+      "origin": "http://localhost:3000/",
+      "mode": "direct",
+      "attempt": 1,
+      "observationMs": 6000,
+      "state": {
+        "current": {
+          "webviewId": 1,
+          "path": "zhenguo/wp-h5-pages/pages/h5/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "zhenguo/app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=%5Bredacted%5D&openid=%5Bredacted%5D&ci=%5Bredacted%5D&isAll=%5Bredacted%5D&app=%5Bredacted%5D&version_name=%5Bredacted%5D&platform=%5Bredacted%5D Cannot read properties of undefined (reading 'openId')",
+            "stack": "Error: [mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=%5Bredacted%5D&openid=%5Bredacted%5D&ci=%5Bredacted%5D&isAll=%5Bredacted%5D&app=%5Bredacted%5D&version_name=%5Bredacted%5D&platform=%5Bredacted%5D Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          }
+        ],
+        "providers": {
+          "perf": true,
+          "lx": true,
+          "account": true,
+          "city": true,
+          "finger": true,
+          "event": true,
+          "page": true
+        }
+      },
+      "pageErrors": [],
+      "passed": false
+    },
+    {
+      "origin": "http://localhost:3000/",
+      "mode": "direct",
+      "attempt": 2,
+      "observationMs": 6000,
+      "state": {
+        "current": {
+          "webviewId": 1,
+          "path": "zhenguo/wp-h5-pages/pages/h5/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "zhenguo/app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          }
+        ],
+        "providers": {
+          "perf": true,
+          "lx": true,
+          "account": true,
+          "city": true,
+          "finger": true,
+          "event": true,
+          "page": true
+        }
+      },
+      "pageErrors": [],
+      "passed": false
+    },
+    {
+      "origin": "http://localhost:3000/",
+      "mode": "direct",
+      "attempt": 3,
+      "observationMs": 6000,
+      "state": {
+        "current": {
+          "webviewId": 1,
+          "path": "zhenguo/wp-h5-pages/pages/h5/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "zhenguo/app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Cannot read properties of undefined (reading 'openId')",
+            "stack": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D"
+          }
+        ],
+        "providers": {
+          "perf": true,
+          "lx": true,
+          "account": true,
+          "city": true,
+          "finger": true,
+          "event": true,
+          "page": true
+        }
+      },
+      "pageErrors": [],
+      "passed": false
+    }
+  ]
+}

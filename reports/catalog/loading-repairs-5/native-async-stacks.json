@@ -1,0 +1,2488 @@
+{
+  "scope": "11 个入口的原生 CDP 诊断；重复栈按 occurrences 合并，省略被 SDK 处理的缺失存储缓存事件，父链保留最多 4 层/每层 6 帧并标注截断；完整原始记录仍在本机 logs/catalog/deep-errors-5.json。Debugger 的 promiseRejection 也可能随后被业务 catch，判定结合 pageerror、运行时错误、源码与响应。没有修改 Promise 或消费拒绝。",
+  "items": [
+    {
+      "appid": "wx122ef876a7132eb4",
+      "root": "packages/packageLive/",
+      "target": "packages/packageLive/pages/liveRoom/index",
+      "pageErrors": [
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined"
+      ],
+      "omittedStorageEvents": 1,
+      "events": [
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "description": "Dr",
+          "frames": [
+            {
+              "name": "n",
+              "line": 20110,
+              "column": 31647,
+              "source": "w ReferenceError(\"this hasn't been initialised - super() hasn't been called\");return t}r.d(e,{A:function(){return n}})},47420:function(t,e,r){\"use strict\";function n(t,e,r,n,o,u,i){try{var c=t[u](i),a=c.value}catch(t){return void r(t)}c.done?e(a):Promise.resolve(a).then(n,o)}function o(t){return function(){var e=this,r=arguments;return new Promise((function(o,u){var i=t.apply(e,r);function c(t){n(i,o,u,c,a,\"next\",t)}function a(t){n(i,o,u,c,a,\"throw\",t)}c(void 0)}))}}r.d(e,{A:function(){return o}})},60535:function(t,e,r){\"use strict\";r.d(e,{A:function(){return i}});var n=r(60185),o=r(81703),u=r(56323);function i(t,e,r){return e=(0,n.A)(e),(0,u"
+            },
+            {
+              "name": "c",
+              "line": 20110,
+              "column": 31815,
+              "source": "e,r,n,o,u,i){try{var c=t[u](i),a=c.value}catch(t){return void r(t)}c.done?e(a):Promise.resolve(a).then(n,o)}function o(t){return function(){var e=this,r=arguments;return new Promise((function(o,u){var i=t.apply(e,r);function c(t){n(i,o,u,c,a,\"next\",t)}function a(t){n(i,o,u,c,a,\"throw\",t)}c(void 0)}))}}r.d(e,{A:function(){return o}})},60535:function(t,e,r){\"use strict\";r.d(e,{A:function(){return i}});var n=r(60185),o=r(81703),u=r(56323);function i(t,e,r){return e=(0,n.A)(e),(0,u.A)(t,(0,o.A)()?Reflect.construct(e,r||[],(0,n.A)(t).constructor):e.apply(t,r))}},23850:function(t,e,r){\"use strict\";function n(t,e){if(!(t instanceof e))throw new Type"
+            },
+            {
+              "name": "",
+              "line": 20110,
+              "column": 31874,
+              "source": "id r(t)}c.done?e(a):Promise.resolve(a).then(n,o)}function o(t){return function(){var e=this,r=arguments;return new Promise((function(o,u){var i=t.apply(e,r);function c(t){n(i,o,u,c,a,\"next\",t)}function a(t){n(i,o,u,c,a,\"throw\",t)}c(void 0)}))}}r.d(e,{A:function(){return o}})},60535:function(t,e,r){\"use strict\";r.d(e,{A:function(){return i}});var n=r(60185),o=r(81703),u=r(56323);function i(t,e,r){return e=(0,n.A)(e),(0,u.A)(t,(0,o.A)()?Reflect.construct(e,r||[],(0,n.A)(t).constructor):e.apply(t,r))}},23850:function(t,e,r){\"use strict\";function n(t,e){if(!(t instanceof e))throw new TypeError(\"Cannot call a class as a function\")}r.d(e,{A:functio"
+            },
+            {
+              "name": "",
+              "line": 20110,
+              "column": 31755,
+              "source": "eturn n}})},47420:function(t,e,r){\"use strict\";function n(t,e,r,n,o,u,i){try{var c=t[u](i),a=c.value}catch(t){return void r(t)}c.done?e(a):Promise.resolve(a).then(n,o)}function o(t){return function(){var e=this,r=arguments;return new Promise((function(o,u){var i=t.apply(e,r);function c(t){n(i,o,u,c,a,\"next\",t)}function a(t){n(i,o,u,c,a,\"throw\",t)}c(void 0)}))}}r.d(e,{A:function(){return o}})},60535:function(t,e,r){\"use strict\";r.d(e,{A:function(){return i}});var n=r(60185),o=r(81703),u=r(56323);function i(t,e,r){return e=(0,n.A)(e),(0,u.A)(t,(0,o.A)()?Reflect.construct(e,r||[],(0,n.A)(t).constructor):e.apply(t,r))}},23850:function(t,e,r){\"use"
+            },
+            {
+              "name": "Mn",
+              "line": 48,
+              "column": 850308,
+              "source": "},o),t)},Mn=function(){return(0,cn.A)((0,an.A)().m((function e(){var t,n;return(0,an.A)().w((function(e){for(;;)switch(e.n){case 0:return e.n=1,k.Ay.getNetworkType();case 1:t=e.v,n=t.networkType,Pn=n;case 2:return e.a(2)}}),e)})))(),Pn},xn=function(e){On=(0,gn.A)((0,gn.A)({},on().getSystemInfoSync()),e),Number.isNaN(On.statusBarHeight)&&(On.statusBarHeight=24)},wn=function(){return(On=On||on().getSystemInfoSync())&&Number.isNaN(On.statusBarHeight)&&(On.statusBarHeight=24),On},Un=function(){return Nn=Nn||k.Ay.getDeviceInfo()},Bn=function(){var e,t=wx;return bn=bn||(null==t||null===(e=t.getAccountInfoSync)||void 0===e?void 0:e.call(t))},Gn=func"
+            },
+            {
+              "name": "t",
+              "line": 20112,
+              "column": 41312,
+              "source": "}),e)})))(),(0,u.A)((0,c.A)().m((function e(){return(0,c.A)().w((function(e){for(;;)switch(e.n){case 0:return e.n=1,(0,ke.IL)(ke.n1.INIT_APP_CONFIG);case 1:ye();case 2:return e.a(2)}}),e)})))(),sn.init(),(0,Q.getLastNetworkStatus)(),$e.init(),k.w4.init(Ze.z),cn.N.initConfig(),qe(),l(),(0,xe.pv)()},a=function(){(0,Q.merge)((0,$.S)().temp,{getAppConfig:ae.WE,getAppConfigAsync:ae.im})},r=function(){J.vY.injectTo(J.Dp.facade);var e=[\"chooseImage:fail cancel\",\"chooseMedia:fail cancel\"],n=[\"getLocation\",\"reportMediaInfo\"];try{J.Ay.Trace.getInstance().registerErrorListener((function(t,a){if(t){var r,i,o,s,c,u,l={type1:\"BmpTraceError\",type2:null!==(r"
+            }
+          ],
+          "async": {
+            "description": "Promise.then",
+            "callFrames": [
+              {
+                "functionName": "I",
+                "scriptId": "66",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 20106,
+                "columnNumber": 7228
+              },
+              {
+                "functionName": "value",
+                "scriptId": "66",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 20106,
+                "columnNumber": 8697
+              },
+              {
+                "functionName": "",
+                "scriptId": "41",
+                "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/__baselib__/WASubContext.js",
+                "lineNumber": 0,
+                "columnNumber": 513674
+              },
+              {
+                "functionName": "pn",
+                "scriptId": "41",
+                "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/__baselib__/WASubContext.js",
+                "lineNumber": 0,
+                "columnNumber": 515016
+              },
+              {
+                "functionName": "",
+                "scriptId": "41",
+                "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/__baselib__/WASubContext.js",
+                "lineNumber": 0,
+                "columnNumber": 515142
+              },
+              {
+                "functionName": "",
+                "scriptId": "41",
+                "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/__baselib__/WASubContext.js",
+                "lineNumber": 0,
+                "columnNumber": 447155
+              }
+            ],
+            "parent": {
+              "description": "setTimeout",
+              "callFrames": [
+                {
+                  "functionName": "globalThis.setTimeout",
+                  "scriptId": "10",
+                  "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/__baselib__/WAServiceMainContext.js",
+                  "lineNumber": 0,
+                  "columnNumber": 168787
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "41",
+                  "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/__baselib__/WASubContext.js",
+                  "lineNumber": 0,
+                  "columnNumber": 157414
+                },
+                {
+                  "functionName": "globalThis.setTimeout",
+                  "scriptId": "41",
+                  "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/__baselib__/WASubContext.js",
+                  "lineNumber": 0,
+                  "columnNumber": 133126
+                },
+                {
+                  "functionName": "m",
+                  "scriptId": "41",
+                  "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/__baselib__/WASubContext.js",
+                  "lineNumber": 0,
+                  "columnNumber": 517352
+                },
+                {
+                  "functionName": "J",
+                  "scriptId": "41",
+                  "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/__baselib__/WASubContext.js",
+                  "lineNumber": 0,
+                  "columnNumber": 528492
+                },
+                {
+                  "functionName": "n",
+                  "scriptId": "41",
+                  "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/__baselib__/WASubContext.js",
+                  "lineNumber": 0,
+                  "columnNumber": 526523
+                }
+              ],
+              "parent": {
+                "description": "PendingScript",
+                "callFrames": [
+                  {
+                    "functionName": "loadScripts",
+                    "scriptId": "9",
+                    "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/__wxa__/runtime/frame.js",
+                    "lineNumber": 714,
+                    "columnNumber": 24
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "9",
+                    "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/__wxa__/runtime/frame.js",
+                    "lineNumber": 592,
+                    "columnNumber": 10
+                  },
+                  {
+                    "functionName": "whenReady",
+                    "scriptId": "9",
+                    "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/__wxa__/runtime/frame.js",
+                    "lineNumber": 641,
+                    "columnNumber": 13
+                  },
+                  {
+                    "functionName": "evaluate",
+                    "scriptId": "9",
+                    "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/__wxa__/runtime/frame.js",
+                    "lineNumber": 590,
+                    "columnNumber": 16
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "9",
+                    "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/__wxa__/runtime/frame.js",
+                    "lineNumber": 538,
+                    "columnNumber": 91
+                  },
+                  {
+                    "functionName": "withContext",
+                    "scriptId": "9",
+                    "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/__wxa__/runtime/frame.js",
+                    "lineNumber": 578,
+                    "columnNumber": 26
+                  }
+                ],
+                "truncated": true
+              },
+              "truncated": true
+            },
+            "truncated": true
+          },
+          "occurrences": 1
+        },
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "description": "Object",
+          "frames": [
+            {
+              "name": "ut.responseInterceptors",
+              "line": 48,
+              "column": 830893,
+              "source": "new i(e)}try{var a,c;r=null===(a=(c=e.config).onResponseError)||void 0===a?void 0:a.call(c,e)}catch(e){return Promise.reject(o)}return null!==(n=r)&&void 0!==n&&n.then?r.then((function(){return e}),(function(e){throw o})):Promise.reject(o)},xt,ke,Ye,W,function(e){return e.data}]}),Ut=new Pt({requestInterceptors:[kt,Nt,Mt,Lt,De,L,Je.Ay,Ze.requestInterceptor,ze,D]}),Bt=wt},12537:function(e,t,n){n.d(t,{wR:function(){return c}});var r=n(68831),o=n(47420),i=n(36700),a=n(84234),c=function(){return\"true\"!==(0,a.getWeappEnv)().APP_DEBUG?null:i.PPCache.getStorageSync(\"__CUSTOM_REQUEST_HEADER_CONTENT__\",{enableCache:!0})||null},u=function(){var e=(0,o."
+            },
+            {
+              "name": "",
+              "line": 48,
+              "column": 811609,
+              "source": ".options,request:t,requestMonitor:n},e.n=1,de.responseInterceptors.reduce(function(){var e=(0,o.A)((0,r.A)().m((function e(t,n){var o;return(0,r.A)().w((function(e){for(;;)switch(e.n){case 0:return o=n,e.n=1,t;case 1:return e.a(2,o(e.v))}}),e)})));return function(t,n){return e.apply(this,arguments)}}(),Promise.resolve(a));case 1:return c=e.v,e.a(2,c)}}),e)})));return function(t){return e.apply(this,arguments)}}()).catch((function(e){throw st(e)}))},se=null!=K?K:N.isEnableDNS(),ce=n.prepareRequest(ce),le=se?(0,i.A)((0,i.A)({},ce),N.getDNSParams()):ce,n.mark(w.RequestSend),e.a(2,z().request(le).then((function(e){return ue(Promise.resolve(e),ce)"
+            },
+            {
+              "name": "",
+              "line": 20110,
+              "column": 37614,
+              "source": "hrow TypeError(\"iterator result is not an object\");if(!e.done)return e;c=e.value,i<2&&(i=0)}else 1===i&&(e=u.return)&&e.call(u),i<2&&(c=TypeError(\"The iterator does not provide a '\"+o+\"' method\"),i=1);u=t}else if((e=(l=p.n<0)?c:r.call(n,p))!==a)break}catch(e){u=t,i=1,c=e}finally{f=1}}return{value:e,done:l}}}(r,u,i),!0),s}var a={};function f(){}function s(){}function l(){}e=Object.getPrototypeOf;var p=[][u]?e(e([][u]())):(n(e={},u,(function(){return this})),e),y=l.prototype=f.prototype=Object.create(p);function d(t){return Object.setPrototypeOf?Object.setPrototypeOf(t,l):(t.__proto__=l,n(t,i,\"GeneratorFunction\")),t.prototype=Object.create(y),t"
+            },
+            {
+              "name": "",
+              "line": 20110,
+              "column": 36394,
+              "source": "y return object or undefined\");return(0,o.A)(t)}},68831:function(t,e,r){\"use strict\";function n(t,e,r,o){var u=Object.defineProperty;try{u({},\"\",{})}catch(t){u=0}(n=function(t,e,r,o){function i(e,r){n(t,e,(function(t){return this._invoke(e,r,t)}))}e?u?u(t,e,{value:r,enumerable:!o,configurable:!o,writable:!o}):t[e]=r:(i(\"next\",0),i(\"throw\",1),i(\"return\",2))})(t,e,r,o)}function o(){var t,e,r=\"function\"==typeof Symbol?Symbol:{},u=r.iterator||\"@@iterator\",i=r.toStringTag||\"@@toStringTag\";function c(r,o,u,i){var c=o&&o.prototype instanceof f?o:f,s=Object.create(c.prototype);return n(s,\"_invoke\",function(r,n,o){var u,i,c,f=0,s=o||[],l=!1,p={p:0,n:0"
+            },
+            {
+              "name": "n",
+              "line": 20110,
+              "column": 31612,
+              "source": "unction n(t){if(void 0===t)throw new ReferenceError(\"this hasn't been initialised - super() hasn't been called\");return t}r.d(e,{A:function(){return n}})},47420:function(t,e,r){\"use strict\";function n(t,e,r,n,o,u,i){try{var c=t[u](i),a=c.value}catch(t){return void r(t)}c.done?e(a):Promise.resolve(a).then(n,o)}function o(t){return function(){var e=this,r=arguments;return new Promise((function(o,u){var i=t.apply(e,r);function c(t){n(i,o,u,c,a,\"next\",t)}function a(t){n(i,o,u,c,a,\"throw\",t)}c(void 0)}))}}r.d(e,{A:function(){return o}})},60535:function(t,e,r){\"use strict\";r.d(e,{A:function(){return i}});var n=r(60185),o=r(81703),u=r(56323);functio"
+            },
+            {
+              "name": "c",
+              "line": 20110,
+              "column": 31815,
+              "source": "e,r,n,o,u,i){try{var c=t[u](i),a=c.value}catch(t){return void r(t)}c.done?e(a):Promise.resolve(a).then(n,o)}function o(t){return function(){var e=this,r=arguments;return new Promise((function(o,u){var i=t.apply(e,r);function c(t){n(i,o,u,c,a,\"next\",t)}function a(t){n(i,o,u,c,a,\"throw\",t)}c(void 0)}))}}r.d(e,{A:function(){return o}})},60535:function(t,e,r){\"use strict\";r.d(e,{A:function(){return i}});var n=r(60185),o=r(81703),u=r(56323);function i(t,e,r){return e=(0,n.A)(e),(0,u.A)(t,(0,o.A)()?Reflect.construct(e,r||[],(0,n.A)(t).constructor):e.apply(t,r))}},23850:function(t,e,r){\"use strict\";function n(t,e){if(!(t instanceof e))throw new Type"
+            }
+          ],
+          "async": {
+            "description": "Promise.then",
+            "callFrames": [
+              {
+                "functionName": "n",
+                "scriptId": "66",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 20109,
+                "columnNumber": 31682
+              },
+              {
+                "functionName": "c",
+                "scriptId": "66",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 20109,
+                "columnNumber": 31814
+              },
+              {
+                "functionName": "",
+                "scriptId": "66",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 20109,
+                "columnNumber": 31873
+              },
+              {
+                "functionName": "",
+                "scriptId": "66",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 20109,
+                "columnNumber": 31754
+              },
+              {
+                "functionName": "",
+                "scriptId": "68",
+                "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/pages/app-service.js",
+                "lineNumber": 47,
+                "columnNumber": 811656
+              },
+              {
+                "functionName": "",
+                "scriptId": "68",
+                "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/pages/app-service.js",
+                "lineNumber": 47,
+                "columnNumber": 811445
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "ue",
+                  "scriptId": "68",
+                  "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/pages/app-service.js",
+                  "lineNumber": 47,
+                  "columnNumber": 811100
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "68",
+                  "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/pages/app-service.js",
+                  "lineNumber": 47,
+                  "columnNumber": 812003
+                }
+              ],
+              "parent": {
+                "description": "Promise.then",
+                "callFrames": [
+                  {
+                    "functionName": "",
+                    "scriptId": "68",
+                    "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/pages/app-service.js",
+                    "lineNumber": 47,
+                    "columnNumber": 811978
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "66",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                    "lineNumber": 20109,
+                    "columnNumber": 37613
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "66",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                    "lineNumber": 20109,
+                    "columnNumber": 36393
+                  },
+                  {
+                    "functionName": "n",
+                    "scriptId": "66",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                    "lineNumber": 20109,
+                    "columnNumber": 31611
+                  },
+                  {
+                    "functionName": "c",
+                    "scriptId": "66",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                    "lineNumber": 20109,
+                    "columnNumber": 31814
+                  }
+                ],
+                "parent": {
+                  "description": "Promise.then",
+                  "callFrames": [
+                    {
+                      "functionName": "n",
+                      "scriptId": "66",
+                      "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                      "lineNumber": 20109,
+                      "columnNumber": 31682
+                    },
+                    {
+                      "functionName": "c",
+                      "scriptId": "66",
+                      "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                      "lineNumber": 20109,
+                      "columnNumber": 31814
+                    }
+                  ],
+                  "truncated": true
+                }
+              }
+            },
+            "truncated": true
+          },
+          "occurrences": 4
+        },
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "description": "Object",
+          "frames": [
+            {
+              "name": "",
+              "line": 21,
+              "column": 633710,
+              "source": ")({},Ur(e.liveRoom.status)),{},{pageStatus:Pr.SUCCESS,liveDetail:e,ifReservation:e.liveRoom.ifReservation,ifSubscribe:e.liveRoom.ifSubscribe,productCount:e.liveRoom.productCount})),a.initData({liveDetail:e})})).catch((function(e){throw n({pageStatus:Pr.FAIL}),e}))},getLiveRoom:function(){return o},getLiveIM:function(){return s},getLivePlugin:function(e){return a.getPlugin(e)},destroy:function(){a.destroy(),o.destroy()},updateIsScreenClear:function(e){n({isScreenClear:e})}}}))}(t.room_id,\"\".concat(e))}),[]),o=(0,D.useRef)(!0);return o.current&&(o.current=!1,n.getState().initLiveRoom()),(0,D.useEffect)((function(){return function(){n.getState()"
+            }
+          ],
+          "async": {
+            "description": "Promise.catch",
+            "callFrames": [
+              {
+                "functionName": "initLiveRoom",
+                "scriptId": "93",
+                "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/packages/packageLive/app-service.js",
+                "lineNumber": 20,
+                "columnNumber": 633695
+              },
+              {
+                "functionName": "jr",
+                "scriptId": "93",
+                "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/packages/packageLive/app-service.js",
+                "lineNumber": 20,
+                "columnNumber": 634055
+              },
+              {
+                "functionName": "",
+                "scriptId": "93",
+                "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/packages/packageLive/app-service.js",
+                "lineNumber": 20,
+                "columnNumber": 826226
+              },
+              {
+                "functionName": "Or",
+                "scriptId": "70",
+                "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/resources/d/app-service.js",
+                "lineNumber": 50,
+                "columnNumber": 1194950
+              },
+              {
+                "functionName": "ma",
+                "scriptId": "70",
+                "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/resources/d/app-service.js",
+                "lineNumber": 50,
+                "columnNumber": 1249145
+              },
+              {
+                "functionName": "Ga",
+                "scriptId": "70",
+                "url": "http://localhost:3000/__apps__/wx122ef876a7132eb4/resources/d/app-service.js",
+                "lineNumber": 50,
+                "columnNumber": 1239418
+              }
+            ],
+            "truncated": true
+          },
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "root": "package_activity/farm/",
+      "target": "package_activity/farm/pages/sharetransfer/index",
+      "pageErrors": [
+        "undefined"
+      ],
+      "omittedStorageEvents": 9,
+      "events": [
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "description": "Error: createDownloadTask:fail 基础库内部的网络请求，wxa-runner 不发出\n    at fail (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:1293685)\n    at h (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:178945)\n    at http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:179388\n    at u (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:1347280)\n    at Se (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:948995)\n    at p.Ce (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:949258)\n    at g (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:946733)\n    at m (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:946816)\n    at new ke (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:946900)\n    at new p (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:892745)",
+          "frames": [
+            {
+              "name": "fail",
+              "line": 1,
+              "column": 1293732,
+              "source": "per(e),this[o]=void 0,this[o]=t}})(),l=e=>e[o],c=e=>function(t,...r){return new Promise(((a,i)=>e.call(this,n({},t,{success:a,fail:e=>{var{errMsg:t}=e,r=n({},e);delete r.errMsg;var a=new s(t.replace(/^\\w+:fail[ :]?/,\"\"),r);n(a,r),i(a)},complete:(e={})=>{var{errMsg:t}=e;if(t&&!/^\\w+:(ok|fail)/.test(t)){var r=n({},e);delete r.errMsg;var a=new s(e.errMsg.replace(/^\\w+:/,\"\"),r);n(a,r),a._complete_hook=!0,i(a)}}}),...r)))};function u(e,t,r){t.then((t=>(0,a.t)({name:e,args:r,success:!0,res:t})),(t=>{t._complete_hook?(0,a.Hn)({name:e,args:r,errMsg:t.message,res:t[o]||{}}):(0,a.t)({name:e,args:r,success:!1,errMsg:t.message,res:t[o]||{}})}))}function "
+            },
+            {
+              "name": "h",
+              "line": 1,
+              "column": 178945,
+              "source": "turn d(e,t,r,this,i,a)}}function h(e,t,r,o,l,c=!1){var u;null===n.wrapMiniProgramOrPluginFunction&&(n.wrapMiniProgramOrPluginFunction=\"\",g(\"\",\"\",s)(\"wrapMiniProgramOrPluginFunction\")),a.push({description:t,pluginAppId:e});try{u=r.apply(o,l)}catch(t){if(i(t)&&v.thirdErrorReport({error:t,source:e||\"\",triggerErrorCallback:!c}),c)throw a.pop(),t}return a.pop(),u}function f(e,t,r,a,i=!1){return h(l(),e,t,r,a,i)}function g(e,t,r,a=!1){return function(...i){return h(e,t,r,this,i,a)}}function y(e,t,r=!1){return function(...a){return h(l(),e,t,this,a,r)}}function _(e,t){var r=(t||\"\").match(/^\\s*(?:at )?([\\s\\S]*)$/),a=r?r[1]:\"\",i=e||function(){};return"
+            },
+            {
+              "name": "",
+              "line": 1,
+              "column": 179388,
+              "source": "ction(...i){return h(e,t,r,this,i,a)}}function y(e,t,r=!1){return function(...a){return h(l(),e,t,this,a,r)}}function _(e,t){var r=(t||\"\").match(/^\\s*(?:at )?([\\s\\S]*)$/),a=r?r[1]:\"\",i=e||function(){};return function(...e){return h(l(),a,i,i,e,!1)}}m=t})(),(()=>{\"use strict\";const e={d:(t,r)=>{if(Array.isArray(r))for(var a=0;a<r.length;){var i=r[a++],n=r[a++];e.o(t,i)?0===n&&a++:0===n?Object.defineProperty(t,i,{enumerable:!0,value:r[a++]}):Object.defineProperty(t,i,{enumerable:!0,get:n})}else for(var i in r)e.o(r,i)&&!e.o(t,i)&&Object.defineProperty(t,i,{enumerable:!0,get:r[i]})},o:(e,t)=>Object.prototype.hasOwnProperty.call(e,t)};let r={};(("
+            },
+            {
+              "name": "u",
+              "line": 1,
+              "column": 1347280,
+              "source": "c=m.surroundThirdByTryCatch(t.complete||i.lQ,`at api ${e} complete callback function`);(0,i.Et)(a)?(s.errno=a,s.errMsg=`${e}:fail${n&&\":\"!==n[0]?\" \":\"\"}${n||\"\"}`):(s.errMsg=r?`${e}:ok`:`${e}:fail ${n}`,(0,i.Et)(o)&&(s.errCode=o)),l(s),c(s)}var d=({success:e,fail:t,complete:r}={},a)=>{var i=e=>{\"function\"==typeof t&&(a?m.surroundThirdByTryCatch(t,`at api ${a} fail callback function`)(e):t(e)),\"function\"==typeof r&&(a?m.surroundThirdByTryCatch(r,`at api ${a} complete callback function`)(e):r(e))};return{success:t=>{void 0===t.errMsg&&a&&(t.errMsg=`${a}:ok`),\"function\"==typeof e&&(a?m.surroundThirdByTryCatch(e,`at api ${a} success callback funct"
+            },
+            {
+              "name": "Se",
+              "line": 1,
+              "column": 948995,
+              "source": "Se(e,t,r,i){r=String(r).replace(\"createCellularNetworkRequestTaskAsync:fail \",\"\");var n={name:pe[e].functionName,args:{success:t.success,fail:t.fail,complete:t.complete},success:!1,errMsg:r};\"number\"==typeof i&&(n.errno=i),(0,a.t)(n)}function Ce(){var e=re.get(this),t=ae.get(this),r=ie.get(this),a=de.get(this);te.set(this,\"sending\"),ne.set(this,Date.now());var{errMsg:n,errno:o}=Ae.call(this);a?ve.get(this).promise.then((()=>{Ie.call(this)})).catch((({errMsg:t,errno:a})=>{Se(r,e,t,a)})):n?Se(r,e,n,o):ee.get(this)?Ie.call(this):ve.get(this).promise.then((()=>{Ie.call(this)}));s.requestIdleCallback((()=>{(0,i.TX)({functionName:pe[r].functionName"
+            },
+            {
+              "name": "Ce",
+              "line": 1,
+              "column": 949258,
+              "source": "is),t=ae.get(this),r=ie.get(this),a=de.get(this);te.set(this,\"sending\"),ne.set(this,Date.now());var{errMsg:n,errno:o}=Ae.call(this);a?ve.get(this).promise.then((()=>{Ie.call(this)})).catch((({errMsg:t,errno:a})=>{Se(r,e,t,a)})):n?Se(r,e,n,o):ee.get(this)?Ie.call(this):ve.get(this).promise.then((()=>{Ie.call(this)}));s.requestIdleCallback((()=>{(0,i.TX)({functionName:pe[r].functionName,keyParam:e.url,result:null,costTime:0,errorMsg:\"\",statusCode:null,__skipDomainCheck__:e.__skipDomainCheck__,dataLength:null,responseDataLength:null,profile:{},queueTime:null,extraData:{},uniqueId:this.uniqueId,isAsync:!1,errno:null,queueLength:0,jsapiVersion:thi"
+            }
+          ],
+          "async": {
+            "description": "PendingScript",
+            "callFrames": [
+              {
+                "functionName": "loadScripts",
+                "scriptId": "9",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/frame.js",
+                "lineNumber": 714,
+                "columnNumber": 24
+              },
+              {
+                "functionName": "",
+                "scriptId": "9",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/frame.js",
+                "lineNumber": 592,
+                "columnNumber": 10
+              },
+              {
+                "functionName": "whenReady",
+                "scriptId": "9",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/frame.js",
+                "lineNumber": 641,
+                "columnNumber": 13
+              },
+              {
+                "functionName": "evaluate",
+                "scriptId": "9",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/frame.js",
+                "lineNumber": 590,
+                "columnNumber": 16
+              },
+              {
+                "functionName": "",
+                "scriptId": "9",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/frame.js",
+                "lineNumber": 538,
+                "columnNumber": 91
+              },
+              {
+                "functionName": "withContext",
+                "scriptId": "9",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/frame.js",
+                "lineNumber": 578,
+                "columnNumber": 26
+              }
+            ],
+            "truncated": true
+          },
+          "occurrences": 1
+        },
+        {
+          "reason": "promiseRejection",
+          "type": "undefined",
+          "frames": [
+            {
+              "name": "",
+              "line": 1917,
+              "column": 72629,
+              "source": "efault)(c,f);var l=!0;setTimeout((function(){l&&\"function\"==typeof e&&e()}),6e3),s.requireLogin((function(){l=!1,n()}),(function(){\"function\"==typeof e&&e(\"to auth\"),u.default.authForward=!0,i.default.navigate(\"/pages/auth/auth\"),r()}))}))}};t.default=s},function(e,t){function n(){return e.exports=n=Object.assign||function(e){for(var t=1;t<arguments.length;t++){var n=arguments[t];for(var r in n)Object.prototype.hasOwnProperty.call(n,r)&&(e[r]=n[r])}return e},n.apply(this,arguments)}e.exports=n},function(e,t,n){var r=n(28);Object.defineProperty(t,\"__esModule\",{value:!0}),t.default=void 0;var o=r(n(168)),i=r(n(63)),a=r(n(42)),u=n(169),c=n(110),"
+            },
+            {
+              "name": "u",
+              "line": 9799,
+              "column": 7195,
+              "source": "p:\"event\",sub_op:\"silent_login\",is_success:e})};if(f.default.logoutFlag)return i(),c.Message.emit(c.KEYS.USER_LOGIN_FINISHED),c.Message.emit(c.KEYS.GET_TOKEN_FINISHED),void a(0);this.isLogining=!0;var u=function(){e.isLogining=!1,i(),c.Message.emit(c.KEYS.USER_LOGIN_FINISHED),a(0)};this.requireToken(t(r().mark((function t(){return r().wrap((function(r){for(;;)switch(r.prev=r.next){case 0:return r.next=2,e.composedUpdateUserInfo();case 2:r.sent&&s()?(e.isLogining=!1,n(),c.Message.emit(c.KEYS.USER_LOGIN_FINISHED),a(1),f.default.fingerSdk&&\"function\"==typeof f.default.fingerSdk.setUid&&f.default.fingerSdk.setUid(e.getUserInfo().uid)):u();case 4:"
+            },
+            {
+              "name": "",
+              "line": 9799,
+              "column": 7663,
+              "source": "1,n(),c.Message.emit(c.KEYS.USER_LOGIN_FINISHED),a(1),f.default.fingerSdk&&\"function\"==typeof f.default.fingerSdk.setUid&&f.default.fingerSdk.setUid(e.getUserInfo().uid)):u();case 4:case\"end\":return r.stop()}}),t)}))),(function(){u()}))}}},{key:\"authorize\",value:function(e){return new Promise((function(r){e&&\"string\"==typeof e||r(!1),wx.getSetting({success:function(t){t.authSetting[e]?r(!0):wx.authorize({scope:e,success:function(){return r(!0)},fail:function(){return r(!1)}})},fail:function(){r(!1)}})}))}},{key:\"getProvinceId\",value:(I=t(r().mark((function e(){var t,n,i;return r().wrap((function(e){for(;;)switch(e.prev=e.next){case 0:if(!((t="
+            },
+            {
+              "name": "",
+              "line": 9799,
+              "column": 4746,
+              "source": "]?arguments[1]:function(){return!0},d=arguments.length>2?arguments[2]:void 0;if(!d&&this.getUserInfo().accessToken)i();else if(this.isGettingToken)c.Message.on(c.KEYS.GET_TOKEN_FINISHED,(function(){n.getUserInfo().accessToken?i():s()}),!0);else{if(f.default.logoutFlag||f.default.pushRiskPageLock)return s(),void c.Message.emit(c.KEYS.GET_TOKEN_FINISHED);this.isGettingToken=!0;var l=function(e){s(),c.Message.emit(c.KEYS.GET_TOKEN_FINISHED),n.isGettingToken=!1,g.default.sendDeadlyError({action:\"requireToken\",moduleId:\"100397\",error_msg:e})};if(1154===parseInt(f.default.sceneId,10))return void l(\"failed_by_1154\");wx.login({timeout:1e4,success:(e="
+            },
+            {
+              "name": "",
+              "line": 9742,
+              "column": 964,
+              "source": "guments.length,r=new Array(n>1?n-1:0),s=1;s<n;s++)r[s-1]=arguments[s];e||console.error(\"派发事件名不允许为空！\");var o=this.eventObjs[e]||[],a=[];o.forEach((function(e){if(e.once&&e.called)a.push(e);else{e.called=!0;try{e.handler&&e.handler.apply(e.context,r)}catch(e){console.error(e.stack||e.message||e)}}})),a.forEach((function(n){t.off(e,n.handler)}))}}]),n}();exports.default=n; "
+            },
+            {
+              "name": "value",
+              "line": 9742,
+              "column": 871,
+              "source": "tObjs[e]=s}else n.eventObjs[e]=[]})),this}},{key:\"emit\",value:function(e){for(var t=this,n=arguments.length,r=new Array(n>1?n-1:0),s=1;s<n;s++)r[s-1]=arguments[s];e||console.error(\"派发事件名不允许为空！\");var o=this.eventObjs[e]||[],a=[];o.forEach((function(e){if(e.once&&e.called)a.push(e);else{e.called=!0;try{e.handler&&e.handler.apply(e.context,r)}catch(e){console.error(e.stack||e.message||e)}}})),a.forEach((function(n){t.off(e,n.handler)}))}}]),n}();exports.default=n; "
+            }
+          ],
+          "async": {
+            "description": "Promise.then",
+            "callFrames": [
+              {
+                "functionName": "invoke",
+                "scriptId": "4",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js",
+                "lineNumber": 3025,
+                "columnNumber": 15
+              },
+              {
+                "functionName": "invoke",
+                "scriptId": "9",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/frame.js",
+                "lineNumber": 1065,
+                "columnNumber": 13
+              },
+              {
+                "functionName": "invoke",
+                "scriptId": "17",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js",
+                "lineNumber": 0,
+                "columnNumber": 134928
+              },
+              {
+                "functionName": "d",
+                "scriptId": "17",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js",
+                "lineNumber": 0,
+                "columnNumber": 1310666
+              },
+              {
+                "functionName": "",
+                "scriptId": "17",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js",
+                "lineNumber": 0,
+                "columnNumber": 1316724
+              },
+              {
+                "functionName": "ie",
+                "scriptId": "17",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js",
+                "lineNumber": 0,
+                "columnNumber": 1316786
+              }
+            ],
+            "truncated": true
+          },
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "root": "package_activity/ranch/",
+      "target": "package_activity/ranch/pages/index/index",
+      "pageErrors": [
+        "undefined"
+      ],
+      "omittedStorageEvents": 9,
+      "events": [
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "description": "Error: createDownloadTask:fail 基础库内部的网络请求，wxa-runner 不发出\n    at fail (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:1293685)\n    at h (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:178945)\n    at http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:179388\n    at u (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:1347280)\n    at Se (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:948995)\n    at p.Ce (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:949258)\n    at g (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:946733)\n    at m (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:946816)\n    at new ke (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:946900)\n    at new p (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:892745)",
+          "frames": [
+            {
+              "name": "fail",
+              "line": 1,
+              "column": 1293732,
+              "source": "per(e),this[o]=void 0,this[o]=t}})(),l=e=>e[o],c=e=>function(t,...r){return new Promise(((a,i)=>e.call(this,n({},t,{success:a,fail:e=>{var{errMsg:t}=e,r=n({},e);delete r.errMsg;var a=new s(t.replace(/^\\w+:fail[ :]?/,\"\"),r);n(a,r),i(a)},complete:(e={})=>{var{errMsg:t}=e;if(t&&!/^\\w+:(ok|fail)/.test(t)){var r=n({},e);delete r.errMsg;var a=new s(e.errMsg.replace(/^\\w+:/,\"\"),r);n(a,r),a._complete_hook=!0,i(a)}}}),...r)))};function u(e,t,r){t.then((t=>(0,a.t)({name:e,args:r,success:!0,res:t})),(t=>{t._complete_hook?(0,a.Hn)({name:e,args:r,errMsg:t.message,res:t[o]||{}}):(0,a.t)({name:e,args:r,success:!1,errMsg:t.message,res:t[o]||{}})}))}function "
+            },
+            {
+              "name": "h",
+              "line": 1,
+              "column": 178945,
+              "source": "turn d(e,t,r,this,i,a)}}function h(e,t,r,o,l,c=!1){var u;null===n.wrapMiniProgramOrPluginFunction&&(n.wrapMiniProgramOrPluginFunction=\"\",g(\"\",\"\",s)(\"wrapMiniProgramOrPluginFunction\")),a.push({description:t,pluginAppId:e});try{u=r.apply(o,l)}catch(t){if(i(t)&&v.thirdErrorReport({error:t,source:e||\"\",triggerErrorCallback:!c}),c)throw a.pop(),t}return a.pop(),u}function f(e,t,r,a,i=!1){return h(l(),e,t,r,a,i)}function g(e,t,r,a=!1){return function(...i){return h(e,t,r,this,i,a)}}function y(e,t,r=!1){return function(...a){return h(l(),e,t,this,a,r)}}function _(e,t){var r=(t||\"\").match(/^\\s*(?:at )?([\\s\\S]*)$/),a=r?r[1]:\"\",i=e||function(){};return"
+            },
+            {
+              "name": "",
+              "line": 1,
+              "column": 179388,
+              "source": "ction(...i){return h(e,t,r,this,i,a)}}function y(e,t,r=!1){return function(...a){return h(l(),e,t,this,a,r)}}function _(e,t){var r=(t||\"\").match(/^\\s*(?:at )?([\\s\\S]*)$/),a=r?r[1]:\"\",i=e||function(){};return function(...e){return h(l(),a,i,i,e,!1)}}m=t})(),(()=>{\"use strict\";const e={d:(t,r)=>{if(Array.isArray(r))for(var a=0;a<r.length;){var i=r[a++],n=r[a++];e.o(t,i)?0===n&&a++:0===n?Object.defineProperty(t,i,{enumerable:!0,value:r[a++]}):Object.defineProperty(t,i,{enumerable:!0,get:n})}else for(var i in r)e.o(r,i)&&!e.o(t,i)&&Object.defineProperty(t,i,{enumerable:!0,get:r[i]})},o:(e,t)=>Object.prototype.hasOwnProperty.call(e,t)};let r={};(("
+            },
+            {
+              "name": "u",
+              "line": 1,
+              "column": 1347280,
+              "source": "c=m.surroundThirdByTryCatch(t.complete||i.lQ,`at api ${e} complete callback function`);(0,i.Et)(a)?(s.errno=a,s.errMsg=`${e}:fail${n&&\":\"!==n[0]?\" \":\"\"}${n||\"\"}`):(s.errMsg=r?`${e}:ok`:`${e}:fail ${n}`,(0,i.Et)(o)&&(s.errCode=o)),l(s),c(s)}var d=({success:e,fail:t,complete:r}={},a)=>{var i=e=>{\"function\"==typeof t&&(a?m.surroundThirdByTryCatch(t,`at api ${a} fail callback function`)(e):t(e)),\"function\"==typeof r&&(a?m.surroundThirdByTryCatch(r,`at api ${a} complete callback function`)(e):r(e))};return{success:t=>{void 0===t.errMsg&&a&&(t.errMsg=`${a}:ok`),\"function\"==typeof e&&(a?m.surroundThirdByTryCatch(e,`at api ${a} success callback funct"
+            },
+            {
+              "name": "Se",
+              "line": 1,
+              "column": 948995,
+              "source": "Se(e,t,r,i){r=String(r).replace(\"createCellularNetworkRequestTaskAsync:fail \",\"\");var n={name:pe[e].functionName,args:{success:t.success,fail:t.fail,complete:t.complete},success:!1,errMsg:r};\"number\"==typeof i&&(n.errno=i),(0,a.t)(n)}function Ce(){var e=re.get(this),t=ae.get(this),r=ie.get(this),a=de.get(this);te.set(this,\"sending\"),ne.set(this,Date.now());var{errMsg:n,errno:o}=Ae.call(this);a?ve.get(this).promise.then((()=>{Ie.call(this)})).catch((({errMsg:t,errno:a})=>{Se(r,e,t,a)})):n?Se(r,e,n,o):ee.get(this)?Ie.call(this):ve.get(this).promise.then((()=>{Ie.call(this)}));s.requestIdleCallback((()=>{(0,i.TX)({functionName:pe[r].functionName"
+            },
+            {
+              "name": "Ce",
+              "line": 1,
+              "column": 949258,
+              "source": "is),t=ae.get(this),r=ie.get(this),a=de.get(this);te.set(this,\"sending\"),ne.set(this,Date.now());var{errMsg:n,errno:o}=Ae.call(this);a?ve.get(this).promise.then((()=>{Ie.call(this)})).catch((({errMsg:t,errno:a})=>{Se(r,e,t,a)})):n?Se(r,e,n,o):ee.get(this)?Ie.call(this):ve.get(this).promise.then((()=>{Ie.call(this)}));s.requestIdleCallback((()=>{(0,i.TX)({functionName:pe[r].functionName,keyParam:e.url,result:null,costTime:0,errorMsg:\"\",statusCode:null,__skipDomainCheck__:e.__skipDomainCheck__,dataLength:null,responseDataLength:null,profile:{},queueTime:null,extraData:{},uniqueId:this.uniqueId,isAsync:!1,errno:null,queueLength:0,jsapiVersion:thi"
+            }
+          ],
+          "async": {
+            "description": "PendingScript",
+            "callFrames": [
+              {
+                "functionName": "loadScripts",
+                "scriptId": "9",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/frame.js",
+                "lineNumber": 714,
+                "columnNumber": 24
+              },
+              {
+                "functionName": "",
+                "scriptId": "9",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/frame.js",
+                "lineNumber": 592,
+                "columnNumber": 10
+              },
+              {
+                "functionName": "whenReady",
+                "scriptId": "9",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/frame.js",
+                "lineNumber": 641,
+                "columnNumber": 13
+              },
+              {
+                "functionName": "evaluate",
+                "scriptId": "9",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/frame.js",
+                "lineNumber": 590,
+                "columnNumber": 16
+              },
+              {
+                "functionName": "",
+                "scriptId": "9",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/frame.js",
+                "lineNumber": 538,
+                "columnNumber": 91
+              },
+              {
+                "functionName": "withContext",
+                "scriptId": "9",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/frame.js",
+                "lineNumber": 578,
+                "columnNumber": 26
+              }
+            ],
+            "truncated": true
+          },
+          "occurrences": 1
+        },
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "description": "Error: createDownloadTask:fail 基础库内部的网络请求，wxa-runner 不发出\n    at fail (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:1293685)\n    at h (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:178945)\n    at http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:179388\n    at u (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:1347280)\n    at Se (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:948995)\n    at p.Ce (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:949258)\n    at g (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:946733)\n    at m (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:946816)\n    at new ke (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:946900)\n    at new p (http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js:1:892745)",
+          "frames": [
+            {
+              "name": "fail",
+              "line": 1,
+              "column": 1293732,
+              "source": "per(e),this[o]=void 0,this[o]=t}})(),l=e=>e[o],c=e=>function(t,...r){return new Promise(((a,i)=>e.call(this,n({},t,{success:a,fail:e=>{var{errMsg:t}=e,r=n({},e);delete r.errMsg;var a=new s(t.replace(/^\\w+:fail[ :]?/,\"\"),r);n(a,r),i(a)},complete:(e={})=>{var{errMsg:t}=e;if(t&&!/^\\w+:(ok|fail)/.test(t)){var r=n({},e);delete r.errMsg;var a=new s(e.errMsg.replace(/^\\w+:/,\"\"),r);n(a,r),a._complete_hook=!0,i(a)}}}),...r)))};function u(e,t,r){t.then((t=>(0,a.t)({name:e,args:r,success:!0,res:t})),(t=>{t._complete_hook?(0,a.Hn)({name:e,args:r,errMsg:t.message,res:t[o]||{}}):(0,a.t)({name:e,args:r,success:!1,errMsg:t.message,res:t[o]||{}})}))}function "
+            },
+            {
+              "name": "h",
+              "line": 1,
+              "column": 178945,
+              "source": "turn d(e,t,r,this,i,a)}}function h(e,t,r,o,l,c=!1){var u;null===n.wrapMiniProgramOrPluginFunction&&(n.wrapMiniProgramOrPluginFunction=\"\",g(\"\",\"\",s)(\"wrapMiniProgramOrPluginFunction\")),a.push({description:t,pluginAppId:e});try{u=r.apply(o,l)}catch(t){if(i(t)&&v.thirdErrorReport({error:t,source:e||\"\",triggerErrorCallback:!c}),c)throw a.pop(),t}return a.pop(),u}function f(e,t,r,a,i=!1){return h(l(),e,t,r,a,i)}function g(e,t,r,a=!1){return function(...i){return h(e,t,r,this,i,a)}}function y(e,t,r=!1){return function(...a){return h(l(),e,t,this,a,r)}}function _(e,t){var r=(t||\"\").match(/^\\s*(?:at )?([\\s\\S]*)$/),a=r?r[1]:\"\",i=e||function(){};return"
+            },
+            {
+              "name": "",
+              "line": 1,
+              "column": 179388,
+              "source": "ction(...i){return h(e,t,r,this,i,a)}}function y(e,t,r=!1){return function(...a){return h(l(),e,t,this,a,r)}}function _(e,t){var r=(t||\"\").match(/^\\s*(?:at )?([\\s\\S]*)$/),a=r?r[1]:\"\",i=e||function(){};return function(...e){return h(l(),a,i,i,e,!1)}}m=t})(),(()=>{\"use strict\";const e={d:(t,r)=>{if(Array.isArray(r))for(var a=0;a<r.length;){var i=r[a++],n=r[a++];e.o(t,i)?0===n&&a++:0===n?Object.defineProperty(t,i,{enumerable:!0,value:r[a++]}):Object.defineProperty(t,i,{enumerable:!0,get:n})}else for(var i in r)e.o(r,i)&&!e.o(t,i)&&Object.defineProperty(t,i,{enumerable:!0,get:r[i]})},o:(e,t)=>Object.prototype.hasOwnProperty.call(e,t)};let r={};(("
+            },
+            {
+              "name": "u",
+              "line": 1,
+              "column": 1347280,
+              "source": "c=m.surroundThirdByTryCatch(t.complete||i.lQ,`at api ${e} complete callback function`);(0,i.Et)(a)?(s.errno=a,s.errMsg=`${e}:fail${n&&\":\"!==n[0]?\" \":\"\"}${n||\"\"}`):(s.errMsg=r?`${e}:ok`:`${e}:fail ${n}`,(0,i.Et)(o)&&(s.errCode=o)),l(s),c(s)}var d=({success:e,fail:t,complete:r}={},a)=>{var i=e=>{\"function\"==typeof t&&(a?m.surroundThirdByTryCatch(t,`at api ${a} fail callback function`)(e):t(e)),\"function\"==typeof r&&(a?m.surroundThirdByTryCatch(r,`at api ${a} complete callback function`)(e):r(e))};return{success:t=>{void 0===t.errMsg&&a&&(t.errMsg=`${a}:ok`),\"function\"==typeof e&&(a?m.surroundThirdByTryCatch(e,`at api ${a} success callback funct"
+            },
+            {
+              "name": "Se",
+              "line": 1,
+              "column": 948995,
+              "source": "Se(e,t,r,i){r=String(r).replace(\"createCellularNetworkRequestTaskAsync:fail \",\"\");var n={name:pe[e].functionName,args:{success:t.success,fail:t.fail,complete:t.complete},success:!1,errMsg:r};\"number\"==typeof i&&(n.errno=i),(0,a.t)(n)}function Ce(){var e=re.get(this),t=ae.get(this),r=ie.get(this),a=de.get(this);te.set(this,\"sending\"),ne.set(this,Date.now());var{errMsg:n,errno:o}=Ae.call(this);a?ve.get(this).promise.then((()=>{Ie.call(this)})).catch((({errMsg:t,errno:a})=>{Se(r,e,t,a)})):n?Se(r,e,n,o):ee.get(this)?Ie.call(this):ve.get(this).promise.then((()=>{Ie.call(this)}));s.requestIdleCallback((()=>{(0,i.TX)({functionName:pe[r].functionName"
+            },
+            {
+              "name": "Ce",
+              "line": 1,
+              "column": 949258,
+              "source": "is),t=ae.get(this),r=ie.get(this),a=de.get(this);te.set(this,\"sending\"),ne.set(this,Date.now());var{errMsg:n,errno:o}=Ae.call(this);a?ve.get(this).promise.then((()=>{Ie.call(this)})).catch((({errMsg:t,errno:a})=>{Se(r,e,t,a)})):n?Se(r,e,n,o):ee.get(this)?Ie.call(this):ve.get(this).promise.then((()=>{Ie.call(this)}));s.requestIdleCallback((()=>{(0,i.TX)({functionName:pe[r].functionName,keyParam:e.url,result:null,costTime:0,errorMsg:\"\",statusCode:null,__skipDomainCheck__:e.__skipDomainCheck__,dataLength:null,responseDataLength:null,profile:{},queueTime:null,extraData:{},uniqueId:this.uniqueId,isAsync:!1,errno:null,queueLength:0,jsapiVersion:thi"
+            }
+          ],
+          "async": {
+            "description": "PendingScript",
+            "callFrames": [
+              {
+                "functionName": "runScript",
+                "scriptId": "4",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js",
+                "lineNumber": 524,
+                "columnNumber": 22
+              },
+              {
+                "functionName": "injectCompiledPackages",
+                "scriptId": "4",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js",
+                "lineNumber": 1885,
+                "columnNumber": 8
+              },
+              {
+                "functionName": "openPage",
+                "scriptId": "4",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js",
+                "lineNumber": 3209,
+                "columnNumber": 8
+              },
+              {
+                "functionName": "navigateTo",
+                "scriptId": "4",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js",
+                "lineNumber": 3157,
+                "columnNumber": 30
+              },
+              {
+                "functionName": "",
+                "scriptId": "4",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js",
+                "lineNumber": 3803,
+                "columnNumber": 56
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "enqueueRoute",
+                  "scriptId": "4",
+                  "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js",
+                  "lineNumber": 3143,
+                  "columnNumber": 34
+                },
+                {
+                  "functionName": "navigateTo",
+                  "scriptId": "4",
+                  "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js",
+                  "lineNumber": 3803,
+                  "columnNumber": 32
+                },
+                {
+                  "functionName": "eval",
+                  "scriptId": "96",
+                  "url": "",
+                  "lineNumber": 0,
+                  "columnNumber": 27
+                },
+                {
+                  "functionName": "evaluate",
+                  "scriptId": "7",
+                  "url": "",
+                  "lineNumber": 371,
+                  "columnNumber": 15
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "95",
+                  "url": "",
+                  "lineNumber": 0,
+                  "columnNumber": 43
+                }
+              ]
+            }
+          },
+          "occurrences": 1
+        },
+        {
+          "reason": "promiseRejection",
+          "type": "undefined",
+          "frames": [
+            {
+              "name": "",
+              "line": 10270,
+              "column": 19467,
+              "source": "efault)(s,f);var l=!0;setTimeout((function(){l&&\"function\"==typeof e&&e()}),6e3),c.requireLogin((function(){l=!1,n()}),(function(){\"function\"==typeof e&&e(\"to auth\"),u.default.authForward=!0;i.default.navigate(\"/pages/auth/auth\"),r()}))}))}};t.default=c},203:function(e,t){function n(){return e.exports=n=Object.assign||function(e){for(var t=1;t<arguments.length;t++){var n=arguments[t];for(var r in n)Object.prototype.hasOwnProperty.call(n,r)&&(e[r]=n[r])}return e},n.apply(this,arguments)}e.exports=n},204:function(e,t,n){var r=n(112);Object.defineProperty(t,\"__esModule\",{value:!0}),t.default=void 0;var o=r(n(153)),i=r(n(152)),a=r(n(136)),u=n(205"
+            },
+            {
+              "name": "u",
+              "line": 9799,
+              "column": 7195,
+              "source": "p:\"event\",sub_op:\"silent_login\",is_success:e})};if(f.default.logoutFlag)return i(),c.Message.emit(c.KEYS.USER_LOGIN_FINISHED),c.Message.emit(c.KEYS.GET_TOKEN_FINISHED),void a(0);this.isLogining=!0;var u=function(){e.isLogining=!1,i(),c.Message.emit(c.KEYS.USER_LOGIN_FINISHED),a(0)};this.requireToken(t(r().mark((function t(){return r().wrap((function(r){for(;;)switch(r.prev=r.next){case 0:return r.next=2,e.composedUpdateUserInfo();case 2:r.sent&&s()?(e.isLogining=!1,n(),c.Message.emit(c.KEYS.USER_LOGIN_FINISHED),a(1),f.default.fingerSdk&&\"function\"==typeof f.default.fingerSdk.setUid&&f.default.fingerSdk.setUid(e.getUserInfo().uid)):u();case 4:"
+            },
+            {
+              "name": "",
+              "line": 9799,
+              "column": 7663,
+              "source": "1,n(),c.Message.emit(c.KEYS.USER_LOGIN_FINISHED),a(1),f.default.fingerSdk&&\"function\"==typeof f.default.fingerSdk.setUid&&f.default.fingerSdk.setUid(e.getUserInfo().uid)):u();case 4:case\"end\":return r.stop()}}),t)}))),(function(){u()}))}}},{key:\"authorize\",value:function(e){return new Promise((function(r){e&&\"string\"==typeof e||r(!1),wx.getSetting({success:function(t){t.authSetting[e]?r(!0):wx.authorize({scope:e,success:function(){return r(!0)},fail:function(){return r(!1)}})},fail:function(){r(!1)}})}))}},{key:\"getProvinceId\",value:(I=t(r().mark((function e(){var t,n,i;return r().wrap((function(e){for(;;)switch(e.prev=e.next){case 0:if(!((t="
+            },
+            {
+              "name": "",
+              "line": 9799,
+              "column": 4746,
+              "source": "]?arguments[1]:function(){return!0},d=arguments.length>2?arguments[2]:void 0;if(!d&&this.getUserInfo().accessToken)i();else if(this.isGettingToken)c.Message.on(c.KEYS.GET_TOKEN_FINISHED,(function(){n.getUserInfo().accessToken?i():s()}),!0);else{if(f.default.logoutFlag||f.default.pushRiskPageLock)return s(),void c.Message.emit(c.KEYS.GET_TOKEN_FINISHED);this.isGettingToken=!0;var l=function(e){s(),c.Message.emit(c.KEYS.GET_TOKEN_FINISHED),n.isGettingToken=!1,g.default.sendDeadlyError({action:\"requireToken\",moduleId:\"100397\",error_msg:e})};if(1154===parseInt(f.default.sceneId,10))return void l(\"failed_by_1154\");wx.login({timeout:1e4,success:(e="
+            },
+            {
+              "name": "",
+              "line": 9742,
+              "column": 964,
+              "source": "guments.length,r=new Array(n>1?n-1:0),s=1;s<n;s++)r[s-1]=arguments[s];e||console.error(\"派发事件名不允许为空！\");var o=this.eventObjs[e]||[],a=[];o.forEach((function(e){if(e.once&&e.called)a.push(e);else{e.called=!0;try{e.handler&&e.handler.apply(e.context,r)}catch(e){console.error(e.stack||e.message||e)}}})),a.forEach((function(n){t.off(e,n.handler)}))}}]),n}();exports.default=n; "
+            },
+            {
+              "name": "value",
+              "line": 9742,
+              "column": 871,
+              "source": "tObjs[e]=s}else n.eventObjs[e]=[]})),this}},{key:\"emit\",value:function(e){for(var t=this,n=arguments.length,r=new Array(n>1?n-1:0),s=1;s<n;s++)r[s-1]=arguments[s];e||console.error(\"派发事件名不允许为空！\");var o=this.eventObjs[e]||[],a=[];o.forEach((function(e){if(e.once&&e.called)a.push(e);else{e.called=!0;try{e.handler&&e.handler.apply(e.context,r)}catch(e){console.error(e.stack||e.message||e)}}})),a.forEach((function(n){t.off(e,n.handler)}))}}]),n}();exports.default=n; "
+            }
+          ],
+          "async": {
+            "description": "Promise.then",
+            "callFrames": [
+              {
+                "functionName": "invoke",
+                "scriptId": "4",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js",
+                "lineNumber": 3025,
+                "columnNumber": 15
+              },
+              {
+                "functionName": "invoke",
+                "scriptId": "9",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__wxa__/runtime/frame.js",
+                "lineNumber": 1065,
+                "columnNumber": 13
+              },
+              {
+                "functionName": "invoke",
+                "scriptId": "10",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js",
+                "lineNumber": 0,
+                "columnNumber": 134928
+              },
+              {
+                "functionName": "d",
+                "scriptId": "10",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js",
+                "lineNumber": 0,
+                "columnNumber": 1310666
+              },
+              {
+                "functionName": "",
+                "scriptId": "10",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js",
+                "lineNumber": 0,
+                "columnNumber": 1316724
+              },
+              {
+                "functionName": "ie",
+                "scriptId": "10",
+                "url": "http://localhost:3000/__apps__/wx32540bd863b27570/__baselib__/WAServiceMainContext.js",
+                "lineNumber": 0,
+                "columnNumber": 1316786
+              }
+            ],
+            "truncated": true
+          },
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "root": "packageSuxiaotuan/",
+      "target": "packageSuxiaotuan/pages/tuike/quan/index",
+      "pageErrors": [
+        "undefined"
+      ],
+      "omittedStorageEvents": 2,
+      "events": [
+        {
+          "reason": "promiseRejection",
+          "type": "undefined",
+          "frames": [
+            {
+              "name": "",
+              "line": 2352,
+              "column": 448,
+              "source": "(function(t){return n(t)})).catch((function(n){return u(n)}))}))}var c=null;module.exports={loginTest:i,checkLogin:function(){return new Promise((function(n,t){return u().then((function(t){return n(t)})).catch((function(n){return t(n)}))}))},doLogin:i,checkAuthStatus:function(){return new Promise((function(n,t){return u().then((function(t){return n(t)})).catch((function(n){return t(n)}))}))},checkLoginS:function(){return c||(c=Promise.resolve().then((function(){return e()})).then((function(n){return c=null,n}),(function(n){throw c=null,n})))},doLoginS:function(n){var t=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{};return new Promi"
+            }
+          ],
+          "async": {
+            "description": "Promise.catch",
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "66",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2351,
+                "columnNumber": 426
+              },
+              {
+                "functionName": "checkLogin",
+                "scriptId": "66",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2351,
+                "columnNumber": 350
+              },
+              {
+                "functionName": "onShow",
+                "scriptId": "86",
+                "url": "http://localhost:3000/__apps__/wx681b1e78da02dd16/packageSuxiaotuan/app-service.js",
+                "lineNumber": 355,
+                "columnNumber": 1410
+              },
+              {
+                "functionName": "",
+                "scriptId": "66",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2485,
+                "columnNumber": 596
+              },
+              {
+                "functionName": "d",
+                "scriptId": "66",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2505,
+                "columnNumber": 1244
+              },
+              {
+                "functionName": "n.onShow",
+                "scriptId": "66",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2505,
+                "columnNumber": 3969
+              }
+            ],
+            "truncated": true
+          },
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "mobikeDynamic/",
+      "target": "mobikeDynamic/pages/card_sale/index",
+      "pageErrors": [
+        "undefined",
+        "undefined"
+      ],
+      "omittedStorageEvents": 6,
+      "events": [
+        {
+          "reason": "promiseRejection",
+          "type": "undefined",
+          "frames": [
+            {
+              "name": "",
+              "line": 1271,
+              "column": 8731,
+              "source": "(function(){(0,h.owlCustomReport)(\"alipay_login_sdk_status\",{status:\"getIndWxLoginSuccess\"}),o(),h.ticker.app.onLaunchLogin(\"success\",t)}),(function(e){(0,h.owlCustomReport)(\"alipay_login_sdk_status\",{status:\"getIndWxLoginFail\"}),i(e),h.ticker.app.onLaunchLogin(\"fail\",t)}),(function(){})))}))}))},getConfig:function(){var e=this,n=arguments.length>0&&void 0!==arguments[0]&&arguments[0],t=arguments.length>1?arguments[1]:void 0,o=arguments.length>2&&void 0!==arguments[2]&&arguments[2],i=arguments.length>3&&void 0!==arguments[3]?arguments[3]:{};return new Promise((function(a,r){e._getLocation.then((function(s){0!==Object.keys(e.globalData.positio"
+            },
+            {
+              "name": "",
+              "line": 1549,
+              "column": 3216,
+              "source": "in_count\",{isSilent:!0,package:\"dynamic\",type:\"getInd\"}),!s)return void(t&&t());s.then((function(o){d(o),o&&o.token&&o.userId?(i().saveLoginData&&i().saveLoginData(o),c(o),r(o,e,t)):a((function(){t&&t()}))})).catch((function(){t&&t()}))}},exports.indAlipayLoginCenter=function(){},exports.indGotoLogin=function(){var o=!(arguments.length>0&&void 0!==arguments[0])||arguments[0],e=arguments.length>1&&void 0!==arguments[1]&&arguments[1],n=arguments.length>2?arguments[2]:void 0,t=arguments.length>3?arguments[3]:void 0,i=arguments.length>4?arguments[4]:void 0;s(o,e,n,t,i)},exports.loginSuccess=l,exports.mtLoginSuccess=c,exports.removeUserInfo=a,expo"
+            }
+          ],
+          "async": {
+            "description": "Promise.catch",
+            "callFrames": [
+              {
+                "functionName": "exports.getIndWxLogin",
+                "scriptId": "89",
+                "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobikeDynamic/app-service.js",
+                "lineNumber": 1548,
+                "columnNumber": 3199
+              },
+              {
+                "functionName": "",
+                "scriptId": "89",
+                "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobikeDynamic/app-service.js",
+                "lineNumber": 1270,
+                "columnNumber": 8497
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "",
+                  "scriptId": "89",
+                  "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobikeDynamic/app-service.js",
+                  "lineNumber": 1270,
+                  "columnNumber": 7761
+                },
+                {
+                  "functionName": "getUserInfo",
+                  "scriptId": "89",
+                  "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobikeDynamic/app-service.js",
+                  "lineNumber": 1270,
+                  "columnNumber": 7356
+                },
+                {
+                  "functionName": "onLaunch",
+                  "scriptId": "89",
+                  "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobikeDynamic/app-service.js",
+                  "lineNumber": 1270,
+                  "columnNumber": 2601
+                },
+                {
+                  "functionName": "e.onLaunch",
+                  "scriptId": "65",
+                  "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                  "lineNumber": 2195,
+                  "columnNumber": 1395
+                },
+                {
+                  "functionName": "e.onLaunch",
+                  "scriptId": "65",
+                  "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                  "lineNumber": 2187,
+                  "columnNumber": 1267
+                },
+                {
+                  "functionName": "r.onLaunch",
+                  "scriptId": "65",
+                  "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                  "lineNumber": 1757,
+                  "columnNumber": 431
+                }
+              ],
+              "parent": {
+                "description": "PendingScript",
+                "callFrames": [
+                  {
+                    "functionName": "runScript",
+                    "scriptId": "4",
+                    "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                    "lineNumber": 524,
+                    "columnNumber": 22
+                  },
+                  {
+                    "functionName": "injectCompiledPackages",
+                    "scriptId": "4",
+                    "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                    "lineNumber": 1885,
+                    "columnNumber": 8
+                  },
+                  {
+                    "functionName": "openPage",
+                    "scriptId": "4",
+                    "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                    "lineNumber": 3209,
+                    "columnNumber": 8
+                  },
+                  {
+                    "functionName": "navigateTo",
+                    "scriptId": "4",
+                    "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                    "lineNumber": 3157,
+                    "columnNumber": 30
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "4",
+                    "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                    "lineNumber": 3803,
+                    "columnNumber": 56
+                  }
+                ],
+                "parent": {
+                  "description": "Promise.then",
+                  "callFrames": [
+                    {
+                      "functionName": "enqueueRoute",
+                      "scriptId": "4",
+                      "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                      "lineNumber": 3143,
+                      "columnNumber": 34
+                    },
+                    {
+                      "functionName": "navigateTo",
+                      "scriptId": "4",
+                      "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                      "lineNumber": 3803,
+                      "columnNumber": 32
+                    },
+                    {
+                      "functionName": "eval",
+                      "scriptId": "88",
+                      "url": "",
+                      "lineNumber": 0,
+                      "columnNumber": 27
+                    },
+                    {
+                      "functionName": "evaluate",
+                      "scriptId": "6",
+                      "url": "",
+                      "lineNumber": 371,
+                      "columnNumber": 15
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "87",
+                      "url": "",
+                      "lineNumber": 0,
+                      "columnNumber": 43
+                    }
+                  ]
+                }
+              },
+              "truncated": true
+            }
+          },
+          "occurrences": 2
+        },
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "description": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+          "frames": [
+            {
+              "name": "",
+              "line": 2674,
+              "column": 2168,
+              "source": "&&void 0!==arguments[0]&&arguments[0],t=(c.accountSDK.getWxIdsSync()||{}).openId||\"\",r=(c.accountSDK.getWxIdsSync()||{}).openIdCipher||\"\";return e||t&&r?Promise.resolve({openId:t,openIdCipher:r}):w()}(u).then((function(t){var n=t.openId,a=t.openIdCipher;Object.assign(r.header,{openId:n,openIdCipher:a});r.mtsi&&(r.url=function(e){if((e=e||\"\").indexOf(\"?\")<0)return\"\".concat(e,\"?riskLevel=71&optimusCode=10\");var t=\"\";return t+=e.includes(\"riskLevel\")?\"\":\"&riskLevel=71\",t+=e.includes(\"optimusCode\")?\"\":\"&optimusCode=10\",e+t}(r.url));var o=r.success;return r.success=function(e){var t=e.data?e.data:{};406!==t.code||\"open\"!==d.default.state.antiReqLo"
+            }
+          ],
+          "async": {
+            "description": "Promise.then",
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "65",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2673,
+                "columnNumber": 2141
+              },
+              {
+                "functionName": "",
+                "scriptId": "65",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 1915,
+                "columnNumber": 634
+              },
+              {
+                "functionName": "",
+                "scriptId": "65",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2673,
+                "columnNumber": 4050
+              },
+              {
+                "functionName": "p",
+                "scriptId": "65",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 1911,
+                "columnNumber": 1850
+              },
+              {
+                "functionName": "",
+                "scriptId": "65",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 1911,
+                "columnNumber": 1964
+              },
+              {
+                "functionName": "",
+                "scriptId": "65",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 1901,
+                "columnNumber": 2004
+              }
+            ],
+            "truncated": true
+          },
+          "occurrences": 6
+        },
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "description": "Object",
+          "frames": [
+            {
+              "name": "complete",
+              "line": 272,
+              "column": 1886,
+              "source": "tion(t,e){wx.setStorage({key:t,data:e,fail:function(){}})}};function o(t,e){return new Promise((function(n,o){wx.request({url:t,method:e,complete:function(t){-1===(t.errMsg||\"\").indexOf(\"request:fail\")&&t.statusCode<400?n(t.data):o(t)}})}))}var r=function(){function t(t){if(this._map=new Map,!(null==t?void 0:t.key))throw new Error(\"key必传\");this.hornManager=new e(n,o),this.hornManager.init(t)}return t.prototype.set=function(t,e){return this._map.set(t,e)},t.prototype.isOpen=function(t){return this.has(t)?this._map.get(t):(console.warn(\"开关 \".concat(t,\" 还未被设置!\")),null)},t.prototype.has=function(t){return this._map.has(t)},t.prototype.freshConfig"
+            },
+            {
+              "name": "",
+              "line": 1,
+              "column": 144477,
+              "source": "ss:i,fail:s,complete:l}=e;v(e,\"success\")&&(n.success=\"function\"==typeof i?r(((...e)=>{i(...e)})):i),v(e,\"fail\")&&(n.fail=\"function\"==typeof s?r(((...e)=>{s(...e)})):s),v(e,\"complete\")&&(n.complete=\"function\"==typeof l?r(((...e)=>{l(...e)})):l)}return a&&b(n,{_jsonParse:D,_stringToAnyType:M}),n}));return!a||\"object\"==typeof n[0]&&null!==n[0]||s.push({_jsonParse:D,_stringToAnyType:M}),o||(s=r(n)),t(this instanceof i?I(e,s,e):k(e,o?this:r(this,{forceUpdate:!0}),s))},n.set(e,i),o.set(i,e),F(e,t,r,n,o,a,i,s),i),F=(e,t,r,n,o,a,i,s)=>{for(var l=function(e){var t=[...w(e),...x(e)],r=C(e);return t.map((e=>b(r[e],{name:e})))}(e),c=C(i),u=function(){var"
+            },
+            {
+              "name": "",
+              "line": 1,
+              "column": 144674,
+              "source": "\"function\"==typeof l?r(((...e)=>{l(...e)})):l)}return a&&b(n,{_jsonParse:D,_stringToAnyType:M}),n}));return!a||\"object\"==typeof n[0]&&null!==n[0]||s.push({_jsonParse:D,_stringToAnyType:M}),o||(s=r(n)),t(this instanceof i?I(e,s,e):k(e,o?this:r(this,{forceUpdate:!0}),s))},n.set(e,i),o.set(i,e),F(e,t,r,n,o,a,i,s),i),F=(e,t,r,n,o,a,i,s)=>{for(var l=function(e){var t=[...w(e),...x(e)],r=C(e);return t.map((e=>b(r[e],{name:e})))}(e),c=C(i),u=function(){var n=l[d],o=n.name;if(m.includes(o))return 1;var a=v(n,\"value\"),u=v(c,o)&&c[o];u?u.configurable?E(i,o,a?{value:t(n.value,{forceUpdate:s,path:void 0}),writable:n.writable,enumerable:n.enumerable,confi"
+            },
+            {
+              "name": "S.forEach.f.<computed>",
+              "line": 1,
+              "column": 1617660,
+              "source": "success\",\"fail\"].forEach((function(e){var t=s.get(e),r=f[e];f[`__origin_${e}__`]=r,t&&(f[e]=function(a){\"fail\"===e&&(i=a),\"success\"===e&&(u=a);try{t.forEach((({fn:e,metaKey:t})=>e.call(m[t],a)))}catch(e){if(e===ne)return}ae(r)&&r.call(h,a);var n=\"after\"+e[0].toUpperCase()+e.slice(1),o=s.get(n);o&&o.forEach((({fn:e,metaKey:t})=>e.call(m[t],a)))})})),p||(r[0]=f,p=!0));var w=s.get(\"hookArgs\");w&&w.forEach((({fn:e,metaKey:t})=>e.call(m[t],f)));var k=!1,S=s.get(\"breakDirectly\");if(S)for(var C=0;C<S.length;C++){var A=S[C].fn.call(m[S[C].metaKey],...r);if(A!==Z){k=!0,c=A;break}}if(!k)try{c=t.call(this,...r)}catch(e){var I=!1,T=s.get(\"errorHandler\");"
+            },
+            {
+              "name": "",
+              "line": 1,
+              "column": 952659,
+              "source": "&&(n.exception=e.exception),\"boolean\"==typeof e.useHttpDNS&&(n.useHttpDNS=e.useHttpDNS),e.__requestProfileInfo&&(n.__requestProfileInfo=e.__requestProfileInfo),\"function\"==typeof t.fail&&t.fail(n),\"function\"==typeof t.complete&&t.complete(n)}}))}function Te({taskType:e,options:t,errMsg:r,success:a=!0,dataLength:n=0,statusCode:o=\"\",responseDataLength:s=0,profile:l={},queueTime:c,uniqueId:u,errno:d,queueLength:p,accelerateId:h,jsapiVersion:f=0,response:g,finalOptions:m}){var v=t.url,y=a?1:2,_=Date.now(),b=ne.get(this),w=_-b,k=oe.get(this)?_-oe.get(this):0,S=t.__skipDomainCheck__;w>=6e4&&me.error(`reportTask costTime too long: ${w}ms, taskId=${e"
+            },
+            {
+              "name": "h",
+              "line": 1,
+              "column": 178945,
+              "source": "turn d(e,t,r,this,i,a)}}function h(e,t,r,o,l,c=!1){var u;null===n.wrapMiniProgramOrPluginFunction&&(n.wrapMiniProgramOrPluginFunction=\"\",g(\"\",\"\",s)(\"wrapMiniProgramOrPluginFunction\")),a.push({description:t,pluginAppId:e});try{u=r.apply(o,l)}catch(t){if(i(t)&&v.thirdErrorReport({error:t,source:e||\"\",triggerErrorCallback:!c}),c)throw a.pop(),t}return a.pop(),u}function f(e,t,r,a,i=!1){return h(l(),e,t,r,a,i)}function g(e,t,r,a=!1){return function(...i){return h(e,t,r,this,i,a)}}function y(e,t,r=!1){return function(...a){return h(l(),e,t,this,a,r)}}function _(e,t){var r=(t||\"\").match(/^\\s*(?:at )?([\\s\\S]*)$/),a=r?r[1]:\"\",i=e||function(){};return"
+            }
+          ],
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "mobike/",
+      "target": "mobike/pages/casher/index",
+      "pageErrors": [
+        "undefined",
+        "undefined",
+        "undefined",
+        "undefined"
+      ],
+      "omittedStorageEvents": 6,
+      "events": [
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "description": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+          "frames": [
+            {
+              "name": "",
+              "line": 2674,
+              "column": 2168,
+              "source": "&&void 0!==arguments[0]&&arguments[0],t=(c.accountSDK.getWxIdsSync()||{}).openId||\"\",r=(c.accountSDK.getWxIdsSync()||{}).openIdCipher||\"\";return e||t&&r?Promise.resolve({openId:t,openIdCipher:r}):w()}(u).then((function(t){var n=t.openId,a=t.openIdCipher;Object.assign(r.header,{openId:n,openIdCipher:a});r.mtsi&&(r.url=function(e){if((e=e||\"\").indexOf(\"?\")<0)return\"\".concat(e,\"?riskLevel=71&optimusCode=10\");var t=\"\";return t+=e.includes(\"riskLevel\")?\"\":\"&riskLevel=71\",t+=e.includes(\"optimusCode\")?\"\":\"&optimusCode=10\",e+t}(r.url));var o=r.success;return r.success=function(e){var t=e.data?e.data:{};406!==t.code||\"open\"!==d.default.state.antiReqLo"
+            }
+          ],
+          "async": {
+            "description": "Promise.then",
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2673,
+                "columnNumber": 2141
+              },
+              {
+                "functionName": "",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 1915,
+                "columnNumber": 634
+              },
+              {
+                "functionName": "",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2673,
+                "columnNumber": 4050
+              },
+              {
+                "functionName": "p",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 1911,
+                "columnNumber": 1850
+              },
+              {
+                "functionName": "",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 1911,
+                "columnNumber": 1964
+              },
+              {
+                "functionName": "",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 1901,
+                "columnNumber": 2004
+              }
+            ],
+            "truncated": true
+          },
+          "occurrences": 6
+        },
+        {
+          "reason": "promiseRejection",
+          "type": "undefined",
+          "frames": [
+            {
+              "name": "",
+              "line": 1271,
+              "column": 8731,
+              "source": "(function(){(0,h.owlCustomReport)(\"alipay_login_sdk_status\",{status:\"getIndWxLoginSuccess\"}),o(),h.ticker.app.onLaunchLogin(\"success\",t)}),(function(e){(0,h.owlCustomReport)(\"alipay_login_sdk_status\",{status:\"getIndWxLoginFail\"}),i(e),h.ticker.app.onLaunchLogin(\"fail\",t)}),(function(){})))}))}))},getConfig:function(){var e=this,n=arguments.length>0&&void 0!==arguments[0]&&arguments[0],t=arguments.length>1?arguments[1]:void 0,o=arguments.length>2&&void 0!==arguments[2]&&arguments[2],i=arguments.length>3&&void 0!==arguments[3]?arguments[3]:{};return new Promise((function(a,r){e._getLocation.then((function(s){0!==Object.keys(e.globalData.positio"
+            },
+            {
+              "name": "",
+              "line": 1549,
+              "column": 3216,
+              "source": "in_count\",{isSilent:!0,package:\"dynamic\",type:\"getInd\"}),!s)return void(t&&t());s.then((function(o){d(o),o&&o.token&&o.userId?(i().saveLoginData&&i().saveLoginData(o),c(o),r(o,e,t)):a((function(){t&&t()}))})).catch((function(){t&&t()}))}},exports.indAlipayLoginCenter=function(){},exports.indGotoLogin=function(){var o=!(arguments.length>0&&void 0!==arguments[0])||arguments[0],e=arguments.length>1&&void 0!==arguments[1]&&arguments[1],n=arguments.length>2?arguments[2]:void 0,t=arguments.length>3?arguments[3]:void 0,i=arguments.length>4?arguments[4]:void 0;s(o,e,n,t,i)},exports.loginSuccess=l,exports.mtLoginSuccess=c,exports.removeUserInfo=a,expo"
+            }
+          ],
+          "async": {
+            "description": "Promise.catch",
+            "callFrames": [
+              {
+                "functionName": "exports.getIndWxLogin",
+                "scriptId": "98",
+                "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobikeDynamic/app-service.js",
+                "lineNumber": 1548,
+                "columnNumber": 3199
+              },
+              {
+                "functionName": "",
+                "scriptId": "98",
+                "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobikeDynamic/app-service.js",
+                "lineNumber": 1270,
+                "columnNumber": 8497
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "",
+                  "scriptId": "98",
+                  "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobikeDynamic/app-service.js",
+                  "lineNumber": 1270,
+                  "columnNumber": 7761
+                },
+                {
+                  "functionName": "getUserInfo",
+                  "scriptId": "98",
+                  "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobikeDynamic/app-service.js",
+                  "lineNumber": 1270,
+                  "columnNumber": 7356
+                },
+                {
+                  "functionName": "onLaunch",
+                  "scriptId": "98",
+                  "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobikeDynamic/app-service.js",
+                  "lineNumber": 1270,
+                  "columnNumber": 2601
+                },
+                {
+                  "functionName": "e.onLaunch",
+                  "scriptId": "59",
+                  "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                  "lineNumber": 2195,
+                  "columnNumber": 1395
+                },
+                {
+                  "functionName": "e.onLaunch",
+                  "scriptId": "59",
+                  "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                  "lineNumber": 2187,
+                  "columnNumber": 1267
+                },
+                {
+                  "functionName": "r.onLaunch",
+                  "scriptId": "59",
+                  "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                  "lineNumber": 1757,
+                  "columnNumber": 431
+                }
+              ],
+              "parent": {
+                "description": "PendingScript",
+                "callFrames": [
+                  {
+                    "functionName": "runScript",
+                    "scriptId": "4",
+                    "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                    "lineNumber": 524,
+                    "columnNumber": 22
+                  },
+                  {
+                    "functionName": "injectCompiledPackages",
+                    "scriptId": "4",
+                    "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                    "lineNumber": 1885,
+                    "columnNumber": 8
+                  },
+                  {
+                    "functionName": "api.register.createSubpackageApis.inject",
+                    "scriptId": "4",
+                    "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                    "lineNumber": 3349,
+                    "columnNumber": 12
+                  },
+                  {
+                    "functionName": "injectSubPackages",
+                    "scriptId": "4",
+                    "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                    "lineNumber": 1845,
+                    "columnNumber": 24
+                  },
+                  {
+                    "functionName": "invoke",
+                    "scriptId": "4",
+                    "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                    "lineNumber": 256,
+                    "columnNumber": 23
+                  },
+                  {
+                    "functionName": "invoke",
+                    "scriptId": "4",
+                    "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                    "lineNumber": 3020,
+                    "columnNumber": 30
+                  }
+                ],
+                "parent": {
+                  "description": "setTimeout",
+                  "callFrames": [
+                    {
+                      "functionName": "globalThis.setTimeout",
+                      "scriptId": "33",
+                      "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WAServiceMainContext.js",
+                      "lineNumber": 0,
+                      "columnNumber": 168787
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "41",
+                      "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js",
+                      "lineNumber": 0,
+                      "columnNumber": 157414
+                    },
+                    {
+                      "functionName": "globalThis.setTimeout",
+                      "scriptId": "41",
+                      "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js",
+                      "lineNumber": 0,
+                      "columnNumber": 133126
+                    },
+                    {
+                      "functionName": "m",
+                      "scriptId": "41",
+                      "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js",
+                      "lineNumber": 0,
+                      "columnNumber": 517352
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "41",
+                      "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js",
+                      "lineNumber": 0,
+                      "columnNumber": 528395
+                    },
+                    {
+                      "functionName": "s",
+                      "scriptId": "33",
+                      "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WAServiceMainContext.js",
+                      "lineNumber": 0,
+                      "columnNumber": 134794
+                    }
+                  ],
+                  "truncated": true
+                },
+                "truncated": true
+              },
+              "truncated": true
+            }
+          },
+          "occurrences": 1
+        },
+        {
+          "reason": "promiseRejection",
+          "type": "undefined",
+          "frames": [
+            {
+              "name": "",
+              "line": 1468,
+              "column": 9825,
+              "source": "(function(){(0,_.owlCustomReport)(\"alipay_login_sdk_status\",{status:\"getIndWxLoginSuccess\"}),i(),_.ticker.app.onLaunchLogin(\"success\",o)}),(function(e){(0,_.owlCustomReport)(\"alipay_login_sdk_status\",{status:\"getIndWxLoginFail\"}),a(e),_.ticker.app.onLaunchLogin(\"fail\",o)}),(function(){})))}))}))},getConfig:function(){var e=this,n=arguments.length>0&&void 0!==arguments[0]&&arguments[0],t=arguments.length>1?arguments[1]:void 0,o=arguments.length>2&&void 0!==arguments[2]&&arguments[2],i=arguments.length>3&&void 0!==arguments[3]?arguments[3]:{};return new Promise((function(a,r){e._getLocation.then((function(s){0!==Object.keys(e.globalData.positio"
+            },
+            {
+              "name": "",
+              "line": 1866,
+              "column": 2833,
+              "source": "entLogin(),(0,n.owlCustomReport)(\"wx_login_count\",{isSilent:!0,package:\"mobike\",type:\"getInd\"}),!s)return void(i&&i());s.then((function(e){g(e),e&&e.token&&e.userId?(a(e),r(e,o,i)):u((function(){i&&i()}))})).catch((function(e){i&&i()}))}},exports.indAlipayLoginCenter=function(e,o){},exports.indGotoLogin=function(){var e=!(arguments.length>0&&void 0!==arguments[0])||arguments[0],o=arguments.length>1&&void 0!==arguments[1]&&arguments[1],n=arguments.length>2?arguments[2]:void 0,t=arguments.length>3?arguments[3]:void 0,i=arguments.length>4?arguments[4]:void 0;s(e,o,n,t,i)},exports.loginSuccess=l,exports.mtLoginSuccess=a,exports.removeUserInfo=u,e"
+            }
+          ],
+          "async": {
+            "description": "Promise.catch",
+            "callFrames": [
+              {
+                "functionName": "exports.getIndWxLogin",
+                "scriptId": "90",
+                "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobike/app-service.js",
+                "lineNumber": 1865,
+                "columnNumber": 2815
+              },
+              {
+                "functionName": "",
+                "scriptId": "90",
+                "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobike/app-service.js",
+                "lineNumber": 1467,
+                "columnNumber": 9591
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "",
+                  "scriptId": "90",
+                  "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobike/app-service.js",
+                  "lineNumber": 1467,
+                  "columnNumber": 8854
+                },
+                {
+                  "functionName": "getUserInfo",
+                  "scriptId": "90",
+                  "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobike/app-service.js",
+                  "lineNumber": 1467,
+                  "columnNumber": 8500
+                },
+                {
+                  "functionName": "onLaunch",
+                  "scriptId": "90",
+                  "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobike/app-service.js",
+                  "lineNumber": 1467,
+                  "columnNumber": 3209
+                },
+                {
+                  "functionName": "e.onLaunch",
+                  "scriptId": "90",
+                  "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobike/app-service.js",
+                  "lineNumber": 1525,
+                  "columnNumber": 172578
+                },
+                {
+                  "functionName": "e.onLaunch",
+                  "scriptId": "90",
+                  "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobike/app-service.js",
+                  "lineNumber": 1691,
+                  "columnNumber": 429
+                },
+                {
+                  "functionName": "k.forEach.t.<computed>",
+                  "scriptId": "90",
+                  "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/mobike/app-service.js",
+                  "lineNumber": 1687,
+                  "columnNumber": 8923
+                }
+              ],
+              "parent": {
+                "description": "PendingScript",
+                "callFrames": [
+                  {
+                    "functionName": "runScript",
+                    "scriptId": "4",
+                    "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                    "lineNumber": 524,
+                    "columnNumber": 22
+                  },
+                  {
+                    "functionName": "injectCompiledPackages",
+                    "scriptId": "4",
+                    "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                    "lineNumber": 1885,
+                    "columnNumber": 8
+                  },
+                  {
+                    "functionName": "openPage",
+                    "scriptId": "4",
+                    "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                    "lineNumber": 3209,
+                    "columnNumber": 8
+                  },
+                  {
+                    "functionName": "navigateTo",
+                    "scriptId": "4",
+                    "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                    "lineNumber": 3157,
+                    "columnNumber": 30
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "4",
+                    "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                    "lineNumber": 3803,
+                    "columnNumber": 56
+                  }
+                ],
+                "parent": {
+                  "description": "Promise.then",
+                  "callFrames": [
+                    {
+                      "functionName": "enqueueRoute",
+                      "scriptId": "4",
+                      "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                      "lineNumber": 3143,
+                      "columnNumber": 34
+                    },
+                    {
+                      "functionName": "navigateTo",
+                      "scriptId": "4",
+                      "url": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js",
+                      "lineNumber": 3803,
+                      "columnNumber": 32
+                    },
+                    {
+                      "functionName": "eval",
+                      "scriptId": "89",
+                      "url": "",
+                      "lineNumber": 0,
+                      "columnNumber": 27
+                    },
+                    {
+                      "functionName": "evaluate",
+                      "scriptId": "6",
+                      "url": "",
+                      "lineNumber": 371,
+                      "columnNumber": 15
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "88",
+                      "url": "",
+                      "lineNumber": 0,
+                      "columnNumber": 43
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "59",
+                      "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                      "lineNumber": 2673,
+                      "columnNumber": 2167
+                    }
+                  ]
+                }
+              },
+              "truncated": true
+            }
+          },
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "pepper/",
+      "target": "pepper/pages/activities/join-group-assist-activity/index",
+      "pageErrors": [
+        "undefined"
+      ],
+      "omittedStorageEvents": 7,
+      "events": [
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "description": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+          "frames": [
+            {
+              "name": "",
+              "line": 2674,
+              "column": 2168,
+              "source": "&&void 0!==arguments[0]&&arguments[0],t=(c.accountSDK.getWxIdsSync()||{}).openId||\"\",r=(c.accountSDK.getWxIdsSync()||{}).openIdCipher||\"\";return e||t&&r?Promise.resolve({openId:t,openIdCipher:r}):w()}(u).then((function(t){var n=t.openId,a=t.openIdCipher;Object.assign(r.header,{openId:n,openIdCipher:a});r.mtsi&&(r.url=function(e){if((e=e||\"\").indexOf(\"?\")<0)return\"\".concat(e,\"?riskLevel=71&optimusCode=10\");var t=\"\";return t+=e.includes(\"riskLevel\")?\"\":\"&riskLevel=71\",t+=e.includes(\"optimusCode\")?\"\":\"&optimusCode=10\",e+t}(r.url));var o=r.success;return r.success=function(e){var t=e.data?e.data:{};406!==t.code||\"open\"!==d.default.state.antiReqLo"
+            }
+          ],
+          "async": {
+            "description": "Promise.then",
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2673,
+                "columnNumber": 2141
+              },
+              {
+                "functionName": "",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 1915,
+                "columnNumber": 634
+              },
+              {
+                "functionName": "",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2673,
+                "columnNumber": 4050
+              },
+              {
+                "functionName": "p",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 1911,
+                "columnNumber": 1850
+              },
+              {
+                "functionName": "",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 1911,
+                "columnNumber": 1964
+              },
+              {
+                "functionName": "",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 1901,
+                "columnNumber": 2004
+              }
+            ],
+            "truncated": true
+          },
+          "occurrences": 6
+        },
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "description": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+          "frames": [
+            {
+              "name": "",
+              "line": 2598,
+              "column": 5666,
+              "source": "ion(n){return t(a.globalData.location,e,n)})):a.getLocation().then((function(n){return a.globalData.openId?t(n,e,a.globalData.openId):R().then((function(r){return t(n,e,r)}))})).catch((function(e){throw e}))})).catch((function(e){throw e}));function t(e,t,n){var r,o,u,i=a.getPrivacyStatusSync(\"mtpt-wxapp\"),c=k(),l=c.query&&\"daodian\"===c.query.ddScene?3:1019===c.scene?2:1,s=(c||{}).scene,d={token:a.globalData.token||\"\",lat:e.latitude,lng:e.longitude,ci:t.id,districtId:(null==t||null===(o=t.openCity)||void 0===o?void 0:o.districtId)||0,version:\"10.48.1\",openId:n,globalId:\"\",pt:\"all\",utmSource:\"all\",model:\"\",mtPtLawSettings:q.privacyPt2Rec(i),pl"
+            }
+          ],
+          "occurrences": 1
+        },
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "description": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+          "frames": [
+            {
+              "name": "asyncGeneratorStep",
+              "line": 1575,
+              "column": 93,
+              "source": "function asyncGeneratorStep(n,e,r,t,o,a,c){try{var i=n[a](c),u=i.value}catch(n){return void r(n)}i.done?e(u):Promise.resolve(u).then(t,o)}function _asyncToGenerator(n){return function(){var e=this,r=arguments;return new Promise((function(t,o){var a=n.apply(e,r);function c(n){asyncGeneratorStep(a,t,o,c,i,\"next\",n)}function i(n){asyncGeneratorStep(a,t,o,c,i,\"throw\",n)}c(void 0)}))}}module.exports=_asyncToGenerator;"
+            },
+            {
+              "name": "i",
+              "line": 1575,
+              "column": 330,
+              "source": "done?e(u):Promise.resolve(u).then(t,o)}function _asyncToGenerator(n){return function(){var e=this,r=arguments;return new Promise((function(t,o){var a=n.apply(e,r);function c(n){asyncGeneratorStep(a,t,o,c,i,\"next\",n)}function i(n){asyncGeneratorStep(a,t,o,c,i,\"throw\",n)}c(void 0)}))}}module.exports=_asyncToGenerator;"
+            }
+          ],
+          "async": {
+            "description": "Promise.then",
+            "callFrames": [
+              {
+                "functionName": "asyncGeneratorStep",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 1574,
+                "columnNumber": 128
+              },
+              {
+                "functionName": "c",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 1574,
+                "columnNumber": 276
+              },
+              {
+                "functionName": "",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 1574,
+                "columnNumber": 369
+              },
+              {
+                "functionName": "",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 1574,
+                "columnNumber": 216
+              },
+              {
+                "functionName": "getBannerInfo",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 4721,
+                "columnNumber": 1913
+              },
+              {
+                "functionName": "show",
+                "scriptId": "59",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 4721,
+                "columnNumber": 1023
+              }
+            ],
+            "truncated": true
+          },
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "root": "vipshop/checkout/",
+      "target": "vipshop/checkout/pages/pay_page/index",
+      "pageErrors": [
+        "undefined"
+      ],
+      "omittedStorageEvents": 1,
+      "events": [
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "description": "Object",
+          "frames": [
+            {
+              "name": "",
+              "line": 3109,
+              "column": 671,
+              "source": "s.length>3&&void 0!==arguments[3]?arguments[3]:{};return new Promise((function(u,o){(0,r.mapiJanusReqV2)({url:\"user/wap/address/list\",data:e({},n),isEncryptRes:s.isEncryptRes}).then((function(e){u(e),a&&a(e)})).catch((function(e){o(e),t.Tracker.report(\"monitoring\",\"user_address_list\",\"\",JSON.stringify(e)),i&&i(e)}))}))},exports.getAddressArea=function(){var t=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},n=arguments.length>1?arguments[1]:void 0,a=arguments.length>2?arguments[2]:void 0;(0,r.mapiJanusReq)({url:\"user/wap/address/area/get\",data:e({},t)}).then((function(e){n&&n(e)})).catch((function(e){a&&a(e)}))},exports.getWarehouseN"
+            }
+          ],
+          "occurrences": 1
+        },
+        {
+          "reason": "promiseRejection",
+          "type": "undefined",
+          "frames": [
+            {
+              "name": "",
+              "line": 464,
+              "column": 11996,
+              "source": "重试\";return 911===e.statusCode?(t=\"911\",i=\"\"):void 0!==e.code&&(14003===e.code||14e3===e.code?(t=\"EMPTY_CART\",i=e.msg):16e3==e.code?(t=\"CART_CHANGE\",i=e.msg):(t=e.code,i=e.msg)),o({enable:!1,status:t,solution:i,result:{}}),Promise.reject()}))};exports.submitUpdateConsignee=function(){var o=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{};return(0,t.mapiJanusReq)({url:\"user/wap/address/update_consignee\",method:\"POST\",data:e({},o)})};exports.getSchoolList=function(){var e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{};return(0,t.mapiJanusReq)({url:\"checkout/mina_programs/amount/school_list\",data:{product_id:e.product_id,size_"
+            }
+          ],
+          "async": {
+            "description": "Promise.catch",
+            "callFrames": [
+              {
+                "functionName": "_",
+                "scriptId": "91",
+                "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/checkout/app-service.js",
+                "lineNumber": 463,
+                "columnNumber": 11726
+              },
+              {
+                "functionName": "exports.getAmount",
+                "scriptId": "91",
+                "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/checkout/app-service.js",
+                "lineNumber": 463,
+                "columnNumber": 5433
+              },
+              {
+                "functionName": "value",
+                "scriptId": "91",
+                "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/checkout/app-service.js",
+                "lineNumber": 481,
+                "columnNumber": 3416
+              },
+              {
+                "functionName": "value",
+                "scriptId": "91",
+                "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/checkout/app-service.js",
+                "lineNumber": 481,
+                "columnNumber": 1741
+              },
+              {
+                "functionName": "onAddressSelectSucced",
+                "scriptId": "91",
+                "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/checkout/app-service.js",
+                "lineNumber": 4896,
+                "columnNumber": 3135
+              },
+              {
+                "functionName": "",
+                "scriptId": "68",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2952,
+                "columnNumber": 1141
+              }
+            ],
+            "truncated": true
+          },
+          "occurrences": 1
+        },
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "description": "Object",
+          "frames": [
+            {
+              "name": "asyncGeneratorStep",
+              "line": 2636,
+              "column": 93,
+              "source": "function asyncGeneratorStep(n,e,r,t,o,a,c){try{var i=n[a](c),u=i.value}catch(n){return void r(n)}i.done?e(u):Promise.resolve(u).then(t,o)}function _asyncToGenerator(n){return function(){var e=this,r=arguments;return new Promise((function(t,o){var a=n.apply(e,r);function c(n){asyncGeneratorStep(a,t,o,c,i,\"next\",n)}function i(n){asyncGeneratorStep(a,t,o,c,i,\"throw\",n)}c(void 0)}))}}module.exports=_asyncToGenerator;"
+            },
+            {
+              "name": "i",
+              "line": 2636,
+              "column": 330,
+              "source": "done?e(u):Promise.resolve(u).then(t,o)}function _asyncToGenerator(n){return function(){var e=this,r=arguments;return new Promise((function(t,o){var a=n.apply(e,r);function c(n){asyncGeneratorStep(a,t,o,c,i,\"next\",n)}function i(n){asyncGeneratorStep(a,t,o,c,i,\"throw\",n)}c(void 0)}))}}module.exports=_asyncToGenerator;"
+            }
+          ],
+          "async": {
+            "description": "Promise.then",
+            "callFrames": [
+              {
+                "functionName": "asyncGeneratorStep",
+                "scriptId": "68",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2635,
+                "columnNumber": 128
+              },
+              {
+                "functionName": "c",
+                "scriptId": "68",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2635,
+                "columnNumber": 276
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "asyncGeneratorStep",
+                  "scriptId": "68",
+                  "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                  "lineNumber": 2635,
+                  "columnNumber": 128
+                },
+                {
+                  "functionName": "c",
+                  "scriptId": "68",
+                  "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                  "lineNumber": 2635,
+                  "columnNumber": 276
+                }
+              ],
+              "parent": {
+                "description": "Promise.then",
+                "callFrames": [
+                  {
+                    "functionName": "asyncGeneratorStep",
+                    "scriptId": "68",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                    "lineNumber": 2635,
+                    "columnNumber": 128
+                  },
+                  {
+                    "functionName": "c",
+                    "scriptId": "68",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                    "lineNumber": 2635,
+                    "columnNumber": 276
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "68",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                    "lineNumber": 2635,
+                    "columnNumber": 369
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "68",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                    "lineNumber": 2635,
+                    "columnNumber": 216
+                  },
+                  {
+                    "functionName": "init",
+                    "scriptId": "159",
+                    "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/asyncSub/package3/app-service.js",
+                    "lineNumber": 49,
+                    "columnNumber": 4310
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "68",
+                    "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                    "lineNumber": 2812,
+                    "columnNumber": 1620
+                  }
+                ],
+                "parent": {
+                  "description": "Promise.then",
+                  "callFrames": [
+                    {
+                      "functionName": "",
+                      "scriptId": "68",
+                      "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                      "lineNumber": 2812,
+                      "columnNumber": 1566
+                    },
+                    {
+                      "functionName": "_",
+                      "scriptId": "41",
+                      "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                      "lineNumber": 0,
+                      "columnNumber": 174070
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "41",
+                      "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                      "lineNumber": 0,
+                      "columnNumber": 174513
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "41",
+                      "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                      "lineNumber": 0,
+                      "columnNumber": 133450
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "41",
+                      "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                      "lineNumber": 0,
+                      "columnNumber": 160785
+                    },
+                    {
+                      "functionName": "h",
+                      "scriptId": "10",
+                      "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WAServiceMainContext.js",
+                      "lineNumber": 0,
+                      "columnNumber": 178944
+                    }
+                  ],
+                  "truncated": true
+                }
+              }
+            }
+          },
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "root": "vipshop/sharePrice/",
+      "target": "vipshop/sharePrice/pages/index",
+      "pageErrors": [
+        "null"
+      ],
+      "omittedStorageEvents": 1,
+      "events": [
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "frames": [
+            {
+              "name": "fail",
+              "line": 354,
+              "column": 2841,
+              "source": "ckLogin:function(){var t=!(arguments.length>0&&void 0!==arguments[0])||arguments[0],i=arguments.length>1?arguments[1]:void 0;return new Promise((function(e,a){o.default.checkLoginStatus({success:function(t){e(t)},fail:function(t){a(t)},complete:function(){i&&i()},isQuiteLogin:t})}))},tapFight:function(){var t=this;r.default.get({isSilent:!0,needDefUserInfo:!0}).then((function(i){t.headImg=i.avatarUrl,t.nickName=i.nickName,t.checkLogin(!1).then((function(){t.fight()}))})),(0,g.subscribeMessage)({type:\"sharePriceFight\",callback:function(t){}})},getInfo:function(){var t=this;(0,c.apiInfo)({actId:this.actId}).then((function(e){var o=e.data,a=o.co"
+            },
+            {
+              "name": "",
+              "line": 3263,
+              "column": 2191,
+              "source": "&void 0!==arguments[0]?arguments[0]:0,o=arguments.length>1&&void 0!==arguments[1]?arguments[1]:null;c.default.fire(\"fireLoginCompelete\",1);var t=[].concat(L.queue);L.queue=[],t.forEach((function(t){var i=1===e?t.success:t.fail;i&&i(o),t.complete&&t.complete(o)}))}var T={loginCompelete:d.loginCompelete,checkLoginStatus:function e(){var o=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},n=o.success,r=o.fail,c=o.complete,u=o.isQuiteLogin,d=o.isForceTryLogin,v=o.timeout,x=o.isWxLoginOnly,q=o.doNothingWhenGetPhoneFail;L.queue.push({success:n,fail:r,complete:c}),(0,a.isLogin)()?y(1):g.get(\"hasTryLogin\")&&!0===u&&!0!==d?L.doing||y(0):(g.set"
+            },
+            {
+              "name": "y",
+              "line": 3263,
+              "column": 2138,
+              "source": "default[n](e)};function y(){var e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:0,o=arguments.length>1&&void 0!==arguments[1]?arguments[1]:null;c.default.fire(\"fireLoginCompelete\",1);var t=[].concat(L.queue);L.queue=[],t.forEach((function(t){var i=1===e?t.success:t.fail;i&&i(o),t.complete&&t.complete(o)}))}var T={loginCompelete:d.loginCompelete,checkLoginStatus:function e(){var o=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},n=o.success,r=o.fail,c=o.complete,u=o.isQuiteLogin,d=o.isForceTryLogin,v=o.timeout,x=o.isWxLoginOnly,q=o.doNothingWhenGetPhoneFail;L.queue.push({success:n,fail:r,complete:c}),(0,a.isLogin)()?y(1):g.ge"
+            },
+            {
+              "name": "e",
+              "line": 3263,
+              "column": 2600,
+              "source": "r=o.fail,c=o.complete,u=o.isQuiteLogin,d=o.isForceTryLogin,v=o.timeout,x=o.isWxLoginOnly,q=o.doNothingWhenGetPhoneFail;L.queue.push({success:n,fail:r,complete:c}),(0,a.isLogin)()?y(1):g.get(\"hasTryLogin\")&&!0===u&&!0!==d?L.doing||y(0):(g.setSync(\"hasTryLogin\",1),L.doing=!0,i.tryLogin(v).then((function(){s.default.reqUserPromoter(),p.getUserType((function(){L.doing=!1,y(1),h.getDefaultAddress()}),v)})).catch((function(i){if(!g.get(\"hadShowLoginCodeFailModal\")&&g.get(\"stopRequestLogincode\")&&g.get(\"lastLoginAccountInfo\")&&4==g.get(\"lastLoginAccountInfo\").type){if(C>=3)return m({type:\"wxsmall-login-code-fail-retry-over3\",message:i}),C=0,void l.d"
+            },
+            {
+              "name": "",
+              "line": 354,
+              "column": 2780,
+              "source": "On=u.default.on(\"loginSuccess\",(function(i){t.fight()}))},checkLogin:function(){var t=!(arguments.length>0&&void 0!==arguments[0])||arguments[0],i=arguments.length>1?arguments[1]:void 0;return new Promise((function(e,a){o.default.checkLoginStatus({success:function(t){e(t)},fail:function(t){a(t)},complete:function(){i&&i()},isQuiteLogin:t})}))},tapFight:function(){var t=this;r.default.get({isSilent:!0,needDefUserInfo:!0}).then((function(i){t.headImg=i.avatarUrl,t.nickName=i.nickName,t.checkLogin(!1).then((function(){t.fight()}))})),(0,g.subscribeMessage)({type:\"sharePriceFight\",callback:function(t){}})},getInfo:function(){var t=this;(0,c.apiIn"
+            },
+            {
+              "name": "checkLogin",
+              "line": 354,
+              "column": 2743,
+              "source": "his.loginSuccessOn),this.loginSuccessOn=u.default.on(\"loginSuccess\",(function(i){t.fight()}))},checkLogin:function(){var t=!(arguments.length>0&&void 0!==arguments[0])||arguments[0],i=arguments.length>1?arguments[1]:void 0;return new Promise((function(e,a){o.default.checkLoginStatus({success:function(t){e(t)},fail:function(t){a(t)},complete:function(){i&&i()},isQuiteLogin:t})}))},tapFight:function(){var t=this;r.default.get({isSilent:!0,needDefUserInfo:!0}).then((function(i){t.headImg=i.avatarUrl,t.nickName=i.nickName,t.checkLogin(!1).then((function(){t.fight()}))})),(0,g.subscribeMessage)({type:\"sharePriceFight\",callback:function(t){}})},get"
+            }
+          ],
+          "async": {
+            "description": "Promise.then",
+            "callFrames": [
+              {
+                "functionName": "module.exports",
+                "scriptId": "91",
+                "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+                "lineNumber": 53,
+                "columnNumber": 481
+              },
+              {
+                "functionName": "onLoad",
+                "scriptId": "91",
+                "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+                "lineNumber": 51,
+                "columnNumber": 467
+              },
+              {
+                "functionName": "e.<computed>",
+                "scriptId": "91",
+                "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+                "lineNumber": 51,
+                "columnNumber": 1074
+              },
+              {
+                "functionName": "",
+                "scriptId": "68",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2952,
+                "columnNumber": 1141
+              },
+              {
+                "functionName": "",
+                "scriptId": "41",
+                "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                "lineNumber": 0,
+                "columnNumber": 473791
+              },
+              {
+                "functionName": "s.__callPageLifeTime__",
+                "scriptId": "41",
+                "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                "lineNumber": 0,
+                "columnNumber": 473584
+              }
+            ],
+            "truncated": true
+          },
+          "occurrences": 1
+        },
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "description": "TypeError: Cannot read properties of undefined (reading 'goodsList')\n    at http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js:350:1062",
+          "frames": [
+            {
+              "name": "",
+              "line": 350,
+              "column": 1062,
+              "source": "3\",goodsExtendParams:JSON.stringify({extPriceTags:\"6\"}),goodsFilterParamsJson:JSON.stringify({extPriceTags:\"6\"}),goodsQueryFields:\"allowancePriceTag,goodsAtmosphereTag\"};(0,a.getProduct)(t).then((function(t){var a=t.data.data,o=a.goodsList,r=a.items;o.splice(0,e.data._pageSize),e.renderProductInfo(r),e.setData({products:r,productIds:o})}))},getProductList:function(){var e=this,o=this.data.productIds.splice(0,this.data._pageSize);o.length&&(0,a.getProduct)({pageId:this.data.pageId,componentId:this.data.componentId,goodsList:o.join(\",\"),serviceType:1,pageSize:this.data._pageSize,dataSourceScene:\"PRODUCT_ID_LIST\",goodsScene:\"shareScene,goodsInfo"
+            }
+          ],
+          "async": {
+            "description": "Promise.then",
+            "callFrames": [
+              {
+                "functionName": "getProductRank",
+                "scriptId": "91",
+                "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+                "lineNumber": 349,
+                "columnNumber": 1021
+              },
+              {
+                "functionName": "",
+                "scriptId": "68",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2952,
+                "columnNumber": 1141
+              },
+              {
+                "functionName": "check",
+                "scriptId": "91",
+                "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+                "lineNumber": 349,
+                "columnNumber": 604
+              },
+              {
+                "functionName": "",
+                "scriptId": "68",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2952,
+                "columnNumber": 1141
+              },
+              {
+                "functionName": "o.safeCallback",
+                "scriptId": "41",
+                "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                "lineNumber": 0,
+                "columnNumber": 221360
+              },
+              {
+                "functionName": "",
+                "scriptId": "41",
+                "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                "lineNumber": 0,
+                "columnNumber": 265088
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "module.exports",
+                  "scriptId": "91",
+                  "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+                  "lineNumber": 53,
+                  "columnNumber": 481
+                },
+                {
+                  "functionName": "onLoad",
+                  "scriptId": "91",
+                  "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+                  "lineNumber": 51,
+                  "columnNumber": 467
+                },
+                {
+                  "functionName": "e.<computed>",
+                  "scriptId": "91",
+                  "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/sharePrice/app-service.js",
+                  "lineNumber": 51,
+                  "columnNumber": 1074
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "68",
+                  "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                  "lineNumber": 2952,
+                  "columnNumber": 1141
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "41",
+                  "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                  "lineNumber": 0,
+                  "columnNumber": 473791
+                },
+                {
+                  "functionName": "s.__callPageLifeTime__",
+                  "scriptId": "41",
+                  "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/__baselib__/WASubContext.js",
+                  "lineNumber": 0,
+                  "columnNumber": 473584
+                }
+              ],
+              "truncated": true
+            },
+            "truncated": true
+          },
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "root": "vipshop/outlet/",
+      "target": "vipshop/outlet/pages/index/index",
+      "pageErrors": [
+        "undefined"
+      ],
+      "omittedStorageEvents": 1,
+      "events": [
+        {
+          "reason": "promiseRejection",
+          "type": "undefined",
+          "frames": [
+            {
+              "name": "asyncGeneratorStep",
+              "line": 2636,
+              "column": 93,
+              "source": "function asyncGeneratorStep(n,e,r,t,o,a,c){try{var i=n[a](c),u=i.value}catch(n){return void r(n)}i.done?e(u):Promise.resolve(u).then(t,o)}function _asyncToGenerator(n){return function(){var e=this,r=arguments;return new Promise((function(t,o){var a=n.apply(e,r);function c(n){asyncGeneratorStep(a,t,o,c,i,\"next\",n)}function i(n){asyncGeneratorStep(a,t,o,c,i,\"throw\",n)}c(void 0)}))}}module.exports=_asyncToGenerator;"
+            },
+            {
+              "name": "i",
+              "line": 2636,
+              "column": 330,
+              "source": "done?e(u):Promise.resolve(u).then(t,o)}function _asyncToGenerator(n){return function(){var e=this,r=arguments;return new Promise((function(t,o){var a=n.apply(e,r);function c(n){asyncGeneratorStep(a,t,o,c,i,\"next\",n)}function i(n){asyncGeneratorStep(a,t,o,c,i,\"throw\",n)}c(void 0)}))}}module.exports=_asyncToGenerator;"
+            }
+          ],
+          "async": {
+            "description": "Promise.then",
+            "callFrames": [
+              {
+                "functionName": "asyncGeneratorStep",
+                "scriptId": "68",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2635,
+                "columnNumber": 128
+              },
+              {
+                "functionName": "c",
+                "scriptId": "68",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2635,
+                "columnNumber": 276
+              },
+              {
+                "functionName": "",
+                "scriptId": "68",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2635,
+                "columnNumber": 369
+              },
+              {
+                "functionName": "",
+                "scriptId": "68",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2635,
+                "columnNumber": 216
+              },
+              {
+                "functionName": "initOnShowData",
+                "scriptId": "91",
+                "url": "http://localhost:3000/__apps__/wxe9714e742209d35f/vipshop/outlet/app-service.js",
+                "lineNumber": 1382,
+                "columnNumber": 7273
+              },
+              {
+                "functionName": "",
+                "scriptId": "68",
+                "url": "http://localhost:3000/__wxa__/service-bootstrap.js?v=%5Bredacted%5D",
+                "lineNumber": 2952,
+                "columnNumber": 1141
+              }
+            ],
+            "truncated": true
+          },
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "root": "vipshop/shareActivity/oldBringNewV2/",
+      "target": "vipshop/shareActivity/oldBringNewV2/pages/home/home",
+      "pageErrors": [
+        "null"
+      ],
+      "omittedStorageEvents": 1,
+      "events": [
+        {
+          "reason": "promiseRejection",
+          "type": "object",
+          "frames": [
+            {
+              "name": "fail",
+              "line": 1430,
+              "column": 6708,
+              "source": "ion(){var t=this,e=arguments.length>0&&void 0!==arguments[0]&&arguments[0];return new Promise((function(a,n){i.default.checkLoginStatus({success:function(){t.setData({isUnLogin:!1}),a()},fail:function(e){t.setData({isUnLogin:!0}),n(e)},isQuiteLogin:e})}))},_updateTrackData:function(){var t=this.data,e=t.OBN_client_type,i=t.OBN_origin,a=t.OBN_source;this.setData({trackData:JSON.stringify({OBN_client_type:e,OBN_origin:i,OBN_source:a})})}});"
+            },
+            {
+              "name": "",
+              "line": 3263,
+              "column": 2191,
+              "source": "&void 0!==arguments[0]?arguments[0]:0,o=arguments.length>1&&void 0!==arguments[1]?arguments[1]:null;c.default.fire(\"fireLoginCompelete\",1);var t=[].concat(L.queue);L.queue=[],t.forEach((function(t){var i=1===e?t.success:t.fail;i&&i(o),t.complete&&t.complete(o)}))}var T={loginCompelete:d.loginCompelete,checkLoginStatus:function e(){var o=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},n=o.success,r=o.fail,c=o.complete,u=o.isQuiteLogin,d=o.isForceTryLogin,v=o.timeout,x=o.isWxLoginOnly,q=o.doNothingWhenGetPhoneFail;L.queue.push({success:n,fail:r,complete:c}),(0,a.isLogin)()?y(1):g.get(\"hasTryLogin\")&&!0===u&&!0!==d?L.doing||y(0):(g.set"
+            },
+            {
+              "name": "y",
+              "line": 3263,
+              "column": 2138,
+              "source": "default[n](e)};function y(){var e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:0,o=arguments.length>1&&void 0!==arguments[1]?arguments[1]:null;c.default.fire(\"fireLoginCompelete\",1);var t=[].concat(L.queue);L.queue=[],t.forEach((function(t){var i=1===e?t.success:t.fail;i&&i(o),t.complete&&t.complete(o)}))}var T={loginCompelete:d.loginCompelete,checkLoginStatus:function e(){var o=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},n=o.success,r=o.fail,c=o.complete,u=o.isQuiteLogin,d=o.isForceTryLogin,v=o.timeout,x=o.isWxLoginOnly,q=o.doNothingWhenGetPhoneFail;L.queue.push({success:n,fail:r,complete:c}),(0,a.isLogin)()?y(1):g.ge"
+            },
+            {
+              "name": "e",
+              "line": 3263,
+              "column": 2600,
+              "source": "r=o.fail,c=o.complete,u=o.isQuiteLogin,d=o.isForceTryLogin,v=o.timeout,x=o.isWxLoginOnly,q=o.doNothingWhenGetPhoneFail;L.queue.push({success:n,fail:r,complete:c}),(0,a.isLogin)()?y(1):g.get(\"hasTryLogin\")&&!0===u&&!0!==d?L.doing||y(0):(g.setSync(\"hasTryLogin\",1),L.doing=!0,i.tryLogin(v).then((function(){s.default.reqUserPromoter(),p.getUserType((function(){L.doing=!1,y(1),h.getDefaultAddress()}),v)})).catch((function(i){if(!g.get(\"hadShowLoginCodeFailModal\")&&g.get(\"stopRequestLogincode\")&&g.get(\"lastLoginAccountInfo\")&&4==g.get(\"lastLoginAccountInfo\").type){if(C>=3)return m({type:\"wxsmall-login-code-fail-retry-over3\",message:i}),C=0,void l.d"
+            },
+            {
+              "name": "",
+              "line": 1430,
+              "column": 6597,
+              "source": "gInfo.scene||\"\")?this.goPrePage():this.setData({isShowErrTipsDialog:!1,errTipsDialogInfo:{}})},checkLogin:function(){var t=this,e=arguments.length>0&&void 0!==arguments[0]&&arguments[0];return new Promise((function(a,n){i.default.checkLoginStatus({success:function(){t.setData({isUnLogin:!1}),a()},fail:function(e){t.setData({isUnLogin:!0}),n(e)},isQuiteLogin:e})}))},_updateTrackData:function(){var t=this.data,e=t.OBN_client_type,i=t.OBN_origin,a=t.OBN_source;this.setData({trackData:JSON.stringify({OBN_client_type:e,OBN_origin:i,OBN_source:a})})}});"
+            },
+            {
+              "name": "checkLogin",
+              "line": 1430,
+              "column": 6560,
+              "source": "\"fdsDialog\"===(this.data.errTipsDialogInfo.scene||\"\")?this.goPrePage():this.setData({isShowErrTipsDialog:!1,errTipsDialogInfo:{}})},checkLogin:function(){var t=this,e=arguments.length>0&&void 0!==arguments[0]&&arguments[0];return new Promise((function(a,n){i.default.checkLoginStatus({success:function(){t.setData({isUnLogin:!1}),a()},fail:function(e){t.setData({isUnLogin:!0}),n(e)},isQuiteLogin:e})}))},_updateTrackData:function(){var t=this.data,e=t.OBN_client_type,i=t.OBN_origin,a=t.OBN_source;this.setData({trackData:JSON.stringify({OBN_client_type:e,OBN_origin:i,OBN_source:a})})}});"
+            }
+          ],
+          "occurrences": 1
+        }
+      ]
+    }
+  ]
+}

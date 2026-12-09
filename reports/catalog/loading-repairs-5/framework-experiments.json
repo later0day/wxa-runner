@@ -1,0 +1,689 @@
+{
+  "shangou": [
+    {
+      "target": "sgmsc-sub-main/",
+      "r": {
+        "provider": {
+          "errMsg": "injectSubPackages:ok"
+        },
+        "cat": true,
+        "target": {
+          "errMsg": "injectSubPackages:fail Uncaught ReferenceError: Widget is not defined"
+        },
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "shangou/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Widget is not defined",
+            "stack": "ReferenceError: Widget is not defined\n    at exports.default (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:3836:97)\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:8481:197)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(sgmsc-sub-main/pages/store-info-comment/index.js)>\n    at E (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)\n    at J (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527842)\n    at wrapper (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:996:19)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:8482:118"
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "target": "sgmsc-sub-1/",
+      "r": {
+        "provider": {
+          "errMsg": "injectSubPackages:ok"
+        },
+        "cat": true,
+        "target": {
+          "errMsg": "injectSubPackages:fail Uncaught ReferenceError: Widget is not defined"
+        },
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "shangou/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Widget is not defined",
+            "stack": "ReferenceError: Widget is not defined\n    at exports.default (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:3836:97)\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:8481:197)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(sgmsc-sub-main/pages/store-info-comment/index.js)>\n    at E (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)\n    at J (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527842)\n    at wrapper (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:996:19)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:8482:118"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Uncaught ReferenceError: Widget is not defined",
+            "stack": "Error: Uncaught ReferenceError: Widget is not defined\n    at onError (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:486:45)\n    at runScript (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-1/app-service.js:604:797)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(sgmsc-sub-1/pages/detail-pop/index.js)>\n    at E (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)"
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "target": "sgmsc-sub-2/",
+      "r": {
+        "provider": {
+          "errMsg": "injectSubPackages:ok"
+        },
+        "cat": true,
+        "target": {
+          "errMsg": "injectSubPackages:fail Uncaught ReferenceError: Widget is not defined"
+        },
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "shangou/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Widget is not defined",
+            "stack": "ReferenceError: Widget is not defined\n    at exports.default (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:3836:97)\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:8481:197)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(sgmsc-sub-main/pages/store-info-comment/index.js)>\n    at E (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)\n    at J (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527842)\n    at wrapper (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:996:19)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:8482:118"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Uncaught ReferenceError: Widget is not defined",
+            "stack": "Error: Uncaught ReferenceError: Widget is not defined\n    at onError (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:486:45)\n    at runScript (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-2/app-service.js:295:85)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(sgmsc-sub-2/pages/spec-pop/components/product-header-v2/index.js)>\n    at E (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)"
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "target": "sgmsc-sub-3/",
+      "r": {
+        "provider": {
+          "errMsg": "injectSubPackages:ok"
+        },
+        "cat": true,
+        "target": {
+          "errMsg": "injectSubPackages:fail Uncaught ReferenceError: Widget is not defined"
+        },
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "shangou/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Widget is not defined",
+            "stack": "ReferenceError: Widget is not defined\n    at exports.default (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:3836:97)\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:8481:197)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(sgmsc-sub-main/pages/store-info-comment/index.js)>\n    at E (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)\n    at J (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527842)\n    at wrapper (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:996:19)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:8482:118"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Uncaught ReferenceError: Widget is not defined",
+            "stack": "Error: Uncaught ReferenceError: Widget is not defined\n    at onError (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:486:45)\n    at runScript (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-3/app-service.js:410:174)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(sgmsc-sub-3/sub-packages/marketing/discount-use-float/components/diccount-product-list/index.js)>\n    at E (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)"
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "target": "sgmsc-sub-5/",
+      "r": {
+        "provider": {
+          "errMsg": "injectSubPackages:ok"
+        },
+        "cat": true,
+        "target": {
+          "errMsg": "injectSubPackages:fail Uncaught ReferenceError: Widget is not defined"
+        },
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "shangou/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Widget is not defined",
+            "stack": "ReferenceError: Widget is not defined\n    at exports.default (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:3836:97)\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:8481:197)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(sgmsc-sub-main/pages/store-info-comment/index.js)>\n    at E (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)\n    at J (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527842)\n    at wrapper (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:996:19)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:8482:118"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Uncaught ReferenceError: Widget is not defined",
+            "stack": "Error: Uncaught ReferenceError: Widget is not defined\n    at onError (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:486:45)\n    at runScript (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-5/app-service.js:392:20)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(sgmsc-sub-5/shopcart/components/animated-keep-layer/index.js)>\n    at E (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)"
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "target": "sgmsc-sub-6/",
+      "r": {
+        "provider": {
+          "errMsg": "injectSubPackages:ok"
+        },
+        "cat": true,
+        "target": {
+          "errMsg": "injectSubPackages:fail Uncaught ReferenceError: Widget is not defined"
+        },
+        "loaded": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "shangou/app-service.js"
+        ],
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Widget is not defined",
+            "stack": "ReferenceError: Widget is not defined\n    at exports.default (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:3836:97)\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:8481:197)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(sgmsc-sub-main/pages/store-info-comment/index.js)>\n    at E (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527860\n    at f.runWith (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:517048)\n    at J (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:527842)\n    at wrapper (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:996:19)\n    at http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-main/app-service.js:8482:118"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "message": "Uncaught ReferenceError: Widget is not defined",
+            "stack": "Error: Uncaught ReferenceError: Widget is not defined\n    at onError (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:486:45)\n    at runScript (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3000/__apps__/wxde8ac0a21135c07d/sgmsc-sub-6/app-service.js:202:17)\n    at Object.apply (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at <require(sgmsc-sub-6/async-components/discount-float-layer/components/fusion-layer-content/components/fusion-layer-activity/fusion-layer-activity-item/index.js)>\n    at E (http://localhost:3000/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)"
+          }
+        ]
+      },
+      "errors": []
+    }
+  ],
+  "nativeBefore": [
+    {
+      "appid": "wx32540bd863b27570",
+      "states": [
+        {
+          "route": "__wx__/functional-page",
+          "nav": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "current": {
+              "webviewId": 2,
+              "path": "__wx__/functional-page",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/functional-pages/common/data_util.js",
+              "__wx__/functional-pages/common/request.js",
+              "__wx__/functional-pages/common/url_util.js",
+              "__wx__/functional-pages/config/app_config.js",
+              "__wx__/functional-pages/libs/anti_robot.js",
+              "__wx__/functional-pages/request-payment.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js",
+              "__wx__/choose-wifi-credential-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        },
+        {
+          "route": "__wx__/open-api-redirecting-page",
+          "nav": {
+            "webviewId": 3,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "current": {
+              "webviewId": 3,
+              "path": "__wx__/open-api-redirecting-page",
+              "query": {},
+              "frameName": "wxa-webview-3"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/functional-pages/common/data_util.js",
+              "__wx__/functional-pages/common/request.js",
+              "__wx__/functional-pages/common/url_util.js",
+              "__wx__/functional-pages/config/app_config.js",
+              "__wx__/functional-pages/libs/anti_robot.js",
+              "__wx__/functional-pages/request-payment.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js",
+              "__wx__/choose-wifi-credential-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        },
+        {
+          "route": "__wx__/choose-wifi-credential-page",
+          "nav": {
+            "webviewId": 4,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "current": {
+              "webviewId": 4,
+              "path": "__wx__/choose-wifi-credential-page",
+              "query": {},
+              "frameName": "wxa-webview-4"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/functional-pages/common/data_util.js",
+              "__wx__/functional-pages/common/request.js",
+              "__wx__/functional-pages/common/url_util.js",
+              "__wx__/functional-pages/config/app_config.js",
+              "__wx__/functional-pages/libs/anti_robot.js",
+              "__wx__/functional-pages/request-payment.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js",
+              "__wx__/choose-wifi-credential-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "states": [
+        {
+          "route": "__wx__/functional-page",
+          "nav": {
+            "webviewId": 3,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "current": {
+              "webviewId": 3,
+              "path": "__wx__/functional-page",
+              "query": {},
+              "frameName": "wxa-webview-3"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/choose-wifi-credential-page.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        },
+        {
+          "route": "__wx__/open-api-redirecting-page",
+          "nav": {
+            "webviewId": 4,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "current": {
+              "webviewId": 4,
+              "path": "__wx__/open-api-redirecting-page",
+              "query": {},
+              "frameName": "wxa-webview-4"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/choose-wifi-credential-page.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        },
+        {
+          "route": "__wx__/choose-wifi-credential-page",
+          "nav": {
+            "webviewId": 5,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "current": {
+              "webviewId": 5,
+              "path": "__wx__/choose-wifi-credential-page",
+              "query": {},
+              "frameName": "wxa-webview-5"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/choose-wifi-credential-page.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        }
+      ]
+    }
+  ],
+  "nativeWithMetadata": [
+    {
+      "appid": "wx32540bd863b27570",
+      "states": [
+        {
+          "route": "__wx__/functional-page",
+          "nav": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "current": {
+              "webviewId": 2,
+              "path": "__wx__/functional-page",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/functional-pages/common/data_util.js",
+              "__wx__/functional-pages/common/request.js",
+              "__wx__/functional-pages/common/url_util.js",
+              "__wx__/functional-pages/config/app_config.js",
+              "__wx__/functional-pages/libs/anti_robot.js",
+              "__wx__/functional-pages/request-payment.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js",
+              "__wx__/choose-wifi-credential-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        },
+        {
+          "route": "__wx__/open-api-redirecting-page",
+          "nav": {
+            "webviewId": 3,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "current": {
+              "webviewId": 3,
+              "path": "__wx__/open-api-redirecting-page",
+              "query": {},
+              "frameName": "wxa-webview-3"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/functional-pages/common/data_util.js",
+              "__wx__/functional-pages/common/request.js",
+              "__wx__/functional-pages/common/url_util.js",
+              "__wx__/functional-pages/config/app_config.js",
+              "__wx__/functional-pages/libs/anti_robot.js",
+              "__wx__/functional-pages/request-payment.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js",
+              "__wx__/choose-wifi-credential-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        },
+        {
+          "route": "__wx__/choose-wifi-credential-page",
+          "nav": {
+            "webviewId": 4,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "current": {
+              "webviewId": 4,
+              "path": "__wx__/choose-wifi-credential-page",
+              "query": {},
+              "frameName": "wxa-webview-4"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/functional-pages/common/data_util.js",
+              "__wx__/functional-pages/common/request.js",
+              "__wx__/functional-pages/common/url_util.js",
+              "__wx__/functional-pages/config/app_config.js",
+              "__wx__/functional-pages/libs/anti_robot.js",
+              "__wx__/functional-pages/request-payment.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js",
+              "__wx__/choose-wifi-credential-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "states": [
+        {
+          "route": "__wx__/functional-page",
+          "nav": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "current": {
+              "webviewId": 2,
+              "path": "__wx__/functional-page",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/choose-wifi-credential-page.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        },
+        {
+          "route": "__wx__/open-api-redirecting-page",
+          "nav": {
+            "webviewId": 3,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "current": {
+              "webviewId": 3,
+              "path": "__wx__/open-api-redirecting-page",
+              "query": {},
+              "frameName": "wxa-webview-3"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/choose-wifi-credential-page.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        },
+        {
+          "route": "__wx__/choose-wifi-credential-page",
+          "nav": {
+            "webviewId": 4,
+            "errMsg": "navigateTo:ok"
+          },
+          "state": {
+            "current": {
+              "webviewId": 4,
+              "path": "__wx__/choose-wifi-credential-page",
+              "query": {},
+              "frameName": "wxa-webview-4"
+            },
+            "modules": [
+              "__wx__/private-api",
+              "__wx__/choose-wifi-credential-page.js",
+              "__wx__/functional-page.js",
+              "__wx__/open-api-redirecting-page.js"
+            ],
+            "registered": [
+              [
+                "functional-page",
+                true
+              ],
+              [
+                "open-api-redirecting-page",
+                false
+              ],
+              [
+                "choose-wifi-credential-page",
+                false
+              ]
+            ],
+            "errors": []
+          }
+        }
+      ]
+    }
+  ],
+  "deployed": "仅 H5Dependence 的真实初始化修补；未部署 Widget 假实现或无效的原生页面元信息实验。"
+}

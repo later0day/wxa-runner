@@ -1,0 +1,988 @@
+{
+  "generatedAt": "2026-12-09T14:51:11.608Z",
+  "stats": {
+    "apps": 15,
+    "rechecked": 50,
+    "observationMs": 6000,
+    "strictPassed": 0,
+    "strictFailed": 50,
+    "unresolved": 50,
+    "partialInitializationRepairs": 3,
+    "notRecheckedHistoricalUnits": 1462,
+    "groups": {
+      "原始空工厂": 12,
+      "页面参数及身份响应": 1,
+      "包内缺失引用": 5,
+      "业务登录失败": 3,
+      "SDK 保留路径兼容": 2,
+      "登录状态拒绝": 1,
+      "业务身份拒绝": 3,
+      "配置中的资源/SDK 入口": 10,
+      "共享身份请求链": 3,
+      "初始化已修，身份链仍失败": 1,
+      "宿主初始化及 Widget 接口缺口": 6,
+      "无参数页面注册": 1,
+      "身份及活动/响应结构": 1,
+      "业务认证 Promise": 1
+    }
+  },
+  "production": {
+    "url": "http://localhost:3000/",
+    "http": {
+      "/": 200,
+      "/__apps__/wx4a0a73ec028e47d7/": 200,
+      "/__apps__/wxde8ac0a21135c07d/": 200
+    },
+    "runtime": {
+      "host.js": {
+        "sha256": "a12bbb0c54bb0051f64a6e0fe6fe1a6ce8d37bcad0904538b265be2f08379512",
+        "matches": true
+      },
+      "frame.js": {
+        "sha256": "52013985d9d0f8d3cf2544dd74347838a2bbf9808f9e59c956ce6aad5a1496d0",
+        "matches": true
+      },
+      "game.js": {
+        "sha256": "0e7daa8fdf976717a3f1044382b56dc673d8d3921a3683a313b9422b44180767",
+        "matches": true
+      }
+    },
+    "configurationSha256": "c156cf4608bc340e9dbeb4f27c951f10a70e5239316e27f7bbca6ff753183638",
+    "h5PatchServed": true,
+    "workbench": {
+      "scope": "实际按钮切换和 iframe appid 验证，不代表业务通过。",
+      "results": [
+        {
+          "appid": "wx4a0a73ec028e47d7",
+          "passed": true,
+          "current": {
+            "webviewId": 1,
+            "path": "pages/main/main",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "text": "暂未加入游戏\n进入游戏\n礼包\n游戏圈\n视频\n直播\n加载中\nKPL职业联赛\n东西对决，志竞巅峰！每周三至周日15:00直播！"
+        },
+        {
+          "appid": "wxde8ac0a21135c07d",
+          "passed": true,
+          "current": {
+            "webviewId": 1,
+            "path": "index/pages/mt/mt",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "text": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的"
+        }
+      ]
+    },
+    "providerChecks": 6,
+    "providerChecksPassed": 6,
+    "strictPassed": 0
+  },
+  "sourceIntegrity": [
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "file": "pages/bus/app-service.js",
+      "baseline": "7741000d8e5cc678646a03f91eb21a46a84cc7118ec20b0b3411eaf5c055d585",
+      "current": "7741000d8e5cc678646a03f91eb21a46a84cc7118ec20b0b3411eaf5c055d585",
+      "unchanged": true
+    },
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "file": "__wx__/app-service.js",
+      "baseline": "e9cb48c381277b734399c0edd60b4931ae3d670d041003335b6a0bfd542912d4",
+      "current": "e9cb48c381277b734399c0edd60b4931ae3d670d041003335b6a0bfd542912d4",
+      "unchanged": true
+    },
+    {
+      "appid": "wx1e113254eda17715",
+      "file": "pages/asyncComponentsPages/app-service.js",
+      "baseline": "fbc9e23e826bd0ae15a4bff3d4d6f935d8bcd1c6a77afa42b548d57e2889faa5",
+      "current": "fbc9e23e826bd0ae15a4bff3d4d6f935d8bcd1c6a77afa42b548d57e2889faa5",
+      "unchanged": true
+    },
+    {
+      "appid": "wx2672757b4553d5d7",
+      "file": "packageActivity/app-service.js",
+      "baseline": "a78fd4330db209c214882a51c816157bd86f7d92c6761416314f2c7ce7e5b6da",
+      "current": "a78fd4330db209c214882a51c816157bd86f7d92c6761416314f2c7ce7e5b6da",
+      "unchanged": true
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "file": "package_activity/garden/app-service.js",
+      "baseline": "db470b17f92ee8d3da39f0f2eab1e5aa368c53d99216d3aa8373d2ba402898c3",
+      "current": "db470b17f92ee8d3da39f0f2eab1e5aa368c53d99216d3aa8373d2ba402898c3",
+      "unchanged": true
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "file": "package_activity/farm/app-service.js",
+      "baseline": "6b55ddbf864287d4d167abe6902c4ee52319e9266d7a7eec21ae35cbc3d81afa",
+      "current": "6b55ddbf864287d4d167abe6902c4ee52319e9266d7a7eec21ae35cbc3d81afa",
+      "unchanged": true
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "file": "package_activity/ranch/app-service.js",
+      "baseline": "5c26d19bfb6781a3905fb93ab46ab621bb135f2aabad0d8bd8053a669444d22e",
+      "current": "5c26d19bfb6781a3905fb93ab46ab621bb135f2aabad0d8bd8053a669444d22e",
+      "unchanged": true
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "file": "__wx__/app-service.js",
+      "baseline": "cb55cdd40cc65db260a60b4c3fa1e42d9296c8942b47eefd3452f61cee94641c",
+      "current": "cb55cdd40cc65db260a60b4c3fa1e42d9296c8942b47eefd3452f61cee94641c",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "page/agent/agentHotel/skills/app-service.js",
+      "baseline": "ffde8306245c63fc01224eaa90a0a802b55de279c19f566ad1e8ca607fbdbf9e",
+      "current": "ffde8306245c63fc01224eaa90a0a802b55de279c19f566ad1e8ca607fbdbf9e",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "page/flight/asyncpkgs/pkga/app-service.js",
+      "baseline": "2ffa19b4754d93db0754cbf17f18b41897a7f51505269afc676c6c0f8e3d8cb9",
+      "current": "2ffa19b4754d93db0754cbf17f18b41897a7f51505269afc676c6c0f8e3d8cb9",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "page/flight/asyncpkgs/pkgc/app-service.js",
+      "baseline": "fefb44648d643a46b9fe1a1cacbc57f5b8236df06fd00ebd63d71c7a4ac5604e",
+      "current": "fefb44648d643a46b9fe1a1cacbc57f5b8236df06fd00ebd63d71c7a4ac5604e",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "page/flightcommon/async/app-service.js",
+      "baseline": "2a18864875dc3607745f4a737ebb36004e97f098ba3ddd4d80f321a9f7ad0b68",
+      "current": "2a18864875dc3607745f4a737ebb36004e97f098ba3ddd4d80f321a9f7ad0b68",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "page/flightcommon/hometab/app-service.js",
+      "baseline": "f139ec1ddaacb76ece341ee91a72b8acb40e2aef622a3b373883fcc73a2478ce",
+      "current": "f139ec1ddaacb76ece341ee91a72b8acb40e2aef622a3b373883fcc73a2478ce",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "page/hotel/pages/sky/hotel-list-sse/app-service.js",
+      "baseline": "23387289d56db3245f793584649320d9049adaf966a92c7d842480fd68de8d62",
+      "current": "23387289d56db3245f793584649320d9049adaf966a92c7d842480fd68de8d62",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "page/mergeTrain/subGrab/app-service.js",
+      "baseline": "3f2f852f37995448ace72449559e171cdfc676b0b4e3f9dcf15ef7aaa94a1b06",
+      "current": "3f2f852f37995448ace72449559e171cdfc676b0b4e3f9dcf15ef7aaa94a1b06",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "page/train/12306/app-service.js",
+      "baseline": "184796831cb9bc540ff025793314d21cb20295908741eba0678e370896d6bb7a",
+      "current": "184796831cb9bc540ff025793314d21cb20295908741eba0678e370896d6bb7a",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "__wx__/app-service.js",
+      "baseline": "cb90abe884a1de4b05c96ed1fbea190f5f9dd2715f1a19fb6dc2aac0badb8919",
+      "current": "cb90abe884a1de4b05c96ed1fbea190f5f9dd2715f1a19fb6dc2aac0badb8919",
+      "unchanged": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "file": "app-service.js",
+      "baseline": "2bbf543052352710006bd25db31f08ee736d9b72c65386c871c3880aa7a5b0ac",
+      "current": "2bbf543052352710006bd25db31f08ee736d9b72c65386c871c3880aa7a5b0ac",
+      "unchanged": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "file": "packages/sub-list/app-service.js",
+      "baseline": "f02cecb39156ef10df8fd75bdb22767e50a5ae13d657ee80407afb8aa1084398",
+      "current": "f02cecb39156ef10df8fd75bdb22767e50a5ae13d657ee80407afb8aa1084398",
+      "unchanged": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "file": "packages/cruise/app-service.js",
+      "baseline": "f14e05dc686ea01e439f184fb030b5939b48cc73d8a855404d3687580a3cc1c1",
+      "current": "f14e05dc686ea01e439f184fb030b5939b48cc73d8a855404d3687580a3cc1c1",
+      "unchanged": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "file": "packages/functional/app-service.js",
+      "baseline": "5216ac9ee52122f490c0e4d83a9e70a37fe7bd6279f494cea5420aee1a967432",
+      "current": "5216ac9ee52122f490c0e4d83a9e70a37fe7bd6279f494cea5420aee1a967432",
+      "unchanged": true
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "file": "packageMid/app-service.js",
+      "baseline": "a8de9bc9321feb9223ffb7d987f70b0bb1f97db25254172c87d4cc3a7c781a36",
+      "current": "a8de9bc9321feb9223ffb7d987f70b0bb1f97db25254172c87d4cc3a7c781a36",
+      "unchanged": true
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "file": "packageRecorder/app-service.js",
+      "baseline": "953f75c58fc6cc1ce110f1152d62e86394f7cf1fd2a9febcee570a80f9bfa0f4",
+      "current": "953f75c58fc6cc1ce110f1152d62e86394f7cf1fd2a9febcee570a80f9bfa0f4",
+      "unchanged": true
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "file": "packageSuxiaotuan/app-service.js",
+      "baseline": "7f40792afc74084d09a4708734341aed799e438d093b566a158dbb0cab3daa8c",
+      "current": "7f40792afc74084d09a4708734341aed799e438d093b566a158dbb0cab3daa8c",
+      "unchanged": true
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "file": "__wx__/app-service.js",
+      "baseline": "63738a4d0c6cba933954c37532c74c55d00e33667988b2acf1f6c90c674e018a",
+      "current": "63738a4d0c6cba933954c37532c74c55d00e33667988b2acf1f6c90c674e018a",
+      "unchanged": true
+    },
+    {
+      "appid": "wx73247c7819d61796",
+      "file": "__wx__/app-service.js",
+      "baseline": "553d377e8d85bfcb4efbd137df47b061d0c121fb1aa3657ce82bf1bc6883b364",
+      "current": "553d377e8d85bfcb4efbd137df47b061d0c121fb1aa3657ce82bf1bc6883b364",
+      "unchanged": true
+    },
+    {
+      "appid": "wx799d4d93a341b368",
+      "file": "pages/travel/app-service.js",
+      "baseline": "f185985f04013e69411d6b41a42140b990ee226c2ef7af1c681f6f19343afb94",
+      "current": "f185985f04013e69411d6b41a42140b990ee226c2ef7af1c681f6f19343afb94",
+      "unchanged": true
+    },
+    {
+      "appid": "wx7bb576902363f4ff",
+      "file": "pages/security/app-service.js",
+      "baseline": "6ada8ed6633c1fae146cdc964d85d4deff235c8b1f28005df33f455b0170ac3f",
+      "current": "6ada8ed6633c1fae146cdc964d85d4deff235c8b1f28005df33f455b0170ac3f",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "pages/order_center/detail/app-service.js",
+      "baseline": "b33c7e4255b1919478e0c9def03f1b79c159a2c5c1f20873e6ec08f3c9a1a7cc",
+      "current": "b33c7e4255b1919478e0c9def03f1b79c159a2c5c1f20873e6ec08f3c9a1a7cc",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "pages/order_center/list/app-service.js",
+      "baseline": "a689b08cc71396f096d0d801222f9cf20bc648302def0405701339b04a044cc6",
+      "current": "a689b08cc71396f096d0d801222f9cf20bc648302def0405701339b04a044cc6",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "pages/order_center/shared-async/app-service.js",
+      "baseline": "9bc72dc18ae8223445c47dcf335727868fd50e19f6edf66bba0de21045610685",
+      "current": "9bc72dc18ae8223445c47dcf335727868fd50e19f6edf66bba0de21045610685",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "pages/content/app-service.js",
+      "baseline": "ee9d8924affb027b4e199d8bf2defb4b482ce37e8b6b0f8b2bd0d4a9bdef4a01",
+      "current": "ee9d8924affb027b4e199d8bf2defb4b482ce37e8b6b0f8b2bd0d4a9bdef4a01",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "pages/common-components-2/app-service.js",
+      "baseline": "72d7788dc982d9cf9de727aa8358f47c543ffe06ef8590bd906f14e628afc689",
+      "current": "72d7788dc982d9cf9de727aa8358f47c543ffe06ef8590bd906f14e628afc689",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "pages/hourly_lbs/app-service.js",
+      "baseline": "b5031a3033f445a097bb2c31e479e2faf1a98f3c66482032d99a2e81fc3b5622",
+      "current": "b5031a3033f445a097bb2c31e479e2faf1a98f3c66482032d99a2e81fc3b5622",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "pages/common-js-lib/app-service.js",
+      "baseline": "597bbdfb6d7ed61462005b7970cb56644d71ad68490a86043b7d7e952a8150a7",
+      "current": "597bbdfb6d7ed61462005b7970cb56644d71ad68490a86043b7d7e952a8150a7",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "pages/jdwebm/app-service.js",
+      "baseline": "31925b3dac89a10c3b1d28c6132a211ef82ff7532f6f815a45553bf670fd3bc3",
+      "current": "31925b3dac89a10c3b1d28c6132a211ef82ff7532f6f815a45553bf670fd3bc3",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "__wx__/app-service.js",
+      "baseline": "ddfa39b222ca508947a1420ee69d2faf42f2312b674c4d19bef589868fd3dafc",
+      "current": "ddfa39b222ca508947a1420ee69d2faf42f2312b674c4d19bef589868fd3dafc",
+      "unchanged": true
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "file": "asyncPackages/hotStartup/app-service.js",
+      "baseline": "79813eab6a27c023fb00c26c6f4cb60117fce6e0d3fa29aacc8022f69a56344a",
+      "current": "79813eab6a27c023fb00c26c6f4cb60117fce6e0d3fa29aacc8022f69a56344a",
+      "unchanged": true
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "file": "asyncPackages/hotStartupSecond/app-service.js",
+      "baseline": "48762c2ca6278d1846e779c68f38ddbed09f4b1bc53ad22192029dcc251981bc",
+      "current": "48762c2ca6278d1846e779c68f38ddbed09f4b1bc53ad22192029dcc251981bc",
+      "unchanged": true
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "file": "asyncPackages/coldStartup/app-service.js",
+      "baseline": "d99a2d84ad01996df258d631c755ae9a9050540797b598528b8c716ea58e21b6",
+      "current": "d99a2d84ad01996df258d631c755ae9a9050540797b598528b8c716ea58e21b6",
+      "unchanged": true
+    },
+    {
+      "appid": "wx9df7443125e6f01a",
+      "file": "subPages/post/app-service.js",
+      "baseline": "799a6efb0fdb2f7d4df8dda7bf619b45378aa35924219a454a92bedbd54bc9fe",
+      "current": "799a6efb0fdb2f7d4df8dda7bf619b45378aa35924219a454a92bedbd54bc9fe",
+      "unchanged": true
+    },
+    {
+      "appid": "wxb8c24a764d1e1e6d",
+      "file": "pages/jdwebm/app-service.js",
+      "baseline": "36e02b752aaa571e89dbf61fcafaf925f7ce7c948df73fd585d1af7ebc74bc75",
+      "current": "36e02b752aaa571e89dbf61fcafaf925f7ce7c948df73fd585d1af7ebc74bc75",
+      "unchanged": true
+    },
+    {
+      "appid": "wxca1fe42a16552094",
+      "file": "async-lib/app-service.js",
+      "baseline": "207c3c95c1ae7e76c3f84feeccbdef75e6c2c69259417eca57dfe39510821bc0",
+      "current": "207c3c95c1ae7e76c3f84feeccbdef75e6c2c69259417eca57dfe39510821bc0",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "gnc/app-service.js",
+      "baseline": "47c2be45071fa7ab81aec1ecbab9110633a6ebcd87abd43e819d7ce9a4bf19b2",
+      "current": "47c2be45071fa7ab81aec1ecbab9110633a6ebcd87abd43e819d7ce9a4bf19b2",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "waimai-mt-sub-101/app-service.js",
+      "baseline": "8b18e3428bcb6ecb34f76aef62e61ffa72facbec548bc8cb70742ba62413c907",
+      "current": "8b18e3428bcb6ecb34f76aef62e61ffa72facbec548bc8cb70742ba62413c907",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "mobikeDynamic/app-service.js",
+      "baseline": "701b42c761dd9483985acf7bf81380b68ad3b47b3b243a564cafe6012bca30da",
+      "current": "701b42c761dd9483985acf7bf81380b68ad3b47b3b243a564cafe6012bca30da",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "mobike/app-service.js",
+      "baseline": "2ff550f91693291dcc6f21efd7c70aaeb4b85edf72f441998c7e306d6e18d350",
+      "current": "2ff550f91693291dcc6f21efd7c70aaeb4b85edf72f441998c7e306d6e18d350",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "zhenguo/app-service.js",
+      "baseline": "77f2148cf017c4daeacbc013ad64ee17fc9711a58712c8e2524ab5f4fb6d237f",
+      "current": "77f2148cf017c4daeacbc013ad64ee17fc9711a58712c8e2524ab5f4fb6d237f",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "zhenguo-component-filter/app-service.js",
+      "baseline": "244eee2d2752ff1ee6debd4a451b7187dbdf14563ea2027541a3a252e46dc586",
+      "current": "244eee2d2752ff1ee6debd4a451b7187dbdf14563ea2027541a3a252e46dc586",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "zhenguo-component-product/app-service.js",
+      "baseline": "b4d53f1f05d0dc2c15efb717a3731b8611dc904f58f35105b8e4ece48a71887c",
+      "current": "b4d53f1f05d0dc2c15efb717a3731b8611dc904f58f35105b8e4ece48a71887c",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "zhenguo-component-booking/app-service.js",
+      "baseline": "d64585a77bac03208b0204ff7916121fd111c70eaa0139c2f2710116ef71870c",
+      "current": "d64585a77bac03208b0204ff7916121fd111c70eaa0139c2f2710116ef71870c",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "waimai-mt-sub-1/app-service.js",
+      "baseline": "097108ce477491e69c2d39cdd0f16080d22d1abf94b2891dcc7044880a68bc32",
+      "current": "097108ce477491e69c2d39cdd0f16080d22d1abf94b2891dcc7044880a68bc32",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "sub_medicine4/app-service.js",
+      "baseline": "b5da3660b0c067aeb692fe00bb6f52f8eac180ff66c4fa1a10087f62c12c0c67",
+      "current": "b5da3660b0c067aeb692fe00bb6f52f8eac180ff66c4fa1a10087f62c12c0c67",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "sgmsc-sub-main/app-service.js",
+      "baseline": "8557d6e5bea8ca0b3b05b17422bfdccca6bca3436672d18730d6de159b683935",
+      "current": "8557d6e5bea8ca0b3b05b17422bfdccca6bca3436672d18730d6de159b683935",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "sgmsc-sub-1/app-service.js",
+      "baseline": "d9de58f2549b964d4dc5dd4f415a18dfff2f6e0675081f054c3bd206a1c691ea",
+      "current": "d9de58f2549b964d4dc5dd4f415a18dfff2f6e0675081f054c3bd206a1c691ea",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "sgmsc-sub-2/app-service.js",
+      "baseline": "616e4b1c46362311673f7f600ff374445950d08699d1e0ff100823ce9e38ce9f",
+      "current": "616e4b1c46362311673f7f600ff374445950d08699d1e0ff100823ce9e38ce9f",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "sgmsc-sub-3/app-service.js",
+      "baseline": "df883dc6c424fb46cf39abf310151c817dd5f8e2b567dc462d34424a634fde1c",
+      "current": "df883dc6c424fb46cf39abf310151c817dd5f8e2b567dc462d34424a634fde1c",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "sgmsc-sub-5/app-service.js",
+      "baseline": "0a359953795272f54a12908f0fd7692c573c66a9583de9672ee8df24066e5c66",
+      "current": "0a359953795272f54a12908f0fd7692c573c66a9583de9672ee8df24066e5c66",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "sgmsc-sub-6/app-service.js",
+      "baseline": "917850a662bcf5f52c66a8539772e5dc51b02c458d9b854d3bf91dfc14082a16",
+      "current": "917850a662bcf5f52c66a8539772e5dc51b02c458d9b854d3bf91dfc14082a16",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "hotel-list-sub-packages/app-service.js",
+      "baseline": "d886c2924e8b19ee516ef4f0aa29c5c056e6751f35d3fd08cd6bcc1d6699a035",
+      "current": "d886c2924e8b19ee516ef4f0aa29c5c056e6751f35d3fd08cd6bcc1d6699a035",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "hotel-poi-list/app-service.js",
+      "baseline": "4e70dc978adb25aecb25f2159f5ca4147cbe7b5beda09bca58c2655485da7e94",
+      "current": "4e70dc978adb25aecb25f2159f5ca4147cbe7b5beda09bca58c2655485da7e94",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "hotel-common/app-service.js",
+      "baseline": "8fb3280cb2779ffd71718faaf3c2535d7fd11b94eb4136a86ec2960fa775dae8",
+      "current": "8fb3280cb2779ffd71718faaf3c2535d7fd11b94eb4136a86ec2960fa775dae8",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "gc/app-service.js",
+      "baseline": "7a418c6b0b2da67cd414aa2c316ec967a6a2b5c94af5b80e75a3d6e768f5b22b",
+      "current": "7a418c6b0b2da67cd414aa2c316ec967a6a2b5c94af5b80e75a3d6e768f5b22b",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "pepper/app-service.js",
+      "baseline": "2f337448132227915cb0bce3c2ab65fd976372a6ba35803c943d20342d924344",
+      "current": "2f337448132227915cb0bce3c2ab65fd976372a6ba35803c943d20342d924344",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "mc-one-base/app-service.js",
+      "baseline": "114c1a1d21b0ca15c6777297753e99feeec6e4941d996a19652c900b137f233d",
+      "current": "114c1a1d21b0ca15c6777297753e99feeec6e4941d996a19652c900b137f233d",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/asyncSub/package3/app-service.js",
+      "baseline": "5f77846c8082ec2dbf902c7ccc57597c7b61872fb9cb297879e3abe831bf1850",
+      "current": "5f77846c8082ec2dbf902c7ccc57597c7b61872fb9cb297879e3abe831bf1850",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/asyncSub/zhuque/app-service.js",
+      "baseline": "9a65b75d178ef333a5b746f269a54ec0d4ea53fcaaf73cd1ecfeea22b02b701f",
+      "current": "9a65b75d178ef333a5b746f269a54ec0d4ea53fcaaf73cd1ecfeea22b02b701f",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/asyncSub/mqtt/app-service.js",
+      "baseline": "7da3d71e0535bd63b0dc13b4e6b29fe817cb9c1779f7480d59cc11ae98a36f24",
+      "current": "7da3d71e0535bd63b0dc13b4e6b29fe817cb9c1779f7480d59cc11ae98a36f24",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/goodShopping/app-service.js",
+      "baseline": "91718b4200c4aaae24a0623477d19ded6bf2eb7018a8d5c7ea714e789e3b46b7",
+      "current": "91718b4200c4aaae24a0623477d19ded6bf2eb7018a8d5c7ea714e789e3b46b7",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/checkout/app-service.js",
+      "baseline": "427c93f3dc5111ec7e8674b0c648140bc19f8d1860a8889208e2420527c19764",
+      "current": "427c93f3dc5111ec7e8674b0c648140bc19f8d1860a8889208e2420527c19764",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/public/app-service.js",
+      "baseline": "a968480d63e65ba0ed070a6fe508b083aedad21f9733023fbe9055224ccb3f40",
+      "current": "a968480d63e65ba0ed070a6fe508b083aedad21f9733023fbe9055224ccb3f40",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/list/app-service.js",
+      "baseline": "293e9bacb9919ee8947520345cefa7d18a1250b998b422b7b6018d9945ab1908",
+      "current": "293e9bacb9919ee8947520345cefa7d18a1250b998b422b7b6018d9945ab1908",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/microProductGoodShop/app-service.js",
+      "baseline": "d9ef16b2217dafafc92d1d818635cb9201f6b6bd72d534ecdd2d017253c39330",
+      "current": "d9ef16b2217dafafc92d1d818635cb9201f6b6bd72d534ecdd2d017253c39330",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/microProductdetail/app-service.js",
+      "baseline": "13b1f528b9fa300d348f38ceb426db6081cd97226b9c5f017bb21e4326c93274",
+      "current": "13b1f528b9fa300d348f38ceb426db6081cd97226b9c5f017bb21e4326c93274",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/gDiamond/app-service.js",
+      "baseline": "7032d9d5e889a1da7368dfc2c8675b8b138dce1447a925355b5cfadb86d8ee99",
+      "current": "7032d9d5e889a1da7368dfc2c8675b8b138dce1447a925355b5cfadb86d8ee99",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/address/app-service.js",
+      "baseline": "dc7945edc8b464dd7b40ffc9c7d08fe3d040a5c7e270d3fbf3672aa430a75ace",
+      "current": "dc7945edc8b464dd7b40ffc9c7d08fe3d040a5c7e270d3fbf3672aa430a75ace",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/debugger/app-service.js",
+      "baseline": "d0d49a3a5bfdd35001339f819ef03fc16421bcb5daa8290e0f8ac0af8452e53d",
+      "current": "d0d49a3a5bfdd35001339f819ef03fc16421bcb5daa8290e0f8ac0af8452e53d",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/tmp/app-service.js",
+      "baseline": "77c3893737516f710d104fdd2ba23faef766772a724b59615115a645dd9e8829",
+      "current": "77c3893737516f710d104fdd2ba23faef766772a724b59615115a645dd9e8829",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/userEducation/app-service.js",
+      "baseline": "7cebe7f0e55e52ea201533d9e56cb72b8f8f82667e348de86108f109604bd559",
+      "current": "7cebe7f0e55e52ea201533d9e56cb72b8f8f82667e348de86108f109604bd559",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/customer/app-service.js",
+      "baseline": "631fd552c700f09893dc60416626e3f8e67182de4c947c426687e14543c52955",
+      "current": "631fd552c700f09893dc60416626e3f8e67182de4c947c426687e14543c52955",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/livePlayer/app-service.js",
+      "baseline": "a3fe9a59ff1bf4e43808fcfdf0ee4c441e260e7301b8af2e3edc1bd98fde1a37",
+      "current": "a3fe9a59ff1bf4e43808fcfdf0ee4c441e260e7301b8af2e3edc1bd98fde1a37",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/robot/app-service.js",
+      "baseline": "6e949bf3e931e4eff3070853ee86bc3a185a3b7fc7cec9d7cb1f45ba431f76b0",
+      "current": "6e949bf3e931e4eff3070853ee86bc3a185a3b7fc7cec9d7cb1f45ba431f76b0",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/limitedSubsidy/app-service.js",
+      "baseline": "c072fe6894c504dc7e5ad284c46e155d527b41ed7eee370d7079b39d910e5167",
+      "current": "c072fe6894c504dc7e5ad284c46e155d527b41ed7eee370d7079b39d910e5167",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareAction/app-service.js",
+      "baseline": "0537fb6c60247c7cc33c742e00be8332df6bd88b58242df96fcb5938b795fb2a",
+      "current": "0537fb6c60247c7cc33c742e00be8332df6bd88b58242df96fcb5938b795fb2a",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/complaint/app-service.js",
+      "baseline": "ba2a14c5922a7555a0e293bd94cef472153ba909d0460ac6748aa9731069416e",
+      "current": "ba2a14c5922a7555a0e293bd94cef472153ba909d0460ac6748aa9731069416e",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/subBrowerTask/app-service.js",
+      "baseline": "1d7943b6740fab4f3a63ec6a4fde84b441be6a1f9dce61e4383d8076f4d92ed1",
+      "current": "1d7943b6740fab4f3a63ec6a4fde84b441be6a1f9dce61e4383d8076f4d92ed1",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/shareAct/app-service.js",
+      "baseline": "8a2084f0f41e17b7a3e7cc87d7064cddea1e0e818e51821b8c48df75df0861eb",
+      "current": "8a2084f0f41e17b7a3e7cc87d7064cddea1e0e818e51821b8c48df75df0861eb",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/redPackCoverTask/app-service.js",
+      "baseline": "a1f3cb078311829f91ab5382f1f598160f206ff103367f6b08cd931680a64919",
+      "current": "a1f3cb078311829f91ab5382f1f598160f206ff103367f6b08cd931680a64919",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/redPackCoverV2/app-service.js",
+      "baseline": "16678dca879953052cec06db9508b9c06f5a1396ea9a688491be7ab420ec76d3",
+      "current": "16678dca879953052cec06db9508b9c06f5a1396ea9a688491be7ab420ec76d3",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/redPackCoverQun/app-service.js",
+      "baseline": "1d31404c2b32e98b7c2362b5de910fab4a73b494ac8aa33a97e45a0983e85bc4",
+      "current": "1d31404c2b32e98b7c2362b5de910fab4a73b494ac8aa33a97e45a0983e85bc4",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/outlet/app-service.js",
+      "baseline": "fd4f2a1ed2dbfd4075da86cff29d54e235e95bf096593ccf4e394f901f534ca7",
+      "current": "fd4f2a1ed2dbfd4075da86cff29d54e235e95bf096593ccf4e394f901f534ca7",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/liveAsync/app-service.js",
+      "baseline": "83e7a56a28eea58cc0731f576bbf1efb33fceade8b6b43e6417232ba7326d12d",
+      "current": "83e7a56a28eea58cc0731f576bbf1efb33fceade8b6b43e6417232ba7326d12d",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/candy/app-service.js",
+      "baseline": "23d04b930ba57ce0c8134d3bb5a2724417553ae0b192bbc9a81b32a4e72d929e",
+      "current": "23d04b930ba57ce0c8134d3bb5a2724417553ae0b192bbc9a81b32a4e72d929e",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/inviteEarnV2/app-service.js",
+      "baseline": "d3f4f2d3e68e87057d8d7b1905cddf4ce3d3514f7f1fc7a66c074f7bec1b3b41",
+      "current": "d3f4f2d3e68e87057d8d7b1905cddf4ce3d3514f7f1fc7a66c074f7bec1b3b41",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/oldBringNewV2/app-service.js",
+      "baseline": "865d4ceb2c17b8bf29dbddbebb19dede0ffd676623d074eba13bece1e426717e",
+      "current": "865d4ceb2c17b8bf29dbddbebb19dede0ffd676623d074eba13bece1e426717e",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/groupWelfareCenter/app-service.js",
+      "baseline": "f14cacdc12cdd0b12b8ef09187a82aa6320e9c3f62e6c9c2688b5c5b64d82031",
+      "current": "f14cacdc12cdd0b12b8ef09187a82aa6320e9c3f62e6c9c2688b5c5b64d82031",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/communityBuy/app-service.js",
+      "baseline": "080e22445fb8f06efbe5b44b222c4b7bbb57362b7bc071008980fa184534b3fd",
+      "current": "080e22445fb8f06efbe5b44b222c4b7bbb57362b7bc071008980fa184534b3fd",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/cartShare/app-service.js",
+      "baseline": "5e66f345a415832d4ad18326bd3f360720b1f8b229b566f0217c736cc2aaaad6",
+      "current": "5e66f345a415832d4ad18326bd3f360720b1f8b229b566f0217c736cc2aaaad6",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "miniprogram_npm/@wxnpm/wx-img-clipper/app-service.js",
+      "baseline": "b4d22c254526e6e60f4c845c1bf6329ff7d1deecd054d88caac4778164dcf70e",
+      "current": "b4d22c254526e6e60f4c845c1bf6329ff7d1deecd054d88caac4778164dcf70e",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/jimei/app-service.js",
+      "baseline": "13e45060004fe5765d8f1aada7bdcf3e2072fefe0b8d6d8bc182b49c150c1b52",
+      "current": "13e45060004fe5765d8f1aada7bdcf3e2072fefe0b8d6d8bc182b49c150c1b52",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/wxk/app-service.js",
+      "baseline": "962ed2dc2e781e53d7ceaa854f861b19c320148eb909ecbfd9f65e1c47ab24ae",
+      "current": "962ed2dc2e781e53d7ceaa854f861b19c320148eb909ecbfd9f65e1c47ab24ae",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/gdTradeUnion/app-service.js",
+      "baseline": "f8d7e43dd056fc3f62a80785abb061bc9a119a2dab61665da3105f3f11cdcf2d",
+      "current": "f8d7e43dd056fc3f62a80785abb061bc9a119a2dab61665da3105f3f11cdcf2d",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/awardStepBack/app-service.js",
+      "baseline": "66119f323753ae279f255ea3892be7396db3cf484230002b6ee5121dad010d2b",
+      "current": "66119f323753ae279f255ea3892be7396db3cf484230002b6ee5121dad010d2b",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/posterLogin/app-service.js",
+      "baseline": "3b363449294f2a97baaa087a80755952efb773fef92472ed6a1996f35c95166c",
+      "current": "3b363449294f2a97baaa087a80755952efb773fef92472ed6a1996f35c95166c",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/fdsPage/app-service.js",
+      "baseline": "6bd0b79b398f30818b97ba88dfe3e125fdfbc679e2c411b9bd9df4bcd4e2358e",
+      "current": "6bd0b79b398f30818b97ba88dfe3e125fdfbc679e2c411b9bd9df4bcd4e2358e",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/faceDetect/app-service.js",
+      "baseline": "33a9a8bddb0a7166778c1612f6f1330f851e0ec63bff81a90515f83c3e32d79f",
+      "current": "33a9a8bddb0a7166778c1612f6f1330f851e0ec63bff81a90515f83c3e32d79f",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/myAssets/app-service.js",
+      "baseline": "7a6f564faf7696dd58cfaf037364dd2122463cb42fba2aabd128fda2853cbaa1",
+      "current": "7a6f564faf7696dd58cfaf037364dd2122463cb42fba2aabd128fda2853cbaa1",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/shareGetCoupon/app-service.js",
+      "baseline": "36689554600ab9e14d67eeecb44ec27db0198e161716dd84fa19dd117e132336",
+      "current": "36689554600ab9e14d67eeecb44ec27db0198e161716dd84fa19dd117e132336",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/productWish/app-service.js",
+      "baseline": "861b6ee7a11314bb5c28e6a1d8552c2ab1e2422d15f20156af18b0916d5ac4bc",
+      "current": "861b6ee7a11314bb5c28e6a1d8552c2ab1e2422d15f20156af18b0916d5ac4bc",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/main/app-service.js",
+      "baseline": "3fb57a29fcc5aee73ebbec8ea4f86598f46db22b7eeaa597eb2f7415dcf17792",
+      "current": "3fb57a29fcc5aee73ebbec8ea4f86598f46db22b7eeaa597eb2f7415dcf17792",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/goodSaveMoney/app-service.js",
+      "baseline": "6c915acac2f1f3754959b026fe2ce4dde445b78506c694a2c7891ece8c36ed7f",
+      "current": "6c915acac2f1f3754959b026fe2ce4dde445b78506c694a2c7891ece8c36ed7f",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/carbonPlatform/app-service.js",
+      "baseline": "71207436b699c6972e69852ee7d1df237cb7871c243a4d96669ec1cc411cb55d",
+      "current": "71207436b699c6972e69852ee7d1df237cb7871c243a4d96669ec1cc411cb55d",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/studentVerify/app-service.js",
+      "baseline": "d807910918ccf559ff719fd892491a0a649bd75b422151f8322500b016a52c25",
+      "current": "d807910918ccf559ff719fd892491a0a649bd75b422151f8322500b016a52c25",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/present/app-service.js",
+      "baseline": "0d291a5fd56bb9dc725048e4bf88f7a537901be251b64ea49165ad4e71e02e7b",
+      "current": "0d291a5fd56bb9dc725048e4bf88f7a537901be251b64ea49165ad4e71e02e7b",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/aftersale/app-service.js",
+      "baseline": "752f51df7fe60d3e20c83cc307de5b5f6dd10fe0684ca963b321559700610680",
+      "current": "752f51df7fe60d3e20c83cc307de5b5f6dd10fe0684ca963b321559700610680",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/multiTrigger/app-service.js",
+      "baseline": "1669947b06c9d19e9d4e3e543f98318dfe414eb0c5ae9c338b6e2d20376c1ebc",
+      "current": "1669947b06c9d19e9d4e3e543f98318dfe414eb0c5ae9c338b6e2d20376c1ebc",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/surprice/app-service.js",
+      "baseline": "e2fcf6e91af20881db40f81d85c9600c43b08b9acb0d42583ce59db011c78691",
+      "current": "e2fcf6e91af20881db40f81d85c9600c43b08b9acb0d42583ce59db011c78691",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/productDetailAsync/app-service.js",
+      "baseline": "37f7e643dae4001ff381d89bdf001d59a8a86dde988ded125a7c713fac46e6a4",
+      "current": "37f7e643dae4001ff381d89bdf001d59a8a86dde988ded125a7c713fac46e6a4",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "skills/app-service.js",
+      "baseline": "82075a434b40118c9fb97b7a28838166d7e9b39b008de5d16fa580db8eba52ff",
+      "current": "82075a434b40118c9fb97b7a28838166d7e9b39b008de5d16fa580db8eba52ff",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "independent/app-service.js",
+      "baseline": "86106c21643912b297adf006df53c4f49faf0f16b377be92b88667346dc9118f",
+      "current": "86106c21643912b297adf006df53c4f49faf0f16b377be92b88667346dc9118f",
+      "unchanged": true
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "file": "pages/focus_service/app-service.js",
+      "baseline": "29377a0d6b2b0f179a657940f5b94e07ec7ac7f8523a3c82069f0df37d367b40",
+      "current": "29377a0d6b2b0f179a657940f5b94e07ec7ac7f8523a3c82069f0df37d367b40",
+      "unchanged": true
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "file": "pages/help_home/app-service.js",
+      "baseline": "abe73f155ed78e3335e2437986384bdc18d96ba06fa6301424e1a6cae883387d",
+      "current": "abe73f155ed78e3335e2437986384bdc18d96ba06fa6301424e1a6cae883387d",
+      "unchanged": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "file": "app-service.js",
+      "baseline": "08e42e6bbcd7e92c2a9b0931537e51b4bcb51515b802ba1d6fa57908af8b1d15",
+      "current": "08e42e6bbcd7e92c2a9b0931537e51b4bcb51515b802ba1d6fa57908af8b1d15",
+      "unchanged": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "file": "pintuan-order/app-service.js",
+      "baseline": "e541744b6359a677557e7187be88ff298bd6bcb47a4a91b3375bd12d03dc39e8",
+      "current": "e541744b6359a677557e7187be88ff298bd6bcb47a4a91b3375bd12d03dc39e8",
+      "unchanged": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "file": "pages-pintuan/app-service.js",
+      "baseline": "d8cd14ca2cbb9e516207cee514bc04a080252d5dda7c9e836c94081c4ac556d4",
+      "current": "d8cd14ca2cbb9e516207cee514bc04a080252d5dda7c9e836c94081c4ac556d4",
+      "unchanged": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "file": "elecheck/app-service.js",
+      "baseline": "dee202c93496898398321e524f7cf7a6b530771870ff6ec4dab3ddb4e1d28a07",
+      "current": "dee202c93496898398321e524f7cf7a6b530771870ff6ec4dab3ddb4e1d28a07",
+      "unchanged": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "file": "ele-order-detail/app-service.js",
+      "baseline": "de5036c31f934a9f6aff9142ca11ff99010cf2dfd5b66fd7dcb8bad22d7e759b",
+      "current": "de5036c31f934a9f6aff9142ca11ff99010cf2dfd5b66fd7dcb8bad22d7e759b",
+      "unchanged": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "file": "ele-cmp/app-service.js",
+      "baseline": "762ff6142130410b4a0646934dcd30cb7f32994ab03b6bc54ed5a6d5421c0b85",
+      "current": "762ff6142130410b4a0646934dcd30cb7f32994ab03b6bc54ed5a6d5421c0b85",
+      "unchanged": true
+    }
+  ],
+  "regression": {
+    "files": 5,
+    "tests": 33,
+    "failed": 0,
+    "skipped": 0
+  },
+  "boundary": "业务 code API 仍按安排后接；未生成凭据、伪造 Page/Widget/常量/数据或消费 Promise 拒绝。"
+}

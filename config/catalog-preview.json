@@ -94,6 +94,16 @@
               "to": "define(\"hotel-poi-list/npm/_nibfe/mc-one-react-native/react-native/MRNComponents/ActivityIndicator/index.js\",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){\n\"use strict\";var __wxaHotelRuntime=require(\"../../../../../../../npm/@mtfe/mt-weapp-api/dist/index.js\").getWx(\"hotel\",{privacyMode:!0});require(\"../../../../../../../mc-one-base-skyline/max-mini-sdk/max-mini-sdk.js\").init(__wxaHotelRuntime);var t=__wxaHotelRuntime.maxRuntime.reactCompHelper;"
             }
           ]
+        },
+        {
+          "file": "zhenguo/app-service.js",
+          "sha256": "77f2148cf017c4daeacbc013ad64ee17fc9711a58712c8e2524ab5f4fb6d237f",
+          "replacements": [
+            {
+              "from": "\n\"use strict\";exports.__esModule=!0,exports.default=void 0;var e,t=Object.defineProperty,n=new(e=function(){function e(){}return e.prototype.init=function(e,t,n,i,o){this.minaName=e.minaName,this.rcfToken=e.rcfToken,this.sdks=t,this.systemInfo=n,this.page=i,this.component=o},e}(),t(e,\"name\",{value:\"H5Dependence\",configurable:!0}));exports.default=n;\n",
+              "to": "\n\"use strict\";exports.__esModule=!0,exports.default=void 0;var e,t=Object.defineProperty,n=new(e=function(){function e(){}return e.prototype.init=function(e,t,n,i,o){this.minaName=e.minaName,this.rcfToken=e.rcfToken,this.sdks=t,this.systemInfo=n,this.page=i,this.component=o},e}(),t(e,\"name\",{value:\"H5Dependence\",configurable:!0}));exports.default=n;require(\"../core/auth.js\");var __wxaZhenguoSDK=require(\"../npm/sdk.js\"),__wxaZhenguoApp=getApp();n.init({minaName:\"wxapp-zhenguo\",rcfToken:require(\"../helpers/rcf.js\").getPerfToken()},{perf:__wxaZhenguoSDK.metrics,lx:__wxaZhenguoSDK.lx,accountSDK:__wxaZhenguoApp.$zhenguo.loginSdk,citySDK:__wxaZhenguoApp.citySDK,owl:__wxaZhenguoSDK.owl,finger:__wxaZhenguoApp.finger,event:__wxaZhenguoSDK.event},null,__wxaZhenguoSDK.metricsPage);\n"
+            }
+          ]
         }
       ]
     },

@@ -129,6 +129,8 @@ WXA_CHROME=/path/to/chrome WXA_CATALOG_URL=http://localhost:3000 node scripts/ch
 
 对只有 `undefined` / `null` 的 Promise 异常，可加 `WXA_ASYNC_STACKS=1`。脚本使用 Chromium CDP 捕获原生异步调用栈，保存到每个加载单元的 `browserExceptions`，包括触发位置、行列和 Promise 父调用链；不改写 `Promise.then`，不消费或隐藏拒绝。诊断结果依然按原来的异常规则判定失败。
 
+导航或注入完成后默认观察 3000ms，可用 `WXA_OBSERVATION_MS=6000` 延长到 6 秒（允许 250–60000ms）。每项报告保存实际观察起止时间；浏览器 pageerror 和服务层捕获的运行错误均使该项失败。有限观察窗口无法证明后续账号、数据或交易流程成功，旧报告的 250ms 结果也不能视为长期无异常。
+
 小游戏使用独立的 `GameServer` 与官方 `WAGame.js`，保留 SDK 模块缓存和分包任务。工作台可直接切换四个小游戏，导入目录有 `wxa.game.json` 时，`wxa-runner dev <目录>` 也会自动识别。不会生成假的 App/Page 项目。小游戏诊断入口显示实际加载错误，画面内保留网络流量按钮。
 
 ```sh
@@ -142,4 +144,4 @@ WXA_CHROME=/path/to/chrome WXA_CATALOG_URL=http://localhost:3000 node scripts/ch
 
 逐项实际画面、剩余阻塞和处理路径见 [小游戏记录](../reports/catalog/GAMES.md)；小程序的失败单元及建议见 [加载失败记录](../reports/catalog/FAILURES.md)。小游戏的开发者入口为加载诊断与流量面板，尚不支持小程序专用的页面树检查器、热更新和 setup 注入。
 
-当前 50 项未解决问题、4 项新增修复及本轮 264 单元复测见 [最新修复报告](../reports/catalog/LOADING_REPAIRS_4.md)；上一轮 1512 单元全量巡检及旧 128 项方案均保留为历史快照。
+当前 50 项的逐项源码、真实响应、6 秒复测及民宿初始化部分修复见 [最新排查报告](../reports/catalog/LOADING_REPAIRS_5.md)。[前一轮报告](../reports/catalog/LOADING_REPAIRS_4.md)记录 4 项修复和 264 单元复测；更早的 1512 单元巡检及旧 128 项方案均保留为历史快照。

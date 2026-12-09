@@ -9,6 +9,9 @@ const catalog = JSON.parse(fs.readFileSync(catalogFile, 'utf8'));
 const output = path.resolve(process.env.WXA_CATALOG_OUTPUT || 'logs/catalog/apps');
 const startupOnly = process.env.WXA_STARTUP_ONLY === '1';
 const asyncStacks = process.env.WXA_ASYNC_STACKS === '1';
+const observationMs = Number(process.env.WXA_OBSERVATION_MS ?? 3000);
+if (!Number.isSafeInteger(observationMs) || observationMs < 250 || observationMs > 60000)
+  throw new Error('WXA_OBSERVATION_MS 必须是 250–60000 毫秒的整数');
 const packageFilter = process.env.WXA_PACKAGE_FILTER && new RegExp(process.env.WXA_PACKAGE_FILTER);
 const selectionFile = process.env.WXA_FAILURES_FILE;
 const selected = selectionFile && JSON.parse(fs.readFileSync(selectionFile, 'utf8')).failures;
@@ -138,6 +141,7 @@ try {
         '每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。',
       packageFilter: process.env.WXA_PACKAGE_FILTER || null,
       selectionFile: selectionFile || null,
+      observationMs,
       packages: []
     };
     if (app.state !== 'ready') {
@@ -252,10 +256,10 @@ try {
                     root
                   );
               }
-              await page.waitForTimeout(250);
+              row.observationStartedAt = new Date().toISOString();
+              await page.waitForTimeout(observationMs);
+              row.observationCompletedAt = new Date().toISOString();
               row.after = await inspect(page);
-              row.pageErrors = opened.errors;
-              row.browserExceptions = opened.browserExceptions;
               const registration = await page.evaluate(
                 ({ routes, target }) => {
                   const win = window.__wxaHost.serviceWindow();
@@ -288,13 +292,16 @@ try {
               row.registrationFrameworks = registration.frameworks;
               row.targetFrameworkMatches = registration.targetFrameworkMatches;
               row.missingRegistrations = routes.filter(route => !row.registered.includes(route));
+              row.pageErrors = [...opened.errors];
+              row.browserExceptions = opened.browserExceptions && [...opened.browserExceptions];
               row.passed =
                 row.after.loaded.includes(file) &&
                 row.targetFrameworkMatches &&
                 !row.missingRegistrations.length &&
                 !row.navigation?.errMsg?.includes(':fail') &&
                 !row.injection?.errMsg?.includes(':fail') &&
-                !row.pageErrors.length;
+                !row.pageErrors.length &&
+                !row.after.runtimeErrors.length;
             } catch (error) {
               row.error = redact(error.message);
               row.pageErrors = error.pageErrors;
