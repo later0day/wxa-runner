@@ -83,6 +83,9 @@ importers:
       '@open-wxa/wxa-runner-extractor':
         specifier: workspace:*
         version: link:../extractor
+      acorn:
+        specifier: 8.19.0
+        version: 8.19.0
       '@vercel/detect-agent':
         specifier: ^1.2.7
         version: 1.2.7

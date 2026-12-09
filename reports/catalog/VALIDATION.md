@@ -1,5 +1,7 @@
 # 0.11 恢复基线的验证证据
 
+最新运行器加载修复与 1,512 单元复测见 [LOADING_REPAIRS.md](LOADING_REPAIRS.md)。下文保留原始基线，不代表本轮当前结果。
+
 以下保留 HTTP-only 前的完整历史基线。当前部署、1,152 项回归和原 128 项失败复测见 [HTTP_ONLY.md](HTTP_ONLY.md) 与 [最新验证数据](http-only/validation.json)。
 
 2026-12-09，固定入口 [业务工作台](http://localhost:3000/)，由已启用的 wxa-miniapp-preview.service 常驻运行，最后检查 HTTP 200。

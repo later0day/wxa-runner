@@ -587,7 +587,12 @@ export class Host implements HostApi {
               const win = context.from === 'service' ? this.serviceWindow() : this.pages.get(context.webviewId)?.win;
               if (!win) throw new Error('发布包的运行上下文尚未就绪');
               const compiled = this.info.wxConfig.__wxaCompiled;
-              injectCompiledPackages(win, roots, context.from === 'service' ? compiled.serviceFiles : compiled.frameFiles);
+              injectCompiledPackages(
+                win,
+                roots,
+                context.from === 'service' ? compiled.serviceFiles : compiled.frameFiles,
+                context.from === 'service'
+              );
             }
           : undefined
       }),

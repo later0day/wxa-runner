@@ -1,0 +1,2378 @@
+{
+  "scope": "18 pageerror failures additional to original 128; no result promoted into full audit snapshot",
+  "oldBuild": "e88a6ed",
+  "old": [
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "root": "packageJifen/",
+      "checkedAt": "2026-12-09T10:37:40.183Z",
+      "routes": 2,
+      "target": "packageJifen/pages/index/index",
+      "file": "packageJifen/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "推荐\n云店\nCE",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 3,
+          "path": "packageDream/pages/private/private",
+          "query": {
+            "hasLogin": "false",
+            "from": "%2FpackageJifen%2Fpages%2Findex%2Findex"
+          },
+          "frameName": "wxa-webview-3"
+        },
+        "loaded": [
+          "app-service.js",
+          "packageJifen/app-service.js",
+          "packageDream/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "隐私声明\n欢迎使用苏宁易购小程序\n小程序使用完全免费，在使用过程中会产生流量费，流量费标准请咨询当地运营商；当您成功注册成为苏宁易购会员后，您可凭苏宁易购会员账号登录苏宁集团旗下的多个交易平台，且无需另行注册账号。详细会员章程，您可参考： 《苏宁会员章程》 ；\n为了保障小程序的正常运行以及能够向您提供更全面的功能服务，我们将可能向系统申请以下权限：用户信息、地理位置、后台定位、录音功能、保存到相册、摄像头等。以上权限都是微信公开权限。\n详细隐私政策，您可参考： 《苏宁易购小程序隐私政策》 。\n不同意\n同意",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "packageJifen/pages/index/index",
+        "packageJifen/pages/record/record"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wx7bb576902363f4ff",
+      "name": "当当购物",
+      "root": "pages/getDeposit/",
+      "checkedAt": "2026-12-09T10:37:45.524Z",
+      "routes": 2,
+      "target": "pages/getDeposit/creditStatement",
+      "file": "pages/getDeposit/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "pages/getDeposit/creditStatement",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "pages/getDeposit/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "我的银铃铛\n0\n银铃铛流水\n全部\n收入\n支出\n近1年内没有任何流水变化哦~",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "pages/getDeposit/creditStatement",
+        "pages/getDeposit/getDeposit"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/qqmap/",
+      "checkedAt": "2026-12-09T10:37:51.395Z",
+      "routes": 1,
+      "target": "vipshop/asyncSub/qqmap/pages/index/index",
+      "file": "vipshop/asyncSub/qqmap/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/asyncSub/qqmap/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/asyncSub/qqmap/pages/index/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/package2/",
+      "checkedAt": "2026-12-09T10:37:51.394Z",
+      "routes": 1,
+      "target": "vipshop/asyncSub/package2/pages/index/index",
+      "file": "vipshop/asyncSub/package2/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/asyncSub/package2/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/asyncSub/package2/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "vipshop/asyncSub/package2/pages/index/index"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/smartMate/",
+      "checkedAt": "2026-12-09T10:37:51.396Z",
+      "routes": 1,
+      "target": "vipshop/asyncSub/smartMate/pages/index/index",
+      "file": "vipshop/asyncSub/smartMate/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/asyncSub/smartMate/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "vipshop/asyncSub/smartMate/pages/index/index"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/cart/",
+      "checkedAt": "2026-12-09T10:37:53.947Z",
+      "routes": 1,
+      "target": "vipshop/asyncSub/cart/pages/index/index",
+      "file": "vipshop/asyncSub/cart/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/asyncSub/cart/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/asyncSub/cart/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/asyncSub/cart/pages/index/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/common/",
+      "checkedAt": "2026-12-09T10:37:54.131Z",
+      "routes": 1,
+      "target": "vipshop/asyncSub/common/pages/index/index",
+      "file": "vipshop/asyncSub/common/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/asyncSub/common/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/asyncSub/common/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/asyncSub/common/pages/index/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/user/",
+      "checkedAt": "2026-12-09T10:37:54.212Z",
+      "routes": 16,
+      "target": "vipshop/user/pages/coinDetailList/coinDetailList",
+      "file": "vipshop/user/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 4,
+          "path": "vipshop/login/pages/loginWx/loginWx",
+          "query": {
+            "formRoute": "vipshop%2Fcoin%2Fpages%2FcoinDetailList%2FcoinDetailList",
+            "loginKey": "ESZS9"
+          },
+          "frameName": "wxa-webview-4"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/user/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js",
+          "vipshop/coin/app-service.js",
+          "vipshop/login/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "登录\n手机号登录\n账号密码登录",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/user/pages/coinDetailList/coinDetailList",
+        "vipshop/user/pages/myVipcoin/myVipcoin",
+        "vipshop/user/pages/myCoupon/myCoupon",
+        "vipshop/user/pages/vipcoinThaw/vipcoinThaw",
+        "vipshop/user/pages/order/landing/index",
+        "vipshop/user/pages/useracs/go_online_customer_service",
+        "vipshop/user/pages/userSign/userSign",
+        "vipshop/user/pages/saleRemind/index",
+        "vipshop/user/pages/userSetting/index",
+        "vipshop/user/pages/userManage/index",
+        "vipshop/user/pages/confirmLogout/index",
+        "vipshop/user/pages/aboutVip/index",
+        "vipshop/user/pages/privateSetting/index",
+        "vipshop/user/pages/programAdsSetting/index",
+        "vipshop/user/pages/userInfoPage/userInfoPage",
+        "vipshop/user/pages/changeNickNamePage/changeNickNamePage"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/order/",
+      "checkedAt": "2026-12-09T10:37:56.348Z",
+      "routes": 18,
+      "target": "vipshop/order/pages/combinepackageDetail/index",
+      "file": "vipshop/order/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/order/pages/combinepackageDetail/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/order/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js",
+          "vipshop/orderAsync/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "您的以下订单合并包裹发货，请留意。\n物流公司\n运单编号\n复制\n暂无订单\n找不到订单？试试查看帮助",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "vipshop/order/pages/combinepackageDetail/index",
+        "vipshop/order/pages/landing/index",
+        "vipshop/order/pages/cyclebuyCalendar/index",
+        "vipshop/order/pages/logisticsInfo/logisticsInfo",
+        "vipshop/order/pages/orderDetail/index",
+        "vipshop/order/pages/invoiceDetail/index",
+        "vipshop/order/pages/orderList/orderList",
+        "vipshop/order/pages/orderList/searchResult",
+        "vipshop/order/pages/orderList/searchPresentResult",
+        "vipshop/order/pages/orderListX/orderListX",
+        "vipshop/order/pages/orderSpecificList/orderSpecificList",
+        "vipshop/order/pages/applyRefund/index",
+        "vipshop/order/pages/cancelOrderSuccess/index",
+        "vipshop/order/pages/logisticsAppeal/index",
+        "vipshop/order/pages/logisticsAppealNew/logisticsAppealNew",
+        "vipshop/order/pages/inSuerOrder/inSuerOrderPage/inSuerOrderPage",
+        "vipshop/order/pages/distributionMethod/index",
+        "vipshop/order/pages/orderRecycleBin/index"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/reputation/",
+      "checkedAt": "2026-12-09T10:37:56.635Z",
+      "routes": 7,
+      "target": "vipshop/reputation/pages/orderReputation/orderReputation",
+      "file": "vipshop/reputation/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/reputation/pages/orderReputation/orderReputation",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/reputation/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js",
+          "vipshop/asyncSub/package2/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "现在抢购的小伙伴太多了\n重试",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "vipshop/reputation/pages/orderReputation/orderReputation",
+        "vipshop/reputation/pages/addOrderRepu/addOrderRepu",
+        "vipshop/reputation/pages/addOrderRepuSuccess/addOrderRepuSuccess",
+        "vipshop/reputation/pages/addOrderRepuList/addOrderRepuList",
+        "vipshop/reputation/pages/reputationDetail/reputationDetail",
+        "vipshop/reputation/pages/repuPhotoAlbum/index",
+        "vipshop/reputation/pages/repuFoldList/index"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/filterlist/",
+      "checkedAt": "2026-12-09T10:37:56.829Z",
+      "routes": 1,
+      "target": "vipshop/filterlist/pages/filter/index",
+      "file": "vipshop/filterlist/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/filterlist/pages/filter/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/filterlist/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "价格区间(元)\n最低价\n-\n最高价\n重 置\n确 认",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/filterlist/pages/filter/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/bindgzhGuide/",
+      "checkedAt": "2026-12-09T10:37:59.019Z",
+      "routes": 1,
+      "target": "vipshop/bindgzhGuide/pages/index",
+      "file": "vipshop/bindgzhGuide/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n食品\n洗护\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/bindgzhGuide/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/bindgzhGuide/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "登录唯品会帐号\n立即登录\n登录唯品会帐号\n抢30元优惠券\n天天剪羊毛\n每日领币\n打卡有奖\n努力加载中\n手机号登录/注册\n帐号密码登录",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/bindgzhGuide/pages/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/sharePrice/",
+      "checkedAt": "2026-12-09T10:37:59.290Z",
+      "routes": 1,
+      "target": "vipshop/sharePrice/pages/index",
+      "file": "vipshop/sharePrice/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/sharePrice/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/sharePrice/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "¥\n¥\n即将恢复",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/sharePrice/pages/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/inviteEarn/",
+      "checkedAt": "2026-12-09T10:37:59.379Z",
+      "routes": 2,
+      "target": "vipshop/inviteEarn/pages/inviteEarn/index",
+      "file": "vipshop/inviteEarn/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/inviteEarn/pages/inviteEarn/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/inviteEarn/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "活动规则\n每邀1人预计可赚\n¥\n68.36\n立即邀请\n立即邀请\n绘图区域\n绘图区域",
+        "visibleMedia": 2,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/inviteEarn/pages/inviteEarn/index",
+        "vipshop/inviteEarn/pages/inviteEarnOrder/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/subPage/",
+      "checkedAt": "2026-12-09T10:38:01.543Z",
+      "routes": 1,
+      "target": "vipshop/shareActivity/subPage/index",
+      "file": "vipshop/shareActivity/subPage/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n食品\n洗护\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/shareActivity/subPage/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/shareActivity/subPage/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/shareActivity/subPage/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/redPackCover/",
+      "checkedAt": "2026-12-09T10:38:01.832Z",
+      "routes": 1,
+      "target": "vipshop/shareActivity/redPackCover/pages/index",
+      "file": "vipshop/shareActivity/redPackCover/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/shareActivity/redPackCover/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/shareActivity/redPackCover/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "红包封面是什么？\n规则\n每人最多领个，当前已领个\n加载中\n1/1\n活动相关疑问或咨询，可关注唯品会公众号，回复“封面”\n咨询反馈\n努力加载中",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/shareActivity/redPackCover/pages/index"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/groupCheckIn/",
+      "checkedAt": "2026-12-09T10:38:01.981Z",
+      "routes": 1,
+      "target": "vipshop/shareActivity/groupCheckIn/pages/checkin/checkin",
+      "file": "vipshop/shareActivity/groupCheckIn/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/shareActivity/groupCheckIn/pages/checkin/checkin",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/shareActivity/groupCheckIn/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "唯品会\n现在抢购的小伙伴太多了\n重试\nInvalid ActId",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "vipshop/shareActivity/groupCheckIn/pages/checkin/checkin"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/listPackage/",
+      "checkedAt": "2026-12-09T10:38:04.083Z",
+      "routes": 1,
+      "target": "vipshop/asyncSub/listPackage/pages/index/index",
+      "file": "vipshop/asyncSub/listPackage/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n食品\n洗护\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/asyncSub/listPackage/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/asyncSub/listPackage/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "vipshop/asyncSub/listPackage/pages/index/index"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    }
+  ],
+  "current": [
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "root": "packageJifen/",
+      "checkedAt": "2026-12-09T10:40:01.149Z",
+      "routes": 2,
+      "target": "packageJifen/pages/index/index",
+      "file": "packageJifen/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "推荐\n云店\nCE",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "packageJifen/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "packageJifen/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "活动暂未开放，去逛逛其他商品吧（CM0101）\n未登录\n兑换商品列表\n默认排序\n兑换规则",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "packageJifen/pages/index/index",
+        "packageJifen/pages/record/record"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wx7bb576902363f4ff",
+      "name": "当当购物",
+      "root": "pages/getDeposit/",
+      "checkedAt": "2026-12-09T10:40:07.984Z",
+      "routes": 2,
+      "target": "pages/getDeposit/creditStatement",
+      "file": "pages/getDeposit/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "pages/getDeposit/creditStatement",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "pages/getDeposit/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "我的银铃铛\n0\n银铃铛流水\n全部\n收入\n支出\n近1年内没有任何流水变化哦~",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "pages/getDeposit/creditStatement",
+        "pages/getDeposit/getDeposit"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/smartMate/",
+      "checkedAt": "2026-12-09T10:40:17.503Z",
+      "routes": 1,
+      "target": "vipshop/asyncSub/smartMate/pages/index/index",
+      "file": "vipshop/asyncSub/smartMate/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/asyncSub/smartMate/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "vipshop/asyncSub/smartMate/pages/index/index"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/qqmap/",
+      "checkedAt": "2026-12-09T10:40:17.502Z",
+      "routes": 1,
+      "target": "vipshop/asyncSub/qqmap/pages/index/index",
+      "file": "vipshop/asyncSub/qqmap/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/asyncSub/qqmap/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/asyncSub/qqmap/pages/index/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/package2/",
+      "checkedAt": "2026-12-09T10:40:17.501Z",
+      "routes": 1,
+      "target": "vipshop/asyncSub/package2/pages/index/index",
+      "file": "vipshop/asyncSub/package2/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/asyncSub/package2/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/asyncSub/package2/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/asyncSub/package2/pages/index/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/cart/",
+      "checkedAt": "2026-12-09T10:40:19.546Z",
+      "routes": 1,
+      "target": "vipshop/asyncSub/cart/pages/index/index",
+      "file": "vipshop/asyncSub/cart/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n食品\n洗护\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/asyncSub/cart/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/asyncSub/cart/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/asyncSub/cart/pages/index/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/common/",
+      "checkedAt": "2026-12-09T10:40:19.962Z",
+      "routes": 1,
+      "target": "vipshop/asyncSub/common/pages/index/index",
+      "file": "vipshop/asyncSub/common/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/asyncSub/common/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/asyncSub/common/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/asyncSub/common/pages/index/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/user/",
+      "checkedAt": "2026-12-09T10:40:20.046Z",
+      "routes": 16,
+      "target": "vipshop/user/pages/coinDetailList/coinDetailList",
+      "file": "vipshop/user/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 4,
+          "path": "vipshop/login/pages/loginWx/loginWx",
+          "query": {
+            "formRoute": "vipshop%2Fcoin%2Fpages%2FcoinDetailList%2FcoinDetailList",
+            "loginKey": "71XEW"
+          },
+          "frameName": "wxa-webview-4"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/user/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js",
+          "vipshop/coin/app-service.js",
+          "vipshop/login/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "登录\n手机号登录\n账号密码登录",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "vipshop/user/pages/coinDetailList/coinDetailList",
+        "vipshop/user/pages/myVipcoin/myVipcoin",
+        "vipshop/user/pages/myCoupon/myCoupon",
+        "vipshop/user/pages/vipcoinThaw/vipcoinThaw",
+        "vipshop/user/pages/order/landing/index",
+        "vipshop/user/pages/useracs/go_online_customer_service",
+        "vipshop/user/pages/userSign/userSign",
+        "vipshop/user/pages/saleRemind/index",
+        "vipshop/user/pages/userSetting/index",
+        "vipshop/user/pages/userManage/index",
+        "vipshop/user/pages/confirmLogout/index",
+        "vipshop/user/pages/aboutVip/index",
+        "vipshop/user/pages/privateSetting/index",
+        "vipshop/user/pages/programAdsSetting/index",
+        "vipshop/user/pages/userInfoPage/userInfoPage",
+        "vipshop/user/pages/changeNickNamePage/changeNickNamePage"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/order/",
+      "checkedAt": "2026-12-09T10:40:21.998Z",
+      "routes": 18,
+      "target": "vipshop/order/pages/combinepackageDetail/index",
+      "file": "vipshop/order/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/order/pages/combinepackageDetail/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/order/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js",
+          "vipshop/orderAsync/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "您的以下订单合并包裹发货，请留意。\n物流公司\n运单编号\n复制\n暂无订单",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "vipshop/order/pages/combinepackageDetail/index",
+        "vipshop/order/pages/landing/index",
+        "vipshop/order/pages/cyclebuyCalendar/index",
+        "vipshop/order/pages/logisticsInfo/logisticsInfo",
+        "vipshop/order/pages/orderDetail/index",
+        "vipshop/order/pages/invoiceDetail/index",
+        "vipshop/order/pages/orderList/orderList",
+        "vipshop/order/pages/orderList/searchResult",
+        "vipshop/order/pages/orderList/searchPresentResult",
+        "vipshop/order/pages/orderListX/orderListX",
+        "vipshop/order/pages/orderSpecificList/orderSpecificList",
+        "vipshop/order/pages/applyRefund/index",
+        "vipshop/order/pages/cancelOrderSuccess/index",
+        "vipshop/order/pages/logisticsAppeal/index",
+        "vipshop/order/pages/logisticsAppealNew/logisticsAppealNew",
+        "vipshop/order/pages/inSuerOrder/inSuerOrderPage/inSuerOrderPage",
+        "vipshop/order/pages/distributionMethod/index",
+        "vipshop/order/pages/orderRecycleBin/index"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/reputation/",
+      "checkedAt": "2026-12-09T10:40:22.323Z",
+      "routes": 7,
+      "target": "vipshop/reputation/pages/orderReputation/orderReputation",
+      "file": "vipshop/reputation/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/reputation/pages/orderReputation/orderReputation",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/reputation/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js",
+          "vipshop/asyncSub/package2/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "现在抢购的小伙伴太多了\n重试",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "vipshop/reputation/pages/orderReputation/orderReputation",
+        "vipshop/reputation/pages/addOrderRepu/addOrderRepu",
+        "vipshop/reputation/pages/addOrderRepuSuccess/addOrderRepuSuccess",
+        "vipshop/reputation/pages/addOrderRepuList/addOrderRepuList",
+        "vipshop/reputation/pages/reputationDetail/reputationDetail",
+        "vipshop/reputation/pages/repuPhotoAlbum/index",
+        "vipshop/reputation/pages/repuFoldList/index"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/filterlist/",
+      "checkedAt": "2026-12-09T10:40:22.644Z",
+      "routes": 1,
+      "target": "vipshop/filterlist/pages/filter/index",
+      "file": "vipshop/filterlist/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/filterlist/pages/filter/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/filterlist/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "价格区间(元)\n最低价\n-\n最高价\n重 置\n确 认",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/filterlist/pages/filter/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/bindgzhGuide/",
+      "checkedAt": "2026-12-09T10:40:24.653Z",
+      "routes": 1,
+      "target": "vipshop/bindgzhGuide/pages/index",
+      "file": "vipshop/bindgzhGuide/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/bindgzhGuide/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/bindgzhGuide/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "登录唯品会帐号\n立即登录\n登录唯品会帐号\n努力加载中\n手机号登录/注册\n帐号密码登录",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/bindgzhGuide/pages/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/sharePrice/",
+      "checkedAt": "2026-12-09T10:40:24.877Z",
+      "routes": 1,
+      "target": "vipshop/sharePrice/pages/index",
+      "file": "vipshop/sharePrice/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/sharePrice/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/sharePrice/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js",
+          "vipshop/asyncSub/package2/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "¥\n¥\n即将恢复",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/sharePrice/pages/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/inviteEarn/",
+      "checkedAt": "2026-12-09T10:40:25.219Z",
+      "routes": 2,
+      "target": "vipshop/inviteEarn/pages/inviteEarn/index",
+      "file": "vipshop/inviteEarn/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/inviteEarn/pages/inviteEarn/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/inviteEarn/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "活动规则\n每邀1人预计可赚\n¥\n68.36\n立即邀请\n立即邀请\n绘图区域\n绘图区域",
+        "visibleMedia": 2,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/inviteEarn/pages/inviteEarn/index",
+        "vipshop/inviteEarn/pages/inviteEarnOrder/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/subPage/",
+      "checkedAt": "2026-12-09T10:40:27.236Z",
+      "routes": 1,
+      "target": "vipshop/shareActivity/subPage/index",
+      "file": "vipshop/shareActivity/subPage/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/shareActivity/subPage/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/shareActivity/subPage/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/shareActivity/subPage/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/redPackCover/",
+      "checkedAt": "2026-12-09T10:40:27.420Z",
+      "routes": 1,
+      "target": "vipshop/shareActivity/redPackCover/pages/index",
+      "file": "vipshop/shareActivity/redPackCover/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/shareActivity/redPackCover/pages/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/shareActivity/redPackCover/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "红包封面是什么？\n规则\n每人最多领个，当前已领个\n加载中\n1/1\n活动相关疑问或咨询，可关注唯品会公众号，回复“封面”\n咨询反馈",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "pageErrors": [],
+      "registered": [
+        "vipshop/shareActivity/redPackCover/pages/index"
+      ],
+      "missingRegistrations": [],
+      "passed": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/groupCheckIn/",
+      "checkedAt": "2026-12-09T10:40:27.749Z",
+      "routes": 1,
+      "target": "vipshop/shareActivity/groupCheckIn/pages/checkin/checkin",
+      "file": "vipshop/shareActivity/groupCheckIn/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n美妆\n运动\n男装\n母婴\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/shareActivity/groupCheckIn/pages/checkin/checkin",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/shareActivity/groupCheckIn/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "唯品会\n现在抢购的小伙伴太多了\n重试\nInvalid ActId",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/shareActivity/groupCheckIn/pages/checkin/checkin"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/listPackage/",
+      "checkedAt": "2026-12-09T10:40:29.812Z",
+      "routes": 1,
+      "target": "vipshop/asyncSub/listPackage/pages/index/index",
+      "file": "vipshop/asyncSub/listPackage/app-service.js",
+      "before": {
+        "current": {
+          "webviewId": 1,
+          "path": "pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "搜索品牌或商品\n推荐\n女装\n运动\n男装\n母婴\n美妆\n数码\n内衣\n鞋靴\n家居\n洗护\n食品\n家电\n饰品\n箱包\n保健\n宠物\n奢品\n更多分类",
+        "visibleMedia": 0,
+        "runtimeErrors": []
+      },
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "after": {
+        "current": {
+          "webviewId": 2,
+          "path": "vipshop/asyncSub/listPackage/pages/index/index",
+          "query": {},
+          "frameName": "wxa-webview-2"
+        },
+        "loaded": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js",
+          "vipshop/asyncSub/listPackage/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js"
+        ],
+        "loaderInstalled": true,
+        "visibleText": "",
+        "visibleMedia": 0,
+        "runtimeErrors": [
+          "undefined"
+        ]
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "registered": [
+        "vipshop/asyncSub/listPackage/pages/index/index"
+      ],
+      "missingRegistrations": [],
+      "passed": false
+    }
+  ],
+  "totals": {
+    "oldPassed": 7,
+    "currentPassed": 6,
+    "total": 18
+  }
+}

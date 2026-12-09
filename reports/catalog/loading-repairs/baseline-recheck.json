@@ -1,0 +1,1445 @@
+{
+  "generatedAt": "2026-12-09T10:36:07.331Z",
+  "scope": "Original 128 failures; one full-run observation, includes intermittent business failures",
+  "failures": [
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "name": "携程",
+      "root": "pages/bus/",
+      "passed": false,
+      "missingRegistrations": [
+        "pages/bus/obook/obook",
+        "pages/bus/book/x"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "name": "携程",
+      "root": "__wx__/",
+      "passed": false,
+      "missingRegistrations": [
+        "__wx__/open-api-redirecting-page",
+        "__wx__/choose-wifi-credential-page"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wx1e113254eda17715",
+      "name": "叮咚买菜",
+      "root": "pages/asyncComponentsPages/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'call')\n    at onError (http://localhost:3102/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wx2672757b4553d5d7",
+      "name": "快团团",
+      "root": "packageActivity/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught ReferenceError: REC_UNIVERSAL_SRC is not defined\n    at onError (http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "package_activity/garden/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'mobx')\n    at onError (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "package_activity/farm/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "package_activity/ranch/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "root": "__wx__/",
+      "passed": false,
+      "missingRegistrations": [
+        "__wx__/open-api-redirecting-page",
+        "__wx__/choose-wifi-credential-page"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/agent/agentHotel/skills/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flight/asyncpkgs/pkga/",
+      "passed": false,
+      "missingRegistrations": [
+        "page/flight/asyncpkgs/pkga/pages/index"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'setChanges')"
+      ]
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flight/asyncpkgs/pkgc/",
+      "passed": false,
+      "missingRegistrations": [
+        "page/flight/asyncpkgs/pkgc/pages/index"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'setChanges')"
+      ]
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flightcommon/async/",
+      "passed": false,
+      "missingRegistrations": [
+        "page/flightcommon/async/pages/index/index"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'setChanges')"
+      ]
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flightcommon/hometab/",
+      "passed": false,
+      "missingRegistrations": [
+        "page/flightcommon/hometab/pages/index/index"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'setChanges')"
+      ]
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/hotel/pages/sky/hotel-list-sse/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/mergeTrain/subGrab/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/train/12306/",
+      "passed": false,
+      "missingRegistrations": [
+        "page/train/12306/setNewPassword/setNewPassword"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'setChanges')"
+      ]
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "__wx__/",
+      "passed": false,
+      "missingRegistrations": [
+        "__wx__/open-api-redirecting-page",
+        "__wx__/choose-wifi-credential-page"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "name": "绿泡泡短剧",
+      "root": "__APP__",
+      "passed": false,
+      "missingRegistrations": [
+        "pages/index/index",
+        "pages/feeds/feeds",
+        "pages/mine/mine"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "name": "绿泡泡短剧",
+      "root": "packages/sub-list/",
+      "passed": false,
+      "missingRegistrations": [
+        "packages/sub-list/pages/combine/combine",
+        "packages/sub-list/pages/calendar/calendar",
+        "packages/sub-list/pages/recent/recent",
+        "packages/sub-list/pages/interaction/interaction",
+        "packages/sub-list/pages/continue/continue",
+        "packages/sub-list/pages/rank/rank"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "name": "绿泡泡短剧",
+      "root": "packages/cruise/",
+      "passed": false,
+      "missingRegistrations": [
+        "packages/cruise/pages/prizes/prizes"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "name": "绿泡泡短剧",
+      "root": "packages/functional/",
+      "passed": false,
+      "missingRegistrations": [
+        "packages/functional/pages/search/search",
+        "packages/functional/pages/protocol/protocol"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "root": "packageMid/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "root": "packageRecorder/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "[object Object]",
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "root": "packageSuxiaotuan/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "root": "__wx__/",
+      "passed": false,
+      "missingRegistrations": [
+        "__wx__/open-api-redirecting-page",
+        "__wx__/choose-wifi-credential-page"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wx73247c7819d61796",
+      "name": "京东快递",
+      "root": "__wx__/",
+      "passed": false,
+      "missingRegistrations": [
+        "__wx__/open-api-redirecting-page",
+        "__wx__/choose-wifi-credential-page"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]"
+      ]
+    },
+    {
+      "appid": "wx799d4d93a341b368",
+      "name": "去哪儿",
+      "root": "pages/travel/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught Error: module 'common/utils/date/math.js' is not defined, require args is '../../../common/utils/date/math'\n    at onError (http://localhost:3102/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wx7bb576902363f4ff",
+      "name": "当当购物",
+      "root": "pages/security/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/order_center/detail/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/order_center/list/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/order_center/shared-async/",
+      "passed": false,
+      "missingRegistrations": [
+        "pages/order_center/shared-async/index"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/content/",
+      "passed": false,
+      "missingRegistrations": [
+        "pages/content/preload/index"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/common-components-2/",
+      "passed": false,
+      "missingRegistrations": [
+        "pages/common-components-2/first_reportuv/first_reportuv_sdk"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]",
+        "Cannot read properties of null (reading '_bccd_taskId')"
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/hourly_lbs/",
+      "passed": false,
+      "missingRegistrations": [
+        "pages/hourly_lbs/hourly_lbs"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/common-js-lib/",
+      "passed": false,
+      "missingRegistrations": [
+        "pages/common-js-lib/hourly_order/hourly_order",
+        "pages/common-js-lib/plugins/index",
+        "pages/common-js-lib/sdk/apm",
+        "pages/common-js-lib/ad/index",
+        "pages/common-js-lib/message_center/message_center",
+        "pages/common-js-lib/set_gid/set_gid"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/jdwebm/",
+      "passed": false,
+      "missingRegistrations": [
+        "pages/jdwebm/index"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "__wx__/",
+      "passed": false,
+      "missingRegistrations": [
+        "__wx__/open-api-redirecting-page",
+        "__wx__/choose-wifi-credential-page"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ]
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/hotStartup/",
+      "passed": false,
+      "missingRegistrations": [
+        "asyncPackages/hotStartup/pages/empty/index"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/hotStartupSecond/",
+      "passed": false,
+      "missingRegistrations": [
+        "asyncPackages/hotStartupSecond/pages/empty/index"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/coldStartup/",
+      "passed": false,
+      "missingRegistrations": [
+        "asyncPackages/coldStartup/pages/empty/index"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wx9df7443125e6f01a",
+      "name": "转转",
+      "root": "subPages/post/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: (0 , m.typeCheck) is not a function\n    at onError (http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wxb8c24a764d1e1e6d",
+      "name": "七鲜超市",
+      "root": "pages/jdwebm/",
+      "passed": false,
+      "missingRegistrations": [
+        "pages/jdwebm/index"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]"
+      ]
+    },
+    {
+      "appid": "wxca1fe42a16552094",
+      "name": "京喜（京喜自营）",
+      "root": "async-lib/",
+      "passed": false,
+      "missingRegistrations": [
+        "async-lib/index"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "gnc/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'transformCustomStyle')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "waimai-mt-sub-101/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "mobikeDynamic/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined",
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "undefined",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "mobike/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined",
+        "undefined",
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "undefined",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "undefined",
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo-component-filter/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/zhenguo-component-filter/app-service.js:18:20)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo-component-product/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/zhenguo-component-product/app-service.js:16:20)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo-component-booking/",
+      "passed": false,
+      "missingRegistrations": [
+        "zhenguo-component-booking/index"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "waimai-mt-sub-1/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sub_medicine4/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "[object Object]"
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-main/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-1/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-1/app-service.js:601:797)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-2/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-2/app-service.js:292:85)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-3/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-3/app-service.js:407:174)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-5/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-5/app-service.js:389:20)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "sgmsc-sub-6/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:291:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:494:9)\n    at loadDependency (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:382:9)\n    at retry (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:389:26)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:444:30)\n    at define.isPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/sgmsc-sub-6/app-service.js:199:17)\n    at Object.apply (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/frame.js:464:30)\n    at Module._ (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:174071)\n    at E (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__baselib__/WASubContext.js:1:518722)"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "hotel-list-sub-packages/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'onLoad')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "hotel-poi-list/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "hotel-common/",
+      "passed": false,
+      "missingRegistrations": [
+        "hotel-common/alita-sub/alita-common/enter/index"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "gc/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')\n    at onError (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxde8ac0a21135c07d/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "pepper/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "[mt-weapp-request failed]: https://peppermall.meituan.com/api/product/city/list?_ver=4.75.0&platform=3, Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "mc-one-base/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/package3/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/zhuque/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/asyncSub/mqtt/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/goodShopping/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/checkout/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "网络异常，请稍后再试！"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/public/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/list/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/microProductGoodShop/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/microProductdetail/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/gDiamond/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/address/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/debugger/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/tmp/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/userEducation/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/customer/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/livePlayer/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/robot/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/limitedSubsidy/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareAction/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/complaint/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/subBrowerTask/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/shareAct/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/redPackCoverTask/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/redPackCoverV2/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined",
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/redPackCoverQun/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/outlet/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/liveAsync/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/candy/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/inviteEarnV2/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/oldBringNewV2/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "null"
+      ],
+      "runtimeErrors": [
+        "null"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/groupWelfareCenter/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "defaultGetLoginCodeFail"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/communityBuy/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/cartShare/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "miniprogram_npm/@wxnpm/wx-img-clipper/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/jimei/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/wxk/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/gdTradeUnion/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/awardStepBack/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/posterLogin/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/fdsPage/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/faceDetect/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/myAssets/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/shareGetCoupon/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/shareActivity/productWish/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/main/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/goodSaveMoney/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/carbonPlatform/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/studentVerify/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/present/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/aftersale/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/multiTrigger/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/surprice/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "vipshop/productDetailAsync/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "skills/",
+      "passed": false,
+      "missingRegistrations": [],
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ]
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "root": "independent/",
+      "passed": true,
+      "missingRegistrations": [],
+      "pageErrors": [],
+      "runtimeErrors": []
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "root": "pages/focus_service/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught ReferenceError: app is not defined\n    at onError (http://localhost:3102/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "root": "pages/help_home/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught ReferenceError: app is not defined\n    at onError (http://localhost:3102/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "__APP__",
+      "passed": false,
+      "missingRegistrations": [
+        "pages/baxia/webview/index"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'params')",
+        "[object Object]"
+      ]
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "pintuan-order/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'toLowerCase')\n    at onError (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "pages-pintuan/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'toLowerCase')\n    at onError (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "elecheck/",
+      "passed": false,
+      "missingRegistrations": [
+        "elecheck/pages/index"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'params')",
+        "[object Object]"
+      ]
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "ele-order-detail/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading '__moduleCache__')\n    at onError (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3797:57"
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "root": "ele-cmp/",
+      "passed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading '__moduleCache__')\n    at onError (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1878:45)\n    at runScript (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:525:23)\n    at injectCompiledPackages (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:1886:9)\n    at Host.openPage (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3210:9)\n    at Host.navigateTo (http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3158:31)\n    at http://localhost:3102/__apps__/wxece3a9a4c82f58c9/__wxa__/runtime/host.js:3797:57"
+    }
+  ]
+}

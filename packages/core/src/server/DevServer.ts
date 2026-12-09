@@ -36,6 +36,7 @@ import { WebSocket, WebSocketServer } from 'ws';
 import { readRegionData, resolveBaseLib, ResolvedBaseLib, usesIsolatedContext } from '@open-wxa/wxa-runner-extractor';
 import { AppBuilder } from '../project/AppBuilder';
 import { CompiledAppBuilder } from '../project/CompiledAppBuilder';
+import type { CompiledAppOptions } from '../project/compiledOptions';
 import { MiniProgram } from '../project/MiniProgram';
 import { ignoredStyleSources } from '../project/StyleMirror';
 import { MOCK_PREFIX, PROXY_PREFIX } from '../runtime/networkPanel';
@@ -90,6 +91,7 @@ export interface DevServerOptions {
   trafficPanel?: boolean;
   /** Business transports; debugging/HMR connections are unaffected. */
   networkTransport?: 'browser' | 'http-only';
+  compiled?: CompiledAppOptions;
   /** 不传时从 3000 起找空闲的端口；指定的端口被占用时启动失败；传 0 使用随机端口 */
   port?: number;
   /** 监听地址，默认 localhost；0.0.0.0 或 :: 时局域网也能访问 */
@@ -186,7 +188,7 @@ export class DevServer {
     this.devtoolsLogin = (options.devtoolsLogin ?? options.realLogin) === true;
     this.ticketSource = this.devtoolsLogin ? developerTicketSource(this.project.projectPath, this.logger) : null;
     this.builder = fs.existsSync(path.join(this.project.root, 'wxa.compiled.json'))
-      ? new CompiledAppBuilder(this.project)
+      ? new CompiledAppBuilder(this.project, this.options.compiled)
       : new AppBuilder(this.project, { wxmlTransform: extended.wxmlTransform });
     this.plugins = new PluginStore(
       this.ticketSource && new WechatDevClient(this.project.appid, this.ticketSource),

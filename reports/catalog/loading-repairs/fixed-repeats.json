@@ -1,0 +1,998 @@
+{
+  "generatedAt": "2026-12-09T10:36:07.331Z",
+  "units": [
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/agent/agentHotel/skills/",
+      "latest": {
+        "root": "page/agent/agentHotel/skills/",
+        "file": "page/agent/agentHotel/skills/app-service.js",
+        "checkedAt": "2026-12-09T10:23:34.957Z",
+        "passed": true,
+        "injection": {
+          "errMsg": "injectSubPackages:ok"
+        },
+        "registered": [],
+        "missingRegistrations": [],
+        "pageErrors": [],
+        "after": {
+          "current": {
+            "webviewId": 1,
+            "path": "page/home/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js",
+            "page/home/subPackages/finger/app-service.js",
+            "page/agent/agentHotel/skills/app-service.js",
+            "page/home/subPackages/mall/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n首页\n里程商城\n订单\n我的\n目的地\n您有优惠券待领取",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        }
+      },
+      "repeats": [
+        {
+          "version": "before-plugin-export-adapter",
+          "root": "page/agent/agentHotel/skills/",
+          "checkedAt": "2026-12-09T10:06:32.736Z",
+          "routes": 0,
+          "file": "page/agent/agentHotel/skills/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "page/home/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "loaded": [
+              "app-service.js",
+              "page/home/subPackages/finger/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n首页\n里程商城\n订单\n我的\n目的地",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "injection": {
+            "errMsg": "injectSubPackages:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 1,
+              "path": "page/home/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "loaded": [
+              "app-service.js",
+              "page/home/subPackages/finger/app-service.js",
+              "page/agent/agentHotel/skills/app-service.js",
+              "page/home/subPackages/mall/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n首页\n里程商城\n订单\n我的\n目的地\n您有优惠券待领取",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "registered": [],
+          "missingRegistrations": [],
+          "passed": true
+        },
+        {
+          "version": "before-plugin-export-adapter",
+          "root": "page/agent/agentHotel/skills/",
+          "checkedAt": "2026-12-09T10:09:41.614Z",
+          "routes": 0,
+          "file": "page/agent/agentHotel/skills/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "page/home/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "loaded": [
+              "app-service.js",
+              "page/home/subPackages/finger/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n首页\n里程商城\n订单\n我的\n目的地",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "injection": {
+            "errMsg": "injectSubPackages:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 1,
+              "path": "page/home/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "loaded": [
+              "app-service.js",
+              "page/home/subPackages/finger/app-service.js",
+              "page/agent/agentHotel/skills/app-service.js",
+              "page/home/subPackages/mall/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n首页\n里程商城\n订单\n我的\n目的地\n您有优惠券待领取",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "registered": [],
+          "missingRegistrations": [],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/mergeTrain/subGrab/",
+      "latest": {
+        "root": "page/mergeTrain/subGrab/",
+        "file": "page/mergeTrain/subGrab/app-service.js",
+        "target": "page/mergeTrain/subGrab/grab/book/book",
+        "checkedAt": "2026-12-09T10:24:58.978Z",
+        "passed": true,
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "registered": [
+          "page/mergeTrain/subGrab/grab/book/book",
+          "page/mergeTrain/subGrab/grabGuarantee/grabGuarantee"
+        ],
+        "missingRegistrations": [],
+        "pageErrors": [],
+        "after": {
+          "current": {
+            "webviewId": 3,
+            "path": "page/mergeTrain/skyline/grab/book/book",
+            "query": {},
+            "frameName": "wxa-webview-3"
+          },
+          "loaded": [
+            "app-service.js",
+            "page/home/subPackages/finger/app-service.js",
+            "page/mergeTrain/subGrab/app-service.js",
+            "page/home/subPackages/mall/app-service.js",
+            "page/mergeTrain/skyline/grab/app-service.js",
+            "page/mergeTrain/webapp/app-service.js",
+            "page/mergeTrain/preload/app-service.js",
+            "page/mergeTrain/subtrain/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "填写订单\n经停站\n备选日期\n多选\n备选座席\n多选\n登录12306账号，提升出行成功率\n免费激活会员\n候补出票快\n去登录\n乘客信息\n成人0儿童0\n添加乘客（成人、儿童）\n手机号码\n用于接收订单信息\n中国国家铁路集团有限公司是火车票资源唯一来源，本平台不拥有优先票源，所有用户购票机会均等。\n预估出行成功率\n下一步",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        }
+      },
+      "repeats": [
+        {
+          "version": "before-plugin-export-adapter",
+          "root": "page/mergeTrain/subGrab/",
+          "checkedAt": "2026-12-09T10:06:32.740Z",
+          "routes": 2,
+          "target": "page/mergeTrain/subGrab/grab/book/book",
+          "file": "page/mergeTrain/subGrab/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "page/home/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "loaded": [
+              "app-service.js",
+              "page/home/subPackages/finger/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n首页\n里程商城\n订单\n我的\n目的地",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 3,
+              "path": "page/mergeTrain/skyline/grab/book/book",
+              "query": {},
+              "frameName": "wxa-webview-3"
+            },
+            "loaded": [
+              "app-service.js",
+              "page/home/subPackages/finger/app-service.js",
+              "page/mergeTrain/subGrab/app-service.js",
+              "page/home/subPackages/mall/app-service.js",
+              "page/mergeTrain/skyline/grab/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "填写订单\n经停站\n备选日期\n多选\n备选座席\n多选\n登录12306账号，提升出行成功率\n免费激活会员\n候补出票快\n去登录\n预估出行成功率\n下一步",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "registered": [
+            "page/mergeTrain/subGrab/grab/book/book",
+            "page/mergeTrain/subGrab/grabGuarantee/grabGuarantee"
+          ],
+          "missingRegistrations": [],
+          "passed": true
+        },
+        {
+          "version": "before-plugin-export-adapter",
+          "root": "page/mergeTrain/subGrab/",
+          "checkedAt": "2026-12-09T10:09:41.618Z",
+          "routes": 2,
+          "target": "page/mergeTrain/subGrab/grab/book/book",
+          "file": "page/mergeTrain/subGrab/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "page/home/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "loaded": [
+              "app-service.js",
+              "page/home/subPackages/finger/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n首页\n里程商城\n订单\n我的\n目的地",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 3,
+              "path": "page/mergeTrain/skyline/grab/book/book",
+              "query": {},
+              "frameName": "wxa-webview-3"
+            },
+            "loaded": [
+              "app-service.js",
+              "page/home/subPackages/finger/app-service.js",
+              "page/mergeTrain/subGrab/app-service.js",
+              "page/home/subPackages/mall/app-service.js",
+              "page/mergeTrain/skyline/grab/app-service.js",
+              "page/mergeTrain/webapp/app-service.js",
+              "page/mergeTrain/preload/app-service.js",
+              "page/mergeTrain/subtrain/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "填写订单\n经停站\n备选日期\n多选\n备选座席\n多选\n登录12306账号，提升出行成功率\n免费激活会员\n候补出票快\n去登录\n乘客信息\n成人0儿童0\n添加乘客（成人、儿童）\n手机号码\n用于接收订单信息\n中国国家铁路集团有限公司是火车票资源唯一来源，本平台不拥有优先票源，所有用户购票机会均等。\n预估出行成功率\n下一步",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "registered": [
+            "page/mergeTrain/subGrab/grab/book/book",
+            "page/mergeTrain/subGrab/grabGuarantee/grabGuarantee"
+          ],
+          "missingRegistrations": [],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/hotel/pages/sky/hotel-list-sse/",
+      "latest": {
+        "root": "page/hotel/pages/sky/hotel-list-sse/",
+        "file": "page/hotel/pages/sky/hotel-list-sse/app-service.js",
+        "target": "page/hotel/pages/sky/hotel-list-sse/index",
+        "checkedAt": "2026-12-09T10:24:42.985Z",
+        "passed": true,
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "registered": [
+          "page/hotel/pages/sky/hotel-list-sse/index"
+        ],
+        "missingRegistrations": [],
+        "pageErrors": [],
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "page/hotel/pages/sky/hotel-list-sse/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "page/home/subPackages/finger/app-service.js",
+            "page/hotel/pages/sky/hotel-list-sse/app-service.js",
+            "page/home/subPackages/mall/app-service.js",
+            "page/hotel/asyncmod/app-service.js",
+            "page/hotel/pages/sky/list/app-service.js",
+            "page/hotel/pages/sky/commonlist/app-service.js",
+            "page/hotel/pages/common/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": []
+        }
+      },
+      "repeats": [
+        {
+          "version": "before-plugin-export-adapter",
+          "root": "page/hotel/pages/sky/hotel-list-sse/",
+          "checkedAt": "2026-12-09T10:06:32.738Z",
+          "routes": 1,
+          "target": "page/hotel/pages/sky/hotel-list-sse/index",
+          "file": "page/hotel/pages/sky/hotel-list-sse/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "page/home/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "loaded": [
+              "app-service.js",
+              "page/home/subPackages/finger/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n首页\n里程商城\n订单\n我的\n目的地",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "page/hotel/pages/sky/hotel-list-sse/index",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "loaded": [
+              "app-service.js",
+              "page/home/subPackages/finger/app-service.js",
+              "page/hotel/pages/sky/hotel-list-sse/app-service.js",
+              "page/home/subPackages/mall/app-service.js",
+              "page/hotel/asyncmod/app-service.js",
+              "page/hotel/pages/sky/list/app-service.js",
+              "page/hotel/pages/sky/commonlist/app-service.js",
+              "page/hotel/pages/common/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "registered": [
+            "page/hotel/pages/sky/hotel-list-sse/index"
+          ],
+          "missingRegistrations": [],
+          "passed": true
+        },
+        {
+          "version": "before-plugin-export-adapter",
+          "root": "page/hotel/pages/sky/hotel-list-sse/",
+          "checkedAt": "2026-12-09T10:09:41.616Z",
+          "routes": 1,
+          "target": "page/hotel/pages/sky/hotel-list-sse/index",
+          "file": "page/hotel/pages/sky/hotel-list-sse/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "page/home/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "loaded": [
+              "app-service.js",
+              "page/home/subPackages/finger/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n低价打车\n乘公交\n钟点房\n民宿\n旅游度假\n火车票\n机票\n酒店\n汽车票\n打车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n首页\n里程商城\n订单\n我的\n目的地",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "page/hotel/pages/sky/hotel-list-sse/index",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "loaded": [
+              "app-service.js",
+              "page/home/subPackages/finger/app-service.js",
+              "page/hotel/pages/sky/hotel-list-sse/app-service.js",
+              "page/home/subPackages/mall/app-service.js",
+              "page/hotel/asyncmod/app-service.js",
+              "page/hotel/pages/sky/list/app-service.js",
+              "page/hotel/pages/sky/commonlist/app-service.js",
+              "page/hotel/pages/common/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "pageErrors": [],
+          "registered": [
+            "page/hotel/pages/sky/hotel-list-sse/index"
+          ],
+          "missingRegistrations": [],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/order_center/detail/",
+      "latest": {
+        "root": "pages/order_center/detail/",
+        "file": "pages/order_center/detail/app-service.js",
+        "target": "pages/order_center/detail/index",
+        "checkedAt": "2026-12-09T10:29:16.642Z",
+        "passed": true,
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "registered": [
+          "pages/order_center/detail/index"
+        ],
+        "missingRegistrations": [],
+        "pageErrors": [],
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "pages/order_center/detail/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "pages/union/app-service.js",
+            "app-service.js",
+            "pages/common-js-lib/app-service.js",
+            "pages/jdwebm/app-service.js",
+            "pages/hourly_lbs/app-service.js",
+            "pages/common-components-2/app-service.js",
+            "pages/order_center/index/app-service.js",
+            "pages/order_center/detail/app-service.js",
+            "pages/common-components/app-service.js",
+            "pages/index/pages/app-service.js",
+            "pages/order_center/shared-async/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "订单详情",
+          "visibleMedia": 0,
+          "runtimeErrors": [
+            "Cannot read properties of undefined (reading 'limiter')",
+            "接口返回错误:[object Object]"
+          ]
+        }
+      },
+      "repeats": [
+        {
+          "version": "before-plugin-export-adapter",
+          "root": "pages/order_center/detail/",
+          "checkedAt": "2026-12-09T10:06:57.892Z",
+          "routes": 1,
+          "target": "pages/order_center/detail/index",
+          "file": "pages/order_center/detail/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "loaded": [
+              "app-service.js",
+              "pages/common-js-lib/app-service.js",
+              "pages/jdwebm/app-service.js",
+              "pages/hourly_lbs/app-service.js",
+              "pages/common-components-2/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+            ]
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "pages/order_center/detail/index",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "loaded": [
+              "app-service.js",
+              "pages/common-js-lib/app-service.js",
+              "pages/jdwebm/app-service.js",
+              "pages/hourly_lbs/app-service.js",
+              "pages/common-components-2/app-service.js",
+              "pages/order_center/index/app-service.js",
+              "pages/order_center/detail/app-service.js",
+              "pages/common-components/app-service.js",
+              "pages/index/pages/app-service.js",
+              "pages/order_center/shared-async/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "订单详情",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+              "Cannot read properties of undefined (reading 'limiter')"
+            ]
+          },
+          "pageErrors": [],
+          "registered": [
+            "pages/order_center/detail/index"
+          ],
+          "missingRegistrations": [],
+          "passed": true
+        },
+        {
+          "version": "before-plugin-export-adapter",
+          "root": "pages/order_center/detail/",
+          "checkedAt": "2026-12-09T10:09:52.519Z",
+          "routes": 1,
+          "target": "pages/order_center/detail/index",
+          "file": "pages/order_center/detail/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "loaded": [
+              "app-service.js",
+              "pages/common-js-lib/app-service.js",
+              "pages/jdwebm/app-service.js",
+              "pages/hourly_lbs/app-service.js",
+              "pages/common-components-2/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+            ]
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "pages/order_center/detail/index",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "loaded": [
+              "app-service.js",
+              "pages/common-js-lib/app-service.js",
+              "pages/jdwebm/app-service.js",
+              "pages/hourly_lbs/app-service.js",
+              "pages/common-components-2/app-service.js",
+              "pages/order_center/index/app-service.js",
+              "pages/order_center/detail/app-service.js",
+              "pages/common-components/app-service.js",
+              "pages/index/pages/app-service.js",
+              "pages/order_center/shared-async/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "订单详情",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+              "Cannot read properties of undefined (reading 'limiter')"
+            ]
+          },
+          "pageErrors": [],
+          "registered": [
+            "pages/order_center/detail/index"
+          ],
+          "missingRegistrations": [],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "root": "pages/order_center/list/",
+      "latest": {
+        "root": "pages/order_center/list/",
+        "file": "pages/order_center/list/app-service.js",
+        "target": "pages/order_center/list/index",
+        "checkedAt": "2026-12-09T10:29:16.868Z",
+        "passed": true,
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "registered": [
+          "pages/order_center/list/index"
+        ],
+        "missingRegistrations": [],
+        "pageErrors": [],
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "pages/order_center/list/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "pages/union/app-service.js",
+            "app-service.js",
+            "pages/common-js-lib/app-service.js",
+            "pages/jdwebm/app-service.js",
+            "pages/hourly_lbs/app-service.js",
+            "pages/common-components-2/app-service.js",
+            "pages/order_center/index/app-service.js",
+            "pages/order_center/list/app-service.js",
+            "pages/common-components/app-service.js",
+            "pages/index/pages/app-service.js",
+            "pages/order_center/shared-async/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "搜索我的订单",
+          "visibleMedia": 0,
+          "runtimeErrors": [
+            "Cannot read properties of undefined (reading 'limiter')",
+            "接口返回错误:[object Object]"
+          ]
+        }
+      },
+      "repeats": [
+        {
+          "version": "before-plugin-export-adapter",
+          "root": "pages/order_center/list/",
+          "checkedAt": "2026-12-09T10:06:57.893Z",
+          "routes": 1,
+          "target": "pages/order_center/list/index",
+          "file": "pages/order_center/list/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "loaded": [
+              "app-service.js",
+              "pages/common-js-lib/app-service.js",
+              "pages/jdwebm/app-service.js",
+              "pages/hourly_lbs/app-service.js",
+              "pages/common-components-2/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+            ]
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "pages/order_center/list/index",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "loaded": [
+              "app-service.js",
+              "pages/common-js-lib/app-service.js",
+              "pages/jdwebm/app-service.js",
+              "pages/hourly_lbs/app-service.js",
+              "pages/common-components-2/app-service.js",
+              "pages/order_center/index/app-service.js",
+              "pages/order_center/list/app-service.js",
+              "pages/common-components/app-service.js",
+              "pages/index/pages/app-service.js",
+              "pages/order_center/shared-async/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "搜索我的订单",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+            ]
+          },
+          "pageErrors": [],
+          "registered": [
+            "pages/order_center/list/index"
+          ],
+          "missingRegistrations": [],
+          "passed": true
+        },
+        {
+          "version": "before-plugin-export-adapter",
+          "root": "pages/order_center/list/",
+          "checkedAt": "2026-12-09T10:09:52.520Z",
+          "routes": 1,
+          "target": "pages/order_center/list/index",
+          "file": "pages/order_center/list/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "pages/index/index",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "loaded": [
+              "app-service.js",
+              "pages/common-js-lib/app-service.js",
+              "pages/jdwebm/app-service.js",
+              "pages/hourly_lbs/app-service.js",
+              "pages/common-components-2/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+            ]
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "pages/order_center/list/index",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "loaded": [
+              "app-service.js",
+              "pages/common-js-lib/app-service.js",
+              "pages/jdwebm/app-service.js",
+              "pages/hourly_lbs/app-service.js",
+              "pages/common-components-2/app-service.js",
+              "pages/order_center/index/app-service.js",
+              "pages/order_center/list/app-service.js",
+              "pages/common-components/app-service.js",
+              "pages/index/pages/app-service.js",
+              "pages/order_center/shared-async/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "搜索我的订单",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+              "Cannot read properties of undefined (reading 'limiter')",
+              "接口返回错误:[object Object]"
+            ]
+          },
+          "pageErrors": [],
+          "registered": [
+            "pages/order_center/list/index"
+          ],
+          "missingRegistrations": [],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "mc-one-base/",
+      "latest": {
+        "root": "mc-one-base/",
+        "file": "mc-one-base/app-service.js",
+        "target": "mc-one-base/components-extra/index",
+        "checkedAt": "2026-12-09T10:30:52.523Z",
+        "passed": true,
+        "navigation": {
+          "webviewId": 2,
+          "errMsg": "navigateTo:ok"
+        },
+        "registered": [
+          "mc-one-base/components-extra/index"
+        ],
+        "missingRegistrations": [],
+        "pageErrors": [],
+        "after": {
+          "current": {
+            "webviewId": 2,
+            "path": "mc-one-base/components-extra/index",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "async-common/app-service.js",
+            "promotion-h5/app-service.js",
+            "mc-one-base/app-service.js",
+            "mtpt-async/app-service.js"
+          ],
+          "loaderInstalled": true,
+          "visibleText": "",
+          "visibleMedia": 0,
+          "runtimeErrors": [
+            "Cannot read properties of undefined (reading 'openId')",
+            "Cannot read properties of undefined (reading 'openId')",
+            "Cannot read properties of undefined (reading 'openId')",
+            "Cannot read properties of undefined (reading 'openId')",
+            "Cannot read properties of undefined (reading 'openId')",
+            "Cannot read properties of undefined (reading 'openId')",
+            "Cannot read properties of undefined (reading 'openId')",
+            "Cannot read properties of undefined (reading 'openId')",
+            "Cannot read properties of undefined (reading 'openId')",
+            "Cannot read properties of undefined (reading 'openId')",
+            "Cannot read properties of undefined (reading 'openId')",
+            "Cannot read properties of undefined (reading 'openId')"
+          ]
+        }
+      },
+      "repeats": [
+        {
+          "version": "before-plugin-export-adapter",
+          "root": "mc-one-base/",
+          "checkedAt": "2026-12-09T10:07:47.973Z",
+          "routes": 1,
+          "target": "mc-one-base/components-extra/index",
+          "file": "mc-one-base/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "index/pages/mt/mt",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "loaded": [
+              "app-service.js",
+              "async-common/app-service.js",
+              "promotion-h5/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "mc-one-base/components-extra/index",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "loaded": [
+              "app-service.js",
+              "async-common/app-service.js",
+              "promotion-h5/app-service.js",
+              "mc-one-base/app-service.js",
+              "mtpt-async/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')"
+            ]
+          },
+          "pageErrors": [],
+          "registered": [
+            "mc-one-base/components-extra/index"
+          ],
+          "missingRegistrations": [],
+          "passed": true
+        },
+        {
+          "version": "before-plugin-export-adapter",
+          "root": "mc-one-base/",
+          "checkedAt": "2026-12-09T10:10:08.231Z",
+          "routes": 1,
+          "target": "mc-one-base/components-extra/index",
+          "file": "mc-one-base/app-service.js",
+          "before": {
+            "current": {
+              "webviewId": 1,
+              "path": "index/pages/mt/mt",
+              "query": {},
+              "frameName": "wxa-webview-1"
+            },
+            "loaded": [
+              "app-service.js",
+              "async-common/app-service.js",
+              "promotion-h5/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n努力加载中...\n袋鼠饱饱\n我的",
+            "visibleMedia": 0,
+            "runtimeErrors": []
+          },
+          "navigation": {
+            "webviewId": 2,
+            "errMsg": "navigateTo:ok"
+          },
+          "after": {
+            "current": {
+              "webviewId": 2,
+              "path": "mc-one-base/components-extra/index",
+              "query": {},
+              "frameName": "wxa-webview-2"
+            },
+            "loaded": [
+              "app-service.js",
+              "async-common/app-service.js",
+              "promotion-h5/app-service.js",
+              "mc-one-base/app-service.js",
+              "mtpt-async/app-service.js"
+            ],
+            "loaderInstalled": true,
+            "visibleText": "",
+            "visibleMedia": 0,
+            "runtimeErrors": [
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')",
+              "Cannot read properties of undefined (reading 'openId')"
+            ]
+          },
+          "pageErrors": [],
+          "registered": [
+            "mc-one-base/components-extra/index"
+          ],
+          "missingRegistrations": [],
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

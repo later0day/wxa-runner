@@ -6,5 +6,34 @@
   "setupByApp": {
     "wx336dcaf6a1ecf632": "./config/wx336dcaf6a1ecf632.setup.mjs"
   },
-  "networkTransport": "http-only"
+  "networkTransport": "http-only",
+  "compiledByApp": {
+    "wx336dcaf6a1ecf632": {
+      "version": "965",
+      "moduleAliases": {
+        "page/config/common/agent-handoff.js": "page/hotel/config/common/agent-handoff.js",
+        "page/mergeTrain/mergeTraincommon/script/tUtil.js": "page/mergeTraincommon/script/tUtil.js",
+        "page/agent/agentHotel/skills/hotel/apis/getHotelDetail.js": "page/agent/agentHotel/skills/hotelSkill/apis/getHotelDetail.js"
+      }
+    },
+    "wx91d27dbf599dff74": {
+      "version": "900",
+      "dependencies": {
+        "pages/order_center/detail": [
+          "pages/order_center/index"
+        ],
+        "pages/order_center/list": [
+          "pages/order_center/index"
+        ]
+      }
+    },
+    "wxde8ac0a21135c07d": {
+      "version": "1599",
+      "initializers": {
+        "mc-one-base": [
+          "mc-one-base/one-mini-sdk/one-mini-sdk.js"
+        ]
+      }
+    }
+  }
 }

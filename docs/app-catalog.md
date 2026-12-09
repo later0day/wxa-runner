@@ -79,6 +79,29 @@ node scripts/import-app-catalog.mjs /root/wxa/downloads/catalog /root/wxa/apps/c
 
 按需加载由运行器自动完成。对 webpack 编译包，延迟入口回调保留原页面上下文，避免依赖分包到达后把 `Page()` 注册到其他页面。该适配保留 SDK 的 `require.async` 和模块缓存，不预加载整个应用。
 
+## 手机发布包的按需依赖
+
+逻辑层分包使用服务器准备的 `compiled-service` 入口，渲染层继续使用原始模板脚本。运行器记录正在加载和已经加载的包，失败时不标记成功；同步依赖缺失时，按完整模块 ID 与声明的包目录加载，保留 SDK 模块缓存和循环依赖。跨包异步依赖保留异步初始化时序。插件在执行前安装相同的加载适配，`requireMiniProgram()` 继续由 SDK 读取配置中的 `export`，该导出位于分包时自动加载，不把传入参数当作任意模块路径。
+
+对交错的 `define` / 顶层 `require`，服务器分析静态依赖，只延后遇到尚未定义依赖的入口及其后续入口；保留此前的 App 初始化，并在执行入口时恢复其页面路由。跨包请求先初始化实际请求的模块，再执行该包其他入口，避免组件早于运行时初始化。
+
+原始包存在错误路径或未声明的公共初始化依赖时，可在 `compiledByApp` 配置已核对的同版本修复，例如：
+
+```json
+{
+  "compiledByApp": {
+    "YOUR_APPID": {
+      "version": "原始包版本",
+      "dependencies": { "pages/detail": ["pages/index"] },
+      "initializers": { "shared": ["shared/runtime.js"] },
+      "moduleAliases": { "legacy/utils.js": "shared/utils.js" }
+    }
+  }
+}
+```
+
+`dependencies` 只加载声明的真实分包；`initializers` 必须是该包实际定义的模块；别名目标也必须有精确 `define`，不按文件名猜测。版本、分包或模块不匹配时启动报错，避免升级包后静默套用旧修复。未提供这些配置的应用继续自动加载其正常依赖。配置不是假的模块、页面或登录结果。
+
 ## 重跑验证
 
 ```bash
@@ -104,3 +127,5 @@ WXA_CHROME=/path/to/chrome WXA_CATALOG_URL=http://localhost:3000 node scripts/ch
 目前已接入 Canvas/WebGL、模块与分包、文件读写/复制、下载、音频、基础 WASM/Brotli WASM、code API 登录。引擎会改写浏览器 XHR/DOM，运行器的分包和文件 RPC 会保留原生浏览器方法。code API 尚未配置时不生成假 code。微信开放数据域、原生插件能力及完整 Unity 引擎兼容仍需继续验证。羊了个羊声明 Cocos 2.4.10，而缓存引擎标识为 2.4.8，报告保留该差异。
 
 逐项实际画面、剩余阻塞和处理路径见 [小游戏记录](../reports/catalog/GAMES.md)；小程序的失败单元及建议见 [加载失败记录](../reports/catalog/FAILURES.md)。小游戏的开发者入口为加载诊断与流量面板，尚不支持小程序专用的页面树检查器、热更新和 setup 注入。
+
+当前加载修复、全量巡检与剩余失败见 [最新修复报告](../reports/catalog/LOADING_REPAIRS.md)；旧 128 项方案是历史快照。

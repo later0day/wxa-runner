@@ -1,0 +1,945 @@
+{
+  "generatedAt": "2026-12-09T10:36:07.331Z",
+  "originalStats": {
+    "units": 1512,
+    "passed": 1384,
+    "failed": 128,
+    "report": "../AUDIT.md",
+    "note": "HTTP-only 前的历史基线；页面异常与网络结果会波动，不把净通过数变化当作全部修复数。"
+  },
+  "stats": {
+    "apps": 35,
+    "units": 1512,
+    "passed": 1410,
+    "failed": 102,
+    "startupVisible": 29,
+    "startupBlank": 6,
+    "httpTotal": 11028,
+    "httpPassed": 11028,
+    "baselineFailuresNowPassing": 44,
+    "baselineFailuresStillFailing": 84
+  },
+  "tests": {
+    "files": 96,
+    "passed": 1165,
+    "failed": 0,
+    "skipped": 0,
+    "log": "regression.txt"
+  },
+  "runtime": {
+    "host.js": "5ff16084805df077fb55887153d2e81929790ac4ddd976da24192643bbf032f4",
+    "frame.js": "1da933c4898b6a29a25f6e490c63111fdee5f8e88f94a2a332c4f0cf9f5fe5f6",
+    "game.js": "0e7daa8fdf976717a3f1044382b56dc673d8d3921a3683a313b9422b44180767"
+  },
+  "sourceFiles": {
+    "packages/core/src/project/compiledRequires.ts": "56503832c9630f8e25452d034dfff6793ce7136e6a9dfd3ecdb5e75c36db8d93",
+    "packages/core/src/project/CompiledAppBuilder.ts": "5a36b50ae5be0747acd49da878931acb39e9ce6e2e916e81a4842038d20ad5e8",
+    "packages/core/src/runtime/compiled.ts": "f686e12b4ea05284b3a02c0488cc0e11ad13f125894095672ea2b59da68cd988",
+    "packages/core/src/runtime/frame.ts": "bed20c2cfe05d4e1dd8e957d703246592a5b97aa4ce05e8f849288dbcda9c5c0",
+    "packages/core/src/server/html.ts": "5adf9806a513f2e59e3bf7520de1c0ccfcdf468d3583bf8bcad6658631fb3a7d",
+    "config/catalog-preview.json": "223d85fc037c77f1040ecf9d55810f26c726a37a183b592b816aa1ee8f849443"
+  },
+  "production": {
+    "checkedAt": "2026-12-09T10:29:42.674Z",
+    "url": "http://localhost:3000",
+    "checks": [
+      {
+        "path": "/",
+        "status": 200
+      },
+      {
+        "path": "/__apps__/wx336dcaf6a1ecf632/__wxa-inspector__/",
+        "status": 200
+      },
+      {
+        "path": "/__apps__/wx91d27dbf599dff74/__wxa__/app-info.json",
+        "status": 200
+      },
+      {
+        "file": "host.js",
+        "status": 200,
+        "sha256": "5ff16084805df077fb55887153d2e81929790ac4ddd976da24192643bbf032f4",
+        "matchesBuild": true
+      },
+      {
+        "file": "frame.js",
+        "status": 200,
+        "sha256": "1da933c4898b6a29a25f6e490c63111fdee5f8e88f94a2a332c4f0cf9f5fe5f6",
+        "matchesBuild": true
+      },
+      {
+        "file": "game.js",
+        "status": 200,
+        "sha256": "0e7daa8fdf976717a3f1044382b56dc673d8d3921a3683a313b9422b44180767",
+        "matchesBuild": true
+      }
+    ]
+  },
+  "boundary": "loadingPassed requires loaded bundle, registered configured pages and no uncaught pageerror. Other runtimeErrors are retained and may exist in passing units. No real code API supplied; login and full account flows not claimed.",
+  "retrySummary": {
+    "selected": 14,
+    "converted": 14,
+    "selectionFile": "repair-timeout-selection.json",
+    "initialCopies": "repair-release-initial/",
+    "note": "Only timeout rows replaced; initial rows retained as priorAttempts."
+  },
+  "liveValidationDirectory": "logs/catalog/apps/",
+  "productionService": {
+    "active": true,
+    "enabled": true,
+    "restarts": 0
+  },
+  "productionChecks": {
+    "switches": {
+      "initialPassed": 38,
+      "total": 39,
+      "retry": {
+        "checkedAt": "2026-12-09T10:32:37.981Z",
+        "reason": "First sequential UI switch timed out; independent production recheck",
+        "appid": "wx4a0a73ec028e47d7",
+        "status": "已启动",
+        "url": "http://localhost:3000/__apps__/wx4a0a73ec028e47d7/?path=pages%2Fmain%2Fmain",
+        "passed": true
+      },
+      "scope": "Actual workbench click, app identity and isolated URL; not full business E2E"
+    },
+    "browsing": {
+      "appid": "wx122ef876a7132eb4",
+      "action": "不同意隐私授权，进入浏览模式",
+      "text": "金针菇150g\n脆嫩爽口\n味道鲜美\n弹性十足\n¥0.99\n0\n更大只·鲜活大基围虾明虾250±9g/份（10-15只）\n鲜活\n咸淡水养殖\n烹饪简单\n¥17.8\n0\n蔻泉天然矿泉水550ml*12\n富含矿物质\n地缝深层矿水\n口感沁甜\n¥7.9\n0\n随滋嫩豆腐400g\n冷藏\n细腻水嫩\n豆味清香\n¥2.98\n0\n大红西红柿约500g\n炒菜煲汤\n炖煮慢熬\n番茄蛋汤\n¥4.98\n0\n云南生菜约500g\n脆嫩爽口\n色泽青翠\n基地直供\n¥5.49\n0\n去皮红洋葱约600g\n爆炒生香\n凉拌爽脆\n脆嫩多汁\n¥2.99\n0\n土豆约600g\n基地直采\n新鲜采挖\n鲜香细糯\n¥2.99\n0\n农夫山泉饮用天然水4L（加赠500ml）\n呈弱碱性\n家庭桶装\n天然水源\n¥6.5\n0\n火锅菜·水果小黄瓜约500g\n冷藏\n洗净即食\n小胃友好\n¥6.96\n¥6.98\n0\n蒜头250g（裸装）\n外表洁净\n蒜瓣均匀\n辛辣够味\n¥4.98\n0\n白蘑菇230g\n切根处理\n提鲜增香\n菌肥肉厚\n¥4.58\n¥5.58\n0\n优野普罗旺斯西红柿约500g\n炒菜煲汤\n酸甜可口\n果实圆润\n¥5.8\n0\n沙地蜜薯约600g\n软糯绵密\n大小均匀\n薯味香浓\n¥3.99\n¥3.33/500g\n0\n优赐精选鲜鸡蛋1.5kg（30枚）\n安心鲜蛋\n严控 严检 严管\n营养健康\n¥23.8\n0\n胡萝卜约600g\n基地直采\n新鲜采摘\n条形匀称\n¥2.99\n¥2.49/500g\n0\n西兰花约500g\n凉拌清炒\n花蕾紧实\n茎脆蕾糯\n¥3.95\n¥3.99\n0\n黄粒甜玉米约850g\n冷藏\n基地直采\n精心挑选\n¥5.99\n¥3.52/500g\n0\n红颜草莓500g/盒（单果15g起）\n单果15g+\n水果沙拉\n香甜可口\n¥39.9\n抢购价\n¥43.99\n0\n抢\n已抢 0%\n优赐可生食级营养谷物蛋1kg（20枚）\n安心鲜蛋\n严控 严检 严管\n可生食级标准\n¥18.9\n抢购价\n¥19.9\n0\n抢\n已抢 0%\n使用完整服务\n同意隐私政策后，即可使用完整服务\n我们将充分尊重并保护您的个人信息，关于我们需收集、处理的必要信息可查看《朴朴隐私政策》。如您不同意隐私政策，很遗憾我们将无法为您提供完整的功能服务。\n同意并继续\n不同意，进入浏览模式",
+      "passed": true
+    },
+    "inspector": {
+      "frames": [
+        "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa-inspector__/",
+        "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/?path=page%2Fhome%2Findex%2Findex",
+        "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/appservice.html?v=1&path=page%2Fhome%2Findex%2Findex&query=",
+        "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/subcontext.html?id=2",
+        "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/subcontext.html?id=3&empty=1",
+        "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/subcontext.html?id=4&empty=1",
+        "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/webview/page/home/index/index.html?id=1&v=1"
+      ],
+      "webSockets": [
+        "ws://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/ws",
+        "ws://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/ws"
+      ],
+      "trafficVisible": true,
+      "identity": "wx336dcaf6a1ecf632",
+      "title": "wxa-inspector",
+      "passed": true
+    },
+    "httpOnly": {
+      "checkedAt": "2026-12-09T10:29:47.681Z",
+      "url": "http://localhost:3000",
+      "status": 200,
+      "miniapp": {
+        "appid": "wx336dcaf6a1ecf632",
+        "policy": "http-only",
+        "result": {
+          "error": {
+            "errMsg": "createTCPSocket:fail TCP disabled by HTTP-only policy; use the application's HTTP fallback",
+            "errCode": -1,
+            "errno": -1,
+            "code": "WXA_HTTP_ONLY",
+            "retryable": false,
+            "fallback": "http"
+          },
+          "errors": 1,
+          "closes": 1,
+          "status": 200,
+          "apps": 39
+        }
+      },
+      "inspector": {
+        "title": "wxa-inspector",
+        "traffic": true,
+        "sockets": [
+          "ws://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/ws",
+          "ws://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/ws"
+        ]
+      },
+      "game": {
+        "appid": "wx141bfb9b73c970a9",
+        "entry": true,
+        "errors": 1,
+        "closes": 1,
+        "opens": 0,
+        "closeCode": 1008,
+        "http": 200,
+        "readyState": 3,
+        "networkWebSockets": []
+      },
+      "passed": true
+    },
+    "pluginExport": {
+      "checkedAt": "2026-12-09T10:34:01.608Z",
+      "attempts": [
+        {
+          "errors": [
+            "Cannot read properties of undefined (reading 'limiter')",
+            "接口返回错误:[object Object]"
+          ],
+          "loaded": [
+            "pages/union/app-service.js",
+            "app-service.js",
+            "pages/common-js-lib/app-service.js",
+            "pages/jdwebm/app-service.js",
+            "pages/hourly_lbs/app-service.js",
+            "pages/common-components-2/app-service.js",
+            "pages/common-components/app-service.js",
+            "pages/index/pages/app-service.js"
+          ],
+          "exportKeys": [
+            "getMiniProgramUnpl",
+            "getMiniProgramCookie"
+          ],
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "attempt": 1,
+          "initialAssertionPassed": false,
+          "pluginExportPassed": true,
+          "noRuntimeErrors": false
+        },
+        {
+          "errors": [
+            "Cannot read properties of undefined (reading 'limiter')",
+            "接口返回错误:[object Object]"
+          ],
+          "loaded": [
+            "pages/union/app-service.js",
+            "app-service.js",
+            "pages/common-js-lib/app-service.js",
+            "pages/jdwebm/app-service.js",
+            "pages/hourly_lbs/app-service.js",
+            "pages/common-components-2/app-service.js",
+            "pages/common-components/app-service.js",
+            "pages/index/pages/app-service.js"
+          ],
+          "exportKeys": [
+            "getMiniProgramUnpl",
+            "getMiniProgramCookie"
+          ],
+          "current": {
+            "webviewId": 1,
+            "path": "pages/index/index",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "attempt": 2,
+          "initialAssertionPassed": false,
+          "pluginExportPassed": true,
+          "noRuntimeErrors": false
+        }
+      ],
+      "note": "pluginModule repaired; limiter and upstream business errors still recur independently. Retain original stricter assertion outcome."
+    }
+  },
+  "productionFixed": [
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "root": "page/agent/agentHotel/skills/",
+      "passed": true,
+      "runtimeErrors": [],
+      "pageErrors": []
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "root": "page/hotel/pages/sky/hotel-list-sse/",
+      "passed": true,
+      "runtimeErrors": [],
+      "pageErrors": []
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "root": "page/mergeTrain/subGrab/",
+      "passed": true,
+      "runtimeErrors": [],
+      "pageErrors": []
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "root": "pages/order_center/list/",
+      "passed": true,
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "pageErrors": []
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "root": "pages/order_center/detail/",
+      "passed": true,
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "pageErrors": []
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "root": "mc-one-base/",
+      "passed": true,
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
+      ],
+      "pageErrors": []
+    }
+  ],
+  "unchangedSource": [
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "file": "pages/bus/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "file": "__wx__/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx1e113254eda17715",
+      "file": "pages/asyncComponentsPages/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx2672757b4553d5d7",
+      "file": "packageActivity/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "file": "package_activity/garden/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "file": "package_activity/farm/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "file": "package_activity/ranch/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "file": "__wx__/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "page/agent/agentHotel/skills/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "page/flight/asyncpkgs/pkga/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "page/flight/asyncpkgs/pkgc/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "page/flightcommon/async/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "page/flightcommon/hometab/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "page/hotel/pages/sky/hotel-list-sse/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "page/mergeTrain/subGrab/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "page/train/12306/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "file": "__wx__/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "file": "app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "file": "packages/sub-list/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "file": "packages/cruise/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "file": "packages/functional/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "file": "packageMid/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "file": "packageRecorder/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "file": "packageSuxiaotuan/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "file": "__wx__/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx73247c7819d61796",
+      "file": "__wx__/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx799d4d93a341b368",
+      "file": "pages/travel/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx7bb576902363f4ff",
+      "file": "pages/security/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "pages/order_center/detail/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "pages/order_center/list/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "pages/order_center/shared-async/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "pages/content/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "pages/common-components-2/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "pages/hourly_lbs/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "pages/common-js-lib/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "pages/jdwebm/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "file": "__wx__/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "file": "asyncPackages/hotStartup/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "file": "asyncPackages/hotStartupSecond/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "file": "asyncPackages/coldStartup/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wx9df7443125e6f01a",
+      "file": "subPages/post/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxb8c24a764d1e1e6d",
+      "file": "pages/jdwebm/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxca1fe42a16552094",
+      "file": "async-lib/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "gnc/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "waimai-mt-sub-101/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "mobikeDynamic/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "mobike/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "zhenguo/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "zhenguo-component-filter/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "zhenguo-component-product/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "zhenguo-component-booking/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "waimai-mt-sub-1/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "sub_medicine4/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "sgmsc-sub-main/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "sgmsc-sub-1/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "sgmsc-sub-2/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "sgmsc-sub-3/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "sgmsc-sub-5/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "sgmsc-sub-6/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "hotel-list-sub-packages/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "hotel-poi-list/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "hotel-common/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "gc/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "pepper/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "file": "mc-one-base/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/asyncSub/package3/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/asyncSub/zhuque/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/asyncSub/mqtt/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/goodShopping/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/checkout/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/public/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/list/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/microProductGoodShop/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/microProductdetail/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/gDiamond/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/address/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/debugger/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/tmp/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/userEducation/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/customer/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/livePlayer/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/robot/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/limitedSubsidy/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareAction/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/complaint/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/subBrowerTask/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/shareAct/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/redPackCoverTask/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/redPackCoverV2/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/redPackCoverQun/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/outlet/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/liveAsync/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/candy/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/inviteEarnV2/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/oldBringNewV2/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/groupWelfareCenter/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/communityBuy/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/cartShare/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "miniprogram_npm/@wxnpm/wx-img-clipper/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/jimei/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/wxk/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/gdTradeUnion/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/awardStepBack/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/posterLogin/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/fdsPage/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/faceDetect/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/myAssets/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/shareGetCoupon/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/shareActivity/productWish/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/main/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/goodSaveMoney/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/carbonPlatform/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/studentVerify/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/present/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/aftersale/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/multiTrigger/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/surprice/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "vipshop/productDetailAsync/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "skills/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "file": "independent/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "file": "pages/focus_service/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "file": "pages/help_home/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "file": "app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "file": "pintuan-order/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "file": "pages-pintuan/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "file": "elecheck/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "file": "ele-order-detail/app-service.js",
+      "unchanged": true
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "file": "ele-cmp/app-service.js",
+      "unchanged": true
+    }
+  ],
+  "additionalPageErrorComparison": {
+    "oldPassed": 7,
+    "currentPassed": 6,
+    "total": 18,
+    "note": "Old 11/18 and current 12/18 failed; differences remain unassigned; snapshot retains all 18 failures."
+  }
+}

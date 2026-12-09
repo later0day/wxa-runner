@@ -84,9 +84,75 @@ export function compiledChunkRoutes(win: Window, names: string[]) {
 }
 
 /** 手机包有同步跨包 require；模块缺失时先注入其所属分包，再继续原来的 require。 */
+function compiledRetry(win: Window, files: string[]) {
+  const loadDependency = (id: string): string | null => {
+    const alias = (win as any).__wxaCompiledOptions?.moduleAliases?.[id];
+    const resolved = alias || id;
+    const owner = files
+      .filter(file => {
+        const prefix = file.slice(0, file.lastIndexOf('/') + 1);
+        return prefix && resolved.startsWith(prefix);
+      })
+      .sort((a, b) => b.length - a.length)[0];
+    if (owner && !(win as any).__wxaCompiledLoaded?.has(owner) && !(win as any).__wxaCompiledLoading?.has(owner)) {
+      injectCompiledPackages(win, [owner.slice(0, owner.lastIndexOf('/'))], files, true, resolved);
+      return alias || '';
+    }
+    return alias || null;
+  };
+  const retry = (require: Function, context: unknown, values: unknown[], error: unknown, moduleId: string) => {
+    const id = /module '([^']+)' is not defined/.exec((error as any)?.message || '')?.[1];
+    const alias = id ? loadDependency(id) : null;
+    if (alias === null) throw error;
+    if (!alias) return Reflect.apply(require, context, values);
+    // SDK's bound require treats even '/foo' as module-relative. Express the
+    // explicit target relative to the calling module, retaining that SDK scope.
+    const from = moduleId.replace(/^\//, '').split('/');
+    from.pop();
+    const to = alias.replace(/^\//, '').split('/');
+    while (from.length && to.length && from[0] === to[0]) {
+      from.shift();
+      to.shift();
+    }
+    const relative = '../'.repeat(from.length) + to.join('/');
+    return Reflect.apply(require, context, [relative.startsWith('.') ? relative : './' + relative, ...values.slice(1)]);
+  };
+  return retry;
+}
+
+/** Plugins use a separate SDK resolver to import their host application's code. */
+export function compiledPluginDefine(win: Window, definePlugin: Function, files: string[]): Function {
+  const retry = compiledRetry(win, files);
+  return new Proxy(definePlugin, {
+    apply(target, receiver, args) {
+      if (typeof args[1] === 'function') {
+        args[1] = new Proxy(args[1], {
+          apply(factory, context, params) {
+            if (typeof params[13] === 'function') {
+              params[13] = new Proxy(params[13], {
+                apply(require, self, values) {
+                  try {
+                    return Reflect.apply(require, self, values);
+                  } catch (error) {
+                    return retry(require, self, values, error, '');
+                  }
+                }
+              });
+            }
+            return Reflect.apply(factory, context, params);
+          }
+        });
+      }
+      return Reflect.apply(target, receiver, args);
+    }
+  });
+}
+
 export function compiledDefine(win: Window, define: Function, files: string[]): Function {
+  const retry = compiledRetry(win, files);
   return new Proxy(define, {
     apply(target, receiver, args) {
+      const moduleId = String(args[0]);
       if (typeof args[1] === 'function') {
         args[1] = new Proxy(args[1], {
           apply(factory, self, params) {
@@ -97,20 +163,27 @@ export function compiledDefine(win: Window, define: Function, files: string[]): 
                   try {
                     return Reflect.apply(require, context, values);
                   } catch (error) {
-                    const id = /module '([^']+)' is not defined/.exec((error as any)?.message || '')?.[1];
-                    const owner =
-                      id &&
-                      files
-                        .filter(file => {
-                          const prefix = file.slice(0, file.lastIndexOf('/') + 1);
-                          return prefix && id.startsWith(prefix);
-                        })
-                        .sort((a, b) => b.length - a.length)[0];
-                    // 未声明的模块或已经执行过的包不能靠重试修复；保留真正的缺失错误。
-                    if (!owner || (win as any).__wxaCompiledLoaded?.has(owner)) throw error;
-                    injectCompiledPackages(win, [owner.slice(0, owner.lastIndexOf('/'))], files);
-                    return Reflect.apply(require, context, values);
+                    return retry(require, context, values, error, moduleId);
                   }
+                },
+                get(require, key, receiver) {
+                  const value = Reflect.get(require, key, receiver);
+                  const descriptor = Reflect.getOwnPropertyDescriptor(require, key);
+                  if (
+                    key !== 'async' ||
+                    typeof value !== 'function' ||
+                    (descriptor?.configurable === false && descriptor.writable === false)
+                  )
+                    return value;
+                  return function (this: unknown, ...values: unknown[]) {
+                    let result;
+                    try {
+                      result = Reflect.apply(value, this, values);
+                    } catch (error) {
+                      return retry(value, this, values, error, moduleId);
+                    }
+                    return result?.then ? result.then(undefined, (error: unknown) => retry(value, this, values, error, moduleId)) : result;
+                  };
                 }
               });
             }
@@ -123,14 +196,18 @@ export function compiledDefine(win: Window, define: Function, files: string[]): 
   });
 }
 
-export function injectCompiledPackages(win: Window, roots: string[], files: string[]) {
+export function injectCompiledPackages(win: Window, roots: string[], files: string[], service = true, requestedModule?: string) {
   const loaded: Set<string> = ((win as any).__wxaCompiledLoaded ??= new Set());
+  const loading: Set<string> = ((win as any).__wxaCompiledLoading ??= new Set());
   for (const root of roots) {
     const prefix = root === '__APP__' ? '' : root.replace(/^\/+|\/+$/g, '') + '/';
     const file = files.find(file => file.slice(0, file.lastIndexOf('/') + 1) === prefix);
     if (!file) throw new Error(`发布包缺少 ${root} 的入口脚本`);
-    if (loaded.has(file)) continue;
-    loaded.add(file);
+    if (loaded.has(file) || loading.has(file)) continue;
+    loading.add(file);
+    const scope = win as any;
+    const previousRequestedModule = scope.__wxaCompiledRequestedModule;
+    const route = { __wxRoute: scope.__wxRoute, __wxRouteBegin: scope.__wxRouteBegin, __wxAppCurrentFile__: scope.__wxAppCurrentFile__ };
     // 内联 script 抛错会触发目标窗口的 error 事件，appendChild 本身并不会抛错。
     // 显式收集同步执行异常，避免分包只执行了一半却返回加载成功、以后也无法重试。
     let executionError: Error | undefined;
@@ -139,12 +216,20 @@ export function injectCompiledPackages(win: Window, roots: string[], files: stri
     };
     win.addEventListener('error', onError);
     try {
-      runScript(win, '/' + file, compiledScriptScope(readSync('/' + file)));
+      const dependencies = (win as any).__wxaCompiledOptions?.dependencies?.[root.replace(/\/$/, '')] || [];
+      if (service && dependencies.length) injectCompiledPackages(win, dependencies, files);
+      scope.__wxaCompiledRequestedModule = requestedModule;
+      const code = readSync(service ? '/__wxa__/compiled-service/' + file : '/' + file);
+      runScript(win, '/' + file, service ? code : compiledScriptScope(code));
       if (executionError) throw executionError;
+      loaded.add(file);
     } catch (error) {
       loaded.delete(file);
       throw error;
     } finally {
+      loading.delete(file);
+      Object.assign(scope, route);
+      scope.__wxaCompiledRequestedModule = previousRequestedModule;
       win.removeEventListener('error', onError);
     }
   }

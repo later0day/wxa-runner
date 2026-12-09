@@ -1,0 +1,126 @@
+{
+  "generatedAt": "2026-12-09T10:36:07.331Z",
+  "routes": [
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "name": "携程",
+      "root": "pages/bus/",
+      "route": "pages/bus/obook/obook",
+      "file": "pages/bus/app-service.js",
+      "line": 6053,
+      "sourceSHA256": "7741000d8e5cc678646a03f91eb21a46a84cc7118ec20b0b3411eaf5c055d585",
+      "body": "empty-factory",
+      "note": "真实工厂没有 Page/Component 注册；仍保留为页面验收失败。仅注入工具/资源不等于页面可导航。"
+    },
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "name": "携程",
+      "root": "pages/bus/",
+      "route": "pages/bus/book/x",
+      "file": "pages/bus/app-service.js",
+      "line": 2369,
+      "sourceSHA256": "7741000d8e5cc678646a03f91eb21a46a84cc7118ec20b0b3411eaf5c055d585",
+      "body": "empty-factory",
+      "note": "真实工厂没有 Page/Component 注册；仍保留为页面验收失败。仅注入工具/资源不等于页面可导航。"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flight/asyncpkgs/pkga/",
+      "route": "page/flight/asyncpkgs/pkga/pages/index",
+      "file": "page/flight/asyncpkgs/pkga/app-service.js",
+      "line": 84,
+      "sourceSHA256": "2ffa19b4754d93db0754cbf17f18b41897a7f51505269afc676c6c0f8e3d8cb9",
+      "body": "empty-factory",
+      "note": "真实工厂没有 Page/Component 注册；仍保留为页面验收失败。仅注入工具/资源不等于页面可导航。"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flight/asyncpkgs/pkgc/",
+      "route": "page/flight/asyncpkgs/pkgc/pages/index",
+      "file": "page/flight/asyncpkgs/pkgc/app-service.js",
+      "line": 3153,
+      "sourceSHA256": "fefb44648d643a46b9fe1a1cacbc57f5b8236df06fd00ebd63d71c7a4ac5604e",
+      "body": "empty-factory",
+      "note": "真实工厂没有 Page/Component 注册；仍保留为页面验收失败。仅注入工具/资源不等于页面可导航。"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flightcommon/async/",
+      "route": "page/flightcommon/async/pages/index/index",
+      "file": "page/flightcommon/async/app-service.js",
+      "line": 2117,
+      "sourceSHA256": "2a18864875dc3607745f4a737ebb36004e97f098ba3ddd4d80f321a9f7ad0b68",
+      "body": "empty-exports",
+      "note": "真实工厂没有 Page/Component 注册；仍保留为页面验收失败。仅注入工具/资源不等于页面可导航。"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/flightcommon/hometab/",
+      "route": "page/flightcommon/hometab/pages/index/index",
+      "file": "page/flightcommon/hometab/app-service.js",
+      "line": 864,
+      "sourceSHA256": "f139ec1ddaacb76ece341ee91a72b8acb40e2aef622a3b373883fcc73a2478ce",
+      "body": "empty-exports",
+      "note": "真实工厂没有 Page/Component 注册；仍保留为页面验收失败。仅注入工具/资源不等于页面可导航。"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "root": "page/train/12306/",
+      "route": "page/train/12306/setNewPassword/setNewPassword",
+      "file": "page/train/12306/app-service.js",
+      "line": 656,
+      "sourceSHA256": "184796831cb9bc540ff025793314d21cb20295908741eba0678e370896d6bb7a",
+      "body": "empty-factory",
+      "note": "真实工厂没有 Page/Component 注册；仍保留为页面验收失败。仅注入工具/资源不等于页面可导航。"
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/hotStartup/",
+      "route": "asyncPackages/hotStartup/pages/empty/index",
+      "file": "asyncPackages/hotStartup/app-service.js",
+      "line": 6372,
+      "sourceSHA256": "79813eab6a27c023fb00c26c6f4cb60117fce6e0d3fa29aacc8022f69a56344a",
+      "body": "empty-factory",
+      "note": "真实工厂没有 Page/Component 注册；仍保留为页面验收失败。仅注入工具/资源不等于页面可导航。"
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/coldStartup/",
+      "route": "asyncPackages/coldStartup/pages/empty/index",
+      "file": "asyncPackages/coldStartup/app-service.js",
+      "line": 5184,
+      "sourceSHA256": "d99a2d84ad01996df258d631c755ae9a9050540797b598528b8c716ea58e21b6",
+      "body": "empty-factory",
+      "note": "真实工厂没有 Page/Component 注册；仍保留为页面验收失败。仅注入工具/资源不等于页面可导航。"
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "root": "asyncPackages/hotStartupSecond/",
+      "route": "asyncPackages/hotStartupSecond/pages/empty/index",
+      "file": "asyncPackages/hotStartupSecond/app-service.js",
+      "line": 3615,
+      "sourceSHA256": "48762c2ca6278d1846e779c68f38ddbed09f4b1bc53ad22192029dcc251981bc",
+      "body": "empty-factory",
+      "note": "真实工厂没有 Page/Component 注册；仍保留为页面验收失败。仅注入工具/资源不等于页面可导航。"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "root": "zhenguo-component-booking/",
+      "route": "zhenguo-component-booking/index",
+      "file": "zhenguo-component-booking/app-service.js",
+      "line": 3,
+      "sourceSHA256": "d64585a77bac03208b0204ff7916121fd111c70eaa0139c2f2710116ef71870c",
+      "body": "empty-factory",
+      "note": "真实工厂没有 Page/Component 注册；仍保留为页面验收失败。仅注入工具/资源不等于页面可导航。"
+    }
+  ]
+}

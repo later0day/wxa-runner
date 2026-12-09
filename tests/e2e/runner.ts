@@ -12,7 +12,7 @@ import { listBaseLibs } from '../../packages/extractor/src/baselib';
 import { DevServer, DevServerOptions } from '../../packages/core/src/server/DevServer';
 import { createProject, hasToolchain, REPO_ROOT } from '../helpers';
 
-const RUNTIME_DIR = path.join(REPO_ROOT, 'packages/core/dist/runtime');
+const RUNTIME_DIR = process.env.WXA_RUNTIME_DIR || path.join(REPO_ROOT, 'packages/core/dist/runtime');
 /** Chrome 的默认安装位置：macOS，Windows 的全局安装和用户级安装 */
 const DEFAULT_CHROMES = [
   '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
@@ -53,6 +53,7 @@ export interface RunnerOptions {
   /** 兼容恢复的历史用例，传递给 DevServer 的旧参数名 */
   realLogin?: boolean;
   setup?: DevServerOptions['setup'];
+  compiled?: DevServerOptions['compiled'];
   forwardConsole?: DevServerOptions['forwardConsole'];
   /** 开发服务器的终端输出，默认丢弃 */
   logger?: DevServerOptions['logger'];
@@ -71,11 +72,14 @@ export interface Runner {
 /** project 传文件内容时在临时目录生成项目；传路径时直接运行已有的项目（如 examples 下的示例） */
 export async function startRunner(project: Record<string, string | object> | string, options: RunnerOptions = {}): Promise<Runner> {
   const server = new DevServer({
-    projectPath: typeof project === 'string' ? project : createProject({
-      'project.config.json': { appid: 'wxtest0000000000', compileType: 'miniprogram' },
-      'app.js': 'App({});',
-      ...project
-    }),
+    projectPath:
+      typeof project === 'string'
+        ? project
+        : createProject({
+            'project.config.json': { appid: 'wxtest0000000000', compileType: 'miniprogram' },
+            'app.js': 'App({});',
+            ...project
+          }),
     port: 0,
     watch: false,
     baseLibVersion: options.baseLibVersion,
@@ -83,6 +87,7 @@ export async function startRunner(project: Record<string, string | object> | str
     devtoolsLogin: options.devtoolsLogin,
     realLogin: options.realLogin,
     setup: options.setup,
+    compiled: options.compiled,
     forwardConsole: options.forwardConsole,
     runtimeDir: RUNTIME_DIR,
     logger: options.logger ?? { log: () => undefined, warn: () => undefined, error: () => undefined },
@@ -113,14 +118,16 @@ export async function startRunner(project: Record<string, string | object> | str
 /** 等元素文本变成期望值；超时后用实际文本断言，失败信息里能看到页面停在了哪一步 */
 export async function expectText(frame: Frame, selector: string, expected: string | RegExp, timeout = 5000) {
   const pattern = typeof expected === 'string' ? { source: expected, exact: true } : { source: expected.source, exact: false };
-  await frame.waitForFunction(
-    ([s, p]) => {
-      const text = document.querySelector(s)?.textContent ?? '';
-      return p.exact ? text === p.source : new RegExp(p.source).test(text);
-    },
-    [selector, pattern] as const,
-    { timeout }
-  ).catch(() => undefined);
+  await frame
+    .waitForFunction(
+      ([s, p]) => {
+        const text = document.querySelector(s)?.textContent ?? '';
+        return p.exact ? text === p.source : new RegExp(p.source).test(text);
+      },
+      [selector, pattern] as const,
+      { timeout }
+    )
+    .catch(() => undefined);
   const actual = await frame.textContent(selector);
   if (typeof expected === 'string') expect(actual).toBe(expected);
   else expect(actual).toMatch(expected);

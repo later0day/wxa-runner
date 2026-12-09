@@ -22,7 +22,7 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
         pages: [MAIN, 'queued/page'],
         subPackages: [{ root: 'part', name: 'detail-package', pages: ['pages/detail/detail'] }],
         workers: 'workers',
-        plugins: { cached: { provider: PLUGIN, version: '1.0.0' } }
+        plugins: { cached: { provider: PLUGIN, version: '1.0.0', export: 'plugin-host/value.js' } }
       },
       'app.js': 'console=Object.assign({},console);App({});',
       'queued/page.wxml': '<view id="queued">{{late}}</view>',
@@ -33,10 +33,10 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
       [MAIN + '.wxml']:
         '<view id="batch">{{batch}}</view><button id="load" bindtap="load">load</button><view id="value">{{value}}</view><button id="worker" bindtap="startWorker">worker</button><view id="reply">{{reply}}</view>',
       [MAIN + '.js']:
-        `Page({data:{batch:'',value:''},onLoad(){wx.batchSetStorageSync([{key:'zero',value:0},{key:'false',value:false}]);this.setData({batch:JSON.stringify(wx.batchGetStorageSync(['zero','missing','false']))});},load(){require.async('../../part/value.js').then(value=>this.setData({value}));},auth(name){return new Promise(resolve=>wx[name]({complete:resolve}));},startWorker(){this.worker=wx.createWorker('workers/index.js');this.worker.onMessage(reply=>this.setData({reply:JSON.stringify(reply)}));this.worker.postMessage({value:21});},onUnload(){if(this.worker)this.worker.terminate();}});`,
+        `Page({data:{batch:'',value:''},onLoad(){wx.batchSetStorageSync([{key:'zero',value:0},{key:'false',value:false}]);this.setData({batch:JSON.stringify(wx.batchGetStorageSync(['zero','missing','false']))});},load(){require.async('../../part/value.js').then(value=>this.setData({value}));},asyncShared(){globalThis.fixtureAsyncStarted=true;const pending=require.async('../../shared/value.js');globalThis.fixtureAsyncCallerReturned=true;return pending;},auth(name){return new Promise(resolve=>wx[name]({complete:resolve}));},startWorker(){this.worker=wx.createWorker('workers/index.js');this.worker.onMessage(reply=>this.setData({reply:JSON.stringify(reply)}));this.worker.postMessage({value:21});},onUnload(){if(this.worker)this.worker.terminate();}});`,
       [DETAIL + '.wxml']: '<view id="detail">compiled detail</view>',
       [DETAIL + '.js']:
-        'console=Object.assign({},console);const value=require("../../../shared/value.js");globalThis.compiledShared=value;Page({data:{value}});',
+        'console=Object.assign({},console);const value=require("../../../shared/value.js");globalThis.compiledShared=value;Page({data:{value,alias:require("../../../legacy/value.js"),forward:globalThis.fixtureProvider(require("../../forward.js"))}});',
       'part/value.js': 'module.exports="loaded from compiled subpackage";',
       'workers/index.js': "const twice=require('./twice.js');worker.onMessage(message=>worker.postMessage({value:twice(message.value)}));",
       'workers/twice.js': 'module.exports=value=>value*2;'
@@ -52,21 +52,30 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
         .join('\n') +
       `\nrequire('app.js');__wxRoute='${MAIN}';__wxRouteBegin=true;__wxAppCurrentFile__='${MAIN}.js';require('${MAIN}.js');__wxRoute='queued/page';__wxRouteBegin=true;__wxAppCurrentFile__='queued/page.js';require('queued/page.js');`;
     const subScript =
+      'define("part/forward.js",function(require,module){globalThis.forwardRuns=(globalThis.forwardRuns||0)+1;module.exports=require("./later.js");});require("part/forward.js");' +
+      'define("part/later.js",function(require,module){module.exports=84;});' +
       build.modules
         .filter(id => id.startsWith('part/'))
         .map(id => builder.getModuleScript(id))
-        .join('\n') + `\n__wxRoute='${DETAIL}';__wxRouteBegin=true;__wxAppCurrentFile__='${DETAIL}.js';require('${DETAIL}.js');`;
+        .join('\n') +
+      `\n__wxRoute='${DETAIL}';__wxRouteBegin=true;__wxAppCurrentFile__='${DETAIL}.js';require('${DETAIL}.js');`;
     const fragment = (page: string) =>
       `<script>document.dispatchEvent(new CustomEvent('generateFuncReady',{detail:{generateFunc:$gwx('./${page}.wxml')}}));</script>`;
     const config = {
       ...build.wxConfig,
-      subPackages: [...build.wxConfig.subPackages, { root: 'broken' }, { root: 'shared' }],
+      subPackages: [...build.wxConfig.subPackages, { root: 'broken' }, { root: 'shared' }, { root: 'bootstrap' }, { root: 'plugin-host' }],
       workers: undefined,
       pages: build.pages,
       renderer: { default: 'skyline', allUsed: ['skyline'] }
     };
     const plugin = await packFakePlugin(PLUGIN, [
-      { name: 'hello', path: 'pages/hello', title: 'cached plugin', wxml: '<view id="plugin">offline plugin</view>', js: 'Page({});' }
+      {
+        name: 'hello',
+        path: 'pages/hello',
+        title: 'cached plugin',
+        wxml: '<view id="plugin">offline plugin</view><view id="host-value">{{hostValue}}</view>',
+        js: 'Page({data:{hostValue:requireMiniProgram().value}});'
+      }
     ]);
     temporary = createProject({
       'main.wxapkg': packWxvpkg({
@@ -90,8 +99,18 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
       }),
       'shared.wxapkg': packWxvpkg({
         '/shared/app-service.js':
-          'globalThis.compiledSharedRuns=(globalThis.compiledSharedRuns||0)+1;define("shared/value.js",function(require,module,exports){module.exports=42;});__wxRoute="shared/dependency";__wxRouteBegin=true;__wxAppCurrentFile__="shared/dependency.js";wx.__fixtureChunks__.push([[],{},r=>r.O()]);',
+          'globalThis.compiledSharedRuns=(globalThis.compiledSharedRuns||0)+1;define("shared/consumer.js",function(){if(!globalThis.fixtureAsyncStarted&&!globalThis.fixtureProviderReady)throw new Error("provider must initialize before package entries");});require("shared/consumer.js");define("shared/value.js",function(require,module,exports){if(globalThis.fixtureAsyncStarted&&!globalThis.fixtureAsyncCallerReturned)throw new Error("async require executed before caller initialization");globalThis.fixtureProviderReady=true;module.exports=42;});__wxRoute="shared/dependency";__wxRouteBegin=true;__wxAppCurrentFile__="shared/dependency.js";wx.__fixtureChunks__.push([[],{},r=>r.O()]);',
         '/shared/page-frame.js': ';'
+      }),
+      'bootstrap.wxapkg': packWxvpkg({
+        '/bootstrap/app-service.js':
+          'globalThis.fixtureBootstrapRuns=(globalThis.fixtureBootstrapRuns||0)+1;globalThis.fixtureProvider=value=>value;',
+        '/bootstrap/page-frame.js': ';'
+      }),
+      'plugin-host.wxapkg': packWxvpkg({
+        '/plugin-host/app-service.js':
+          'define("plugin-host/value.js",function(require,module){globalThis.fixturePluginHostRuns=(globalThis.fixturePluginHostRuns||0)+1;module.exports={value:126};});',
+        '/plugin-host/page-frame.js': ';'
       }),
       'plugin.wxapkg': plugin,
       'manifest.json': {
@@ -102,6 +121,8 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
           { name: 'part.wxapkg', kind: 'code' },
           { name: 'broken.wxapkg', kind: 'code' },
           { name: 'shared.wxapkg', kind: 'code' },
+          { name: 'bootstrap.wxapkg', kind: 'code' },
+          { name: 'plugin-host.wxapkg', kind: 'code' },
           { name: 'plugin.wxapkg', kind: 'plugin', provider: PLUGIN }
         ]
       }
@@ -114,7 +135,10 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
       output
     ]);
     expect(fs.readdirSync(output).some(file => file.endsWith('.wxml'))).toBe(false);
-    runner = await startRunner(output, { baseLibVersion: '3.18.2' });
+    runner = await startRunner(output, {
+      baseLibVersion: '3.18.2',
+      compiled: { version: '1', dependencies: { part: ['bootstrap'] }, moduleAliases: { 'legacy/value.js': 'shared/value.js' } }
+    });
     fs.rmSync(source, { recursive: true, force: true });
     builder.dispose();
   });
@@ -181,6 +205,24 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
         return { value: win.compiledShared, runs: win.compiledSharedRuns, loaded: [...win.__wxaCompiledLoaded] };
       })
     ).toMatchObject({ value: 42, runs: 1, loaded: expect.arrayContaining(['part/app-service.js', 'shared/app-service.js']) });
+    expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
+  });
+
+  it('分包内先执行后定义的依赖可冷加载，真实 SDK 缓存不重复执行工厂', async () => {
+    await runner.open('/');
+    await runner.page.evaluate(url => window.__wxa_test_api__.navigateTo(url), '/' + DETAIL);
+    expect(await runner.page.evaluate(() => window.__wxa_test_api__.pageData())).toMatchObject({ forward: 84, alias: 42 });
+    await runner.page.evaluate(() => window.__wxa_test_api__.navigateBack());
+    await runner.page.evaluate(url => window.__wxa_test_api__.navigateTo(url), '/' + DETAIL);
+    expect(await runner.page.evaluate(() => (window as any).__wxaHost.serviceWindow().forwardRuns)).toBe(1);
+    expect(await runner.page.evaluate(() => (window as any).__wxaHost.serviceWindow().fixtureBootstrapRuns)).toBe(1);
+    expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
+  });
+
+  it('异步 require 也能解析尚未加载的包，保留原生 Promise 和模块缓存', async () => {
+    await runner.open('/');
+    expect(await runner.page.evaluate(() => window.__wxa_test_api__.callPageMethod('asyncShared'))).toBe(42);
+    expect(await runner.page.evaluate(() => (window as any).__wxaHost.serviceWindow().compiledSharedRuns)).toBe(1);
     expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
   });
 
@@ -286,5 +328,17 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
     const body = await response.json();
     expect(Buffer.from(body.result.data, 'base64').toString()).toBe('compressed package data');
     expect((await (await runner.page.request.get(runner.base + '/__wxa__/app-info.json')).json()).devtoolsLogin).toBe(false);
+  });
+  it('插件 requireMiniProgram 自动加载宿主分包并保留 SDK 缓存', async () => {
+    await runner.open('/');
+    expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
+    expect(await runner.page.evaluate(() => (window as any).__wxaHost.serviceWindow().fixturePluginHostRuns)).toBe(1);
+    await runner.page.evaluate(() => window.__wxa_test_api__.navigateTo('/__plugin__/wx0000000000000002/pages/hello'));
+    const current = (await runner.page.evaluate(() => window.__wxa_test_api__.currentPage()))!;
+    await expectText(runner.page.frame({ name: current.frameName })!, '#host-value', '126');
+    await runner.page.evaluate(() => window.__wxa_test_api__.navigateBack());
+    await runner.page.evaluate(() => window.__wxa_test_api__.navigateTo('/__plugin__/wx0000000000000002/pages/hello'));
+    expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
+    expect(await runner.page.evaluate(() => (window as any).__wxaHost.serviceWindow().fixturePluginHostRuns)).toBe(1);
   });
 });

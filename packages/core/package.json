@@ -59,6 +59,7 @@
   "dependencies": {
     "@open-wxa/wxa-runner-compiler": "workspace:*",
     "@open-wxa/wxa-runner-extractor": "workspace:*",
+    "acorn": "8.19.0",
     "chokidar": "^3.5.3",
     "esbuild": "^0.28.2",
     "express": "^4.18.2",

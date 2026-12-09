@@ -1,4 +1,6 @@
 import { compiledScriptScope } from './compiledScript';
+import { deferCompiledRequires } from './compiledRequires';
+import type { CompiledAppOptions } from './compiledOptions';
 /** 手机发布包已包含模板、样式和 define 模块，不能再交给源码编译器。 */
 import fs from 'fs';
 import path from 'path';
@@ -12,13 +14,39 @@ export class CompiledAppBuilder extends AppBuilder {
   private readonly result: BuildResult;
   private readonly serviceFiles: string[];
   private readonly chunkGlobals: string[];
+  private readonly services = new Map<string, string>();
 
-  constructor(project: MiniProgram) {
+  constructor(
+    project: MiniProgram,
+    private readonly options: CompiledAppOptions = {}
+  ) {
     super(project);
     const start = Date.now();
     const manifest = JSON.parse(project.readText('wxa.compiled.json'));
     if (manifest.format !== 1) throw new Error('不支持的发布包导入格式');
+    if (options.version && String(manifest.version) !== options.version)
+      throw new Error(`发布包修复配置版本不匹配：需要 ${options.version}，实际 ${manifest.version}`);
     this.serviceFiles = manifest.serviceFiles;
+    const roots = new Set(this.serviceFiles.map(file => (file.includes('/') ? file.slice(0, file.lastIndexOf('/')) : '__APP__')));
+    for (const [root, dependencies] of Object.entries(options.dependencies || {})) {
+      if (!roots.has(root) || dependencies.some(dependency => !roots.has(dependency)))
+        throw new Error(`发布包依赖配置包含未声明分包：${root}`);
+    }
+    for (const target of Object.values(options.moduleAliases || {})) {
+      const escaped = target.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const pattern = new RegExp(`\\bdefine\\s*\\(\\s*["']${escaped}["']`);
+      if (!this.serviceFiles.some(file => pattern.test(project.readText(file))))
+        throw new Error(`发布包别名目标没有真实模块定义：${target}`);
+    }
+    for (const [root, initializers] of Object.entries(options.initializers || {})) {
+      const file = root === '__APP__' ? 'app-service.js' : root + '/app-service.js';
+      if (!roots.has(root)) throw new Error(`发布包初始化配置包含未声明分包：${root}`);
+      for (const id of initializers) {
+        const escaped = id.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        if (!new RegExp(`\\bdefine\\s*\\(\\s*["']${escaped}["']`).test(project.readText(file)))
+          throw new Error(`发布包初始化目标没有同包真实模块定义：${id}`);
+      }
+    }
     // Phone webpack builds keep their chunk queue on wx. No appid or framework
     // global name is fixed; only explicit array initializations are discovered.
     this.chunkGlobals = [
@@ -69,7 +97,7 @@ export class CompiledAppBuilder extends AppBuilder {
       wxConfig,
       modules: [],
       workerModules,
-      serviceTemplates: '',
+      serviceTemplates: this.prepare(),
       serviceBootstrap: this.service('app-service.js'),
       pageFrame: '',
       pageTemplates: '',
@@ -90,9 +118,16 @@ export class CompiledAppBuilder extends AppBuilder {
     return super.getModuleScript(id);
   }
 
+  private prepare(): string {
+    return `globalThis.__wxaPrepareCompiled?.(${JSON.stringify(this.serviceFiles)},${JSON.stringify(this.chunkGlobals)},${JSON.stringify(this.options)});`;
+  }
+
   service(file: string): string {
     if (!this.serviceFiles.includes(file)) throw new Error('发布包逻辑入口不存在');
-    return `globalThis.__wxaPrepareCompiled?.(${JSON.stringify(this.serviceFiles)},${JSON.stringify(this.chunkGlobals)});\nvar __wxaCompiledLoaded = globalThis.__wxaCompiledLoaded || (globalThis.__wxaCompiledLoaded = new Set());\nif (!__wxaCompiledLoaded.has(${JSON.stringify(file)})) {\n${compiledScriptScope(this.project.readText(file))}\n__wxaCompiledLoaded.add(${JSON.stringify(file)});\n}`;
+    if (this.services.has(file)) return this.services.get(file)!;
+    const script = `${this.prepare()}\nvar __wxaCompiledLoaded = globalThis.__wxaCompiledLoaded || (globalThis.__wxaCompiledLoaded = new Set());\nif (!__wxaCompiledLoaded.has(${JSON.stringify(file)})) {\n${compiledScriptScope(deferCompiledRequires(this.project.readText(file), this.options.initializers?.[file.includes('/') ? file.slice(0, file.lastIndexOf('/')) : '__APP__']))}\n__wxaCompiledLoaded.add(${JSON.stringify(file)});\n}`;
+    this.services.set(file, script);
+    return script;
   }
 
   page(pathname: string): { scripts: string[]; html: string } {

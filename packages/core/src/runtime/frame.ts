@@ -12,7 +12,7 @@ import { installTransportFallbacks } from './networkTransport';
  */
 
 import { hookConsole } from './consoleHook';
-import { compiledChunkRoutes, compiledDefine } from './compiled';
+import { compiledChunkRoutes, compiledDefine, compiledPluginDefine } from './compiled';
 import { installWeixinJSContext } from './context';
 import { fileSession } from './fileSession';
 import { PROXY_PREFIX, toServerPath } from './networkPanel';
@@ -62,10 +62,12 @@ if (kind === 'service') {
     }
   };
   // 发布包 bootstrap 在 SDK 就绪后、任何业务模块 define 前调用，兼容主上下文和隔离上下文。
-  g.__wxaPrepareCompiled = (files: string[], chunks: string[] = []) => {
+  g.__wxaPrepareCompiled = (files: string[], chunks: string[] = [], options = {}) => {
+    g.__wxaCompiledOptions = options;
     // SDK 会重建 __wxConfig 并过滤自定义字段，入口显式传入导入清单。
     if (!g.__wxaCompiledDefineInstalled && typeof g.define === 'function') {
       g.define = compiledDefine(window, g.define, files);
+      if (typeof g.definePlugin === 'function') g.definePlugin = compiledPluginDefine(window, g.definePlugin, files);
       compiledChunkRoutes(window, chunks);
       g.__wxaCompiledDefineInstalled = true;
     }
