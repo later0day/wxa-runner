@@ -72,5 +72,7 @@
     "name": "wxa-miniapp-preview.service",
     "active": "active",
     "enabled": "enabled"
-  }
+  },
+  "scope": "HTTP-only前的0.11恢复基线，新的部署/运行时哈希和复测见 latestHttpOnly",
+  "latestHttpOnly": "http-only/validation.json"
 }

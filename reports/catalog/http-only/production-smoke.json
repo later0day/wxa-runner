@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-12-09T08:56:35.611Z",
+  "url": "http://localhost:3000",
+  "status": 200,
+  "miniapp": {
+    "appid": "wx336dcaf6a1ecf632",
+    "policy": "http-only",
+    "result": {
+      "error": {
+        "errMsg": "createTCPSocket:fail TCP disabled by HTTP-only policy; use the application's HTTP fallback",
+        "errCode": -1,
+        "errno": -1,
+        "code": "WXA_HTTP_ONLY",
+        "retryable": false,
+        "fallback": "http"
+      },
+      "errors": 1,
+      "closes": 1,
+      "status": 200,
+      "apps": 39
+    }
+  },
+  "inspector": {
+    "title": "wxa-inspector",
+    "traffic": true,
+    "sockets": [
+      "ws://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/ws",
+      "ws://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/ws"
+    ]
+  },
+  "game": {
+    "appid": "wx141bfb9b73c970a9",
+    "entry": true,
+    "errors": 1,
+    "closes": 1,
+    "opens": 0,
+    "closeCode": 1008,
+    "http": 200,
+    "readyState": 3,
+    "networkWebSockets": []
+  },
+  "passed": true
+}

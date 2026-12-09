@@ -49,6 +49,7 @@ describe.skipIf(!e2eReady)('业务快切：应用路径隔离和统一 code API'
       },
       port: 0,
       baseLibVersion: '3.18.2',
+      networkTransport: 'http-only',
       codeApi: { url: `http://127.0.0.1:${(upstream.address() as AddressInfo).port}/login`, headers: { Authorization: 'fixture-secret' } },
       extensions: [
         {

@@ -23,6 +23,7 @@ pnpm dev:catalog
 
 ```json
 {
+  "networkTransport": "http-only",
   "codeApi": {
     "url": "https://your-code-service.example/code",
     "method": "POST",
@@ -43,6 +44,24 @@ pnpm dev:catalog
 在工作台输入 wxid，刷新预览生效；也可在服务器配置中设置默认 `codeApi.wxid`。鉴权头和服务地址仅用于服务器调用，不发送到预览页面。业务自身会收到 code 并向自身后台换会话。
 
 业务缓存按 appid 隔离。若切换 wxid，应清理原业务登录缓存后重新预览，避免业务自身优先使用旧 token。code API 单独不能证明业务会话有效，因此默认 `checkSession` 返回失败，让业务重新登录。手机号授权、服务市场、支付、线上插件鉴权需要各自的真实能力；本接口提供登录 code，不把这些结果当作已授权。已有本地插件代码可独立导入。
+
+## 仅使用 HTTP/HTTPS 的传输策略
+
+当前 `config/catalog-preview.json` 已启用 `"networkTransport": "http-only"`，同时作用于小程序和小游戏。修改配置后重启服务。其他项目未设置时保持原来的 `browser` 策略，允许浏览器 WebSocket。
+
+| 业务调用 | HTTP-only 下的结果 |
+| --- | --- |
+| `wx.request` / 上传 / 下载的 HTTP、HTTPS 地址 | 正常发出，HTTP 请求的 `enableQuic` 不开启 QUIC |
+| `wx.createTCPSocket` / `createUDPSocket` / `createQUICSocket` | 返回可注册回调的对象，连接/发送异步触发错误和关闭，不发 TCP/UDP/QUIC 数据 |
+| `wx.connectSocket` | `fail`、`complete`、任务 `onError` / `onClose`，不触发连接成功；已有的旧式全局 Socket 回调也接收失败 |
+| 业务上下文中的 `new WebSocket` | 异步 error、close，状态变为 CLOSED，不建立连接 |
+| 请求/上传/下载传入非 HTTP 地址 | 任务明确失败，错误标记为 `WXA_HTTP_ONLY`、`fallback: "http"`、`retryable: false` |
+
+业务已有的错误回调负责发出 HTTP 请求。没有 HTTP 网关，不会把二进制 `tcp://` 地址改写成 `http://`；业务如果没有 HTTP 回退分支，仍然会失败。如果业务忽略错误标记并重新创建连接，也可能继续重试。流量面板记录被拒绝的传输尝试及后续真实 HTTP 请求，不伪造响应。
+
+SDK 提供 `wx.canIUse` 时，对上述禁用的传输能力返回 false；WAGame 未提供该函数时保留原状。用户文件、包内资源、`data:` / `blob:` 图片不属于对外传输，继续正常使用。运行器宿主的 HMR 与检查器 WebSocket 保留。
+
+验证使用官方基础库 3.18.2：两个真实 SDK 上下文分别触发 TCP、UDP、QUIC、SocketTask 和浏览器 WebSocket 的错误，再由业务回调调用本地 HTTP 服务；断言五次 HTTP 200、零业务 WebSocket 连接、错误/关闭各一次。另有直接原生调用绕过、旧式回调、关闭后写入与非 HTTP 上传/下载的检查。真实业务是否提供回退，仍以各业务实际结果为准。
 
 ## 从 CSV 恢复包
 
@@ -70,6 +89,8 @@ WXA_CHROME=/path/to/chrome WXA_CATALOG_URL=http://localhost:3000 node scripts/ch
 第一个脚本对每个主包/分包创建全新的浏览器上下文，经普通导航触发加载，核对执行集合和该包全部页面注册；无页面包调用原生注入。同时检查逻辑入口、模板、页面和缓存插件的 HTTP 地址。每个分包只导航首个非插件页面，未逐页面完成全部业务交互。缺少实际 code 和账号的流程不计作真实业务通过。
 
 通过 `WXA_APP_FILTER=appid` 限定重测应用，`WXA_PACKAGE_FILTER` 限定分包根路径（生成部分报告，不能冒充全应用检查），`WXA_CATALOG_OUTPUT` 指定输出目录；默认输出 `logs/catalog/apps/`。第二个脚本实际点击全部业务切换按钮，验证 appid/路径隔离以及开发者面板、WebSocket 和流量面板。检查脚本发现未支持、白屏或加载失败会以非零状态退出。
+
+对保存的失败清单可用 `WXA_FAILURES_FILE=reports/catalog/failures.json` 逐项复测，并指定独立输出目录，保留完整历史检查。`node scripts/plan-catalog-repairs.mjs` 重新索引各业务真实 `define`，生成 [128 项逐分包修复方案](../reports/catalog/REPAIR_PLAN.md) 与机器可读的 `repair-plan.json`；方案不等于已修复或已验证。
 
 小游戏使用独立的 `GameServer` 与官方 `WAGame.js`，保留 SDK 模块缓存和分包任务。工作台可直接切换四个小游戏，导入目录有 `wxa.game.json` 时，`wxa-runner dev <目录>` 也会自动识别。不会生成假的 App/Page 项目。小游戏诊断入口显示实际加载错误，画面内保留网络流量按钮。
 

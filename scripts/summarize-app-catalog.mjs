@@ -240,6 +240,12 @@ const categories = [...new Set(failures.map(row => row.category))];
 const failureText = [
   '# 加载失败项与处理路径',
   '',
+  ...(fs.existsSync(path.join(destination, 'REPAIR_PLAN.md'))
+    ? [
+        '逐项源码检索、精确定义与同名候选、处理步骤及验收路径见 [REPAIR_PLAN.md](REPAIR_PLAN.md)。下文保留该次快照的分类，方案不能视为已修复。',
+        ''
+      ]
+    : []),
   `共 ${failures.length} 个未通过加载单元。以下是基于现有堆栈的分类和下一步，不能把分类当作修复完成。缺少登录、缺少代码、框架时序和原生能力分别处理。`,
   '',
   ...categories.flatMap(category => [

@@ -1,0 +1,205 @@
+{
+  "appid": "wx7437b500a81a396e",
+  "name": "王者荣耀小游戏",
+  "version": "51",
+  "kind": "minigame",
+  "checkedAt": "2026-12-09T08:44:46.527Z",
+  "packages": [],
+  "http": {
+    "total": 9,
+    "passed": 9,
+    "failed": []
+  },
+  "gameInventory": {
+    "main": "general/_1441861107_51.wxapkg",
+    "codePackages": 7,
+    "subpackages": [
+      {
+        "name": "wasmcode",
+        "root": "minigame/wasmcode/",
+        "entry": "minigame/wasmcode/game.js",
+        "present": true
+      },
+      {
+        "name": "data-package",
+        "root": "minigame/data-package/",
+        "entry": "minigame/data-package/game.js",
+        "present": true
+      },
+      {
+        "name": "wasmcode1",
+        "root": "minigame/wasmcode1/",
+        "entry": "minigame/wasmcode1/game.js",
+        "present": true
+      },
+      {
+        "name": "wasmcode-ios",
+        "root": "minigame-ios/wasmcode/",
+        "entry": "minigame-ios/wasmcode/game.js",
+        "present": true
+      },
+      {
+        "name": "data-package-ios",
+        "root": "minigame-ios/data-package/",
+        "entry": "minigame-ios/data-package/game.js",
+        "present": true
+      },
+      {
+        "name": "wasmcode2-ios",
+        "root": "minigame-ios/wasmcode2/",
+        "entry": "minigame-ios/wasmcode2/game.js",
+        "present": true
+      }
+    ],
+    "requiredGamePlugins": [
+      {
+        "alias": "UnityPlugin",
+        "provider": "wxe5a48f1ed5f544b7",
+        "requestedVersion": "1.3.11",
+        "cached": true,
+        "package": "general/_658309929_335.wxapkg"
+      },
+      {
+        "alias": "qq-wxa-plugin",
+        "provider": "wxa804f88ab7500362",
+        "requestedVersion": "latest",
+        "cached": true,
+        "package": "general/_-619296386_10.wxapkg"
+      }
+    ]
+  },
+  "scriptAvailability": [
+    {
+      "file": "game.js",
+      "status": 200,
+      "sha256": "99ce4de098bf4425cf739ae6301b07c056892de0119a4dc1d458dfc954259854",
+      "passed": true
+    },
+    {
+      "file": "minigame/wasmcode/game.js",
+      "status": 200,
+      "sha256": "f45fc9d0283191eff4294ff68b3380acfac01709d6b42c5f4ebdb09c7375c4bc",
+      "passed": true
+    },
+    {
+      "file": "minigame/data-package/game.js",
+      "status": 200,
+      "sha256": "9ff1e1c6e5e3860b199112c16b7f763af0931b05f3337216ababeb5fef6a8e83",
+      "passed": true
+    },
+    {
+      "file": "minigame/wasmcode1/game.js",
+      "status": 200,
+      "sha256": "db776069f1c613d7dd421aa8901feaf0570dbe995aee858502694020290f9ec9",
+      "passed": true
+    },
+    {
+      "file": "minigame-ios/wasmcode/game.js",
+      "status": 200,
+      "sha256": "2a607f760649864fab1469b2e564006d2b90d677a839461d843ed3eace155bb2",
+      "passed": true
+    },
+    {
+      "file": "minigame-ios/data-package/game.js",
+      "status": 200,
+      "sha256": "d512ee37fce204b5547bcb3099ebdc3b078ba3d6edf4b97633c7807d7645321d",
+      "passed": true
+    },
+    {
+      "file": "minigame-ios/wasmcode2/game.js",
+      "status": 200,
+      "sha256": "6f883765d5d895d16ecc8888682b2bbfd4d6f6a21708603317db8c282b0b3f21",
+      "passed": true
+    },
+    {
+      "file": "__plugin__/wxe5a48f1ed5f544b7/plugin.js",
+      "status": 200,
+      "sha256": "fbf70741e3fc6004f10da674cd8e10dfebce4d337d8664d48929601fff6beb7c",
+      "passed": true
+    },
+    {
+      "file": "__plugin__/wxa804f88ab7500362/plugin.js",
+      "status": 200,
+      "sha256": "1ef9112557844a0a14b597b560bd4e066db63208e43ca4c99d8e3d1b9ffcdbda",
+      "passed": true
+    }
+  ],
+  "scope": "真实浏览器启动主入口并观察 20 秒，保存画面和实际执行集合。HTTP SHA256 仅验证所有声明入口原样可访问，不等于全部分包执行通过；未接真实 code API，不计作登录和玩法通过。",
+  "startup": {
+    "phase": "failed",
+    "entryExecuted": true,
+    "draws": 3550,
+    "loaded": [
+      "__plugin__/wxe5a48f1ed5f544b7/plugin.js",
+      "__plugin__/wxa804f88ab7500362/plugin.js",
+      "game.js",
+      "minigame/wasmcode/game.js",
+      "minigame/wasmcode1/game.js"
+    ],
+    "errors": [
+      "0x8088 [Resources.Load] path 'Config/Revision' not found in ResourceManager (check: path should not contain extension, asset must be under Resources folder)",
+      "0x8088 [Resources.Load] path 'Config/SVN' not found in ResourceManager (check: path should not contain extension, asset must be under Resources folder)",
+      "[GCloud] [ERROR] [1796805901] [UAPConnector_Update.cpp:82] [innerUpdate] [UAPConnector:0x567098]: tuap_api_update ret:-6, reason:failed to connect peer, network:2, url:tcp://update.1212338883-21-1.websvc.gcloudsvcs.com:13840, ip:update.1212338883-21-1.websvc.gcloudsvcs.com",
+      "[GCloud] [ERROR] [1796805901] [UAConnection.cpp:781] [OnConnectProc] [callback] connector:0x5670a4 connect failed! result:201.-6.0",
+      "[GCloud] [ERROR] [1796805901] [DMPConnectionHelper.cpp:77] [ConvertUAError] UA::UAErrno error:202"
+    ],
+    "errorDetails": [
+      "0x8088 [Resources.Load] path 'Config/Revision' not found in ResourceManager (check: path should not contain extension, asset must be under Resources folder)\n",
+      "0x8088 [Resources.Load] path 'Config/SVN' not found in ResourceManager (check: path should not contain extension, asset must be under Resources folder)\n",
+      "[GCloud] [ERROR] [1796805901] [UAPConnector_Update.cpp:82] [innerUpdate] [UAPConnector:0x567098]: tuap_api_update ret:-6, reason:failed to connect peer, network:2, url:tcp://update.1212338883-21-1.websvc.gcloudsvcs.com:13840, ip:update.1212338883-21-1.websvc.gcloudsvcs.com\n",
+      "[GCloud] [ERROR] [1796805901] [UAConnection.cpp:781] [OnConnectProc] [callback] connector:0x5670a4 connect failed! result:201.-6.0\n",
+      "[GCloud] [ERROR] [1796805901] [DMPConnectionHelper.cpp:77] [ConvertUAError] UA::UAErrno error:202\n"
+    ],
+    "missingApis": [
+      "setReportGameExtraInfo",
+      "showShareTimelineMenu",
+      "setReportGameScene",
+      "listenDownloadTaskStateChange",
+      "fs_rename",
+      "checkHandoffEnabled"
+    ],
+    "requestCount": 23,
+    "requestUrls": [
+      "https://oth.str.beacon.qq.com/trpc.beacon.configserver.BeaconConfigService/QueryConfig",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0MA006TRH4KOQZSA",
+      "tcp://update.1212338883-21-1.websvc.gcloudsvcs.com:13840",
+      "tcp://update.1212338883-21-1.websvc.gcloudsvcs.com:13840",
+      "tcp://update.1212338883-21-1.websvc.gcloudsvcs.com:13840",
+      "tcp://update.1212338883-21-1.websvc.gcloudsvcs.com:13840"
+    ],
+    "canvases": 1
+  },
+  "state": "startup-errors",
+  "traffic": {
+    "visible": true,
+    "rows": 23,
+    "toggle": "网络流量 (23)"
+  },
+  "screenshot": "wx7437b500a81a396e-game.png",
+  "pageErrors": [],
+  "consoleErrors": [
+    "0x8088 [Resources.Load] path 'Config/Revision' not found in ResourceManager (check: path should not contain extension, asset must be under Resources folder)\n",
+    "0x8088 [Resources.Load] path 'Config/SVN' not found in ResourceManager (check: path should not contain extension, asset must be under Resources folder)\n",
+    "[GCloud] [ERROR] [1796805901] [UAPConnector_Update.cpp:82] [innerUpdate] [UAPConnector:0x567098]: tuap_api_update ret:-6, reason:failed to connect peer, network:2, url:tcp://update.1212338883-21-1.websvc.gcloudsvcs.com:13840, ip:update.1212338883-21-1.websvc.gcloudsvcs.com\n",
+    "[GCloud] [ERROR] [1796805901] [UAConnection.cpp:781] [OnConnectProc] [callback] connector:0x5670a4 connect failed! result:201.-6.0\n",
+    "[GCloud] [ERROR] [1796805901] [DMPConnectionHelper.cpp:77] [ConvertUAError] UA::UAErrno error:202\n"
+  ],
+  "completedAt": "2026-12-09T08:45:08.229Z"
+}

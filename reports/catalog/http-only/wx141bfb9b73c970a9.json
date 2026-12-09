@@ -1,0 +1,261 @@
+{
+  "appid": "wx141bfb9b73c970a9",
+  "name": "羊了个羊",
+  "version": "519",
+  "kind": "minigame",
+  "checkedAt": "2026-12-09T08:44:25.225Z",
+  "packages": [],
+  "http": {
+    "total": 16,
+    "passed": 16,
+    "failed": []
+  },
+  "gameInventory": {
+    "main": "general/_-1899590125_519.wxapkg",
+    "codePackages": 15,
+    "subpackages": [
+      {
+        "name": "script-bundle",
+        "root": "subpackages/script-bundle/",
+        "entry": "subpackages/script-bundle/game.js",
+        "present": true
+      },
+      {
+        "name": "eat-grass-code-bundle",
+        "root": "subpackages/eat-grass-code-bundle/",
+        "entry": "subpackages/eat-grass-code-bundle/game.js",
+        "present": true
+      },
+      {
+        "name": "fill-blank-code-bundle",
+        "root": "subpackages/fill-blank-code-bundle/",
+        "entry": "subpackages/fill-blank-code-bundle/game.js",
+        "present": true
+      },
+      {
+        "name": "game-effects-code-bundle",
+        "root": "subpackages/game-effects-code-bundle/",
+        "entry": "subpackages/game-effects-code-bundle/game.js",
+        "present": true
+      },
+      {
+        "name": "mahjong-code-bundle",
+        "root": "subpackages/mahjong-code-bundle/",
+        "entry": "subpackages/mahjong-code-bundle/game.js",
+        "present": true
+      },
+      {
+        "name": "merge-cake-code-bundle",
+        "root": "subpackages/merge-cake-code-bundle/",
+        "entry": "subpackages/merge-cake-code-bundle/game.js",
+        "present": true
+      },
+      {
+        "name": "move-block-code-bundle",
+        "root": "subpackages/move-block-code-bundle/",
+        "entry": "subpackages/move-block-code-bundle/game.js",
+        "present": true
+      },
+      {
+        "name": "old-friend-return-code-bundle",
+        "root": "subpackages/old-friend-return-code-bundle/",
+        "entry": "subpackages/old-friend-return-code-bundle/game.js",
+        "present": true
+      },
+      {
+        "name": "pass-count-guess-code-bundle",
+        "root": "subpackages/pass-count-guess-code-bundle/",
+        "entry": "subpackages/pass-count-guess-code-bundle/game.js",
+        "present": true
+      },
+      {
+        "name": "shared-effects-code-bundle",
+        "root": "subpackages/shared-effects-code-bundle/",
+        "entry": "subpackages/shared-effects-code-bundle/game.js",
+        "present": true
+      },
+      {
+        "name": "spokesperson-code-bundle",
+        "root": "subpackages/spokesperson-code-bundle/",
+        "entry": "subpackages/spokesperson-code-bundle/game.js",
+        "present": true
+      },
+      {
+        "name": "stack-card-code-bundle",
+        "root": "subpackages/stack-card-code-bundle/",
+        "entry": "subpackages/stack-card-code-bundle/game.js",
+        "present": true
+      },
+      {
+        "name": "world-code-bundle",
+        "root": "subpackages/world-code-bundle/",
+        "entry": "subpackages/world-code-bundle/game.js",
+        "present": true
+      },
+      {
+        "name": "spokesperson-photo-codec",
+        "root": "subpackages/spokesperson-photo-codec/",
+        "entry": "subpackages/spokesperson-photo-codec/game.js",
+        "present": true
+      }
+    ],
+    "requiredGamePlugins": [
+      {
+        "alias": "cocos",
+        "provider": "wx7095f7fa398a2f30",
+        "requestedVersion": "2.4.10",
+        "cached": true,
+        "package": "general/_-2081596990_30.wxapkg",
+        "engineVersion": "2.4.8"
+      }
+    ]
+  },
+  "scriptAvailability": [
+    {
+      "file": "game.js",
+      "status": 200,
+      "sha256": "aade569f7780509a988711f51045d045562160f6df5d6be2d7c0f9bbc95e3b88",
+      "passed": true
+    },
+    {
+      "file": "subpackages/script-bundle/game.js",
+      "status": 200,
+      "sha256": "5d6eb227aa0e7b8531e70e9924eb23c834a134a89d74f52a90ff2d760f96ee23",
+      "passed": true
+    },
+    {
+      "file": "subpackages/eat-grass-code-bundle/game.js",
+      "status": 200,
+      "sha256": "a2bd8df10f6a6f643f517c69abb869765bfc3619e0d60d3b7f43cf64a377a744",
+      "passed": true
+    },
+    {
+      "file": "subpackages/fill-blank-code-bundle/game.js",
+      "status": 200,
+      "sha256": "1c61ea1b44457b25802943453af4e3848c0d3f4f764750a5c4a680b16c33b2c5",
+      "passed": true
+    },
+    {
+      "file": "subpackages/game-effects-code-bundle/game.js",
+      "status": 200,
+      "sha256": "14d345b5ae175e72674a9d3b14d883aefdac9dafd54800168175f2d32a1a540d",
+      "passed": true
+    },
+    {
+      "file": "subpackages/mahjong-code-bundle/game.js",
+      "status": 200,
+      "sha256": "f75d110e1a0fb0f8d05e1ad9d31f56c3559b9836a90dd5e1de1d669ea05c00ea",
+      "passed": true
+    },
+    {
+      "file": "subpackages/merge-cake-code-bundle/game.js",
+      "status": 200,
+      "sha256": "e002da5373d6d1f7edcf4506a71c682a79a78ea8a6abf0fdb288f73f0d4e02be",
+      "passed": true
+    },
+    {
+      "file": "subpackages/move-block-code-bundle/game.js",
+      "status": 200,
+      "sha256": "d4a5278290fac76122381db4480c7661338b552100a68fe889a5a9b982a1a057",
+      "passed": true
+    },
+    {
+      "file": "subpackages/old-friend-return-code-bundle/game.js",
+      "status": 200,
+      "sha256": "792f1ad85b22b2c8cb8e466976136d6961f165ddd34c849c9dccc683a94eeab0",
+      "passed": true
+    },
+    {
+      "file": "subpackages/pass-count-guess-code-bundle/game.js",
+      "status": 200,
+      "sha256": "591e80d013e0f1387a09e588c0bee6db963b490fed0055e7a64052286613b256",
+      "passed": true
+    },
+    {
+      "file": "subpackages/shared-effects-code-bundle/game.js",
+      "status": 200,
+      "sha256": "c78b610d311387f4e26de6e6205cddde0dd392860d0e57bd5244c013cf757815",
+      "passed": true
+    },
+    {
+      "file": "subpackages/spokesperson-code-bundle/game.js",
+      "status": 200,
+      "sha256": "1839d923f16fe7275b36b64550e17517136413dfd5af41600a12b183da894f7d",
+      "passed": true
+    },
+    {
+      "file": "subpackages/stack-card-code-bundle/game.js",
+      "status": 200,
+      "sha256": "1ec4a742ca459b1ca8e9f2f355a87d67ac3be5829c66c06dec438945c3fba6ea",
+      "passed": true
+    },
+    {
+      "file": "subpackages/world-code-bundle/game.js",
+      "status": 200,
+      "sha256": "902952a450d0d20b9500a6df39ff3d7e56c9c0b080860b6afc8535ac3383f72d",
+      "passed": true
+    },
+    {
+      "file": "subpackages/spokesperson-photo-codec/game.js",
+      "status": 200,
+      "sha256": "8d902697a94702af95390266b4cada164368cf5f699a85e4915c889048fabe39",
+      "passed": true
+    },
+    {
+      "file": "__plugin__/wx7095f7fa398a2f30/plugin.js",
+      "status": 200,
+      "sha256": "94cb04e01c550dca8e493182303f6b267caee2e57b8d5b793ce65c3f1aca3642",
+      "passed": true
+    }
+  ],
+  "scope": "真实浏览器启动主入口并观察 20 秒，保存画面和实际执行集合。HTTP SHA256 仅验证所有声明入口原样可访问，不等于全部分包执行通过；未接真实 code API，不计作登录和玩法通过。",
+  "startup": {
+    "phase": "failed",
+    "entryExecuted": true,
+    "draws": 11215,
+    "loaded": [
+      "__plugin__/wx7095f7fa398a2f30/plugin.js",
+      "game.js",
+      "subpackages/script-bundle/game.js"
+    ],
+    "errors": [
+      "网络初始化失败 code=-1",
+      "request:fail request:fail timeout",
+      "Error: SystemError (appServiceSDKScriptError)：{\"errMsg\":\"request:fail request:fail timeout\"}"
+    ],
+    "errorDetails": [
+      "网络初始化失败 code=-1",
+      "request:fail request:fail timeout",
+      "Error: SystemError (appServiceSDKScriptError)\n{\"errMsg\":\"request:fail request:fail timeout\"}\n    at errorReport (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:265907)\n    at Object.<anonymous> (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:269434)\n    at Object.cb (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:205518)\n    at ee._privEmit (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:103595)\n    at ee.emit (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:103886)\n    at http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:104668\n    at a (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:112062)\n    at Je (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:112138)\n    at Object.Ze (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:113006)\n    at ce (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:104648)"
+    ],
+    "missingApis": [
+      "showShareMenuWithShareTicket",
+      "showShareTimelineMenu",
+      "checkHandoffEnabled"
+    ],
+    "requestCount": 6,
+    "requestUrls": [
+      "https://api.datanexus.qq.com/data-nexus-config/v1/sdk/config/get",
+      "https://cat-match.easygame2021.com/sheep/v1/health",
+      "https://cat-match.easygame2021.com/sheep/v1/health",
+      "https://cat-match.easygame2021.com/sheep/v1/health",
+      "https://api.datanexus.qq.com/data-nexus-trace/log",
+      "https://cat-match.easygame2021.com/sheep/v1/health"
+    ],
+    "canvases": 1
+  },
+  "state": "startup-errors",
+  "traffic": {
+    "visible": true,
+    "rows": 6,
+    "toggle": "网络流量 (6)"
+  },
+  "screenshot": "wx141bfb9b73c970a9-game.png",
+  "pageErrors": [],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+    "网络初始化失败 code=-1",
+    "Error: SystemError (appServiceSDKScriptError)\n{\"errMsg\":\"request:fail request:fail timeout\"}\n    at errorReport (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:265907)\n    at Object.<anonymous> (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:269434)\n    at Object.cb (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:205518)\n    at ee._privEmit (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:103595)\n    at ee.emit (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:103886)\n    at http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:104668\n    at a (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:112062)\n    at Je (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:112138)\n    at Object.Ze (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:113006)\n    at ce (http://localhost:3100/__apps__/wx141bfb9b73c970a9/__baselib__/WAGame.js:1:104648)"
+  ],
+  "completedAt": "2026-12-09T08:44:46.437Z"
+}

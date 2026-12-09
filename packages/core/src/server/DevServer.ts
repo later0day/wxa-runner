@@ -88,6 +88,8 @@ export interface DevServerOptions {
   publicPath?: string;
   codeApi?: CodeApiOptions;
   trafficPanel?: boolean;
+  /** Business transports; debugging/HMR connections are unaffected. */
+  networkTransport?: 'browser' | 'http-only';
   /** 不传时从 3000 起找空闲的端口；指定的端口被占用时启动失败；传 0 使用随机端口 */
   port?: number;
   /** 监听地址，默认 localhost；0.0.0.0 或 :: 时局域网也能访问 */
@@ -297,6 +299,7 @@ export class DevServer {
         trafficPanel: this.options.trafficPanel ?? this.options.watch !== false,
         devtoolsLogin: this.devtoolsLogin,
         codeApiLogin: !!this.options.codeApi,
+        networkTransport: this.options.networkTransport || 'browser',
         forwardConsole: this.options.forwardConsole ?? false
       };
       try {

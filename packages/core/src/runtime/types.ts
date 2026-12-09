@@ -32,6 +32,7 @@ export interface HostApi {
   /** iframe 里的 console.warn / console.error，开启转发时才会调用 */
   reportConsole(kind: FrameKind, webviewId: number, level: 'warn' | 'error', args: unknown[]): void;
   readonly forwardConsole: ForwardConsole;
+  readonly networkTransport?: 'browser' | 'http-only';
   /** 把逻辑层建的 2d、webgl 画布放进页面里对应的 wx-canvas；认不出是哪个画布时（如离屏画布）留在原处。type 是 getContext 的类型 */
   placeCanvas(canvas: HTMLCanvasElement, type: string): void;
   device: DeviceProfile;
@@ -61,6 +62,7 @@ export interface AppInfo {
   devtoolsLogin?: boolean;
   /** 登录统一通过服务器配置的 code API。 */
   codeApiLogin?: boolean;
+  networkTransport?: 'browser' | 'http-only';
   /** false 表示没有开发服务器，不建立热更新和报错转发连接 */
   liveReload?: boolean;
   /** 开发服务器开启文件监听时显示 wx.request 流量面板 */

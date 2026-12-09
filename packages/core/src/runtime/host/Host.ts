@@ -76,6 +76,7 @@ type CanvasMessage = Partial<CanvasBox> & { canvasNumber: number; type?: string;
 
 export class Host implements HostApi {
   readonly device;
+  readonly networkTransport;
   readonly errors: FrameError[] = [];
   /** 小程序发出的 wx.request */
   readonly requests = new RequestLog();
@@ -113,6 +114,7 @@ export class Host implements HostApi {
   ) {
     this.mockMirror = installMockMirror(info.externalServiceWorker);
     this.device = info.device;
+    this.networkTransport = info.networkTransport;
     this.forwarder = new ConsoleForwarder(
       info.forwardConsole ?? false,
       sendReport,
@@ -598,6 +600,7 @@ export class Host implements HostApi {
         screenTop: () => this.shell.screenTop()
       }),
       ...createNetworkApis({
+        transport: this.info.networkTransport,
         emit: (event, data) => this.emitToService(event, data),
         defaultTimeout: () => this.info.wxConfig.networkTimeout?.request || 60000,
         routes: this.routes,

@@ -9,6 +9,10 @@ const catalog = JSON.parse(fs.readFileSync(catalogFile, 'utf8'));
 const output = path.resolve(process.env.WXA_CATALOG_OUTPUT || 'logs/catalog/apps');
 const startupOnly = process.env.WXA_STARTUP_ONLY === '1';
 const packageFilter = process.env.WXA_PACKAGE_FILTER && new RegExp(process.env.WXA_PACKAGE_FILTER);
+const selectionFile = process.env.WXA_FAILURES_FILE;
+const selected = selectionFile && JSON.parse(fs.readFileSync(selectionFile, 'utf8')).failures;
+const selectedRoot = (appid, root) =>
+  (!selected || selected.some(row => row.appid === appid && row.root === root)) && (!packageFilter || packageFilter.test(root));
 const filter = process.env.WXA_APP_FILTER && new RegExp(process.env.WXA_APP_FILTER);
 fs.mkdirSync(output, { recursive: true });
 const browser = await chromium.launch({ executablePath: process.env.WXA_CHROME || chromium.executablePath() });
@@ -84,7 +88,12 @@ async function open(app) {
   }
 }
 try {
-  for (const app of catalog.apps.filter(app => app.kind !== 'minigame' && (!filter || filter.test(app.appid + ' ' + app.name)))) {
+  for (const app of catalog.apps.filter(
+    app =>
+      app.kind !== 'minigame' &&
+      (!filter || filter.test(app.appid + ' ' + app.name)) &&
+      (!selected || selected.some(row => row.appid === app.appid))
+  )) {
     const report = {
       checkedAt: new Date().toISOString(),
       appid: app.appid,
@@ -93,6 +102,7 @@ try {
       method:
         '每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。',
       packageFilter: process.env.WXA_PACKAGE_FILTER || null,
+      selectionFile: selectionFile || null,
       packages: []
     };
     if (app.state !== 'ready') {
@@ -173,7 +183,7 @@ try {
       } finally {
         await httpContext.close();
       }
-      const packages = ['__APP__', ...roots].filter(root => !packageFilter || packageFilter.test(root));
+      const packages = ['__APP__', ...roots].filter(root => selectedRoot(app.appid, root));
       let index = 0;
       await Promise.all(
         Array.from({ length: Number(process.env.WXA_LOADING_JOBS || 4) }, async () => {
@@ -256,7 +266,7 @@ try {
       state: report.state,
       packages: report.packages.length,
       passed: report.packages.filter(row => row.passed).length,
-      total: ['__APP__', ...roots].filter(root => !packageFilter || packageFilter.test(root)).length,
+      total: ['__APP__', ...roots].filter(root => selectedRoot(app.appid, root)).length,
       http: report.http
     });
     fs.writeFileSync(path.join(output, 'summary.json'), JSON.stringify(summary, null, 2) + '\n');

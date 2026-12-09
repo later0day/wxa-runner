@@ -1,4 +1,6 @@
-# 正式入口的验证证据
+# 0.11 恢复基线的验证证据
+
+以下保留 HTTP-only 前的完整历史基线。当前部署、1,152 项回归和原 128 项失败复测见 [HTTP_ONLY.md](HTTP_ONLY.md) 与 [最新验证数据](http-only/validation.json)。
 
 2026-12-09，固定入口 [业务工作台](http://localhost:3000/)，由已启用的 wxa-miniapp-preview.service 常驻运行，最后检查 HTTP 200。
 

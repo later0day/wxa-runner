@@ -1,0 +1,113 @@
+{
+  "checkedAt": "2026-12-09T08:56:35.611Z",
+  "publicUrl": "http://localhost:3000/",
+  "policy": "http-only",
+  "regression": {
+    "files": 94,
+    "passed": 1152,
+    "failed": 0,
+    "skipped": 0,
+    "evidence": "regression.txt",
+    "scope": "完整回归；随后补齐官方SDK的TCP/UDP原生API别名拒绝，并执行下面最终定向回归"
+  },
+  "finalTargeted": {
+    "files": 4,
+    "passed": 26,
+    "failed": 0,
+    "skipped": 0,
+    "evidence": "targeted.txt"
+  },
+  "checks": {
+    "coreBuild": "passed",
+    "lint": "passed",
+    "gitDiffCheck": "passed",
+    "loadingExit": 1,
+    "gamesExit": 1,
+    "uiExit": 0,
+    "productionSmokeExit": 0
+  },
+  "loading": {
+    "checkedAt": "2026-12-09T08:59:06.034817+00:00",
+    "scope": "仅重新执行历史128个失败单元；未重新执行其余1384个单元，不合并成新的1512总通过数；每包仅首个页面导航及注册检查，不代表完整业务E2E。",
+    "selected": 128,
+    "firstPass": 24,
+    "firstFail": 104,
+    "repeated": 24,
+    "repeatedPass": 8,
+    "repeatedFail": 16,
+    "attribution": "24个本次通过项中的16个再次失败；不能将通过差异归因于HTTP-only修复。"
+  },
+  "games": {
+    "count": 4,
+    "entriesExecuted": 4,
+    "startupErrors": 4,
+    "httpPassed": 268,
+    "httpTotal": 268,
+    "scope": "真实主入口、Canvas与流量；非完整玩法，每包HTTP+SHA只证明代码原样可访问"
+  },
+  "uiSwitches": {
+    "checked": 39,
+    "passed": 39,
+    "scope": "真实UI切换身份与命名空间；非39项业务完整跑通"
+  },
+  "service": {
+    "active": "active",
+    "enabled": "enabled"
+  },
+  "productionSmoke": {
+    "checkedAt": "2026-12-09T08:56:35.611Z",
+    "url": "http://localhost:3000",
+    "status": 200,
+    "miniapp": {
+      "appid": "wx336dcaf6a1ecf632",
+      "policy": "http-only",
+      "result": {
+        "error": {
+          "errMsg": "createTCPSocket:fail TCP disabled by HTTP-only policy; use the application's HTTP fallback",
+          "errCode": -1,
+          "errno": -1,
+          "code": "WXA_HTTP_ONLY",
+          "retryable": false,
+          "fallback": "http"
+        },
+        "errors": 1,
+        "closes": 1,
+        "status": 200,
+        "apps": 39
+      }
+    },
+    "inspector": {
+      "title": "wxa-inspector",
+      "traffic": true,
+      "sockets": [
+        "ws://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/ws",
+        "ws://localhost:3000/__apps__/wx336dcaf6a1ecf632/__wxa__/ws"
+      ]
+    },
+    "game": {
+      "appid": "wx141bfb9b73c970a9",
+      "entry": true,
+      "errors": 1,
+      "closes": 1,
+      "opens": 0,
+      "closeCode": 1008,
+      "http": 200,
+      "readyState": 3,
+      "networkWebSockets": []
+    },
+    "passed": true
+  },
+  "runtimeSHA256": {
+    "sw.js": "fbb35765bf00b912747a75708cd615cf970a11b29ac11b549ee153dbd0ee5592",
+    "frame.js": "f996cdc4c86e27f5014fb99bd7e83efa9edb89f76428ffc8fa026e53af90cb7f",
+    "host.js": "91b8d61031df196839a92829270a3fef734fcb825cefcbb8953bf57c89b961da",
+    "game.js": "0e7daa8fdf976717a3f1044382b56dc673d8d3921a3683a313b9422b44180767",
+    "worker.js": "6ad7ac2add419655a01e7f10ffbb77422952ded70e78c9396a4aee7db6825a75"
+  },
+  "sourceSHA256": {
+    "packages/core/src/runtime/networkTransport.ts": "c91970bb6c705731f815003eb5b9b5f5bbe69ec9365a469a6534f537fc392497",
+    "packages/core/src/runtime/host/api/network.ts": "47412247b0621d129333dc771f5632e92967c7e92678fa5e0cea07f58b190326",
+    "packages/core/src/runtime/frame.ts": "6c7fb40c2c80fc8a845d07564dc974eaa909b74719cacb6ce9524032e4ef5c88",
+    "packages/core/src/runtime/game.ts": "aff8725b30e11377b513875e45704cc56fb1eba72173204df0ec50384886e6b1"
+  }
+}

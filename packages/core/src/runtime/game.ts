@@ -1,4 +1,5 @@
 import { hookConsole } from './consoleHook';
+import { installTransportFallbacks } from './networkTransport';
 import { installTrafficPanel } from './host/ui/TrafficPanel';
 import { appUrl } from './appUrl';
 import { fileSession } from './fileSession';
@@ -127,6 +128,7 @@ async function boot() {
   apis.register(createMiscApis(info.appid, { codeApiLogin: true, mockLogin: false }));
   apis.register(
     createNetworkApis({
+      transport: info.networkTransport,
       emit,
       defaultTimeout: () => 15000,
       onRequest: request => {
@@ -377,6 +379,12 @@ async function boot() {
   g.eval = nativeEval;
   g.WebAssembly = NativeWasm;
   if (!g.wx || typeof g.define !== 'function') throw new Error('WAGame 基础库未完成初始化');
+  installTransportFallbacks(g.wx, {
+    mode: info.networkTransport,
+    global: g,
+    onFallback: attempt =>
+      apis.invoke('reportTransportFallback', attempt, { api: 'reportTransportFallback', from: 'service', webviewId: 0 })
+  });
   g.wx.onError?.(report);
   hookConsole(['error'], (_level, args) =>
     report(args.map(value => (value instanceof Error ? value.stack : typeof value === 'string' ? value : JSON.stringify(value))).join(' '))

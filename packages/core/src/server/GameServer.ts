@@ -76,6 +76,7 @@ export class GameServer {
       baseLibVersion: baseLib.version,
       wxConfig,
       game: { entry: manifest.entry, subpackages: manifest.subpackages, plugins: manifest.plugins },
+      networkTransport: this.options.networkTransport || 'browser',
       codeApiLogin: true
     };
     app.get('/__wxa__/app-info.json', (_req, res) => res.json(info));

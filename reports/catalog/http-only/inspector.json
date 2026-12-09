@@ -1,0 +1,19 @@
+{
+  "frames": [
+    "http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa-inspector__/",
+    "http://localhost:3100/__apps__/wx336dcaf6a1ecf632/?path=page%2Fhome%2Findex%2Findex",
+    "http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/appservice.html?v=1&path=page%2Fhome%2Findex%2Findex&query=",
+    "http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/subcontext.html?id=2",
+    "http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/subcontext.html?id=3&empty=1",
+    "http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/subcontext.html?id=4&empty=1",
+    "http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/webview/page/home/index/index.html?id=1&v=1"
+  ],
+  "webSockets": [
+    "ws://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/ws",
+    "ws://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/ws"
+  ],
+  "trafficVisible": true,
+  "identity": "wx336dcaf6a1ecf632",
+  "title": "wxa-inspector",
+  "passed": true
+}

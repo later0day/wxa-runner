@@ -42,7 +42,7 @@ export function installTrafficPanel() {
       button.setAttribute('aria-selected', String(selected === row.id));
       for (const value of [
         row.method,
-        row.statusCode ?? (row.state === 'fail' ? '失败' : '…'),
+        row.degraded ? '已降级' : (row.statusCode ?? (row.state === 'fail' ? '失败' : '…')),
         row.url,
         row.duration === undefined ? '' : `${row.duration}ms`
       ]) {
@@ -58,7 +58,7 @@ export function installTrafficPanel() {
     }
     const row = selected === undefined ? undefined : records.get(selected);
     details.textContent = row
-      ? `${row.method} ${row.url}\n${row.routedBy ? 'Mock: ' + row.routedBy : '真实请求'}\n\n请求头\n${format(row.header)}\n\n请求体\n${format(row.data)}\n\n响应头\n${format(row.responseHeader)}\n\n响应体\n${format(row.error ?? row.response ?? '等待响应…')}`
+      ? `${row.method} ${row.url}\n${row.degraded ? '非 HTTP 传输已禁用，等待业务自身 HTTP 回退' : row.routedBy ? 'Mock: ' + row.routedBy : '真实请求'}\n\n请求头\n${format(row.header)}\n\n请求体\n${format(row.data)}\n\n响应头\n${format(row.responseHeader)}\n\n响应体\n${format(row.error ?? row.response ?? '等待响应…')}`
       : '选择请求查看详情。记录最近 500 条 wx.request，刷新后清空。';
   }
   filter.oninput = render;

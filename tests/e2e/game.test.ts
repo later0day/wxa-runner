@@ -64,6 +64,7 @@ describe.skipIf(!e2eReady)('小游戏：官方 WAGame、真实 Canvas、分包�
       },
       port: 0,
       baseLibVersion: '3.18.2',
+      networkTransport: 'http-only',
       codeApi: { url: `http://127.0.0.1:${(codeServer.address() as any).port}/code` }
     });
     base = await server.start();

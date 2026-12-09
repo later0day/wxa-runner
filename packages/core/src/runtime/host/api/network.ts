@@ -8,6 +8,7 @@
  * 基础库自己的请求（数据上报、配置拉取等）不发出，只放行 InnerAudioContext 下载音频，见 byCaller。
  */
 
+import { transportError, type NetworkTransport, type TransportAttempt } from '../../networkTransport';
 import type { MockRequest } from '../../../setup';
 import { PROXY_PREFIX, toServerPath } from '../../networkPanel';
 import { ApiHandler, fail, ok } from './registry';
@@ -15,6 +16,7 @@ import type { MockedResponse, RequestRoutes } from './routes';
 import { saveTempFile, tempFileType } from './tempFiles';
 
 export interface NetworkApiOptions {
+  transport?: NetworkTransport;
   /** 向逻辑层派发事件 */
   emit: (event: string, data: Record<string, unknown>) => void;
   defaultTimeout: () => number;
@@ -26,13 +28,13 @@ export interface NetworkApiOptions {
   onMocked?: (request: MockRequest, response: Promise<MockedResponse>, signal: AbortSignal) => void;
 }
 
-/** 小程序发出的一个 wx.request */
+/** 小程序的请求，以及 HTTP-only 策略拒绝的传输尝试。 */
 export interface RecordedRequest extends MockRequest {
   /** 拦截它的规则（setup 的 network.routes 或测试 API 的 route），经代理发往网络时为 null */
   routedBy: string | null;
 }
 
-/** 最近发出的 wx.request。平时调试不跑测试时也在记录，只保留最近的 limit 个，内存不会一直增长 */
+/** 最近的业务请求/传输尝试，只保留最近的 limit 个。 */
 export class RequestLog {
   private items: RecordedRequest[] = [];
 
@@ -71,6 +73,71 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
   // on the browser window where the developer panel registered its listener.
   const dispatchTraffic = typeof window === 'undefined' ? null : window.dispatchEvent.bind(window);
   const TrafficEvent = typeof CustomEvent === 'undefined' ? null : CustomEvent;
+  const traffic = (detail: Record<string, unknown>) => {
+    if (dispatchTraffic && TrafficEvent) dispatchTraffic(new TrafficEvent('wxa:traffic', { detail }));
+  };
+  const reportFallback = (attempt: TransportAttempt) => {
+    const id = ++trafficSeq;
+    const url = attempt.url || `${attempt.transport.toLowerCase()}://unavailable`;
+    const request = { url, method: attempt.transport.toUpperCase(), header: {}, data: undefined, routedBy: null };
+    const error = transportError(attempt.api, attempt.transport);
+    options.onRequest?.(request);
+    traffic({ id, ...request, state: 'pending', startedAt: Date.now(), degraded: true });
+    traffic({ id, state: 'fail', error: error.errMsg, degraded: true, fallback: 'http', duration: 0 });
+  };
+  const checkHttp = (url: string, api: string) => {
+    if (options.transport !== 'http-only') return;
+    const protocol = new URL(url).protocol;
+    if (!['http:', 'https:'].includes(protocol)) {
+      const error = transportError(api, protocol.replace(':', '').toUpperCase());
+      throw Object.assign(new Error(error.errMsg), error);
+    }
+  };
+  const nativeFallback: Record<string, ApiHandler> = {};
+  if (options.transport === 'http-only') {
+    const names = {
+      TCP: [
+        'createTCPSocket',
+        'connectTCPSocket',
+        'writeTCPSocket',
+        'sendTCPSocketMessage',
+        'createTCPServer',
+        'listenTCPServer',
+        'acceptTCPSocket',
+        'closeTCP',
+        'bindTCPSocket',
+        'listenTCPSocket',
+        'closeTCPSocket',
+        'recvTCPSocket'
+      ],
+      UDP: [
+        'createUDPSocket',
+        'connectUDPSocket',
+        'bindUDPSocket',
+        'sendUDPSocket',
+        'sendUDPSocketMessage',
+        'sendUDP',
+        'bindUDP',
+        'receiveUDPMessage',
+        'setUDPSocketTTL',
+        'closeUDPSocket',
+        'operateUDPSocket',
+        'sendUDPMessage',
+        'closeUDP'
+      ],
+      QUIC: ['createQUICSocket', 'connectQUICSocket', 'writeQUICSocket', 'sendQUICSocket', 'closeQUICSocket']
+    };
+    for (const [transport, apis] of Object.entries(names))
+      for (const name of apis)
+        nativeFallback[name] = (args, { api }) => {
+          reportFallback({
+            api,
+            transport,
+            url: args.address ? `${transport.toLowerCase()}://${args.address}:${args.port || ''}` : undefined
+          });
+          return fail(api, transportError(api, transport).errMsg.replace(/^.*?:fail /, ''), transportError(api, transport));
+        };
+  }
 
   const startTask = (args: any, run: (signal: AbortSignal, id: string) => Promise<void>): string => {
     const id = String(++taskSeq);
@@ -104,13 +171,14 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
     const trafficId = ++trafficSeq;
     const startedAt = Date.now();
     const reportTraffic = (detail: Record<string, unknown>) => {
-      if (dispatchTraffic && TrafficEvent) dispatchTraffic(new TrafficEvent('wxa:traffic', { detail: { id: trafficId, ...detail } }));
+      traffic({ id: trafficId, ...detail });
     };
     reportTraffic({ ...request, routedBy: route?.pattern ?? null, startedAt, state: 'pending' });
     options.onRequest?.({ ...request, header: { ...request.header }, routedBy: route ? route.pattern : null });
 
     const requestTaskId = startTask(args, async (signal, id) => {
       try {
+        checkHttp(args.url, 'request');
         const mocked = route?.respond(signal);
         if (mocked) options.onMocked?.(request, mocked, signal);
         const res: ProxyResponse = mocked
@@ -172,8 +240,18 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
           profile: {}
         });
       } catch (error) {
-        reportTraffic({ state: 'fail', error: reason(error), duration: Date.now() - startedAt });
-        emit('onRequestTaskStateChange', { requestTaskId: id, state: 'fail', errMsg: `request:fail ${reason(error)}` });
+        reportTraffic({
+          state: 'fail',
+          error: reason(error),
+          duration: Date.now() - startedAt,
+          ...((error as any)?.code === 'WXA_HTTP_ONLY' ? { degraded: true, fallback: 'http' } : {})
+        });
+        emit('onRequestTaskStateChange', {
+          requestTaskId: id,
+          state: 'fail',
+          errMsg: `request:fail ${reason(error)}`,
+          ...fallbackDetails(error)
+        });
       }
     });
     return ok(api, { requestTaskId });
@@ -182,6 +260,7 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
   const createDownloadTask: ApiHandler = (args, { api }) => {
     const downloadTaskId = startTask(args, async (signal, id) => {
       try {
+        checkHttp(args.url, 'downloadFile');
         const res = await proxyFetch(args.url, { method: 'GET', header: args.header, signal });
         emit('onDownloadTaskStateChange', { downloadTaskId: id, state: 'headersReceived', header: res.header, cookies: res.cookies });
         const blob = await res.response.blob();
@@ -204,7 +283,14 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
           profile: {}
         });
       } catch (error) {
-        emit('onDownloadTaskStateChange', { downloadTaskId: id, state: 'fail', errMsg: `downloadFile:fail ${reason(error)}` });
+        if ((error as any)?.code === 'WXA_HTTP_ONLY')
+          reportFallback({ api: 'downloadFile', transport: new URL(args.url).protocol.slice(0, -1).toUpperCase(), url: args.url });
+        emit('onDownloadTaskStateChange', {
+          downloadTaskId: id,
+          state: 'fail',
+          errMsg: `downloadFile:fail ${reason(error)}`,
+          ...fallbackDetails(error)
+        });
       }
     });
     return ok(api, { downloadTaskId });
@@ -213,6 +299,7 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
   const createUploadTask: ApiHandler = (args, { api }) => {
     const uploadTaskId = startTask(args, async (signal, id) => {
       try {
+        checkHttp(args.url, 'uploadFile');
         const source = await fetch(args.filePath);
         if (!source.ok) throw new Error(`file not exist ${args.filePath}`);
         const file = await source.blob();
@@ -231,13 +318,24 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
         });
         emit('onUploadTaskStateChange', { uploadTaskId: id, state: 'success', data, statusCode: res.statusCode, header: res.header });
       } catch (error) {
-        emit('onUploadTaskStateChange', { uploadTaskId: id, state: 'fail', errMsg: `uploadFile:fail ${reason(error)}` });
+        if ((error as any)?.code === 'WXA_HTTP_ONLY')
+          reportFallback({ api: 'uploadFile', transport: new URL(args.url).protocol.slice(0, -1).toUpperCase(), url: args.url });
+        emit('onUploadTaskStateChange', {
+          uploadTaskId: id,
+          state: 'fail',
+          errMsg: `uploadFile:fail ${reason(error)}`,
+          ...fallbackDetails(error)
+        });
       }
     });
     return ok(api, { uploadTaskId });
   };
 
   const createSocketTask: ApiHandler = (args, { api }) => {
+    if (options.transport === 'http-only') {
+      reportFallback({ api: 'connectSocket', transport: 'WebSocket', url: args.url });
+      return transportError(api, 'WebSocket');
+    }
     const socketTaskId = String(++taskSeq);
     let socket: WebSocket;
     try {
@@ -278,7 +376,12 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
         emit('onRequestTaskStateChange', { ...meta, state: 'headersReceived' });
         emit('onRequestTaskStateChange', { ...meta, state: 'success', data: await res.response.arrayBuffer(), profile: {} });
       } catch (error) {
-        emit('onRequestTaskStateChange', { requestTaskId: id, state: 'fail', errMsg: `request:fail ${reason(error)}` });
+        emit('onRequestTaskStateChange', {
+          requestTaskId: id,
+          state: 'fail',
+          errMsg: `request:fail ${reason(error)}`,
+          ...fallbackDetails(error)
+        });
       }
     });
     return ok(api, { requestTaskId });
@@ -292,6 +395,11 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
   const uploadTask = byCaller(createUploadTask);
 
   return {
+    ...nativeFallback,
+    reportTransportFallback: (args, { api }) => {
+      reportFallback(args as TransportAttempt);
+      return ok(api);
+    },
     createRequestTask: requestTask,
     createRequestTaskAsync: requestTask,
     createDownloadTask: downloadTask,
@@ -367,4 +475,8 @@ export function hasRequestBody(method: string, body: unknown): boolean {
 function reason(error: unknown): string {
   if (error instanceof DOMException && error.name === 'AbortError') return 'abort';
   return error instanceof Error ? error.message : String(error);
+}
+
+function fallbackDetails(error: unknown) {
+  return (error as any)?.code === 'WXA_HTTP_ONLY' ? { code: 'WXA_HTTP_ONLY', retryable: false, fallback: 'http', errCode: -1 } : {};
 }

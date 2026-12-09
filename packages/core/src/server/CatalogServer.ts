@@ -33,6 +33,7 @@ export interface CatalogServerOptions {
   baseLibVersion?: string;
   runtimeDir?: string;
   codeApi?: CodeApiOptions;
+  networkTransport?: DevServerOptions['networkTransport'];
   setupByApp?: Record<string, string>;
   extensions?: DevServerOptions['extensions'];
   reportDirectory?: string;
@@ -221,6 +222,7 @@ export class CatalogServer {
           host: '127.0.0.1',
           watch: false,
           trafficPanel: true,
+          networkTransport: this.options.networkTransport,
           baseLibVersion: this.options.baseLibVersion,
           runtimeDir: this.options.runtimeDir,
           setup: this.options.setupByApp?.[item.appid],

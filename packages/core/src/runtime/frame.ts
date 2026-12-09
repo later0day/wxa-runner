@@ -1,4 +1,5 @@
 import { appUrl } from './appUrl';
+import { installTransportFallbacks } from './networkTransport';
 /**
  * 注入到逻辑层/渲染层 iframe 的脚本，必须在基础库之前执行
  *
@@ -117,7 +118,14 @@ if (subContextId) {
 function hookRequire() {
   let real: unknown;
   const wrapper = function (this: unknown, ...args: unknown[]) {
-    if (g.wx) installApiStubs(g.wx);
+    if (g.wx) {
+      installApiStubs(g.wx);
+      installTransportFallbacks(g.wx, {
+        mode: host.networkTransport,
+        global: g,
+        onFallback: attempt => host.invoke(kind, window, 'reportTransportFallback', attempt)
+      });
+    }
     return (real as (...a: unknown[]) => unknown).apply(this, args);
   };
   try {
