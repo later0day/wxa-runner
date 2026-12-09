@@ -51,7 +51,8 @@ try {
       window.__stabilityCounts[key] = (window.__stabilityCounts[key] || 0) + 1;
     });
   });
-  await page.goto(origin + '/?' + query);
+  const entry = await page.goto(origin + '/?' + query);
+  assert.ok(entry?.ok(), `预览入口不可访问：${origin}，HTTP ${entry?.status()}`);
   await page.waitForFunction(() => !!window.__wxa_test_api__);
   await page.evaluate(() => window.__wxa_test_api__.ready);
   const samples = [];
@@ -108,6 +109,9 @@ try {
   );
   assert.ok(!runtimeErrors.some(error => error.includes('Worker')), '发布包 Worker 仍有运行时错误');
   const report = {
+    checkedAt: new Date().toISOString(),
+    origin,
+    entryStatus: entry.status(),
     appid: info.appid,
     baseLibVersion: info.baseLibVersion,
     path,

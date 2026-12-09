@@ -2,7 +2,7 @@
 
 2026-12-09 当前预览已切换为用户提供的同程旅行 `wx336dcaf6a1ecf632`（发布版本 965），运行于 runner 0.11.0 + 微信基础库 3.18.2。发布包导入、重启和实际页面验证见 [COMPILED_APP_RUNNING.md](COMPILED_APP_RUNNING.md)。启动不需要开发者票据；用户指定的 `wxid + appid → code` 接口留待后续接入。
 
-当前小程序重启：`cd /root/wxa/wxa-runner && pnpm dev:miniapp`。模拟器 `/`，检查器 `/__wxa-inspector__/`，日志 `logs/wx336dcaf6a1ecf632.log`。下方 `dev:showcase` 命令用于原来的示例项目。
+当前小程序由独立后台用户服务托管，重启：`systemctl --user restart wxa-miniapp-preview.service`。固定服务入口 `http://localhost:3000/`，模拟器 `/`，检查器 `/__wxa-inspector__/`；运行日志：`journalctl --user -u wxa-miniapp-preview.service`。桌面临时转发端口会变化，不应作为固定入口保存。前台调试时先停止后台服务，再执行 `pnpm dev:miniapp`。下方 `dev:showcase` 命令用于原来的示例项目。
 
 ## 重新启动
 

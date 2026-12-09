@@ -15,7 +15,8 @@ const frame = async () => {
 try {
   const info = await (await page.request.get(origin + '/__wxa__/app-info.json')).json();
   if (info.appid !== 'wx336dcaf6a1ecf632' || info.buildError) throw new Error('当前服务未启动目标小程序');
-  await page.goto(origin + '/?path=page%2Fhome%2Findex%2Findex');
+  const entry = await page.goto(origin + '/?path=page%2Fhome%2Findex%2Findex');
+  if (!entry?.ok()) throw new Error(`预览入口不可访问：${origin}，HTTP ${entry?.status()}`);
   await page.waitForFunction(() => !!window.__wxa_test_api__);
   await page.evaluate(() => window.__wxa_test_api__.ready);
   await (await frame()).getByText('火车票查询', { exact: true }).waitFor();
@@ -74,6 +75,9 @@ try {
   );
   if (!flowButtons) throw new Error('网络流量按钮不存在');
   const report = {
+    checkedAt: new Date().toISOString(),
+    origin,
+    entryStatus: entry.status(),
     appid: info.appid,
     baseLibVersion: info.baseLibVersion,
     pagesRegistered: info.pages.length,

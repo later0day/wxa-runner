@@ -1,0 +1,183 @@
+{
+  "checkedAt": "2026-12-09T03:01:51.309Z",
+  "incident": {
+    "symptom": "用户桌面预览 ERR_CONNECTION_RESET",
+    "server3000BeforeRecovery": "无监听，curl 连接失败",
+    "previousLink": "上轮给出的临时转发地址未重新验证，不能作为固定入口",
+    "terminationReason": "未确认旧进程的退出原因；对应时间段未发现内核 OOM 记录"
+  },
+  "server": {
+    "origin": "http://localhost:3000",
+    "serviceName": "wxa-miniapp-preview.service",
+    "unitFile": "config/wxa-miniapp-preview.service",
+    "MainPID": "2672671",
+    "NRestarts": "0",
+    "ControlGroup": "/user.slice/user-0.slice/user@0.service/app.slice/wxa-miniapp-preview.service",
+    "ActiveState": "active",
+    "SubState": "running",
+    "UnitFileState": "enabled"
+  },
+  "root": {
+    "checkedAt": "2026-12-09T02:59:56.506Z",
+    "url": "http://localhost:3000/",
+    "entryStatus": 200,
+    "appid": "wx336dcaf6a1ecf632",
+    "currentPage": "page/home/index/index",
+    "homeContentVisible": true,
+    "inspectorStatus": 200,
+    "screenshot": "logs/miniapp/availability-home.png",
+    "verificationScope": "服务端 Chromium 验证；桌面转发入口打开工具仅返回 queued，未声称客户端画面已验证。"
+  },
+  "smoke": {
+    "checkedAt": "2026-12-09T02:59:23.442Z",
+    "origin": "http://localhost:3000",
+    "entryStatus": 200,
+    "appid": "wx336dcaf6a1ecf632",
+    "baseLibVersion": "3.18.2",
+    "pagesRegistered": 527,
+    "devtoolsLogin": false,
+    "checks": [
+      {
+        "scenario": "首页",
+        "path": "page/home/index/index",
+        "passed": true
+      },
+      {
+        "scenario": "机票面板",
+        "passed": true
+      },
+      {
+        "scenario": "酒店面板",
+        "passed": true
+      },
+      {
+        "scenario": "火车票面板",
+        "passed": true
+      },
+      {
+        "scenario": "切换我的",
+        "path": "page/home/myinfonew/myinfonew",
+        "passed": true
+      },
+      {
+        "scenario": "切换首页",
+        "path": "page/home/index/index",
+        "passed": true
+      },
+      {
+        "scenario": "切换订单",
+        "path": "page/home/order/order",
+        "passed": true
+      },
+      {
+        "scenario": "切换首页",
+        "path": "page/home/index/index",
+        "passed": true
+      }
+    ],
+    "pageErrors": [],
+    "unimplementedApis": [
+      "getScreenRecordingState",
+      "getBackgroundFetchData",
+      "getConnectedWifi",
+      "getLocalIPAddress"
+    ],
+    "runtimeErrors": [
+      "get unionid fail"
+    ],
+    "businessRequests": 100,
+    "inspector": {
+      "status": 200,
+      "flowButtons": 1
+    }
+  },
+  "stability": {
+    "checkedAt": "2026-12-09T02:59:41.934Z",
+    "origin": "http://localhost:3000",
+    "entryStatus": 200,
+    "appid": "wx336dcaf6a1ecf632",
+    "baseLibVersion": "3.18.2",
+    "path": "page/hotel/pages/sky/sugs/index",
+    "observationSeconds": 30,
+    "samples": [
+      {
+        "seconds": 5,
+        "requests": 26
+      },
+      {
+        "seconds": 10,
+        "requests": 27
+      },
+      {
+        "seconds": 15,
+        "requests": 27
+      },
+      {
+        "seconds": 20,
+        "requests": 27
+      },
+      {
+        "seconds": 25,
+        "requests": 27
+      },
+      {
+        "seconds": 30,
+        "requests": 27
+      }
+    ],
+    "requestsByEndpoint": {
+      "https://wx.17u.cn/wireless/monitor/wx/common/compressevent": 6,
+      "https://wx.17u.cn/homemarketapi/aggregator/index": 1,
+      "https://xlog.elong.com/log/batch": 2,
+      "https://wx.17u.cn/wireless/monitor/wx/common/compresspageview": 1,
+      "https://quic-xlog-txy.elong.com/log/xcx": 1,
+      "https://quic-hotel.17u.cn/api/sub/flow/hotconfig/global": 2,
+      "https://xlog.elong.com/log/xcx": 1,
+      "https://quic-hotel.17u.cn/api/sub/flow/sugs/intelligentRecommend": 1,
+      "https://quic-hotel.17u.cn/api/sub/flow/city/all": 1,
+      "https://quic-hotel.17u.cn/api/sub/flow/city/letters": 1,
+      "https://quic-hotel.17u.cn/api/sub/flow/city/letterIdx": 1,
+      "https://quic-hotel.17u.cn/api/sub/flow/sug/secondpages": 1,
+      "https://quic-hotel.17u.cn/api/sub/flow/city/hot": 2,
+      "https://quic-hotel.17u.cn/api/sub/flow/city/continent": 1,
+      "https://quic-hotel.17u.cn/api/main/flow/hotel/sugrely": 1,
+      "https://quic-hotel.17u.cn/api/main/flow/map/mixpoi": 1,
+      "https://quic-hotel.17u.cn/api/main/flow/application/env": 1,
+      "https://wx.17u.cn/trendapi/wxstart": 1,
+      "https://quic-hotel.17u.cn/api/sub/flow/sugs/nearby-poi": 1
+    },
+    "lateRequests": 0,
+    "worker": {
+      "passed": true,
+      "dataLen": 20,
+      "compressedDataLen": 36
+    },
+    "pageErrors": [],
+    "runtimeErrors": [],
+    "resourceErrors": [
+      {
+        "url": "http://localhost:3000/saaa_config.json",
+        "status": 404
+      }
+    ],
+    "consoleErrors": [
+      "cloud init error:  TypeError: Cannot read properties of undefined (reading 'stat')",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  },
+  "desktopPreview": {
+    "requestedUrl": "http://localhost:3000/",
+    "openToolResult": "queued",
+    "clientLoadVerified": false
+  },
+  "checks": {
+    "systemdUnitSyntax": "passed",
+    "lint": "passed",
+    "diffWhitespace": "passed"
+  },
+  "notes": [
+    "服务使用用户级 systemd 独立托管，已启用自启动及异常重启；root 原有 linger=yes。",
+    "首页、检查器和页面点击均由服务端 Chromium 验证，不声称桌面转发窗口已加载成功。",
+    "真实 code API 未接入，账号/订单 unionid 错误及云开发初始化错误仍待处理。"
+  ]
+}

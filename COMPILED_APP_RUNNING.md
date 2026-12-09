@@ -4,7 +4,7 @@
 
 ## 打开和重启
 
-当前桌面预览转发地址为 `http://localhost:49283/`；服务实际监听 `http://localhost:3000/`。新建环境时应转发 3000 端口，桌面生成的预览端口可能变化。
+固定服务入口为 `http://localhost:3000/`。从这个入口打开 Codex 预览，由桌面负责转发；不要把桌面临时生成的端口作为固定启动地址。此前记录的 49283、54474 等地址不能用于后续会话的可用性保证。
 
 - 首页：`/?path=page%2Fhome%2Findex%2Findex`
 - 检查器：`/__wxa-inspector__/`，其中可打开“网络流量”。
@@ -16,10 +16,24 @@ cd /root/wxa/wxa-runner
 pnpm install --frozen-lockfile
 pnpm setup:baselibs 3.18.2
 pnpm build
-pnpm dev:miniapp
+systemctl --user restart wxa-miniapp-preview.service
 ```
 
-`dev:miniapp` 保存了当前机器的导入目录。换机器后先重新导入备份，或直接把新目录作为 `wxa-runner dev` 的参数。
+上面的重启命令适用于已经安装后台服务的当前机器；首次安装见下面的 `enable --now` 命令。前台启动命令 `pnpm dev:miniapp` 保存了当前机器的导入目录，需要先停止后台服务释放 3000 端口。换机器后先重新导入备份，或直接把新目录作为 `wxa-runner dev` 的参数。
+
+当前预览已改为 systemd 用户服务 `wxa-miniapp-preview.service`，独立于交互终端运行、异常退出后自动重启，并已启用用户服务自启动。本机 root 的 linger 已开启；这里没有修改该设置。安装文件为 [config/wxa-miniapp-preview.service](config/wxa-miniapp-preview.service)，保存的是当前机器的 Node、仓库和导入目录路径，换机器时需要修改。
+
+```bash
+systemctl --user enable --now /root/wxa/wxa-runner/config/wxa-miniapp-preview.service
+systemctl --user status wxa-miniapp-preview.service
+journalctl --user -u wxa-miniapp-preview.service -n 50
+# 修改配置或重建运行器后
+systemctl --user restart wxa-miniapp-preview.service
+# 停止后台预览后才能在同一端口运行 pnpm dev:miniapp
+systemctl --user stop wxa-miniapp-preview.service
+```
+
+2026-12-09 后续排障确认：用户截图报 `ERR_CONNECTION_RESET` 时，3000 端口没有监听，前一轮前台服务进程已退出；此前仅验证过当时的服务端页面，未验证后来提供的临时转发地址。本次恢复服务后重新执行页面点击、检查器和 30 秒停留测试；可用性记录见 `reports/compiled-app/availability-2026-12-09.json`。浏览器打开工具返回 `queued` 时只表示已排队，不表示桌面页面已加载成功。
 
 ## 从备份导入
 
