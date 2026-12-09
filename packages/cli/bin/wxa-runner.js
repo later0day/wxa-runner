@@ -124,6 +124,56 @@ program
     }
   });
 
+program
+  .command('platform <catalog-file>')
+  .description('启动六板块设备管理平台（Node.js 22.13+）')
+  .option('-p, --port <port>', '公共端口', '3000')
+  .option('--host <host>', '监听地址', 'localhost')
+  .option('-b, --baselib <version>', '默认基础库', '3.18.2')
+  .option('--data-dir <directory>', 'SQLite、包、设备和备份目录', '.wxa-platform')
+  .option('--config <file>', '服务端配置 JSON')
+  .option('--reports <directory>', '历史兼容性报告目录')
+  .option('--fingerprints <file>', '启动时导入指纹 CSV（已有模板去重）')
+  .option('--extension <module>', '开发服务器扩展，可重复', (value, previous) => [...previous, value], [])
+  .action(async (catalogFile, options) => {
+    try {
+      if (
+        Number(process.versions.node.split('.')[0]) < 22 ||
+        (Number(process.versions.node.split('.')[0]) === 22 && Number(process.versions.node.split('.')[1]) < 13)
+      )
+        throw new Error('设备平台需要 Node.js 22.13+ 的 SQLite；旧 catalog/dev 用法不受影响');
+      const fs = require('fs');
+      const { PlatformServer } = require('@open-wxa/wxa-runner-core');
+      const file = path.resolve(catalogFile),
+        catalog = JSON.parse(fs.readFileSync(file, 'utf8'));
+      for (const app of catalog.apps) app.projectPath = path.resolve(path.dirname(file), app.projectPath);
+      const config = options.config ? JSON.parse(fs.readFileSync(path.resolve(options.config), 'utf8')) : {};
+      const extensions = [];
+      for (const name of options.extension) extensions.push(await loadExtension(name, process.cwd()));
+      const server = new PlatformServer({
+        ...config,
+        catalog,
+        extensions,
+        port: Number(options.port),
+        host: options.host,
+        baseLibVersion: options.baselib,
+        dataDirectory: path.resolve(options.dataDir),
+        importerRoot: process.cwd(),
+        reportDirectory: options.reports && path.resolve(options.reports)
+      });
+      if (options.fingerprints)
+        server.importFingerprints(fs.readFileSync(path.resolve(options.fingerprints), 'utf8'), path.basename(options.fingerprints));
+      console.log('设备管理平台已启动：' + (await server.start()));
+      console.log('首次访问请初始化管理员账号；设备创建后默认停止。');
+      const shutdown = () => server.close().then(() => process.exit(0));
+      process.on('SIGTERM', shutdown);
+      process.on('SIGINT', shutdown);
+    } catch (error) {
+      console.error('平台启动失败：' + error.message);
+      process.exit(1);
+    }
+  });
+
 // 查看器：把小程序打成 .wxapack，不带源码在浏览器里运行。实现在 @open-wxa/wxa-viewer 里，执行时才加载：
 // wxa-runner 不依赖它，只用 dev 的人不会因此多装 esbuild-wasm 等依赖
 const viewer = program.command('viewer').description('查看器：把小程序打成 .wxapack，不带源码在浏览器里运行（需要 @open-wxa/wxa-viewer）');

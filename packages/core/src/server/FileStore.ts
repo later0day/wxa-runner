@@ -106,8 +106,21 @@ export class FileStore {
     for (const root of this.roots) this.mkdir(root, true);
   }
 
+  snapshot(encode?: (data: Uint8Array) => string) {
+    return [...this.nodes].map(([name, node]) => [name, { ...node, data: encode ? encode(node.data) : Array.from(node.data) }]);
+  }
+  restore(rows: any[], decode?: (data: string) => Uint8Array) {
+    this.nodes = new Map(
+      rows.map(([name, node]) => [
+        name,
+        { ...node, data: typeof node.data === 'string' && decode ? decode(node.data) : new Uint8Array(node.data) }
+      ])
+    );
+  }
   normalize(filePath: string): string {
-    const stripped = String(filePath || '').replace(/^[a-z]+:\/\/[^/]*/i, '');
+    const stripped = String(filePath || '')
+      .replace(/^[a-z]+:\/\/[^/]*/i, '')
+      .replace(/^(\/__devices__\/[\da-f-]+)\/session\/[\da-f-]+/, '$1');
     const parts: string[] = [];
     for (const part of stripped.split('/')) {
       if (!part || part === '.') continue;

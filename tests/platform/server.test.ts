@@ -1,0 +1,229 @@
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import http from 'node:http';
+import { beforeEach, afterEach, describe, it, expect } from 'vitest';
+import { PlatformServer } from '../../packages/core/src/platform/PlatformServer';
+import { capabilities } from '../../packages/core/src/platform/capabilities';
+import { createProject, REPO_ROOT } from '../helpers';
+const appid = 'wx0123456789abcdef';
+const template = {
+  name: 'Phone',
+  userAgent: 'Device UA',
+  systemInfo: {
+    brand: 'iPhone',
+    model: 'iPhone 13',
+    platform: 'ios',
+    system: 'iOS 15',
+    screenWidth: 390,
+    screenHeight: 844,
+    pixelRatio: 3,
+    statusBarHeight: 47,
+    version: '8.0.40'
+  },
+  network: '5g',
+  memorySize: 6144
+};
+export function projectFiles() {
+  return {
+    'project.config.json': { appid },
+    'app.json': { pages: ['pages/index/index'] },
+    'app.js': 'App({})',
+    'pages/index/index.json': {},
+    'pages/index/index.js': 'Page({data:{title:"平台隔离测试"}})',
+    'pages/index/index.wxml': '<view>{{title}}</view>',
+    'pages/index/index.wxss': ''
+  };
+}
+let server: PlatformServer,
+  base: string,
+  cookie: string,
+  root: string,
+  project: string,
+  otherServers: http.Server[] = [];
+async function call(p: string, method = 'GET', body?: any, auth = true) {
+  const init: RequestInit = { method, headers: { ...(auth ? { cookie } : {}), ...(body ? { 'content-type': 'application/json' } : {}) } };
+  if (body !== undefined) init.body = JSON.stringify(body);
+  const r = await fetch(base + '/api/platform/v1/' + p, init);
+  return { status: r.status, data: await r.json(), headers: r.headers };
+}
+async function job(job: any) {
+  for (let i = 0; i < 500; i++) {
+    const r = await call('jobs/' + job.id);
+    if (['failed', 'completed'].includes(r.data.state)) return r.data;
+    await new Promise(r => setTimeout(r, 20));
+  }
+  throw new Error('job timeout');
+}
+async function device() {
+  const pkg = (await call('packages')).data[0],
+    fp = (await call('fingerprints', 'POST', template)).data;
+  return (await call('devices', 'POST', { name: '测试设备', packageId: pkg.id, fingerprintId: fp.id, direct: true, wxid: 'wxid_A' })).data;
+}
+function options() {
+  return {
+    dataDirectory: root,
+    importerRoot: REPO_ROOT,
+    catalog: {
+      format: 1 as const,
+      apps: [{ appid, name: '测试应用', state: 'ready' as const, kind: 'miniprogram' as const, version: '1', projectPath: project }]
+    },
+    port: 0,
+    host: '127.0.0.1',
+    baseLibVersion: '3.18.2',
+    runtimeDir: process.env.WXA_RUNTIME_DIR || path.join(REPO_ROOT, 'packages/core/dist/runtime'),
+    logger: { log: () => {}, warn: () => {}, error: () => {} }
+  };
+}
+beforeEach(async () => {
+  root = fs.mkdtempSync(path.join(os.tmpdir(), 'wxa-platform-'));
+  project = createProject(projectFiles());
+  server = new PlatformServer(options());
+  base = await server.start();
+  const r = await call('auth/setup', 'POST', { username: 'admin', password: 'test-platform-strong-password' }, false);
+  cookie = r.headers.get('set-cookie')!.split(';')[0];
+});
+afterEach(async () => {
+  await server.close();
+  for (const s of otherServers) {
+    s.closeAllConnections();
+    await new Promise(r => s.close(r));
+  }
+  otherServers = [];
+  fs.rmSync(root, { recursive: true, force: true });
+  fs.rmSync(project, { recursive: true, force: true });
+});
+describe('platform management', () => {
+  it('previews CSV duplicates against saved templates and retains source metadata', async () => {
+    const csv =
+      'user_agent,system_info,network,memory_size\n' + 'UA,"' + JSON.stringify(template.systemInfo).replaceAll('"', '""') + '",wifi,4096\n';
+    const preview = await call('fingerprints/preview', 'POST', { csv });
+    expect(preview.data).toMatchObject({ valid: 1, duplicates: 0, newTemplates: 1 });
+    expect((await call('fingerprints/import', 'POST', { csv, source: 'acceptance.csv' })).data.imported).toBe(1);
+    expect((await call('fingerprints/preview', 'POST', { csv })).data).toMatchObject({
+      valid: 1,
+      duplicates: 1,
+      newTemplates: 0,
+      existingTemplates: 1
+    });
+    const rows = (await call('fingerprints')).data;
+    expect((await call('fingerprints/' + rows[0].id)).data.raw.user_agent).toBe('UA');
+    expect((await call('batches')).data[0].source).toBe('acceptance.csv');
+  });
+
+  it('protects management and preview entry, rejects CSRF, keeps directory honest', async () => {
+    expect((await call('devices', 'GET', undefined, false)).status).toBe(401);
+    expect((await call('auth/setup', 'POST', { password: 'test-platform-strong-password' }, false)).status).toBe(400);
+    const r = await fetch(base + '/api/platform/v1/settings', {
+      method: 'PUT',
+      headers: { cookie, origin: 'https://attacker.invalid', 'content-type': 'application/json' },
+      body: '{}'
+    });
+    expect(r.status).toBe(403);
+    const tools = (await call('tools')).data;
+    expect(tools.mcpAvailable).toBe(false);
+    expect(tools.tools).toEqual(capabilities);
+    for (const tool of capabilities) {
+      const methods = (server as any).server
+        .listeners('request')[0]
+        ._router.stack.find((l: any) => l.regexp?.toString().includes('api\\/platform')).handle.stack;
+      expect(
+        methods.some((l: any) => l.route?.path === tool.path.replace('/api/platform/v1', '') && l.route.methods[tool.method.toLowerCase()]),
+        tool.name
+      ).toBe(true);
+    }
+  });
+  it('copies fingerprint snapshots, fixes appid and requires explicit direct connection', async () => {
+    const pkg = (await call('packages')).data[0],
+      fp = (await call('fingerprints', 'POST', template)).data;
+    expect((await call('devices', 'POST', { packageId: pkg.id, fingerprintId: fp.id })).status).toBe(400);
+    const d = await device();
+    await call('fingerprints/' + d.fingerprintId, 'PUT', { name: 'changed', memorySize: 32 });
+    expect((await call('devices/' + d.id)).data.fingerprint.memorySize).toBe(6144);
+    expect((await call('devices/' + d.id, 'PUT', { appid: 'wxaaaaaaaaaaaaaaaa' })).status).toBe(400);
+    expect((await call('packages/' + d.packageId, 'DELETE')).status).toBe(400);
+  });
+  it('leases previews, locks running edits, scopes app info and rejects stale control', async () => {
+    const d = await device(),
+      start = (await call('devices/' + d.id + '/start', 'POST', { owner: 'owner-aaaa' })).data;
+    expect(start.url).toContain('/__devices__/' + d.id + '/');
+    const info = await (await fetch(base + start.url + '__wxa__/app-info.json?appid=wxaaaaaaaaaaaaaaaa', { headers: { cookie } })).json();
+    expect(info.appid, JSON.stringify(info)).toBe(appid);
+    expect(info.deviceSession.id).toBe(d.id);
+    expect(info.device.fingerprint.userAgent).toBe('Device UA');
+    expect((await call('devices/' + d.id, 'PUT', { name: 'no' })).status).toBe(400);
+    expect((await call('devices/' + d.id + '/start', 'POST', { owner: 'owner-bbbb' })).status).toBe(400);
+    const second = (await call('devices/' + d.id + '/start', 'POST', { owner: 'owner-bbbb', takeover: true })).data;
+    expect(second.lease).not.toBe(start.lease);
+    expect((await fetch(base + start.url + '__platform__/storage', { headers: { cookie } })).status).toBe(409);
+    await call('devices/' + d.id + '/stop', 'POST', {});
+    expect((await call('devices/' + d.id)).data.state).toBe('stopped');
+  });
+  it('backs up before upgrade/reset and restores across server restart', async () => {
+    const d = await device(),
+      start = (await call('devices/' + d.id + '/start', 'POST', { owner: 'owner-aaaa' })).data;
+    await fetch(base + start.url + '__platform__/storage', {
+      method: 'POST',
+      headers: { cookie },
+      body: JSON.stringify({ key: 'value-A' })
+    });
+    await call('devices/' + d.id + '/stop', 'POST', {});
+    const pkg = server.store.get('packages', d.packageId)!;
+    const newer = server.store.put('packages', { ...pkg, id: undefined, version: '2' });
+    const upgraded = (await call('devices/' + d.id + '/upgrade', 'POST', { packageId: newer.id })).data;
+    expect(upgraded.version).toBe('2');
+    await call('devices/' + d.id + '/reset-storage', 'POST', {});
+    expect((await call('devices/' + d.id + '/storage')).data).toEqual({});
+    await call('devices/' + d.id + '/restore', 'POST', { backupId: upgraded.backupId });
+    expect((await call('devices/' + d.id)).data.version).toBe('1');
+    await server.close();
+    server = new PlatformServer(options());
+    base = await server.start();
+    expect((await call('devices')).data).toHaveLength(1);
+    expect((await call('devices/' + d.id + '/storage')).data).toEqual({ key: 'value-A' });
+    expect((await call('packages')).data).toHaveLength(2);
+  });
+  it('imports a source project, deduplicates hashes, reports conflicts and leaves failures out of package repository', async () => {
+    const args = { projectPath: project, appid, name: 'Imported', version: '2' };
+    const first = await job((await call('packages/import', 'POST', args)).data);
+    expect(first.state, first.error).toBe('completed');
+    const duplicate = await job((await call('packages/import', 'POST', args)).data);
+    expect(duplicate.result).toMatchObject({ duplicate: true, packageId: first.result.id });
+    const nextVersion = await job((await call('packages/import', 'POST', { ...args, version: '3' })).data);
+    expect(nextVersion.result.version).toBe('3');
+    expect(server.store.get('packages', nextVersion.result.id)!.projectPath).toBe(
+      server.store.get('packages', first.result.id)!.projectPath
+    );
+    await call('packages/' + nextVersion.result.id, 'DELETE');
+    expect(fs.existsSync(server.store.get('packages', first.result.id)!.projectPath)).toBe(true);
+    fs.appendFileSync(path.join(project, 'app.js'), '\n// new content');
+    const conflict = await job((await call('packages/import', 'POST', args)).data);
+    expect(conflict.result.versionConflict).toBe(true);
+    const bad = await job(
+      (
+        await call('packages/import', 'POST', {
+          appid,
+          version: '9',
+          files: [{ name: 'app.json', data: Buffer.from('{}').toString('base64') }]
+        })
+      ).data
+    );
+    expect(bad.state).toBe('failed');
+    expect((await call('packages')).data).toHaveLength(3);
+    expect(fs.readdirSync(path.join(root, 'imports'))).toEqual([]);
+    const backup = (await call('settings/backup', 'POST', {})).data;
+    await call('packages/' + first.result.id, 'DELETE');
+    await call('settings/restore', 'POST', { backupId: backup.id });
+    expect(fs.existsSync(server.store.get('packages', first.result.id)!.projectPath)).toBe(true);
+  });
+  it('keeps proxy credentials server-side and records failed checks without claiming success', async () => {
+    const proxy = (await call('proxies', 'POST', { url: 'http://private-user:private-password@127.0.0.1:1' })).data;
+    expect(JSON.stringify(proxy)).not.toContain('private-user');
+    expect(JSON.stringify((await call('proxies')).data)).not.toContain('private-password');
+    const result = await job((await call('proxies/' + proxy.id + '/check', 'POST', {})).data);
+    expect(result.result.ok).toBe(false);
+    expect(JSON.stringify(result)).not.toContain('private-password');
+    for (let i = 0; i < 2; i++) await job((await call('proxies/' + proxy.id + '/check', 'POST', {})).data);
+    expect((await call('proxies/' + proxy.id)).data).toMatchObject({ health: 'unhealthy', failures: 3 });
+  });
+});

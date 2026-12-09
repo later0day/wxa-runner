@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-12-09T19:36:23.062Z",
+  "httpStatus": 200,
+  "title": "wxa 设备管理",
+  "heading": "初始化管理员",
+  "auth": {
+    "initialized": false,
+    "authenticated": false
+  },
+  "errors": []
+}

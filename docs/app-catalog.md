@@ -131,7 +131,7 @@ WXA_CHROME=/path/to/chrome WXA_CATALOG_URL=http://localhost:3000 node scripts/ch
 
 通过 `WXA_APP_FILTER=appid` 限定重测应用，`WXA_PACKAGE_FILTER` 限定分包根路径（生成部分报告，不能冒充全应用检查），`WXA_CATALOG_OUTPUT` 指定输出目录；默认输出 `logs/catalog/apps/`。第二个脚本实际点击全部业务切换按钮，验证 appid/路径隔离以及开发者面板、WebSocket 和流量面板。检查脚本发现未支持、白屏或加载失败会以非零状态退出。
 
-对保存的失败清单可用 `WXA_FAILURES_FILE=reports/catalog/failures.json` 逐项复测，并指定独立输出目录，保留完整历史检查。`node scripts/plan-catalog-repairs.mjs` 重新索引各业务真实 `define`，生成 [128 项逐分包修复方案](../reports/catalog/REPAIR_PLAN.md) 与机器可读的 `repair-plan.json`；方案不等于已修复或已验证。
+对保存的失败清单可用 `WXA_FAILURES_FILE=reports/catalog/failures.json` 逐项复测，并指定独立输出目录，保留完整历史检查。`node scripts/plan-catalog-repairs.mjs` 重新索引各业务真实 `define`，生成 [128 项逐分包修复方案](https://github.com/later0day/wxa-runner/blob/fix/restore-deleted-v0.11/reports/catalog/REPAIR_PLAN.md) 与机器可读的 `repair-plan.json`；方案不等于已修复或已验证。
 
 对只有 `undefined` / `null` 的 Promise 异常，可加 `WXA_ASYNC_STACKS=1`。脚本使用 Chromium CDP 捕获原生异步调用栈，保存到每个加载单元的 `browserExceptions`，包括触发位置、行列和 Promise 父调用链；不改写 `Promise.then`，不消费或隐藏拒绝。诊断结果依然按原来的异常规则判定失败。
 
@@ -148,6 +148,6 @@ WXA_CHROME=/path/to/chrome WXA_CATALOG_URL=http://localhost:3000 node scripts/ch
 
 目前已接入 Canvas/WebGL、模块与分包、文件读写/复制、下载、音频、基础 WASM/Brotli WASM、code API 登录。引擎会改写浏览器 XHR/DOM，运行器的分包和文件 RPC 会保留原生浏览器方法。code API 尚未配置时不生成假 code。微信开放数据域、原生插件能力及完整 Unity 引擎兼容仍需继续验证。羊了个羊声明 Cocos 2.4.10，而缓存引擎标识为 2.4.8，报告保留该差异。
 
-逐项实际画面、剩余阻塞和处理路径见 [小游戏记录](../reports/catalog/GAMES.md)；小程序的失败单元及建议见 [加载失败记录](../reports/catalog/FAILURES.md)。小游戏的开发者入口为加载诊断与流量面板，尚不支持小程序专用的页面树检查器、热更新和 setup 注入。
+逐项实际画面、剩余阻塞和处理路径见 [小游戏记录](https://github.com/later0day/wxa-runner/blob/fix/restore-deleted-v0.11/reports/catalog/GAMES.md)；小程序的失败单元及建议见 [加载失败记录](https://github.com/later0day/wxa-runner/blob/fix/restore-deleted-v0.11/reports/catalog/FAILURES.md)。小游戏的开发者入口为加载诊断与流量面板，尚不支持小程序专用的页面树检查器、热更新和 setup 注入。
 
-当前 50 项的完整复测、逐页执行和组件注册修复见 [最新排查报告](../reports/catalog/LOADING_REPAIRS_6.md)。[第 5 轮报告](../reports/catalog/LOADING_REPAIRS_5.md)保留源码、真实响应及民宿初始化修复；更早的 1512 单元巡检及旧 128 项方案均保留为历史快照。
+当前 50 项的完整复测、逐页执行和组件注册修复见 [最新排查报告](https://github.com/later0day/wxa-runner/blob/fix/restore-deleted-v0.11/reports/catalog/LOADING_REPAIRS_6.md)。[第 5 轮报告](https://github.com/later0day/wxa-runner/blob/fix/restore-deleted-v0.11/reports/catalog/LOADING_REPAIRS_5.md)保留源码、真实响应及民宿初始化修复；更早的 1512 单元巡检及旧 128 项方案均保留为历史快照。

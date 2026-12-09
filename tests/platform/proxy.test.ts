@@ -1,0 +1,64 @@
+import { beforeAll, afterAll, describe, it, expect } from 'vitest';
+import { outboundFetch } from '../../packages/core/src/platform/proxy';
+import { proxyFetch } from '../../packages/core/src/server/proxyFetch';
+import { createProxyMatrix } from './proxyFixtures';
+let fixture: Awaited<ReturnType<typeof createProxyMatrix>>, ports: any, hits: any[];
+beforeAll(async () => {
+  fixture = await createProxyMatrix();
+  ports = fixture.ports;
+  hits = fixture.hits;
+});
+afterAll(async () => fixture?.close());
+
+describe('controlled authenticated proxy matrix', () => {
+  for (const protocol of ['http', 'https', 'socks5'])
+    it(protocol + ' proxies HTTP, HTTPS, redirects, uploads and media Range without leaking auth', async () => {
+      const send = outboundFetch(protocol + '://test:password@127.0.0.1:' + ports[protocol], 'Template-UA');
+      try {
+        for (const secure of [false, true]) {
+          const scheme = secure ? 'https' : 'http',
+            port = secure ? ports.tlsTarget : ports.target;
+          const response = await proxyFetch(
+            new Request('http://runner/__wxa__/proxy/' + scheme + '/127.0.0.1:' + port + '/redirect', {
+              method: 'POST',
+              headers: { 'x-wxa-headers': JSON.stringify({ 'content-type': 'text/plain' }) },
+              body: 'upload-body'
+            }),
+            { fetch: send, isAllowed: () => true }
+          );
+          expect(response.status).toBe(200);
+          expect(await response.json()).toMatchObject({
+            ip: protocol === 'http' ? '127.0.0.2' : protocol === 'https' ? '127.0.0.3' : '127.0.0.4',
+            ua: 'Template-UA',
+            body: 'upload-body'
+          });
+          const media = await send(scheme + '://127.0.0.1:' + port + '/range', { headers: { range: 'bytes=1-3' } });
+          expect(media.status).toBe(206);
+          expect(media.headers.get('content-range')).toBe('bytes 1-3/6');
+          expect(await media.text()).toBe('bcd');
+        }
+      } finally {
+        send.close();
+      }
+    });
+  it('never retries directly after a proxy disconnect or authentication failure', async () => {
+    const count = hits.length;
+    for (const url of [
+      'http://test:wrong@127.0.0.1:' + ports.http,
+      'http://127.0.0.1:1',
+      'socks5://test:wrong@127.0.0.1:' + ports.socks5
+    ]) {
+      const send = outboundFetch(url);
+      try {
+        const r = await proxyFetch(new Request('http://runner/__wxa__/proxy/http/127.0.0.1:' + ports.target + '/echo'), {
+          fetch: send,
+          isAllowed: () => true
+        });
+        expect(r.status).toBeGreaterThanOrEqual(400);
+      } finally {
+        send.close();
+      }
+    }
+    expect(hits.length).toBe(count);
+  });
+});

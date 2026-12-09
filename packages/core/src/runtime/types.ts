@@ -39,6 +39,7 @@ export interface HostApi {
 }
 
 export interface DeviceProfile {
+  fingerprint?: { userAgent: string; systemInfo: Record<string, any>; network: string; memorySize: number };
   model: string;
   screenWidth: number;
   screenHeight: number;
@@ -52,6 +53,7 @@ export interface DeviceProfile {
 
 /** /__wxa__/app-info.json */
 export interface AppInfo {
+  deviceSession?: { id: string; fileSession: string };
   version: number;
   appid: string;
   baseLibVersion: string;

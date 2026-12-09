@@ -6,6 +6,15 @@ import { appBasePath } from './appUrl';
 const KEY = '__wxa_file_session__' + appBasePath();
 
 export function fileSession(): string {
+  if (typeof window !== 'undefined') {
+    let win: any = window;
+    for (let i = 0; i < 4; i++) {
+      const fixed = win.__wxaDeviceFileSession || win.__wxaHost?.info.deviceSession?.fileSession;
+      if (fixed) return fixed;
+      if (win.parent === win) break;
+      win = win.parent;
+    }
+  }
   let session = localStorage.getItem(KEY);
   if (!session) {
     session = crypto.randomUUID();

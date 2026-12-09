@@ -45,3 +45,6 @@ temp/
 .claude/
 
 docs/research/
+
+# Private platform database, credentials, packages and backups
+.wxa-platform/

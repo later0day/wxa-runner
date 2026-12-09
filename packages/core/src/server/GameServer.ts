@@ -1,3 +1,4 @@
+import { saveFileStore, restoreFileStore } from './filePersistence';
 import fs from 'fs';
 import path from 'path';
 import http from 'http';
@@ -68,6 +69,10 @@ export class GameServer {
       next();
     });
     const info = {
+      deviceSession: this.options.deviceSession
+        ? { id: this.options.deviceSession.id, fileSession: this.options.deviceSession.fileSession }
+        : undefined,
+      externalServiceWorker: !!this.options.deviceSession,
       appid: manifest.appid,
       kind: 'minigame',
       version: manifest.version,
@@ -97,10 +102,16 @@ export class GameServer {
     app.use('/__wxa__/api', codeApiRouter(manifest.appid, this.options.codeApi || { url: '' }));
     const sessions = new Map<string, FileStore>();
     const filesFor = (session: string) => {
+      if (this.options.deviceSession && session !== this.options.deviceSession.fileSession) throw new Error('禁止其他设备文件会话');
       if (!/^[a-z0-9-]{1,80}$/i.test(session)) throw new Error('invalid filesystem session');
       if (!sessions.has(session))
         sessions.set(session, new FileStore([`${prefix}/__wxa__/usr/${session}`, `${prefix}/__wxa__/tmp/${session}`]));
-      return sessions.get(session)!;
+      const files = sessions.get(session)!;
+      if (this.options.deviceSession && !(files as any).__restored) {
+        restoreFileStore(files, this.options.deviceSession.directory, session);
+        (files as any).__restored = true;
+      }
+      return files;
     };
     const packagePath = (name: string) => {
       const file = path.resolve(root, name.replace(/^\/+/, ''));
@@ -150,6 +161,10 @@ export class GameServer {
             result = { stats: { mode: stat.mode, size: stat.size, lastAccessedTime: stat.atimeMs, lastModifiedTime: stat.mtimeMs } };
           } else throw new Error('代码包只读');
         } else result = files.execute(operation, args);
+        if (this.options.deviceSession) {
+          fs.mkdirSync(this.options.deviceSession.directory, { recursive: true });
+          saveFileStore(files, this.options.deviceSession.directory, req.params.session);
+        }
         res.json({ result });
       } catch (error) {
         res.json({ error: (error as Error).message });
@@ -160,7 +175,12 @@ export class GameServer {
         const type = String(req.query.type || 'bin');
         if (!/^[a-z0-9]+$/i.test(type)) throw new Error('非法的文件类型');
         const file = `${prefix}/__wxa__/tmp/${req.params.session}/${randomUUID()}.${type}`;
-        filesFor(req.params.session).write(file, req.body);
+        const files = filesFor(req.params.session);
+        files.write(file, req.body);
+        if (this.options.deviceSession) {
+          fs.mkdirSync(this.options.deviceSession.directory, { recursive: true });
+          saveFileStore(files, this.options.deviceSession.directory, req.params.session);
+        }
         res.json({ url: `http://${req.get('host')}${file}` });
       } catch (error) {
         res.status(400).json({ error: (error as Error).message });

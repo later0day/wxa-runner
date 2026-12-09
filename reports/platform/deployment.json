@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-09T19:35:54.827478+00:00",
+  "port": 3000,
+  "backupDirectory": "/root/wxa/wxa-runner/logs/platform/deploy-backup-20261210T033426",
+  "checks": [
+    {
+      "action": "deploy",
+      "mode": "new",
+      "httpStatus": 200,
+      "administratorInitialized": false
+    },
+    {
+      "action": "rollback rehearsal",
+      "mode": "old",
+      "httpStatus": 200
+    },
+    {
+      "action": "redeploy",
+      "mode": "new",
+      "httpStatus": 200,
+      "administratorInitialized": false
+    },
+    {
+      "action": "service restart",
+      "mode": "new",
+      "httpStatus": 200,
+      "administratorInitialized": false
+    }
+  ]
+}

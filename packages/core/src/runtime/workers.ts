@@ -21,6 +21,14 @@ export function createWeixinWorker(win: Window, host: HostApi) {
   const configured = !!g.__wxConfig?.workers;
   const workers = new Map<number, Worker>();
   let nextId = 1;
+  win.addEventListener(
+    'pagehide',
+    () => {
+      for (const worker of workers.values()) worker.terminate();
+      workers.clear();
+    },
+    { once: true }
+  );
 
   const send = (worker: Worker, message: ToWorkerMessage) => worker.postMessage(message);
 

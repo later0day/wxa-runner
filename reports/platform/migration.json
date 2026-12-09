@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-12-09T19:25:43.721Z",
+  "apps": 39,
+  "complete": 37,
+  "blocked": [
+    {
+      "appid": "wx4a0a73ec028e47d7",
+      "name": "王者荣耀",
+      "issues": [
+        "缺少插件 wx52ee71ed810744ed"
+      ]
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "issues": [
+        "缺少插件 wx069ba97219f66d99",
+        "缺少插件 wx104a1a20c3f81ec2",
+        "缺少插件 wx9db2c16d0633c2e7"
+      ]
+    }
+  ],
+  "historicalReports": 39,
+  "fingerprints": {
+    "total": 2252,
+    "valid": 2252,
+    "duplicates": 1733,
+    "errors": [],
+    "imported": 519
+  },
+  "existingBusinessFailures": "reports/catalog/LOADING_REPAIRS_6.md"
+}

@@ -35,3 +35,6 @@ export type {
   SetupContext,
   SetupDefinition
 } from './setup';
+
+export { PlatformServer } from './platform/PlatformServer';
+export type { PlatformOptions } from './platform/PlatformServer';

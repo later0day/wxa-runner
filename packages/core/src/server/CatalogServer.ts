@@ -29,6 +29,9 @@ export interface AppCatalog {
 }
 export interface CatalogServerOptions {
   catalog: AppCatalog;
+  publicPrefix?: string;
+  device?: DevServerOptions['device'];
+  deviceSession?: DevServerOptions['deviceSession'];
   port?: number;
   host?: string;
   baseLibVersion?: string;
@@ -155,7 +158,7 @@ export class CatalogServer {
             response.on('end', () => {
               let body = Buffer.concat(chunks).toString();
               if (upstream.extensionEntries.some(entry => match[2].startsWith(entry.path)))
-                body = prefixRuntimePaths(body, `/__apps__/${item.appid}`);
+                body = prefixRuntimePaths(body, this.options.publicPrefix || `/__apps__/${item.appid}`);
               // 构建版本可能仍为 v=1；服务重启后不能继续复用浏览器里旧的宿主和桥。
               body = body.replace(/(\/__wxa__\/runtime\/(?:host|frame|game)\.js)(?=["'])/g, `$1?runtime=${this.runtimeRevision}`);
               const headers = { ...response.headers };
@@ -286,7 +289,9 @@ export class CatalogServer {
         const Server = item.kind === 'minigame' ? GameServer : DevServer;
         const server = new Server({
           projectPath: item.projectPath,
-          publicPath: `/__apps__/${item.appid}`,
+          publicPath: this.options.publicPrefix || `/__apps__/${item.appid}`,
+          device: this.options.device,
+          deviceSession: this.options.deviceSession,
           port: 0,
           host: '127.0.0.1',
           watch: false,

@@ -13,6 +13,7 @@ import { ApiHandler, fail, ok } from './registry';
 
 export interface WebViewApiOptions {
   /** 页面渲染层的 document，页面已关闭时为 undefined */
+  deviceMode?: boolean;
   documentOf(webviewId: number): Document | undefined;
   /** 派发给渲染层的原生事件（渲染层里 WeixinJSBridge.on 收到） */
   emitToWebview(webviewId: number, event: string, data: unknown): void;
@@ -25,15 +26,14 @@ interface Position {
   height: number;
 }
 
-export function createWebViewApis({ documentOf, emitToWebview }: WebViewApiOptions): Record<string, ApiHandler> {
+export function createWebViewApis({ documentOf, emitToWebview, deviceMode }: WebViewApiOptions): Record<string, ApiHandler> {
   // 三个接口都由网页所在的渲染层调用，到那个文档里按 htmlId 找；不另存引用，页面关闭时随文档一起释放
   const find = (webviewId: number, htmlId: unknown) =>
     documentOf(webviewId)?.querySelector<HTMLIFrameElement>(`iframe[data-wxa-html-id="${Number(htmlId)}"]`) ?? null;
 
   const reportStart = (webviewId: number, htmlId: number, src: string) =>
     emitToWebview(webviewId, 'onWebviewStartLoad', { htmlId, src, isMainFrame: true });
-  const reportFinish = (webviewId: number, htmlId: number, src: string) =>
-    emitToWebview(webviewId, 'onWebviewFinishLoad', { htmlId, src });
+  const reportFinish = (webviewId: number, htmlId: number, src: string) => emitToWebview(webviewId, 'onWebviewFinishLoad', { htmlId, src });
 
   const place = (frame: HTMLIFrameElement, position?: Partial<Position>) => {
     if (!position) return;
@@ -75,6 +75,8 @@ export function createWebViewApis({ documentOf, emitToWebview }: WebViewApiOptio
       place(frame, args.position);
       if (args.src) {
         const src = String(args.src);
+        if (deviceMode && new URL(src, location.href).origin !== location.origin)
+          return fail(api, '设备网络无法接管外部网页导航，已阻止加载');
         frame.dataset.wxaLoading = src;
         reportStart(webviewId, Number(args.htmlId), src);
         frame.src = src;

@@ -1,0 +1,460 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import http from 'node:http';
+import { AddressInfo } from 'node:net';
+import { chromium, Browser, Page, Frame } from 'playwright';
+import { beforeAll, afterAll, describe, it, expect } from 'vitest';
+import { PlatformServer } from '../../packages/core/src/platform/PlatformServer';
+import { createProject, REPO_ROOT } from '../helpers';
+import { createProxyMatrix } from '../platform/proxyFixtures';
+import { chromeLaunchOptions, e2eReady } from './runner';
+describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
+  let server: PlatformServer,
+    browser: Browser,
+    base: string,
+    page: Page,
+    root: string,
+    project: string,
+    upstream: http.Server,
+    target: string;
+  const appid = 'wx0123456789abcdef';
+  let cookie = '',
+    device: any,
+    second: any;
+  let matrix: Awaited<ReturnType<typeof createProxyMatrix>>;
+  const received: any[] = [];
+  async function api(p: string, method = 'GET', body?: any) {
+    const r = await page.request.fetch(base + '/api/platform/v1/' + p, { method, data: body });
+    const data = await r.json();
+    expect(r.ok(), JSON.stringify(data)).toBe(true);
+    return data;
+  }
+  async function host(p = page): Promise<Frame> {
+    await p.waitForFunction(() => !!document.querySelector('iframe.preview'));
+    const frame = (await (await p.locator('iframe.preview').elementHandle())!.contentFrame())!;
+    await frame.waitForURL(/\/__devices__\/.*\/session\//, { timeout: 30000 });
+    await frame.waitForFunction(() => !!(window as any).__wxa_test_api__, undefined, { timeout: 60000 });
+    await frame.evaluate(() => {
+      (window as any).__wxa_test_api__.ready.then(() => ((window as any).__platformReady = true));
+    });
+    try {
+      await frame.waitForFunction(() => (window as any).__platformReady, undefined, { timeout: 20000 });
+    } catch (error) {
+      console.error('HOST BODY', await frame.locator('body').innerText());
+      console.error(
+        'FRAMES',
+        p.frames().map(f => f.url())
+      );
+      throw error;
+    }
+    return frame;
+  }
+  const call = (frame: Frame, name: string, ...args: any[]) =>
+    frame.evaluate(([name, args]) => (window as any).__wxa_test_api__.callPageMethod(name, ...args), [name, args] as const);
+  beforeAll(async () => {
+    matrix = await createProxyMatrix();
+    root = fs.mkdtempSync(path.join(os.tmpdir(), 'wxa-platform-browser-'));
+    upstream = http.createServer((req, res) => {
+      let body = '';
+      req.on('data', c => (body += c));
+      req.on('end', () => {
+        received.push({ url: req.url, headers: req.headers, body });
+        if (req.url === '/image') {
+          res.setHeader('content-type', 'image/svg+xml');
+          res.end('<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8"><rect width="8" height="8" fill="red"/></svg>');
+          return;
+        }
+        if (req.url === '/set-cookie') {
+          res.setHeader('set-cookie', 'business-cookie=' + body + '; Path=/; HttpOnly');
+        }
+        res.setHeader('content-type', 'application/json');
+        res.end(
+          JSON.stringify(
+            req.url === '/login'
+              ? { code: 'fixture-login-code' }
+              : { ua: req.headers['user-agent'], cookie: req.headers.cookie || '', body }
+          )
+        );
+      });
+    });
+    await new Promise<void>(r => upstream.listen(0, '127.0.0.1', r));
+    target = 'http://127.0.0.1:' + (upstream.address() as AddressInfo).port;
+    project = createProject({
+      'project.config.json': { appid },
+      'app.json': { pages: ['pages/index/index'], workers: 'workers' },
+      'app.js': 'App({});',
+      'pages/index/index.wxml': '<view id="business">设备业务界面</view>',
+      'pages/index/index.js': `Page({write(value){wx.setStorageSync('key',value);const f=wx.getFileSystemManager(),p=wx.env.USER_DATA_PATH+'/test.txt';f.writeFileSync(p,value,'utf8')},read(){const f=wx.getFileSystemManager();let file='';try{file=f.readFileSync(wx.env.USER_DATA_PATH+'/test.txt','utf8')}catch{}return {value:wx.getStorageSync('key'),file}},identity(){return {system:wx.getSystemInfoSync(),network:wx.getNetworkType}},request(path,value){return new Promise(resolve=>wx.request({url:'${target}'+path,method:value?'POST':'GET',data:value||'',success:r=>resolve(r.data),fail:resolve}))},login(){return new Promise(resolve=>wx.login({complete:resolve}))},worker(value){return new Promise(resolve=>{const w=wx.createWorker('workers/index.js');w.onMessage(r=>{w.terminate();resolve(r)});w.postMessage(value)})}});`,
+      'workers/index.js': 'let previous=0;worker.onMessage(value=>{worker.postMessage({value,previous});previous=value;});'
+    });
+    server = new PlatformServer({
+      dataDirectory: root,
+      importerRoot: REPO_ROOT,
+      catalog: { format: 1, apps: [{ appid, name: '浏览器测试业务', version: '1', state: 'ready', projectPath: project }] },
+      port: 0,
+      host: '127.0.0.1',
+      runtimeDir: process.env.WXA_RUNTIME_DIR,
+      baseLibVersion: '3.18.2',
+      codeApi: { url: target + '/login' },
+      logger: { log() {}, warn() {}, error() {} }
+    });
+    base = await server.start();
+    browser = await chromium.launch({ ...chromeLaunchOptions, args: ['--no-sandbox'] });
+    page = await (await browser.newContext()).newPage();
+    page.on('pageerror', e => console.error('platform browser:', e.message));
+    page.on('console', m => {
+      if (m.type() === 'error') console.error('CONSOLE', m.text());
+    });
+    page.on('response', r => {
+      if (r.status() >= 400) console.error('HTTP', r.status(), r.url());
+    });
+    await page.goto(base);
+    await page.locator('input[name=password]').fill('test-browser-strong-password');
+    await page.getByRole('button', { name: '创建管理员', exact: true }).click();
+    await page.getByRole('heading', { name: '设备', exact: true }).waitFor();
+    cookie = (await page.context().cookies()).find(c => c.name === 'wxa_admin')!.value;
+  });
+  afterAll(async () => {
+    await browser?.close();
+    await server?.close();
+    await matrix?.close();
+    upstream?.closeAllConnections();
+    await new Promise<void>(r => upstream?.close(() => r()));
+    fs.rmSync(root, { recursive: true, force: true });
+    fs.rmSync(project, { recursive: true, force: true });
+  });
+  it('runs real UI operations in all six sections and creates a stopped device', async () => {
+    await page.locator('[data-section=fingerprints]').click();
+    await page.getByRole('button', { name: '新建模板', exact: true }).click();
+    await page.locator('dialog input[name=name]').fill('iPhone 测试模板');
+    await page.locator('dialog input[name=userAgent]').fill('Device-Fingerprint-UA');
+    await page.locator('dialog button.primary').click();
+    await page.locator('dialog').waitFor({ state: 'hidden' });
+    await page.getByRole('button', { name: '复制', exact: true }).click();
+    await page.waitForFunction(() => document.querySelectorAll('tbody tr').length === 2);
+    await page.getByRole('button', { name: '创建设备', exact: true }).first().click();
+    await page.locator('dialog select[name=packageId]').selectOption({ label: '浏览器测试业务 · ' + appid + ' · 1' });
+    await page.locator('dialog input[name=name]').fill('设备 A');
+    await page.locator('dialog input[name=wxid]').fill('wxid_A');
+    await page.locator('dialog select[name=connection]').selectOption('direct');
+    await page.locator('dialog button.primary').click();
+    await page.locator('dialog').waitFor({ state: 'hidden' });
+    device = (await api('devices'))[0];
+    expect(device.state).toBe('stopped');
+    expect(page.frames().length).toBe(1);
+    await page.locator('[data-section=packages]').click();
+    await page.getByRole('button', { name: '版本详情' }).click();
+    await page.getByRole('heading', { name: '包版本详情' }).waitFor();
+    await page.locator('dialog button').click();
+    await page.locator('[data-section=proxies]').click();
+    await page.getByRole('button', { name: '录入代理' }).click();
+    await page.locator('dialog input[name=url]').fill('http://127.0.0.1:1');
+    await page.locator('dialog input[name=name]').fill('故障代理');
+    await page.locator('dialog button.primary').click();
+    await page.locator('dialog').waitFor({ state: 'hidden' });
+    expect(await page.locator('tbody').innerText()).toContain('故障代理');
+    await page.locator('[data-section=mcp]').click();
+    await page.getByText('MCP 服务暂未开放。', { exact: false }).waitFor();
+    await page.locator('#list details').first().waitFor();
+    await page.locator('#list summary').first().click();
+    expect(await page.locator('#list pre').first().innerText()).toContain('/api/platform/v1');
+    await page.locator('[data-section=settings]').click();
+    await page.locator('input[name=maxPreviews]').waitFor();
+    await page.getByRole('button', { name: '创建平台备份' }).click();
+    await page.waitForFunction(() => document.querySelector('input[name=maxPreviews]') !== null);
+    await page.locator('[data-section=devices]').click();
+    await page.getByRole('button', { name: '详情', exact: true }).click();
+    await page.getByRole('button', { name: '打开预览', exact: true }).click();
+    const f = await host();
+    expect(await f.locator('body').innerText()).toContain('网络流量');
+    const business = f.childFrames().find(x => x.name().startsWith('wxa-webview-'))!;
+    expect(await business.locator('#business').innerText()).toBe('设备业务界面');
+    expect((await call(f, 'identity')).system).toMatchObject({ model: 'iPhone 13', SDKVersion: '3.18.2' });
+  }, 90000);
+  it('isolates same-app storage, files, SDK global storage, cookies, workers, wxid and UA', async () => {
+    const a = await host();
+    await call(a, 'write', 'saved-A');
+    await a.evaluate(() => {
+      localStorage.setItem('raw-key', 'raw-A');
+      document.cookie = 'raw-cookie=A; Path=/';
+    });
+    expect(await call(a, 'worker', 31)).toEqual({ value: 31, previous: 0 });
+    await a.evaluate(() => (window as any).__wxaHost.storage.set('global', 'cookie-cache', 'A'));
+    expect(await call(a, 'request', '/set-cookie', 'A')).toMatchObject({ ua: 'Device-Fingerprint-UA' });
+    expect(await call(a, 'login')).toMatchObject({ code: 'fixture-login-code' });
+    expect(JSON.parse(received.findLast(r => r.url === '/login').body)).toEqual({ wxid: 'wxid_A', appid });
+    const fp = (await api('fingerprints'))[0];
+    second = await api('devices', 'POST', {
+      name: '设备 B',
+      packageId: device.packageId,
+      fingerprintId: fp.id,
+      wxid: 'wxid_B',
+      direct: true
+    });
+    const p = await page.context().newPage();
+    await p.goto(base + '/?device=' + second.id);
+    await p.getByRole('button', { name: '打开预览', exact: true }).click();
+    const b = await host(p);
+    expect(await call(b, 'read')).toEqual({ value: '', file: '' });
+    expect(await b.evaluate(() => ({ raw: localStorage.getItem('raw-key'), cookie: document.cookie }))).toEqual({ raw: null, cookie: '' });
+    expect(await b.evaluate(() => (window as any).__wxaHost.storage.get('global', 'cookie-cache'))).toBe(null);
+    expect(await call(b, 'request', '/echo')).toMatchObject({ cookie: '' });
+    await call(b, 'write', 'saved-B');
+    expect(await call(b, 'worker', 72)).toEqual({ value: 72, previous: 0 });
+    await call(b, 'login');
+    expect(JSON.parse(received.findLast(r => r.url === '/login').body)).toEqual({ wxid: 'wxid_B', appid });
+    expect(await call(a, 'read')).toEqual({ value: 'saved-A', file: 'saved-A' });
+    expect(await call(a, 'request', '/echo')).toMatchObject({ cookie: 'business-cookie=A' });
+    const image = await a.evaluate(async target => {
+      const image = new Image();
+      image.src = target + '/image';
+      document.body.append(image);
+      await image.decode();
+      return image.naturalWidth;
+    }, target);
+    expect(image).toBe(8);
+    expect(received.findLast(r => r.url === '/image').headers['user-agent']).toBe('Device-Fingerprint-UA');
+    await p.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
+    await p.locator('iframe.preview').waitFor({ state: 'detached' });
+    await p.close();
+  }, 90000);
+  it('saves before stop and survives reopening in a new browser context', async () => {
+    const writer = await host();
+    const requests = await writer.evaluate(async () => {
+      const original = window.fetch;
+      let count = 0;
+      window.fetch = (...args) => {
+        if (String(args[0]).includes('/__platform__/storage') && args[1]?.method === 'POST') count++;
+        return original(...args);
+      };
+      try {
+        for (let i = 0; i < 500; i++) localStorage.setItem('burst', String(i));
+        await (window as any).__wxaStorageSaved;
+        return count;
+      } finally {
+        window.fetch = original;
+      }
+    });
+    expect(requests).toBeLessThanOrEqual(3);
+    expect((await api('devices/' + device.id + '/storage'))['browser:local:burst']).toBe('499');
+    await page.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
+    await page.locator('iframe.preview').waitFor({ state: 'detached' });
+    await page.getByRole('button', { name: '打开预览', exact: true }).click();
+    let f = await host();
+    expect(await call(f, 'read')).toEqual({ value: 'saved-A', file: 'saved-A' });
+    expect(await f.evaluate(() => ({ raw: localStorage.getItem('raw-key'), cookie: document.cookie }))).toEqual({
+      raw: 'raw-A',
+      cookie: 'raw-cookie=A'
+    });
+    expect(await f.evaluate(() => (window as any).__wxaHost.storage.get('global', 'cookie-cache'))).toMatchObject({ data: 'A' });
+    expect(await call(f, 'request', '/echo')).toMatchObject({ cookie: 'business-cookie=A' });
+    await page.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
+    await page.locator('iframe.preview').waitFor({ state: 'detached' });
+    const context = await browser.newContext();
+    await context.addCookies([{ name: 'wxa_admin', value: cookie, url: base }]);
+    const p = await context.newPage();
+    await p.goto(base + '/?device=' + device.id);
+    await p.getByRole('button', { name: '打开预览', exact: true }).click();
+    f = await host(p);
+    expect(await call(f, 'read')).toEqual({ value: 'saved-A', file: 'saved-A' });
+    expect(await f.evaluate(() => ({ raw: localStorage.getItem('raw-key'), cookie: document.cookie }))).toEqual({
+      raw: 'raw-A',
+      cookie: 'raw-cookie=A'
+    });
+    await p.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
+    await p.locator('iframe.preview').waitFor({ state: 'detached' });
+    await context.close();
+  }, 90000);
+  it('rejects an occupied preview, permits explicit takeover, and stops business execution after closing preview', async () => {
+    await api('devices/' + device.id + '/stop', 'POST', {});
+    const first = await api('devices/' + device.id + '/start', 'POST', { owner: 'control-111' });
+    const r = await page.request.post(base + '/api/platform/v1/devices/' + device.id + '/start', { data: { owner: 'control-222' } });
+    expect(r.status()).toBe(400);
+    const takeover = await api('devices/' + device.id + '/start', 'POST', { owner: 'control-222', takeover: true });
+    expect(takeover.lease).not.toBe(first.lease);
+    expect((await page.request.get(base + first.url)).status()).toBe(409);
+    await api('devices/' + device.id + '/stop', 'POST', {});
+    expect((await api('devices/' + device.id)).state).toBe('stopped');
+  });
+  it('routes browser images, CSS, fonts, HTTP/HTTPS, upload bodies and media Range through each device proxy', async () => {
+    for (const protocol of ['http', 'https', 'socks5']) {
+      const p = await api('proxies', 'POST', { name: protocol, url: protocol + '://test:password@127.0.0.1:' + matrix.ports[protocol] });
+      await api('devices/' + device.id, 'PUT', { proxyId: p.id });
+      await page.getByRole('button', { name: '打开预览', exact: true }).click();
+      const f = await host();
+      for (const secure of [false, true]) {
+        const origin = (secure ? 'https' : 'http') + '://127.0.0.1:' + matrix.ports[secure ? 'tlsTarget' : 'target'];
+        const result = await f.evaluate(async origin => {
+          const response = await fetch(origin + '/echo', { method: 'POST', body: 'browser-upload' });
+          const echo = await response.json();
+          const image = new Image();
+          image.src = origin + '/image';
+          document.body.append(image);
+          await image.decode();
+          const css = document.createElement('link');
+          css.rel = 'stylesheet';
+          css.href = origin + '/style';
+          const loaded = new Promise<void>((r, j) => {
+            css.onload = () => r();
+            css.onerror = () => j(new Error('CSS load failed'));
+          });
+          document.head.append(css);
+          await loaded;
+          const font = new FontFace('ProxyFont', 'url(' + origin + '/font)');
+          await font.load();
+          document.fonts.add(font);
+          const media = await fetch(origin + '/range', { headers: { range: 'bytes=1-3' } });
+          return {
+            echo,
+            image: image.naturalWidth,
+            font: font.status,
+            css: getComputedStyle(document.body).getPropertyValue('--proxy-test').trim(),
+            range: media.status,
+            contentRange: media.headers.get('content-range'),
+            bytes: await media.text()
+          };
+        }, origin);
+        expect(result).toMatchObject({
+          echo: {
+            ip: protocol === 'http' ? '127.0.0.2' : protocol === 'https' ? '127.0.0.3' : '127.0.0.4',
+            ua: 'Device-Fingerprint-UA',
+            body: 'browser-upload'
+          },
+          image: 8,
+          font: 'loaded',
+          css: 'accepted',
+          range: 206,
+          contentRange: 'bytes 1-3/6',
+          bytes: 'bcd'
+        });
+      }
+      await page.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
+      await page.locator('iframe.preview').waitFor({ state: 'detached' });
+    }
+    const bad = await api('proxies', 'POST', { name: 'disconnected', url: 'http://127.0.0.1:1' });
+    await api('devices/' + device.id, 'PUT', { proxyId: bad.id });
+    await page.getByRole('button', { name: '打开预览', exact: true }).click();
+    const f = await host();
+    const count = matrix.hits.length;
+    const status = await f.evaluate(async url => (await fetch(url)).status, 'http://127.0.0.1:' + matrix.ports.target + '/echo');
+    expect(status).toBe(502);
+    expect(matrix.hits.length).toBe(count);
+    expect(await call(f, 'login')).toMatchObject({ code: 'fixture-login-code' });
+    await page.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
+    await page.locator('iframe.preview').waitFor({ state: 'detached' });
+  }, 90000);
+  it('recovers confirmed state after a renderer crash and heartbeat expiry, then a server restart', async () => {
+    await api('devices/' + device.id, 'PUT', { proxyId: null, direct: true });
+    const context = await browser.newContext();
+    await context.addCookies(await page.context().cookies());
+    const p = await context.newPage();
+    await p.goto(base + '/?device=' + device.id);
+    await p.getByRole('button', { name: '打开预览', exact: true }).click();
+    const f = await host(p);
+    await call(f, 'write', 'confirmed-before-crash');
+    await f.evaluate(() => (window as any).__wxaStorageSaved);
+    const cdp = await context.newCDPSession(p);
+    const crashed = new Promise<void>(resolve => p.once('crash', () => resolve()));
+    void cdp.send('Page.crash').catch(() => {});
+    await Promise.race([crashed, new Promise((_, reject) => setTimeout(() => reject(new Error('renderer did not crash')), 10000))]);
+    let stopped = false;
+    for (let i = 0; i < 44; i++) {
+      if ((await api('devices/' + device.id)).state === 'stopped') {
+        stopped = true;
+        break;
+      }
+      await new Promise(r => setTimeout(r, 500));
+    }
+    expect(stopped).toBe(true);
+    await context.close();
+    const options = server.options;
+    await server.close();
+    server = new PlatformServer(options);
+    base = await server.start();
+    await page.goto(base + '/?device=' + device.id);
+    await page.getByRole('button', { name: '打开预览', exact: true }).click();
+    const restored = await host();
+    expect(await call(restored, 'read')).toEqual({ value: 'confirmed-before-crash', file: 'confirmed-before-crash' });
+    await page.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
+    await page.locator('iframe.preview').waitFor({ state: 'detached' });
+  }, 60000);
+  it('finishes CSV, package, proxy, settings and device maintenance using the UI', async () => {
+    page.on('dialog', d => void d.accept());
+    await page.locator('[data-section=fingerprints]').click();
+    await page.getByRole('button', { name: '导入 CSV', exact: true }).click();
+    const csv =
+      'user_agent,system_info,network,memory_size\nUI-UA,"{""screenWidth"":390,""screenHeight"":844,""pixelRatio"":3}",wifi,4096\n';
+    await page.locator('dialog input[type=file]').setInputFiles({ name: 'ui.csv', mimeType: 'text/csv', buffer: Buffer.from(csv) });
+    await page.locator('#preflight').filter({ hasText: '"valid": 1' }).waitFor();
+    await page.locator('dialog button.primary').click();
+    await page.getByRole('heading', { name: '导入结果', exact: true }).waitFor();
+    await page.waitForFunction(() => document.querySelectorAll('dialog').length === 1);
+    await page.locator('dialog button').click();
+    // Minimal CSV has no model: search using the API identity, then exercise edit/delete.
+    const imported = (await api('fingerprints')).find((x: any) => x.userAgent === 'UI-UA');
+    expect(imported).toBeTruthy();
+    await page.locator('tbody tr').first().getByRole('button', { name: '编辑', exact: true }).click();
+    await page.locator('dialog input[name=name]').fill('UI CSV template');
+    await page.locator('dialog button.primary').click();
+    await page.locator('dialog').waitFor({ state: 'hidden' });
+    await page.locator('tbody tr').filter({ hasText: 'UI CSV template' }).getByRole('button', { name: '删除', exact: true }).click();
+    await page.waitForFunction(() => !document.querySelector('tbody')?.textContent?.includes('UI CSV template'));
+    await page.locator('[data-section=packages]').click();
+    await page.getByRole('button', { name: '导入小程序包', exact: true }).click();
+    await page.locator('dialog input[name=appid]').fill(appid);
+    await page.locator('dialog input[name=version]').fill('2');
+    await page.locator('dialog input[name=projectPath]').fill(project);
+    await page.locator('dialog input[name=name]').fill('UI imported version');
+    await page.locator('dialog button.primary').click();
+    await page.locator('dialog').waitFor({ state: 'hidden', timeout: 30000 });
+    const version2 = (await api('packages')).find((x: any) => x.version === '2');
+    expect(version2.state).toBe('ready');
+    await page.locator('[data-section=proxies]').click();
+    await page.getByRole('button', { name: '录入代理', exact: true }).click();
+    await page.locator('dialog input[name=url]').fill('http://127.0.0.1:1');
+    await page.locator('dialog input[name=name]').fill('UI maintenance proxy');
+    await page.locator('dialog button.primary').click();
+    await page.locator('dialog').waitFor({ state: 'hidden' });
+    const proxyRow = page.locator('tbody tr').filter({ hasText: 'UI maintenance proxy' });
+    await proxyRow.getByRole('button', { name: '立即检查', exact: true }).click();
+    await proxyRow.filter({ hasText: 'degraded' }).waitFor();
+    await proxyRow.getByRole('button', { name: '历史', exact: true }).click();
+    expect(await page.locator('dialog pre').innerText()).toContain('"ok": false');
+    await page.locator('dialog button').click();
+    await proxyRow.getByRole('button', { name: '编辑', exact: true }).click();
+    await page.locator('dialog input[name=name]').fill('UI edited proxy');
+    await page.locator('dialog button.primary').click();
+    await page.locator('dialog').waitFor({ state: 'hidden' });
+    await page.locator('tbody tr').filter({ hasText: 'UI edited proxy' }).getByRole('button', { name: '删除', exact: true }).click();
+    await page.waitForFunction(() => !document.querySelector('tbody')?.textContent?.includes('UI edited proxy'));
+    await page.locator('[data-section=settings]').click();
+    await page.locator('input[name=maxPreviews]').fill('3');
+    await page.getByRole('button', { name: '保存设置', exact: true }).click();
+    await page.getByText('设置已保存', { exact: true }).waitFor();
+    expect((await api('settings')).maxPreviews).toBe(3);
+    await page.locator('[data-section=devices]').click();
+    await page.locator('tbody tr').filter({ hasText: '设备 A' }).getByRole('button', { name: '详情', exact: true }).click();
+    await page.getByRole('button', { name: '升级版本', exact: true }).click();
+    await page.locator('dialog select[name=packageId]').selectOption(version2.id);
+    await page.locator('dialog button.primary').click();
+    await page.locator('dialog').waitFor({ state: 'hidden' });
+    const upgraded = await api('devices/' + device.id);
+    expect(upgraded.version).toBe('2');
+    await page.getByRole('button', { name: '恢复备份', exact: true }).click();
+    await page.locator('dialog select[name=backupId]').selectOption(upgraded.backupId);
+    await page.locator('dialog button.primary').click();
+    await page.locator('dialog').waitFor({ state: 'hidden' });
+    expect((await api('devices/' + device.id)).version).toBe('1');
+    await page.getByRole('button', { name: '清空数据', exact: true }).click();
+    await page.waitForFunction(() => document.getElementById('toast')?.textContent !== '');
+    expect(await api('devices/' + device.id + '/storage')).toEqual({});
+    await page.getByRole('button', { name: '返回列表', exact: true }).click();
+    await page.locator('tbody tr').filter({ hasText: '设备 B' }).getByRole('button', { name: '编辑', exact: true }).click();
+    await page.locator('dialog input[name=name]').fill('UI edited device');
+    await page.locator('dialog button.primary').click();
+    await page.locator('dialog').waitFor({ state: 'hidden' });
+    await page.locator('tbody tr').filter({ hasText: 'UI edited device' }).getByRole('button', { name: '删除', exact: true }).click();
+    await page.waitForFunction(() => !document.querySelector('tbody')?.textContent?.includes('UI edited device'));
+  }, 90000);
+});

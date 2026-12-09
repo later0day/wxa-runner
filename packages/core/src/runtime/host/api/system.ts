@@ -28,6 +28,10 @@ export function menuButtonRect(device: DeviceProfile) {
 
 export function createSystemApis(options: SystemApiOptions): Record<string, ApiHandler> {
   const { device } = options;
+  const fingerprint = device.fingerprint;
+  const source = fingerprint?.systemInfo || {};
+  const pick = (defaults: Record<string, any>) =>
+    Object.fromEntries(Object.entries(defaults).map(([key, value]) => [key, source[key] ?? value]));
 
   const windowInfo = () => {
     const safeBottom = device.screenHeight - device.safeAreaBottom;
@@ -54,54 +58,64 @@ export function createSystemApis(options: SystemApiOptions): Record<string, ApiH
   };
 
   const deviceInfo = () => ({
-    brand: 'devtools',
+    ...pick({ brand: 'devtools', benchmarkLevel: 1, abi: 'arm64', deviceAbi: 'arm64', cpuType: 'unknown' }),
     model: device.model,
     system: device.system,
     platform: device.platform,
-    benchmarkLevel: 1,
-    abi: 'arm64',
-    deviceAbi: 'arm64',
-    cpuType: 'unknown',
-    memorySize: 4096
+    memorySize: fingerprint?.memorySize ?? 4096
   });
 
   const appBaseInfo = () => ({
-    SDKVersion: options.baseLibVersion,
-    enableDebug: false,
-    host: { env: 'WeChat', appId: '' },
-    language: 'zh_CN',
-    version: '8.0.50',
-    theme: 'light',
-    fontSizeSetting: 16
+    ...pick({
+      enableDebug: false,
+      language: 'zh_CN',
+      version: '8.0.50',
+      theme: 'light',
+      fontSizeSetting: 16,
+      host: { env: 'WeChat', appId: '' }
+    }),
+    SDKVersion: options.baseLibVersion
   });
 
-  const authorizeSetting = () => ({
-    albumAuthorized: 'authorized',
-    bluetoothAuthorized: 'authorized',
-    cameraAuthorized: 'authorized',
-    locationAuthorized: 'authorized',
-    locationReducedAccuracy: false,
-    microphoneAuthorized: 'authorized',
-    notificationAuthorized: 'authorized',
-    phoneCalendarAuthorized: 'authorized'
-  });
+  const authorizeSetting = () =>
+    Object.fromEntries(
+      Object.entries(
+        pick({
+          albumAuthorized: 'authorized',
+          bluetoothAuthorized: 'authorized',
+          cameraAuthorized: 'authorized',
+          locationAuthorized: 'authorized',
+          locationReducedAccuracy: false,
+          microphoneAuthorized: 'authorized',
+          notificationAuthorized: 'authorized',
+          phoneCalendarAuthorized: 'authorized'
+        })
+      ).map(([key, value]) => [key, key.endsWith('Authorized') && typeof value === 'boolean' ? (value ? 'authorized' : 'denied') : value])
+    );
 
-  const systemSetting = () => ({
-    bluetoothEnabled: true,
-    locationEnabled: true,
-    wifiEnabled: true,
-    deviceOrientation: 'portrait'
-  });
+  const systemSetting = () =>
+    pick({
+      bluetoothEnabled: true,
+      locationEnabled: true,
+      wifiEnabled: true,
+      deviceOrientation: 'portrait'
+    });
 
   const systemInfo: ApiHandler = (args, { api }) => {
     switch (args.type) {
-      case 'windowInfo': return ok(api, windowInfo());
-      case 'deviceInfo': return ok(api, deviceInfo());
-      case 'appBaseInfo': return ok(api, appBaseInfo());
-      case 'appAuthorizeSetting': return ok(api, authorizeSetting());
-      case 'systemSetting': return ok(api, systemSetting());
+      case 'windowInfo':
+        return ok(api, windowInfo());
+      case 'deviceInfo':
+        return ok(api, deviceInfo());
+      case 'appBaseInfo':
+        return ok(api, appBaseInfo());
+      case 'appAuthorizeSetting':
+        return ok(api, authorizeSetting());
+      case 'systemSetting':
+        return ok(api, systemSetting());
     }
     return ok(api, {
+      ...source,
       ...deviceInfo(),
       ...windowInfo(),
       ...appBaseInfo(),
@@ -110,7 +124,16 @@ export function createSystemApis(options: SystemApiOptions): Record<string, ApiH
       cameraAuthorized: true,
       locationAuthorized: true,
       microphoneAuthorized: true,
-      notificationAuthorized: true
+      notificationAuthorized: true,
+      ...pick({
+        albumAuthorized: true,
+        cameraAuthorized: true,
+        locationAuthorized: true,
+        microphoneAuthorized: true,
+        notificationAuthorized: true
+      }),
+      networkType: fingerprint?.network || 'wifi',
+      batteryLevel: source.batteryLevel ?? 100
     });
   };
 
@@ -123,9 +146,22 @@ export function createSystemApis(options: SystemApiOptions): Record<string, ApiH
     getAppBaseInfo: (_args, { api }) => ok(api, appBaseInfo()),
     getAppAuthorizeSetting: (_args, { api }) => ok(api, authorizeSetting()),
     getSystemSetting: (_args, { api }) => ok(api, systemSetting()),
-    getNetworkType: (_args, { api }) => ok(api, { networkType: 'wifi', signalStrength: 100, hasSystemProxy: false }),
-    getBatteryInfo: (_args, { api }) => ok(api, { level: 100, isCharging: true }),
-    getBatteryInfoSync: (_args, { api }) => ok(api, { level: 100, isCharging: true }),
+    getNetworkType: (_args, { api }) =>
+      ok(api, {
+        networkType: fingerprint?.network || 'wifi',
+        signalStrength: source.signalStrength ?? 100,
+        hasSystemProxy: !!source.hasSystemProxy
+      }),
+    getBatteryInfo: (_args, { api }) =>
+      ok(api, {
+        level: source.batteryLevel ?? source.battery?.level ?? 100,
+        isCharging: source.isCharging ?? source.battery?.isCharging ?? true
+      }),
+    getBatteryInfoSync: (_args, { api }) =>
+      ok(api, {
+        level: source.batteryLevel ?? source.battery?.level ?? 100,
+        isCharging: source.isCharging ?? source.battery?.isCharging ?? true
+      }),
     getMenuButtonBoundingClientRect: (_args, { api }) => ok(api, menuButtonRect(device)),
     getScreenBrightness: (_args, { api }) => ok(api, { value: 0.8 }),
     setScreenBrightness: () => undefined,

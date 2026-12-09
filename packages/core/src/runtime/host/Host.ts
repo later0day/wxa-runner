@@ -111,7 +111,8 @@ export class Host implements HostApi {
   constructor(
     readonly info: AppInfo,
     root: HTMLElement,
-    sendReport: (report: ConsoleReport) => void = () => undefined
+    sendReport: (report: ConsoleReport) => void = () => undefined,
+    deviceStorage?: import('./api/storage').KeyValueStore
   ) {
     this.mockMirror = installMockMirror(info.externalServiceWorker);
     this.device = info.device;
@@ -124,7 +125,10 @@ export class Host implements HostApi {
     );
     this.shell = new PhoneShell(root, info.device);
     this.tabPaths = new Set((info.wxConfig.tabBar?.list || []).map((item: any) => stripHtml(item.pagePath)));
-    this.storage = new MiniProgramStorage(window.localStorage, info.appid);
+    this.storage = new MiniProgramStorage(
+      deviceStorage || window.localStorage,
+      info.deviceSession ? info.deviceSession.id + ':' + info.appid : info.appid
+    );
 
     const tabBar = info.wxConfig.tabBar
       ? { ...info.wxConfig.tabBar, list: info.wxConfig.tabBar.list.map((item: any) => ({ ...item, pagePath: stripHtml(item.pagePath) })) }
@@ -272,6 +276,12 @@ export class Host implements HostApi {
   }
 
   reportError(kind: FrameKind, webviewId: number, error: unknown) {
+    if (this.info.deviceSession)
+      void fetch(appUrl('/__platform__/report'), {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ message: String((error as any)?.message || error), kind, webviewId })
+      }).catch(() => {});
     // 错误对象来自 iframe，跨 realm 的 instanceof Error 不成立；DOMException 等也不是 Error 的实例
     const err = typeof (error as Error | null)?.message === 'string' ? (error as Error) : null;
     const report: FrameError = {
@@ -663,6 +673,7 @@ export class Host implements HostApi {
         loadRegionData: fetchRegionData
       }),
       ...createWebViewApis({
+        deviceMode: !!this.info.deviceSession,
         documentOf: webviewId => this.pages.get(webviewId)?.win?.document,
         emitToWebview: (webviewId, event, data) => this.emitToWebview(webviewId, event, data)
       }),

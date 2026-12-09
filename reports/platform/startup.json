@@ -1,0 +1,46 @@
+[
+  {
+    "condition": "server local",
+    "cache": "cold",
+    "resourceEndMs": 3683,
+    "networkReadyMs": 887,
+    "runnerReadyMs": 2813,
+    "firstContentMs": 2813,
+    "businessMs": 4280,
+    "marker": "新人特价任选1件",
+    "scope": "未登录首页的指定业务内容；不代表登录或交易通过"
+  },
+  {
+    "condition": "server local",
+    "cache": "warm",
+    "resourceEndMs": 718,
+    "networkReadyMs": 713,
+    "runnerReadyMs": 2370,
+    "firstContentMs": 2370,
+    "businessMs": 2370,
+    "marker": "新人特价任选1件",
+    "scope": "未登录首页的指定业务内容；不代表登录或交易通过"
+  },
+  {
+    "condition": "500 KB/s + 100 ms",
+    "cache": "cold",
+    "resourceEndMs": 11774,
+    "networkReadyMs": 2352,
+    "runnerReadyMs": 8950,
+    "firstContentMs": 8950,
+    "businessMs": 14789,
+    "marker": "新人特价任选1件",
+    "scope": "未登录首页的指定业务内容；不代表登录或交易通过"
+  },
+  {
+    "condition": "500 KB/s + 100 ms",
+    "cache": "warm",
+    "resourceEndMs": 2659,
+    "networkReadyMs": 2502,
+    "runnerReadyMs": 9190,
+    "firstContentMs": 9190,
+    "businessMs": 9190,
+    "marker": "新人特价任选1件",
+    "scope": "未登录首页的指定业务内容；不代表登录或交易通过"
+  }
+]

@@ -2,6 +2,7 @@ import express from 'express';
 
 export interface CodeApiOptions {
   url: string;
+  lockedWxid?: boolean;
   wxid?: string;
   method?: 'GET' | 'POST';
   headers?: Record<string, string>;
@@ -14,7 +15,11 @@ export function codeApiRouter(appid: string, options: CodeApiOptions): express.R
   const router = express.Router();
   router.post('/code-login', express.json({ limit: '8kb' }), async (req, res) => {
     res.setHeader('Cache-Control', 'no-store');
-    const wxid = typeof req.body?.wxid === 'string' ? req.body.wxid.trim() : options.wxid?.trim();
+    const wxid = options.lockedWxid
+      ? options.wxid?.trim()
+      : typeof req.body?.wxid === 'string'
+        ? req.body.wxid.trim()
+        : options.wxid?.trim();
     if (!options.url || !wxid) {
       res.status(503).json({ error: !options.url ? '尚未配置 code API 服务地址' : '请先设置用于 code API 的 wxid' });
       return;

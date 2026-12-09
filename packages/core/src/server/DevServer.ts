@@ -1,3 +1,4 @@
+import { saveFileStore, restoreFileStore } from './filePersistence';
 /**
  * 开发服务器
  *
@@ -85,6 +86,7 @@ const APP_ROUTES =
 
 export interface DevServerOptions {
   projectPath: string;
+  deviceSession?: { id: string; fileSession: string; directory: string };
   /** Public path used by CatalogServer; the upstream itself still listens at /. */
   publicPath?: string;
   codeApi?: CodeApiOptions;
@@ -165,7 +167,8 @@ export class DevServer {
   private readonly middlewares: DevServerMiddleware[];
 
   constructor(private readonly options: DevServerOptions) {
-    if (options.publicPath && !/^\/__apps__\/wx[\da-f]{16}$/.test(options.publicPath)) throw new Error('无效的应用预览路径');
+    if (options.publicPath && !/^\/(?:__apps__\/wx[\da-f]{16}|__devices__\/[\da-f-]+\/session\/[\da-f-]+)$/.test(options.publicPath))
+      throw new Error('无效的应用预览路径');
     this.logger = options.logger || console;
     this.project = new MiniProgram(path.resolve(options.projectPath));
     for (const { plugin, files } of ignoredStyleSources(this.project, this.project.styleSetting)) {
@@ -270,6 +273,10 @@ export class DevServer {
       server.closeAllConnections();
       await new Promise<void>(resolve => server.close(() => resolve()));
     }
+    if (this.options.deviceSession) {
+      fs.mkdirSync(this.options.deviceSession.directory, { recursive: true });
+      for (const [session, files] of this.fileSessions) saveFileStore(files, this.options.deviceSession.directory, session);
+    }
     this.fileSessions.clear();
     this.builder.dispose();
   }
@@ -295,6 +302,10 @@ export class DevServer {
     app.get('/__wxa__/app-info.json', async (req, res) => {
       noStore(res);
       const base = {
+        externalServiceWorker: !!this.options.deviceSession,
+        deviceSession: this.options.deviceSession
+          ? { id: this.options.deviceSession.id, fileSession: this.options.deviceSession.fileSession }
+          : undefined,
         appid: this.project.appid,
         baseLibVersion: this.baseLib.version,
         device: this.device,
@@ -399,11 +410,15 @@ export class DevServer {
     // 每个浏览器会话一份 FileStore：刷新复用，不同的浏览器上下文（Playwright 的每个用例）互不可见。
     // 会话标识要拼进文件地址，只接受 fileSession() 生成的格式；不合法时返回 null
     const sessionFiles = (session: string): FileStore | null => {
+      if (this.options.deviceSession && session !== this.options.deviceSession.fileSession) return null;
       if (!/^[a-z0-9-]{1,80}$/i.test(session)) return null;
       let files = this.fileSessions.get(session);
       if (!files) {
         const prefix = this.options.publicPath || '';
         files = new FileStore([`${prefix}/__wxa__/usr/${session}`, `${prefix}/__wxa__/tmp/${session}`]);
+        if (this.options.deviceSession) {
+          restoreFileStore(files, this.options.deviceSession.directory, session);
+        }
         this.fileSessions.set(session, files);
       }
       return files;
@@ -440,7 +455,12 @@ export class DevServer {
           res.json({ result: { binary: true, data: data.toString('base64') } });
           return;
         }
-        res.json({ result: files.execute(req.body.operation, req.body.args || {}) });
+        const result = files.execute(req.body.operation, req.body.args || {});
+        if (this.options.deviceSession) {
+          fs.mkdirSync(this.options.deviceSession.directory, { recursive: true });
+          saveFileStore(files, this.options.deviceSession.directory, req.params.session);
+        }
+        res.json({ result });
       } catch (error) {
         res.json({ error: (error as Error).message });
       }
@@ -460,6 +480,10 @@ export class DevServer {
       }
       const filePath = `${this.options.publicPath || ''}/__wxa__/tmp/${req.params.session}/${randomUUID()}.${type}`;
       files.write(filePath, Buffer.isBuffer(req.body) ? req.body : Buffer.alloc(0));
+      if (this.options.deviceSession) {
+        fs.mkdirSync(this.options.deviceSession.directory, { recursive: true });
+        saveFileStore(files, this.options.deviceSession.directory, req.params.session);
+      }
       res.json({ url: `${req.protocol}://${req.get('host')}${filePath}` });
     });
     app.get('/__wxa__/region/:kind', (req, res) => {

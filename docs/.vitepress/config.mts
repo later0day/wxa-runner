@@ -59,8 +59,7 @@ export default defineConfig({
       'meta',
       {
         name: 'keywords',
-        content:
-          '微信小程序,小程序调试,小程序自动化测试,小程序 E2E 测试,Playwright,uni-app,Taro,基础库,小程序模拟器,wxa-runner'
+        content: '微信小程序,小程序调试,小程序自动化测试,小程序 E2E 测试,Playwright,uni-app,Taro,基础库,小程序模拟器,wxa-runner'
       }
     ],
     // Google Search Console 的站点验证
@@ -144,6 +143,7 @@ export default defineConfig({
         text: '开始',
         items: [
           { text: '快速开始', link: '/getting-started' },
+          { text: '设备管理平台', link: '/platform' },
           { text: '功能与限制', link: '/features' },
           { text: '和 miniprogram-automator 对比', link: '/vs-miniprogram-automator' }
         ]

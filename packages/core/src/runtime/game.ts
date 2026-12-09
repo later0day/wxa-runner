@@ -1,3 +1,4 @@
+import { prepareDeviceSession } from './deviceSession';
 import { hookConsole } from './consoleHook';
 import { installTransportFallbacks } from './networkTransport';
 import { installTrafficPanel } from './host/ui/TrafficPanel';
@@ -103,6 +104,7 @@ async function boot() {
   const response = await fetch(appUrl('/__wxa__/app-info.json'));
   if (!response.ok) throw new Error(`小游戏配置加载失败：HTTP ${response.status}`);
   const info = await response.json();
+  const deviceStorage = await prepareDeviceSession(info);
   state.appid = info.appid;
   const config = info.wxConfig;
   const { screenWidth: width, screenHeight: height } = info.device;
@@ -123,7 +125,11 @@ async function boot() {
   apis.register(
     createSystemApis({ device: info.device, baseLibVersion: info.baseLibVersion, windowHeight: () => height, screenTop: () => 0 })
   );
-  apis.register(createStorageApis(new MiniProgramStorage(localStorage, info.appid)));
+  apis.register(
+    createStorageApis(
+      new MiniProgramStorage(deviceStorage || localStorage, info.deviceSession ? info.deviceSession.id + ':' + info.appid : info.appid)
+    )
+  );
   apis.register(createFileSystemApis());
   apis.register(createMiscApis(info.appid, { codeApiLogin: true, mockLogin: false }));
   apis.register(

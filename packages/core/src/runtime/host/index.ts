@@ -1,3 +1,4 @@
+import { prepareDeviceSession } from '../deviceSession';
 import { appUrl } from '../appUrl';
 /**
  * 宿主页面入口（打包为 /__wxa__/runtime/host.js）
@@ -16,7 +17,9 @@ import { PhoneShell } from './ui/PhoneShell';
 async function main() {
   const root = document.getElementById('wxa-root')!;
   const info: AppInfo = await (await fetch(appUrl('/__wxa__/app-info.json'))).json();
-  const restore = new PageStackRestore(info.appid);
+  const deviceStorage = await prepareDeviceSession(info);
+  performance.mark('wxa:network-ready');
+  const restore = new PageStackRestore(info.deviceSession ? info.deviceSession.id + ':' + info.appid : info.appid);
 
   const sendReport = info.liveReload === false ? () => undefined : connectDevServer(restore);
 
@@ -26,8 +29,12 @@ async function main() {
   }
 
   if (info.trafficPanel) installTrafficPanel();
-  const host = new Host(info, root, sendReport);
+  const host = new Host(info, root, sendReport, deviceStorage);
   (window as any).__wxaHost = host;
+  window.addEventListener('message', event => {
+    if (event.origin === location.origin && event.source === window.parent && event.data?.type === 'wxa-open-path')
+      void host.enqueueRoute(() => host.reLaunch('/' + String(event.data.path || info.pages[0]).replace(/^\//, '')));
+  });
 
   let markReady!: () => void;
   const ready = new Promise<void>(resolve => {
@@ -39,6 +46,7 @@ async function main() {
   if (!(await runBeforeLaunch(host, testApi))) return;
   await host.start(restore.launchTarget(info.pages, launchTarget(info)));
   await restore.reopen(host);
+  performance.mark('wxa:runner-ready');
   markReady();
 }
 

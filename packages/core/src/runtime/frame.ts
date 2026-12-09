@@ -1,3 +1,4 @@
+import {installDeviceBrowserState} from './deviceBrowserState';
 import { appUrl } from './appUrl';
 import { installTransportFallbacks } from './networkTransport';
 /**
@@ -28,6 +29,8 @@ const webviewId = Number(script.dataset.webviewId || 0);
 const subContextId = Number(script.dataset.contextId || 0);
 const host = ((subContextId ? window.parent.parent : window.parent) as any).__wxaHost as HostApi;
 const g = window as any;
+const hostWindow=(subContextId?window.parent.parent:window.parent) as any;
+if(hostWindow.__wxaDeviceBrowserStore)installDeviceBrowserState(window,hostWindow.__wxaDeviceBrowserStore,hostWindow.location.pathname);
 
 g.__global = g;
 // 用户目录按浏览器会话隔离（见 fileSession.ts），基础库读 __wxConfig 前换好。子上下文没有自己的 __wxConfig
