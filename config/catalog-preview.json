@@ -46,8 +46,44 @@
       "initializers": {
         "mc-one-base": [
           "mc-one-base/one-mini-sdk/one-mini-sdk.js"
+        ],
+        "mc-one-base-skyline": [
+          "mc-one-base-skyline/max-mini-sdk/max-mini-sdk.js"
         ]
-      }
+      },
+      "dependencies": {
+        "gc": [
+          "mc-one-base-skyline"
+        ],
+        "gnc": [
+          "mc-one-base"
+        ],
+        "hotel-poi-list": [
+          "mc-one-base-skyline"
+        ]
+      },
+      "servicePatches": [
+        {
+          "file": "gnc/app-service.js",
+          "sha256": "47c2be45071fa7ab81aec1ecbab9110633a6ebcd87abd43e819d7ce9a4bf19b2",
+          "replacements": [
+            {
+              "from": ".getWx(\"gnc\",{privacyMode:!0}).mc_one_runtime.transformCustomStyle;",
+              "to": ".getWx(\"gnc\",{privacyMode:!0}).mc_one_base_runtime.transformCustomStyle;"
+            }
+          ]
+        },
+        {
+          "file": "hotel-poi-list/app-service.js",
+          "sha256": "4e70dc978adb25aecb25f2159f5ca4147cbe7b5beda09bca58c2655485da7e94",
+          "replacements": [
+            {
+              "from": "define(\"hotel-poi-list/npm/_nibfe/mc-one-react-native/react-native/MRNComponents/ActivityIndicator/index.js\",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){\n\"use strict\";var t=require(\"../../../../../../../npm/@mtfe/mt-weapp-api/dist/index.js\").getWx(\"hotel\",{privacyMode:!0}).maxRuntime.reactCompHelper;",
+              "to": "define(\"hotel-poi-list/npm/_nibfe/mc-one-react-native/react-native/MRNComponents/ActivityIndicator/index.js\",function(require,module,exports,window,document,frames,self,location,navigator,localStorage,history,Caches,screen,alert,confirm,prompt,XMLHttpRequest,WebSocket,Reporter,webkit,WeixinJSCore){\n\"use strict\";var __wxaHotelRuntime=require(\"../../../../../../../npm/@mtfe/mt-weapp-api/dist/index.js\").getWx(\"hotel\",{privacyMode:!0});require(\"../../../../../../../mc-one-base-skyline/max-mini-sdk/max-mini-sdk.js\").init(__wxaHotelRuntime);var t=__wxaHotelRuntime.maxRuntime.reactCompHelper;"
+            }
+          ]
+        }
+      ]
     },
     "wxeb5d1f826d7998df": {
       "version": "215",
@@ -92,6 +128,17 @@
           ]
         }
       ]
+    },
+    "wxece3a9a4c82f58c9": {
+      "version": "841",
+      "dependencies": {
+        "ele-order-detail": [
+          "ele-estore"
+        ],
+        "ele-cmp": [
+          "ele-estore"
+        ]
+      }
     }
   }
 }

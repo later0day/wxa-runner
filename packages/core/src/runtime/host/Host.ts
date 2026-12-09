@@ -479,7 +479,14 @@ export class Host implements HostApi {
     this.shell.setRoute(page.url);
     this.updateLocation(page);
 
-    const data = { path: page.path, query: page.query, openType, webviewId: page.id };
+    const data = {
+      path: page.path,
+      query: page.query,
+      openType,
+      webviewId: page.id,
+      renderer: 'webview',
+      page: this.info.wxConfig.page?.[page.path + '.html']
+    };
     this.emitToService('onAppRoute', data, page.id);
     setTimeout(() => {
       // 期间又发生了路由时，基础库会把迟到的 routeDone 当作错误

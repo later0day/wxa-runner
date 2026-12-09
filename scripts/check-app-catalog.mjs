@@ -69,6 +69,7 @@ const inspect = page =>
       : 0;
     return {
       current,
+      componentFramework: current && win?.__appServiceEngine__?.getComponentFramework?.(current.webviewId),
       loaded: [...(win?.__wxaCompiledLoaded || [])],
       loaderInstalled: !!win?.__wxaCompiledDefineInstalled,
       visibleText: text.slice(0, 1600),
@@ -255,19 +256,41 @@ try {
               row.after = await inspect(page);
               row.pageErrors = opened.errors;
               row.browserExceptions = opened.browserExceptions;
-              row.registered = await page.evaluate(routes => {
-                const sdk = window.__wxaHost.serviceWindow()?.__virtualDOM__;
-                return routes.filter(route => {
-                  try {
-                    return sdk?.componentExists(route);
-                  } catch {
-                    return false;
-                  }
-                });
-              }, routes);
+              const registration = await page.evaluate(
+                ({ routes, target }) => {
+                  const win = window.__wxaHost.serviceWindow();
+                  const sdk = win?.__virtualDOM__;
+                  const glass = win?.__glassEaselAdapter__?.getEnv().getCodeSpace('/').getComponentSpace('webview');
+                  const frameworks = {};
+                  const registered = routes.filter(route => {
+                    try {
+                      const exparser = !!sdk?.componentExists(route);
+                      const builder = !!glass?.getComponentByUrlWithoutDefault(route, '');
+                      frameworks[route] = exparser ? 'exparser' : builder ? 'glass-easel' : null;
+                      return exparser || builder;
+                    } catch {
+                      return false;
+                    }
+                  });
+                  const current = window.__wxa_test_api__.currentPage();
+                  return {
+                    registered,
+                    frameworks,
+                    targetFrameworkMatches:
+                      frameworks[target] !== 'glass-easel' ||
+                      current?.path !== target ||
+                      win.__appServiceEngine__.getComponentFramework(current.webviewId) === 'glass-easel'
+                  };
+                },
+                { routes, target: row.target }
+              );
+              row.registered = registration.registered;
+              row.registrationFrameworks = registration.frameworks;
+              row.targetFrameworkMatches = registration.targetFrameworkMatches;
               row.missingRegistrations = routes.filter(route => !row.registered.includes(route));
               row.passed =
                 row.after.loaded.includes(file) &&
+                row.targetFrameworkMatches &&
                 !row.missingRegistrations.length &&
                 !row.navigation?.errMsg?.includes(':fail') &&
                 !row.injection?.errMsg?.includes(':fail') &&

@@ -90,8 +90,17 @@ export class CompiledAppBuilder extends AppBuilder {
       __wxaCompiled: { serviceFiles: manifest.serviceFiles, frameFiles: manifest.frameFiles }
     };
     for (const page of Object.values<any>(wxConfig.page)) {
+      const renderer = page.renderer || page.window?.renderer || config.renderer?.default;
+      const framework = page.componentFramework || page.window?.componentFramework || config.componentFramework?.default;
       page.renderer = 'webview';
-      page.window = { ...page.window, renderer: 'webview' };
+      // Glass Easel builders have no exparser definition. Keep the component
+      // framework when replacing the native Skyline renderer with WebView;
+      // the SDK still checks glassEaselCompatible before selecting it.
+      page.window = {
+        ...page.window,
+        renderer: 'webview',
+        ...(renderer === 'skyline' || framework === 'glass-easel' ? { glassEaselWebview: true } : {})
+      };
     }
     this.localPlugins = (manifest.plugins || []).map((plugin: { alias: string; provider: string; version: string; files: string[] }) => {
       const files = new Map(

@@ -104,9 +104,13 @@ node scripts/import-app-catalog.mjs /root/wxa/downloads/catalog /root/wxa/apps/c
 
 直接通过 URL 冷启动分包页时，基础库也可能自行请求逻辑入口。该入口同样先加载 `dependencies`，记录加载状态，并在异常时清理；循环依赖不会反复注入。
 
+手机包中的 Skyline 页面使用 WebView 渲染时，保留 Glass Easel 组件框架，路由事件携带渲染器和页面窗口配置。基础库仍检查包内 `glassEaselCompatible`，兼容页面才启用 Glass Easel WebView；不会将 builder 组件当作 exparser 页面。真实 SDK 回归覆盖冷启动、直接打开分包、导航和返回。
+
 已经确认的业务源码缺陷可使用 `servicePatches`，原始导入文件保持不变。每项指定 `file`、原始完整内容的 `sha256` 和 `replacements: [{ from, to }]`。必须同时限定 `version`；入口须在导入清单内且不能重复，每条 `from` 必须恰好匹配一次。版本、哈希、匹配次数任一不符就报错，不静默套用。修补发生在服务端生成逻辑入口时，不向浏览器传送修补规则。
 
 当前配置包括“什么值得买”两个页面在模块内补上真实 `getApp()` 绑定，以及唯品会将首页异步节点查询绑定到所属页面。后者保留节点不存在时的真实失败，不创建占位节点或吞掉 Promise 拒绝。叮咚的 Webpack 公共模块依赖、去哪儿的日期工具别名也限定原始版本。
+
+美团 1599 版的 `gc`、酒店列表先加载真实 `max-mini-sdk`，酒店组件注册前对酒店自己的 `getWx` 对象执行 SDK `init`；`gnc` 修正了一处旧运行时导出名称，但提交订单页仍未注册，整包继续记失败。淘宝闪购 841 版两个消费者先加载真实 `ele-estore` 模块缓存提供包；主入口的 `baxiaMiniprogram` 初始化异常仍单独保留。
 
 ## 重跑验证
 
@@ -116,6 +120,8 @@ WXA_CHROME=/path/to/chrome WXA_CATALOG_URL=http://localhost:3000 node scripts/ch
 ```
 
 第一个脚本对每个主包/分包创建全新的浏览器上下文，经普通导航触发加载，核对执行集合和该包全部页面注册；无页面包调用原生注入。同时检查逻辑入口、模板、页面和缓存插件的 HTTP 地址。每个分包只导航首个非插件页面，未逐页面完成全部业务交互。缺少实际 code 和账号的流程不计作真实业务通过。
+
+注册检查分别读取 SDK 的 exparser 和 Glass Easel 注册表，并保存 `registrationFrameworks`。仅有 Glass Easel 定义的目标页还要核对实际路由框架（`targetFrameworkMatches`）；组件虽已注册、路由仍按 exparser 创建的白屏继续判失败。
 
 通过 `WXA_APP_FILTER=appid` 限定重测应用，`WXA_PACKAGE_FILTER` 限定分包根路径（生成部分报告，不能冒充全应用检查），`WXA_CATALOG_OUTPUT` 指定输出目录；默认输出 `logs/catalog/apps/`。第二个脚本实际点击全部业务切换按钮，验证 appid/路径隔离以及开发者面板、WebSocket 和流量面板。检查脚本发现未支持、白屏或加载失败会以非零状态退出。
 
