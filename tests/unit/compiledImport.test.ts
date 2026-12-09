@@ -30,6 +30,29 @@ function fixture(extra: Record<string, string> = {}, packageName = 'main.wxapkg'
 }
 
 describe('发布包导入的边界', () => {
+  it('旧版 page-frame.html 内联脚本转为模板入口，拒绝缺失的外链脚本', () => {
+    const { root, output, run } = fixture();
+    const write = (html: string) =>
+      fs.writeFileSync(
+        path.join(root, 'main.wxapkg'),
+        packWxvpkg({
+          '/app-config.json': JSON.stringify({ pages: ['pages/index'] }),
+          '/app-service.js': 'App({});',
+          '/page-frame.html': html,
+          '/pages/index.html': ''
+        })
+      );
+    write('<script src="missing.js"></script>');
+    expect(run().status).toBe(1);
+    expect(fs.existsSync(output)).toBe(false);
+    write('<script>var value=1</script><script>value++</script>');
+    expect(run().status).toBe(0);
+    expect(fs.readFileSync(path.join(output, 'page-frame.js'), 'utf8')).toBe('var value=1\n;\nvalue++');
+    expect(JSON.parse(fs.readFileSync(path.join(output, 'wxa.compiled.json'), 'utf8'))).toMatchObject({
+      frameFiles: ['page-frame.js'],
+      legacyFrames: ['page-frame.html']
+    });
+  });
   it('生成可重启的项目与编译入口清单，拒绝覆盖已有目录', () => {
     const { output, run } = fixture();
     expect(run().status).toBe(0);

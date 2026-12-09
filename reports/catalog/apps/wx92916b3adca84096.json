@@ -1,0 +1,1915 @@
+{
+  "checkedAt": "2026-12-09T05:30:30.590Z",
+  "appid": "wx92916b3adca84096",
+  "name": "小象超市",
+  "version": "704",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "routes": 5,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/404/",
+      "target": "pages/404/index",
+      "routes": 1,
+      "file": "pages/404/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/404/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/categorySkuListLanding/",
+      "target": "pages/categorySkuListLanding/index",
+      "routes": 1,
+      "file": "pages/categorySkuListLanding/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/categorySkuListLanding/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/categoryCustom/",
+      "target": "pages/categoryCustom/index",
+      "routes": 1,
+      "file": "pages/categoryCustom/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/categoryCustom/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/h5Container/",
+      "target": "pages/h5Container/index",
+      "routes": 1,
+      "file": "pages/h5Container/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/h5Container/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/categoryCustomLanding/",
+      "target": "pages/categoryCustomLanding/index",
+      "routes": 1,
+      "file": "pages/categoryCustomLanding/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/categoryCustomLanding/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "componentsAsync/",
+      "target": "componentsAsync/0",
+      "routes": 1,
+      "file": "componentsAsync/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "componentsAsync/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/webview/",
+      "target": "pages/webview/index",
+      "routes": 1,
+      "file": "pages/webview/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/webview/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "utilsAsync/",
+      "target": "utilsAsync/0",
+      "routes": 1,
+      "file": "utilsAsync/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "utilsAsync/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/login/",
+      "target": "pages/login/index",
+      "routes": 1,
+      "file": "pages/login/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/login/app-service.js",
+        "login/account-ext/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "finance-pay/",
+      "target": "finance-pay/pages/cashier/index",
+      "routes": 5,
+      "file": "finance-pay/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "finance-pay/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "feature-payment/",
+      "target": "feature-payment/pages/contract/index",
+      "routes": 2,
+      "file": "feature-payment/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "feature-payment/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/submitOrder/",
+      "target": "pages/submitOrder/index",
+      "routes": 1,
+      "file": "pages/submitOrder/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/submitOrder/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/skuDetail/",
+      "target": "pages/skuDetail/index",
+      "routes": 1,
+      "file": "pages/skuDetail/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/skuDetail/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/memberSkuLanding/",
+      "target": "pages/memberSkuLanding/index",
+      "routes": 1,
+      "file": "pages/memberSkuLanding/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/memberSkuLanding/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/invite/",
+      "target": "pages/invite/share/index",
+      "routes": 2,
+      "file": "pages/invite/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/invite/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "服务内部异常"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/searchResult/",
+      "target": "pages/searchResult/index",
+      "routes": 2,
+      "file": "pages/searchResult/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/searchResult/app-service.js",
+        "asyncPackages/coldStartup/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/offlinePoi/",
+      "target": "pages/offlinePoi/index",
+      "routes": 1,
+      "file": "pages/offlinePoi/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/offlinePoi/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/memberCode/",
+      "target": "pages/memberCode/index",
+      "routes": 1,
+      "file": "pages/memberCode/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/memberCode/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/offlinePoiList/",
+      "target": "pages/offlinePoiList/index",
+      "routes": 1,
+      "file": "pages/offlinePoiList/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/offlinePoiList/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/offlineSubmitOrder/",
+      "target": "pages/offlineSubmitOrder/index",
+      "routes": 1,
+      "file": "pages/offlineSubmitOrder/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/offlineSubmitOrder/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/offline-order/",
+      "target": "pages/offline-order/stall-select/index",
+      "routes": 2,
+      "file": "pages/offline-order/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/offline-order/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/offlineMemberLogin/",
+      "target": "pages/offlineMemberLogin/index",
+      "routes": 1,
+      "file": "pages/offlineMemberLogin/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/offlineMemberLogin/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/tasting/",
+      "target": "pages/tasting/index",
+      "routes": 1,
+      "file": "pages/tasting/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/tasting/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/withholding/",
+      "target": "pages/withholding/index",
+      "routes": 1,
+      "file": "pages/withholding/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/withholding/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/group/",
+      "target": "pages/group/index",
+      "routes": 1,
+      "file": "pages/group/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/group/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/orderList/",
+      "target": "pages/orderList/index",
+      "routes": 1,
+      "file": "pages/orderList/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/orderList/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/orderDetail/",
+      "target": "pages/orderDetail/index",
+      "routes": 1,
+      "file": "pages/orderDetail/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/orderDetail/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/IM/",
+      "target": "pages/IM/index",
+      "routes": 1,
+      "file": "pages/IM/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/IM/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/payResult/",
+      "target": "pages/payResult/index",
+      "routes": 1,
+      "file": "pages/payResult/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/payResult/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/redPacket/",
+      "target": "pages/redPacket/index",
+      "routes": 1,
+      "file": "pages/redPacket/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/redPacket/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/cookbook/",
+      "target": "pages/cookbook/index",
+      "routes": 2,
+      "file": "pages/cookbook/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/cookbook/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/certificateInfo/",
+      "target": "subPackages/certificateInfo/pages/certificateInfoDetail/index",
+      "routes": 1,
+      "file": "subPackages/certificateInfo/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/certificateInfo/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "login/account-ext/",
+      "target": "login/account-ext/pages/activate-ok/index",
+      "routes": 11,
+      "file": "login/account-ext/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 11,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "login/account-ext/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "yoda/modules/",
+      "target": "yoda/modules/index/index",
+      "routes": 2,
+      "file": "yoda/modules/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "yoda/modules/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/location/",
+      "target": "subPackages/location/pages/locationEdit/index",
+      "routes": 7,
+      "file": "subPackages/location/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/location/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/board/",
+      "target": "subPackages/board/pages/skuLanding/index",
+      "routes": 2,
+      "file": "subPackages/board/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/board/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/coupon/",
+      "target": "subPackages/coupon/pages/couponPoi/index",
+      "routes": 9,
+      "file": "subPackages/coupon/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 9,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/coupon/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/componentDemos/",
+      "target": "subPackages/componentDemos/pages/root/index",
+      "routes": 5,
+      "file": "subPackages/componentDemos/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/componentDemos/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/refund/",
+      "target": "subPackages/refund/pages/detail/index",
+      "routes": 3,
+      "file": "subPackages/refund/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/refund/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/submitOrderSub/",
+      "target": "subPackages/submitOrderSub/pages/giftcardBackContainer/index",
+      "routes": 3,
+      "file": "subPackages/submitOrderSub/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/submitOrderSub/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/orderEvaluation/",
+      "target": "subPackages/orderEvaluation/pages/submit/index",
+      "routes": 4,
+      "file": "subPackages/orderEvaluation/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/orderEvaluation/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/tuan/",
+      "target": "subPackages/tuan/pages/followGroup/index",
+      "routes": 3,
+      "file": "subPackages/tuan/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/tuan/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/demo/",
+      "target": "subPackages/demo/pages/selecttime/index",
+      "routes": 5,
+      "file": "subPackages/demo/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/demo/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/debug/",
+      "target": "subPackages/debug/pages/root/index",
+      "routes": 16,
+      "file": "subPackages/debug/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 16,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/debug/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/cookbook/",
+      "target": "subPackages/cookbook/pages/cookbookDetail/index",
+      "routes": 4,
+      "file": "subPackages/cookbook/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/cookbook/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/giftcard/",
+      "target": "subPackages/giftcard/pages/userGiftCard/index",
+      "routes": 3,
+      "file": "subPackages/giftcard/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/giftcard/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/roadMap/",
+      "target": "subPackages/roadMap/pages/index",
+      "routes": 1,
+      "file": "subPackages/roadMap/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/roadMap/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/normal/",
+      "target": "subPackages/normal/pages/normalSkuList/index",
+      "routes": 1,
+      "file": "subPackages/normal/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/normal/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/comment/",
+      "target": "subPackages/comment/pages/list/index",
+      "routes": 3,
+      "file": "subPackages/comment/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/comment/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/presell/",
+      "target": "subPackages/presell/pages/index",
+      "routes": 1,
+      "file": "subPackages/presell/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/presell/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/rankListNew/",
+      "target": "subPackages/rankListNew/pages/index",
+      "routes": 1,
+      "file": "subPackages/rankListNew/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/rankListNew/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/maicaiLanding/",
+      "target": "subPackages/maicaiLanding/pages/oftenBuy/index",
+      "routes": 1,
+      "file": "subPackages/maicaiLanding/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/maicaiLanding/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/skuDetail/",
+      "target": "subPackages/skuDetail/pages/safe/index",
+      "routes": 1,
+      "file": "subPackages/skuDetail/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/skuDetail/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/skuBrand/",
+      "target": "subPackages/skuBrand/pages/index",
+      "routes": 1,
+      "file": "subPackages/skuBrand/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/skuBrand/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/cashBack/",
+      "target": "subPackages/cashBack/pages/index",
+      "routes": 1,
+      "file": "subPackages/cashBack/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/cashBack/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/cashBackV2/",
+      "target": "subPackages/cashBackV2/pages/index",
+      "routes": 1,
+      "file": "subPackages/cashBackV2/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/cashBackV2/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "服务内部异常"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/orderShareLanding/",
+      "target": "subPackages/orderShareLanding/pages/index",
+      "routes": 1,
+      "file": "subPackages/orderShareLanding/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/orderShareLanding/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/openChannels/",
+      "target": "subPackages/openChannels/pages/index",
+      "routes": 1,
+      "file": "subPackages/openChannels/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/openChannels/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/imageShow/",
+      "target": "subPackages/imageShow/pages/thumbnail/index",
+      "routes": 1,
+      "file": "subPackages/imageShow/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/imageShow/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/guesslikeTabLanding/",
+      "target": "subPackages/guesslikeTabLanding/pages/index",
+      "routes": 1,
+      "file": "subPackages/guesslikeTabLanding/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/guesslikeTabLanding/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/addonLanding/",
+      "target": "subPackages/addonLanding/pages/index",
+      "routes": 1,
+      "file": "subPackages/addonLanding/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/addonLanding/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/cartLanding/",
+      "target": "subPackages/cartLanding/pages/index",
+      "routes": 1,
+      "file": "subPackages/cartLanding/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/cartLanding/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/cartBrook/",
+      "target": "subPackages/cartBrook/pages/landing/index",
+      "routes": 1,
+      "file": "subPackages/cartBrook/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/cartBrook/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/categoryScene/",
+      "target": "pages/categoryScene/index",
+      "routes": 1,
+      "file": "pages/categoryScene/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/categoryScene/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "asyncPackages/hotStartup/",
+      "target": "asyncPackages/hotStartup/pages/empty/index",
+      "routes": 1,
+      "file": "asyncPackages/hotStartup/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught Error: module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'\n    at onError (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx92916b3adca84096/__wxa__/runtime/host.js:3616:57",
+      "missingModuleDefinitions": {
+        "asyncPackages/hotStartup/9e6c.js": [
+          "asyncPackages/hotStartup/app-service.js"
+        ]
+      }
+    },
+    {
+      "root": "pages/allCategory/",
+      "target": "pages/allCategory/index",
+      "routes": 1,
+      "file": "pages/allCategory/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "pages/allCategory/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/messageCenter/",
+      "target": "subPackages/messageCenter/pages/messageList/index",
+      "routes": 3,
+      "file": "subPackages/messageCenter/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/messageCenter/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "asyncPackages/hotStartupSecond/",
+      "target": "asyncPackages/hotStartupSecond/pages/empty/index",
+      "routes": 1,
+      "file": "asyncPackages/hotStartupSecond/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [
+        "asyncPackages/hotStartupSecond/pages/empty/index"
+      ],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "asyncPackages/hotStartupSecond/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "asyncPackages/coldStartup/",
+      "target": "asyncPackages/coldStartup/pages/empty/index",
+      "routes": 1,
+      "file": "asyncPackages/coldStartup/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [
+        "asyncPackages/coldStartup/pages/empty/index"
+      ],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "asyncPackages/coldStartup/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "asyncPackages/coldStartupSecond/",
+      "target": "asyncPackages/coldStartupSecond/pages/empty/index",
+      "routes": 1,
+      "file": "asyncPackages/coldStartupSecond/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "asyncPackages/IM/",
+      "target": "asyncPackages/IM/pages/empty/index",
+      "routes": 1,
+      "file": "asyncPackages/IM/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "asyncPackages/IM/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/locker/",
+      "target": "subPackages/locker/pages/confirmLocker/index",
+      "routes": 5,
+      "file": "subPackages/locker/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/locker/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPackages/scan/",
+      "target": "subPackages/scan/pages/index",
+      "routes": 1,
+      "file": "subPackages/scan/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "subPackages/scan/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'",
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "asyncMPE/",
+      "routes": 0,
+      "file": "asyncMPE/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "asyncPackages/userCenterAsync/",
+      "target": "asyncPackages/userCenterAsync/pages/empty/index",
+      "routes": 2,
+      "file": "asyncPackages/userCenterAsync/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "asyncPackages/coldStartupSecond/app-service.js",
+        "asyncMPE/app-service.js",
+        "asyncPackages/userCenterAsync/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 160,
+    "subpackages": 75,
+    "serviceFiles": 76,
+    "frameFiles": 76,
+    "missingTemplates": [],
+    "plugins": []
+  },
+  "startup": {
+    "current": {
+      "webviewId": 1,
+      "path": "pages/index/index",
+      "query": {},
+      "frameName": "wxa-webview-1"
+    },
+    "loaded": [
+      "app-service.js",
+      "asyncPackages/coldStartupSecond/app-service.js",
+      "asyncMPE/app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "定位中...\n搜索\n搜索",
+    "visibleMedia": 0,
+    "runtimeErrors": [
+      "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+    ],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 312,
+    "checked": 312,
+    "passed": 312,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:31:16.658Z",
+  "archiveSHA256": "beea6dfa7f1c8b971dd83133fb982361c50180322d703f5a73d8eca3470a608f",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

@@ -1,3 +1,4 @@
+import { appUrl } from '../appUrl';
 /**
  * 热更新：不刷新宿主，应用样式、模板和页面逻辑的改动，保留页面状态（哪些改动能热更新见 server/hmr.ts）
  *
@@ -56,12 +57,13 @@ interface HotCode {
 async function fetchHotCode(update: HotUpdate): Promise<HotCode> {
   const v = `?v=${update.version}`;
   const [pageStyles, templates, scripts] = await Promise.all([
-    update.styles.length > 0 ? fetchText(`/__wxa__/page-styles.js${v}`) : null,
+    update.styles.length > 0 ? fetchText(appUrl(`/__wxa__/page-styles.js${v}`)) : null,
     update.templates.length > 0
-      ? Promise.all([fetchText(`/__wxa__/page-templates.js${v}`), fetchText(`/__wxa__/service-templates.js${v}`)])
-        .then(([page, service]) => ({ page, service }))
+      ? Promise.all([fetchText(appUrl(`/__wxa__/page-templates.js${v}`)), fetchText(appUrl(`/__wxa__/service-templates.js${v}`))]).then(
+          ([page, service]) => ({ page, service })
+        )
       : null,
-    Promise.all(update.scripts.map(id => fetchText(`/__wxa__/module/${encodeURI(id)}.js${v}`)))
+    Promise.all(update.scripts.map(id => fetchText(appUrl(`/__wxa__/module/${encodeURI(id)}.js${v}`))))
   ]);
   return { pageStyles, templates, scripts };
 }

@@ -7,7 +7,15 @@
 
 import type { DeviceProfile } from '../runtime/types';
 import type { WebviewScript } from './DevServer';
-import { appserviceHtml, compiledWebviewHtml, pluginWebviewHtml, subcontextHtml, webviewHtml, workerScript } from './html';
+import {
+  appserviceHtml,
+  compiledWebviewHtml,
+  pluginWebviewHtml,
+  prefixRuntimePaths,
+  subcontextHtml,
+  webviewHtml,
+  workerScript
+} from './html';
 import { AppBuild, findPluginPage } from './pluginCode';
 
 export const DEFAULT_DEVICE: DeviceProfile = {
@@ -22,6 +30,7 @@ export const DEFAULT_DEVICE: DeviceProfile = {
 };
 
 export interface AppSource {
+  publicPath?: string;
   build: AppBuild;
   /** 业务模块的 define 脚本，id 已确认在 modules 或 workerModules 里 */
   moduleScript(id: string): string;
@@ -46,13 +55,22 @@ const PLUGIN_SCRIPT = /^\/__wxa__\/plugin\/([^/]+)\/([^/]+)\/(appservice\.js|pag
 
 /** @returns 不归这里管、或请求的页面和文件不存在时为 null，交给后面的路由 */
 export function routeApp(source: AppSource, url: URL): RouteResponse | null {
+  const response = routeAppInternal(source, url);
+  if (response && typeof response.body === 'string' && (response.type === 'html' || url.pathname === '/__wxa__/worker.js')) {
+    response.body = prefixRuntimePaths(response.body, source.publicPath);
+  }
+  return response;
+}
+
+function routeAppInternal(source: AppSource, url: URL): RouteResponse | null {
   const { build } = source;
   const pathname = safeDecode(url.pathname);
   if (pathname === null) return null;
   const query = url.searchParams;
   const compiledService = /^\/__wxa__\/compiled-service\/(.+\.js)$/.exec(pathname);
   if (compiledService && source.compiledService) {
-    if (!build.wxConfig.__wxaCompiled.serviceFiles.includes(compiledService[1])) return { status: 404, type: 'text', body: '发布包逻辑入口不存在' };
+    if (!build.wxConfig.__wxaCompiled.serviceFiles.includes(compiledService[1]))
+      return { status: 404, type: 'text', body: '发布包逻辑入口不存在' };
     return js(source.compiledService(compiledService[1]));
   }
 
@@ -89,11 +107,13 @@ export function routeApp(source: AppSource, url: URL): RouteResponse | null {
     if (!build.pages.includes(pagePath)) return null;
     const webviewId = Number(query.get('id'));
     const pluginPage = findPluginPage(build, pagePath);
-    return html(pluginPage
-      ? pluginWebviewHtml(build, pluginPage.plugin, pluginPage.innerPath, pagePath, webviewId, { scripts: source.webviewScripts })
-      : source.compiledPage
-        ? compiledWebviewHtml(build, pagePath, webviewId, source.compiledPage(pagePath), source.webviewScripts)
-        : webviewHtml(build, pagePath, webviewId, { hot: source.hot, scripts: source.webviewScripts }));
+    return html(
+      pluginPage
+        ? pluginWebviewHtml(build, pluginPage.plugin, pluginPage.innerPath, pagePath, webviewId, { scripts: source.webviewScripts })
+        : source.compiledPage
+          ? compiledWebviewHtml(build, pagePath, webviewId, source.compiledPage(pagePath), source.webviewScripts)
+          : webviewHtml(build, pagePath, webviewId, { hot: source.hot, scripts: source.webviewScripts })
+    );
   }
 
   // 插件的逻辑层、渲染层代码

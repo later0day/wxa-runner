@@ -10,6 +10,7 @@ export class CompiledAppBuilder extends AppBuilder {
   readonly localPlugins: PluginCode[];
   private readonly result: BuildResult;
   private readonly serviceFiles: string[];
+  private readonly chunkGlobals: string[];
 
   constructor(project: MiniProgram) {
     super(project);
@@ -17,6 +18,11 @@ export class CompiledAppBuilder extends AppBuilder {
     const manifest = JSON.parse(project.readText('wxa.compiled.json'));
     if (manifest.format !== 1) throw new Error('不支持的发布包导入格式');
     this.serviceFiles = manifest.serviceFiles;
+    // Phone webpack builds keep their chunk queue on wx. No appid or framework
+    // global name is fixed; only explicit array initializations are discovered.
+    this.chunkGlobals = [
+      ...new Set([...project.readText('app-service.js').matchAll(/\bwx\.([\w$]+)\s*=\s*wx\.\1\s*\|\|\s*\[\]/g)].map(match => match[1]))
+    ];
     const config = JSON.parse(project.readText('app-config.json'));
     // 手机包把整个 Worker 目录编译成 workers.js，app-config.json 可能不再保留 workers 字段。
     const workerModules = fs.existsSync(path.join(project.root, 'workers.js')) ? ['workers.js'] : [];
@@ -85,7 +91,7 @@ export class CompiledAppBuilder extends AppBuilder {
 
   service(file: string): string {
     if (!this.serviceFiles.includes(file)) throw new Error('发布包逻辑入口不存在');
-    return `globalThis.__wxaPrepareCompiled?.(${JSON.stringify(this.serviceFiles)});\nvar __wxaCompiledLoaded = globalThis.__wxaCompiledLoaded || (globalThis.__wxaCompiledLoaded = new Set());\nif (!__wxaCompiledLoaded.has(${JSON.stringify(file)})) {\n${this.project.readText(file)}\n__wxaCompiledLoaded.add(${JSON.stringify(file)});\n}`;
+    return `globalThis.__wxaPrepareCompiled?.(${JSON.stringify(this.serviceFiles)},${JSON.stringify(this.chunkGlobals)});\nvar __wxaCompiledLoaded = globalThis.__wxaCompiledLoaded || (globalThis.__wxaCompiledLoaded = new Set());\nif (!__wxaCompiledLoaded.has(${JSON.stringify(file)})) {\n${this.project.readText(file)}\n__wxaCompiledLoaded.add(${JSON.stringify(file)});\n}`;
   }
 
   page(pathname: string): { scripts: string[]; html: string } {

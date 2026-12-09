@@ -1,0 +1,3874 @@
+{
+  "checkedAt": "2026-12-09T05:28:55.055Z",
+  "appid": "wx91d27dbf599dff74",
+  "name": "京东",
+  "version": "900",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "routes": 11,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 11,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/jcapWebview/",
+      "target": "pages/jcapWebview/jcapWebview",
+      "routes": 1,
+      "file": "pages/jcapWebview/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/jcapWebview/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/nethp_min_app/",
+      "target": "pages/nethp_min_app/index",
+      "routes": 1,
+      "file": "pages/nethp_min_app/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/nethp_min_app/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/plazaList/",
+      "target": "pages/plazaList/pages/page_plaza_list/index",
+      "routes": 1,
+      "file": "pages/plazaList/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/plazaList/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/recharge_taro/",
+      "target": "pages/recharge_taro/pages/index/index",
+      "routes": 2,
+      "file": "pages/recharge_taro/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/recharge_taro/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "15",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/taro/",
+      "routes": 0,
+      "file": "pages/taro/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:fail Uncaught NativeGlobal is not defined"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "NativeGlobal is not defined"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/wechatpay/",
+      "target": "pages/wechatpay/index",
+      "routes": 1,
+      "file": "pages/wechatpay/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/wechatpay/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/unionpay/",
+      "target": "pages/unionpay/index",
+      "routes": 1,
+      "file": "pages/unionpay/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/unionpay/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/components/product-fittings/",
+      "target": "pages/components/product-fittings/index",
+      "routes": 1,
+      "file": "pages/components/product-fittings/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/components/product-fittings/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/index/feeds/",
+      "routes": 0,
+      "file": "pages/index/feeds/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/index/feeds/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/mid_page/",
+      "target": "pages/mid_page/contact/index",
+      "routes": 2,
+      "file": "pages/mid_page/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/mid_page/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/index/pages/",
+      "target": "pages/index/pages/goodlist/index",
+      "routes": 1,
+      "file": "pages/index/pages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/order_center/index/",
+      "target": "pages/order_center/index/index",
+      "routes": 1,
+      "file": "pages/order_center/index/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught NativeGlobal is not defined\n    at onError (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:3616:57",
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/order_center/list/",
+      "target": "pages/order_center/list/index",
+      "routes": 1,
+      "file": "pages/order_center/list/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught Error: globalThis.__taroRegisterRecursiveComponent is not a function\n    at onError (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:3616:57",
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/order_center/detail/",
+      "target": "pages/order_center/detail/index",
+      "routes": 1,
+      "file": "pages/order_center/detail/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught Error: globalThis.__taroRegisterRecursiveComponent is not a function\n    at onError (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:3616:57",
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/order_taro/",
+      "target": "pages/order_taro/list/index",
+      "routes": 13,
+      "file": "pages/order_taro/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 13,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/order_taro/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "NativeGlobal is not defined",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/order_center/shared-async/",
+      "target": "pages/order_center/shared-async/index",
+      "routes": 1,
+      "file": "pages/order_center/shared-async/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [
+        "pages/order_center/shared-async/index"
+      ],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/order_center/shared-async/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/wx-order-reward-floor/",
+      "routes": 0,
+      "file": "pages/wx-order-reward-floor/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/wx-order-reward-floor/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pai/",
+      "target": "pages/pai/pages/orderResult/index",
+      "routes": 4,
+      "file": "pages/pai/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/pai/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "Illegal invocation",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/buy/",
+      "target": "pages/buy/pages/done/index",
+      "routes": 1,
+      "file": "pages/buy/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/buy/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]",
+        "NativeGlobal is not defined"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/login/",
+      "target": "pages/login/index",
+      "routes": 2,
+      "file": "pages/login/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/login/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/index/subpack/",
+      "target": "pages/index/subpack/newChannel/index",
+      "routes": 1,
+      "file": "pages/index/subpack/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/index/subpack/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/my_pages/",
+      "target": "pages/my_pages/coupon_share/coupon_share",
+      "routes": 17,
+      "file": "pages/my_pages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 17,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/my_pages/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/order/",
+      "target": "pages/order/list/index",
+      "routes": 13,
+      "file": "pages/order/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 13,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/order/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/jdpay/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]",
+        "小红点接口error，数据为{\"code\":\"1\",\"echo\":\"no access\"}"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/fitter/",
+      "target": "pages/fitter/index/index",
+      "routes": 2,
+      "file": "pages/fitter/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/fitter/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pay/",
+      "target": "pages/pay/index/index",
+      "routes": 8,
+      "file": "pages/pay/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/pay/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/checkout/",
+      "target": "pages/checkout/index/index",
+      "routes": 6,
+      "file": "pages/checkout/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/checkout/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pay_comp/",
+      "target": "pages/pay_comp/pages/comp/Hub/index",
+      "routes": 2,
+      "file": "pages/pay_comp/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/pay_comp/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pay_second/",
+      "target": "pages/pay_second/address/address",
+      "routes": 3,
+      "file": "pages/pay_second/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/pay_second/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/index/pages/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/daifu/",
+      "target": "pages/daifu/daifu",
+      "routes": 1,
+      "file": "pages/daifu/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/daifu/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/item_v2/",
+      "target": "pages/item_v2/subPackages/freight/freight",
+      "routes": 10,
+      "file": "pages/item_v2/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 10,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/item_v2/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/item/",
+      "target": "pages/item/detail/detail",
+      "routes": 3,
+      "file": "pages/item/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/item/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/gold/item/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/gold/limit/",
+      "target": "pages/gold/limit/index",
+      "routes": 1,
+      "file": "pages/gold/limit/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/gold/limit/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/gold/item/",
+      "target": "pages/gold/item/pages/detail/index",
+      "routes": 2,
+      "file": "pages/gold/item/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/gold/item/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/gold/item_popup/",
+      "routes": 0,
+      "file": "pages/gold/item_popup/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:fail Uncaught NativeGlobal is not defined"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "NativeGlobal is not defined"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/gold/item_comp/",
+      "target": "pages/gold/item_comp/pages/detail/floors/GiftChooseLayer/index",
+      "routes": 6,
+      "file": "pages/gold/item_comp/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/gold/item_comp/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/mini/",
+      "target": "pages/mini/mini",
+      "routes": 1,
+      "file": "pages/mini/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/mini/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/gold/gpitem_comp/",
+      "target": "pages/gold/gpitem_comp/pages/index/index",
+      "routes": 1,
+      "file": "pages/gold/gpitem_comp/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/gold/gpitem_comp/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/mini_taro/",
+      "target": "pages/mini_taro/pages/index/index",
+      "routes": 1,
+      "file": "pages/mini_taro/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/mini_taro/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "Cannot read properties of undefined (reading 'switchs')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/search/",
+      "target": "pages/search/list/list",
+      "routes": 3,
+      "file": "pages/search/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/search/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/search_taro/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/sales/",
+      "target": "pages/sales/index/index",
+      "routes": 1,
+      "file": "pages/sales/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/sales/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/search_taro/",
+      "target": "pages/search_taro/pages/searchMiddle/index",
+      "routes": 4,
+      "file": "pages/search_taro/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/search_taro/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/search_entry/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "[object Object]",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/search_entry/",
+      "target": "pages/search_entry/pages/searchEntry/index",
+      "routes": 1,
+      "file": "pages/search_entry/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/search_entry/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/search_taro/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "[object Object]",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/meSubpages/",
+      "target": "pages/meSubpages/pages/messageCenter/index",
+      "routes": 1,
+      "file": "pages/meSubpages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/meSubpages/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/common-components/",
+      "routes": 0,
+      "file": "pages/common-components/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/index/pages/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/settings/",
+      "target": "pages/settings/pages/setting/index",
+      "routes": 4,
+      "file": "pages/settings/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/settings/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/taro-sku-layer/",
+      "target": "pages/taro-sku-layer/components/commodity-attributes-layer/index",
+      "routes": 1,
+      "file": "pages/taro-sku-layer/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/taro-sku-layer/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/sku-layer-components/",
+      "target": "pages/sku-layer-components/components/commodity-attributes-layer/index",
+      "routes": 1,
+      "file": "pages/sku-layer-components/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/sku-layer-components/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/gold/operational-components/",
+      "routes": 0,
+      "file": "pages/gold/operational-components/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/gold/operational-components/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/healthSpace/",
+      "routes": 0,
+      "file": "pages/healthSpace/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/healthSpace/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/oauth/",
+      "target": "pages/oauth/index",
+      "routes": 2,
+      "file": "pages/oauth/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/oauth/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/proxy/",
+      "target": "pages/proxy/union/union",
+      "routes": 1,
+      "file": "pages/proxy/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/proxy/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/union/app-service.js",
+        "pages/unionActivity/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/union/",
+      "target": "pages/union/proxy/proxy",
+      "routes": 5,
+      "file": "pages/union/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/union/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/unionActivity/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pingou/",
+      "target": "pages/pingou/index/index",
+      "routes": 6,
+      "file": "pages/pingou/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/pingou/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/search_photo/",
+      "target": "pages/search_photo/result/result",
+      "routes": 2,
+      "file": "pages/search_photo/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/search_photo/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/penny/",
+      "target": "pages/penny/index/index",
+      "routes": 3,
+      "file": "pages/penny/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/penny/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pingou_shop/",
+      "target": "pages/pingou_shop/shop",
+      "routes": 1,
+      "file": "pages/pingou_shop/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/pingou_shop/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/shop/app-service.js",
+        "pages/shopx/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/shopping-pk/",
+      "target": "pages/shopping-pk/index/index",
+      "routes": 4,
+      "file": "pages/shopping-pk/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/shopping-pk/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/aditem/",
+      "target": "pages/aditem/index",
+      "routes": 2,
+      "file": "pages/aditem/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/aditem/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/data_station/",
+      "target": "pages/data_station/index/index",
+      "routes": 3,
+      "file": "pages/data_station/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/data_station/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/shop/",
+      "target": "pages/shop/index/index",
+      "routes": 1,
+      "file": "pages/shop/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/shop/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/shopx/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/content/",
+      "target": "pages/content/mnvideo/pages/index/index",
+      "routes": 8,
+      "file": "pages/content/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 7,
+      "missingRegistrations": [
+        "pages/content/preload/index"
+      ],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/content/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/h5share/",
+      "target": "pages/h5share/index/index",
+      "routes": 2,
+      "file": "pages/h5share/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/h5share/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/jump/",
+      "target": "pages/jump/index",
+      "routes": 9,
+      "file": "pages/jump/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 9,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/jump/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/h5subscribe/",
+      "target": "pages/h5subscribe/index",
+      "routes": 1,
+      "file": "pages/h5subscribe/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/h5subscribe/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/launch_guide/",
+      "target": "pages/launch_guide/launch_guide",
+      "routes": 1,
+      "file": "pages/launch_guide/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/launch_guide/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/sign_contract/",
+      "target": "pages/sign_contract/index",
+      "routes": 1,
+      "file": "pages/sign_contract/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/sign_contract/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/jumpOtherProgram/",
+      "target": "pages/jumpOtherProgram/index",
+      "routes": 1,
+      "file": "pages/jumpOtherProgram/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/jumpOtherProgram/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/yixiaoshida/",
+      "target": "pages/yixiaoshida/index/index",
+      "routes": 2,
+      "file": "pages/yixiaoshida/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/yixiaoshida/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "[object Object]",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/h5_wv/",
+      "target": "pages/h5_wv/act/index",
+      "routes": 20,
+      "file": "pages/h5_wv/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 20,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/h5_wv/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "uap/",
+      "target": "uap/miniProgram/face",
+      "routes": 3,
+      "file": "uap/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "uap/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/h5_wv_independ/",
+      "target": "pages/h5_wv_independ/pages/ad/index",
+      "routes": 3,
+      "file": "pages/h5_wv_independ/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/h5_wv_independ/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/shopfans/",
+      "target": "pages/shopfans/pages/index/index",
+      "routes": 2,
+      "file": "pages/shopfans/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/shopfans/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/shopx/",
+      "target": "pages/shopx/pages/index/index",
+      "routes": 2,
+      "file": "pages/shopx/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/shopx/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/mpm-components-product/",
+      "routes": 0,
+      "file": "pages/marketing/mpm-components-product/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/mpm-components-product/app-service.js",
+        "pages/marketing/mpm/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/mpm/",
+      "target": "pages/marketing/mpm/market/index",
+      "routes": 25,
+      "file": "pages/marketing/mpm/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 25,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/mpm/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/mpm-components-market/",
+      "routes": 0,
+      "file": "pages/marketing/mpm-components-market/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/mpm-components-market/app-service.js",
+        "pages/marketing/mpm/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/mpm-components-interaction/",
+      "routes": 0,
+      "file": "pages/marketing/mpm-components-interaction/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/mpm-components-interaction/app-service.js",
+        "pages/marketing/mpm/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/mpm-components-e-wechat/",
+      "routes": 0,
+      "file": "pages/marketing/mpm-components-e-wechat/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/mpm-components-e-wechat/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/mpm-back/",
+      "target": "pages/marketing/mpm-back/market/index",
+      "routes": 1,
+      "file": "pages/marketing/mpm-back/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/mpm-back/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "[object Object]",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/mpm-components-product-back/",
+      "routes": 0,
+      "file": "pages/marketing/mpm-components-product-back/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/mpm-components-product-back/app-service.js",
+        "pages/marketing/mpm/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/jd_group_redbag/",
+      "target": "pages/marketing/jd_group_redbag/main_page/index",
+      "routes": 8,
+      "file": "pages/marketing/jd_group_redbag/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/jd_group_redbag/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/waterdrop/",
+      "target": "pages/marketing/waterdrop/sign_page/index",
+      "routes": 11,
+      "file": "pages/marketing/waterdrop/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 11,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/waterdrop/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/entry_task/",
+      "target": "pages/marketing/entry_task/channel",
+      "routes": 5,
+      "file": "pages/marketing/entry_task/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/entry_task/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/entry_task_back/",
+      "target": "pages/marketing/entry_task_back/channel",
+      "routes": 4,
+      "file": "pages/marketing/entry_task_back/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/marketing/entry_task_back/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/glb/",
+      "target": "pages/marketing/glb/glb/index",
+      "routes": 7,
+      "file": "pages/marketing/glb/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/glb/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "[object Object]",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/glb_secondpage/",
+      "target": "pages/marketing/glb_secondpage/venuefission_record/index",
+      "routes": 1,
+      "file": "pages/marketing/glb_secondpage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/glb_secondpage/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/glb-components/",
+      "routes": 0,
+      "file": "pages/marketing/glb-components/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/glb-components/app-service.js",
+        "pages/marketing/glb/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/product_fission/",
+      "routes": 0,
+      "file": "pages/marketing/product_fission/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/product_fission/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/cashback/",
+      "routes": 0,
+      "file": "pages/marketing/cashback/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/cashback/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/linkage_component/",
+      "routes": 0,
+      "file": "pages/marketing/linkage_component/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/linkage_component/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/marketing/ihub_coupon/",
+      "routes": 0,
+      "file": "pages/marketing/ihub_coupon/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/marketing/ihub_coupon/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/prewarehouse/",
+      "target": "pages/prewarehouse/pages/index/index",
+      "routes": 10,
+      "file": "pages/prewarehouse/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot assign to read only property 'console' of object '#<Window>'\n    at onError (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx91d27dbf599dff74/__wxa__/runtime/host.js:3616:57",
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/mendianStore/",
+      "target": "pages/mendianStore/pages/index/index",
+      "routes": 6,
+      "file": "pages/mendianStore/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/mendianStore/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/ac/musicWebview/",
+      "target": "pages/ac/musicWebview/index",
+      "routes": 1,
+      "file": "pages/ac/musicWebview/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/ac/musicWebview/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/migrate/",
+      "target": "pages/migrate/pages/static/index",
+      "routes": 4,
+      "file": "pages/migrate/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/migrate/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/jd_live/",
+      "target": "pages/jd_live/pages/liveRoom/index",
+      "routes": 3,
+      "file": "pages/jd_live/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/jd_live/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/jd_live_2/",
+      "target": "pages/jd_live_2/pages/groupBuy/index",
+      "routes": 1,
+      "file": "pages/jd_live_2/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/jd_live_2/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]",
+        "Cannot read properties of undefined (reading 'status')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/equityCenter/",
+      "target": "pages/equityCenter/equityCenter/index",
+      "routes": 1,
+      "file": "pages/equityCenter/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/equityCenter/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/ubb_often_buy/",
+      "routes": 0,
+      "file": "pages/ubb_often_buy/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/ubb_often_buy/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/components/freebie/",
+      "target": "pages/components/freebie/pages/index/index",
+      "routes": 1,
+      "file": "pages/components/freebie/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/components/freebie/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/components/jx-common-gift/",
+      "routes": 0,
+      "file": "pages/components/jx-common-gift/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/components/jx-common-gift/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/hoursearch/",
+      "target": "pages/hoursearch/mid/index",
+      "routes": 2,
+      "file": "pages/hoursearch/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/hoursearch/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/devtools/",
+      "target": "pages/devtools/index/index",
+      "routes": 1,
+      "file": "pages/devtools/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/devtools/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/redpack_super/",
+      "target": "pages/redpack_super/index/index",
+      "routes": 1,
+      "file": "pages/redpack_super/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/redpack_super/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/address/",
+      "target": "pages/address/pages/edit2/index",
+      "routes": 4,
+      "file": "pages/address/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/address/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/present/",
+      "target": "pages/present/index/index",
+      "routes": 4,
+      "file": "pages/present/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/present/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "[object Object]",
+        "[object Object]",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/me/",
+      "target": "pages/me/pages/index/index",
+      "routes": 1,
+      "file": "pages/me/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/me/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]",
+        "NativeGlobal is not defined"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/cart_taro/",
+      "target": "pages/cart_taro/pages/cart/cart/index",
+      "routes": 1,
+      "file": "pages/cart_taro/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/cart_taro/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "[object Object]",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/cart_taro_back/",
+      "target": "pages/cart_taro_back/pages/cart/cart/index",
+      "routes": 1,
+      "file": "pages/cart_taro_back/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/cart_taro_back/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "[object Object]",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/cart_subpackage/",
+      "target": "pages/cart_subpackage/placeholder/placeholder",
+      "routes": 1,
+      "file": "pages/cart_subpackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/cart_subpackage/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/envelope_editor/",
+      "target": "pages/envelope_editor/index/index",
+      "routes": 1,
+      "file": "pages/envelope_editor/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/envelope_editor/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "[object Object]",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/common-components-2/",
+      "target": "pages/common-components-2/count-down/count-down",
+      "routes": 4,
+      "file": "pages/common-components-2/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 3,
+      "missingRegistrations": [
+        "pages/common-components-2/first_reportuv/first_reportuv_sdk"
+      ],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "Cannot read properties of null (reading '_bccd_taskId')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/bundling-popup/",
+      "target": "pages/bundling-popup/pages/index/index",
+      "routes": 1,
+      "file": "pages/bundling-popup/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/bundling-popup/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/o2o/",
+      "routes": 0,
+      "file": "pages/o2o/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:fail Uncaught NativeGlobal is not defined"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "NativeGlobal is not defined",
+        "[object Object]",
+        "Cannot read properties of undefined (reading 'limiter')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/jdpay/",
+      "target": "pages/jdpay/demo/demo",
+      "routes": 1,
+      "file": "pages/jdpay/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/jdpay/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/mall_wallet/",
+      "target": "pages/mall_wallet/pages/main/main",
+      "routes": 2,
+      "file": "pages/mall_wallet/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/mall_wallet/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "[object Object]",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/unionActivity/",
+      "target": "pages/unionActivity/activity/activity",
+      "routes": 1,
+      "file": "pages/unionActivity/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/unionActivity/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/union/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/ad/",
+      "target": "pages/ad/jump/index",
+      "routes": 1,
+      "file": "pages/ad/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/ad/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/hourly_lbs/",
+      "target": "pages/hourly_lbs/hourly_lbs",
+      "routes": 1,
+      "file": "pages/hourly_lbs/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [
+        "pages/hourly_lbs/hourly_lbs"
+      ],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/jdwebm/",
+      "target": "pages/jdwebm/index",
+      "routes": 1,
+      "file": "pages/jdwebm/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [
+        "pages/jdwebm/index"
+      ],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/common-js-lib/",
+      "target": "pages/common-js-lib/hourly_order/hourly_order",
+      "routes": 6,
+      "file": "pages/common-js-lib/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [
+        "pages/common-js-lib/hourly_order/hourly_order",
+        "pages/common-js-lib/plugins/index",
+        "pages/common-js-lib/sdk/apm",
+        "pages/common-js-lib/ad/index",
+        "pages/common-js-lib/message_center/message_center",
+        "pages/common-js-lib/set_gid/set_gid"
+      ],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/map_marker/",
+      "target": "pages/map_marker/index",
+      "routes": 1,
+      "file": "pages/map_marker/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/map_marker/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/tenBillion/",
+      "target": "pages/tenBillion/index/index",
+      "routes": 1,
+      "file": "pages/tenBillion/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/tenBillion/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/agent/",
+      "routes": 0,
+      "file": "pages/agent/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/agent/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/friend_buy/",
+      "target": "pages/friend_buy/buy/index",
+      "routes": 2,
+      "file": "pages/friend_buy/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/friend_buy/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js",
+        "pages/address/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/friend_buy_chat_tools/",
+      "target": "pages/friend_buy_chat_tools/index/index",
+      "routes": 1,
+      "file": "pages/friend_buy_chat_tools/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/friend_buy_chat_tools/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/mainTaskForShare/",
+      "target": "pages/mainTaskForShare/index",
+      "routes": 3,
+      "file": "pages/mainTaskForShare/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/mainTaskForShare/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/ug_resource/",
+      "routes": 0,
+      "file": "pages/ug_resource/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "pages/ug_resource/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "__wx__/",
+      "target": "__wx__/functional-page",
+      "routes": 3,
+      "file": "__wx__/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 1,
+      "missingRegistrations": [
+        "__wx__/open-api-redirecting-page",
+        "__wx__/choose-wifi-credential-page"
+      ],
+      "loaded": [
+        "app-service.js",
+        "pages/common-js-lib/app-service.js",
+        "pages/jdwebm/app-service.js",
+        "pages/hourly_lbs/app-service.js",
+        "pages/common-components-2/app-service.js",
+        "__wx__/app-service.js",
+        "pages/index/pages/app-service.js",
+        "pages/common-components/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 365,
+    "subpackages": 129,
+    "serviceFiles": 130,
+    "frameFiles": 130,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "JcapPlugin",
+        "provider": "wx8568bdcce6406770",
+        "version": "3.0.4",
+        "cached": true
+      },
+      {
+        "alias": "sendCoupon",
+        "provider": "wxf3f436ba9bd4be7b",
+        "version": "1.1.5",
+        "cached": true
+      },
+      {
+        "alias": "unionBlankPlugin",
+        "provider": "wxf463e50cd384beda",
+        "version": "3.6.32",
+        "cached": true
+      },
+      {
+        "alias": "contactPlugin",
+        "provider": "wx104a1a20c3f81ec2",
+        "version": "1.4.3",
+        "cached": true
+      },
+      {
+        "alias": "materialPlugin",
+        "provider": "wx4d2deeab3aed6e5a",
+        "version": "1.0.12",
+        "cached": true
+      },
+      {
+        "alias": "ubb-feed-plugin",
+        "provider": "wxa5bf5ee667d91626",
+        "version": "1.3.5",
+        "cached": true
+      },
+      {
+        "alias": "WechatSI",
+        "provider": "wx069ba97219f66d99",
+        "version": "0.3.6",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 1,
+      "path": "pages/index/index",
+      "query": {},
+      "frameName": "wxa-webview-1"
+    },
+    "loaded": [
+      "app-service.js",
+      "pages/common-js-lib/app-service.js",
+      "pages/jdwebm/app-service.js",
+      "pages/hourly_lbs/app-service.js",
+      "pages/common-components-2/app-service.js",
+      "pages/index/pages/app-service.js",
+      "pages/common-components/app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "网络不给力哦~请检查您的网络\n刷新重试",
+    "visibleMedia": 0,
+    "runtimeErrors": [
+      "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+      "Cannot read properties of undefined (reading 'limiter')",
+      "接口返回错误:[object Object]"
+    ],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 639,
+    "checked": 639,
+    "passed": 639,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:30:30.569Z",
+  "archiveSHA256": "16d6e5a653ab6ad08f6ea7db4b1420d9828462c669c43ff8fd1d6c87bd5c35ce",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

@@ -1,0 +1,750 @@
+{
+  "checkedAt": "2026-12-09T05:36:50.855Z",
+  "appid": "wxeb5d1f826d7998df",
+  "name": "什么值得买",
+  "version": "215",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "routes": 20,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 20,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageGuide/",
+      "target": "packageGuide/follow/follow",
+      "routes": 1,
+      "file": "packageGuide/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageGuide/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/search_haojia/",
+      "target": "pages/search_haojia/search_haojia",
+      "routes": 1,
+      "file": "pages/search_haojia/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/search_haojia/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/search/",
+      "target": "pages/search/search",
+      "routes": 1,
+      "file": "pages/search/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/search/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/lanmu/",
+      "target": "pages/lanmu/lanmu",
+      "routes": 1,
+      "file": "pages/lanmu/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/lanmu/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/classify_page/",
+      "target": "pages/classify_page/classify_page",
+      "routes": 1,
+      "file": "pages/classify_page/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/classify_page/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/category_list/",
+      "target": "pages/category_list/category_list",
+      "routes": 1,
+      "file": "pages/category_list/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/category_list/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/comments/",
+      "target": "pages/comments/comments",
+      "routes": 1,
+      "file": "pages/comments/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/comments/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/favorites/",
+      "target": "pages/favorites/favorites",
+      "routes": 1,
+      "file": "pages/favorites/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/favorites/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/feedback/",
+      "target": "pages/feedback/feedback",
+      "routes": 1,
+      "file": "pages/feedback/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/feedback/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/setting/",
+      "target": "pages/setting/setting",
+      "routes": 1,
+      "file": "pages/setting/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/setting/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/lib_festival/",
+      "target": "pages/lib_festival/lib_festival",
+      "routes": 1,
+      "file": "pages/lib_festival/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/lib_festival/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/xuangou/",
+      "target": "pages/xuangou/xuangou",
+      "routes": 1,
+      "file": "pages/xuangou/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/xuangou/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/focus_service/",
+      "target": "pages/focus_service/index",
+      "routes": 1,
+      "file": "pages/focus_service/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught ReferenceError: app is not defined\n    at onError (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3616:57",
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/value_list/",
+      "target": "pages/value_list/value_list",
+      "routes": 1,
+      "file": "pages/value_list/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/value_list/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/shaiwu_details/",
+      "target": "pages/shaiwu_details/shaiwu_details",
+      "routes": 1,
+      "file": "pages/shaiwu_details/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/shaiwu_details/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/help_home/",
+      "target": "pages/help_home/help_log",
+      "routes": 3,
+      "file": "pages/help_home/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught ReferenceError: app is not defined\n    at onError (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wxeb5d1f826d7998df/__wxa__/runtime/host.js:3616:57",
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/old_and_new/",
+      "target": "pages/old_and_new/help_index",
+      "routes": 3,
+      "file": "pages/old_and_new/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/old_and_new/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/subsidy/",
+      "target": "pages/subsidy/subsidy",
+      "routes": 1,
+      "file": "pages/subsidy/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/subsidy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/long_tail/",
+      "target": "pages/long_tail/long_tail",
+      "routes": 1,
+      "file": "pages/long_tail/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/long_tail/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/go_group/",
+      "target": "pages/go_group/go_group",
+      "routes": 1,
+      "file": "pages/go_group/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/go_group/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/go_group_zhihu_1/",
+      "target": "pages/go_group_zhihu_1/go_group",
+      "routes": 1,
+      "file": "pages/go_group_zhihu_1/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/go_group_zhihu_1/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/go_group_dynamic/",
+      "target": "pages/go_group_dynamic/go_group_dynamic",
+      "routes": 1,
+      "file": "pages/go_group_dynamic/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/go_group_dynamic/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/wx_focus/",
+      "target": "pages/wx_focus/wx_focus",
+      "routes": 1,
+      "file": "pages/wx_focus/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/wx_focus/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/center_page/",
+      "target": "pages/center_page/center_page",
+      "routes": 1,
+      "file": "pages/center_page/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/center_page/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/bind_wechat_guide/",
+      "target": "pages/bind_wechat_guide/bind_wechat_guide",
+      "routes": 1,
+      "file": "pages/bind_wechat_guide/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/bind_wechat_guide/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/user_settings/",
+      "target": "pages/user_settings/user_settings",
+      "routes": 2,
+      "file": "pages/user_settings/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/user_settings/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/follow-guide/",
+      "target": "pages/follow-guide/follow-guide",
+      "routes": 1,
+      "file": "pages/follow-guide/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/follow-guide/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/user_info_auth/",
+      "target": "pages/user_info_auth/user_info_auth",
+      "routes": 2,
+      "file": "pages/user_info_auth/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/user_info_auth/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/webview/",
+      "target": "pages/webview/webview",
+      "routes": 1,
+      "file": "pages/webview/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/webview/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pagesA/",
+      "target": "pagesA/wiki/detail",
+      "routes": 1,
+      "file": "pagesA/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pagesA/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/cash_gift_webview/",
+      "target": "pages/cash_gift_webview/cash_gift_webview",
+      "routes": 1,
+      "file": "pages/cash_gift_webview/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/cash_gift_webview/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/fengtai_map/",
+      "target": "pages/fengtai_map/fengtai_map",
+      "routes": 1,
+      "file": "pages/fengtai_map/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/fengtai_map/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/fengtai_map_conveniently/",
+      "target": "pages/fengtai_map_conveniently/fengtai_map_conveniently",
+      "routes": 1,
+      "file": "pages/fengtai_map_conveniently/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/fengtai_map_conveniently/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "skills/",
+      "routes": 0,
+      "file": "skills/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "skills/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/personal_info_collect/",
+      "target": "pages/personal_info_collect/personal_info_collect",
+      "routes": 3,
+      "file": "pages/personal_info_collect/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/personal_info_collect/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 62,
+    "subpackages": 35,
+    "serviceFiles": 36,
+    "frameFiles": 36,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "myPlugin",
+        "provider": "wxefa63d84fe9f64a2",
+        "version": "1.3.11",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 2,
+      "path": "pages/index/index",
+      "query": {},
+      "frameName": "wxa-webview-2"
+    },
+    "loaded": [
+      "app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "洗衣粉\n用户推荐真实分享实时监测全网比价\n搜商品找好价\n等多商城搜好价\n洗衣粉\n 推荐好价 \n 优选好文 \n京东\n拼多多\n唯品会\n苏宁易购\n茅台 316钢保温随行杯 男女士杯子大容量茶杯便携\n精选\n34天新低\n1元（需用券）\n京东\n12-08\n82\n20%\n今日必买：都乐 智利车厘子2J级当季鲜果5斤礼盒装\n精选\n低于常卖价\n101.5元\n拼多多\n12-07\n2.7k\n97%\n20点开始：鸭溪窖 55度 浓香型白酒 500mL 单瓶装 贵州名酒 口粮酒囤货\n精选\n9.9元\n京东\n12-08\n124\n45%\n手慢无清风 就你系列抽纸3层100抽300张30包整箱装\n精选\n70天新低\n21.91元返120积分后\n京东\n12-08\n250\n94%\n京觅 超大号德昌草莓黔莓 2.4斤300g*4盒 单果23g+\n精选\n比上次发布低34%\n52.99元（需用券）\n京东\n12-07\n330\n90%\n绝对值京觅 德昌奶油草莓 净重2.4斤/300g*4盒 单果15g+\n精选\n低于常卖价\n43.9元\n京东\n10:07\n180\n91%\n绝对值再降价！：京觅 云南高山花香蓝莓 特大果 100g/盒*12 ",
+    "visibleMedia": 0,
+    "runtimeErrors": [],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 136,
+    "checked": 136,
+    "passed": 136,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:37:12.877Z",
+  "archiveSHA256": "3295f27461dcac03031c100b35c3acf2d762c4d82ae502345438ea7fd328825e",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

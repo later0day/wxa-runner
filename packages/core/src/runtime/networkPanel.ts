@@ -1,3 +1,4 @@
+import { appUrl } from './appUrl';
 /**
  * 小程序的请求在浏览器 Network 面板里的样子，宿主、Service Worker 和开发服务器共用
  *
@@ -10,8 +11,8 @@
 
 import type { MockedResponse } from './host/api/routes';
 
-export const PROXY_PREFIX = '/__wxa__/proxy/';
-export const MOCK_PREFIX = '/__wxa__/mock/';
+export const PROXY_PREFIX = appUrl('/__wxa__/proxy/');
+export const MOCK_PREFIX = appUrl('/__wxa__/mock/');
 
 /** 显示被拦截请求的 fetch 带上这个头，Service Worker 凭它向宿主要对应的响应 */
 export const MOCK_ID_HEADER = 'x-wxa-mock-id';

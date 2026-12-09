@@ -1,0 +1,632 @@
+{
+  "checkedAt": "2026-12-09T05:32:18.276Z",
+  "appid": "wxc341b03f979e49ad",
+  "name": "美团闪购",
+  "version": "440",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "routes": 19,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 19,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "dxsdk-adapter/",
+      "target": "dxsdk-adapter/pages/index",
+      "routes": 1,
+      "file": "dxsdk-adapter/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "dxsdk-adapter/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "finance-pay/",
+      "target": "finance-pay/pages/cashier/index",
+      "routes": 6,
+      "file": "finance-pay/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "finance-pay/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "account/account-ext/",
+      "target": "account/account-ext/pages/activate-ok/index",
+      "routes": 10,
+      "file": "account/account-ext/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 10,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "account/account-ext/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "im/",
+      "target": "im/pages/yiyao/singlechat/index",
+      "routes": 2,
+      "file": "im/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "im/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "mtim/",
+      "target": "mtim/pages/yiyao-o2o/pages/c/index",
+      "routes": 11,
+      "file": "mtim/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 11,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "mtim/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package/",
+      "target": "package/addr-add/addr-add",
+      "routes": 15,
+      "file": "package/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 15,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/channel-page/",
+      "target": "pages/channel-page/channel-page",
+      "routes": 1,
+      "file": "pages/channel-page/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/channel-page/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/loc-select/",
+      "target": "pages/loc-select/loc-select",
+      "routes": 1,
+      "file": "pages/loc-select/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/loc-select/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "ptim/",
+      "target": "ptim/pages/index/index",
+      "routes": 1,
+      "file": "ptim/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "ptim/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-activity-inner/",
+      "target": "sub-activity-inner/spell-lucky/index/index",
+      "routes": 11,
+      "file": "sub-activity-inner/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 11,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-activity-inner/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-activity/",
+      "target": "sub-activity/spell-lucky/index/index",
+      "routes": 8,
+      "file": "sub-activity/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-activity/app-service.js",
+        "sub-activity-inner/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-async-components-package/",
+      "target": "sub-async-components-package/pages/index",
+      "routes": 1,
+      "file": "sub-async-components-package/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-async-components-package/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-async-components-package-share/",
+      "target": "sub-async-components-package-share/pages/poster/index",
+      "routes": 1,
+      "file": "sub-async-components-package-share/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-async-components-package-share/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-drug/",
+      "target": "sub-drug/prescription-drug/prescription-drug",
+      "routes": 11,
+      "file": "sub-drug/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 11,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-drug/app-service.js",
+        "sub-drug-inner/app-service.js",
+        "sub_medicine_pages/medicine/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-drug-inner/",
+      "target": "sub-drug-inner/prescription-drug/prescription-drug",
+      "routes": 10,
+      "file": "sub-drug-inner/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 10,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-drug-inner/app-service.js",
+        "sub_medicine_pages/medicine/app-service.js",
+        "sub_medicine2/medicine2/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-extra/",
+      "target": "sub-extra/yoda/modules/index/index",
+      "routes": 5,
+      "file": "sub-extra/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-extra/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-im/",
+      "target": "sub-im/drug-im/drug-im",
+      "routes": 3,
+      "file": "sub-im/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-im/app-service.js",
+        "sub-drug-inner/app-service.js",
+        "sub_medicine_pages/medicine/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-inner/",
+      "target": "sub-inner/my-address/my-address",
+      "routes": 15,
+      "file": "sub-inner/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 15,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-inner/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-landing/",
+      "target": "sub-landing/merchant-qrcode/merchant-qrcode",
+      "routes": 1,
+      "file": "sub-landing/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-landing/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-mach/",
+      "target": "sub-mach/mach/index",
+      "routes": 1,
+      "file": "sub-mach/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-mach/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-restaurant/",
+      "target": "sub-restaurant/restaurant-tabs/restaurant-tabs",
+      "routes": 2,
+      "file": "sub-restaurant/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-restaurant/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-tile/",
+      "target": "sub-tile/tile-activity/index",
+      "routes": 5,
+      "file": "sub-tile/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-tile/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-trade/",
+      "target": "sub-trade/restaurant/restaurant",
+      "routes": 1,
+      "file": "sub-trade/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-trade/app-service.js",
+        "sub-async-components-package-share/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub_devtools_pages/",
+      "target": "sub_devtools_pages/index",
+      "routes": 11,
+      "file": "sub_devtools_pages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 11,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub_devtools_pages/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub_medicine3/medicine3/",
+      "target": "sub_medicine3/medicine3/sub-packages/store/async/index",
+      "routes": 6,
+      "file": "sub_medicine3/medicine3/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub_medicine3/medicine3/app-service.js",
+        "sub_medicine_pages/medicine/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub_medicine2/medicine2/",
+      "target": "sub_medicine2/medicine2/pages/wmp/drug-poi/poi",
+      "routes": 28,
+      "file": "sub_medicine2/medicine2/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 28,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub_medicine2/medicine2/app-service.js",
+        "sub_medicine_pages/medicine/app-service.js",
+        "sub_medicine3/medicine3/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub_medicine4/medicine4/",
+      "target": "sub_medicine4/medicine4/pages/msc/store-search-v2/index",
+      "routes": 2,
+      "file": "sub_medicine4/medicine4/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub_medicine4/medicine4/app-service.js",
+        "sub_medicine_pages/medicine/app-service.js",
+        "sub_medicine3/medicine3/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub_medicine_pages/medicine/",
+      "target": "sub_medicine_pages/medicine/sub-packages/recommend/recommend-name/index",
+      "routes": 37,
+      "file": "sub_medicine_pages/medicine/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 37,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub_medicine_pages/medicine/app-service.js",
+        "sub_medicine2/medicine2/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 226,
+    "subpackages": 28,
+    "serviceFiles": 29,
+    "frameFiles": 29,
+    "missingTemplates": [],
+    "plugins": []
+  },
+  "startup": {
+    "current": {
+      "webviewId": 1,
+      "path": "pages/index/index",
+      "query": {},
+      "frameName": "wxa-webview-1"
+    },
+    "loaded": [
+      "app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "美团闪购",
+    "visibleMedia": 0,
+    "runtimeErrors": [],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 284,
+    "checked": 284,
+    "passed": 284,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:32:40.063Z",
+  "archiveSHA256": "7951847f9a5d3a22d917c3c25a03d5306983b06dc11878049cc935b492e072b7",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

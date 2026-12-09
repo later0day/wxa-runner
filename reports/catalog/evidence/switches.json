@@ -1,0 +1,341 @@
+[
+  {
+    "appid": "wx09a75a3a7bb79b59",
+    "name": "寻道大千",
+    "state": "explicitly-unsupported",
+    "passed": true
+  },
+  {
+    "appid": "wx0e6ed4f51db9d078",
+    "name": "携程",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx0e6ed4f51db9d078/?path=pages%2Fhome%2Fhomepage",
+    "identity": "wx0e6ed4f51db9d078",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx122ef876a7132eb4",
+    "name": "朴朴超市",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx122ef876a7132eb4/?path=pages%2Findex%2Findex",
+    "identity": "wx122ef876a7132eb4",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx141bfb9b73c970a9",
+    "name": "羊了个羊",
+    "state": "explicitly-unsupported",
+    "passed": true
+  },
+  {
+    "appid": "wx16c83f8f6cc85e69",
+    "name": "微盟（官网）",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx16c83f8f6cc85e69/?path=pages%2Flanding%2Findex",
+    "identity": "wx16c83f8f6cc85e69",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx1e113254eda17715",
+    "name": "叮咚买菜",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx1e113254eda17715/?path=pages%2FmainPackage%2Fhome%2Fhome",
+    "identity": "wx1e113254eda17715",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx2672757b4553d5d7",
+    "name": "快团团",
+    "status": "已启动 · 首屏为空，查看验证结果",
+    "frame": "http://localhost:3000/__apps__/wx2672757b4553d5d7/?path=packageMain%2Fpages%2Findex%2Findex",
+    "identity": "wx2672757b4553d5d7",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx32540bd863b27570",
+    "name": "拼多多",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx32540bd863b27570/?path=pages%2Findex%2Findex",
+    "identity": "wx32540bd863b27570",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx336dcaf6a1ecf632",
+    "name": "同程旅行",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx336dcaf6a1ecf632/?path=page%2Fhome%2Findex%2Findex",
+    "identity": "wx336dcaf6a1ecf632",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx3c12cdd0ae8b1a7b",
+    "name": "得物App",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx3c12cdd0ae8b1a7b/?path=pages%2Findex%2Findex",
+    "identity": "wx3c12cdd0ae8b1a7b",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx3d9d33ba02136837",
+    "name": "锅圈商城",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx3d9d33ba02136837/?path=pages%2FhomePage%2FhomePage",
+    "identity": "wx3d9d33ba02136837",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx404dde55fb12df78",
+    "name": "绿泡泡短剧",
+    "status": "已启动 · 首屏为空，查看验证结果",
+    "frame": "http://localhost:3000/__apps__/wx404dde55fb12df78/?path=pages%2Findex%2Findex",
+    "identity": "wx404dde55fb12df78",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx4a0a73ec028e47d7",
+    "name": "王者荣耀",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx4a0a73ec028e47d7/?path=pages%2Fmain%2Fmain",
+    "identity": "wx4a0a73ec028e47d7",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx55996449c48dd8c7",
+    "name": "永旺(永旺到家)",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx55996449c48dd8c7/?path=home%2Fpages%2Fflash%2Fflash",
+    "identity": "wx55996449c48dd8c7",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx5a686db3cd9dd459",
+    "name": "京东电器/京东MALL",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx5a686db3cd9dd459/?path=container%2Fhome%2Findex",
+    "identity": "wx5a686db3cd9dd459",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx681b1e78da02dd16",
+    "name": "苏宁易购",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx681b1e78da02dd16/?path=pages%2Findex%2Findex",
+    "identity": "wx681b1e78da02dd16",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx73247c7819d61796",
+    "name": "京东快递",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx73247c7819d61796/?path=pages%2Findex%2Findex",
+    "identity": "wx73247c7819d61796",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx7437b500a81a396e",
+    "name": "王者荣耀小游戏",
+    "state": "explicitly-unsupported",
+    "passed": true
+  },
+  {
+    "appid": "wx799d4d93a341b368",
+    "name": "去哪儿",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx799d4d93a341b368/?path=pages%2Fplatform%2FindexWx%2Findex",
+    "identity": "wx799d4d93a341b368",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx79d6f2cfc2e818dc",
+    "name": "天猫优品",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx79d6f2cfc2e818dc/?path=pages%2Findex%2Findex",
+    "identity": "wx79d6f2cfc2e818dc",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx7bb576902363f4ff",
+    "name": "当当购物",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx7bb576902363f4ff/?path=pages%2Findex%2Findex",
+    "identity": "wx7bb576902363f4ff",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx7e490492b4c23e98",
+    "name": "爱回收",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx7e490492b4c23e98/?path=pages%2Findex%2Findex",
+    "identity": "wx7e490492b4c23e98",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx91d27dbf599dff74",
+    "name": "京东",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx91d27dbf599dff74/?path=pages%2Findex%2Findex",
+    "identity": "wx91d27dbf599dff74",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx92916b3adca84096",
+    "name": "小象超市",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx92916b3adca84096/?path=pages%2Findex%2Findex",
+    "identity": "wx92916b3adca84096",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx964d834db5f50879",
+    "name": "京东健康",
+    "status": "已启动 · 首屏为空，查看验证结果",
+    "frame": "http://localhost:3000/__apps__/wx964d834db5f50879/?path=pages%2Findex%2Findex",
+    "identity": "wx964d834db5f50879",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx9882f2a891880616",
+    "name": "闲鱼",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wx9882f2a891880616/?path=pages%2Fhome%2Findex",
+    "identity": "wx9882f2a891880616",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wx9df7443125e6f01a",
+    "name": "转转",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wx9df7443125e6f01a/?path=pages%2Findex%2Fhome",
+    "identity": "wx9df7443125e6f01a",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wxb8c24a764d1e1e6d",
+    "name": "七鲜超市",
+    "status": "已启动 · 首屏为空，查看验证结果",
+    "frame": "http://localhost:3000/__apps__/wxb8c24a764d1e1e6d/?path=pages%2Findex%2Findex",
+    "identity": "wxb8c24a764d1e1e6d",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wxc341b03f979e49ad",
+    "name": "美团闪购",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxc341b03f979e49ad/?path=pages%2Findex%2Findex",
+    "identity": "wxc341b03f979e49ad",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wxc9cf7c95499ee604",
+    "name": "永辉生活+",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxc9cf7c95499ee604/?path=pages%2Fscanbuyhome%2Findex",
+    "identity": "wxc9cf7c95499ee604",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wxca1fe42a16552094",
+    "name": "京喜（京喜自营）",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxca1fe42a16552094/?path=pages%2Fpingou%2Findex%2Findex",
+    "identity": "wxca1fe42a16552094",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wxd0e404d795ea6f80",
+    "name": "欢乐斗地主",
+    "state": "explicitly-unsupported",
+    "passed": true
+  },
+  {
+    "appid": "wxde8ac0a21135c07d",
+    "name": "美团",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxde8ac0a21135c07d/?path=index%2Fpages%2Fmt%2Fmt",
+    "identity": "wxde8ac0a21135c07d",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wxdead13c0d49270a4",
+    "name": "快乐猴",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxdead13c0d49270a4/?path=pages%2Findex%2Findex",
+    "identity": "wxdead13c0d49270a4",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wxe417c6951d540ef0",
+    "name": "京东金融/京东白条分期",
+    "status": "已启动 · 首屏为空，查看验证结果",
+    "frame": "http://localhost:3000/__apps__/wxe417c6951d540ef0/?path=pages%2Findex%2Findex",
+    "identity": "wxe417c6951d540ef0",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wxe9714e742209d35f",
+    "name": "唯品会",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxe9714e742209d35f/?path=pages%2Findex%2Findex",
+    "identity": "wxe9714e742209d35f",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wxeb5d1f826d7998df",
+    "name": "什么值得买",
+    "status": "已启动 · 部分加载检查未通过",
+    "frame": "http://localhost:3000/__apps__/wxeb5d1f826d7998df/?path=pages%2Findex%2Findex",
+    "identity": "wxeb5d1f826d7998df",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wxece3a9a4c82f58c9",
+    "name": "淘宝闪购",
+    "status": "已启动 · 首屏为空，查看验证结果",
+    "frame": "http://localhost:3000/__apps__/wxece3a9a4c82f58c9/?path=pages%2Findex%2Findex",
+    "identity": "wxece3a9a4c82f58c9",
+    "state": "switch-verified",
+    "passed": true
+  },
+  {
+    "appid": "wxfb796f037077edb6",
+    "name": "拍机堂",
+    "status": "已启动",
+    "frame": "http://localhost:3000/__apps__/wxfb796f037077edb6/?path=pages%2Fhome%2Findex",
+    "identity": "wxfb796f037077edb6",
+    "state": "switch-verified",
+    "passed": true
+  }
+]

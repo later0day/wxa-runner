@@ -1,3 +1,4 @@
+import { appUrl } from '../../appUrl';
 /**
  * 让被拦截的 wx.request 出现在 Network 面板里，显示为 /__wxa__/mock/https/api.example.com/…
  *
@@ -14,7 +15,7 @@ import { MOCK_ID_HEADER, MOCK_PREFIX, MockQuery, MockReply, toHeaders, toServerP
 import { hasRequestBody } from './network';
 import type { MockedResponse } from './routes';
 
-const SERVICE_WORKER_URL = '/__wxa__/runtime/sw.js';
+const SERVICE_WORKER_URL = appUrl('/__wxa__/runtime/sw.js');
 
 export class MockMirror {
   /** 正在显示的请求，Service Worker 按 id 来要响应 */
@@ -68,8 +69,9 @@ export class MockMirror {
 export function installMockMirror(externalServiceWorker = false): MockMirror | null {
   // 不是安全上下文（如局域网 IP 访问）时没有 navigator.serviceWorker
   if ((!externalServiceWorker && navigator.webdriver) || !navigator.serviceWorker) return null;
-  if (!externalServiceWorker) navigator.serviceWorker
-    .register(SERVICE_WORKER_URL, { scope: '/' })
-    .catch(error => console.warn('[wxa-runner] Service Worker 注册失败，被拦截的请求不会显示在 Network 面板里', error));
+  if (!externalServiceWorker)
+    navigator.serviceWorker
+      .register(SERVICE_WORKER_URL, { scope: appUrl('/') })
+      .catch(error => console.warn('[wxa-runner] Service Worker 注册失败，被拦截的请求不会显示在 Network 面板里', error));
   return new MockMirror(navigator.serviceWorker);
 }

@@ -1,3 +1,4 @@
+import { appUrl, appBasePath } from '../../appUrl';
 /**
  * 可写文件统一在开发服务器；代码包仍只读，由静态资源接口提供。
  * 同步接口通过同源 XHR 返回结果，不另建浏览器缓存，避免覆盖、删除后读取到旧数据。
@@ -8,7 +9,7 @@ import { fileSession } from '../../fileSession';
 type FileRequest = (operation: string, args: Record<string, any>, sync: boolean) => Record<string, any> | Promise<Record<string, any>>;
 
 function requestFile(operation: string, args: Record<string, any>, sync: boolean) {
-  const url = '/__wxa__/fs/' + fileSession();
+  const url = appUrl('/__wxa__/fs/') + fileSession();
   const body = JSON.stringify({ operation, args });
   if (!sync)
     return fetch(url, {
@@ -88,7 +89,7 @@ export function createFileSystemApis(request: FileRequest = requestFile): Record
   // 不带协议的是代码包里的文件，不能被用户目录下的同名文件顶替。
   const readUserFile = apis.readFile;
   apis.readFile = (args, context) =>
-    /^[a-z]+:\/\//i.test(String(args.filePath)) || /^\/__wxa__\/(tmp|usr)\//.test(String(args.filePath))
+    /^[a-z]+:\/\//i.test(String(args.filePath)) || /^\/__wxa__\/(tmp|usr)\//.test(String(args.filePath).slice(appBasePath().length))
       ? readUserFile(args, context)
       : readPackageFile(args.filePath, args.encoding).then(
           data => ok(context.api, { data }),
@@ -114,7 +115,7 @@ async function readPackageFile(filePath: string, encoding: unknown): Promise<str
     if (part === '..') parts.pop();
     else if (part && part !== '.') parts.push(part);
   }
-  const response = await fetch('/' + parts.map(encodeURIComponent).join('/'));
+  const response = await fetch(appUrl('/' + parts.map(encodeURIComponent).join('/')));
   if (!response.ok) throw new Error(`no such file or directory, open ${filePath}`);
   return encoding ? response.text() : response.arrayBuffer();
 }

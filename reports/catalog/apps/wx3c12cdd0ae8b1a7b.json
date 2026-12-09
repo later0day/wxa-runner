@@ -1,0 +1,377 @@
+{
+  "checkedAt": "2026-12-09T05:24:34.880Z",
+  "appid": "wx3c12cdd0ae8b1a7b",
+  "name": "得物App",
+  "version": "602",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "routes": 10,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 10,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "account/",
+      "target": "account/MyCouponPage",
+      "routes": 11,
+      "file": "account/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 11,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "account/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "home/",
+      "target": "home/HomePage",
+      "routes": 1,
+      "file": "home/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "home/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageSecond/",
+      "target": "packageSecond/pages/activity/registerGift/registerGift",
+      "routes": 6,
+      "file": "packageSecond/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageSecond/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "product/",
+      "target": "product/searchProductByPic/index",
+      "routes": 23,
+      "file": "product/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 23,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "product/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "notice/",
+      "target": "notice/NoticeListPage",
+      "routes": 2,
+      "file": "notice/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "notice/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'status')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "order/",
+      "target": "order/OrderConfirmPage",
+      "routes": 19,
+      "file": "order/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 19,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "order/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "clear/",
+      "target": "clear/pages/home/home",
+      "routes": 18,
+      "file": "clear/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 18,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "clear/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "activity/",
+      "target": "activity/shareCoupon/index",
+      "routes": 28,
+      "file": "activity/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 28,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "activity/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'prizes')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "games/",
+      "target": "games/brain-speed/home/index",
+      "routes": 8,
+      "file": "games/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "games/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sociality/",
+      "target": "sociality/pages/code/code",
+      "routes": 4,
+      "file": "sociality/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sociality/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "未登录状态去往登录页面"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "growth/",
+      "target": "growth/gifts/index",
+      "routes": 2,
+      "file": "growth/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "growth/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "official/",
+      "target": "official/followOfficialPage/index",
+      "routes": 1,
+      "file": "official/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "official/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "skills/",
+      "routes": 0,
+      "file": "skills/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "skills/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageAgentHandoff/",
+      "target": "packageAgentHandoff/pages/promotion-list",
+      "routes": 1,
+      "file": "packageAgentHandoff/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageAgentHandoff/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "identify/",
+      "target": "identify/pages/classification/index",
+      "routes": 23,
+      "file": "identify/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 23,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "identify/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'status')"
+      ],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 157,
+    "subpackages": 15,
+    "serviceFiles": 16,
+    "frameFiles": 16,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "materialPlugin",
+        "provider": "wx4d2deeab3aed6e5a",
+        "version": "1.0.5",
+        "cached": true
+      },
+      {
+        "alias": "contactPlugin",
+        "provider": "wx104a1a20c3f81ec2",
+        "version": "1.4.3",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 2,
+      "path": "pages/index/index",
+      "query": {},
+      "frameName": "wxa-webview-2"
+    },
+    "loaded": [
+      "app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "搜索单品\n精选内衣艺术食饮女装家居美妆家电潮服鞋类包袋手表饰品数码潮玩运动游戏生活服务\n天天领券\n疯狂折扣\n平价优品\n每日新品\n时尚专区\n品牌特卖\nApple\n小游戏\nZIPPO 保温杯 420ml 316不锈钢 高颜值温馨简约咖啡杯 实用水杯 黑武士 情侣杯子 便携式杯 学生桌面杯 男生女生杯 礼盒装\n¥\n121\n20万+人付款\n卡姿兰 4.0新升级 粉底液 不脱妆持久服帖磨皮遮瑕 小混猫奶猫夜猫混油皮干皮 30g\n¥\n129\n16万+人付款\nZIPPO 流行系列 立体贴章 热恋之翼 防风煤油打火机 礼盒装 代写贺卡 具体联系客服\n¥\n259\n27万+人付款\n李宁 运动吸汗透气跑步篮球防嗅抗菌 中筒袜 男女同款 3双装\n¥\n33\n59万+人付款\nApple AirPods 4 佩戴舒适 半入耳式 无线 蓝牙耳机\n¥\n670\n29万+人付款\n左颜右色 去屑蓬松洗发水 微酸清肌 深层清洁护发控油清爽止痒持久留香固发柔顺 沐浴露洗沐套装400ml*2瓶\n¥\n69\n17万+人付款\nYSL 自由之水 经典版女士香水 东方香调馥奇香调 浓香水EDP 柑橘薰衣草 30ml/50ml/90ml/15",
+    "visibleMedia": 0,
+    "runtimeErrors": [],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 193,
+    "checked": 193,
+    "passed": 193,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:24:47.567Z",
+  "archiveSHA256": "6063370270be95e3f64aed7af7ee3a3675038bc312df9f0e2e5f9aab7d833fe5",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

@@ -1,0 +1,408 @@
+{
+  "checkedAt": "2026-12-09T05:32:40.064Z",
+  "appid": "wxc9cf7c95499ee604",
+  "name": "永辉生活+",
+  "version": "887",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "pages/scanbuyhome/index",
+      "routes": 11,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 11,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "scanBuyPages/",
+      "target": "scanBuyPages/stores/index",
+      "routes": 10,
+      "file": "scanBuyPages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 10,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "scanBuyPages/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "basicPages/",
+      "target": "basicPages/navigateToAnother/index",
+      "routes": 10,
+      "file": "basicPages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 10,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "basicPages/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "onlinePages/",
+      "target": "onlinePages/cartssub/index",
+      "routes": 50,
+      "file": "onlinePages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 50,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "onlinePages/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "debugPages/",
+      "target": "debugPages/debug/index",
+      "routes": 4,
+      "file": "debugPages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "debugPages/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "servicePages/",
+      "target": "servicePages/servicecenter/index",
+      "routes": 2,
+      "file": "servicePages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "servicePages/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "balancePages/",
+      "target": "balancePages/commentlist/index",
+      "routes": 2,
+      "file": "balancePages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "balancePages/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "marketingPages/",
+      "target": "marketingPages/transfer/index",
+      "routes": 29,
+      "file": "marketingPages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 29,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "marketingPages/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "commonPackage/",
+      "routes": 0,
+      "file": "commonPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "asyncPackage/",
+      "routes": 0,
+      "file": "asyncPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "launchPages/",
+      "target": "launchPages/goodsdetail/index",
+      "routes": 1,
+      "file": "launchPages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "launchPages/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "miniCartsPackage/",
+      "routes": 0,
+      "file": "miniCartsPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "taskStaticPage/",
+      "target": "taskStaticPage/page/index",
+      "routes": 2,
+      "file": "taskStaticPage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "taskStaticPage/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "livePage/",
+      "target": "livePage/liveRedirect/index",
+      "routes": 1,
+      "file": "livePage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "livePage/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "orderMeal/",
+      "target": "orderMeal/orderIndex/index",
+      "routes": 4,
+      "file": "orderMeal/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "commonPackage/app-service.js",
+        "miniCartsPackage/app-service.js",
+        "orderMeal/app-service.js",
+        "asyncPackage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 131,
+    "subpackages": 14,
+    "serviceFiles": 15,
+    "frameFiles": 15,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "materialPlugin",
+        "provider": "wx4d2deeab3aed6e5a",
+        "version": "1.0.13",
+        "cached": true
+      },
+      {
+        "alias": "QiYuPlugin",
+        "provider": "wxae5e29812005203f",
+        "version": "2.2.2",
+        "cached": true
+      },
+      {
+        "alias": "t-captcha-plugin",
+        "provider": "wx1fe8d9a3cb067a75",
+        "version": "2.1.4",
+        "cached": true
+      },
+      {
+        "alias": "gee-test-plugin",
+        "provider": "wx5724cd71e92d242e",
+        "version": "1.2.4",
+        "cached": true
+      },
+      {
+        "alias": "live-player-plugin",
+        "provider": "wx2b03c6e691cd7370",
+        "version": "1.3.4",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 1,
+      "path": "pages/scanbuyhome/index",
+      "query": {},
+      "frameName": "wxa-webview-1"
+    },
+    "loaded": [
+      "app-service.js",
+      "commonPackage/app-service.js",
+      "miniCartsPackage/app-service.js",
+      "asyncPackage/app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "天安门城楼西长安街\n🍒车厘子3J原箱 72元/斤\n🍓丹东红颜草莓39.9元/斤\n珀莱雅套装7折起！限时抢购\n🍊赣南脐橙3.5元/斤\n搜索\n会员码\n永辉云仓\n快递发全国\n永辉云仓\n快递发全国\n跨境购\n保税仓直发\n跨境购\n保税仓直发\n点击右上角\n添加到我的小程序\n水果蔬菜\n丹东草莓\n肉禽水产\n乳品面点\n冬至水饺汤圆\n冬至水饺汤圆\n粮油副食\n母婴保健\n酒水冲调\n休闲零食\n个护美妆\n薇诺娜\n纸品清洁\n文体宠物\n家居百货\n家电数码\n车厘子\n3J原箱上新\n3J原箱上新\n自有品牌\n换季护肤\n足金/饰品\n秋冬家纺\n图书文教\n车厘子\n3J原箱\n丹东大草莓\n39.9元/斤\n滋补保健\n满99减10\n国货护肤\n低至5折起\n限时秒杀\n10\n:\n27\n:\n15\n6.5万人在抢\n¥165\n¥182\n¥439\n¥469\n¥22.7\n¥27.9\n¥48.8\n¥49.9\n¥154.8\n¥168\n¥51.8\n¥51.9\n¥31.8\n¥34.9\n¥41.9\n¥44.9\n¥348\n¥444\n¥55.9\n¥62\n¥42.9\n¥66\n¥319.9\n¥338\n周周补贴\n超值\n5元券\n5元券\n品质永辉\n领券\n￥139.8\n￥19",
+    "visibleMedia": 0,
+    "runtimeErrors": [],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 171,
+    "checked": 171,
+    "passed": 171,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:32:53.895Z",
+  "archiveSHA256": "704956ffcf2e84dddad474963e37bc0358f8868c388127eaf236d6415d7eb085",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

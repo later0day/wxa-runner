@@ -1,0 +1,74 @@
+# 多业务工作台与统一登录
+
+`wxa-runner catalog` 在一个公共端口提供业务列表和小程序预览。每个 appid 使用独立的项目服务器和 `/__apps__/<appid>/` 路径；切换业务不会替换其他标签中的项目。
+
+## 运行当前目录
+
+```bash
+pnpm build
+pnpm dev:catalog
+```
+
+打开 `http://localhost:3000/`。左侧按名称或 appid 搜索并点击业务；上方可直接打开页面路径、刷新预览、进入开发者面板或查看验证结果。列表中的“已导入”和“首屏有内容”分别表示文件已导入和检测到文本/媒体，不代表账号、下单、支付等流程已通过。
+
+本机已导入的包在 `/root/wxa/apps/catalog/`，下载备份在 `/root/wxa/downloads/catalog/`，这两处不放入 Git。当前服务使用基础库 3.18.2，项目代码基于 wxa-runner 0.11.0。
+
+## 配置 code API
+
+统一调用链为 `wx.login → 当前业务的 /__wxa__/api/code-login → code API`。appid 由当前项目绑定，浏览器不能覆盖。每次登录重新向服务请求，不缓存、复用或生成假 code。
+
+当前尚未收到真实接口和 wxid。`config/catalog-preview.json` 的空地址会使登录明确失败，未登录页面仍可检查。
+
+建立仅保存在本机的配置文件，例如 `config/catalog-preview.local.json`：
+
+```json
+{
+  "codeApi": {
+    "url": "https://your-code-service.example/code",
+    "method": "POST",
+    "headers": { "Authorization": "Bearer YOUR_SERVER_TOKEN" },
+    "codePath": "data.code",
+    "timeoutMs": 15000
+  },
+  "setupByApp": {
+    "wx336dcaf6a1ecf632": "./config/wx336dcaf6a1ecf632.setup.mjs"
+  }
+}
+```
+
+通过 `--config config/catalog-preview.local.json` 启动。`setupByApp` 的路径相对启动目录；目录文件中 `projectPath` 相对目录 JSON 所在目录。切换该本地配置后需重启服务。
+
+默认 POST 请求体为 `{"wxid":"所选账号","appid":"当前业务"}`。GET 模式将两项放入 URL 查询参数，保留已有参数。返回默认读取顶层 `code` 或 `data.code`；其他格式用 `codePath` 指定。真实接口格式未匹配前不能认为登录已打通。
+
+在工作台输入 wxid，刷新预览生效；也可在服务器配置中设置默认 `codeApi.wxid`。鉴权头和服务地址仅用于服务器调用，不发送到预览页面。业务自身会收到 code 并向自身后台换会话。
+
+业务缓存按 appid 隔离。若切换 wxid，应清理原业务登录缓存后重新预览，避免业务自身优先使用旧 token。code API 单独不能证明业务会话有效，因此默认 `checkSession` 返回失败，让业务重新登录。手机号授权、服务市场、支付、线上插件鉴权需要各自的真实能力；本接口提供登录 code，不把这些结果当作已授权。已有本地插件代码可独立导入。
+
+## 从 CSV 恢复包
+
+```bash
+python3 scripts/prepare-app-catalog.py config/app-catalog.local.csv \
+  --root /root/wxa/downloads/catalog --ca-file config/package-source-ca.pem --jobs 4
+node scripts/import-app-catalog.mjs /root/wxa/downloads/catalog /root/wxa/apps/catalog config/app-catalog.json
+```
+
+下载器支持断点续传和哈希记录；只解出代码包与当前 appid 的 pagesidx，不导入手机备份中的账号数据。使用下载源证书时先核对来源和指纹。本次来源证书 SHA-256：`0be7ac80150482dd337f049c60091bd8f4e57d032dcc628a2a21f805ef92772f`。
+
+用户提供的原始 CSV 保存在本机 `config/app-catalog.local.csv`，包含完整手机备份的下载链接，未提交到仓库。Git 中保留应用目录、版本与归档哈希。
+
+导入器按 appid、版本和 pagesidx 选择唯一主包，只导入声明的分包和插件。插件缓存可能位于 `general/` 或 `firstParty/`，缓存版本号与业务版本号不同；缓存文件自身不能独立证明插件的线上语义版本。旧 `page-frame.html` 的内联脚本转成模板入口执行，业务 JS 保持原样。
+
+按需加载由运行器自动完成。对 webpack 编译包，延迟入口回调保留原页面上下文，避免依赖分包到达后把 `Page()` 注册到其他页面。该适配保留 SDK 的 `require.async` 和模块缓存，不预加载整个应用。
+
+## 重跑验证
+
+```bash
+WXA_CHROME=/path/to/chrome WXA_CATALOG_URL=http://localhost:3000 node scripts/check-app-catalog.mjs
+WXA_CHROME=/path/to/chrome WXA_CATALOG_URL=http://localhost:3000 node scripts/check-app-catalog-ui.mjs
+```
+
+第一个脚本对每个主包/分包创建全新的浏览器上下文，经普通导航触发加载，核对执行集合和该包全部页面注册；无页面包调用原生注入。同时检查逻辑入口、模板、页面和缓存插件的 HTTP 地址。每个分包只导航首个非插件页面，未逐页面完成全部业务交互。缺少实际 code 和账号的流程不计作真实业务通过。
+
+通过 `WXA_APP_FILTER=appid` 限定重测应用，`WXA_CATALOG_OUTPUT` 指定输出目录；默认输出 `logs/catalog/apps/`。第二个脚本实际点击全部业务切换按钮，验证 appid/路径隔离以及开发者面板、WebSocket 和流量面板。检查脚本发现未支持、白屏或加载失败会以非零状态退出。
+
+微信小游戏使用 `game.js`、WAGame、Cocos/Unity 等协议，当前 App/Page 运行时尚未实现。列表保留这些业务并显示具体原因，不能用一个空壳页面冒充游戏已启动。逐项结果见仓库 `reports/catalog/`。

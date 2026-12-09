@@ -25,6 +25,7 @@ npx wxa-runner dev ./dist/dev/mp-weixin   # 原生小程序目录，或 uni-app 
 ## 文档
 
 - [快速开始](https://open-wxa.github.io/wxa-runner/getting-started)：安装、基础库和编译器
+- [多业务工作台与统一 code API](docs/app-catalog.md)：按 appid 切换发布包、配置登录接口和重跑加载巡检
 - [启动前准备（setup）](https://open-wxa.github.io/wxa-runner/setup)：跳过登录、mock 原生 API、拦截 `wx.request`
 - [借用开发者工具登录态](https://open-wxa.github.io/wxa-runner/devtools-login)：拿真实的 code 和手机号，调用服务市场，使用插件页面
 - [热更新](https://open-wxa.github.io/wxa-runner/hot-reload)

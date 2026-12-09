@@ -19,18 +19,23 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
   beforeAll(async () => {
     const source = createProject({
       'app.json': {
-        pages: [MAIN],
+        pages: [MAIN, 'queued/page'],
         subPackages: [{ root: 'part', name: 'detail-package', pages: ['pages/detail/detail'] }],
         workers: 'workers',
         plugins: { cached: { provider: PLUGIN, version: '1.0.0' } }
       },
       'app.js': 'App({});',
+      'queued/page.wxml': '<view id="queued">{{late}}</view>',
+      'queued/page.js': `const runtime={pending:[],O(result,chunks,callback){if(callback)this.pending.push(callback);else this.pending.splice(0).forEach(fn=>fn());}};
+        wx.__fixtureChunks__=wx.__fixtureChunks__||[];
+        wx.__fixtureChunks__.push=function(chunk){chunk[2](runtime);};
+        wx.__fixtureChunks__.push([[],{},r=>r.O(undefined,[1],()=>Page({data:{late:7}}))]);`,
       [MAIN + '.wxml']:
         '<view id="batch">{{batch}}</view><button id="load" bindtap="load">load</button><view id="value">{{value}}</view><button id="worker" bindtap="startWorker">worker</button><view id="reply">{{reply}}</view>',
       [MAIN + '.js']:
         `Page({data:{batch:'',value:''},onLoad(){wx.batchSetStorageSync([{key:'zero',value:0},{key:'false',value:false}]);this.setData({batch:JSON.stringify(wx.batchGetStorageSync(['zero','missing','false']))});},load(){require.async('../../part/value.js').then(value=>this.setData({value}));},auth(name){return new Promise(resolve=>wx[name]({complete:resolve}));},startWorker(){this.worker=wx.createWorker('workers/index.js');this.worker.onMessage(reply=>this.setData({reply:JSON.stringify(reply)}));this.worker.postMessage({value:21});},onUnload(){if(this.worker)this.worker.terminate();}});`,
       [DETAIL + '.wxml']: '<view id="detail">compiled detail</view>',
-      [DETAIL + '.js']: 'Page({});',
+      [DETAIL + '.js']: 'const value=require("../../../shared/value.js");globalThis.compiledShared=value;Page({data:{value}});',
       'part/value.js': 'module.exports="loaded from compiled subpackage";',
       'workers/index.js': "const twice=require('./twice.js');worker.onMessage(message=>worker.postMessage({value:twice(message.value)}));",
       'workers/twice.js': 'module.exports=value=>value*2;'
@@ -44,12 +49,12 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
         .filter(id => !id.startsWith('part/'))
         .map(id => builder.getModuleScript(id))
         .join('\n') +
-      `\nrequire('app.js');__wxRoute='${MAIN}';__wxRouteBegin=true;require('${MAIN}.js');`;
+      `\nrequire('app.js');__wxRoute='${MAIN}';__wxRouteBegin=true;__wxAppCurrentFile__='${MAIN}.js';require('${MAIN}.js');__wxRoute='queued/page';__wxRouteBegin=true;__wxAppCurrentFile__='queued/page.js';require('queued/page.js');`;
     const subScript =
       build.modules
         .filter(id => id.startsWith('part/'))
         .map(id => builder.getModuleScript(id))
-        .join('\n') + `\n__wxRoute='${DETAIL}';__wxRouteBegin=true;require('${DETAIL}.js');`;
+        .join('\n') + `\n__wxRoute='${DETAIL}';__wxRouteBegin=true;__wxAppCurrentFile__='${DETAIL}.js';require('${DETAIL}.js');`;
     const fragment = (page: string) =>
       `<script>document.dispatchEvent(new CustomEvent('generateFuncReady',{detail:{generateFunc:$gwx('./${page}.wxml')}}));</script>`;
     const config = {
@@ -69,13 +74,12 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
         '/app-wxss.js': build.pageFrame,
         '/workers.js': build.workerModules.map(id => builder.getModuleScript(id)).join('\n'),
         ['/' + MAIN + '.html']: fragment(MAIN),
+        '/queued/page.html': fragment('queued/page'),
         '/data.br': brotliCompressSync(Buffer.from('compressed package data'))
       }),
       'part.wxapkg': packWxvpkg({
-        '/part/app-service.js':
-          'define("part/needs-shared.js",function(require,module,exports){globalThis.compiledShared=require("../shared/value.js");});require("part/needs-shared.js");\n' +
-          subScript,
-        '/part/page-frame.js': 'globalThis.compiledFrameLoads=(globalThis.compiledFrameLoads||0)+1;',
+        '/part/app-service.js': subScript,
+        '/part/page-frame.html': '<script>globalThis.compiledFrameLoads=(globalThis.compiledFrameLoads||0)+1;</script>',
         ['/' + DETAIL + '.html']: fragment(DETAIL)
       }),
       'broken.wxapkg': packWxvpkg({
@@ -85,7 +89,7 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
       }),
       'shared.wxapkg': packWxvpkg({
         '/shared/app-service.js':
-          'globalThis.compiledSharedRuns=(globalThis.compiledSharedRuns||0)+1;define("shared/value.js",function(require,module,exports){module.exports=42;});',
+          'globalThis.compiledSharedRuns=(globalThis.compiledSharedRuns||0)+1;define("shared/value.js",function(require,module,exports){module.exports=42;});__wxRoute="shared/dependency";__wxRouteBegin=true;__wxAppCurrentFile__="shared/dependency.js";wx.__fixtureChunks__.push([[],{},r=>r.O()]);',
         '/shared/page-frame.js': ';'
       }),
       'plugin.wxapkg': plugin,
@@ -160,6 +164,8 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
     });
     const current = (await runner.page.evaluate(() => window.__wxa_test_api__.currentPage()))!;
     await expectText(runner.page.frame({ name: current.frameName })!, '#detail', 'compiled detail');
+    expect(await runner.page.evaluate(() => window.__wxa_test_api__.pageData())).toMatchObject({ value: 42 });
+    expect(await runner.page.frame({ name: current.frameName })!.evaluate(() => (window as any).compiledFrameLoads)).toBe(1);
     expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
   });
 
@@ -174,6 +180,22 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
         return { value: win.compiledShared, runs: win.compiledSharedRuns, loaded: [...win.__wxaCompiledLoaded] };
       })
     ).toMatchObject({ value: 42, runs: 1, loaded: expect.arrayContaining(['part/app-service.js', 'shared/app-service.js']) });
+    expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
+  });
+
+  it('webpack 延迟入口在另一个分包到达时仍注册到自己的页面，并保留调用页面上下文', async () => {
+    await runner.open('/');
+    expect(
+      await runner.page.evaluate(() => (window as any).__wxaHost.serviceWindow().__virtualDOM__.componentExists('queued/page'))
+    ).toBeFalsy();
+    await runner.page.evaluate(url => window.__wxa_test_api__.navigateTo(url), '/' + DETAIL);
+    expect(await runner.page.evaluate(() => window.__wxa_test_api__.pageData())).toMatchObject({ value: 42 });
+    expect(
+      await runner.page.evaluate(() => (window as any).__wxaHost.serviceWindow().__virtualDOM__.componentExists('queued/page'))
+    ).toBeTruthy();
+    await runner.page.evaluate(() => window.__wxa_test_api__.navigateTo('/queued/page'));
+    const current = (await runner.page.evaluate(() => window.__wxa_test_api__.currentPage()))!;
+    await expectText(runner.page.frame({ name: current.frameName })!, '#queued', '7');
     expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
   });
 

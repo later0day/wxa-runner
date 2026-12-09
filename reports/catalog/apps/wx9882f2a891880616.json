@@ -1,0 +1,368 @@
+{
+  "checkedAt": "2026-12-09T06:11:20.610Z",
+  "appid": "wx9882f2a891880616",
+  "name": "闲鱼",
+  "version": "86",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "pages/home/index",
+      "routes": 18,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 18,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-package-lib/app-service.js",
+        "sub-package-comp/app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-package-market/",
+      "target": "sub-package-market/pages/aoi/index",
+      "routes": 7,
+      "file": "sub-package-market/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-package-market/app-service.js",
+        "sub-package-lib/app-service.js",
+        "sub-package-comp/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-package-search/",
+      "target": "sub-package-search/pages/search/index",
+      "routes": 2,
+      "file": "sub-package-search/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-package-search/app-service.js",
+        "sub-package-lib/app-service.js",
+        "sub-package-comp/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-package-other/",
+      "target": "sub-package-other/pages/account-sync/index",
+      "routes": 5,
+      "file": "sub-package-other/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-package-other/app-service.js",
+        "sub-package-lib/app-service.js",
+        "sub-package-comp/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-package-im/",
+      "target": "sub-package-im/pages/chat-room/index",
+      "routes": 3,
+      "file": "sub-package-im/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-package-im/app-service.js",
+        "sub-package-lib/app-service.js",
+        "sub-package-comp/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "Cannot read properties of undefined (reading 'DataManager')",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-package-seller/",
+      "target": "sub-package-seller/pages/publisher/index",
+      "routes": 7,
+      "file": "sub-package-seller/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-package-seller/app-service.js",
+        "sub-package-lib/app-service.js",
+        "sub-package-comp/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/common/",
+      "target": "pages/common/login/index",
+      "routes": 5,
+      "file": "pages/common/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common/app-service.js",
+        "sub-package-lib/app-service.js",
+        "sub-package-comp/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-package-lib/",
+      "routes": 0,
+      "file": "sub-package-lib/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-package-lib/app-service.js",
+        "sub-package-comp/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-package-independent/",
+      "target": "sub-package-independent/pages/webview/index",
+      "routes": 1,
+      "file": "sub-package-independent/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-package-independent/app-service.js",
+        "sub-package-lib/app-service.js",
+        "sub-package-comp/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-package-comp/",
+      "target": "sub-package-comp/pages/placeholder/index",
+      "routes": 1,
+      "file": "sub-package-comp/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-package-comp/app-service.js",
+        "sub-package-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-package-pay/",
+      "target": "sub-package-pay/pages/payment-open/index",
+      "routes": 2,
+      "file": "sub-package-pay/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-package-pay/app-service.js",
+        "sub-package-lib/app-service.js",
+        "sub-package-comp/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "sub-package-share/",
+      "target": "sub-package-share/pages/share-fission/index",
+      "routes": 6,
+      "file": "sub-package-share/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "sub-package-share/app-service.js",
+        "sub-package-lib/app-service.js",
+        "sub-package-comp/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 57,
+    "subpackages": 11,
+    "serviceFiles": 12,
+    "frameFiles": 12,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "awscwx",
+        "provider": "wxd46b6e9c9b775a56",
+        "version": "1.0.14",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 1,
+      "path": "pages/home/index",
+      "query": {},
+      "frameName": "wxa-webview-1"
+    },
+    "loaded": [
+      "app-service.js",
+      "sub-package-comp/app-service.js",
+      "sub-package-lib/app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "手机\n极速回收\n闲置公益\n二次元\n捡漏\n闲鱼闲置群\n进群捡漏同城好物\n二次元专属群\n周边行情优先知\n猜你喜欢\n最新发布\n美妆小样\n自用数码\n稀缺潮玩\n划算轻奢",
+    "visibleMedia": 0,
+    "runtimeErrors": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 83,
+    "checked": 83,
+    "passed": 83,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T06:11:29.309Z",
+  "archiveSHA256": "f314490b509cea1149cc2fa4a76b5f2c151150f86568ac99c2b8a4118291a2c4",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

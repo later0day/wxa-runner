@@ -1,0 +1,165 @@
+{
+  "checkedAt": "2026-12-09T05:25:01.779Z",
+  "appid": "wx404dde55fb12df78",
+  "name": "绿泡泡短剧",
+  "version": "125",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "packages/skills/",
+      "routes": 0,
+      "file": "packages/skills/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packages/skills/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "routes": 3,
+      "file": "app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [
+        "pages/index/index",
+        "pages/feeds/feeds",
+        "pages/mine/mine"
+      ],
+      "loaded": [
+        "app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packages/sub-list/",
+      "target": "packages/sub-list/pages/combine/combine",
+      "routes": 6,
+      "file": "packages/sub-list/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [
+        "packages/sub-list/pages/combine/combine",
+        "packages/sub-list/pages/calendar/calendar",
+        "packages/sub-list/pages/recent/recent",
+        "packages/sub-list/pages/interaction/interaction",
+        "packages/sub-list/pages/continue/continue",
+        "packages/sub-list/pages/rank/rank"
+      ],
+      "loaded": [
+        "app-service.js",
+        "packages/sub-list/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packages/cruise/",
+      "target": "packages/cruise/pages/prizes/prizes",
+      "routes": 1,
+      "file": "packages/cruise/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [
+        "packages/cruise/pages/prizes/prizes"
+      ],
+      "loaded": [
+        "app-service.js",
+        "packages/cruise/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packages/functional/",
+      "target": "packages/functional/pages/search/search",
+      "routes": 2,
+      "file": "packages/functional/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [
+        "packages/functional/pages/search/search",
+        "packages/functional/pages/protocol/protocol"
+      ],
+      "loaded": [
+        "app-service.js",
+        "packages/functional/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 14,
+    "subpackages": 4,
+    "serviceFiles": 5,
+    "frameFiles": 5,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "playlet-plugin",
+        "provider": "wx94a6522b1d640c3b",
+        "version": "latest",
+        "cached": true
+      },
+      {
+        "alias": "chong-plugin",
+        "provider": "wxad3150031786d672",
+        "version": "latest",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 1,
+      "path": "pages/index/index",
+      "query": {},
+      "frameName": "wxa-webview-1"
+    },
+    "loaded": [
+      "app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "",
+    "visibleMedia": 0,
+    "runtimeErrors": [],
+    "pageErrors": []
+  },
+  "state": "startup-blank",
+  "http": {
+    "total": 28,
+    "checked": 28,
+    "passed": 28,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:25:08.363Z",
+  "archiveSHA256": "61bbe4f2065eb8877499995200a958c10d13fe0e24feab490521159189933feb",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

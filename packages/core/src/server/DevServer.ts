@@ -40,7 +40,8 @@ import { MiniProgram } from '../project/MiniProgram';
 import { ignoredStyleSources } from '../project/StyleMirror';
 import { MOCK_PREFIX, PROXY_PREFIX } from '../runtime/networkPanel';
 import type { AppInfo, DeviceProfile, ForwardConsole } from '../runtime/types';
-import { hostHtml } from './html';
+import { hostHtml, prefixRuntimePaths } from './html';
+import { codeApiRouter, CodeApiOptions } from './codeApi';
 import { AppSource, DEFAULT_DEVICE, routeApp } from './appRoutes';
 import { ignoreListSourceMap } from './ignoreList';
 import { ignoreConsoleHook, printBrowserReports } from './forwardConsole';
@@ -78,10 +79,15 @@ const RESERVED_PREFIXES = ['/__wxa__', '/__baselib__', '/__plugin__'];
  * 交给 routeApp 的路径；其余 /__wxa__ 路径（运行时、文件接口等）不用等构建。
  * 渲染层下只认 .html：页面里用相对路径请求的图片等资源要交给后面的静态资源路由，不能带上 withBuild 的 no-store
  */
-const APP_ROUTES = /^\/(?:__wxa__\/(?:appservice\.html|subcontext\.html|worker\.js|service-|page-|compiled-service\/|webview\/.+\.html$|plugin\/|module\/)|(?:.+\/)?__plugin__\/)/;
+const APP_ROUTES =
+  /^\/(?:__wxa__\/(?:appservice\.html|subcontext\.html|worker\.js|service-|page-|compiled-service\/|webview\/.+\.html$|plugin\/|module\/)|(?:.+\/)?__plugin__\/)/;
 
 export interface DevServerOptions {
   projectPath: string;
+  /** Public path used by CatalogServer; the upstream itself still listens at /. */
+  publicPath?: string;
+  codeApi?: CodeApiOptions;
+  trafficPanel?: boolean;
   /** 不传时从 3000 起找空闲的端口；指定的端口被占用时启动失败；传 0 使用随机端口 */
   port?: number;
   /** 监听地址，默认 localhost；0.0.0.0 或 :: 时局域网也能访问 */
@@ -155,6 +161,7 @@ export class DevServer {
   private readonly middlewares: DevServerMiddleware[];
 
   constructor(private readonly options: DevServerOptions) {
+    if (options.publicPath && !/^\/__apps__\/wx[\da-f]{16}$/.test(options.publicPath)) throw new Error('无效的应用预览路径');
     this.logger = options.logger || console;
     this.project = new MiniProgram(path.resolve(options.projectPath));
     for (const { plugin, files } of ignoredStyleSources(this.project, this.project.styleSetting)) {
@@ -177,9 +184,13 @@ export class DevServer {
     this.devtoolsLogin = (options.devtoolsLogin ?? options.realLogin) === true;
     this.ticketSource = this.devtoolsLogin ? developerTicketSource(this.project.projectPath, this.logger) : null;
     this.builder = fs.existsSync(path.join(this.project.root, 'wxa.compiled.json'))
-      ? new CompiledAppBuilder(this.project) : new AppBuilder(this.project, { wxmlTransform: extended.wxmlTransform });
-    this.plugins = new PluginStore(this.ticketSource && new WechatDevClient(this.project.appid, this.ticketSource), this.logger,
-      this.builder instanceof CompiledAppBuilder ? this.builder.localPlugins : []);
+      ? new CompiledAppBuilder(this.project)
+      : new AppBuilder(this.project, { wxmlTransform: extended.wxmlTransform });
+    this.plugins = new PluginStore(
+      this.ticketSource && new WechatDevClient(this.project.appid, this.ticketSource),
+      this.logger,
+      this.builder instanceof CompiledAppBuilder ? this.builder.localPlugins : []
+    );
     this.device = { ...DEFAULT_DEVICE, ...options.device };
     this.setupFile = resolveSetupFile(options.setup, this.project.projectPath);
     this.setupEnv = collectSetupEnv(process.env);
@@ -205,9 +216,11 @@ export class DevServer {
     // 先构建一次：编译错误在终端里立即可见
     try {
       const build = await this.builder.build();
-      this.logger.log(this.builder instanceof CompiledAppBuilder
-        ? `[wxa-runner] 已加载发布包：${build.pages.length} 个业务页面，${this.builder.localPlugins.length} 个本地插件，${build.durationMs}ms`
-        : `[wxa-runner] 编译完成：${build.pages.length} 个页面，${build.components.length} 个组件，${build.durationMs}ms`);
+      this.logger.log(
+        this.builder instanceof CompiledAppBuilder
+          ? `[wxa-runner] 已加载发布包：${build.pages.length} 个业务页面，${this.builder.localPlugins.length} 个本地插件，${build.durationMs}ms`
+          : `[wxa-runner] 编译完成：${build.pages.length} 个页面，${build.components.length} 个组件，${build.durationMs}ms`
+      );
     } catch (error) {
       this.logger.error(`[wxa-runner] 编译失败：\n${(error as Error).message}`);
     }
@@ -268,7 +281,7 @@ export class DevServer {
 
     app.get('/', (_req, res) => {
       noStore(res);
-      res.type('html').send(hostHtml());
+      res.type('html').send(prefixRuntimePaths(hostHtml(), this.options.publicPath));
     });
 
     app.get('/favicon.ico', (_req, res) => {
@@ -281,8 +294,9 @@ export class DevServer {
         appid: this.project.appid,
         baseLibVersion: this.baseLib.version,
         device: this.device,
-        trafficPanel: this.options.watch !== false,
+        trafficPanel: this.options.trafficPanel ?? this.options.watch !== false,
         devtoolsLogin: this.devtoolsLogin,
+        codeApiLogin: !!this.options.codeApi,
         forwardConsole: this.options.forwardConsole ?? false
       };
       try {
@@ -305,50 +319,72 @@ export class DevServer {
       try {
         res.type('js').send(await bundleSetup(this.setupFile));
       } catch (error) {
-        res.status(500).type('text').send((error as Error).message);
+        res
+          .status(500)
+          .type('text')
+          .send((error as Error).message);
       }
     });
 
     // 逻辑层、子上下文、渲染层的页面与代码，见 appRoutes.ts
-    app.get(APP_ROUTES, this.withBuild((build, req, res, next) => {
-      const response = routeApp(this.appSource(build), new URL(req.originalUrl, 'http://localhost'));
-      if (!response) return next();
-      res.status(response.status).type(response.type);
-      res.send(typeof response.body === 'string' ? response.body : Buffer.from(response.body.buffer, response.body.byteOffset, response.body.byteLength));
-    }));
+    app.get(
+      APP_ROUTES,
+      this.withBuild((build, req, res, next) => {
+        const response = routeApp(this.appSource(build), new URL(req.originalUrl, 'http://localhost'));
+        if (!response) return next();
+        res.status(response.status).type(response.type);
+        res.send(
+          typeof response.body === 'string'
+            ? response.body
+            : Buffer.from(response.body.buffer, response.body.byteOffset, response.body.byteLength)
+        );
+      })
+    );
 
     app.get('/__wxa__/runtime/frame.js.map', (_req, res, next) => {
       const file = path.join(this.runtimeDir(), 'frame.js.map');
       if (!fs.existsSync(file)) return next();
       res.type('json').send(ignoreConsoleHook(fs.readFileSync(file, 'utf8')));
     });
-    app.use('/__wxa__/runtime', express.static(this.runtimeDir(), {
-      cacheControl: false,
-      // Service Worker 默认只能接管自己所在目录下的页面，宿主页面在根路径
-      setHeaders: (res, file) => {
-        if (path.basename(file) === 'sw.js') res.setHeader('Service-Worker-Allowed', '/');
-      }
-    }));
+    app.use(
+      '/__wxa__/runtime',
+      express.static(this.runtimeDir(), {
+        cacheControl: false,
+        // Service Worker 默认只能接管自己所在目录下的页面，宿主页面在根路径
+        setHeaders: (res, file) => {
+          if (path.basename(file) === 'sw.js') res.setHeader('Service-Worker-Allowed', '/');
+        }
+      })
+    );
     // 基础库脚本加入 DevTools 的忽略列表，原始代码就是脚本本身（换个地址，免得和脚本混为一个文件）
     const sourceMaps = new Map<string, string>();
     app.get(/^\/__baselib__\/(.+\.js)\.map$/, (req, res, next) => {
       const file = path.resolve(this.baseLib.dir, req.params[0]);
       if (!file.startsWith(this.baseLib.dir + path.sep) || !fs.existsSync(file)) return next();
-      if (!sourceMaps.has(file)) sourceMaps.set(file, ignoreListSourceMap(fs.readFileSync(file, 'utf8'), `${path.basename(file)}?original`));
+      if (!sourceMaps.has(file))
+        sourceMaps.set(file, ignoreListSourceMap(fs.readFileSync(file, 'utf8'), `${path.basename(file)}?original`));
       res.type('json').send(sourceMaps.get(file));
     });
-    app.use('/__baselib__', express.static(this.baseLib.dir, {
-      maxAge: '1d',
-      setHeaders: (res, file) => {
-        if (file.endsWith('.js')) res.setHeader('SourceMap', `${path.basename(file)}.map`);
-      }
-    }));
+    app.use(
+      '/__baselib__',
+      express.static(this.baseLib.dir, {
+        maxAge: '1d',
+        setHeaders: (res, file) => {
+          if (file.endsWith('.js')) res.setHeader('SourceMap', `${path.basename(file)}.map`);
+        }
+      })
+    );
     // 用 app.use 而不是 app.all('…/*')：后者会先解码路径，见 handleProxy
     app.use(PROXY_PREFIX, express.raw({ type: () => true, limit: '100mb' }), handleProxy);
     // 被拦截的请求本该由 Service Worker 返回响应，到这里说明它没有生效
     app.use(MOCK_PREFIX, (_req, res) => {
-      res.status(503).type('text').send('这个请求已被拦截规则拦下，这里只用于在 Network 面板里显示它。'
-        + 'Service Worker 没有生效（如 DevTools 勾选了 Bypass for network），看不到拦截规则给出的响应');
+      res
+        .status(503)
+        .type('text')
+        .send(
+          '这个请求已被拦截规则拦下，这里只用于在 Network 面板里显示它。' +
+            'Service Worker 没有生效（如 DevTools 勾选了 Bypass for network），看不到拦截规则给出的响应'
+        );
     });
 
     // 每个浏览器会话一份 FileStore：刷新复用，不同的浏览器上下文（Playwright 的每个用例）互不可见。
@@ -357,7 +393,8 @@ export class DevServer {
       if (!/^[a-z0-9-]{1,80}$/i.test(session)) return null;
       let files = this.fileSessions.get(session);
       if (!files) {
-        files = new FileStore([`/__wxa__/usr/${session}`, `/__wxa__/tmp/${session}`]);
+        const prefix = this.options.publicPath || '';
+        files = new FileStore([`${prefix}/__wxa__/usr/${session}`, `${prefix}/__wxa__/tmp/${session}`]);
         this.fileSessions.set(session, files);
       }
       return files;
@@ -377,14 +414,16 @@ export class DevServer {
           if (/^[a-z]+:\/\//i.test(filePath) || /^\/__wxa__\/(tmp|usr)\//.test(filePath)) input = files.read(filePath);
           else {
             const plugin = /(?:^|\/)__plugin__\/([^/]+)(\/.+)$/.exec(filePath);
-            const local = this.builder instanceof CompiledAppBuilder ? this.builder.localPlugins.find(item => item.provider === plugin?.[1]) : null;
+            const local =
+              this.builder instanceof CompiledAppBuilder ? this.builder.localPlugins.find(item => item.provider === plugin?.[1]) : null;
             if (local && plugin) {
               const data = local.files.get(plugin[2]);
               if (!data) throw new Error(`插件内没有文件 ${filePath}`);
               input = data;
             } else {
               const file = path.resolve(root, filePath.replace(/^\/+/, ''));
-              if (!file.startsWith(root + path.sep) || !fs.realpathSync(file).startsWith(fs.realpathSync(root) + path.sep)) throw new Error('文件路径越界');
+              if (!file.startsWith(root + path.sep) || !fs.realpathSync(file).startsWith(fs.realpathSync(root) + path.sep))
+                throw new Error('文件路径越界');
               input = fs.readFileSync(file);
             }
           }
@@ -410,7 +449,7 @@ export class DevServer {
         res.status(400).type('text').send(`非法的会话标识 ${req.params.session}`);
         return;
       }
-      const filePath = `/__wxa__/tmp/${req.params.session}/${randomUUID()}.${type}`;
+      const filePath = `${this.options.publicPath || ''}/__wxa__/tmp/${req.params.session}/${randomUUID()}.${type}`;
       files.write(filePath, Buffer.isBuffer(req.body) ? req.body : Buffer.alloc(0));
       res.json({ url: `${req.protocol}://${req.get('host')}${filePath}` });
     });
@@ -426,7 +465,7 @@ export class DevServer {
 
     app.get<{ kind: string; session: string; 0: string }>('/__wxa__/:kind(usr|tmp)/:session/*', (req, res) => {
       const files = this.fileSessions.get(req.params.session);
-      const node = files?.stat(`/__wxa__/${req.params.kind}/${req.params.session}/` + req.params[0]);
+      const node = files?.stat(`${this.options.publicPath || ''}/__wxa__/${req.params.kind}/${req.params.session}/` + req.params[0]);
       if (!node || node.dir) {
         res.status(404).end();
         return;
@@ -455,13 +494,14 @@ export class DevServer {
       try {
         const files = this.fileSessions.get(req.params.session);
         if (!files) throw new Error('file not exist');
-        files.remove(`/__wxa__/tmp/${req.params.session}/` + req.params[0], { dir: false });
+        files.remove(`${this.options.publicPath || ''}/__wxa__/tmp/${req.params.session}/` + req.params[0], { dir: false });
         res.status(204).end();
       } catch {
         res.status(404).end();
       }
     });
 
+    if (this.options.codeApi) app.use('/__wxa__/api', codeApiRouter(this.project.appid, this.options.codeApi));
     if (this.ticketSource) app.use('/__wxa__/api', devtoolsLoginRouter(this.project.appid, this.ticketSource));
 
     // 渲染层页面路径下的相对资源（如 ../../images/a.png）
@@ -494,6 +534,7 @@ export class DevServer {
   /** 需要构建结果的路由；构建失败时返回错误文本 */
   private appSource(build: AppBuild): AppSource {
     return {
+      publicPath: this.options.publicPath,
       build,
       moduleScript: id => this.builder.getModuleScript(id),
       baseLib: { version: this.baseLib.version, hasWorker: fs.existsSync(path.join(this.baseLib.dir, 'WAWorker.js')) },
@@ -512,7 +553,10 @@ export class DevServer {
       try {
         build = await this.currentBuild();
       } catch (error) {
-        res.status(500).type('text').send((error as Error).message);
+        res
+          .status(500)
+          .type('text')
+          .send((error as Error).message);
         return;
       }
       try {
@@ -526,7 +570,6 @@ export class DevServer {
   private runtimeDir(): string {
     return findRuntimeDir(this.options.runtimeDir);
   }
-
 
   /** 只在监听文件变化时打开基础库的热更新开关，跑测试（watch: false）时运行环境与真机一致 */
   private get hotEnabled(): boolean {
@@ -575,7 +618,10 @@ export class DevServer {
 
 const DEFAULT_PORT = 3000;
 /** 监听所有地址时，本机访问用的地址：0.0.0.0 只监听 IPv4，localhost 可能解析到 IPv6 的 ::1 */
-export const LOCAL_HOST_OF_ANY_ADDRESS = new Map([['0.0.0.0', '127.0.0.1'], ['::', 'localhost']]);
+export const LOCAL_HOST_OF_ANY_ADDRESS = new Map([
+  ['0.0.0.0', '127.0.0.1'],
+  ['::', 'localhost']
+]);
 
 /** 开始监听，返回实际的端口。没指定端口时从 3000 起往后找空闲的，换了端口在终端提示 */
 export async function listen(server: http.Server, port: number | undefined, host: string, logger: Pick<Console, 'warn'>): Promise<number> {
@@ -625,7 +671,7 @@ function assertMountPath(mountPath: string): void {
   if (!literal || reserved) {
     throw new Error(
       `中间件路径 ${String(mountPath)} 不可用：要以 / 开头，只含字母、数字和 _ . ~ -（不支持通配符和参数），不能是 /，` +
-      `也不能用 wxa-runner 保留的前缀 ${RESERVED_PREFIXES.join('、')}（不区分大小写）`
+        `也不能用 wxa-runner 保留的前缀 ${RESERVED_PREFIXES.join('、')}（不区分大小写）`
     );
   }
 }

@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-12-09T06:17:59.063575+00:00",
+  "publicUrl": "http://localhost:3000/",
+  "version": "0.11.0",
+  "baseLib": "3.18.2",
+  "regression": {
+    "files": 90,
+    "passed": 1127,
+    "failed": 0,
+    "skipped": 0
+  },
+  "loading": {
+    "apps": 39,
+    "imported": 35,
+    "games": 4,
+    "pages": 7850,
+    "startupVisible": 29,
+    "startupBlank": 6,
+    "packages": 1512,
+    "passed": 1399,
+    "allPackagesPassed": 15,
+    "http": 11028,
+    "httpPassed": 11028
+  },
+  "uiSwitches": {
+    "checked": 39,
+    "passed": 39,
+    "scope": "35 app previews and 4 explicit unsupported game states; not 39 successful business E2Es"
+  },
+  "realCodeApi": "pending configuration",
+  "runtimeSHA256": {
+    "host.js": "7c8b2f544770d8228c3ba22df5bf80c28a034f4ac45bfd728497eb21becd639b",
+    "frame.js": "3ce69acf030e76fbbf81e0adfadbec7a855fe5a0794945d0375e8c6ad2c0d7ff",
+    "worker.js": "6ad7ac2add419655a01e7f10ffbb77422952ded70e78c9396a4aee7db6825a75"
+  },
+  "service": {
+    "name": "wxa-miniapp-preview.service",
+    "active": "active",
+    "enabled": "enabled"
+  }
+}

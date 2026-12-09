@@ -1,3 +1,4 @@
+import { appUrl } from '../../appUrl';
 /**
  * 其余 API：开放接口 Mock、剪贴板等
  *
@@ -10,6 +11,7 @@ import { saveTempFile } from './tempFiles';
 
 export interface MiscApiOptions {
   devtoolsLogin?: boolean;
+  codeApiLogin?: boolean;
   /** 发布包连接真实业务后台时关闭假 code；setup/mock 仍可接入自己的 code 来源。 */
   mockLogin?: boolean;
   /** 新版基础库将 wx.checkSession 映射为原生 refreshSession。 */
@@ -27,7 +29,7 @@ const SERVICE_MARKET = 'webapi_servicemarket_jsapi_comm';
 
 export function createMiscApis(appid: string, options?: MiscApiOptions): Record<string, ApiHandler> {
   const checkSession: ApiHandler = (_args, { api }) =>
-    options?.mockLogin === false && !options.devtoolsLogin ? fail(api, '发布包预览尚未建立登录会话') : ok(api);
+    options?.codeApiLogin || (options?.mockLogin === false && !options.devtoolsLogin) ? fail(api, '发布包预览尚未建立登录会话') : ok(api);
   /** 经开发服务器借开发者工具的登录态向微信取结果 */
   const viaDevtools = async (api: string, url: string, json?: object) => {
     try {
@@ -98,17 +100,24 @@ export function createMiscApis(appid: string, options?: MiscApiOptions): Record<
       : {}),
 
     // 向微信取不到时明确返回 fail，不退回假数据：配置或登录态的问题要让开发者马上发现
-    login: options?.devtoolsLogin
-      ? async (_args, { api }) => ok(api, { code: (await viaDevtools(api, '/__wxa__/api/login')).code })
-      : (_args, { api }) =>
-          options?.mockLogin === false
-            ? fail(api, '未配置真实 code 来源，发布包预览不使用模拟登录 code；可通过 setup 覆盖 login')
-            : ok(api, { code: `wxa_mock_code_${Date.now().toString(36)}` }),
+    login: options?.codeApiLogin
+      ? async (_args, { api }) =>
+          ok(api, {
+            code: (await postDevServer('/__wxa__/api/code-login', { wxid: localStorage.getItem('wxa:code-api:wxid') || undefined })).code
+          })
+      : options?.devtoolsLogin
+        ? async (_args, { api }) => ok(api, { code: (await viaDevtools(api, '/__wxa__/api/login')).code })
+        : (_args, { api }) =>
+            options?.mockLogin === false
+              ? fail(api, '未配置真实 code 来源，发布包预览不使用模拟登录 code；可通过 setup 覆盖 login')
+              : ok(api, { code: `wxa_mock_code_${Date.now().toString(36)}` }),
     // 基础库只从 JSON.parse(data) 里取手机号的 code
     getPhoneNumber: options?.devtoolsLogin
       ? async (_args, { api }) => ok(api, await viaDevtools(api, '/__wxa__/api/phone-number'))
-      : (_args, { api }) =>
-          ok(api, { data: JSON.stringify({ code: `mock_phone_code_${Date.now()}` }), encryptedData: 'mock_encrypted', iv: 'mock_iv' }),
+      : options?.codeApiLogin
+        ? (_args, { api }) => fail(api, '登录 code API 不提供手机号授权，请接入真实手机号授权来源')
+        : (_args, { api }) =>
+            ok(api, { data: JSON.stringify({ code: `mock_phone_code_${Date.now()}` }), encryptedData: 'mock_encrypted', iv: 'mock_iv' }),
     checkSession,
     refreshSession: (args, context) =>
       Promise.resolve((options?.checkSession ?? checkSession)(args, { ...context, api: 'checkSession' })).then(result =>
@@ -169,7 +178,7 @@ async function postDevServer(url: string, json?: object): Promise<Record<string,
   const init: RequestInit = json
     ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(json) }
     : { method: 'POST' };
-  const response = await fetch(url, init);
+  const response = await fetch(appUrl(url), init);
   const body = await response.json().catch(() => null);
   if (!response.ok || !body) throw new Error(body?.error || `开发服务器返回 HTTP ${response.status}`);
   return body;

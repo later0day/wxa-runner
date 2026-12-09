@@ -1,0 +1,3096 @@
+{
+  "checkedAt": "2026-12-09T05:23:03.284Z",
+  "appid": "wx336dcaf6a1ecf632",
+  "name": "同程旅行",
+  "version": "965",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "page/home/index/index",
+      "routes": 18,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 18,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/agent/agentSearch/skills/",
+      "routes": 0,
+      "file": "page/agent/agentSearch/skills/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/agent/agentSearch/skills/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/AC/",
+      "target": "page/AC/sign/msindex/msindex",
+      "routes": 19,
+      "file": "page/AC/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 19,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/AC/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/activetemplate/",
+      "target": "page/activetemplate/commonIndex/commonIndex",
+      "routes": 33,
+      "file": "page/activetemplate/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 33,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/activetemplate/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/agent/agentFlight/skills/",
+      "routes": 0,
+      "file": "page/agent/agentFlight/skills/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/agent/agentFlight/skills/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/agent/agentSearch/pages/",
+      "target": "page/agent/agentSearch/pages/order-list/index",
+      "routes": 4,
+      "file": "page/agent/agentSearch/pages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/agent/agentSearch/pages/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/agent/agentHotel/skills/",
+      "routes": 0,
+      "file": "page/agent/agentHotel/skills/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:fail Uncaught Error: module 'page/agent/agentHotel/skills/hotel/apis/getHotelDetail.js' is not defined, require args is '../../../hotel/apis/getHotelDetail'"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "module 'page/agent/agentHotel/skills/hotel/apis/getHotelDetail.js' is not defined, require args is '../../../hotel/apis/getHotelDetail'"
+      ],
+      "missingModuleDefinitions": {
+        "page/agent/agentHotel/skills/hotel/apis/getHotelDetail.js": []
+      }
+    },
+    {
+      "root": "page/agent/agentFlight/pages/",
+      "target": "page/agent/agentFlight/pages/book15/index",
+      "routes": 6,
+      "file": "page/agent/agentFlight/pages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/agent/agentFlight/pages/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/agent/agentHotel/pages/",
+      "target": "page/agent/agentHotel/pages/hotel-list/index",
+      "routes": 6,
+      "file": "page/agent/agentHotel/pages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/agent/agentHotel/pages/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/agent/agentTrain/skills/",
+      "routes": 0,
+      "file": "page/agent/agentTrain/skills/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/agent/agentTrain/skills/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/agent/agentTrain/pages/",
+      "target": "page/agent/agentTrain/pages/concat-list/index",
+      "routes": 8,
+      "file": "page/agent/agentTrain/pages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/agent/agentTrain/pages/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/agent/agentTravel/skills/",
+      "routes": 0,
+      "file": "page/agent/agentTravel/skills/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/agent/agentTravel/skills/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/agent/agentTravel/pages/",
+      "target": "page/agent/agentTravel/pages/plan-list/index",
+      "routes": 2,
+      "file": "page/agent/agentTravel/pages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/agent/agentTravel/pages/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/bus/",
+      "target": "page/bus/webapp/fullList/fullList",
+      "routes": 13,
+      "file": "page/bus/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 13,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/bus/app-service.js",
+        "page/newbus/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/common/",
+      "target": "page/common/realname/index",
+      "routes": 7,
+      "file": "page/common/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/common/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/flight/views/",
+      "target": "page/flight/views/book1/book1",
+      "routes": 3,
+      "file": "page/flight/views/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/flight/views/app-service.js",
+        "page/flight/sky/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/flight/previews/",
+      "target": "page/flight/previews/views/vbook2/vbook2",
+      "routes": 4,
+      "file": "page/flight/previews/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/flight/previews/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/flight/sky/",
+      "target": "page/flight/sky/pages/frbook1/frbook1",
+      "routes": 6,
+      "file": "page/flight/sky/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/flight/sky/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/flight/asyncpkgs/pkgc/app-service.js",
+        "page/flightcommon/async/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/flight/order/",
+      "target": "page/flight/order/views/nbook2/nbook2",
+      "routes": 12,
+      "file": "page/flight/order/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 12,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/flight/order/app-service.js",
+        "page/flight/previews/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/flight/pay/",
+      "target": "page/flight/pay/views/book2_5/book2_5",
+      "routes": 5,
+      "file": "page/flight/pay/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/flight/pay/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/flight/asyncpkgs/pkgc/app-service.js",
+        "page/flight/order/app-service.js",
+        "page/flight/previews/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/flight/asyncpkgs/pkga/",
+      "target": "page/flight/asyncpkgs/pkga/pages/index",
+      "routes": 1,
+      "file": "page/flight/asyncpkgs/pkga/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [
+        "page/flight/asyncpkgs/pkga/pages/index"
+      ],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/flight/asyncpkgs/pkga/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'setChanges')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/flight/asyncpkgs/pkgc/",
+      "target": "page/flight/asyncpkgs/pkgc/pages/index",
+      "routes": 1,
+      "file": "page/flight/asyncpkgs/pkgc/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [
+        "page/flight/asyncpkgs/pkgc/pages/index"
+      ],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/flight/asyncpkgs/pkgc/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'setChanges')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/flightcommon/components/business/pages/",
+      "target": "page/flightcommon/components/business/pages/cashier/cashier",
+      "routes": 2,
+      "file": "page/flightcommon/components/business/pages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/flightcommon/components/business/pages/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/flightcommon/async/",
+      "target": "page/flightcommon/async/pages/index/index",
+      "routes": 6,
+      "file": "page/flightcommon/async/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 5,
+      "missingRegistrations": [
+        "page/flightcommon/async/pages/index/index"
+      ],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/flightcommon/async/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'setChanges')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/flightcommonPages/",
+      "target": "page/flightcommonPages/pages/giftlist/giftlist",
+      "routes": 8,
+      "file": "page/flightcommonPages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/flightcommonPages/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/flightcommon/hometab/",
+      "target": "page/flightcommon/hometab/pages/index/index",
+      "routes": 1,
+      "file": "page/flightcommon/hometab/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [
+        "page/flightcommon/hometab/pages/index/index"
+      ],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/flightcommon/hometab/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'setChanges')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/subPackages/pub/",
+      "target": "page/home/subPackages/pub/verify/student",
+      "routes": 3,
+      "file": "page/home/subPackages/pub/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/subPackages/pub/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/miniTransit/",
+      "target": "page/home/miniTransit/miniTransit",
+      "routes": 2,
+      "file": "page/home/miniTransit/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/miniTransit/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/subPackages/finger/",
+      "target": "page/home/subPackages/finger/index",
+      "routes": 4,
+      "file": "page/home/subPackages/finger/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/subPackages/businessCard/",
+      "target": "page/home/subPackages/businessCard/pages/index/index",
+      "routes": 2,
+      "file": "page/home/subPackages/businessCard/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/subPackages/businessCard/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/subPackages/care/",
+      "target": "page/home/subPackages/care/home/index",
+      "routes": 1,
+      "file": "page/home/subPackages/care/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/subPackages/care/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/subPackages/wxinvoice/",
+      "target": "page/home/subPackages/wxinvoice/wxinvoice",
+      "routes": 1,
+      "file": "page/home/subPackages/wxinvoice/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/subPackages/wxinvoice/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/subPackages/mall/",
+      "target": "page/home/subPackages/mall/pages/index/index",
+      "routes": 2,
+      "file": "page/home/subPackages/mall/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/mallstore/",
+      "target": "page/home/mallstore/shop/index",
+      "routes": 3,
+      "file": "page/home/mallstore/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/mallstore/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/my/",
+      "target": "page/home/my/my",
+      "routes": 1,
+      "file": "page/home/my/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/my/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/mallhome/",
+      "target": "page/home/mallhome/mall",
+      "routes": 1,
+      "file": "page/home/mallhome/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/mallhome/app-service.js",
+        "page/home/mallassist/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/home/mallstore/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/mallassist/",
+      "target": "page/home/mallassist/mallproduct/productdetail",
+      "routes": 3,
+      "file": "page/home/mallassist/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/mallassist/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/mallshop/",
+      "target": "page/home/mallshop/store/index",
+      "routes": 2,
+      "file": "page/home/mallshop/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/mallshop/app-service.js",
+        "page/home/mallassist/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/ordernew/",
+      "target": "page/home/ordernew/order",
+      "routes": 15,
+      "file": "page/home/ordernew/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 15,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/ordernew/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/home/news/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "get unionid fail"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/feedback/",
+      "target": "page/home/feedback/more",
+      "routes": 1,
+      "file": "page/home/feedback/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/feedback/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/news/",
+      "target": "page/home/news/index/index",
+      "routes": 7,
+      "file": "page/home/news/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/news/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/home/subPackages/gift/",
+      "target": "page/home/subPackages/gift/pages/giftList/giftList",
+      "routes": 1,
+      "file": "page/home/subPackages/gift/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/home/subPackages/gift/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/inlandnew/customerservice/",
+      "target": "page/hotel/pages/inlandnew/customerservice/index",
+      "routes": 1,
+      "file": "page/hotel/pages/inlandnew/customerservice/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/inlandnew/customerservice/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/inlandnew/vitalviews/newlistfuture/",
+      "target": "page/hotel/pages/inlandnew/vitalviews/newlistfuture/index",
+      "routes": 1,
+      "file": "page/hotel/pages/inlandnew/vitalviews/newlistfuture/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/inlandnew/vitalviews/newlistfuture/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/common/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/transform/",
+      "target": "page/hotel/pages/transform/index",
+      "routes": 1,
+      "file": "page/hotel/pages/transform/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/transform/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/asyncmod/",
+      "target": "page/hotel/asyncmod/index",
+      "routes": 1,
+      "file": "page/hotel/asyncmod/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/webcore/",
+      "target": "page/hotel/pages/webcore/commentvideo-upload/index",
+      "routes": 4,
+      "file": "page/hotel/pages/webcore/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/webcore/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/webview/",
+      "target": "page/hotel/pages/webview/commentvideo-upload/index",
+      "routes": 2,
+      "file": "page/hotel/pages/webview/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/webview/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/webcore/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/pay/",
+      "target": "page/hotel/pages/pay/index",
+      "routes": 1,
+      "file": "page/hotel/pages/pay/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/pay/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/map/",
+      "target": "page/hotel/pages/map/map",
+      "routes": 1,
+      "file": "page/hotel/pages/map/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/map/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/common/",
+      "target": "page/hotel/pages/common/hotel-city-selector/index",
+      "routes": 2,
+      "file": "page/hotel/pages/common/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/common/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/sugs/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/sug/",
+      "target": "page/hotel/pages/sky/sug/city-selector/index",
+      "routes": 2,
+      "file": "page/hotel/pages/sky/sug/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/sug/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/sugs/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/sugs/",
+      "target": "page/hotel/pages/sky/sugs/index",
+      "routes": 1,
+      "file": "page/hotel/pages/sky/sugs/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/sugs/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/inlandnew/vitalviews/newlist/",
+      "target": "page/hotel/pages/inlandnew/vitalviews/newlist/index",
+      "routes": 2,
+      "file": "page/hotel/pages/inlandnew/vitalviews/newlist/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/inlandnew/vitalviews/newlist/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/common/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/list/",
+      "target": "page/hotel/pages/sky/list/index",
+      "routes": 2,
+      "file": "page/hotel/pages/sky/list/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js",
+        "page/hotel/pages/sky/detail/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/listmap/",
+      "target": "page/hotel/pages/sky/listmap/index",
+      "routes": 1,
+      "file": "page/hotel/pages/sky/listmap/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/listmap/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/listmapv2/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/commonlist/",
+      "target": "page/hotel/pages/sky/commonlist/index",
+      "routes": 1,
+      "file": "page/hotel/pages/sky/commonlist/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/listmapv2/",
+      "target": "page/hotel/pages/sky/listmapv2/index",
+      "routes": 1,
+      "file": "page/hotel/pages/sky/listmapv2/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/listmapv2/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/myhotel/",
+      "target": "page/hotel/pages/sky/myhotel/index",
+      "routes": 8,
+      "file": "page/hotel/pages/sky/myhotel/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/myhotel/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/detail/",
+      "target": "page/hotel/pages/sky/detail/index",
+      "routes": 2,
+      "file": "page/hotel/pages/sky/detail/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/detail/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/booking-cart/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/brand-filter/",
+      "target": "page/hotel/pages/sky/brand-filter/index",
+      "routes": 1,
+      "file": "page/hotel/pages/sky/brand-filter/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/brand-filter/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/inlandnew/vitalviews/newlistmap/",
+      "target": "page/hotel/pages/inlandnew/vitalviews/newlistmap/index",
+      "routes": 1,
+      "file": "page/hotel/pages/inlandnew/vitalviews/newlistmap/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/inlandnew/vitalviews/newlistmap/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/listmapv2/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/inlandnew/vitalviews/list/",
+      "target": "page/hotel/pages/inlandnew/vitalviews/list/index",
+      "routes": 1,
+      "file": "page/hotel/pages/inlandnew/vitalviews/list/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/inlandnew/vitalviews/list/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/common/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/inlandnew/vitalviews/detail/",
+      "target": "page/hotel/pages/inlandnew/vitalviews/detail/index",
+      "routes": 3,
+      "file": "page/hotel/pages/inlandnew/vitalviews/detail/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/inlandnew/vitalviews/detail/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/detail/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/inlandnew/booking/",
+      "target": "page/hotel/pages/inlandnew/booking/index",
+      "routes": 10,
+      "file": "page/hotel/pages/inlandnew/booking/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 10,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/inlandnew/booking/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/booking/",
+      "target": "page/hotel/pages/sky/booking/index",
+      "routes": 1,
+      "file": "page/hotel/pages/sky/booking/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/booking/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/booking-cart/",
+      "target": "page/hotel/pages/sky/booking-cart/index",
+      "routes": 1,
+      "file": "page/hotel/pages/sky/booking-cart/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/booking-cart/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/inland/",
+      "target": "page/hotel/pages/inland/detail/index",
+      "routes": 17,
+      "file": "page/hotel/pages/inland/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 17,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/inland/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/detail/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/promotions/",
+      "target": "page/hotel/pages/promotions/allhotelcross/index",
+      "routes": 4,
+      "file": "page/hotel/pages/promotions/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/promotions/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/outland/",
+      "target": "page/hotel/pages/outland/list/index",
+      "routes": 3,
+      "file": "page/hotel/pages/outland/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/outland/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/feifang/",
+      "target": "page/hotel/pages/feifang/share/index",
+      "routes": 1,
+      "file": "page/hotel/pages/feifang/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/feifang/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sweepcode/",
+      "target": "page/hotel/pages/sweepcode/sweepcode/index",
+      "routes": 3,
+      "file": "page/hotel/pages/sweepcode/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sweepcode/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/orderpages/",
+      "target": "page/hotel/pages/sky/orderpages/invoice-history/index",
+      "routes": 2,
+      "file": "page/hotel/pages/sky/orderpages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/orderpages/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/orderdetail/",
+      "target": "page/hotel/pages/sky/orderdetail/index",
+      "routes": 5,
+      "file": "page/hotel/pages/sky/orderdetail/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/orderdetail/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/orderresult/",
+      "target": "page/hotel/pages/sky/orderresult/index",
+      "routes": 2,
+      "file": "page/hotel/pages/sky/orderresult/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/orderresult/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/orderwaiting/",
+      "target": "page/hotel/pages/sky/orderwaiting/booking/index",
+      "routes": 3,
+      "file": "page/hotel/pages/sky/orderwaiting/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/orderwaiting/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/aiassistant/",
+      "target": "page/hotel/pages/sky/aiassistant/index",
+      "routes": 1,
+      "file": "page/hotel/pages/sky/aiassistant/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/aiassistant/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/ai/",
+      "target": "page/hotel/pages/sky/ai/image-preview/index",
+      "routes": 2,
+      "file": "page/hotel/pages/sky/ai/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/ai/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/privatelist/",
+      "target": "page/hotel/pages/sky/privatelist/index",
+      "routes": 1,
+      "file": "page/hotel/pages/sky/privatelist/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/privatelist/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/hotel/pages/sky/hotel-list-sse/",
+      "target": "page/hotel/pages/sky/hotel-list-sse/index",
+      "routes": 1,
+      "file": "page/hotel/pages/sky/hotel-list-sse/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught Error: module 'page/config/common/agent-handoff.js' is not defined, require args is '../../../../config/common/agent-handoff.js'\n    at onError (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3616:57",
+      "missingModuleDefinitions": {
+        "page/config/common/agent-handoff.js": []
+      }
+    },
+    {
+      "root": "page/hotel/pages/sky/interestmap/",
+      "target": "page/hotel/pages/sky/interestmap/index",
+      "routes": 1,
+      "file": "page/hotel/pages/sky/interestmap/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/hotel/pages/sky/interestmap/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/hotel/asyncmod/app-service.js",
+        "page/hotel/pages/sky/list/app-service.js",
+        "page/hotel/pages/sky/commonlist/app-service.js",
+        "page/hotel/pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/iflight/flightList/",
+      "target": "page/iflight/flightList/pages/book1/book1",
+      "routes": 4,
+      "file": "page/iflight/flightList/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/iflight/flightList/app-service.js",
+        "page/iflight/productList/app-service.js",
+        "page/iflight/bookSkyline/app-service.js",
+        "page/iflight/views/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/flightcommon/async/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/iflight/productList/",
+      "target": "page/iflight/productList/book15/index",
+      "routes": 1,
+      "file": "page/iflight/productList/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/iflight/productList/app-service.js",
+        "page/iflight/flightList/app-service.js",
+        "page/iflight/views/app-service.js",
+        "page/iflight/bookSkyline/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/flightcommon/async/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/iflight/views/",
+      "target": "page/iflight/views/book15/book15",
+      "routes": 12,
+      "file": "page/iflight/views/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 12,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/iflight/views/app-service.js",
+        "page/iflight/flightList/app-service.js",
+        "page/iflight/productList/app-service.js",
+        "page/iflight/bookSkyline/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/flightcommon/async/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/iflight/bookSkyline/",
+      "target": "page/iflight/bookSkyline/pages/book2/index",
+      "routes": 6,
+      "file": "page/iflight/bookSkyline/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/iflight/bookSkyline/app-service.js",
+        "page/iflight/flightList/app-service.js",
+        "page/iflight/productList/app-service.js",
+        "page/iflight/views/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/flightcommon/async/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/iflight/auxPaySkyline/",
+      "target": "page/iflight/auxPaySkyline/pages/book25/index",
+      "routes": 1,
+      "file": "page/iflight/auxPaySkyline/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/iflight/auxPaySkyline/app-service.js",
+        "page/iflight/bookSkyline/app-service.js",
+        "page/iflight/flightList/app-service.js",
+        "page/iflight/productList/app-service.js",
+        "page/iflight/views/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/flightcommon/async/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/independent/",
+      "target": "page/independent/index/index",
+      "routes": 6,
+      "file": "page/independent/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/independent/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/intercity/page/",
+      "target": "page/intercity/page/intercitycar/index/index",
+      "routes": 4,
+      "file": "page/intercity/page/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/intercity/page/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/intercity/pay/",
+      "target": "page/intercity/pay/paying/paying",
+      "routes": 1,
+      "file": "page/intercity/pay/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/intercity/pay/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/live/",
+      "target": "page/live/list/list",
+      "routes": 1,
+      "file": "page/live/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/live/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/marketing/aeView/",
+      "target": "page/marketing/aeView/rta/index",
+      "routes": 1,
+      "file": "page/marketing/aeView/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/marketing/aeView/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/wisdomsky/",
+      "target": "page/mergeTrain/wisdomsky/views/tb/book15/book15",
+      "routes": 3,
+      "file": "page/mergeTrain/wisdomsky/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/wisdomsky/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/webapp/",
+      "target": "page/mergeTrain/webapp/list/list",
+      "routes": 19,
+      "file": "page/mergeTrain/webapp/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 19,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/webapp/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/mergeTrain/preload/app-service.js",
+        "page/mergeTrain/wisdomcomponets/app-service.js",
+        "page/flightcommon/async/app-service.js",
+        "page/mergeTrain/subtrain/app-service.js",
+        "page/mergeTrain/detail/app-service.js",
+        "page/mergeTrain/wisdomnew/book/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/detail/",
+      "target": "page/mergeTrain/detail/detail",
+      "routes": 1,
+      "file": "page/mergeTrain/detail/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/detail/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/flightcommon/async/app-service.js",
+        "page/mergeTrain/subtrain/app-service.js",
+        "page/mergeTrain/preload/app-service.js",
+        "page/mergeTrain/subBook/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/baodi/",
+      "target": "page/mergeTrain/baodi/grabBaodiPlan/grabBaodiPlan",
+      "routes": 4,
+      "file": "page/mergeTrain/baodi/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/baodi/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/mergeTrain/webapp/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/subBook/",
+      "target": "page/mergeTrain/subBook/index/index",
+      "routes": 1,
+      "file": "page/mergeTrain/subBook/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/subBook/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/subGrab/",
+      "target": "page/mergeTrain/subGrab/grab/book/book",
+      "routes": 2,
+      "file": "page/mergeTrain/subGrab/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught Error: module 'page/mergeTrain/mergeTraincommon/script/tUtil.js' is not defined, require args is '../../../mergeTraincommon/script/tUtil'\n    at onError (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx336dcaf6a1ecf632/__wxa__/runtime/host.js:3616:57",
+      "missingModuleDefinitions": {
+        "page/mergeTrain/mergeTraincommon/script/tUtil.js": []
+      }
+    },
+    {
+      "root": "page/mergeTrain/skyline/grab/",
+      "target": "page/mergeTrain/skyline/grab/book/book",
+      "routes": 4,
+      "file": "page/mergeTrain/skyline/grab/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/skyline/grab/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/mergeTrain/webapp/app-service.js",
+        "page/mergeTrain/subtrain/app-service.js",
+        "page/mergeTrain/preload/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/skyline/guarantee/",
+      "target": "page/mergeTrain/skyline/guarantee/guaranteeBook/guaranteeBook",
+      "routes": 2,
+      "file": "page/mergeTrain/skyline/guarantee/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/skyline/guarantee/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/mergeTrain/webapp/app-service.js",
+        "page/mergeTrain/subtrain/app-service.js",
+        "page/mergeTrain/preload/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "NO_DATA"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/wisdomcomponets/",
+      "target": "page/mergeTrain/wisdomcomponets/index/index",
+      "routes": 1,
+      "file": "page/mergeTrain/wisdomcomponets/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/wisdomcomponets/app-service.js",
+        "page/mergeTrain/preload/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/newpassenger/",
+      "target": "page/mergeTrain/newpassenger/detail/detail",
+      "routes": 4,
+      "file": "page/mergeTrain/newpassenger/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/newpassenger/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/12306/",
+      "target": "page/mergeTrain/12306/login/login",
+      "routes": 3,
+      "file": "page/mergeTrain/12306/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/12306/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/activity/",
+      "target": "page/mergeTrain/activity/20180416helpGrab/index",
+      "routes": 3,
+      "file": "page/mergeTrain/activity/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/activity/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/flightcommon/async/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/preload/",
+      "target": "page/mergeTrain/preload/list/list",
+      "routes": 2,
+      "file": "page/mergeTrain/preload/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/preload/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/mergeTrain/wisdomcomponets/app-service.js",
+        "page/flightcommon/async/app-service.js",
+        "page/mergeTrain/subtrain/app-service.js",
+        "page/mergeTrain/detail/app-service.js",
+        "page/mergeTrain/wisdomnew/book/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/subtrain/",
+      "target": "page/mergeTrain/subtrain/travelTogether/travelTogether",
+      "routes": 4,
+      "file": "page/mergeTrain/subtrain/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/subtrain/app-service.js",
+        "page/mergeTrain/preload/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'data')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/wisdomtravel/",
+      "target": "page/mergeTrain/wisdomtravel/book1_5/book1_5",
+      "routes": 10,
+      "file": "page/mergeTrain/wisdomtravel/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 10,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/wisdomtravel/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/mergeTrain/wisdomnew/book/app-service.js",
+        "page/mergeTrain/wisdomcomponets/app-service.js",
+        "page/mergeTrain/preload/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/wisdomnew/pay/",
+      "target": "page/mergeTrain/wisdomnew/pay/beforePay/beforePay",
+      "routes": 1,
+      "file": "page/mergeTrain/wisdomnew/pay/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/wisdomnew/pay/app-service.js",
+        "page/mergeTrain/wisdomtravel/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/mergeTrain/wisdomcomponets/app-service.js",
+        "page/mergeTrain/preload/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/wisdomsub/",
+      "target": "page/mergeTrain/wisdomsub/index/index",
+      "routes": 3,
+      "file": "page/mergeTrain/wisdomsub/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/wisdomsub/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/mergeTrain/wisdomnew/book/",
+      "target": "page/mergeTrain/wisdomnew/book/book1_5/book1_5",
+      "routes": 1,
+      "file": "page/mergeTrain/wisdomnew/book/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/mergeTrain/wisdomnew/book/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/mergeTrain/wisdomcomponets/app-service.js",
+        "page/mergeTrain/preload/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/newusecar/",
+      "target": "page/newusecar/webview/webview",
+      "routes": 18,
+      "file": "page/newusecar/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 18,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/newusecar/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/newbus/",
+      "target": "page/newbus/src/pages/book1/book1",
+      "routes": 8,
+      "file": "page/newbus/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/newbus/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/oldPage/",
+      "target": "page/oldPage/city/city",
+      "routes": 2,
+      "file": "page/oldPage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/oldPage/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/pubBusiness/",
+      "target": "page/pubBusiness/setting/setting",
+      "routes": 15,
+      "file": "page/pubBusiness/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 15,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/pubBusiness/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/publicSkyline/",
+      "target": "page/publicSkyline/a",
+      "routes": 1,
+      "file": "page/publicSkyline/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/publicSkyline/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/ship/",
+      "target": "page/ship/pages/list/list",
+      "routes": 1,
+      "file": "page/ship/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/ship/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/search/",
+      "target": "page/search/searchMain/search",
+      "routes": 2,
+      "file": "page/search/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/search/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/scenery/",
+      "target": "page/scenery/localactivity/transfer/transfer",
+      "routes": 5,
+      "file": "page/scenery/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/scenery/app-service.js",
+        "page/top/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/techcenter/",
+      "target": "page/techcenter/sub/pages/shareAndGain/shareAndGain",
+      "routes": 16,
+      "file": "page/techcenter/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 16,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/techcenter/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/top/",
+      "target": "page/top/pages/scenery/search/search",
+      "routes": 11,
+      "file": "page/top/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 11,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/top/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/scenery/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/train/detail/",
+      "target": "page/train/detail/detail",
+      "routes": 1,
+      "file": "page/train/detail/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/train/detail/app-service.js",
+        "page/mergeTrain/detail/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/train/webapp/",
+      "target": "page/train/webapp/list/list",
+      "routes": 5,
+      "file": "page/train/webapp/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/train/webapp/app-service.js",
+        "page/mergeTrain/preload/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/train/12306/",
+      "target": "page/train/12306/setNewPassword/setNewPassword",
+      "routes": 1,
+      "file": "page/train/12306/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [
+        "page/train/12306/setNewPassword/setNewPassword"
+      ],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/train/12306/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'setChanges')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/train/preload/",
+      "target": "page/train/preload/list/list",
+      "routes": 2,
+      "file": "page/train/preload/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/train/preload/app-service.js",
+        "page/mergeTrain/preload/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/train/numbersearch/",
+      "target": "page/train/numbersearch/index/index",
+      "routes": 1,
+      "file": "page/train/numbersearch/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/train/numbersearch/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/train/subtrain/",
+      "target": "page/train/subtrain/transfer/pages/withhold/index",
+      "routes": 2,
+      "file": "page/train/subtrain/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/train/subtrain/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "__wx__/",
+      "target": "__wx__/functional-page",
+      "routes": 3,
+      "file": "__wx__/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 1,
+      "missingRegistrations": [
+        "__wx__/open-api-redirecting-page",
+        "__wx__/choose-wifi-credential-page"
+      ],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "__wx__/app-service.js",
+        "page/home/subPackages/mall/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "page/usecar/",
+      "target": "page/usecar/webview/webview",
+      "routes": 10,
+      "file": "page/usecar/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 10,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "page/home/subPackages/finger/app-service.js",
+        "page/usecar/app-service.js",
+        "page/home/subPackages/mall/app-service.js",
+        "page/newusecar/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 527,
+    "subpackages": 126,
+    "serviceFiles": 127,
+    "frameFiles": 127,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "WechatSI",
+        "provider": "wx069ba97219f66d99",
+        "version": "0.3.4",
+        "cached": false
+      },
+      {
+        "alias": "esecurity-plugin",
+        "provider": "wxea86e2bf54832037",
+        "version": "1.4.3",
+        "cached": true
+      },
+      {
+        "alias": "miniprogram-skit",
+        "provider": "wx404dde55fb12df78",
+        "version": "latest",
+        "cached": true
+      },
+      {
+        "alias": "studentVerify",
+        "provider": "wxa16657d57059e0f0",
+        "version": "latest",
+        "cached": true
+      },
+      {
+        "alias": "wxatradecommentplugin",
+        "provider": "wx82e6ae1175f264fa",
+        "version": "1.0.3",
+        "cached": true
+      },
+      {
+        "alias": "gateway-challenge",
+        "provider": "wxfe70b3f986aad2fb",
+        "version": "1.3.5",
+        "cached": true
+      },
+      {
+        "alias": "contactPlugin",
+        "provider": "wx104a1a20c3f81ec2",
+        "version": "1.3.0",
+        "cached": false
+      },
+      {
+        "alias": "sendCoupon",
+        "provider": "wxf3f436ba9bd4be7b",
+        "version": "2.0.4",
+        "cached": true
+      },
+      {
+        "alias": "wx-invoice",
+        "provider": "wx9db2c16d0633c2e7",
+        "version": "1.0.1",
+        "cached": false
+      },
+      {
+        "alias": "live-player-plugin",
+        "provider": "wx2b03c6e691cd7370",
+        "version": "1.3.0",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 1,
+      "path": "page/home/index/index",
+      "query": {},
+      "frameName": "wxa-webview-1"
+    },
+    "loaded": [
+      "app-service.js",
+      "page/home/subPackages/finger/app-service.js",
+      "page/home/subPackages/mall/app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n借钱\n民宿公寓\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n低价打车\n借钱\n民宿公寓\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n火车票\n机票\n酒店\n汽车票\n打车租车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月10日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n权益中心\n火车票盲盒\n火车票账号\n租车·船票\n折扣火车票\n6折以内\n上海\n苏州\n12-10 周四出发 二等座\n24\n4.6折\n上海\n南京\n12-10 周四出发 二等座\n58\n5.8折\n上海\n嘉兴\n12-10 周四出发 二等座\n10\n5.9折\n火车小时达\n1小时内到达\n上海\n苏州\n苏州市天平山风景名胜区\n拙政园\n15\n15分钟起\n上海\n南京\n红山森林动物园\n栖霞山\n122\n59分钟起\n上海\n湖州\n云上草原\n莫干山风景名胜区\n32\n25分钟起\n广告\n广告\n广告\n广",
+    "visibleMedia": 0,
+    "runtimeErrors": [],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 795,
+    "checked": 795,
+    "passed": 795,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:24:34.878Z",
+  "archiveSHA256": "68c750438f675ee2bfd7c1d4901f86e2265b9355e6b92e65af92070c0a73752d",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

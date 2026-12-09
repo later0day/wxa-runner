@@ -1,0 +1,65 @@
+{
+  "checkedAt": "2026-12-09T05:35:38.178Z",
+  "appid": "wxe417c6951d540ef0",
+  "name": "京东金融/京东白条分期",
+  "version": "136",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "routes": 26,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 26,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 30,
+    "subpackages": 0,
+    "serviceFiles": 1,
+    "frameFiles": 1,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "loginPlugin",
+        "provider": "wxefe655223916819e",
+        "version": "2.0.2",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 1,
+      "path": "pages/index/index",
+      "query": {},
+      "frameName": "wxa-webview-1"
+    },
+    "loaded": [
+      "app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "",
+    "visibleMedia": 0,
+    "runtimeErrors": [],
+    "pageErrors": []
+  },
+  "state": "startup-blank",
+  "http": {
+    "total": 34,
+    "checked": 34,
+    "passed": 34,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:35:42.619Z",
+  "archiveSHA256": "48b73924ef7871823b8744958ca82d27e1556210b42b44e0c8d551112cd3f1eb",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

@@ -1,0 +1,1414 @@
+{
+  "checkedAt": "2026-12-09T05:20:04.452Z",
+  "appid": "wx09a75a3a7bb79b59",
+  "name": "寻道大千",
+  "version": "270",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [],
+  "state": "unsupported",
+  "error": "主入口是 game.js 的微信小游戏；当前 App/Page 运行时不支持小游戏启动协议",
+  "archiveSHA256": "a22c5d53c642a2555db1e49ee0e5996d38f7b77a6f970a2008df390af080967b",
+  "gameInventory": {
+    "checkedAt": "2026-12-09T05:45:51.324Z",
+    "appid": "wx09a75a3a7bb79b59",
+    "name": "寻道大千",
+    "version": "270",
+    "state": "unsupported",
+    "reason": "主入口是 game.js 的微信小游戏；当前 App/Page 运行时不支持小游戏启动协议",
+    "archiveSHA256": "a22c5d53c642a2555db1e49ee0e5996d38f7b77a6f970a2008df390af080967b",
+    "main": "general/_1764912573_270.wxapkg",
+    "orientation": "portrait",
+    "requiredGamePlugins": {
+      "MiniGameCommon": {
+        "version": "latest",
+        "provider": "wxaed5ace05d92b218",
+        "contexts": [
+          {
+            "type": "isolatedContext"
+          }
+        ]
+      }
+    },
+    "engine": [
+      "GameGlobal",
+      "Cocos"
+    ],
+    "codePackages": [
+      {
+        "name": "general/_1021803693_270.wxapkg",
+        "bytes": 276806,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remotePaintingFairyland/game.js"
+        ]
+      },
+      {
+        "name": "general/_1693420728_270.wxapkg",
+        "bytes": 97675,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteUnionCeremony/game.js"
+        ]
+      },
+      {
+        "name": "general/_806308425_270.wxapkg",
+        "bytes": 200445,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remotePddGift/game.js"
+        ]
+      },
+      {
+        "name": "general/_1540357725_270.wxapkg",
+        "bytes": 809528,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/destinyFight/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1903512632_270.wxapkg",
+        "bytes": 139419,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteFanRenFund/game.js"
+        ]
+      },
+      {
+        "name": "general/_216766096_270.wxapkg",
+        "bytes": 509520,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteRewardPreview/game.js"
+        ]
+      },
+      {
+        "name": "general/_1089718113_270.wxapkg",
+        "bytes": 118560,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteUnionHonorHall/game.js"
+        ]
+      },
+      {
+        "name": "general/_1344301915_270.wxapkg",
+        "bytes": 502714,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remotePupil/game.js"
+        ]
+      },
+      {
+        "name": "general/_44455974_270.wxapkg",
+        "bytes": 470862,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteMagicShop/game.js"
+        ]
+      },
+      {
+        "name": "general/_1764912573_270.wxapkg",
+        "bytes": 3752156,
+        "gameEntry": true,
+        "engine": [
+          "GameGlobal",
+          "Cocos"
+        ],
+        "entries": 25,
+        "gameScripts": [
+          "/game.js"
+        ]
+      },
+      {
+        "name": "general/_-693724738_270.wxapkg",
+        "bytes": 121273,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remotePharmacyThree/game.js"
+        ]
+      },
+      {
+        "name": "general/_-620961669_270.wxapkg",
+        "bytes": 564556,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteSkyPresent/game.js"
+        ]
+      },
+      {
+        "name": "general/_-866831777_270.wxapkg",
+        "bytes": 451508,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteRoadDefend/game.js"
+        ]
+      },
+      {
+        "name": "general/_-493470265_270.wxapkg",
+        "bytes": 368162,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteSpchamp/game.js"
+        ]
+      },
+      {
+        "name": "general/_-139570453_270.wxapkg",
+        "bytes": 447245,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteAssistant/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1740585430_270.wxapkg",
+        "bytes": 16737,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteMeituanSubscribe/game.js"
+        ]
+      },
+      {
+        "name": "general/_1209108363_270.wxapkg",
+        "bytes": 31013,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteLinkageInvitation/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1653883465_270.wxapkg",
+        "bytes": 23941,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteFriend/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1588814314_270.wxapkg",
+        "bytes": 457140,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteHolyLand/game.js"
+        ]
+      },
+      {
+        "name": "general/_-444088406_270.wxapkg",
+        "bytes": 301979,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remotePlanesTrial/game.js"
+        ]
+      },
+      {
+        "name": "general/_1765744860_270.wxapkg",
+        "bytes": 1389944,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteAccumulateDays/game.js"
+        ]
+      },
+      {
+        "name": "general/_587713501_270.wxapkg",
+        "bytes": 609986,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteLiveShowActivity/game.js"
+        ]
+      },
+      {
+        "name": "general/_-172966297_270.wxapkg",
+        "bytes": 306249,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteGuardFairyTree/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1840198462_270.wxapkg",
+        "bytes": 185049,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteVientiane/game.js"
+        ]
+      },
+      {
+        "name": "general/_544441133_270.wxapkg",
+        "bytes": 64081,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/zfb/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1456986545_270.wxapkg",
+        "bytes": 606024,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteRebornTrial/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1515482364_270.wxapkg",
+        "bytes": 278027,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteTreasureBowl/game.js"
+        ]
+      },
+      {
+        "name": "general/_1720894434_270.wxapkg",
+        "bytes": 463561,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteShuraBattle/game.js"
+        ]
+      },
+      {
+        "name": "general/_1822133149_270.wxapkg",
+        "bytes": 133546,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/demonTower/game.js"
+        ]
+      },
+      {
+        "name": "general/_934926857_270.wxapkg",
+        "bytes": 1013209,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remotePupilRogue/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1397187005_270.wxapkg",
+        "bytes": 583519,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteDragonHome/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1030617830_270.wxapkg",
+        "bytes": 318319,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteLimitTimeGroupBuy/game.js"
+        ]
+      },
+      {
+        "name": "general/_2055374884_270.wxapkg",
+        "bytes": 299426,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteDiscountGift/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1027632007_270.wxapkg",
+        "bytes": 14515,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remotePharmacyInvite/game.js"
+        ]
+      },
+      {
+        "name": "general/_-2136535795_270.wxapkg",
+        "bytes": 380577,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteFanRen/game.js"
+        ]
+      },
+      {
+        "name": "general/_-705272426_270.wxapkg",
+        "bytes": 15350,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteFundMallBuyPopup/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1117560892_270.wxapkg",
+        "bytes": 112201,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remotePharmacyEnter/game.js"
+        ]
+      },
+      {
+        "name": "general/_755628084_270.wxapkg",
+        "bytes": 365180,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/godDemonBattle/game.js"
+        ]
+      },
+      {
+        "name": "general/_-2083386864_270.wxapkg",
+        "bytes": 247027,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remotePharmacyTwo/game.js"
+        ]
+      },
+      {
+        "name": "general/_-2098491445_270.wxapkg",
+        "bytes": 648201,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteCastSword/game.js"
+        ]
+      },
+      {
+        "name": "general/_952069064_270.wxapkg",
+        "bytes": 556678,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/luckyWheel/game.js"
+        ]
+      },
+      {
+        "name": "general/_2090636158_270.wxapkg",
+        "bytes": 1168010,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteWarSeason/game.js"
+        ]
+      },
+      {
+        "name": "general/_28385188_270.wxapkg",
+        "bytes": 66538,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteRecall/game.js"
+        ]
+      },
+      {
+        "name": "general/_-303249471_270.wxapkg",
+        "bytes": 543710,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/yard/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1325251333_270.wxapkg",
+        "bytes": 548210,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteUniverses/game.js"
+        ]
+      },
+      {
+        "name": "general/_1429409817_270.wxapkg",
+        "bytes": 759998,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteProfession/game.js"
+        ]
+      },
+      {
+        "name": "general/_89186040_270.wxapkg",
+        "bytes": 154696,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteComposeBall/game.js"
+        ]
+      },
+      {
+        "name": "general/_-284757463_270.wxapkg",
+        "bytes": 1460450,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteGodPetBorn/game.js"
+        ]
+      },
+      {
+        "name": "general/_215356380_270.wxapkg",
+        "bytes": 218775,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteUnionBountys/game.js"
+        ]
+      },
+      {
+        "name": "general/_1058793507_270.wxapkg",
+        "bytes": 501104,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteLawLooks/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1890044178_270.wxapkg",
+        "bytes": 252752,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteYueBao/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1398977028_270.wxapkg",
+        "bytes": 853368,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/douro/game.js"
+        ]
+      },
+      {
+        "name": "general/_-247017593_270.wxapkg",
+        "bytes": 577652,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteDestinyCard/game.js"
+        ]
+      },
+      {
+        "name": "general/_1174844622_270.wxapkg",
+        "bytes": 29870,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteSignInFund/game.js"
+        ]
+      },
+      {
+        "name": "general/_1403804020_270.wxapkg",
+        "bytes": 70193,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteRegression/game.js"
+        ]
+      },
+      {
+        "name": "general/_1003743040_270.wxapkg",
+        "bytes": 190606,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteDivineInsight/game.js"
+        ]
+      },
+      {
+        "name": "general/_-102599788_270.wxapkg",
+        "bytes": 137875,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/skyWar/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1703416956_270.wxapkg",
+        "bytes": 280073,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remotePeachBanquet/game.js"
+        ]
+      },
+      {
+        "name": "general/_922194878_270.wxapkg",
+        "bytes": 921491,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remotePupilRank1/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1253491085_270.wxapkg",
+        "bytes": 420244,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteUnionPeakFight/game.js"
+        ]
+      },
+      {
+        "name": "general/_1044781738_270.wxapkg",
+        "bytes": 462927,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 3,
+        "gameScripts": [
+          "/subpackages/remoteBlessFrog/game.js"
+        ]
+      },
+      {
+        "name": "general/_1165153538_270.wxapkg",
+        "bytes": 614031,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteKunlunWar/game.js"
+        ]
+      },
+      {
+        "name": "general/_1623999462_270.wxapkg",
+        "bytes": 618723,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteElderScrollers/game.js"
+        ]
+      },
+      {
+        "name": "general/_184809363_270.wxapkg",
+        "bytes": 1062458,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteMonopolyEx/game.js"
+        ]
+      },
+      {
+        "name": "general/_-748832078_270.wxapkg",
+        "bytes": 497813,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteSkyTrade/game.js"
+        ]
+      },
+      {
+        "name": "general/_-2024458470_270.wxapkg",
+        "bytes": 613740,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteFairyRabbit/game.js"
+        ]
+      },
+      {
+        "name": "general/_1151782602_270.wxapkg",
+        "bytes": 13454,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteBigMonsterDetail/game.js"
+        ]
+      },
+      {
+        "name": "general/_2035782607_270.wxapkg",
+        "bytes": 592949,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteRuleTrial/game.js"
+        ]
+      },
+      {
+        "name": "general/_1386720796_270.wxapkg",
+        "bytes": 93967,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteRenew/game.js"
+        ]
+      },
+      {
+        "name": "general/_-626969585_270.wxapkg",
+        "bytes": 396787,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/bodyTrial/game.js"
+        ]
+      },
+      {
+        "name": "general/_-465343898_270.wxapkg",
+        "bytes": 939416,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteSoulLiquid/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1123485219_270.wxapkg",
+        "bytes": 9085,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteQQPcTask/game.js"
+        ]
+      },
+      {
+        "name": "general/_1179270271_270.wxapkg",
+        "bytes": 730658,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteHaoLuckyDraw/game.js"
+        ]
+      },
+      {
+        "name": "general/_-486093254_270.wxapkg",
+        "bytes": 45188,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteRenewTreasureEx/game.js"
+        ]
+      },
+      {
+        "name": "general/_1996959997_270.wxapkg",
+        "bytes": 843836,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 3,
+        "gameScripts": [
+          "/subpackages/remoteAuspiciousBless/game.js"
+        ]
+      },
+      {
+        "name": "general/_-2092676746_270.wxapkg",
+        "bytes": 139903,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteToTheTop/game.js"
+        ]
+      },
+      {
+        "name": "general/_631469225_270.wxapkg",
+        "bytes": 190674,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteFairyLand/game.js"
+        ]
+      },
+      {
+        "name": "general/_-843242965_270.wxapkg",
+        "bytes": 153341,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteUnionTreasure/game.js"
+        ]
+      },
+      {
+        "name": "general/_-848977524_270.wxapkg",
+        "bytes": 847295,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteElementalBonds/game.js"
+        ]
+      },
+      {
+        "name": "general/_-405584958_270.wxapkg",
+        "bytes": 581347,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteHeavenBattle/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1651389366_270.wxapkg",
+        "bytes": 141412,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteValentinesDay/game.js"
+        ]
+      },
+      {
+        "name": "general/_-234976901_270.wxapkg",
+        "bytes": 35049,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteCommonRedPacket/game.js"
+        ]
+      },
+      {
+        "name": "general/_1561573723_270.wxapkg",
+        "bytes": 1120103,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteXiYou/game.js"
+        ]
+      },
+      {
+        "name": "general/_-236621738_270.wxapkg",
+        "bytes": 527167,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteExplore/game.js"
+        ]
+      },
+      {
+        "name": "general/_110067502_270.wxapkg",
+        "bytes": 131835,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteAncientPet/game.js"
+        ]
+      },
+      {
+        "name": "general/_-212928697_270.wxapkg",
+        "bytes": 1129709,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteMatch3/game.js"
+        ]
+      },
+      {
+        "name": "general/_-337546928_270.wxapkg",
+        "bytes": 15086384,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 6,
+        "gameScripts": [
+          "/subpackages/script/game.js"
+        ]
+      },
+      {
+        "name": "general/_-2083544778_270.wxapkg",
+        "bytes": 179333,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remotePharmacyOne/game.js"
+        ]
+      },
+      {
+        "name": "general/_-888782528_270.wxapkg",
+        "bytes": 844202,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteMemoryCollect/game.js"
+        ]
+      },
+      {
+        "name": "general/_-707233875_270.wxapkg",
+        "bytes": 185041,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/suppressDemon/game.js"
+        ]
+      },
+      {
+        "name": "general/_-849077423_270.wxapkg",
+        "bytes": 263700,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteChaoticPet/game.js"
+        ]
+      },
+      {
+        "name": "general/_-2012019556_270.wxapkg",
+        "bytes": 264228,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/unionDuel/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1068559845_270.wxapkg",
+        "bytes": 782494,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteWorldRule/game.js"
+        ]
+      },
+      {
+        "name": "general/_-902667372_270.wxapkg",
+        "bytes": 154750,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteYellowMountain/game.js"
+        ]
+      },
+      {
+        "name": "general/_1142993464_270.wxapkg",
+        "bytes": 626972,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteGoldPeach/game.js"
+        ]
+      },
+      {
+        "name": "general/_530017128_270.wxapkg",
+        "bytes": 120460,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteUnionAssemble/game.js"
+        ]
+      },
+      {
+        "name": "general/_-527004094_270.wxapkg",
+        "bytes": 17942,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/commonActivityFundMallBuyPopup/game.js"
+        ]
+      },
+      {
+        "name": "general/_730967426_270.wxapkg",
+        "bytes": 668799,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/remoteWeYound/game.js"
+        ]
+      }
+    ],
+    "subpackages": [
+      {
+        "root": "subpackages/script/",
+        "present": true
+      },
+      {
+        "root": "subpackages/bodyTrial/",
+        "present": true
+      },
+      {
+        "root": "subpackages/commonActivityFundMallBuyPopup/",
+        "present": true
+      },
+      {
+        "root": "subpackages/demonTower/",
+        "present": true
+      },
+      {
+        "root": "subpackages/destinyFight/",
+        "present": true
+      },
+      {
+        "root": "subpackages/douro/",
+        "present": true
+      },
+      {
+        "root": "subpackages/godDemonBattle/",
+        "present": true
+      },
+      {
+        "root": "subpackages/luckyWheel/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteAccumulateDays/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteAncientPet/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteAssistant/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteAuspiciousBless/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteBigMonsterDetail/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteBlessFrog/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteCastSword/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteChaoticPet/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteCommonRedPacket/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteComposeBall/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteDestinyCard/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteDiscountGift/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteDivineInsight/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteDragonHome/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteElderScrollers/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteElementalBonds/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteExplore/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteFairyLand/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteFairyRabbit/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteFanRen/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteFanRenFund/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteFriend/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteFundMallBuyPopup/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteGodPetBorn/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteGoldPeach/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteGuardFairyTree/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteHaoLuckyDraw/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteHeavenBattle/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteHolyLand/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteKunlunWar/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteLawLooks/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteLimitTimeGroupBuy/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteLinkageInvitation/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteLiveShowActivity/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteMagicShop/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteMatch3/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteMeituanSubscribe/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteMemoryCollect/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteMonopolyEx/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remotePaintingFairyland/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remotePddGift/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remotePeachBanquet/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remotePharmacyEnter/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remotePharmacyInvite/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remotePharmacyOne/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remotePharmacyThree/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remotePharmacyTwo/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remotePlanesTrial/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteProfession/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remotePupil/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remotePupilRank1/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remotePupilRogue/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteQQPcTask/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteRebornTrial/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteRecall/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteRegression/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteRenew/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteRenewTreasureEx/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteRewardPreview/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteRoadDefend/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteRuleTrial/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteShuraBattle/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteSignInFund/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteSkyPresent/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteSkyTrade/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteSoulLiquid/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteSpchamp/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteToTheTop/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteTreasureBowl/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteUnionAssemble/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteUnionBountys/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteUnionCeremony/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteUnionHonorHall/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteUnionPeakFight/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteUnionTreasure/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteUniverses/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteValentinesDay/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteVientiane/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteWarSeason/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteWeYound/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteWorldRule/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteXiYou/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteYellowMountain/",
+        "present": true
+      },
+      {
+        "root": "subpackages/remoteYueBao/",
+        "present": true
+      },
+      {
+        "root": "subpackages/skyWar/",
+        "present": true
+      },
+      {
+        "root": "subpackages/suppressDemon/",
+        "present": true
+      },
+      {
+        "root": "subpackages/unionDuel/",
+        "present": true
+      },
+      {
+        "root": "subpackages/yard/",
+        "present": true
+      },
+      {
+        "root": "subpackages/zfb/",
+        "present": true
+      }
+    ],
+    "validation": "已核对真实包的主入口、分包入口及引擎/插件配置。没有可用的 WAGame 原生宿主适配，未执行游戏 E2E，不计作启动通过。"
+  },
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

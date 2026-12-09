@@ -1,3 +1,4 @@
+import { appUrl } from './appUrl';
 /**
  * 注入到逻辑层/渲染层 iframe 的脚本，必须在基础库之前执行
  *
@@ -10,7 +11,7 @@
  */
 
 import { hookConsole } from './consoleHook';
-import { compiledDefine } from './compiled';
+import { compiledChunkRoutes, compiledDefine } from './compiled';
 import { installWeixinJSContext } from './context';
 import { fileSession } from './fileSession';
 import { PROXY_PREFIX, toServerPath } from './networkPanel';
@@ -29,7 +30,7 @@ const g = window as any;
 
 g.__global = g;
 // 用户目录按浏览器会话隔离（见 fileSession.ts），基础库读 __wxConfig 前换好。子上下文没有自己的 __wxConfig
-if (!subContextId) g.__wxConfig.env.USER_DATA_PATH = `${location.origin}/__wxa__/usr/${fileSession()}`;
+if (!subContextId) g.__wxConfig.env.USER_DATA_PATH = `${location.origin}${appUrl('/__wxa__/usr/')}${fileSession()}`;
 
 if (kind === 'service') {
   Object.assign(g, {
@@ -58,10 +59,11 @@ if (kind === 'service') {
     }
   };
   // 发布包 bootstrap 在 SDK 就绪后、任何业务模块 define 前调用，兼容主上下文和隔离上下文。
-  g.__wxaPrepareCompiled = (files: string[]) => {
+  g.__wxaPrepareCompiled = (files: string[], chunks: string[] = []) => {
     // SDK 会重建 __wxConfig 并过滤自定义字段，入口显式传入导入清单。
     if (!g.__wxaCompiledDefineInstalled && typeof g.define === 'function') {
       g.define = compiledDefine(window, g.define, files);
+      compiledChunkRoutes(window, chunks);
       g.__wxaCompiledDefineInstalled = true;
     }
   };
@@ -80,7 +82,9 @@ window.addEventListener('error', event => host.reportError(kind, webviewId, even
 window.addEventListener('unhandledrejection', event => host.reportError(kind, webviewId, event.reason));
 // 生命周期、事件处理函数里的错误被基础库捕获后只用 console.error 打印，转发报错也要包装它
 if (host.forwardConsole) {
-  hookConsole(host.forwardConsole === 'all' ? ['warn', 'error'] : ['error'], (level, args) => host.reportConsole(kind, webviewId, level, args));
+  hookConsole(host.forwardConsole === 'all' ? ['warn', 'error'] : ['error'], (level, args) =>
+    host.reportConsole(kind, webviewId, level, args)
+  );
 }
 
 if (subContextId) {
@@ -119,7 +123,9 @@ function hookRequire() {
       configurable: true,
       enumerable: true,
       get: () => (typeof real === 'function' ? wrapper : real),
-      set: value => { real = value; }
+      set: value => {
+        real = value;
+      }
     });
   } catch {
     // 定义不了就算了，广告接口退回基础库原样（返回 undefined）
@@ -177,7 +183,7 @@ function createCustomImage(toUrl: (src: string) => string, fromUrl: (url: string
  * 格式不对的地址原样加载，失败时走 onerror，和原生 Image 一样不在赋值时抛错
  */
 function loadableImageUrl(url: string): string {
-  if (url.startsWith('/__pageframe__/')) return url.slice('/__pageframe__'.length);
+  if (url.startsWith('/__pageframe__/')) return appUrl(url.slice('/__pageframe__'.length));
   if (/^https?:\/\//i.test(url) && !url.startsWith(location.origin + '/')) return toServerPath(PROXY_PREFIX, url) ?? url;
   return url;
 }
@@ -337,9 +343,13 @@ function installInput() {
   let target: EventTarget | null = null;
   let start: { x: number; y: number } | null = null;
 
-  document.addEventListener('scroll', () => {
-    lastScroll = Date.now();
-  }, true);
+  document.addEventListener(
+    'scroll',
+    () => {
+      lastScroll = Date.now();
+    },
+    true
+  );
 
   const nextFrame = () => new Promise<void>(resolve => requestAnimationFrame(() => resolve()));
   const sleep = (ms: number) => new Promise<void>(resolve => setTimeout(resolve, ms));
@@ -362,47 +372,65 @@ function installInput() {
       }
       const touch = new Touch({ identifier: 1, target: eventTarget, ...point });
       const active = type === 'touchend' ? [] : [touch];
-      eventTarget.dispatchEvent(new TouchEvent(type, {
-        bubbles: true,
-        cancelable: true,
-        composed: true,
-        touches: active,
-        targetTouches: active,
-        changedTouches: [touch]
-      }));
+      eventTarget.dispatchEvent(
+        new TouchEvent(type, {
+          bubbles: true,
+          cancelable: true,
+          composed: true,
+          touches: active,
+          targetTouches: active,
+          changedTouches: [touch]
+        })
+      );
     });
   };
 
-  window.addEventListener('mousedown', event => {
-    event.stopImmediatePropagation();
-    if (event.button !== 0 || !event.target) return;
-    target = event.target;
-    start = { x: event.clientX, y: event.clientY };
-    fire('touchstart', event, target);
-  }, true);
-  window.addEventListener('mousemove', event => {
-    event.stopImmediatePropagation();
-    if (!target) return;
-    if (start) {
-      if (Math.hypot(event.clientX - start.x, event.clientY - start.y) < TOUCH_SLOP) return;
-      start = null;
-    }
-    fire('touchmove', event, target);
-  }, true);
-  window.addEventListener('mouseup', event => {
-    event.stopImmediatePropagation();
-    if (!target) return;
-    if (start && (event.clientX !== start.x || event.clientY !== start.y)) {
+  window.addEventListener(
+    'mousedown',
+    event => {
+      event.stopImmediatePropagation();
+      if (event.button !== 0 || !event.target) return;
+      target = event.target;
+      start = { x: event.clientX, y: event.clientY };
+      fire('touchstart', event, target);
+    },
+    true
+  );
+  window.addEventListener(
+    'mousemove',
+    event => {
+      event.stopImmediatePropagation();
+      if (!target) return;
+      if (start) {
+        if (Math.hypot(event.clientX - start.x, event.clientY - start.y) < TOUCH_SLOP) return;
+        start = null;
+      }
       fire('touchmove', event, target);
-      // movable-view 等组件在下一帧才应用位移，同一帧里就收到 touchend 的话这段位移会被丢掉
-      queue = queue.then(nextFrame);
-    }
-    fire('touchend', event, target);
-    target = null;
-  }, true);
+    },
+    true
+  );
+  window.addEventListener(
+    'mouseup',
+    event => {
+      event.stopImmediatePropagation();
+      if (!target) return;
+      if (start && (event.clientX !== start.x || event.clientY !== start.y)) {
+        fire('touchmove', event, target);
+        // movable-view 等组件在下一帧才应用位移，同一帧里就收到 touchend 的话这段位移会被丢掉
+        queue = queue.then(nextFrame);
+      }
+      fire('touchend', event, target);
+      target = null;
+    },
+    true
+  );
   for (const type of ['pointerdown', 'pointermove', 'pointerup', 'pointercancel']) {
-    window.addEventListener(type, event => {
-      if ((event as PointerEvent).pointerType !== 'touch') event.stopImmediatePropagation();
-    }, true);
+    window.addEventListener(
+      type,
+      event => {
+        if ((event as PointerEvent).pointerType !== 'touch') event.stopImmediatePropagation();
+      },
+      true
+    );
   }
 }

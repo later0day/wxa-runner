@@ -1,10 +1,10 @@
 [Unit]
-Description=wxa-runner miniapp preview (wx336dcaf6a1ecf632)
+Description=wxa-runner multi-app workbench (39 packaged apps)
 
 [Service]
 Type=exec
 WorkingDirectory=/root/wxa/wxa-runner
-ExecStart=/root/.nvm/versions/node/v22.23.2/bin/node /root/wxa/wxa-runner/packages/cli/bin/wxa-runner.js dev /root/wxa/apps/wx336dcaf6a1ecf632-full --host 0.0.0.0 --port 3000 --baselib 3.18.2 --setup /root/wxa/wxa-runner/config/wx336dcaf6a1ecf632.setup.mjs --extension @open-wxa/wxa-inspector
+ExecStart=/root/.nvm/versions/node/v22.23.2/bin/node /root/wxa/wxa-runner/packages/cli/bin/wxa-runner.js catalog /root/wxa/wxa-runner/config/app-catalog.json --host 0.0.0.0 --port 3000 --baselib 3.18.2 --config /root/wxa/wxa-runner/config/catalog-preview.json --reports /root/wxa/wxa-runner/logs/catalog/apps --extension @open-wxa/wxa-inspector
 Restart=on-failure
 RestartSec=3
 

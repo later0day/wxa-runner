@@ -1,0 +1,146 @@
+{
+  "checkedAt": "2026-12-09T05:27:09.526Z",
+  "appid": "wx7437b500a81a396e",
+  "name": "王者荣耀小游戏",
+  "version": "51",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [],
+  "state": "unsupported",
+  "error": "主入口是 game.js 的微信小游戏；当前 App/Page 运行时不支持小游戏启动协议",
+  "archiveSHA256": "4147dc911c68b3fbb25fd511b22cb8fb81db633b619188383f231abf3e214af6",
+  "gameInventory": {
+    "checkedAt": "2026-12-09T05:45:51.384Z",
+    "appid": "wx7437b500a81a396e",
+    "name": "王者荣耀小游戏",
+    "version": "51",
+    "state": "unsupported",
+    "reason": "主入口是 game.js 的微信小游戏；当前 App/Page 运行时不支持小游戏启动协议",
+    "archiveSHA256": "4147dc911c68b3fbb25fd511b22cb8fb81db633b619188383f231abf3e214af6",
+    "main": "general/_1441861107_51.wxapkg",
+    "orientation": "landscape",
+    "requiredGamePlugins": {
+      "UnityPlugin": {
+        "version": "1.3.11",
+        "provider": "wxe5a48f1ed5f544b7",
+        "contexts": [
+          {
+            "type": "isolatedContext"
+          }
+        ]
+      },
+      "qq-wxa-plugin": {
+        "version": "latest",
+        "provider": "wxa804f88ab7500362"
+      }
+    },
+    "engine": [
+      "GameGlobal",
+      "Unity",
+      "WXWebAssembly"
+    ],
+    "codePackages": [
+      {
+        "name": "general/_1441861107_51.wxapkg",
+        "bytes": 1347892,
+        "gameEntry": true,
+        "engine": [
+          "GameGlobal",
+          "Unity",
+          "WXWebAssembly"
+        ],
+        "entries": 17,
+        "gameScripts": [
+          "/game.js"
+        ]
+      },
+      {
+        "name": "general/_-193376126_51.wxapkg",
+        "bytes": 1202,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 1,
+        "gameScripts": [
+          "/minigame/data-package/game.js"
+        ]
+      },
+      {
+        "name": "general/_-133240876_51.wxapkg",
+        "bytes": 14150663,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 3,
+        "gameScripts": [
+          "/minigame/wasmcode/game.js"
+        ]
+      },
+      {
+        "name": "general/_164500249_51.wxapkg",
+        "bytes": 20097645,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/minigame/wasmcode1/game.js"
+        ]
+      },
+      {
+        "name": "general/_1189286594_51.wxapkg",
+        "bytes": 1214,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 1,
+        "gameScripts": [
+          "/minigame-ios/data-package/game.js"
+        ]
+      },
+      {
+        "name": "general/_-2009871852_51.wxapkg",
+        "bytes": 17905587,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 5,
+        "gameScripts": [
+          "/minigame-ios/wasmcode/game.js"
+        ]
+      },
+      {
+        "name": "general/_2118482168_51.wxapkg",
+        "bytes": 35013088,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/minigame-ios/wasmcode2/game.js"
+        ]
+      }
+    ],
+    "subpackages": [
+      {
+        "root": "minigame/wasmcode/",
+        "present": true
+      },
+      {
+        "root": "minigame/data-package/",
+        "present": true
+      },
+      {
+        "root": "minigame/wasmcode1/",
+        "present": true
+      },
+      {
+        "root": "minigame-ios/wasmcode/",
+        "present": true
+      },
+      {
+        "root": "minigame-ios/data-package/",
+        "present": true
+      },
+      {
+        "root": "minigame-ios/wasmcode2/",
+        "present": true
+      }
+    ],
+    "validation": "已核对真实包的主入口、分包入口及引擎/插件配置。没有可用的 WAGame 原生宿主适配，未执行游戏 E2E，不计作启动通过。"
+  },
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

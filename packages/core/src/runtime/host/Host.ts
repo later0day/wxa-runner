@@ -1,3 +1,4 @@
+import { appUrl } from '../appUrl';
 /**
  * 宿主：管理逻辑层 iframe 和各页面的渲染层 iframe
  *
@@ -105,13 +106,17 @@ export class Host implements HostApi {
   private readonly forwarder: ConsoleForwarder;
 
   /** @param sendReport 把报错发给开发服务器打印到终端，见 AppInfo.forwardConsole */
-  constructor(readonly info: AppInfo, root: HTMLElement, sendReport: (report: ConsoleReport) => void = () => undefined) {
+  constructor(
+    readonly info: AppInfo,
+    root: HTMLElement,
+    sendReport: (report: ConsoleReport) => void = () => undefined
+  ) {
     this.mockMirror = installMockMirror(info.externalServiceWorker);
     this.device = info.device;
     this.forwarder = new ConsoleForwarder(
       info.forwardConsole ?? false,
       sendReport,
-      (kind, webviewId) => kind === 'service' ? this.currentPage()?.path : this.pages.get(webviewId)?.path,
+      (kind, webviewId) => (kind === 'service' ? this.currentPage()?.path : this.pages.get(webviewId)?.path),
       kind => this.launchHints(kind)
     );
     this.shell = new PhoneShell(root, info.device);
@@ -131,8 +136,12 @@ export class Host implements HostApi {
     const frame = document.createElement('iframe');
     frame.name = 'wxa-appservice';
     frame.style.display = 'none';
-    const params = new URLSearchParams({ v: String(this.info.version), path: target.path, query: new URLSearchParams(target.query).toString() });
-    frame.src = `/__wxa__/appservice.html?${params}`;
+    const params = new URLSearchParams({
+      v: String(this.info.version),
+      path: target.path,
+      query: new URLSearchParams(target.query).toString()
+    });
+    frame.src = appUrl(`/__wxa__/appservice.html?${params}`);
     document.body.appendChild(frame);
 
     document.addEventListener('visibilitychange', () => {
@@ -170,11 +179,12 @@ export class Host implements HostApi {
   placeCanvas(canvas: HTMLCanvasElement, type: string) {
     const service = this.service;
     if (!service) return;
-    const update = (canvasNumber: number, record: CanvasRecord, top: number) => service.bridge.__dispatchSub(
-      'canvasUpdated',
-      this.cloneForService({ data: { canvasNumber, ...record.box, top }, options: { timestamp: Date.now() } }),
-      record.webviewId
-    );
+    const update = (canvasNumber: number, record: CanvasRecord, top: number) =>
+      service.bridge.__dispatchSub(
+        'canvasUpdated',
+        this.cloneForService({ data: { canvasNumber, ...record.box, top }, options: { timestamp: Date.now() } }),
+        record.webviewId
+      );
     for (const [canvasNumber, record] of this.canvases) {
       if (record.placed || record.type !== type) continue;
       update(canvasNumber, record, PROBE_TOP);
@@ -193,7 +203,7 @@ export class Host implements HostApi {
   }
 
   invoke(kind: FrameKind, win: Window, api: string, args: unknown, callback?: InvokeCallback) {
-    const webviewId = kind === 'webview' ? this.webviewIdOf(win) : this.currentPage()?.id ?? 0;
+    const webviewId = kind === 'webview' ? this.webviewIdOf(win) : (this.currentPage()?.id ?? 0);
     const result = this.api.invoke(api, args, { api, from: kind, webviewId });
     const deliver = (res: ApiResult | string) => {
       if (callback) callback(cloneNativeInto(kind === 'service' ? this.serviceWindow()! : win, res));
@@ -229,7 +239,12 @@ export class Host implements HostApi {
     if (!data) return;
     const record = this.canvases.get(data.canvasNumber);
     if (event === 'canvasInserted' && data.type && BINDING_CANVAS_TYPES.has(data.type) && !data.isXrFrame) {
-      this.canvases.set(data.canvasNumber, { webviewId, type: data.type, box: { top: 0, left: 0, width: 0, height: 0, ...boxOf(data) }, placed: false });
+      this.canvases.set(data.canvasNumber, {
+        webviewId,
+        type: data.type,
+        box: { top: 0, left: 0, width: 0, height: 0, ...boxOf(data) },
+        placed: false
+      });
     } else if (event === 'canvasUpdated' && record) {
       // 有的 canvasUpdated 只带宽高，没带的字段保留原值
       record.box = { ...record.box, ...boxOf(data) };
@@ -252,7 +267,7 @@ export class Host implements HostApi {
 
   reportError(kind: FrameKind, webviewId: number, error: unknown) {
     // 错误对象来自 iframe，跨 realm 的 instanceof Error 不成立；DOMException 等也不是 Error 的实例
-    const err = typeof (error as Error | null)?.message === 'string' ? error as Error : null;
+    const err = typeof (error as Error | null)?.message === 'string' ? (error as Error) : null;
     const report: FrameError = {
       kind,
       webviewId,
@@ -418,14 +433,7 @@ export class Host implements HostApi {
       injectCompiledPackages(this.serviceWindow()!, roots, compiled.serviceFiles);
     }
 
-    const page = new PageView(
-      this.nextWebviewId++,
-      path,
-      query,
-      this.shell.pages,
-      this.info.version,
-      this.navigationFor(path)
-    );
+    const page = new PageView(this.nextWebviewId++, path, query, this.shell.pages, this.info.version, this.navigationFor(path));
     // 渲染层注册桥时（基础库加载前）写入，首屏就按正确的安全区排版
     page.setSafeAreaInsets(this.shell.safeAreaInsetsFor(path, page.navigation));
     this.pages.set(page.id, page);
@@ -559,8 +567,7 @@ export class Host implements HostApi {
   }
 
   private registerApis() {
-    const routeApi = (handler: (args: any) => Promise<ApiResult>) =>
-      (args: any) => this.enqueueRoute(() => handler(args));
+    const routeApi = (handler: (args: any) => Promise<ApiResult>) => (args: any) => this.enqueueRoute(() => handler(args));
 
     this.api.register({
       navigateTo: routeApi(args => this.navigateTo(args.url)),
@@ -573,12 +580,14 @@ export class Host implements HostApi {
         subPackages: this.info.wxConfig.subPackages || [],
         workers: this.info.wxConfig.workers,
         emit: (event, data) => this.emitToService(event, data),
-        inject: this.info.wxConfig.__wxaCompiled ? (roots, context) => {
-          const win = context.from === 'service' ? this.serviceWindow() : this.pages.get(context.webviewId)?.win;
-          if (!win) throw new Error('发布包的运行上下文尚未就绪');
-          const compiled = this.info.wxConfig.__wxaCompiled;
-          injectCompiledPackages(win, roots, context.from === 'service' ? compiled.serviceFiles : compiled.frameFiles);
-        } : undefined
+        inject: this.info.wxConfig.__wxaCompiled
+          ? (roots, context) => {
+              const win = context.from === 'service' ? this.serviceWindow() : this.pages.get(context.webviewId)?.win;
+              if (!win) throw new Error('发布包的运行上下文尚未就绪');
+              const compiled = this.info.wxConfig.__wxaCompiled;
+              injectCompiledPackages(win, roots, context.from === 'service' ? compiled.serviceFiles : compiled.frameFiles);
+            }
+          : undefined
       }),
       ...createSavedFileApis(this.storage),
       ...createFileSystemApis(),
@@ -620,6 +629,7 @@ export class Host implements HostApi {
       }),
       ...createMiscApis(this.info.appid, {
         devtoolsLogin: this.info.devtoolsLogin,
+        codeApiLogin: this.info.codeApiLogin,
         mockLogin: !this.info.wxConfig.__wxaCompiled,
         checkSession: (args, context) => this.api.invoke('checkSession', args, context),
         getSetting: (args, context) => this.api.invoke('getSetting', args, context),
@@ -644,9 +654,7 @@ function withDrawableImages(message: any): unknown {
       ...message.data,
       actions: actions.map(action => {
         const [src, ...rest] = action.data ?? [];
-        return action.method === 'drawImage' && typeof src === 'string'
-          ? { ...action, data: [tempFileRootPath(src), ...rest] }
-          : action;
+        return action.method === 'drawImage' && typeof src === 'string' ? { ...action, data: [tempFileRootPath(src), ...rest] } : action;
       })
     }
   };

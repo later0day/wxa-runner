@@ -1,0 +1,1309 @@
+{
+  "generatedAt": "2026-12-09T06:15:00.351Z",
+  "stats": {
+    "apps": 39,
+    "imported": 35,
+    "games": 4,
+    "pages": 7850,
+    "startupVisible": 29,
+    "startupBlank": 6,
+    "packages": 1512,
+    "passed": 1399,
+    "allPackagesPassed": 15,
+    "http": 11028,
+    "httpPassed": 11028
+  },
+  "apps": [
+    {
+      "appid": "wx09a75a3a7bb79b59",
+      "name": "寻道大千",
+      "version": "270",
+      "kind": "minigame",
+      "state": "unsupported",
+      "packages": 0,
+      "passed": 0,
+      "failed": [],
+      "missingPlugins": [],
+      "archiveSHA256": "a22c5d53c642a2555db1e49ee0e5996d38f7b77a6f970a2008df390af080967b"
+    },
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "name": "携程",
+      "version": "1080",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 441,
+      "packages": 86,
+      "passed": 84,
+      "http": {
+        "total": 619,
+        "checked": 619,
+        "passed": 619,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "pages/bus/",
+          "reason": "未注册 pages/bus/obook/obook, pages/bus/book/x"
+        },
+        {
+          "root": "__wx__/",
+          "reason": "未注册 __wx__/open-api-redirecting-page, __wx__/choose-wifi-credential-page"
+        }
+      ],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "76ffdff4235b52e24ca3dd880feb600c203871c29c22860a1ca844628e1a4738"
+    },
+    {
+      "appid": "wx122ef876a7132eb4",
+      "name": "朴朴超市",
+      "version": "836",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 166,
+      "packages": 27,
+      "passed": 26,
+      "http": {
+        "total": 226,
+        "checked": 226,
+        "passed": 226,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "packages/packageMarketing/",
+          "reason": "[\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\",\"undefined\"]"
+        }
+      ],
+      "startupErrors": [
+        "Dr"
+      ],
+      "missingPlugins": [],
+      "archiveSHA256": "5ce15797c433f826869058768fc3cbf78a2af5c8256ebc0c0fba063cbdfe334a"
+    },
+    {
+      "appid": "wx141bfb9b73c970a9",
+      "name": "羊了个羊",
+      "version": "519",
+      "kind": "minigame",
+      "state": "unsupported",
+      "packages": 0,
+      "passed": 0,
+      "failed": [],
+      "missingPlugins": [],
+      "archiveSHA256": "44232ef9d054cc716624fa3abb46c88b74ba01105340e038ab4120ff0f54636e"
+    },
+    {
+      "appid": "wx16c83f8f6cc85e69",
+      "name": "微盟（官网）",
+      "version": "48",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 13,
+      "packages": 4,
+      "passed": 4,
+      "http": {
+        "total": 21,
+        "checked": 21,
+        "passed": 21,
+        "failed": []
+      },
+      "failed": [],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "fa306a798ba40b9bb67e1e6139d4c1a62d9dd73018e4e7eae120c8a6619906da"
+    },
+    {
+      "appid": "wx1e113254eda17715",
+      "name": "叮咚买菜",
+      "version": "868",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 337,
+      "packages": 82,
+      "passed": 81,
+      "http": {
+        "total": 503,
+        "checked": 503,
+        "passed": 503,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "pages/asyncComponentsPages/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'call')"
+        }
+      ],
+      "startupErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingPlugins": [],
+      "archiveSHA256": "b8fe9a3cc358efc2698accea4202f234e9157d006a8c450875d6fbc445af317d"
+    },
+    {
+      "appid": "wx2672757b4553d5d7",
+      "name": "快团团",
+      "version": "2731",
+      "kind": "miniprogram",
+      "state": "startup-blank",
+      "pages": 628,
+      "packages": 26,
+      "passed": 25,
+      "http": {
+        "total": 682,
+        "checked": 682,
+        "passed": 682,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "packageActivity/",
+          "reason": "page.evaluate: Error: Uncaught ReferenceError: REC_UNIVERSAL_SRC is not defined"
+        }
+      ],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "0dacf37dadbe0d45bac7cff3bd6e6fbba55927c6516ad6ed24bff957ad0b0b12"
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "version": "1878",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 111,
+      "packages": 17,
+      "passed": 13,
+      "http": {
+        "total": 147,
+        "checked": 147,
+        "passed": 147,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "package_activity/garden/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'mobx')"
+        },
+        {
+          "root": "package_activity/farm/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "package_activity/ranch/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "__wx__/",
+          "reason": "未注册 __wx__/open-api-redirecting-page, __wx__/choose-wifi-credential-page"
+        }
+      ],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "2a0c2f44b54bbc79af7ec6dd8c40da979e2fc676dfe9ec068b630a4ea0245a5a"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "version": "965",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 527,
+      "packages": 127,
+      "passed": 118,
+      "http": {
+        "total": 795,
+        "checked": 795,
+        "passed": 795,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "page/agent/agentHotel/skills/",
+          "reason": "{\"errMsg\":\"injectSubPackages:fail Uncaught Error: module 'page/agent/agentHotel/skills/hotel/apis/getHotelDetail.js' is not defined, require args is '../../../hotel/apis/getHotelDetail'\"}"
+        },
+        {
+          "root": "page/flight/asyncpkgs/pkga/",
+          "reason": "未注册 page/flight/asyncpkgs/pkga/pages/index"
+        },
+        {
+          "root": "page/flight/asyncpkgs/pkgc/",
+          "reason": "未注册 page/flight/asyncpkgs/pkgc/pages/index"
+        },
+        {
+          "root": "page/flightcommon/async/",
+          "reason": "未注册 page/flightcommon/async/pages/index/index"
+        },
+        {
+          "root": "page/flightcommon/hometab/",
+          "reason": "未注册 page/flightcommon/hometab/pages/index/index"
+        },
+        {
+          "root": "page/hotel/pages/sky/hotel-list-sse/",
+          "reason": "page.evaluate: Error: Uncaught Error: module 'page/config/common/agent-handoff.js' is not defined, require args is '../../../../config/common/agent-handoff.js'"
+        },
+        {
+          "root": "page/mergeTrain/subGrab/",
+          "reason": "page.evaluate: Error: Uncaught Error: module 'page/mergeTrain/mergeTraincommon/script/tUtil.js' is not defined, require args is '../../../mergeTraincommon/script/tUtil'"
+        },
+        {
+          "root": "page/train/12306/",
+          "reason": "未注册 page/train/12306/setNewPassword/setNewPassword"
+        },
+        {
+          "root": "__wx__/",
+          "reason": "未注册 __wx__/open-api-redirecting-page, __wx__/choose-wifi-credential-page"
+        }
+      ],
+      "startupErrors": [],
+      "missingPlugins": [
+        {
+          "alias": "WechatSI",
+          "provider": "wx069ba97219f66d99",
+          "version": "0.3.4",
+          "cached": false
+        },
+        {
+          "alias": "contactPlugin",
+          "provider": "wx104a1a20c3f81ec2",
+          "version": "1.3.0",
+          "cached": false
+        },
+        {
+          "alias": "wx-invoice",
+          "provider": "wx9db2c16d0633c2e7",
+          "version": "1.0.1",
+          "cached": false
+        }
+      ],
+      "archiveSHA256": "68c750438f675ee2bfd7c1d4901f86e2265b9355e6b92e65af92070c0a73752d"
+    },
+    {
+      "appid": "wx3c12cdd0ae8b1a7b",
+      "name": "得物App",
+      "version": "602",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 157,
+      "packages": 16,
+      "passed": 16,
+      "http": {
+        "total": 193,
+        "checked": 193,
+        "passed": 193,
+        "failed": []
+      },
+      "failed": [],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "6063370270be95e3f64aed7af7ee3a3675038bc312df9f0e2e5f9aab7d833fe5"
+    },
+    {
+      "appid": "wx3d9d33ba02136837",
+      "name": "锅圈商城",
+      "version": "503",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 186,
+      "packages": 20,
+      "passed": 20,
+      "http": {
+        "total": 232,
+        "checked": 232,
+        "passed": 232,
+        "failed": []
+      },
+      "failed": [],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "447cd15cc592dbb8aac98031af2cf0c2132d1c3f15de09f97668e8ee1df40b69"
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "name": "绿泡泡短剧",
+      "version": "125",
+      "kind": "miniprogram",
+      "state": "startup-blank",
+      "pages": 14,
+      "packages": 5,
+      "passed": 1,
+      "http": {
+        "total": 28,
+        "checked": 28,
+        "passed": 28,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "__APP__",
+          "reason": "未注册 pages/index/index, pages/feeds/feeds, pages/mine/mine"
+        },
+        {
+          "root": "packages/sub-list/",
+          "reason": "未注册 packages/sub-list/pages/combine/combine, packages/sub-list/pages/calendar/calendar, packages/sub-list/pages/recent/recent, packages/sub-list/pages/interaction/interaction, packages/sub-list/pages/continue/continue, packages/sub-list/pages/rank/rank"
+        },
+        {
+          "root": "packages/cruise/",
+          "reason": "未注册 packages/cruise/pages/prizes/prizes"
+        },
+        {
+          "root": "packages/functional/",
+          "reason": "未注册 packages/functional/pages/search/search, packages/functional/pages/protocol/protocol"
+        }
+      ],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "61bbe4f2065eb8877499995200a958c10d13fe0e24feab490521159189933feb"
+    },
+    {
+      "appid": "wx4a0a73ec028e47d7",
+      "name": "王者荣耀",
+      "version": "242",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 40,
+      "packages": 4,
+      "passed": 4,
+      "http": {
+        "total": 54,
+        "checked": 54,
+        "passed": 54,
+        "failed": []
+      },
+      "failed": [],
+      "startupErrors": [],
+      "missingPlugins": [
+        {
+          "alias": "wgfe_plugin",
+          "provider": "wx52ee71ed810744ed",
+          "version": "1.3.0",
+          "cached": false
+        }
+      ],
+      "archiveSHA256": "2d52f8eff11ab152529eaafd0126b78607a69e111933018219aa953c0a562a75"
+    },
+    {
+      "appid": "wx55996449c48dd8c7",
+      "name": "永旺(永旺到家)",
+      "version": "284",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 288,
+      "packages": 19,
+      "passed": 19,
+      "http": {
+        "total": 334,
+        "checked": 334,
+        "passed": 334,
+        "failed": []
+      },
+      "failed": [],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "d7a40c5a09c3455f296d619f3b42c8b1678013b0019b79361253ae28b90e16cc"
+    },
+    {
+      "appid": "wx5a686db3cd9dd459",
+      "name": "京东电器/京东MALL",
+      "version": "716",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 150,
+      "packages": 61,
+      "passed": 61,
+      "http": {
+        "total": 280,
+        "checked": 280,
+        "passed": 280,
+        "failed": []
+      },
+      "failed": [],
+      "startupErrors": [
+        "[object Object]"
+      ],
+      "missingPlugins": [],
+      "archiveSHA256": "d3c29265ca28f26a4c9df2d1aeadc56985f3fc91f4e4eacfebfce899e33f2382"
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "version": "457",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 429,
+      "packages": 56,
+      "passed": 54,
+      "http": {
+        "total": 547,
+        "checked": 547,
+        "passed": 547,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "packageSuxiaotuan/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "__wx__/",
+          "reason": "未注册 __wx__/open-api-redirecting-page, __wx__/choose-wifi-credential-page"
+        }
+      ],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "69535fba465b3b485b6d91d79f7440bf7bda3ffbd4568e598bf9d411f0008838"
+    },
+    {
+      "appid": "wx73247c7819d61796",
+      "name": "京东快递",
+      "version": "971",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 107,
+      "packages": 39,
+      "passed": 38,
+      "http": {
+        "total": 187,
+        "checked": 187,
+        "passed": 187,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "__wx__/",
+          "reason": "未注册 __wx__/open-api-redirecting-page, __wx__/choose-wifi-credential-page"
+        }
+      ],
+      "startupErrors": [
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingPlugins": [],
+      "archiveSHA256": "5988cdf62dac4ad51dee0c8f1a6f6e1a5cf579ed0b5cea170e1efa0b4414a734"
+    },
+    {
+      "appid": "wx7437b500a81a396e",
+      "name": "王者荣耀小游戏",
+      "version": "51",
+      "kind": "minigame",
+      "state": "unsupported",
+      "packages": 0,
+      "passed": 0,
+      "failed": [],
+      "missingPlugins": [],
+      "archiveSHA256": "4147dc911c68b3fbb25fd511b22cb8fb81db633b619188383f231abf3e214af6"
+    },
+    {
+      "appid": "wx799d4d93a341b368",
+      "name": "去哪儿",
+      "version": "3064",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 296,
+      "packages": 35,
+      "passed": 34,
+      "http": {
+        "total": 370,
+        "checked": 370,
+        "passed": 370,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "pages/travel/",
+          "reason": "page.evaluate: Error: Uncaught Error: module 'common/utils/date/math.js' is not defined, require args is '../../../common/utils/date/math'"
+        }
+      ],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "bf6421213e63f1a8aff9eb8b947496cc674e4ee0ee11485f4a4cb502e1d1c4a9"
+    },
+    {
+      "appid": "wx79d6f2cfc2e818dc",
+      "name": "天猫优品",
+      "version": "394",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 58,
+      "packages": 15,
+      "passed": 15,
+      "http": {
+        "total": 88,
+        "checked": 88,
+        "passed": 88,
+        "failed": []
+      },
+      "failed": [],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "69328e26278871ba8fe36d51395f719d706074dbea371489a497143d43c70e8f"
+    },
+    {
+      "appid": "wx7bb576902363f4ff",
+      "name": "当当购物",
+      "version": "1039",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 284,
+      "packages": 96,
+      "passed": 94,
+      "http": {
+        "total": 478,
+        "checked": 478,
+        "passed": 478,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "pages/getDeposit/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "pages/security/",
+          "reason": "[\"undefined\"]"
+        }
+      ],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "f304fec197fce8787655adb2f4a8d1e8981ae00cc90a23fbcc46e4609987ee63"
+    },
+    {
+      "appid": "wx7e490492b4c23e98",
+      "name": "爱回收",
+      "version": "1109",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 196,
+      "packages": 17,
+      "passed": 17,
+      "http": {
+        "total": 234,
+        "checked": 234,
+        "passed": 234,
+        "failed": []
+      },
+      "failed": [],
+      "startupErrors": [
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingPlugins": [],
+      "archiveSHA256": "2ffeb08477dbef315eb353443b824f20cded7fb9e1ef0c7b71a0b631074a4cd9"
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "version": "900",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 365,
+      "packages": 130,
+      "passed": 116,
+      "http": {
+        "total": 639,
+        "checked": 639,
+        "passed": 639,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "pages/taro/",
+          "reason": "{\"errMsg\":\"injectSubPackages:fail Uncaught NativeGlobal is not defined\"}"
+        },
+        {
+          "root": "pages/order_center/index/",
+          "reason": "page.evaluate: Error: Uncaught NativeGlobal is not defined"
+        },
+        {
+          "root": "pages/order_center/list/",
+          "reason": "page.evaluate: Error: Uncaught Error: globalThis.__taroRegisterRecursiveComponent is not a function"
+        },
+        {
+          "root": "pages/order_center/detail/",
+          "reason": "page.evaluate: Error: Uncaught Error: globalThis.__taroRegisterRecursiveComponent is not a function"
+        },
+        {
+          "root": "pages/order_center/shared-async/",
+          "reason": "未注册 pages/order_center/shared-async/index"
+        },
+        {
+          "root": "pages/gold/item_popup/",
+          "reason": "{\"errMsg\":\"injectSubPackages:fail Uncaught NativeGlobal is not defined\"}"
+        },
+        {
+          "root": "pages/content/",
+          "reason": "未注册 pages/content/preload/index"
+        },
+        {
+          "root": "pages/prewarehouse/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot assign to read only property 'console' of object '#<Window>'"
+        },
+        {
+          "root": "pages/common-components-2/",
+          "reason": "未注册 pages/common-components-2/first_reportuv/first_reportuv_sdk"
+        },
+        {
+          "root": "pages/o2o/",
+          "reason": "{\"errMsg\":\"injectSubPackages:fail Uncaught NativeGlobal is not defined\"}"
+        },
+        {
+          "root": "pages/hourly_lbs/",
+          "reason": "未注册 pages/hourly_lbs/hourly_lbs"
+        },
+        {
+          "root": "pages/jdwebm/",
+          "reason": "未注册 pages/jdwebm/index"
+        },
+        {
+          "root": "pages/common-js-lib/",
+          "reason": "未注册 pages/common-js-lib/hourly_order/hourly_order, pages/common-js-lib/plugins/index, pages/common-js-lib/sdk/apm, pages/common-js-lib/ad/index, pages/common-js-lib/message_center/message_center, pages/common-js-lib/set_gid/set_gid"
+        },
+        {
+          "root": "__wx__/",
+          "reason": "未注册 __wx__/open-api-redirecting-page, __wx__/choose-wifi-credential-page"
+        }
+      ],
+      "startupErrors": [
+        "module 'pages/union/pluginModule.js' is not defined, require args is 'pages/union/pluginModule.js'",
+        "Cannot read properties of undefined (reading 'limiter')",
+        "接口返回错误:[object Object]"
+      ],
+      "missingPlugins": [],
+      "archiveSHA256": "16d6e5a653ab6ad08f6ea7db4b1420d9828462c669c43ff8fd1d6c87bd5c35ce"
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "version": "704",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 160,
+      "packages": 76,
+      "passed": 73,
+      "http": {
+        "total": 312,
+        "checked": 312,
+        "passed": 312,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "asyncPackages/hotStartup/",
+          "reason": "page.evaluate: Error: Uncaught Error: module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+        },
+        {
+          "root": "asyncPackages/hotStartupSecond/",
+          "reason": "未注册 asyncPackages/hotStartupSecond/pages/empty/index"
+        },
+        {
+          "root": "asyncPackages/coldStartup/",
+          "reason": "未注册 asyncPackages/coldStartup/pages/empty/index"
+        }
+      ],
+      "startupErrors": [
+        "module 'asyncPackages/hotStartup/9e6c.js' is not defined, require args is './9e6c'"
+      ],
+      "missingPlugins": [],
+      "archiveSHA256": "beea6dfa7f1c8b971dd83133fb982361c50180322d703f5a73d8eca3470a608f"
+    },
+    {
+      "appid": "wx964d834db5f50879",
+      "name": "京东健康",
+      "version": "139",
+      "kind": "miniprogram",
+      "state": "startup-blank",
+      "pages": 60,
+      "packages": 5,
+      "passed": 5,
+      "http": {
+        "total": 72,
+        "checked": 72,
+        "passed": 72,
+        "failed": []
+      },
+      "failed": [],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "5b00a5b44fcb804398c8ad30ea61588dff40bdf90dd139c45896e99cce4d61e7"
+    },
+    {
+      "appid": "wx9882f2a891880616",
+      "name": "闲鱼",
+      "version": "86",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 57,
+      "packages": 12,
+      "passed": 12,
+      "http": {
+        "total": 83,
+        "checked": 83,
+        "passed": 83,
+        "failed": []
+      },
+      "failed": [],
+      "startupErrors": [
+        "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]",
+        "[object Object]"
+      ],
+      "missingPlugins": [],
+      "archiveSHA256": "f314490b509cea1149cc2fa4a76b5f2c151150f86568ac99c2b8a4118291a2c4"
+    },
+    {
+      "appid": "wx9df7443125e6f01a",
+      "name": "转转",
+      "version": "1391",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 79,
+      "packages": 21,
+      "passed": 20,
+      "http": {
+        "total": 123,
+        "checked": 123,
+        "passed": 123,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "subPages/post/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: (0 , m.typeCheck) is not a function"
+        }
+      ],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "cf6cb947fd9a5fc38ae1fa1225e5e2a5b6d8bb7a7575b733d83776842823ae0c"
+    },
+    {
+      "appid": "wxb8c24a764d1e1e6d",
+      "name": "七鲜超市",
+      "version": "713",
+      "kind": "miniprogram",
+      "state": "startup-blank",
+      "pages": 119,
+      "packages": 48,
+      "passed": 45,
+      "http": {
+        "total": 223,
+        "checked": 223,
+        "passed": 223,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "async-components/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'globalData')"
+        },
+        {
+          "root": "pages/7club/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'globalData')"
+        },
+        {
+          "root": "pages/jdwebm/",
+          "reason": "未注册 pages/jdwebm/index"
+        }
+      ],
+      "startupErrors": [
+        "Cannot assign to read only property 'console' of object '#<Window>'"
+      ],
+      "missingPlugins": [],
+      "archiveSHA256": "7562eba94716b165a6885bb1387a015da5a8b69f8da13fdcb4118959dfe9225c"
+    },
+    {
+      "appid": "wxc341b03f979e49ad",
+      "name": "美团闪购",
+      "version": "440",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 226,
+      "packages": 29,
+      "passed": 29,
+      "http": {
+        "total": 284,
+        "checked": 284,
+        "passed": 284,
+        "failed": []
+      },
+      "failed": [],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "7951847f9a5d3a22d917c3c25a03d5306983b06dc11878049cc935b492e072b7"
+    },
+    {
+      "appid": "wxc9cf7c95499ee604",
+      "name": "永辉生活+",
+      "version": "887",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 131,
+      "packages": 15,
+      "passed": 15,
+      "http": {
+        "total": 171,
+        "checked": 171,
+        "passed": 171,
+        "failed": []
+      },
+      "failed": [],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "704956ffcf2e84dddad474963e37bc0358f8868c388127eaf236d6415d7eb085"
+    },
+    {
+      "appid": "wxca1fe42a16552094",
+      "name": "京喜（京喜自营）",
+      "version": "799",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 90,
+      "packages": 38,
+      "passed": 37,
+      "http": {
+        "total": 174,
+        "checked": 174,
+        "passed": 174,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "async-lib/",
+          "reason": "未注册 async-lib/index"
+        }
+      ],
+      "startupErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingPlugins": [],
+      "archiveSHA256": "219ad3f9dad072ccef7a3f518ef0c1208cddda423b3855b3cb859b3960184179"
+    },
+    {
+      "appid": "wxd0e404d795ea6f80",
+      "name": "欢乐斗地主",
+      "version": "479",
+      "kind": "minigame",
+      "state": "unsupported",
+      "packages": 0,
+      "passed": 0,
+      "failed": [],
+      "missingPlugins": [],
+      "archiveSHA256": "57316fba902a603066715704ee3f027d51b243a0043a42ea035ba5facac0cd63"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "version": "1599",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 1391,
+      "packages": 171,
+      "passed": 149,
+      "http": {
+        "total": 1737,
+        "checked": 1737,
+        "passed": 1737,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "gnc/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')"
+        },
+        {
+          "root": "waimai-mt-sub-101/",
+          "reason": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined"
+        },
+        {
+          "root": "mobikeDynamic/",
+          "reason": "[\"undefined\",\"undefined\"]"
+        },
+        {
+          "root": "mobike/",
+          "reason": "[\"undefined\",\"undefined\",\"undefined\",\"undefined\"]"
+        },
+        {
+          "root": "zhenguo/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')"
+        },
+        {
+          "root": "zhenguo-component-filter/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')"
+        },
+        {
+          "root": "zhenguo-component-product/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'perf')"
+        },
+        {
+          "root": "zhenguo-component-booking/",
+          "reason": "未注册 zhenguo-component-booking/index"
+        },
+        {
+          "root": "waimai-mt-sub-1/",
+          "reason": "page.evaluate: Error: Uncaught ReferenceError: mix is not defined"
+        },
+        {
+          "root": "sub_medicine4/",
+          "reason": "page.evaluate: Error: Uncaught Error: module 'sub_medicine4/medicine4/sub-packages/channel/global-search/sub-pages/guide/components/search-message-toast/index.js' is not defined, require args is './sub-pages/guide/components/search-message-toast/index.js'"
+        },
+        {
+          "root": "sgmsc-sub-main/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')"
+        },
+        {
+          "root": "sgmsc-sub-1/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')"
+        },
+        {
+          "root": "sgmsc-sub-2/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')"
+        },
+        {
+          "root": "sgmsc-sub-3/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')"
+        },
+        {
+          "root": "sgmsc-sub-5/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')"
+        },
+        {
+          "root": "sgmsc-sub-6/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'Cat')"
+        },
+        {
+          "root": "hotel-poi-list/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')"
+        },
+        {
+          "root": "hotel-list-sub-packages/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'onLoad')"
+        },
+        {
+          "root": "hotel-common/",
+          "reason": "未注册 hotel-common/alita-sub/alita-common/enter/index"
+        },
+        {
+          "root": "gc/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')"
+        },
+        {
+          "root": "pepper/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "mc-one-base/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'reactCompHelper')"
+        }
+      ],
+      "startupErrors": [
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')",
+        "Cannot read properties of undefined (reading 'openId')"
+      ],
+      "missingPlugins": [],
+      "archiveSHA256": "6bcd1e70e37460dbb3f808145344342a4dc17e4f409e9b65850293f12f937719"
+    },
+    {
+      "appid": "wxdead13c0d49270a4",
+      "name": "快乐猴",
+      "version": "99",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 55,
+      "packages": 19,
+      "passed": 19,
+      "http": {
+        "total": 93,
+        "checked": 93,
+        "passed": 93,
+        "failed": []
+      },
+      "failed": [],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "b6c2f32ac8d69ef1e0d3f078592544b990d7b8c8677dc2eaf685052477ab321a"
+    },
+    {
+      "appid": "wxe417c6951d540ef0",
+      "name": "京东金融/京东白条分期",
+      "version": "136",
+      "kind": "miniprogram",
+      "state": "startup-blank",
+      "pages": 30,
+      "packages": 1,
+      "passed": 1,
+      "http": {
+        "total": 34,
+        "checked": 34,
+        "passed": 34,
+        "failed": []
+      },
+      "failed": [],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "48b73924ef7871823b8744958ca82d27e1556210b42b44e0c8d551112cd3f1eb"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "version": "1418",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 365,
+      "packages": 101,
+      "passed": 68,
+      "http": {
+        "total": 577,
+        "checked": 577,
+        "passed": 577,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "vipshop/asyncSub/package3/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/asyncSub/package/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/asyncSub/package2/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/asyncSub/zhuque/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/asyncSub/qqmap/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/asyncSub/cart/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/asynPackage/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/user/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/shop/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/public/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/checkout/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/login/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/microProductdetail/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/searchbypic/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/gDiamond/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/coin/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/debugger/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/userEducation/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/msgCenter/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/customer/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/allowance/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/livePlayer/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/inviteEarn/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/shareActivity/complaint/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/shareActivity/shareAct/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/shareActivity/redPackCoverTask/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/outlet/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/shareActivity/oldBringNewV2/",
+          "reason": "[\"null\",\"undefined\"]"
+        },
+        {
+          "root": "vipshop/jimei/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/shareActivity/awardStepBack/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/studentVerify/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "vipshop/multiTrigger/",
+          "reason": "[\"undefined\"]"
+        },
+        {
+          "root": "skills/",
+          "reason": "[\"undefined\"]"
+        }
+      ],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "dacd786c5e322e8db6c6b614bf9ac4cba9f36ea9abce09a6cd0709e61ccfb38c"
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "version": "215",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 62,
+      "packages": 36,
+      "passed": 34,
+      "http": {
+        "total": 136,
+        "checked": 136,
+        "passed": 136,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "pages/focus_service/",
+          "reason": "page.evaluate: Error: Uncaught ReferenceError: app is not defined"
+        },
+        {
+          "root": "pages/help_home/",
+          "reason": "page.evaluate: Error: Uncaught ReferenceError: app is not defined"
+        }
+      ],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "3295f27461dcac03031c100b35c3acf2d762c4d82ae502345438ea7fd328825e"
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "version": "841",
+      "kind": "miniprogram",
+      "state": "startup-blank",
+      "pages": 218,
+      "packages": 57,
+      "passed": 51,
+      "http": {
+        "total": 336,
+        "checked": 336,
+        "passed": 336,
+        "failed": []
+      },
+      "failed": [
+        {
+          "root": "__APP__",
+          "reason": "未注册 pages/baxia/webview/index"
+        },
+        {
+          "root": "pages-pintuan/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'toLowerCase')"
+        },
+        {
+          "root": "pintuan-order/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'toLowerCase')"
+        },
+        {
+          "root": "elecheck/",
+          "reason": "未注册 elecheck/pages/index"
+        },
+        {
+          "root": "ele-order-detail/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading '__moduleCache__')"
+        },
+        {
+          "root": "ele-cmp/",
+          "reason": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading '__moduleCache__')"
+        }
+      ],
+      "startupErrors": [
+        "Cannot read properties of undefined (reading 'params')",
+        "[object Object]"
+      ],
+      "missingPlugins": [],
+      "archiveSHA256": "6915346ae75b985aa18bafd39f8c8a22fa8655c0e0d7153a38da9f9c7ea5aca5"
+    },
+    {
+      "appid": "wxfb796f037077edb6",
+      "name": "拍机堂",
+      "version": "35",
+      "kind": "miniprogram",
+      "state": "startup-visible",
+      "pages": 14,
+      "packages": 1,
+      "passed": 1,
+      "http": {
+        "total": 16,
+        "checked": 16,
+        "passed": 16,
+        "failed": []
+      },
+      "failed": [],
+      "startupErrors": [],
+      "missingPlugins": [],
+      "archiveSHA256": "c59485643d87584772c75ef9f7a4e10d4a6c89b9e5d0b7ee7648aab33a8495c0"
+    }
+  ]
+}

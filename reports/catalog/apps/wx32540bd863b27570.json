@@ -1,0 +1,391 @@
+{
+  "checkedAt": "2026-12-09T05:22:49.883Z",
+  "appid": "wx32540bd863b27570",
+  "name": "拼多多",
+  "version": "1878",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "routes": 18,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 18,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_a/",
+      "target": "package_a/comment_share/comment_share",
+      "routes": 10,
+      "file": "package_a/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 10,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_a/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_b/",
+      "target": "package_b/bind_phone_number/bind_phone_number",
+      "routes": 10,
+      "file": "package_b/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 10,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_b/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_c/",
+      "target": "package_c/goods_comments/goods_comments",
+      "routes": 8,
+      "file": "package_c/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_c/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_d/",
+      "target": "package_d/paid_express/paid_express",
+      "routes": 5,
+      "file": "package_d/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_d/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_e/",
+      "target": "package_e/orders/orders",
+      "routes": 5,
+      "file": "package_e/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_e/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_f/",
+      "target": "package_f/custom_service/custom_service",
+      "routes": 4,
+      "file": "package_f/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_f/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_g/",
+      "target": "package_g/live_room/live_room",
+      "routes": 3,
+      "file": "package_g/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_g/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_h/vegetables/",
+      "target": "package_h/vegetables/pages/vgt_mall_list/vgt_mall_list",
+      "routes": 8,
+      "file": "package_h/vegetables/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_h/vegetables/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_i/welfare/",
+      "target": "package_i/welfare/pages/vegsub_native_web/vegsub_native_web",
+      "routes": 8,
+      "file": "package_i/welfare/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_i/welfare/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_debug/",
+      "target": "package_debug/debug/debug",
+      "routes": 1,
+      "file": "package_debug/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_debug/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_h/vegetables_2/",
+      "target": "package_h/vegetables_2/pages_vendor/vgt_back/vgt_back",
+      "routes": 7,
+      "file": "package_h/vegetables_2/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_h/vegetables_2/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_activity/garden/",
+      "target": "package_activity/garden/pages/index/index",
+      "routes": 4,
+      "file": "package_activity/garden/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'mobx')\n    at onError (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx32540bd863b27570/__wxa__/runtime/host.js:3616:57",
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_activity/gallery/",
+      "target": "package_activity/gallery/gallery_page/gallery_page",
+      "routes": 1,
+      "file": "package_activity/gallery/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_activity/gallery/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_activity/farm/",
+      "target": "package_activity/farm/pages/sharetransfer/index",
+      "routes": 15,
+      "file": "package_activity/farm/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 15,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_activity/farm/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_activity/ranch/",
+      "target": "package_activity/ranch/pages/index/index",
+      "routes": 1,
+      "file": "package_activity/ranch/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_activity/ranch/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [
+        "undefined"
+      ],
+      "runtimeErrors": [
+        "undefined"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "__wx__/",
+      "target": "__wx__/functional-page",
+      "routes": 3,
+      "file": "__wx__/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 1,
+      "missingRegistrations": [
+        "__wx__/open-api-redirecting-page",
+        "__wx__/choose-wifi-credential-page"
+      ],
+      "loaded": [
+        "app-service.js",
+        "__wx__/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 111,
+    "subpackages": 16,
+    "serviceFiles": 17,
+    "frameFiles": 17,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "sendCoupon",
+        "provider": "wxf3f436ba9bd4be7b",
+        "version": "2.0.3",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 1,
+      "path": "pages/index/index",
+      "query": {},
+      "frameName": "wxa-webview-1"
+    },
+    "loaded": [
+      "app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "手机壳\n热门\n食品\n百货\n医药\n母婴\n女装\n鞋包\n车品\n内衣\n电器\n水果\n家纺\n男装\n美妆\n运动\n家装\n家具\n饰品\n手机\n电脑\n海淘\n特殊食品\n限时秒杀\n充值中心\n补贴多人团\n多多果园\n其他\n百亿补贴\n大牌正品\n3200\n6404.8\n7094\n2096\n绘图区域",
+    "visibleMedia": 1,
+    "runtimeErrors": [],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 147,
+    "checked": 147,
+    "passed": 147,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:23:03.283Z",
+  "archiveSHA256": "2a0c2f44b54bbc79af7ec6dd8c40da979e2fc676dfe9ec068b630a4ea0245a5a",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

@@ -1,3 +1,4 @@
+import { appUrl } from '../appUrl';
 /**
  * 宿主页面入口（打包为 /__wxa__/runtime/host.js）
  */
@@ -14,7 +15,7 @@ import { PhoneShell } from './ui/PhoneShell';
 
 async function main() {
   const root = document.getElementById('wxa-root')!;
-  const info: AppInfo = await (await fetch('/__wxa__/app-info.json')).json();
+  const info: AppInfo = await (await fetch(appUrl('/__wxa__/app-info.json'))).json();
   const restore = new PageStackRestore(info.appid);
 
   const sendReport = info.liveReload === false ? () => undefined : connectDevServer(restore);
@@ -24,7 +25,7 @@ async function main() {
     return;
   }
 
-  if (info.trafficPanel && info.liveReload !== false) installTrafficPanel();
+  if (info.trafficPanel) installTrafficPanel();
   const host = new Host(info, root, sendReport);
   (window as any).__wxaHost = host;
 
@@ -49,7 +50,7 @@ async function runSetup(host: Host, setup: NonNullable<AppInfo['setup']>): Promi
   try {
     if (setup.error) throw new Error(setup.error);
     // 地址是变量：esbuild 不会尝试在打包时解析它
-    const url = '/__wxa__/setup.js';
+    const url = appUrl('/__wxa__/setup.js');
     const module = await import(url);
     console.info(formatSetupSummary(await applySetup(module.default, host, setup.env)));
     return true;
@@ -92,7 +93,7 @@ function launchTarget(info: AppInfo): LaunchTarget {
 /** 文件变化后热更新或整页刷新；编译出错时显示错误。返回把报错发给开发服务器的函数 */
 function connectDevServer(restore: PageStackRestore): (report: ConsoleReport) => void {
   const protocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
-  const socket = new WebSocket(`${protocol}//${location.host}/__wxa__/ws`);
+  const socket = new WebSocket(`${protocol}//${location.host}${appUrl('/__wxa__/ws')}`);
   // 连续保存时按顺序应用
   let hotChain = Promise.resolve();
   socket.onmessage = event => {
@@ -137,6 +138,7 @@ async function hotUpdate(update: HotUpdate, restore: PageStackRestore) {
 }
 
 main().catch(error => {
+  (window as any).__wxaStartupError = error.message;
   console.error('[wxa-runner] 启动失败', error);
   document.body.textContent = `wxa-runner 启动失败：${error.message}`;
 });

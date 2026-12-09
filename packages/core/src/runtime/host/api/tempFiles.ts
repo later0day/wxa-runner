@@ -1,3 +1,4 @@
+import { appUrl } from '../../appUrl';
 /**
  * 临时文件：canvas 导出、拍照、选图、下载的结果都存在开发服务器上
  *
@@ -7,7 +8,7 @@
 
 import { fileSession } from '../../fileSession';
 
-const TEMP_DIR = '/__wxa__/tmp';
+const TEMP_DIR = appUrl('/__wxa__/tmp');
 
 /**
  * @param type 扩展名（如 png），读取时按它返回 Content-Type

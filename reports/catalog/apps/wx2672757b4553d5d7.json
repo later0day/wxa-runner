@@ -1,0 +1,580 @@
+{
+  "checkedAt": "2026-12-09T05:22:30.472Z",
+  "appid": "wx2672757b4553d5d7",
+  "name": "快团团",
+  "version": "2731",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "packageMain/pages/index/index",
+      "routes": 5,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageLocalLive/",
+      "target": "packageLocalLive/pages/localLivingActivity/localLivingActivity",
+      "routes": 1,
+      "file": "packageLocalLive/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageLocalLive/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageFriendPay/",
+      "target": "packageFriendPay/pages/friendPayLanding/friendPayLanding",
+      "routes": 1,
+      "file": "packageFriendPay/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageFriendPay/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageVideo/",
+      "target": "packageVideo/pages/videoSwiper/videoSwiper",
+      "routes": 1,
+      "file": "packageVideo/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageVideo/app-service.js",
+        "mainAsy/app-service.js",
+        "activityAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "mainAsy/",
+      "target": "mainAsy/pages/empty/empty",
+      "routes": 1,
+      "file": "mainAsy/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "activityAsy/",
+      "target": "activityAsy/pages/empty",
+      "routes": 1,
+      "file": "activityAsy/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "activityAsy/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/",
+      "target": "pages/index/index",
+      "routes": 21,
+      "file": "pages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 21,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageA/",
+      "target": "packageA/pages/liveRoom/liveRoom",
+      "routes": 12,
+      "file": "packageA/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 12,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageA/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageActivity/",
+      "target": "packageActivity/pages/toServicePage/index",
+      "routes": 51,
+      "file": "packageActivity/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught ReferenceError: REC_UNIVERSAL_SRC is not defined\n    at onError (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx2672757b4553d5d7/__wxa__/runtime/host.js:3616:57",
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageToB/",
+      "target": "packageToB/pages/setAdmin/index",
+      "routes": 94,
+      "file": "packageToB/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 94,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageToB/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageCenter/",
+      "target": "packageCenter/pages/captainV2/captainV2",
+      "routes": 81,
+      "file": "packageCenter/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 81,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageCenter/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageCreate/",
+      "target": "packageCreate/pages/mentionManager/mentionManager",
+      "routes": 70,
+      "file": "packageCreate/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 70,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageCreate/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageCreateSub/",
+      "target": "packageCreateSub/pages/xcAddByActivity/xcAddByActivity",
+      "routes": 12,
+      "file": "packageCreateSub/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 12,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageCreateSub/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageScan/",
+      "target": "packageScan/pages/payScan/payScan",
+      "routes": 7,
+      "file": "packageScan/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageScan/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageSupply/",
+      "target": "packageSupply/pages/supplyMessageBox/supplyMessageBox",
+      "routes": 77,
+      "file": "packageSupply/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 77,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageSupply/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageToC/",
+      "target": "packageToC/pages/acgPaymentTips/acgPaymentTips",
+      "routes": 40,
+      "file": "packageToC/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 40,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageToC/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageMallToB/",
+      "target": "packageMallToB/pages/mallSetting/mallSetting",
+      "routes": 11,
+      "file": "packageMallToB/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 11,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageMallToB/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageOther/",
+      "target": "packageOther/pages/risk/risk",
+      "routes": 46,
+      "file": "packageOther/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 46,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageOther/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageCheckout/",
+      "target": "packageCheckout/pages/orderCheckout/orderCheckout",
+      "routes": 1,
+      "file": "packageCheckout/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageCheckout/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageMall/",
+      "target": "packageMall/pages/captainShop/captainShop",
+      "routes": 8,
+      "file": "packageMall/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageMall/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "package_c/",
+      "target": "package_c/pay/pay",
+      "routes": 1,
+      "file": "package_c/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "package_c/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageHelpSell/",
+      "target": "packageHelpSell/pages/recoCommDetail/recoCommDetail",
+      "routes": 72,
+      "file": "packageHelpSell/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 72,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageHelpSell/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageAuth/",
+      "target": "packageAuth/pages/modifyMallMobile/modifyMallMobile",
+      "routes": 5,
+      "file": "packageAuth/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageAuth/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageCharts/",
+      "target": "packageCharts/pages/groupChatData/groupChatData",
+      "routes": 7,
+      "file": "packageCharts/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageCharts/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageLogistics/",
+      "target": "packageLogistics/pages/logisticsInfo/logisticsInfo",
+      "routes": 1,
+      "file": "packageLogistics/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageLogistics/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "packageDemo/",
+      "target": "packageDemo/pages/activity/activity",
+      "routes": 1,
+      "file": "packageDemo/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "packageDemo/app-service.js",
+        "mainAsy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 628,
+    "subpackages": 25,
+    "serviceFiles": 26,
+    "frameFiles": 26,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "materialPlugin",
+        "provider": "wx4d2deeab3aed6e5a",
+        "version": "1.0.13",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 1,
+      "path": "packageMain/pages/index/index",
+      "query": {},
+      "frameName": "wxa-webview-1"
+    },
+    "loaded": [
+      "app-service.js",
+      "mainAsy/app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "",
+    "visibleMedia": 0,
+    "runtimeErrors": [],
+    "pageErrors": []
+  },
+  "state": "startup-blank",
+  "http": {
+    "total": 682,
+    "checked": 682,
+    "passed": 682,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:22:49.882Z",
+  "archiveSHA256": "0dacf37dadbe0d45bac7cff3bd6e6fbba55927c6516ad6ed24bff957ad0b0b12",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

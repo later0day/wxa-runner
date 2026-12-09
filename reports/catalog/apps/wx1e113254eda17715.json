@@ -1,0 +1,2021 @@
+{
+  "checkedAt": "2026-12-09T05:21:27.771Z",
+  "appid": "wx1e113254eda17715",
+  "name": "叮咚买菜",
+  "version": "868",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "pages/mainPackage/home/home",
+      "routes": 6,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/mainPackage/vip/",
+      "target": "pages/mainPackage/vip/vip",
+      "routes": 1,
+      "file": "pages/mainPackage/vip/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/mainPackage/vip/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/shuaiGuoPackage/",
+      "target": "pages/shuaiGuoPackage/shuaiGuo/shuaiGuo",
+      "routes": 2,
+      "file": "pages/shuaiGuoPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/shuaiGuoPackage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/productDetail/",
+      "target": "pages/productDetail/productDetail",
+      "routes": 1,
+      "file": "pages/productDetail/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/productDetail/app-service.js",
+        "pages/productPackage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/recipesDetail/",
+      "target": "pages/recipesDetail/recipesDetail",
+      "routes": 1,
+      "file": "pages/recipesDetail/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/recipesDetail/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/home/",
+      "target": "pages/home/home",
+      "routes": 1,
+      "file": "pages/home/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/home/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/spellLuckRedPacket/",
+      "target": "pages/spellLuckRedPacket/spellLuckRedPacket",
+      "routes": 1,
+      "file": "pages/spellLuckRedPacket/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/spellLuckRedPacket/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js",
+        "pages/redPacketPackage/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/share2HelpPackageV2/",
+      "target": "pages/share2HelpPackageV2/atyDetail/atyDetail",
+      "routes": 5,
+      "file": "pages/share2HelpPackageV2/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/share2HelpPackageV2/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/shareInviteHelpPackage/",
+      "target": "pages/shareInviteHelpPackage/atyDetail/atyDetail",
+      "routes": 2,
+      "file": "pages/shareInviteHelpPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/shareInviteHelpPackage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/lotteryPackage/",
+      "target": "pages/lotteryPackage/marketingLottery/marketingLottery",
+      "routes": 2,
+      "file": "pages/lotteryPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/lotteryPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/redPacketPackage/",
+      "target": "pages/redPacketPackage/luckRedPacket/luckRedPacket",
+      "routes": 3,
+      "file": "pages/redPacketPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/redPacketPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/common/",
+      "target": "pages/common/loginChoose/loginChoose",
+      "routes": 8,
+      "file": "pages/common/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/redirectPackage/",
+      "target": "pages/redirectPackage/redirect/index",
+      "routes": 1,
+      "file": "pages/redirectPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/redirectPackage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/addressPackage/",
+      "target": "pages/addressPackage/addressCreate/addressCreate",
+      "routes": 5,
+      "file": "pages/addressPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/addressPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/searchPackage/",
+      "target": "pages/searchPackage/searchHistory",
+      "routes": 2,
+      "file": "pages/searchPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/searchPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/asyncComponentsPages/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/recipesPackage/",
+      "target": "pages/recipesPackage/recipesDetail/recipesDetail",
+      "routes": 3,
+      "file": "pages/recipesPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/recipesPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/vipPackage/",
+      "target": "pages/vipPackage/vipProduct/vipProduct",
+      "routes": 8,
+      "file": "pages/vipPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/vipPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/tradeProductPackage/",
+      "target": "pages/tradeProductPackage/tradeList/tradeList",
+      "routes": 4,
+      "file": "pages/tradeProductPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/tradeProductPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/asyncPageFooterCart/app-service.js",
+        "pages/asyncComponentsPages/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/productPackage/",
+      "target": "pages/productPackage/productDetail/productDetail",
+      "routes": 6,
+      "file": "pages/productPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/productPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/asyncComponentsPages/app-service.js",
+        "pages/AsyncNewHgComp/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/questionsPackage/",
+      "target": "pages/questionsPackage/questions/questions",
+      "routes": 1,
+      "file": "pages/questionsPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/questionsPackage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/minePackage/",
+      "target": "pages/minePackage/gifts/gifts",
+      "routes": 27,
+      "file": "pages/minePackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 27,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/minePackage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/fmsPackage/",
+      "target": "pages/fmsPackage/fmsInvoicing/fms/invoicingServer",
+      "routes": 8,
+      "file": "pages/fmsPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/fmsPackage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/mobileAuthPackage/",
+      "target": "pages/mobileAuthPackage/mobileAuth/mobileAuth",
+      "routes": 1,
+      "file": "pages/mobileAuthPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/mobileAuthPackage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/paymentPassPackage/",
+      "target": "pages/paymentPassPackage/paymentPass/paymentPass",
+      "routes": 1,
+      "file": "pages/paymentPassPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/paymentPassPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/asyncPageCustomHeader/app-service.js",
+        "pages/asyncComponentsPages/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/userInfoPackage/",
+      "target": "pages/userInfoPackage/userInfo/userInfo",
+      "routes": 3,
+      "file": "pages/userInfoPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/userInfoPackage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/afterSalePackage/",
+      "target": "pages/afterSalePackage/refund/refund",
+      "routes": 7,
+      "file": "pages/afterSalePackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/afterSalePackage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/autoScenePackage/",
+      "target": "pages/autoScenePackage/thirdSide/thirdSide",
+      "routes": 1,
+      "file": "pages/autoScenePackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/autoScenePackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/couponPackage/",
+      "target": "pages/couponPackage/userCoupon/userCoupon",
+      "routes": 2,
+      "file": "pages/couponPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/couponPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/couponCenterPackage/",
+      "target": "pages/couponCenterPackage/couponCenter/couponCenter",
+      "routes": 1,
+      "file": "pages/couponCenterPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/couponCenterPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/userBuyPackage/",
+      "target": "pages/userBuyPackage/oftenBuy/oftenBuy",
+      "routes": 2,
+      "file": "pages/userBuyPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/userBuyPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/asyncComponentsPages/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/orderNotePackage/",
+      "target": "pages/orderNotePackage/editNote/editNote",
+      "routes": 1,
+      "file": "pages/orderNotePackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/orderNotePackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/makeOrderPackage/",
+      "target": "pages/makeOrderPackage/newMakeOrder",
+      "routes": 1,
+      "file": "pages/makeOrderPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/makeOrderPackage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/orderPayResultPackage/",
+      "target": "pages/orderPayResultPackage/payResult",
+      "routes": 1,
+      "file": "pages/orderPayResultPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/orderPayResultPackage/app-service.js",
+        "pages/asyncPagesOrder/app-service.js",
+        "pages/asyncComponentsPages/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/orderCommentPackage/",
+      "target": "pages/orderCommentPackage/commentAdd/commentAdd",
+      "routes": 2,
+      "file": "pages/orderCommentPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/orderCommentPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/orderPackage/",
+      "target": "pages/orderPackage/mineOrders/mineOrders",
+      "routes": 3,
+      "file": "pages/orderPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/orderPackage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js",
+        "pages/asyncPagePickerTime/app-service.js",
+        "pages/asyncPagesOrder/app-service.js",
+        "pages/asyncPagesCoupon/app-service.js",
+        "pages/asyncComponentsPages/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/orderOperatePackage/",
+      "target": "pages/orderOperatePackage/orderSearch/orderSearch",
+      "routes": 4,
+      "file": "pages/orderOperatePackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/orderOperatePackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/asyncPagePickerTime/app-service.js",
+        "pages/asyncPagesOrder/app-service.js",
+        "pages/asyncComponentsPages/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/activityPackage/",
+      "target": "pages/activityPackage/drawCircle/drawCircle",
+      "routes": 31,
+      "file": "pages/activityPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 31,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/activityPackage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/invoicePackage/",
+      "target": "pages/invoicePackage/scan/scan",
+      "routes": 5,
+      "file": "pages/invoicePackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/invoicePackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/groupPackage/",
+      "target": "pages/groupPackage/groupList/groupList",
+      "routes": 3,
+      "file": "pages/groupPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/groupPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/repayPackage/",
+      "target": "pages/repayPackage/repay/repay",
+      "routes": 1,
+      "file": "pages/repayPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/repayPackage/app-service.js",
+        "pages/asyncComponentsPages/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/combinationProduct/",
+      "target": "pages/combinationProduct/combinationProduct",
+      "routes": 1,
+      "file": "pages/combinationProduct/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/combinationProduct/app-service.js",
+        "pages/asyncComponentsPages/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/likePackage/",
+      "target": "pages/likePackage/likePackage",
+      "routes": 1,
+      "file": "pages/likePackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/likePackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/asyncComponentsPages/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pieceTogether/",
+      "target": "pages/pieceTogether/pieceTogether",
+      "routes": 1,
+      "file": "pages/pieceTogether/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/pieceTogether/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/asyncComponentsPages/app-service.js",
+        "pages/asyncPageTabNav/app-service.js",
+        "pages/asyncPageFooterCart/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/productChannel/",
+      "target": "pages/productChannel/productChannel",
+      "routes": 3,
+      "file": "pages/productChannel/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/productChannel/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/payMiddlePackage/",
+      "target": "pages/payMiddlePackage/payMiddlePage/payMiddlePage",
+      "routes": 1,
+      "file": "pages/payMiddlePackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/payMiddlePackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pickUp/",
+      "target": "pages/pickUp/pickUp",
+      "routes": 1,
+      "file": "pages/pickUp/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/pickUp/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/Page404/",
+      "target": "pages/Page404/Page404",
+      "routes": 1,
+      "file": "pages/Page404/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/Page404/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/payAppPackage/",
+      "target": "pages/payAppPackage/payAppPage/payAppPage",
+      "routes": 1,
+      "file": "pages/payAppPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/payAppPackage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/friendPaymentPackage/",
+      "target": "pages/friendPaymentPackage/friendPayment/friendPayment",
+      "routes": 1,
+      "file": "pages/friendPaymentPackage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/friendPaymentPackage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js",
+        "pages/asyncPageCustomHeader/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPagesCoupon/",
+      "target": "pages/asyncPagesCoupon/CommentPop/CommentPop",
+      "routes": 2,
+      "file": "pages/asyncPagesCoupon/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPagesCoupon/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPagesDelivery/",
+      "target": "pages/asyncPagesDelivery/AsyncFreightView/AsyncFreightView",
+      "routes": 4,
+      "file": "pages/asyncPagesDelivery/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPagesDelivery/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPagesOrder/",
+      "target": "pages/asyncPagesOrder/SelfPickUpInfo/SelfPickUpInfo",
+      "routes": 15,
+      "file": "pages/asyncPagesOrder/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 15,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPagesOrder/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/AsyncCouponPackagePop/",
+      "target": "pages/AsyncCouponPackagePop/AsyncCouponPackagePop/AsyncCouponPackagePop",
+      "routes": 1,
+      "file": "pages/AsyncCouponPackagePop/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncCouponPackagePop/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/AsyncAddOrderNotPop/",
+      "target": "pages/AsyncAddOrderNotPop/AsyncAddOrderNotPop/AsyncAddOrderNotPop",
+      "routes": 1,
+      "file": "pages/AsyncAddOrderNotPop/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncAddOrderNotPop/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/AsyncNorderGiftPop/",
+      "target": "pages/AsyncNorderGiftPop/AsyncNorderGiftPop/AsyncNorderGiftPop",
+      "routes": 1,
+      "file": "pages/AsyncNorderGiftPop/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncNorderGiftPop/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/AsyncAddOrderConfirmModal/",
+      "target": "pages/AsyncAddOrderConfirmModal/AsyncAddOrderConfirmModal/AsyncAddOrderConfirmModal",
+      "routes": 1,
+      "file": "pages/AsyncAddOrderConfirmModal/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncAddOrderConfirmModal/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/AsyncPagesHome/",
+      "target": "pages/AsyncPagesHome/AsyncOldFriendAds/AsyncOldFriendAds",
+      "routes": 22,
+      "file": "pages/AsyncPagesHome/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 22,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/AsyncPagesCart/",
+      "target": "pages/AsyncPagesCart/AsyncGiftsProductPop/AsyncGiftsProductPop",
+      "routes": 13,
+      "file": "pages/AsyncPagesCart/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 13,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncPagesCart/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPageRankComp/",
+      "target": "pages/asyncPageRankComp/rankComp/rankComp",
+      "routes": 1,
+      "file": "pages/asyncPageRankComp/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPageRankComp/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPagesProductComp/",
+      "target": "pages/asyncPagesProductComp/productComp/productComp",
+      "routes": 2,
+      "file": "pages/asyncPagesProductComp/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPagesProductComp/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPagesSearch/",
+      "target": "pages/asyncPagesSearch/FeedBackSwitch/FeedBackSwitch",
+      "routes": 2,
+      "file": "pages/asyncPagesSearch/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPagesSearch/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPageAddMiniProgram/",
+      "target": "pages/asyncPageAddMiniProgram/AddMiniProgram/AddMiniProgram",
+      "routes": 1,
+      "file": "pages/asyncPageAddMiniProgram/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPageAddMiniProgram/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPageRefund/",
+      "target": "pages/asyncPageRefund/AsyncCustomConfirm/AsyncCustomConfirm",
+      "routes": 1,
+      "file": "pages/asyncPageRefund/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPageRefund/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPageCustomHeader/",
+      "target": "pages/asyncPageCustomHeader/CustomHeader/CustomHeader",
+      "routes": 1,
+      "file": "pages/asyncPageCustomHeader/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPageCustomHeader/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPageFoodList/",
+      "target": "pages/asyncPageFoodList/FoodList/FoodList",
+      "routes": 1,
+      "file": "pages/asyncPageFoodList/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPageFoodList/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPageFooterCart/",
+      "target": "pages/asyncPageFooterCart/FooterCart/FooterCart",
+      "routes": 1,
+      "file": "pages/asyncPageFooterCart/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPageFooterCart/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPageImageHeader/",
+      "target": "pages/asyncPageImageHeader/ImageHeader/ImageHeader",
+      "routes": 1,
+      "file": "pages/asyncPageImageHeader/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPageImageHeader/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPagePickerTime/",
+      "target": "pages/asyncPagePickerTime/PickerTime/PickerTime",
+      "routes": 1,
+      "file": "pages/asyncPagePickerTime/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPagePickerTime/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPagePopBoxVip/",
+      "target": "pages/asyncPagePopBoxVip/PopBoxVip/PopBoxVip",
+      "routes": 1,
+      "file": "pages/asyncPagePopBoxVip/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPagePopBoxVip/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPagePopConfirmBoxVip/",
+      "target": "pages/asyncPagePopConfirmBoxVip/PopConfirmBoxVip/PopConfirmBoxVip",
+      "routes": 1,
+      "file": "pages/asyncPagePopConfirmBoxVip/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPagePopConfirmBoxVip/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPageTabNav/",
+      "target": "pages/asyncPageTabNav/TabNav/TabNav",
+      "routes": 1,
+      "file": "pages/asyncPageTabNav/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPageTabNav/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncPageNewProduct/",
+      "target": "pages/asyncPageNewProduct/AsyncTodoList/AsyncTodoList",
+      "routes": 4,
+      "file": "pages/asyncPageNewProduct/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncPageNewProduct/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/AsyncTabBarMinePage/",
+      "target": "pages/AsyncTabBarMinePage/AsyncTabBarMine/AsyncTabBarMine",
+      "routes": 1,
+      "file": "pages/AsyncTabBarMinePage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncTabBarMinePage/app-service.js",
+        "pages/asyncComponentsPages/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/AsyncPagesMine/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/AsyncTabBarCatePage/",
+      "target": "pages/AsyncTabBarCatePage/AsyncTabBarCate/AsyncTabBarCate",
+      "routes": 1,
+      "file": "pages/AsyncTabBarCatePage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncTabBarCatePage/app-service.js",
+        "pages/common/app-service.js",
+        "pages/asyncComponentsPages/app-service.js",
+        "pages/asyncPagesSearch/app-service.js",
+        "pages/AsyncNewHgComp/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncHoldOrderContainer/",
+      "target": "pages/asyncHoldOrderContainer/AsyncHoldOrderContainer/AsyncHoldOrderContainer",
+      "routes": 1,
+      "file": "pages/asyncHoldOrderContainer/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncHoldOrderContainer/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncGuessULike/",
+      "target": "pages/asyncGuessULike/GuessHome/GuessHome",
+      "routes": 1,
+      "file": "pages/asyncGuessULike/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncGuessULike/app-service.js",
+        "pages/common/app-service.js",
+        "pages/AsyncPagesHome/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')",
+        "t.apiGetDataFn is not a function"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncShareHelp/",
+      "target": "pages/asyncShareHelp/CountDownCircle/CountDownCircle",
+      "routes": 1,
+      "file": "pages/asyncShareHelp/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncShareHelp/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/AsyncPagesMine/",
+      "target": "pages/AsyncPagesMine/TextSizeAdjustToFit/TextSizeAdjustToFit",
+      "routes": 3,
+      "file": "pages/AsyncPagesMine/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncPagesMine/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncMakeOrderPage/",
+      "target": "pages/asyncMakeOrderPage/RemarkOptAlert/RemarkOptAlert",
+      "routes": 1,
+      "file": "pages/asyncMakeOrderPage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncMakeOrderPage/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncGuideModal/",
+      "target": "pages/asyncGuideModal/AsyncGuideModal/AsyncGuideModal",
+      "routes": 1,
+      "file": "pages/asyncGuideModal/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/asyncGuideModal/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/AsyncNewHgComp/",
+      "target": "pages/AsyncNewHgComp/AsyncNewHgComp/AsyncNewHgComp",
+      "routes": 2,
+      "file": "pages/AsyncNewHgComp/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/AsyncNewHgComp/app-service.js",
+        "pages/AsyncPagesHome/app-service.js",
+        "pages/common/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "Cannot read properties of undefined (reading 'call')"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/asyncComponentsPages/",
+      "target": "pages/asyncComponentsPages/sizeAlertComp/sizeAlertComp",
+      "routes": 67,
+      "file": "pages/asyncComponentsPages/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: Cannot read properties of undefined (reading 'call')\n    at onError (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx1e113254eda17715/__wxa__/runtime/host.js:3616:57",
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 337,
+    "subpackages": 81,
+    "serviceFiles": 82,
+    "frameFiles": 82,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "sendCoupon",
+        "provider": "wxf3f436ba9bd4be7b",
+        "version": "1.2.0",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 2,
+      "path": "pages/common/loginChoose/loginChoose",
+      "query": {
+        "source": ""
+      },
+      "frameName": "wxa-webview-2"
+    },
+    "loaded": [
+      "app-service.js",
+      "pages/AsyncPagesHome/app-service.js",
+      "pages/common/app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "用户一键登录\n我已认真阅读并同意叮咚买菜《服务协议》、《隐私政策》\n其他登录方式\n短信验证登录\n未注册过的用户将直接为您创建叮咚账号\n获取用户授权态失败,请退出重新登录",
+    "visibleMedia": 0,
+    "runtimeErrors": [
+      "Cannot read properties of undefined (reading 'call')"
+    ],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 503,
+    "checked": 503,
+    "passed": 503,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:22:30.470Z",
+  "archiveSHA256": "b8fe9a3cc358efc2698accea4202f234e9157d006a8c450875d6fbc445af317d",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

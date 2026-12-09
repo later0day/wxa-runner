@@ -91,6 +91,19 @@ try {
     plugin.alias = declaration[0];
     plugin.version = declaration[1].version;
   }
+  // Older phone releases store the compiled WXML/WXSS runtime as inline scripts
+  // in page-frame.html rather than page-frame.js. Preserve that code verbatim.
+  const legacyFrames = [];
+  for (const file of [...codeFiles].filter(file => /(?:^|\/)page-frame\.html$/.test(file))) {
+    const target = file.replace(/\.html$/, '.js');
+    if (codeFiles.has(target)) continue;
+    const html = fs.readFileSync(path.join(staging, file), 'utf8');
+    const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi)];
+    if (!scripts.length || scripts.some(script => /\bsrc\s*=/.test(script[1]))) throw new Error(`无法导入外链模板入口：${file}`);
+    fs.writeFileSync(path.join(staging, target), scripts.map(script => script[2]).join('\n;\n'));
+    codeFiles.add(target);
+    legacyFrames.push(file);
+  }
   const frameFile = root =>
     ['app-wxss.js', 'page-frame.js']
       .map(file => root + file)
@@ -107,7 +120,7 @@ try {
   fs.writeFileSync(path.join(staging, 'app.json'), JSON.stringify({ pages: config.pages }, null, 2));
   fs.writeFileSync(
     path.join(staging, 'wxa.compiled.json'),
-    JSON.stringify({ format: 1, appid: source.appid, version: source.version, serviceFiles, frameFiles, plugins }, null, 2)
+    JSON.stringify({ format: 1, appid: source.appid, version: source.version, serviceFiles, frameFiles, plugins, legacyFrames }, null, 2)
   );
   fs.renameSync(staging, destination);
   console.log(

@@ -1,0 +1,150 @@
+{
+  "checkedAt": "2026-12-09T06:11:15.153Z",
+  "appid": "wx964d834db5f50879",
+  "name": "京东健康",
+  "version": "139",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "pages/pageA/",
+      "target": "pages/pageA/guidedInspection/index",
+      "routes": 15,
+      "file": "pages/pageA/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 15,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/pageA/app-service.js",
+        "pages/im/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "__APP__",
+      "target": "pages/index/index",
+      "routes": 20,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 20,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/im/app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pageB/",
+      "target": "pages/pageB/realTimeReporting/index",
+      "routes": 17,
+      "file": "pages/pageB/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 17,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/pageB/app-service.js",
+        "pages/im/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/commonPages/",
+      "target": "pages/commonPages/wifiLogin/index",
+      "routes": 3,
+      "file": "pages/commonPages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/commonPages/app-service.js",
+        "pages/im/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/im/",
+      "target": "pages/im/index",
+      "routes": 1,
+      "file": "pages/im/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/im/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 60,
+    "subpackages": 4,
+    "serviceFiles": 5,
+    "frameFiles": 5,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "loginPlugin",
+        "provider": "wxefe655223916819e",
+        "version": "2.0.2",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 2,
+      "path": "pages/im/index",
+      "query": {},
+      "frameName": "wxa-webview-2"
+    },
+    "loaded": [
+      "app-service.js",
+      "pages/im/app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "",
+    "visibleMedia": 0,
+    "runtimeErrors": [],
+    "pageErrors": []
+  },
+  "state": "startup-blank",
+  "http": {
+    "total": 72,
+    "checked": 72,
+    "passed": 72,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T06:11:20.609Z",
+  "archiveSHA256": "5b00a5b44fcb804398c8ad30ea61588dff40bdf90dd139c45896e99cce4d61e7",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

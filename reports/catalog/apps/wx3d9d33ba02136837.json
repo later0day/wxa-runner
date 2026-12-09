@@ -1,0 +1,479 @@
+{
+  "checkedAt": "2026-12-09T05:24:47.568Z",
+  "appid": "wx3d9d33ba02136837",
+  "name": "锅圈商城",
+  "version": "503",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "pages/homePage/homePage",
+      "routes": 12,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 12,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-order/",
+      "target": "pages-order/feedback/index",
+      "routes": 13,
+      "file": "pages-order/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 13,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-order/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-group/",
+      "target": "pages-group/status/index",
+      "routes": 2,
+      "file": "pages-group/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-group/app-service.js",
+        "pages-async-sub/app-service.js",
+        "pages-category/app-service.js",
+        "pages-async/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-account/",
+      "target": "pages-account/selectDeliveryCoupon/index",
+      "routes": 45,
+      "file": "pages-account/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 45,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-account/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-category/",
+      "target": "pages-category/search/index",
+      "routes": 2,
+      "file": "pages-category/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-category/app-service.js",
+        "pages-async/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-web/",
+      "target": "pages-web/webview/index",
+      "routes": 7,
+      "file": "pages-web/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-web/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-market/",
+      "target": "pages-market/goodsDetail/index",
+      "routes": 37,
+      "file": "pages-market/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 37,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-market/app-service.js",
+        "pages-async-sub/app-service.js",
+        "pages-category/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-freshPage/",
+      "target": "pages-freshPage/freshDetail/index",
+      "routes": 12,
+      "file": "pages-freshPage/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 12,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-freshPage/app-service.js",
+        "pages-async-sub/app-service.js",
+        "pages-category/app-service.js",
+        "pages-async/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-public/",
+      "target": "pages-public/empty/index",
+      "routes": 8,
+      "file": "pages-public/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-public/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-rental/",
+      "target": "pages-rental/list/index",
+      "routes": 4,
+      "file": "pages-rental/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-rental/app-service.js",
+        "pages-async-sub/app-service.js",
+        "pages-category/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-b2c/",
+      "target": "pages-b2c/accountB2C/index",
+      "routes": 9,
+      "file": "pages-b2c/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 9,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-b2c/app-service.js",
+        "pages-async-sub/app-service.js",
+        "pages-category/app-service.js",
+        "pages-public/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-luban/",
+      "target": "pages-luban/group-order/index",
+      "routes": 2,
+      "file": "pages-luban/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-luban/app-service.js",
+        "pages-async-sub/app-service.js",
+        "pages-category/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "agree:beforeUnmount"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-cookbook/",
+      "target": "pages-cookbook/detail/index",
+      "routes": 1,
+      "file": "pages-cookbook/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-cookbook/app-service.js",
+        "pages-async-sub/app-service.js",
+        "pages-category/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-cms/",
+      "target": "pages-cms/mainVenue/index",
+      "routes": 1,
+      "file": "pages-cms/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-cms/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-async/",
+      "target": "pages-async/index/index",
+      "routes": 1,
+      "file": "pages-async/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-async/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-member/",
+      "target": "pages-member/saving-card/index",
+      "routes": 14,
+      "file": "pages-member/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 14,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-member/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-async-sub/",
+      "target": "pages-async-sub/index/index",
+      "routes": 1,
+      "file": "pages-async-sub/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-async-sub/app-service.js",
+        "pages-category/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-error/",
+      "target": "pages-error/403/index",
+      "routes": 1,
+      "file": "pages-error/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-error/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-chat/",
+      "target": "pages-chat/home/index",
+      "routes": 1,
+      "file": "pages-chat/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-chat/app-service.js",
+        "pages-async/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages-community/",
+      "target": "pages-community/topic/index",
+      "routes": 9,
+      "file": "pages-community/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 9,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages-community/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 186,
+    "subpackages": 19,
+    "serviceFiles": 20,
+    "frameFiles": 20,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "live-player-plugin",
+        "provider": "wx2b03c6e691cd7370",
+        "version": "1.3.5",
+        "cached": true
+      },
+      {
+        "alias": "WechatSI",
+        "provider": "wx069ba97219f66d99",
+        "version": "latest",
+        "cached": true
+      },
+      {
+        "alias": "studentVerify",
+        "provider": "wxa16657d57059e0f0",
+        "version": "latest",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 2,
+      "path": "pages/licenseAgreement/index",
+      "query": {},
+      "frameName": "wxa-webview-2"
+    },
+    "loaded": [
+      "app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "温馨提示\n亲爱的用户，欢迎您使用锅圈商城，同时也感谢您对锅圈的信任！我们非常重视您的个人信息和隐私保护，为了更好地保证您的个人权益，我们根据相关的法律制定了《锅圈隐私政策》和《锅圈用户协议》。请您充分阅读并了解在使用本软件过程中我们可能会收集、使用您的个人信息，并希望您着重关注：\n1.为了给您提供服务，我们将根据您的授权收集一些必要的信息（例如您的联系电话、位置、配送地址等）。 2.为了让您及时获悉锅圈各项产品信息、促销信息等，我们可能会基于您的手机号码以短信、外呼等方式向您传递商业信息，若您不希望接收该类信息，您可以按照我们提供的方式予以拒绝。 3.您可以对上述信息进行访问、更正、删除以及注销账户，我们也将采取网络安全，数据安全保护等措施保障您的信息安全。 4.未经您的授权同意，我们不会将以上信息共享给第三方或您未授权的其他用户。\n不同意\n同意",
+    "visibleMedia": 0,
+    "runtimeErrors": [],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 232,
+    "checked": 232,
+    "passed": 232,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:25:01.778Z",
+  "archiveSHA256": "447cd15cc592dbb8aac98031af2cf0c2132d1c3f15de09f97668e8ee1df40b69",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

@@ -9,6 +9,17 @@ import { toJs } from '../project/toJs';
 import type { WebviewScript } from './DevServer';
 import { AppBuild, PluginCode, pluginScriptUrl } from './pluginCode';
 
+/** Prefix only runner-generated URLs; business route strings keep their original meaning. */
+export function prefixRuntimePaths(html: string, prefix = ''): string {
+  if (!prefix) return html;
+  return html
+    .replace(
+      /((?:src|href)=["'])(\/(?!\/)[^"']*)/g,
+      (_match, attribute, url) => attribute + (url.startsWith(prefix + '/') ? url : prefix + url)
+    )
+    .replace(/(["'`])\/(__wxa__|__baselib__|__plugin__)\//g, `$1${prefix}/$2/`);
+}
+
 export function hostHtml(): string {
   return `<!DOCTYPE html>
 <html lang="zh-CN">
@@ -55,8 +66,12 @@ export function appserviceHtml(
   const moduleUrls = build.modules.map(id => `/__wxa__/module/${encodeURI(id)}?v=${v}`);
   const bootstrapUrl = `/__wxa__/service-bootstrap.js?v=${v}`;
   const compiledFiles: string[] = build.wxConfig.__wxaCompiled?.serviceFiles ?? [];
-  const bootstrapUrls = [bootstrapUrl, ...compiledFiles.filter(file => file.includes('/') && launch.path.startsWith(file.slice(0, file.lastIndexOf('/') + 1)))
-    .map(file => `/__wxa__/compiled-service/${encodeURI(file)}`)];
+  const bootstrapUrls = [
+    bootstrapUrl,
+    ...compiledFiles
+      .filter(file => file.includes('/') && launch.path.startsWith(file.slice(0, file.lastIndexOf('/') + 1)))
+      .map(file => `/__wxa__/compiled-service/${encodeURI(file)}`)
+  ];
 
   if (options.isolated) {
     const scripts = [...pluginUrls, ...moduleUrls, ...bootstrapUrls];
@@ -112,7 +127,12 @@ ${empty ? '' : '<script src="/__baselib__/WASubContext.js"></script>\n'}<script>
 </html>`;
 }
 
-export function webviewHtml(build: AppBuild, pagePath: string, webviewId: number, options: { hot: boolean; scripts?: WebviewScript[] }): string {
+export function webviewHtml(
+  build: AppBuild,
+  pagePath: string,
+  webviewId: number,
+  options: { hot: boolean; scripts?: WebviewScript[] }
+): string {
   const id = Number(webviewId) || 0;
   return `<!DOCTYPE html>
 <html>
@@ -141,8 +161,16 @@ ${scriptTags(options.scripts, 'body')}<script>
 }
 
 /** 使用包内原始页面片段：glass-easel 的 generateFunc 是模板路径，旧版则是函数。 */
-export function compiledWebviewHtml(build: AppBuild, pagePath: string, webviewId: number, page: { scripts: string[]; html: string }, scripts?: WebviewScript[]): string {
-  const frames = page.scripts.map(file => `<script src="/${escapeHtml(encodeURI(file))}"></script>\n<script>__wxaCompiledLoaded.add(${toJs(file)});</script>`).join('\n');
+export function compiledWebviewHtml(
+  build: AppBuild,
+  pagePath: string,
+  webviewId: number,
+  page: { scripts: string[]; html: string },
+  scripts?: WebviewScript[]
+): string {
+  const frames = page.scripts
+    .map(file => `<script src="/${escapeHtml(encodeURI(file))}"></script>\n<script>__wxaCompiledLoaded.add(${toJs(file)});</script>`)
+    .join('\n');
   return `<!DOCTYPE html><html><head>${webviewHead(build, pagePath, webviewId, scripts)}
 <script>var __wxaCompiledLoaded = new Set();</script>
 ${frames}
@@ -189,7 +217,9 @@ export function pluginWebviewHtml(
 ): string {
   const id = Number(webviewId) || 0;
   const html = plugin.files.get(`/${innerPath}.html`);
-  const page = html ? new TextDecoder().decode(html) : `<script>console.error(${JSON.stringify(`[wxa-runner] 插件 ${plugin.alias} 里没有页面 ${innerPath}`)})</script>`;
+  const page = html
+    ? new TextDecoder().decode(html)
+    : `<script>console.error(${JSON.stringify(`[wxa-runner] 插件 ${plugin.alias} 里没有页面 ${innerPath}`)})</script>`;
   return `<!DOCTYPE html>
 <html>
 <head>
@@ -231,12 +261,14 @@ ${scriptTags(scripts, 'head')}<script src="/__baselib__/WAWebview.js"></script>`
 function scriptTags(scripts: WebviewScript[] | undefined, position: 'head' | 'body'): string {
   return (scripts ?? [])
     .filter(script => (script.position ?? 'body') === position)
-    .map(script => script.src !== undefined
-      ? `<script src="${escapeHtml(script.src)}"></script>\n`
-      : `<script>${script.content.replace(/<\/script/gi, '<\\/script')}</script>\n`)
+    .map(script =>
+      script.src !== undefined
+        ? `<script src="${escapeHtml(script.src)}"></script>\n`
+        : `<script>${script.content.replace(/<\/script/gi, '<\\/script')}</script>\n`
+    )
     .join('');
 }
 
 function escapeHtml(text: string): string {
-  return text.replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]!));
+  return text.replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]!);
 }

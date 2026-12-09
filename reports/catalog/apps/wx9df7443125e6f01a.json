@@ -1,0 +1,481 @@
+{
+  "checkedAt": "2026-12-09T05:31:33.223Z",
+  "appid": "wx9df7443125e6f01a",
+  "name": "转转",
+  "version": "1391",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "pages/index/home",
+      "routes": 25,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 25,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/other/app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/platformRulesDownload/",
+      "target": "subPages/platformRulesDownload/download",
+      "routes": 1,
+      "file": "subPages/platformRulesDownload/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/platformRulesDownload/app-service.js",
+        "subPages/other/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/recycleAssistant/",
+      "target": "subPages/recycleAssistant/HomePage",
+      "routes": 2,
+      "file": "subPages/recycleAssistant/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/recycleAssistant/app-service.js",
+        "subPages/other/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/profile/",
+      "target": "subPages/profile/homepage/homepage",
+      "routes": 1,
+      "file": "subPages/profile/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/profile/app-service.js",
+        "subPages/other/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/bizvideo/",
+      "target": "subPages/bizvideo/index",
+      "routes": 1,
+      "file": "subPages/bizvideo/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/bizvideo/app-service.js",
+        "subPages/other/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/message/",
+      "target": "subPages/message/chat/chat",
+      "routes": 3,
+      "file": "subPages/message/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/message/app-service.js",
+        "subPages/other/app-service.js",
+        "subPages/auth/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/detail/",
+      "target": "subPages/detail/detail",
+      "routes": 1,
+      "file": "subPages/detail/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/detail/app-service.js",
+        "subPages/other/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/trade/",
+      "target": "subPages/trade/detail/detail",
+      "routes": 5,
+      "file": "subPages/trade/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/trade/app-service.js",
+        "subPages/other/app-service.js",
+        "subPages/detail/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/other/",
+      "target": "subPages/other/userrules/userrules",
+      "routes": 1,
+      "file": "subPages/other/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/other/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/order/",
+      "target": "subPages/order/list/buy",
+      "routes": 2,
+      "file": "subPages/order/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/order/app-service.js",
+        "subPages/other/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/auth/",
+      "target": "subPages/auth/account",
+      "routes": 4,
+      "file": "subPages/auth/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/auth/app-service.js",
+        "subPages/other/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/functional/",
+      "target": "subPages/functional/navigateToMiniProgram",
+      "routes": 3,
+      "file": "subPages/functional/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/functional/app-service.js",
+        "subPages/other/app-service.js",
+        "subPages/list/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/search/",
+      "target": "subPages/search/search",
+      "routes": 1,
+      "file": "subPages/search/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/search/app-service.js",
+        "subPages/other/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/list/",
+      "target": "subPages/list/list",
+      "routes": 4,
+      "file": "subPages/list/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/list/app-service.js",
+        "subPages/other/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/mine/",
+      "target": "subPages/mine/iwant/iwant",
+      "routes": 3,
+      "file": "subPages/mine/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/mine/app-service.js",
+        "subPages/other/app-service.js",
+        "subPages/auth/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/studentVerify/",
+      "target": "subPages/studentVerify/studentVerify",
+      "routes": 1,
+      "file": "subPages/studentVerify/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/studentVerify/app-service.js",
+        "subPages/other/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/post/",
+      "target": "subPages/post/post",
+      "routes": 5,
+      "file": "subPages/post/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught TypeError: (0 , m.typeCheck) is not a function\n    at onError (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx9df7443125e6f01a/__wxa__/runtime/host.js:3616:57",
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/realAuthentication/",
+      "target": "subPages/realAuthentication/formNew",
+      "routes": 8,
+      "file": "subPages/realAuthentication/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/realAuthentication/app-service.js",
+        "subPages/other/app-service.js",
+        "subPages/auth/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "subPages/tools/",
+      "target": "subPages/tools/index",
+      "routes": 5,
+      "file": "subPages/tools/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "subPages/tools/app-service.js",
+        "subPages/other/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pagesFace/",
+      "target": "pagesFace/pages/index/index",
+      "routes": 3,
+      "file": "pagesFace/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pagesFace/app-service.js",
+        "subPages/other/app-service.js",
+        "subPages/list/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "skills/",
+      "routes": 0,
+      "file": "skills/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "skills/app-service.js",
+        "subPages/other/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 79,
+    "subpackages": 20,
+    "serviceFiles": 21,
+    "frameFiles": 21,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "studentVerify",
+        "provider": "wxa16657d57059e0f0",
+        "version": "latest",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 1,
+      "path": "pages/index/home",
+      "query": {},
+      "frameName": "wxa-webview-1"
+    },
+    "loaded": [
+      "app-service.js",
+      "subPages/other/app-service.js",
+      "subPages/list/app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "oppo 手机\n新人立减￥10\n红米 手机\n新人立减￥10\niphone 14 pro max\n新人立减￥10\n苹果 平板电脑\n新人立减￥10\n荣耀 手机\n新人立减￥10\niphone 14 pro\n新人立减￥10\n苹果 智能手表\n新人立减￥10\n华为 手机\n新人立减￥10\niphone 15 pro\n新人立减￥10\niphone 17 pro max\n新人立减￥10\n搜索\n推荐\n手机\n平板\n笔记本\n智能手表\n摄影\n电脑办公\n数码\n腕表\n耳机\n家电\n包袋\n鞋服\n饰品\n图书\n二手车\n兴趣\niPhone 17\nLONGINES手表\niPhone 16 Pro Max\nOMEGA手表\niPhone 15 Pro Max\n蓝图台球杆\niPhone 16 Pro\n尤尼克斯羽毛球拍\niPhone 15\n小米平板\n手机\n大牌包袋\n平板\n台球杆\n笔记本\n摄影航拍\n腕表\n新能源车\n骑行\n租相机\n潮玩\n首饰配饰\n乐器\n折叠屏\n智能手表\n12期免息\n耳机\n电玩娱乐\n电脑设备\n小家电\n影音娱乐\n潮鞋潮服\n学习机\n装机广场\n限时秒杀\n明星周边\n图书小说\n羽毛球拍\n奢品鞋服\n黄金\n网球拍\n品牌馆\n转转回收\n省心卖",
+    "visibleMedia": 0,
+    "runtimeErrors": [],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 123,
+    "checked": 123,
+    "passed": 123,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:31:48.748Z",
+  "archiveSHA256": "cf6cb947fd9a5fc38ae1fa1225e5e2a5b6d8bb7a7575b733d83776842823ae0c",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

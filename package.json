@@ -29,7 +29,9 @@
     "test:miniapp:stability": "node scripts/check-miniapp-stability.mjs",
     "test:miniapp:navigation": "node scripts/check-miniapp-navigation.mjs",
     "test:miniapp:loading": "node scripts/check-miniapp-loading.mjs",
-    "test:miniapp:sections": "node scripts/check-miniapp-sections.mjs"
+    "test:miniapp:sections": "node scripts/check-miniapp-sections.mjs",
+    "dev:catalog": "node packages/cli/bin/wxa-runner.js catalog config/app-catalog.json --host 0.0.0.0 --port 3000 --baselib 3.18.2 --config config/catalog-preview.json --reports logs/catalog/apps --extension @open-wxa/wxa-inspector",
+    "test:catalog:loading": "node scripts/check-app-catalog.mjs"
   },
   "keywords": [
     "wechat",

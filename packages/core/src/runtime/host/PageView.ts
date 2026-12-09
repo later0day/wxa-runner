@@ -1,3 +1,4 @@
+import { appUrl } from '../appUrl';
 /**
  * 一个页面对应一个渲染层 iframe
  */
@@ -34,7 +35,7 @@ export class PageView {
     this.frame.dataset.webviewId = String(id);
     this.frame.dataset.path = path;
     this.frame.style.visibility = 'hidden';
-    this.frame.src = `/__wxa__/webview/${path}.html?id=${id}&v=${version}`;
+    this.frame.src = appUrl(`/__wxa__/webview/${path}.html?id=${id}&v=${version}`);
     container.appendChild(this.frame);
   }
 
@@ -67,8 +68,9 @@ export class PageView {
    * 编号在 wx-canvas 的组件实例上，DOM 节点经 __wxElement 找到组件实例
    */
   placeCanvas(canvas: HTMLCanvasElement, canvasNumber: number): boolean {
-    const target = Array.from(this.win?.document.querySelectorAll('wx-canvas') ?? [])
-      .find(element => (element as any).__wxElement?._canvasNumber === canvasNumber);
+    const target = Array.from(this.win?.document.querySelectorAll('wx-canvas') ?? []).find(
+      element => (element as any).__wxElement?._canvasNumber === canvasNumber
+    );
     const own = target?.querySelector(':scope > canvas');
     if (!own) return false;
     canvas.classList.add('wxa-service-canvas');

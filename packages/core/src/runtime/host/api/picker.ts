@@ -1,3 +1,4 @@
+import { appUrl } from '../../appUrl';
 /**
  * picker 组件背后的原生选择器
  *
@@ -26,7 +27,7 @@ export interface PickerApiOptions {
 }
 
 export async function fetchRegionData(kind: RegionDataKind): Promise<string> {
-  const res = await fetch(`/__wxa__/region/${kind}`);
+  const res = await fetch(appUrl(`/__wxa__/region/${kind}`));
   if (!res.ok) throw new Error('没有找到行政区划数据，地区选择器需要本机微信开发者工具自带的数据');
   return res.text();
 }
@@ -142,7 +143,12 @@ class DateCascade implements CascadeModel {
   private readonly max: number[];
   private readonly parts: number[] = [];
 
-  constructor(private readonly mode: 'date' | 'time', fields: unknown, range: { start?: string; end?: string }, current: string) {
+  constructor(
+    private readonly mode: 'date' | 'time',
+    fields: unknown,
+    range: { start?: string; end?: string },
+    current: string
+  ) {
     this.depth = mode === 'time' ? 2 : DATE_DEPTH[String(fields)] || 3;
     const lowest = mode === 'time' ? [0, 0] : DEFAULT_DATE_RANGE.start;
     const highest = mode === 'time' ? [23, 59] : DEFAULT_DATE_RANGE.end;
@@ -204,7 +210,11 @@ class DateCascade implements CascadeModel {
 }
 
 function parseParts(text: string | undefined): number[] {
-  return String(text || '').split(/[-:]/).filter(Boolean).map(Number).filter(part => Number.isInteger(part));
+  return String(text || '')
+    .split(/[-:]/)
+    .filter(Boolean)
+    .map(Number)
+    .filter(part => Number.isInteger(part));
 }
 
 function fillParts(parts: number[], defaults: number[]): number[] {
@@ -260,7 +270,11 @@ function parseRegionTree(text: string): RegionNode[] {
 class RegionCascade implements CascadeModel {
   private readonly path: number[];
 
-  constructor(private readonly tree: RegionNode[], private readonly levels: number, names: unknown[]) {
+  constructor(
+    private readonly tree: RegionNode[],
+    private readonly levels: number,
+    names: unknown[]
+  ) {
     this.path = [];
     for (let level = 0; level < levels; level++) {
       const index = this.options(level).findIndex(node => node.name === names[level]);

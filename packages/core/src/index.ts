@@ -5,6 +5,9 @@
  */
 
 export { DevServer, DEFAULT_DEVICE, findRuntimeDir, listen, LOCAL_HOST_OF_ANY_ADDRESS } from './server/DevServer';
+export { CatalogServer } from './server/CatalogServer';
+export type { AppCatalog, CatalogApp, CatalogServerOptions } from './server/CatalogServer';
+export type { CodeApiOptions } from './server/codeApi';
 export { bundleSetup, findSetupFile } from './server/setup';
 export { handleProxy } from './server/proxy';
 export type { DevServerMiddleware, DevServerOptions, WebviewScript } from './server/DevServer';
@@ -20,6 +23,14 @@ export type { ApiContext, ApiHandler, ApiResult } from './runtime/host/api/regis
 export type { FrameError } from './runtime/host/Host';
 export type { PageSnapshot, RecordedRequest, WxaTestApi } from './runtime/host/testApi';
 export type {
-  MockConfig, MockRequest, MockResponse, MockValue, NetworkConfig, RouteHandler,
-  SetupApi, SetupConfig, SetupContext, SetupDefinition
+  MockConfig,
+  MockRequest,
+  MockResponse,
+  MockValue,
+  NetworkConfig,
+  RouteHandler,
+  SetupApi,
+  SetupConfig,
+  SetupContext,
+  SetupDefinition
 } from './setup';

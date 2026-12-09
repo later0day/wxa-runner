@@ -1,0 +1,248 @@
+{
+  "checkedAt": "2026-12-09T05:21:22.832Z",
+  "appid": "wx141bfb9b73c970a9",
+  "name": "羊了个羊",
+  "version": "519",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [],
+  "state": "unsupported",
+  "error": "主入口是 game.js 的微信小游戏；当前 App/Page 运行时不支持小游戏启动协议",
+  "archiveSHA256": "44232ef9d054cc716624fa3abb46c88b74ba01105340e038ab4120ff0f54636e",
+  "gameInventory": {
+    "checkedAt": "2026-12-09T05:45:51.335Z",
+    "appid": "wx141bfb9b73c970a9",
+    "name": "羊了个羊",
+    "version": "519",
+    "state": "unsupported",
+    "reason": "主入口是 game.js 的微信小游戏；当前 App/Page 运行时不支持小游戏启动协议",
+    "archiveSHA256": "44232ef9d054cc716624fa3abb46c88b74ba01105340e038ab4120ff0f54636e",
+    "main": "general/_902208455_519.wxapkg",
+    "orientation": "portrait",
+    "requiredGamePlugins": {
+      "cocos": {
+        "provider": "wx7095f7fa398a2f30",
+        "version": "2.4.10",
+        "path": "cocos"
+      }
+    },
+    "engine": [
+      "GameGlobal",
+      "Cocos"
+    ],
+    "codePackages": [
+      {
+        "name": "general/_-1899590125_519.wxapkg",
+        "bytes": 43061,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/pass-count-guess-code-bundle/game.js"
+        ]
+      },
+      {
+        "name": "general/_-483395179_519.wxapkg",
+        "bytes": 8187909,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 10,
+        "gameScripts": [
+          "/subpackages/script-bundle/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1831456010_519.wxapkg",
+        "bytes": 10856,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/shared-effects-code-bundle/game.js"
+        ]
+      },
+      {
+        "name": "general/_1686879683_519.wxapkg",
+        "bytes": 299713,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/merge-cake-code-bundle/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1941266941_519.wxapkg",
+        "bytes": 117679,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/eat-grass-code-bundle/game.js"
+        ]
+      },
+      {
+        "name": "general/_406197778_519.wxapkg",
+        "bytes": 639114,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/world-code-bundle/game.js"
+        ]
+      },
+      {
+        "name": "general/_902208455_519.wxapkg",
+        "bytes": 1089503,
+        "gameEntry": true,
+        "engine": [
+          "GameGlobal",
+          "Cocos"
+        ],
+        "entries": 23,
+        "gameScripts": [
+          "/game.js"
+        ]
+      },
+      {
+        "name": "general/_1658039049_519.wxapkg",
+        "bytes": 68230,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/game-effects-code-bundle/game.js"
+        ]
+      },
+      {
+        "name": "general/_1713239903_519.wxapkg",
+        "bytes": 177595,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/move-block-code-bundle/game.js"
+        ]
+      },
+      {
+        "name": "general/_-1786307834_519.wxapkg",
+        "bytes": 152656,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/fill-blank-code-bundle/game.js"
+        ]
+      },
+      {
+        "name": "general/_1088038418_519.wxapkg",
+        "bytes": 268858,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/mahjong-code-bundle/game.js"
+        ]
+      },
+      {
+        "name": "general/_48407707_519.wxapkg",
+        "bytes": 457361,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/spokesperson-photo-codec/game.js"
+        ]
+      },
+      {
+        "name": "general/_-151275541_519.wxapkg",
+        "bytes": 34544,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/old-friend-return-code-bundle/game.js"
+        ]
+      },
+      {
+        "name": "general/_-868633132_519.wxapkg",
+        "bytes": 618412,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/spokesperson-code-bundle/game.js"
+        ]
+      },
+      {
+        "name": "general/_-201587141_519.wxapkg",
+        "bytes": 244028,
+        "gameEntry": false,
+        "engine": [],
+        "entries": 2,
+        "gameScripts": [
+          "/subpackages/stack-card-code-bundle/game.js"
+        ]
+      }
+    ],
+    "subpackages": [
+      {
+        "root": "subpackages/script-bundle/",
+        "present": true
+      },
+      {
+        "root": "subpackages/eat-grass-code-bundle/",
+        "present": true
+      },
+      {
+        "root": "subpackages/fill-blank-code-bundle/",
+        "present": true
+      },
+      {
+        "root": "subpackages/game-effects-code-bundle/",
+        "present": true
+      },
+      {
+        "root": "subpackages/mahjong-code-bundle/",
+        "present": true
+      },
+      {
+        "root": "subpackages/merge-cake-code-bundle/",
+        "present": true
+      },
+      {
+        "root": "subpackages/move-block-code-bundle/",
+        "present": true
+      },
+      {
+        "root": "subpackages/old-friend-return-code-bundle/",
+        "present": true
+      },
+      {
+        "root": "subpackages/pass-count-guess-code-bundle/",
+        "present": true
+      },
+      {
+        "root": "subpackages/shared-effects-code-bundle/",
+        "present": true
+      },
+      {
+        "root": "subpackages/spokesperson-code-bundle/",
+        "present": true
+      },
+      {
+        "root": "subpackages/stack-card-code-bundle/",
+        "present": true
+      },
+      {
+        "root": "subpackages/world-code-bundle/",
+        "present": true
+      },
+      {
+        "root": "subpackages/spokesperson-photo-codec/",
+        "present": true
+      }
+    ],
+    "validation": "已核对真实包的主入口、分包入口及引擎/插件配置。没有可用的 WAGame 原生宿主适配，未执行游戏 E2E，不计作启动通过。"
+  },
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

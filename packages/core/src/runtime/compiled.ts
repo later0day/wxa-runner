@@ -1,6 +1,87 @@
 /** 发布包按需注入。白名单来自导入时的文件索引；每个 JS 上下文只执行一次。 */
 import { readSync, runScript } from './syncScript';
 
+/** Webpack can register a Page after its module factory returned, when another
+ * chunk arrives. The SDK require stack no longer carries that module's route. */
+export function compiledChunkRoutes(win: Window, names: string[]) {
+  const scope = win as any;
+  const wx = scope.wx;
+  if (!wx) return;
+  const runtimes = new WeakSet<object>();
+  const arrays = new WeakMap<object, any>();
+  const snapshot = () => ({
+    __wxRoute: scope.__wxRoute,
+    __wxRouteBegin: scope.__wxRouteBegin,
+    __wxAppCurrentFile__: scope.__wxAppCurrentFile__
+  });
+  const wrapRuntime = (runtime: any) => {
+    if (!runtime || typeof runtime.O !== 'function' || runtimes.has(runtime)) return;
+    runtimes.add(runtime);
+    runtime.O = new Proxy(runtime.O, {
+      apply(target, receiver, args) {
+        if (typeof args[2] === 'function') {
+          const callback = args[2];
+          const route = snapshot();
+          args[2] = function (this: unknown, ...values: unknown[]) {
+            const caller = snapshot();
+            Object.assign(scope, route);
+            try {
+              return Reflect.apply(callback, this, values);
+            } finally {
+              Object.assign(scope, caller);
+            }
+          };
+        }
+        return Reflect.apply(target, receiver, args);
+      }
+    });
+  };
+  const wrapArray = (value: any) => {
+    if (!Array.isArray(value)) return value;
+    if (arrays.has(value)) return arrays.get(value);
+    const proxy = new Proxy(value, {
+      get(target, key, receiver) {
+        const push = Reflect.get(target, key, receiver);
+        if (key !== 'push' || typeof push !== 'function') return push;
+        return function (this: unknown, ...chunks: any[]) {
+          for (const chunk of chunks)
+            if (Array.isArray(chunk) && typeof chunk[2] === 'function') {
+              const initialize = chunk[2];
+              const route = snapshot();
+              chunk[2] = function (this: unknown, runtime: unknown, ...values: unknown[]) {
+                const caller = snapshot();
+                Object.assign(scope, route);
+                try {
+                  wrapRuntime(runtime);
+                  return Reflect.apply(initialize, this, [runtime, ...values]);
+                } finally {
+                  Object.assign(scope, caller);
+                }
+              };
+            }
+          return Reflect.apply(push, this, chunks);
+        };
+      }
+    });
+    arrays.set(value, proxy);
+    arrays.set(proxy, proxy);
+    return proxy;
+  };
+  for (const name of names) {
+    const descriptor = Object.getOwnPropertyDescriptor(wx, name);
+    if (descriptor && (!descriptor.configurable || descriptor.writable === false || descriptor.get || descriptor.set)) continue;
+    let value = wrapArray(wx[name]);
+    Object.defineProperty(wx, name, {
+      configurable: true,
+      enumerable: true,
+      get: () => value,
+      set: next => {
+        value = wrapArray(next);
+      }
+    });
+  }
+}
+
 /** 手机包有同步跨包 require；模块缺失时先注入其所属分包，再继续原来的 require。 */
 export function compiledDefine(win: Window, define: Function, files: string[]): Function {
   return new Proxy(define, {

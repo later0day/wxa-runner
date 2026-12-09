@@ -1,0 +1,58 @@
+{
+  "checkedAt": "2026-12-09T05:37:52.595Z",
+  "appid": "wxfb796f037077edb6",
+  "name": "拍机堂",
+  "version": "35",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "pages/home/index",
+      "routes": 14,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 14,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 14,
+    "subpackages": 0,
+    "serviceFiles": 1,
+    "frameFiles": 1,
+    "missingTemplates": [],
+    "plugins": []
+  },
+  "startup": {
+    "current": {
+      "webviewId": 1,
+      "path": "pages/home/index",
+      "query": {},
+      "frameName": "wxa-webview-1"
+    },
+    "loaded": [
+      "app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "我要买货\n我要卖货\n今天想采购什么货？\n型号、预算、成色、用途，说说你的要求...\n描述你要找的机型、预算、成色...\na\n拍机堂隐私政策\n亲爱的用户，感谢您信任并使用拍机堂小程序，我们非常重视用户的隐私和个人信息的保护，使用小程序前需您阅读并同意：\n已阅读并同意《拍机堂隐私政策》及《用户协议》\n拒绝/退出\n同意",
+    "visibleMedia": 0,
+    "runtimeErrors": [],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 16,
+    "checked": 16,
+    "passed": 16,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:37:56.996Z",
+  "archiveSHA256": "c59485643d87584772c75ef9f7a4e10d4a6c89b9e5d0b7ee7648aab33a8495c0",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

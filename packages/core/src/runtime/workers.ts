@@ -1,3 +1,4 @@
+import { appUrl } from './appUrl';
 /**
  * 逻辑层的原生 WeixinWorker：基础库的 wx.createWorker 用它创建 Worker、收发消息，Worker 那一端见 runtime/worker.ts
  *
@@ -43,7 +44,7 @@ export function createWeixinWorker(win: Window, host: HostApi) {
     create(_script: string, options: CreateOptions = {}): number {
       if (!configured) return -1;
       const id = nextId++;
-      const url = `/__wxa__/worker.js?id=${id}&session=${fileSession()}`;
+      const url = appUrl(`/__wxa__/worker.js?id=${id}&session=${fileSession()}`);
       const worker = new Worker(url);
       const allowed = new Set(options.APIList || []);
       // 新 SDK 在 source-map 回调后还主动转发同一异常，配对消费，避免 worker.onError 收到两次。

@@ -17,6 +17,8 @@ pnpm-debug.log*
 # Environment
 .env
 .env.local
+config/catalog-preview.local.json
+config/app-catalog.local.csv
 
 # IDEs
 .vscode/

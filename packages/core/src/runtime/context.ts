@@ -1,3 +1,4 @@
+import { appUrl } from './appUrl';
 /**
  * 模拟原生 WeixinJSContext（3.7.1 起的基础库需要）
  *
@@ -69,13 +70,17 @@ class JsContexts {
     /** 基础库自己的文件（如 WARenderContext.js），同步执行 */
     loadLibFiles: (id: number, files: string) =>
       this.withContext(id, context => {
-        context.runSync((JSON.parse(files) as string[]).map(file => `/__baselib__/${file}`));
+        context.runSync((JSON.parse(files) as string[]).map(file => appUrl(`/__baselib__/${file}`)));
         return 1;
       }),
     destroy: (id: number, callback?: Callback) => this.destroy(id, callback)
   };
 
-  constructor(private readonly main: Window, private readonly host: HostApi, private readonly options: WeixinJSContextOptions) {
+  constructor(
+    private readonly main: Window,
+    private readonly host: HostApi,
+    private readonly options: WeixinJSContextOptions
+  ) {
     this.boot = new AppBoot(host);
     this.mainContext = new JsContext(MAIN_CONTEXT_ID, 'main', main);
     this.contexts.set(MAIN_CONTEXT_ID, this.mainContext);
@@ -172,7 +177,12 @@ class JsContext {
   /** 页面加载完之前收到的任务；加载完后为 null */
   private pending: Callback[] | null;
 
-  constructor(readonly id: number, readonly name: string, public win: Window | null, private readonly iframe?: HTMLIFrameElement) {
+  constructor(
+    readonly id: number,
+    readonly name: string,
+    public win: Window | null,
+    private readonly iframe?: HTMLIFrameElement
+  ) {
     this.pending = win ? null : [];
   }
 
@@ -209,7 +219,7 @@ class JsContext {
 function openSubContext(main: Window, id: number, name: string | undefined, empty: boolean): JsContext {
   const iframe = main.document.createElement('iframe');
   iframe.style.display = 'none';
-  iframe.src = `/__wxa__/subcontext.html?id=${id}${empty ? '&empty=1' : ''}`;
+  iframe.src = appUrl(`/__wxa__/subcontext.html?id=${id}${empty ? '&empty=1' : ''}`);
   // 基础库在逻辑层页面的 <head> 里执行时就会创建子上下文，那时还没有 body
   main.document.documentElement.appendChild(iframe);
   return new JsContext(id, name || `context${id}`, null, iframe);

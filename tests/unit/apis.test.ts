@@ -377,6 +377,10 @@ describe('其它 API', () => {
     expect(phoneCodeSeenByBaseLib(call(apis, 'getPhoneNumber'))).toMatch(/^mock_phone_code_/);
     expect(call(apis, 'getAccountInfoSync').miniProgram.appId).toBe('wx1');
     expect(call(apis, 'requestPayment').errMsg).toMatch(/^requestPayment:fail /);
+    const unified = createMiscApis('wx1', { codeApiLogin: true });
+    expect(call(unified, 'getPhoneNumber').errMsg).toMatch(/^getPhoneNumber:fail .*手机号授权/);
+    expect(call(unified, 'getPhoneNumber').data).toBeUndefined();
+    expect(call(unified, 'checkSession').errMsg).toMatch(/^checkSession:fail /);
   });
 });
 

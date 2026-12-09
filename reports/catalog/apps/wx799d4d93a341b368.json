@@ -1,0 +1,740 @@
+{
+  "checkedAt": "2026-12-09T05:27:09.527Z",
+  "appid": "wx799d4d93a341b368",
+  "name": "去哪儿",
+  "version": "3064",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "pages/platform/indexWx/index",
+      "routes": 9,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 9,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "flight/pages/",
+      "target": "flight/pages/h5/h5",
+      "routes": 6,
+      "file": "flight/pages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "flight/pages/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/coupon/",
+      "target": "pages/coupon/list/index",
+      "routes": 2,
+      "file": "pages/coupon/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/coupon/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/alonePlatform/",
+      "target": "pages/alonePlatform/subscribePage/index",
+      "routes": 28,
+      "file": "pages/alonePlatform/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 28,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/alonePlatform/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/tripP/",
+      "target": "pages/tripP/focusWechat/index",
+      "routes": 4,
+      "file": "pages/tripP/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/tripP/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pppublic/",
+      "routes": 0,
+      "file": "pages/pppublic/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/pppublic/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pp/",
+      "target": "pages/pp/index/index",
+      "routes": 3,
+      "file": "pages/pp/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/pp/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/sharkTrain/",
+      "target": "pages/sharkTrain/entry/flight/index",
+      "routes": 5,
+      "file": "pages/sharkTrain/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/sharkTrain/app-service.js",
+        "pages/market/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/tbnb/",
+      "target": "pages/tbnb/pages/main/home/index",
+      "routes": 14,
+      "file": "pages/tbnb/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 14,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/tbnb/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/outlet/",
+      "target": "pages/outlet/orderdetail/orderdetail",
+      "routes": 17,
+      "file": "pages/outlet/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 17,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/outlet/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/ghotel/",
+      "target": "pages/ghotel/calendar/calendar",
+      "routes": 13,
+      "file": "pages/ghotel/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 13,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/ghotel/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/market/",
+      "target": "pages/market/entry/flight/index",
+      "routes": 9,
+      "file": "pages/market/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 9,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/market/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/share/",
+      "routes": 0,
+      "file": "pages/share/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/share/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/captch/",
+      "routes": 0,
+      "file": "pages/captch/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/captch/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/skills/",
+      "routes": 0,
+      "file": "pages/skills/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 0,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/skills/app-service.js"
+      ],
+      "injection": {
+        "errMsg": "injectSubPackages:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/cms/",
+      "target": "pages/cms/entry/flight/index",
+      "routes": 13,
+      "file": "pages/cms/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 13,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/cms/app-service.js",
+        "pages/market/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/cwallet/",
+      "target": "pages/cwallet/protocol/index",
+      "routes": 2,
+      "file": "pages/cwallet/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/cwallet/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/bus/",
+      "target": "pages/bus/orderDetail/index",
+      "routes": 9,
+      "file": "pages/bus/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 9,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/bus/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/newbus/",
+      "target": "pages/newbus/booking/index",
+      "routes": 9,
+      "file": "pages/newbus/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 9,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/newbus/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/vacation/",
+      "target": "pages/vacation/index/index",
+      "routes": 26,
+      "file": "pages/vacation/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 26,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/vacation/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/ticket/",
+      "target": "pages/ticket/index/index",
+      "routes": 7,
+      "file": "pages/ticket/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/ticket/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/hotel_detail/",
+      "target": "pages/hotel_detail/hotel-detail-cn/index",
+      "routes": 6,
+      "file": "pages/hotel_detail/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/hotel_detail/app-service.js",
+        "pages/alonePlatform/app-service.js",
+        "pages/share/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/flight/",
+      "target": "pages/flight/home/index",
+      "routes": 16,
+      "file": "pages/flight/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 16,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/flight/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/content/",
+      "target": "pages/content/detail/index",
+      "routes": 5,
+      "file": "pages/content/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/content/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/travel/",
+      "target": "pages/travel/index/index",
+      "routes": 7,
+      "file": "pages/travel/app-service.js",
+      "loadingPassed": false,
+      "error": "page.evaluate: Error: Uncaught Error: module 'common/utils/date/math.js' is not defined, require args is '../../../common/utils/date/math'\n    at onError (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:1718:45)\n    at runScript (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:517:23)\n    at injectCompiledPackages (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:1722:9)\n    at Host.openPage (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:3030:9)\n    at Host.navigateTo (http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:2978:31)\n    at http://localhost:3100/__apps__/wx799d4d93a341b368/__wxa__/runtime/host.js:3616:57",
+      "missingModuleDefinitions": {
+        "common/utils/date/math.js": []
+      }
+    },
+    {
+      "root": "pages/auxiliary_train/",
+      "target": "pages/auxiliary_train/contactVerify/index",
+      "routes": 26,
+      "file": "pages/auxiliary_train/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 26,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/auxiliary_train/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/hotelExtra/",
+      "target": "pages/hotelExtra/map/index",
+      "routes": 2,
+      "file": "pages/hotelExtra/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/hotelExtra/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/functional_train/",
+      "target": "pages/functional_train/passengerList/index",
+      "routes": 8,
+      "file": "pages/functional_train/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/functional_train/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/train/",
+      "target": "pages/train/index/index",
+      "routes": 16,
+      "file": "pages/train/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 16,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/train/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/vice_train/",
+      "target": "pages/vice_train/enterpriseSelect/index",
+      "routes": 8,
+      "file": "pages/vice_train/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/vice_train/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/web_train/",
+      "target": "pages/web_train/webview/index",
+      "routes": 1,
+      "file": "pages/web_train/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/web_train/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/gflight/",
+      "target": "pages/gflight/view/list/index",
+      "routes": 7,
+      "file": "pages/gflight/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/gflight/app-service.js",
+        "pages/alonePlatform/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/activity/",
+      "target": "pages/activity/loadingError/index",
+      "routes": 3,
+      "file": "pages/activity/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/activity/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/hotel/",
+      "target": "pages/hotel/hotel-list-cn/index",
+      "routes": 4,
+      "file": "pages/hotel/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/hotel/app-service.js",
+        "pages/alonePlatform/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/hotel_order/",
+      "target": "pages/hotel_order/hotel-order-info/index",
+      "routes": 7,
+      "file": "pages/hotel_order/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/hotel_order/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 296,
+    "subpackages": 34,
+    "serviceFiles": 35,
+    "frameFiles": 35,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "live-player-plugin",
+        "provider": "wx2b03c6e691cd7370",
+        "version": "1.2.4",
+        "cached": true
+      },
+      {
+        "alias": "studentVerify",
+        "provider": "wxa16657d57059e0f0",
+        "version": "latest",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 1,
+      "path": "pages/platform/indexWx/index",
+      "query": {},
+      "frameName": "wxa-webview-1"
+    },
+    "loaded": [
+      "app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "\n搜索目的地/酒店/景点\n搜索\n火车\n机票\n酒店\n民宿客栈\n度假\n门票\n国内·港澳台\n海外\n钟点房\n民宿\n正在定位中\n北京\n\n地名/酒店/关键词\n\n我的位置\n今天入住\n12\n月\n9\n日\n1\n晚\n明天离店\n12\n月\n10\n日\n开始搜索\n·低价保障·出行保障·售后保障\n全程预订保障，去哪儿都放心\n绘图区域\n绘图区域",
+    "visibleMedia": 2,
+    "runtimeErrors": [],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 370,
+    "checked": 370,
+    "passed": 370,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:27:35.202Z",
+  "archiveSHA256": "bf6421213e63f1a8aff9eb8b947496cc674e4ee0ee11485f4a4cb502e1d1c4a9",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

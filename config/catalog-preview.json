@@ -1,0 +1,9 @@
+{
+  "codeApi": {
+    "url": "",
+    "method": "POST"
+  },
+  "setupByApp": {
+    "wx336dcaf6a1ecf632": "./config/wx336dcaf6a1ecf632.setup.mjs"
+  }
+}

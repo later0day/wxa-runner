@@ -59,6 +59,8 @@ export interface AppInfo {
   device: DeviceProfile;
   /** 开启了 --devtools-login */
   devtoolsLogin?: boolean;
+  /** 登录统一通过服务器配置的 code API。 */
+  codeApiLogin?: boolean;
   /** false 表示没有开发服务器，不建立热更新和报错转发连接 */
   liveReload?: boolean;
   /** 开发服务器开启文件监听时显示 wx.request 流量面板 */

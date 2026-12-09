@@ -14,10 +14,7 @@ const { spawn } = require('child_process');
 
 const program = new Command();
 
-program
-  .name('wxa-runner')
-  .description('在浏览器中用官方基础库运行微信小程序')
-  .version(require('../package.json').version);
+program.name('wxa-runner').description('在浏览器中用官方基础库运行微信小程序').version(require('../package.json').version);
 
 program
   .command('dev <project-path>')
@@ -84,11 +81,51 @@ program
     }
   });
 
+// The catalog keeps all application previews on one public port.
+program
+  .command('catalog <catalog-file>')
+  .description('启动多业务工作台，按 appid 快速切换已导入的发布包')
+  .option('-p, --port <port>', '端口号', '3000')
+  .option('--host <host>', '监听地址', 'localhost')
+  .option('-b, --baselib <version>', '基础库版本')
+  .option('--config <file>', '服务器配置 JSON（codeApi、setupByApp 等；不发送给浏览器）')
+  .option('--reports <directory>', '逐应用验证报告目录')
+  .option('--extension <module>', '开发服务器扩展，可重复', (value, previous) => [...previous, value], [])
+  .action(async (catalogFile, options) => {
+    try {
+      const fs = require('fs');
+      const { CatalogServer } = require('@open-wxa/wxa-runner-core');
+      const file = path.resolve(catalogFile);
+      const catalog = JSON.parse(fs.readFileSync(file, 'utf8'));
+      for (const app of catalog.apps) app.projectPath = path.resolve(path.dirname(file), app.projectPath);
+      const configFile = options.config && path.resolve(options.config);
+      const config = configFile ? JSON.parse(fs.readFileSync(configFile, 'utf8')) : {};
+      const extensions = [];
+      for (const name of options.extension) extensions.push(await loadExtension(name, process.cwd()));
+      const server = new CatalogServer({
+        ...config,
+        catalog,
+        extensions,
+        port: parseInt(options.port, 10),
+        host: options.host,
+        baseLibVersion: options.baselib,
+        reportDirectory: options.reports && path.resolve(options.reports)
+      });
+      const url = await server.start();
+      console.log('业务工作台已启动：' + url);
+      console.log('统一登录：' + (config.codeApi?.url ? 'code API 已配置' : 'code API 待配置'));
+      const shutdown = () => server.close().then(() => process.exit(0));
+      process.on('SIGINT', shutdown);
+      process.on('SIGTERM', shutdown);
+    } catch (error) {
+      console.error('工作台启动失败：' + error.message);
+      process.exit(1);
+    }
+  });
+
 // 查看器：把小程序打成 .wxapack，不带源码在浏览器里运行。实现在 @open-wxa/wxa-viewer 里，执行时才加载：
 // wxa-runner 不依赖它，只用 dev 的人不会因此多装 esbuild-wasm 等依赖
-const viewer = program
-  .command('viewer')
-  .description('查看器：把小程序打成 .wxapack，不带源码在浏览器里运行（需要 @open-wxa/wxa-viewer）');
+const viewer = program.command('viewer').description('查看器：把小程序打成 .wxapack，不带源码在浏览器里运行（需要 @open-wxa/wxa-viewer）');
 
 viewer
   .command('pack <project-path>')
@@ -211,7 +248,12 @@ program
       const { checkWechatEnvironment, MiniProgram } = require('@open-wxa/wxa-runner-core');
       const resolved = projectPath ? path.resolve(projectPath) : undefined;
       const appid = options.appid || (resolved ? new MiniProgram(resolved).appid : '');
-      const report = await checkWechatEnvironment({ appid, projectPath: resolved, baseLibVersion: options.baselib, probeLogin: options.probeLogin });
+      const report = await checkWechatEnvironment({
+        appid,
+        projectPath: resolved,
+        baseLibVersion: options.baselib,
+        probeLogin: options.probeLogin
+      });
       console.log(JSON.stringify(report, null, 2));
       if (!report.appidValid || !report.baseLib.version || ['blocked', 'failed'].includes(report.login.state)) process.exitCode = 1;
     } catch (error) {
@@ -233,7 +275,8 @@ baselib
     const defaultLib = libs.find(lib => lib.compatible);
     for (const lib of libs) {
       const source = lib.source === 'bundled' ? chalk.cyan(' (内置)') : '';
-      const mark = lib === defaultLib ? chalk.green(' (默认)') : lib.compatible ? '' : chalk.gray(` (> ${MAX_COMPATIBLE_VERSION}，暂不支持)`);
+      const mark =
+        lib === defaultLib ? chalk.green(' (默认)') : lib.compatible ? '' : chalk.gray(` (> ${MAX_COMPATIBLE_VERSION}，暂不支持)`);
       console.log(`  ${lib.version}${source}${mark}`);
     }
   });

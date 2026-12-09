@@ -1,3 +1,4 @@
+import { appUrl } from '../../appUrl';
 /**
  * 渲染层按需加载基础库文件：3.3.x、3.5.x 的 video 等组件不在 WAWebview.js 里，用到时才经 loadLibFilesSync 加载
  *
@@ -18,7 +19,7 @@ export function createLibFileApis(options: LibFileApiOptions): Record<string, Ap
     // 逻辑层也会调（加载广告、云开发等伴生 SDK），由 sdkStubs 在 wx 这一层接住，这里照旧返回成功
     if (!win) return ok(api);
     const codes = (args.paths as string[]).map(file => {
-      const url = `/__baselib__/${file}`;
+      const url = appUrl(`/__baselib__/${file}`);
       const code = readSync(url);
       if (file.endsWith('.js')) runScript(win, url, code);
       return code;
@@ -27,11 +28,12 @@ export function createLibFileApis(options: LibFileApiOptions): Record<string, Ap
   };
 
   return {
-    loadLibFiles, loadLibFilesSync: loadLibFiles,
+    loadLibFiles,
+    loadLibFilesSync: loadLibFiles,
     // 新基础库的 SCL 渲染引擎通过原生接口读取 WASclBackend.wasm。
     loadWAFile: async (args, { api }) => {
       if (!/^WA[\w.-]+\.wasm$/.test(String(args.filename))) return fail(api, '非法的基础库文件名');
-      const response = await fetch(`/__baselib__/${encodeURIComponent(args.filename)}`);
+      const response = await fetch(appUrl(`/__baselib__/${encodeURIComponent(args.filename)}`));
       if (!response.ok) return fail(api, `读取 ${args.filename} 失败：HTTP ${response.status}`);
       return ok(api, { arrayBuffer: await response.arrayBuffer() });
     }

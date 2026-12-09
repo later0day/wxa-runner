@@ -1,0 +1,1067 @@
+{
+  "checkedAt": "2026-12-09T06:11:51.848Z",
+  "appid": "wxca1fe42a16552094",
+  "name": "京喜（京喜自营）",
+  "version": "799",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "async-lib/",
+      "target": "async-lib/index",
+      "routes": 1,
+      "file": "async-lib/app-service.js",
+      "loadingPassed": false,
+      "registeredCount": 0,
+      "missingRegistrations": [
+        "async-lib/index"
+      ],
+      "loaded": [
+        "app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "__APP__",
+      "target": "pages/pingou/index/index",
+      "routes": 8,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 8,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/login/",
+      "target": "pages/login/secumid/index",
+      "routes": 2,
+      "file": "pages/login/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/login/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pingou/detail/",
+      "target": "pages/pingou/detail/index",
+      "routes": 2,
+      "file": "pages/pingou/detail/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/pingou/detail/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/suc_pp/",
+      "target": "pages/suc_pp/index",
+      "routes": 1,
+      "file": "pages/suc_pp/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/suc_pp/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pay/",
+      "target": "pages/pay/index/index",
+      "routes": 3,
+      "file": "pages/pay/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js",
+        "pages/pay/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 3,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/wechatpay/",
+      "target": "pages/wechatpay/index",
+      "routes": 1,
+      "file": "pages/wechatpay/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/wechatpay/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/daifuv2/",
+      "target": "pages/daifuv2/index",
+      "routes": 1,
+      "file": "pages/daifuv2/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/daifuv2/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/item_v2/",
+      "target": "pages/item_v2/subPackages/pages/giftPool/giftPool",
+      "routes": 1,
+      "file": "pages/item_v2/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/item_v2/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/giftPool/",
+      "target": "pages/giftPool/index",
+      "routes": 1,
+      "file": "pages/giftPool/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/giftPool/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/item/",
+      "target": "pages/item/pingou/pingou",
+      "routes": 2,
+      "file": "pages/item/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/item/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/item_v3/",
+      "target": "pages/item_v3/detail/detail",
+      "routes": 1,
+      "file": "pages/item_v3/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/item_v3/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/item_suit/",
+      "target": "pages/item_suit/index",
+      "routes": 1,
+      "file": "pages/item_suit/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/item_suit/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/yuyueitem/",
+      "target": "pages/yuyueitem/index",
+      "routes": 1,
+      "file": "pages/yuyueitem/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/yuyueitem/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/shop/",
+      "target": "pages/shop/index/index",
+      "routes": 1,
+      "file": "pages/shop/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/shop/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/order/",
+      "target": "pages/order/list/list",
+      "routes": 4,
+      "file": "pages/order/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/order/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/union/",
+      "target": "pages/union/proxy/proxy",
+      "routes": 2,
+      "file": "pages/union/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/union/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/my_pages/",
+      "target": "pages/my_pages/accountv2/index",
+      "routes": 7,
+      "file": "pages/my_pages/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/my_pages/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/recharge/",
+      "target": "pages/recharge/pingou/pingou",
+      "routes": 1,
+      "file": "pages/recharge/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/recharge/app-service.js",
+        "pages/recharge_v3/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/recharge_v3/",
+      "target": "pages/recharge_v3/index",
+      "routes": 1,
+      "file": "pages/recharge_v3/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/recharge_v3/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/search_pg/",
+      "target": "pages/search_pg/index/index",
+      "routes": 1,
+      "file": "pages/search_pg/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/search_pg/app-service.js",
+        "pages/h5_wv/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/search_copr/",
+      "target": "pages/search_copr/index",
+      "routes": 1,
+      "file": "pages/search_copr/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/search_copr/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/search_photo/",
+      "target": "pages/search_photo/result/result",
+      "routes": 1,
+      "file": "pages/search_photo/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/search_photo/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/search/",
+      "target": "pages/search/subPackages/coupon/coupon",
+      "routes": 1,
+      "file": "pages/search/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/search/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js",
+        "pages/search_copr/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/h5share/",
+      "target": "pages/h5share/index/index",
+      "routes": 2,
+      "file": "pages/h5share/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/h5share/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/trans/",
+      "target": "pages/trans/paycontract/index",
+      "routes": 1,
+      "file": "pages/trans/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/trans/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/subscribe/",
+      "target": "pages/subscribe/index",
+      "routes": 1,
+      "file": "pages/subscribe/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/subscribe/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/activity/",
+      "target": "pages/activity/rebate/my/index",
+      "routes": 1,
+      "file": "pages/activity/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/activity/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/pingou/message_center/",
+      "target": "pages/pingou/message_center/index/index",
+      "routes": 1,
+      "file": "pages/pingou/message_center/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/pingou/message_center/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/promote/",
+      "target": "pages/promote/signinhb/index/index",
+      "routes": 6,
+      "file": "pages/promote/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 6,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/promote/app-service.js",
+        "async-lib/app-service.js",
+        "pages/privacy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11",
+        "i.setLoading is not a function"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/h5_wv/",
+      "target": "pages/h5_wv/act/index",
+      "routes": 13,
+      "file": "pages/h5_wv/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 13,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/h5_wv/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/cart_subpack/",
+      "target": "pages/cart_subpack/cart_gift/index",
+      "routes": 2,
+      "file": "pages/cart_subpack/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/cart_subpack/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/test/",
+      "target": "pages/test/index",
+      "routes": 1,
+      "file": "pages/test/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/test/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/address/",
+      "target": "pages/address/list/index",
+      "routes": 2,
+      "file": "pages/address/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/address/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/category/",
+      "target": "pages/category/index",
+      "routes": 1,
+      "file": "pages/category/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/category/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/privacy/",
+      "target": "pages/privacy/confirm_agreement/index",
+      "routes": 3,
+      "file": "pages/privacy/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 3,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/gzm_activity/",
+      "target": "pages/gzm_activity/index",
+      "routes": 1,
+      "file": "pages/gzm_activity/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/gzm_activity/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pages/badjs_test/",
+      "target": "pages/badjs_test/index",
+      "routes": 1,
+      "file": "pages/badjs_test/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "pages/badjs_test/app-service.js",
+        "pages/privacy/app-service.js",
+        "async-lib/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "[object Object]",
+        "[object Object]",
+        "11"
+      ],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 90,
+    "subpackages": 37,
+    "serviceFiles": 38,
+    "frameFiles": 38,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "unionBlankPlugin",
+        "provider": "wxf463e50cd384beda",
+        "version": "3.6.14",
+        "cached": true
+      },
+      {
+        "alias": "jcap_verify",
+        "provider": "wx8568bdcce6406770",
+        "version": "2.0.5",
+        "cached": true
+      },
+      {
+        "alias": "sendCoupon",
+        "provider": "wxf3f436ba9bd4be7b",
+        "version": "latest",
+        "cached": true
+      },
+      {
+        "alias": "live-player-plugin",
+        "provider": "wx2b03c6e691cd7370",
+        "version": "1.2.3",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 2,
+      "path": "pages/privacy/confirm_agreement/index",
+      "query": {
+        "appCode": "msc9ed9e31",
+        "__pid": "Pxdaagw52ejw",
+        "referer": "https%3A%2F%2Fwq.jd.com%2Fwxapp%2Fpages%2Fpingou%2Findex%2Findex",
+        "navStart": "1796796713650",
+        "__navVer": "1"
+      },
+      "frameName": "wxa-webview-2"
+    },
+    "loaded": [
+      "app-service.js",
+      "pages/privacy/app-service.js",
+      "async-lib/app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "京喜小程序隐私协议\n亲爱的用户，感谢您信任并使用京喜！\n京喜非常重视用户的隐私和个人信息保护，您在使用我们的产品/服务时，我们可能收集、使用或共享您个人信息的情形，详见《京东用户服务协议》、《京喜小程序隐私协议》全文，请您认真阅读并充分理解，如您同意我们的政策内容，请点击同意并继续使用本软件。为便于您直观、简明地了解我们如何保护您的隐私，现提供《隐私政策（简要版）》供您参考。\n1、为提供服务收集使用的个人信息：为了实现账户注册、登录与验证，我们可能需要收集账号、密码、手机号；为了实现网络身份识别，我们可能需要收集昵称、性别、生日及其他；为了实现实名认证，我们可能需要收集证件信息、姓名；为了实现商品或服务展示，我们可能需要收集设备信息、浏览器类型；为了实现下单交易，我们可能需要收集下单商品、下单时间、支付信息；为了实现交付配送，我们可能需要收集收货人姓名、收货地址以及手机号码；为了实现客服与售后，我们可能需要收集账号信息、订单信息、联系方式及其他；为了实现安全风控，我们可能需要收集设备信息、历史上网记录、日志信息、订单信息及其他必要信息。\n2、用户个人信息权益保障：可通过个性化开关、账号",
+    "visibleMedia": 0,
+    "runtimeErrors": [
+      "[object Object]",
+      "[object Object]",
+      "11"
+    ],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 174,
+    "checked": 174,
+    "passed": 174,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T06:12:12.010Z",
+  "archiveSHA256": "219ad3f9dad072ccef7a3f518ef0c1208cddda423b3855b3cb859b3960184179",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}

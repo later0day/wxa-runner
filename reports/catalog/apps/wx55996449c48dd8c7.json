@@ -1,0 +1,478 @@
+{
+  "checkedAt": "2026-12-09T05:25:13.362Z",
+  "appid": "wx55996449c48dd8c7",
+  "name": "永旺(永旺到家)",
+  "version": "284",
+  "method": "每个分包在全新浏览器上下文启动主包后，自动导航到该包首个非插件页面；无页面包调用原生注入。分别核对执行、已加载集合、全部页面注册和展示。未接真实 code 时不视为账号业务通过。",
+  "packages": [
+    {
+      "root": "__APP__",
+      "target": "home/pages/flash/flash",
+      "routes": 17,
+      "file": "app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 17,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js"
+      ],
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "home/pages/orderList/",
+      "target": "home/pages/orderList/orderList",
+      "routes": 1,
+      "file": "home/pages/orderList/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "home/pages/orderList/app-service.js",
+        "ecard/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "utilsJs/",
+      "target": "utilsJs/pages/index/index",
+      "routes": 1,
+      "file": "utilsJs/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "home/pages/coupon/",
+      "target": "home/pages/coupon/coupon",
+      "routes": 1,
+      "file": "home/pages/coupon/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "home/pages/coupon/app-service.js",
+        "ecard/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "home/pages/category/",
+      "target": "home/pages/category/category",
+      "routes": 1,
+      "file": "home/pages/category/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "home/pages/category/app-service.js",
+        "ecard/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "home/pages/promotions/",
+      "target": "home/pages/promotions/barter/barter",
+      "routes": 1,
+      "file": "home/pages/promotions/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 1,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "home/pages/promotions/app-service.js",
+        "ecard/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "scanbuy/",
+      "target": "scanbuy/pages/index/index",
+      "routes": 7,
+      "file": "scanbuy/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "scanbuy/app-service.js",
+        "ecard/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "public/",
+      "target": "public/pages/stores/stores",
+      "routes": 21,
+      "file": "public/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 21,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "public/app-service.js",
+        "ecard/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "delivery/",
+      "target": "delivery/pages/index/index",
+      "routes": 50,
+      "file": "delivery/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 50,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "delivery/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "survey/",
+      "target": "survey/pages/index/index",
+      "routes": 2,
+      "file": "survey/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 2,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "survey/app-service.js",
+        "ecard/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "coupon/",
+      "target": "coupon/pages/couponDetail/couponDetail",
+      "routes": 17,
+      "file": "coupon/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 17,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "coupon/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "stamps/",
+      "target": "stamps/pages/index/index",
+      "routes": 7,
+      "file": "stamps/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "stamps/app-service.js",
+        "ecard/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "receipt/",
+      "target": "receipt/pages/index/index",
+      "routes": 5,
+      "file": "receipt/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 5,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "receipt/app-service.js",
+        "ecard/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "ecard/",
+      "target": "ecard/pages/routerProxy/routerProxy",
+      "routes": 10,
+      "file": "ecard/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 10,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "ecard/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "mall/",
+      "target": "mall/pages/mallList/mallList",
+      "routes": 54,
+      "file": "mall/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 54,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "mall/app-service.js",
+        "ecard/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "group/",
+      "target": "group/pages/module/module",
+      "routes": 4,
+      "file": "group/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 4,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "group/app-service.js",
+        "delivery/app-service.js",
+        "coupon/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "fantasy/",
+      "target": "fantasy/pages/index/index",
+      "routes": 34,
+      "file": "fantasy/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 34,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "fantasy/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [
+        "storeCode不能为空"
+      ],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "base/",
+      "target": "base/pages/addressEdit/addressEdit",
+      "routes": 7,
+      "file": "base/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 7,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "base/app-service.js",
+        "ecard/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    },
+    {
+      "root": "pointmall/",
+      "target": "pointmall/pages/search/search",
+      "routes": 27,
+      "file": "pointmall/app-service.js",
+      "loadingPassed": true,
+      "registeredCount": 27,
+      "missingRegistrations": [],
+      "loaded": [
+        "app-service.js",
+        "utilsJs/app-service.js",
+        "pointmall/app-service.js",
+        "ecard/app-service.js"
+      ],
+      "navigation": {
+        "webviewId": 2,
+        "errMsg": "navigateTo:ok"
+      },
+      "pageErrors": [],
+      "runtimeErrors": [],
+      "missingModuleDefinitions": {}
+    }
+  ],
+  "inventory": {
+    "pages": 288,
+    "subpackages": 18,
+    "serviceFiles": 19,
+    "frameFiles": 19,
+    "missingTemplates": [],
+    "plugins": [
+      {
+        "alias": "live-player-plugin",
+        "provider": "wx2b03c6e691cd7370",
+        "version": "1.3.0",
+        "cached": true
+      },
+      {
+        "alias": "sendCoupon",
+        "provider": "wxf3f436ba9bd4be7b",
+        "version": "latest",
+        "cached": true
+      },
+      {
+        "alias": "shopPlugin",
+        "provider": "wxfab2bf944bfc4da6",
+        "version": "2.6.2",
+        "cached": true
+      },
+      {
+        "alias": "myPlugin",
+        "provider": "wxae5e29812005203f",
+        "version": "1.3.7",
+        "cached": true
+      }
+    ]
+  },
+  "startup": {
+    "current": {
+      "webviewId": 1,
+      "path": "home/pages/flash/flash",
+      "query": {},
+      "frameName": "wxa-webview-1"
+    },
+    "loaded": [
+      "app-service.js",
+      "utilsJs/app-service.js"
+    ],
+    "loaderInstalled": true,
+    "visibleText": "使用条款和隐私政策\n亲，感谢您对永旺一直以来的信任！\n\n在您注册成为永旺APP用户的过程中，您需要完成我们的注册流程并通过点击同意的形式在线签署以下协议，请您务必仔细阅读、充分理解协议中的条款内容后再点击同意，条款中可能会明确您应履行的义务或对您的权利有所限制：\n\n1.为了商品交易功能，我们会收集、使用必要的信息，并承诺未经您授权不会从第三方获取或提供您的任何信息；\n\n2.经您授权我们可能会获取您的位置信息以提供门店服务，您可拒绝或取消授权；\n\n3.您可查询、修改和注销您的个人信息。\n\n点击同意即表示你已阅读并同意《永旺隐私权政策》、《永旺用户注册协议》、《个人信息收集清单》、《儿童个人信息保护规则》以及《第三方数据共享清单》\n不同意\n同意",
+    "visibleMedia": 0,
+    "runtimeErrors": [],
+    "pageErrors": []
+  },
+  "state": "startup-visible",
+  "http": {
+    "total": 334,
+    "checked": 334,
+    "passed": 334,
+    "failed": []
+  },
+  "completedAt": "2026-12-09T05:25:29.176Z",
+  "archiveSHA256": "d7a40c5a09c3455f296d619f3b42c8b1678013b0019b79361253ae28b90e16cc",
+  "scope": "loadingPassed 只表示入口执行、加载集合和该包页面注册检查；运行时错误另列。每包只导航首个页面，不代表全部业务交互通过。真实登录尚未接入。"
+}
