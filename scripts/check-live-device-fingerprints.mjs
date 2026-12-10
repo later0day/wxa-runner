@@ -6,6 +6,9 @@ import { chromium } from 'playwright';
 import { withPlatformOperator } from './lib/platform-operator.mjs';
 
 const output = path.resolve(process.env.WXA_LIVE_AUDIT_OUTPUT || 'logs/live-fingerprint-audit');
+const eventObserveMs = Number(process.env.WXA_EVENT_OBSERVE_MS || 20000);
+if (!Number.isFinite(eventObserveMs) || eventObserveMs < 0 || eventObserveMs > 60000)
+  throw new Error('WXA_EVENT_OBSERVE_MS must be between 0 and 60000');
 const plan = JSON.parse(fs.readFileSync(path.join(output, 'plan.json'), 'utf8'));
 const results = [];
 const digest = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
@@ -128,6 +131,7 @@ await withPlatformOperator(async ({ api, token, base }) => {
       let live;
       try {
         const original = await api('devices/' + device.id);
+        if (original.state !== 'stopped') throw new Error('Existing preview; audit does not take over this device');
         row.template = original.fingerprint;
         row.templateHashBefore = digest(original.fingerprint);
         const started = Date.now();
@@ -152,6 +156,9 @@ await withPlatformOperator(async ({ api, token, base }) => {
           requestCount: window.__wxa_test_api__.requests().length
         }));
         await page.screenshot({ path: path.join(output, device.id + '.png') });
+        await page.evaluate(ms => {
+          window.__auditObserveMs = ms;
+        }, eventObserveMs);
         row.observed = await page.evaluate(async () => {
           const host = window.__wxaHost,
             win = host.serviceWindow(),
@@ -206,6 +213,45 @@ await withPlatformOperator(async ({ api, token, base }) => {
               records[name] = { outcome: 'throw', message: e.message };
             }
           }
+          const registrations = [],
+            cleanup = [];
+          for (const name of [
+            'onNetworkStatusChange',
+            'onAccelerometerChange',
+            'onDeviceMotionChange',
+            'onGyroscopeChange',
+            'onCompassChange',
+            'onUserCaptureScreen',
+            'onScreenRecordingStateChanged',
+            'onMemoryWarning',
+            'onKeyboardHeightChange',
+            'onAppShow',
+            'onAppHide',
+            'onWindowResize'
+          ]) {
+            let count = 0;
+            const row = { api: name, outcome: 'registered-only', callbacks: 0, invalid: 0 };
+            const fn = value => {
+              count++;
+              row.callbacks = count;
+              const valid =
+                name === 'onAccelerometerChange'
+                  ? ['x', 'y', 'z'].every(k => Number.isFinite(value?.[k]))
+                  : name === 'onScreenRecordingStateChanged'
+                    ? ['start', 'stop'].includes(value?.state)
+                    : true;
+              if (!valid) row.invalid++;
+              row.outcome = row.invalid ? 'invalid-event' : 'observed-event';
+            };
+            try {
+              wx[name](fn);
+              cleanup.push(() => wx['off' + name.slice(2)]?.(fn));
+              registrations.push(row);
+            } catch (e) {
+              registrations.push({ api: name, outcome: 'throw', message: e.message });
+            }
+          }
+
           const sensorStarts = ['startAccelerometer', 'startGyroscope', 'startCompass', 'startDeviceMotionListening'];
           for (const name of [
             'getSystemInfo',
@@ -228,11 +274,7 @@ await withPlatformOperator(async ({ api, token, base }) => {
             'checkIsSupportSoterAuthentication',
             'checkIsSoterEnrolledInDevice',
             'startSoterAuthentication',
-            ...sensorStarts,
-            'stopAccelerometer',
-            'stopGyroscope',
-            'stopCompass',
-            'stopDeviceMotionListening'
+            ...sensorStarts
           ]) {
             records[name] = await ask(name, {
               desc: '设备指纹验收',
@@ -265,31 +307,38 @@ await withPlatformOperator(async ({ api, token, base }) => {
           } catch (e) {
             canvas = { error: e.message };
           }
-          const registrations = [];
-          for (const name of [
-            'onNetworkStatusChange',
-            'onAccelerometerChange',
-            'onDeviceMotionChange',
-            'onGyroscopeChange',
-            'onCompassChange',
-            'onUserCaptureScreen',
-            'onScreenRecordingStateChanged',
-            'onMemoryWarning',
-            'onKeyboardHeightChange',
-            'onAppShow',
-            'onAppHide',
-            'onWindowResize'
-          ]) {
-            let count = 0;
-            const fn = () => count++;
-            try {
-              wx[name](fn);
-              wx['off' + name.slice(2)]?.(fn);
-              registrations.push({ api: name, outcome: 'registered-only', callbacks: count });
-            } catch (e) {
-              registrations.push({ api: name, outcome: 'throw', message: e.message });
-            }
-          }
+          // Register before start; keep sampling/listeners alive for a measured
+          // window. Do not inject screen, memory or hardware events.
+          const eventObservationStarted = Date.now();
+          await new Promise(resolve => setTimeout(resolve, Math.max(0, Math.min(60000, Number(window.__auditObserveMs) || 0))));
+          const eventObservationMs = Date.now() - eventObservationStarted;
+          for (const name of ['stopAccelerometer', 'stopGyroscope', 'stopCompass', 'stopDeviceMotionListening'])
+            records[name] = await ask(name);
+          for (const remove of cleanup) remove();
+          const nativeProfile = await host.api.invoke(
+            'getUserProfile',
+            {},
+            { api: 'getUserProfile', from: 'service', webviewId: host.currentPage()?.id || 1 }
+          );
+          const diagnostics = {
+            nativeProfileProvider: {
+              scope: 'native handler only; bypasses SDK tap gate, not a successful public API call',
+              errMsg: nativeProfile?.errMsg,
+              keys: Object.keys(nativeProfile || {})
+            },
+            missingSources: {
+              location: !host.device.fingerprint?.systemInfo?.location && !host.device.fingerprint?.systemInfo?.locations,
+              wifi: !host.device.fingerprint?.systemInfo?.wifi,
+              localIPAddress: !host.device.fingerprint?.systemInfo?.localIPAddress && !host.device.fingerprint?.systemInfo?.localip
+            },
+            sensorEnvironment: {
+              secureContext: isSecureContext,
+              deviceMotionEvent: typeof DeviceMotionEvent,
+              deviceOrientationEvent: typeof DeviceOrientationEvent
+            },
+            eventObservationMs,
+            syntheticEventsInjected: false
+          };
           const request = await ask('request', { url: 'https://httpbin.org/anything/wxa-fingerprint-audit', timeout: 15000 });
           // Keep only echo headers/IP; no business tokens or payloads are exported.
           const data = request.value?.data;
@@ -303,6 +352,7 @@ await withPlatformOperator(async ({ api, token, base }) => {
           };
           return {
             records,
+            diagnostics,
             stateChecks: { setBrightness, changedBrightness, clipboardSet, clipboardRead, storage, canvas },
             registrations,
             logicalUserAgent: win.navigator.userAgent,
@@ -344,10 +394,12 @@ await withPlatformOperator(async ({ api, token, base }) => {
       } finally {
         if (live) {
           await context.setOffline(false).catch(() => {});
+          // Releasing only this lease cannot stop a newer user takeover.
+          const released = await context.request
+            .post(base + live.url + '__platform__/release', { data: '', timeout: 10000 })
+            .catch(() => undefined);
+          if (!released?.ok()) row.stopError = 'Audit lease release was not confirmed';
           await context.close();
-          await api('devices/' + device.id + '/stop', 'POST', {}).catch(e => {
-            row.stopError = e.message;
-          });
         } else await context.close();
         save();
         console.log(

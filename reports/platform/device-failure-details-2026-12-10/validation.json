@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-10T15:45:49.771541+00:00",
+  "tests": {
+    "sdkDeviceCapabilityE2E": 11,
+    "captureUnit": 14,
+    "verificationUnit": 17,
+    "profileTapE2E": 1,
+    "totalPassed": 43
+  },
+  "leaseScopedCleanupSmoke": {
+    "deviceId": "4af37152-1dc6-4cc2-bb26-c2f367ba2c24",
+    "runnerReady": true,
+    "wxEchoStatus": 200,
+    "rendererEchoStatus": 200,
+    "failure": null,
+    "stopError": null,
+    "eventObserveMs": 0,
+    "scope": "cleanup smoke only; not evidence of native event support"
+  },
+  "runtimeChanged": false,
+  "allDevicesStopped": true,
+  "lint": "passed",
+  "syntax": "passed"
+}

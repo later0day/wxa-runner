@@ -53,7 +53,17 @@ describe.skipIf(!e2eReady)('generic probe on actual WeChat SDK 3.18.2', () => {
       expect(await frame.locator('.summary').nth(1).textContent()).toContain('NOT_TRIGGERED');
       // Exercise the actual bindtap path; the SDK must not become a valid business login.
       await frame.getByText('点击验证资料接口（不代表登录有效）', { exact: true }).click();
-      await frame.waitForFunction(() => document.querySelectorAll('.summary')[1]?.textContent?.includes('wxa-device-verification'));
+      // Wait for this click's completed response, not the report from the
+      // preceding 20-second probe which is already rendered.
+      await frame.waitForFunction(() => {
+        const report = document.querySelectorAll('.summary')[1]?.textContent;
+        if (!report) return false;
+        try {
+          return JSON.parse(report).checks.find((c: any) => c.id === 'profile')?.evidence?.identityVerified === false;
+        } catch {
+          return false;
+        }
+      });
       const rendered = await frame.locator('.summary').nth(1).textContent();
       expect(rendered).toContain('"identity": "BLOCKED"');
     } finally {

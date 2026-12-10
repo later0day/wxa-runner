@@ -1,0 +1,442 @@
+{
+  "checkedAt": "2026-12-10T15:41:19.915Z",
+  "scope": "Four original app/version devices using the saved reference template; diagnostic probes, not physical phone capture or all business branches",
+  "counts": {
+    "apiCases": 13,
+    "eventCases": 9,
+    "apiFailed": 13,
+    "noEvent": 9
+  },
+  "corrections": [
+    "Older broad audit registered and immediately removed listeners; it established registration only, not a physical event observation window.",
+    "Current audit registers before starting sensors, keeps live listeners for at least 20 seconds, then removes its own listeners.",
+    "The native profile probe diagnoses a missing provider separately; it does not bypass the public SDK tap gate to claim public API success.",
+    "Generic page E2E now waits for the new tap result, not the already-rendered preceding report."
+  ],
+  "apps": [
+    {
+      "id": "4af37152-1dc6-4cc2-bb26-c2f367ba2c24",
+      "name": "参考指纹全验-京东-900",
+      "appid": "wx91d27dbf599dff74",
+      "version": "900",
+      "report": "jd",
+      "checkedAt": "2026-12-10T15:34:20.430Z",
+      "runnerReady": true,
+      "fingerprintUnchanged": true,
+      "eventObservationMs": 20000,
+      "syntheticEventsInjected": false,
+      "sensorEnvironment": {
+        "secureContext": true,
+        "deviceMotionEvent": "function",
+        "deviceOrientationEvent": "function"
+      },
+      "missingSources": {
+        "location": true,
+        "wifi": true,
+        "localIPAddress": true
+      },
+      "wxEchoStatus": 200,
+      "rendererEchoStatus": 200
+    },
+    {
+      "id": "1bc024b5-af5b-4e80-9ab2-ce2fbd6d748a",
+      "name": "参考指纹全验-拼多多-1878",
+      "appid": "wx32540bd863b27570",
+      "version": "1878",
+      "report": "pdd",
+      "checkedAt": "2026-12-10T15:34:59.243Z",
+      "runnerReady": true,
+      "fingerprintUnchanged": true,
+      "eventObservationMs": 20000,
+      "syntheticEventsInjected": false,
+      "sensorEnvironment": {
+        "secureContext": true,
+        "deviceMotionEvent": "function",
+        "deviceOrientationEvent": "function"
+      },
+      "missingSources": {
+        "location": true,
+        "wifi": true,
+        "localIPAddress": true
+      },
+      "wxEchoStatus": 200,
+      "rendererEchoStatus": 200
+    },
+    {
+      "id": "dc55d74a-476d-4714-8f91-599297b1625f",
+      "name": "参考指纹全验-美团-1599",
+      "appid": "wxde8ac0a21135c07d",
+      "version": "1599",
+      "report": "meituan",
+      "checkedAt": "2026-12-10T15:35:32.364Z",
+      "runnerReady": true,
+      "fingerprintUnchanged": true,
+      "eventObservationMs": 20000,
+      "syntheticEventsInjected": false,
+      "sensorEnvironment": {
+        "secureContext": true,
+        "deviceMotionEvent": "function",
+        "deviceOrientationEvent": "function"
+      },
+      "missingSources": {
+        "location": true,
+        "wifi": true,
+        "localIPAddress": true
+      },
+      "wxEchoStatus": 200,
+      "rendererEchoStatus": 200
+    },
+    {
+      "id": "a619061c-a9ea-4f44-a317-c8639d98cb17",
+      "name": "参考指纹全验-小象-704",
+      "appid": "wx92916b3adca84096",
+      "version": "704",
+      "report": "xiaoxiang",
+      "checkedAt": "2026-12-10T15:36:05.726Z",
+      "runnerReady": true,
+      "fingerprintUnchanged": true,
+      "eventObservationMs": 20000,
+      "syntheticEventsInjected": false,
+      "sensorEnvironment": {
+        "secureContext": true,
+        "deviceMotionEvent": "function",
+        "deviceOrientationEvent": "function"
+      },
+      "missingSources": {
+        "location": true,
+        "wifi": true,
+        "localIPAddress": true
+      },
+      "wxEchoStatus": 200,
+      "rendererEchoStatus": 200
+    }
+  ],
+  "rows": [
+    {
+      "app": "京东",
+      "id": "4af37152-1dc6-4cc2-bb26-c2f367ba2c24",
+      "appid": "wx91d27dbf599dff74",
+      "version": "900",
+      "api": "getLocation",
+      "category": "original-failed-api",
+      "rootCategory": "MISSING_CONFIG",
+      "rootCause": "缺少来源坐标及坐标系；权限标记为允许不等于存在定位值",
+      "outcome": "fail",
+      "errMsg": "getLocation:fail location not configured; configure device coordinates or setup mock"
+    },
+    {
+      "app": "拼多多",
+      "id": "1bc024b5-af5b-4e80-9ab2-ce2fbd6d748a",
+      "appid": "wx32540bd863b27570",
+      "version": "1878",
+      "api": "getLocation",
+      "category": "original-failed-api",
+      "rootCategory": "MISSING_CONFIG",
+      "rootCause": "缺少来源坐标及坐标系；权限标记为允许不等于存在定位值",
+      "outcome": "fail",
+      "errMsg": "getLocation:fail location not configured; configure device coordinates or setup mock"
+    },
+    {
+      "app": "小象",
+      "id": "a619061c-a9ea-4f44-a317-c8639d98cb17",
+      "appid": "wx92916b3adca84096",
+      "version": "704",
+      "api": "getLocation",
+      "category": "original-failed-api",
+      "rootCategory": "MISSING_CONFIG",
+      "rootCause": "缺少来源坐标及坐标系；权限标记为允许不等于存在定位值",
+      "outcome": "fail",
+      "errMsg": "getLocation:fail location not configured; configure device coordinates or setup mock"
+    },
+    {
+      "app": "京东",
+      "id": "4af37152-1dc6-4cc2-bb26-c2f367ba2c24",
+      "appid": "wx91d27dbf599dff74",
+      "version": "900",
+      "api": "getConnectedWifi",
+      "category": "original-failed-api",
+      "rootCategory": "MISSING_CONFIG",
+      "rootCause": "startWifi 先因缺 SSID/BSSID 失败；getConnectedWifi 的 12000 是连带错误",
+      "outcome": "fail",
+      "errMsg": "getConnectedWifi:fail Wi-Fi not initialized; call startWifi first",
+      "errCode": 12000,
+      "firstFailure": {
+        "api": "startWifi",
+        "outcome": "fail",
+        "errMsg": "startWifi:fail not supported in browser runtime: Wi-Fi details not configured",
+        "errCode": 12001
+      }
+    },
+    {
+      "app": "美团",
+      "id": "dc55d74a-476d-4714-8f91-599297b1625f",
+      "appid": "wxde8ac0a21135c07d",
+      "version": "1599",
+      "api": "getConnectedWifi",
+      "category": "original-failed-api",
+      "rootCategory": "MISSING_CONFIG",
+      "rootCause": "startWifi 先因缺 SSID/BSSID 失败；getConnectedWifi 的 12000 是连带错误",
+      "outcome": "fail",
+      "errMsg": "getConnectedWifi:fail Wi-Fi not initialized; call startWifi first",
+      "errCode": 12000,
+      "firstFailure": {
+        "api": "startWifi",
+        "outcome": "fail",
+        "errMsg": "startWifi:fail not supported in browser runtime: Wi-Fi details not configured",
+        "errCode": 12001
+      }
+    },
+    {
+      "app": "拼多多",
+      "id": "1bc024b5-af5b-4e80-9ab2-ce2fbd6d748a",
+      "appid": "wx32540bd863b27570",
+      "version": "1878",
+      "api": "getLocalIPAddress",
+      "category": "original-failed-api",
+      "rootCategory": "MISSING_CONFIG",
+      "rootCause": "缺少设备局域网 IP/掩码；代理出口 IP 不能代替",
+      "outcome": "fail",
+      "errMsg": "getLocalIPAddress:fail not supported in browser runtime: local IP not configured"
+    },
+    {
+      "app": "美团",
+      "id": "dc55d74a-476d-4714-8f91-599297b1625f",
+      "appid": "wxde8ac0a21135c07d",
+      "version": "1599",
+      "api": "getLocalIPAddress",
+      "category": "original-failed-api",
+      "rootCategory": "MISSING_CONFIG",
+      "rootCause": "缺少设备局域网 IP/掩码；代理出口 IP 不能代替",
+      "outcome": "fail",
+      "errMsg": "getLocalIPAddress:fail not supported in browser runtime: local IP not configured"
+    },
+    {
+      "app": "拼多多",
+      "id": "1bc024b5-af5b-4e80-9ab2-ce2fbd6d748a",
+      "appid": "wx32540bd863b27570",
+      "version": "1878",
+      "api": "getScreenRecordingState",
+      "category": "original-failed-api",
+      "rootCategory": "NATIVE_NOT_IMPLEMENTED",
+      "rootCause": "运行器明确返回不支持，当前没有微信原生录屏状态适配",
+      "outcome": "fail",
+      "errMsg": "getScreenRecordingState:fail not supported in browser runtime"
+    },
+    {
+      "app": "小象",
+      "id": "a619061c-a9ea-4f44-a317-c8639d98cb17",
+      "appid": "wx92916b3adca84096",
+      "version": "704",
+      "api": "getScreenRecordingState",
+      "category": "original-failed-api",
+      "rootCategory": "NATIVE_NOT_IMPLEMENTED",
+      "rootCause": "运行器明确返回不支持，当前没有微信原生录屏状态适配",
+      "outcome": "fail",
+      "errMsg": "getScreenRecordingState:fail not supported in browser runtime"
+    },
+    {
+      "app": "京东",
+      "id": "4af37152-1dc6-4cc2-bb26-c2f367ba2c24",
+      "appid": "wx91d27dbf599dff74",
+      "version": "900",
+      "api": "getUserProfile",
+      "category": "original-failed-api",
+      "rootCategory": "SDK_GATE_AND_MISSING_PROVIDER",
+      "rootCause": "公共 SDK 无 TAP 被拒；原生处理器另测也缺真实资料来源",
+      "outcome": "fail",
+      "errMsg": "getUserProfile:fail can only be invoked by user TAP gesture.",
+      "nativeHandlerProbe": {
+        "scope": "native handler only; bypasses SDK tap gate, not a successful public API call",
+        "errMsg": "getUserProfile:fail real user profile source not configured",
+        "keys": [
+          "errMsg"
+        ]
+      }
+    },
+    {
+      "app": "拼多多",
+      "id": "1bc024b5-af5b-4e80-9ab2-ce2fbd6d748a",
+      "appid": "wx32540bd863b27570",
+      "version": "1878",
+      "api": "getUserProfile",
+      "category": "original-failed-api",
+      "rootCategory": "SDK_GATE_AND_MISSING_PROVIDER",
+      "rootCause": "公共 SDK 无 TAP 被拒；原生处理器另测也缺真实资料来源",
+      "outcome": "fail",
+      "errMsg": "getUserProfile:fail can only be invoked by user TAP gesture.",
+      "nativeHandlerProbe": {
+        "scope": "native handler only; bypasses SDK tap gate, not a successful public API call",
+        "errMsg": "getUserProfile:fail real user profile source not configured",
+        "keys": [
+          "errMsg"
+        ]
+      }
+    },
+    {
+      "app": "美团",
+      "id": "dc55d74a-476d-4714-8f91-599297b1625f",
+      "appid": "wxde8ac0a21135c07d",
+      "version": "1599",
+      "api": "getRiskControlFingerprint",
+      "category": "original-failed-api",
+      "rootCategory": "NATIVE_NOT_IMPLEMENTED",
+      "rootCause": "原生风险接口明确不支持，业务 DFP 成功不替代此接口",
+      "outcome": "fail",
+      "errMsg": "getRiskControlFingerprint:fail not supported in browser runtime"
+    },
+    {
+      "app": "小象",
+      "id": "a619061c-a9ea-4f44-a317-c8639d98cb17",
+      "appid": "wx92916b3adca84096",
+      "version": "704",
+      "api": "startAccelerometer",
+      "category": "original-failed-api",
+      "rootCategory": "NO_SENSOR_SAMPLE",
+      "rootCause": "存在浏览器传感器适配，但启动等待期间未收到硬件样本",
+      "outcome": "fail",
+      "errMsg": "startAccelerometer:fail not supported in browser runtime: no sensor samples"
+    },
+    {
+      "app": "拼多多",
+      "id": "1bc024b5-af5b-4e80-9ab2-ce2fbd6d748a",
+      "appid": "wx32540bd863b27570",
+      "version": "1878",
+      "api": "onUserCaptureScreen",
+      "category": "original-event",
+      "rootCategory": "NATIVE_EVENT_SOURCE_ABSENT",
+      "rootCause": "存在 SDK 监听入口，当前运行器没有系统截屏事件生产端",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0,
+      "eventObservationMs": 20000,
+      "syntheticEventsInjected": false
+    },
+    {
+      "app": "美团",
+      "id": "dc55d74a-476d-4714-8f91-599297b1625f",
+      "appid": "wxde8ac0a21135c07d",
+      "version": "1599",
+      "api": "onUserCaptureScreen",
+      "category": "original-event",
+      "rootCategory": "NATIVE_EVENT_SOURCE_ABSENT",
+      "rootCause": "存在 SDK 监听入口，当前运行器没有系统截屏事件生产端",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0,
+      "eventObservationMs": 20000,
+      "syntheticEventsInjected": false
+    },
+    {
+      "app": "小象",
+      "id": "a619061c-a9ea-4f44-a317-c8639d98cb17",
+      "appid": "wx92916b3adca84096",
+      "version": "704",
+      "api": "onUserCaptureScreen",
+      "category": "original-event",
+      "rootCategory": "NATIVE_EVENT_SOURCE_ABSENT",
+      "rootCause": "存在 SDK 监听入口，当前运行器没有系统截屏事件生产端",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0,
+      "eventObservationMs": 20000,
+      "syntheticEventsInjected": false
+    },
+    {
+      "app": "拼多多",
+      "id": "1bc024b5-af5b-4e80-9ab2-ce2fbd6d748a",
+      "appid": "wx32540bd863b27570",
+      "version": "1878",
+      "api": "onScreenRecordingStateChanged",
+      "category": "original-event",
+      "rootCategory": "NATIVE_EVENT_SOURCE_ABSENT",
+      "rootCause": "当前运行器没有微信系统录屏开始/停止事件生产端",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0,
+      "eventObservationMs": 20000,
+      "syntheticEventsInjected": false
+    },
+    {
+      "app": "美团",
+      "id": "dc55d74a-476d-4714-8f91-599297b1625f",
+      "appid": "wxde8ac0a21135c07d",
+      "version": "1599",
+      "api": "onScreenRecordingStateChanged",
+      "category": "original-event",
+      "rootCategory": "NATIVE_EVENT_SOURCE_ABSENT",
+      "rootCause": "当前运行器没有微信系统录屏开始/停止事件生产端",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0,
+      "eventObservationMs": 20000,
+      "syntheticEventsInjected": false
+    },
+    {
+      "app": "小象",
+      "id": "a619061c-a9ea-4f44-a317-c8639d98cb17",
+      "appid": "wx92916b3adca84096",
+      "version": "704",
+      "api": "onScreenRecordingStateChanged",
+      "category": "original-event",
+      "rootCategory": "NATIVE_EVENT_SOURCE_ABSENT",
+      "rootCause": "当前运行器没有微信系统录屏开始/停止事件生产端",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0,
+      "eventObservationMs": 20000,
+      "syntheticEventsInjected": false
+    },
+    {
+      "app": "京东",
+      "id": "4af37152-1dc6-4cc2-bb26-c2f367ba2c24",
+      "appid": "wx91d27dbf599dff74",
+      "version": "900",
+      "api": "onMemoryWarning",
+      "category": "original-event",
+      "rootCategory": "NATIVE_EVENT_SOURCE_ABSENT",
+      "rootCause": "当前运行器没有 iOS/Android 小程序进程内存告警生产端",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0,
+      "eventObservationMs": 20000,
+      "syntheticEventsInjected": false
+    },
+    {
+      "app": "拼多多",
+      "id": "1bc024b5-af5b-4e80-9ab2-ce2fbd6d748a",
+      "appid": "wx32540bd863b27570",
+      "version": "1878",
+      "api": "onMemoryWarning",
+      "category": "original-event",
+      "rootCategory": "NATIVE_EVENT_SOURCE_ABSENT",
+      "rootCause": "当前运行器没有 iOS/Android 小程序进程内存告警生产端",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0,
+      "eventObservationMs": 20000,
+      "syntheticEventsInjected": false
+    },
+    {
+      "app": "小象",
+      "id": "a619061c-a9ea-4f44-a317-c8639d98cb17",
+      "appid": "wx92916b3adca84096",
+      "version": "704",
+      "api": "onAccelerometerChange",
+      "category": "original-event",
+      "rootCategory": "NO_SENSOR_SAMPLE",
+      "rootCause": "先注册后启动，实际观察窗口内没有加速度样本",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0,
+      "eventObservationMs": 20000,
+      "syntheticEventsInjected": false
+    }
+  ],
+  "sources": [
+    "https://raw.githubusercontent.com/wechat-miniprogram/api-typings/master/types/wx/lib.wx.api.d.ts",
+    "https://www.w3.org/TR/orientation-event/",
+    "https://www.w3.org/TR/screen-capture/"
+  ],
+  "realDeviceVerified": false,
+  "businessFullyVerified": false
+}
