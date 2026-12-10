@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { embeddedPluginInspector } from './embeddedPlugins';
 /** Structural integrity is independent of runner readiness, pixels or business correctness. */
 export function packageIntegrity(root: string, kind: string = 'miniprogram') {
   const issues: string[] = [];
@@ -23,12 +24,13 @@ export function packageIntegrity(root: string, kind: string = 'miniprogram') {
       if (!config.pages?.length) issues.push('缺少页面清单');
       if (compiled) {
         const meta = JSON.parse(fs.readFileSync(path.join(root, 'wxa.compiled.json'), 'utf8'));
+        const embeddedPlugin = embeddedPluginInspector(root, meta);
         for (const name of [...(meta.serviceFiles || []), ...(meta.frameFiles || [])]) need(name);
         for (const page of config.pages || []) if (!/(?:^|\/)__plugin__\//.test(page)) need(page + '.html');
         for (const declaration of Object.values(config.plugins || {}) as any[]) {
           const plugin = meta.plugins?.find((p: any) => p.provider === declaration.provider);
-          if (!plugin) issues.push('缺少插件 ' + declaration.provider);
-          else for (const file of plugin.files || []) need('__plugin_cache__/' + plugin.provider + '/' + file);
+          if (!plugin && !embeddedPlugin(declaration)) issues.push('缺少插件 ' + declaration.provider);
+          else if (plugin) for (const file of plugin.files || []) need('__plugin_cache__/' + plugin.provider + '/' + file);
         }
       } else {
         need('app.js');

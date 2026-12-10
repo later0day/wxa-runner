@@ -1,0 +1,24 @@
+{
+  "changed": [
+    {
+      "name": "王者荣耀",
+      "version": "242",
+      "before": "blocked",
+      "after": "ready",
+      "issues": []
+    },
+    {
+      "name": "同程旅行",
+      "version": "965",
+      "before": "blocked",
+      "after": "ready",
+      "issues": []
+    }
+  ],
+  "ready": 39,
+  "packageIdsPreserved": true,
+  "businessVerdictsPreserved": true,
+  "fingerprintsSettingsAndAdminPreserved": true,
+  "deviceIdsPreserved": true,
+  "httpStatus": 200
+}

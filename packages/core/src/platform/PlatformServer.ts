@@ -117,32 +117,54 @@ export class PlatformServer {
     return this.address;
   }
   private migrate() {
-    if (this.store.get('migrations', 'catalog-v1')) return;
-    this.store.transaction(() => {
-      for (const app of this.options.catalog.apps) {
-        const id = randomUUID();
-        let report: any;
-        try {
-          report = JSON.parse(fs.readFileSync(path.join(this.options.reportDirectory!, app.appid + '.json'), 'utf8'));
-        } catch {}
-        const integrity = packageIntegrity(path.resolve(app.projectPath), app.kind);
-        this.store.put('packages', {
-          ...app,
-          integrity,
-          state: app.state === 'ready' && integrity.state === 'complete' ? 'ready' : 'blocked',
-          error: integrity.issues.join('; ') || app.error,
-          compatibility: { runner: '历史报告见版本详情', picture: '待实测', business: '未确认' },
-          id,
-          projectPath: path.resolve(app.projectPath),
-          importedAt: null,
-          migratedAt: now(),
-          hash: app['archiveSHA256' as keyof typeof app] || hash(JSON.stringify(app)),
-          validation: report || null,
-          managed: false
-        });
-      }
-      this.store.put('migrations', { id: 'catalog-v1', completedAt: now() });
-    });
+    if (!this.store.get('migrations', 'catalog-v1'))
+      this.store.transaction(() => {
+        for (const app of this.options.catalog.apps) {
+          const id = randomUUID();
+          let report: any;
+          try {
+            report = JSON.parse(fs.readFileSync(path.join(this.options.reportDirectory!, app.appid + '.json'), 'utf8'));
+          } catch {}
+          const integrity = packageIntegrity(path.resolve(app.projectPath), app.kind);
+          this.store.put('packages', {
+            ...app,
+            integrity,
+            state: app.state === 'ready' && integrity.state === 'complete' ? 'ready' : 'blocked',
+            error: integrity.issues.join('; ') || app.error,
+            compatibility: { runner: '历史报告见版本详情', picture: '待实测', business: '未确认' },
+            id,
+            projectPath: path.resolve(app.projectPath),
+            importedAt: null,
+            migratedAt: now(),
+            hash: app['archiveSHA256' as keyof typeof app] || hash(JSON.stringify(app)),
+            validation: report || null,
+            managed: false
+          });
+        }
+        this.store.put('migrations', { id: 'catalog-v1', completedAt: now() });
+      });
+    if (!this.store.get('migrations', 'embedded-plugins-v1'))
+      this.store.transaction(() => {
+        for (const pkg of this.store.list('packages')) {
+          const issues = pkg.integrity?.issues;
+          // Revisit only the old structural diagnosis; preserve independent import/business failures.
+          if (
+            pkg.state !== 'blocked' ||
+            !issues?.length ||
+            !issues.every((issue: string) => /^缺少插件 wx[0-9a-f]{16}$/.test(issue)) ||
+            pkg.error !== issues.join('; ')
+          )
+            continue;
+          const integrity = packageIntegrity(pkg.projectPath, pkg.kind);
+          this.store.put('packages', {
+            ...pkg,
+            integrity,
+            state: integrity.state === 'complete' ? 'ready' : 'blocked',
+            error: integrity.issues.join('; ')
+          });
+        }
+        this.store.put('migrations', { id: 'embedded-plugins-v1', completedAt: now() });
+      });
   }
   settings() {
     return this.store.get('settings', 'main')!;

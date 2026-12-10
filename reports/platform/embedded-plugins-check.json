@@ -1,0 +1,247 @@
+{
+  "checkedAt": "2026-12-10T08:02:21.835Z",
+  "apps": [
+    {
+      "appid": "wx4a0a73ec028e47d7",
+      "name": "王者荣耀",
+      "integrity": {
+        "state": "complete",
+        "issues": [],
+        "checkedAt": "2026-12-10T08:02:21.587Z"
+      },
+      "plugins": [
+        {
+          "provider": "wx52ee71ed810744ed",
+          "route": "",
+          "exported": {
+            "type": "object",
+            "keys": [
+              "ready",
+              "report",
+              "regist",
+              "send",
+              "help",
+              "initRequest",
+              "request"
+            ]
+          },
+          "currentPage": {
+            "webviewId": 1,
+            "path": "pages/main/main",
+            "query": {},
+            "frameName": "wxa-webview-1"
+          },
+          "loaded": [
+            "app-service.js"
+          ],
+          "errors": [],
+          "registeredCode": [],
+          "render": {
+            "text": "暂未加入游戏\n进入游戏\n礼包\n游戏圈\n视频\n直播\n暂无好友动态\nKPL职业联赛\n东西对决，志竞巅峰！每周三至周日15:00直播！",
+            "elements": [
+              {
+                "tag": "WX-WGFE_MODAL",
+                "defined": true
+              }
+            ]
+          },
+          "text": "暂未加入游戏\n进入游戏\n礼包\n游戏圈\n视频\n直播\n暂无好友动态\nKPL职业联赛\n东西对决，志竞巅峰！每周三至周日15:00直播！"
+        }
+      ],
+      "browserErrors": [],
+      "home": {
+        "ready": true,
+        "page": {
+          "webviewId": 1,
+          "path": "pages/main/main",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "errors": []
+      },
+      "homeText": "暂未加入游戏\n进入游戏\n礼包\n游戏圈\n视频\n直播\n暂无好友动态\nKPL职业联赛\n东西对决，志竞巅峰！每周三至周日15:00直播！"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "integrity": {
+        "state": "complete",
+        "issues": [],
+        "checkedAt": "2026-12-10T08:02:21.728Z"
+      },
+      "plugins": [
+        {
+          "provider": "wx069ba97219f66d99",
+          "route": "page/AC/sign/msindex/msindex",
+          "exported": {
+            "type": "object",
+            "keys": [
+              "getRecordRecognitionManager",
+              "translate",
+              "textToSpeech"
+            ]
+          },
+          "currentPage": {
+            "webviewId": 2,
+            "path": "page/AC/sign/msindex/msindex",
+            "query": {},
+            "frameName": "wxa-webview-2"
+          },
+          "loaded": [
+            "app-service.js",
+            "page/home/subPackages/finger/app-service.js",
+            "page/home/subPackages/mall/app-service.js",
+            "page/home/ordernew/app-service.js",
+            "page/home/my/app-service.js",
+            "page/home/mallstore/app-service.js",
+            "page/pubBusiness/app-service.js",
+            "page/AC/app-service.js"
+          ],
+          "errors": [
+            {
+              "kind": "service",
+              "webviewId": 0,
+              "api": "getScreenRecordingState",
+              "message": "wx.getScreenRecordingState 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+            },
+            {
+              "kind": "service",
+              "webviewId": 0,
+              "api": "getBackgroundFetchData",
+              "message": "wx.getBackgroundFetchData 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+            }
+          ],
+          "registeredCode": [],
+          "render": {
+            "text": "福利中心\n里程积分:0价值0元\n11月\n2026年 12月\n1月\n一\n二\n三\n四\n五\n六\n日",
+            "elements": []
+          },
+          "text": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n定制游\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n定制游\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n火车票\n机票\n酒店\n汽车船票\n打车租车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月11日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n权益中心\n火车票盲盒\n火车票账号\n租车·船票\n折扣火车票\n6折以内\n上海\n杭州\n12-11 周五出发 二等座\n76\n5.6折\n上海\n苏州\n12-11 周五出发 二等座\n24\n4.6折\n上海\n南京\n12-11 周五出发 二等座\n58\n5.8折\n火车小时达\n1小时内到达\n上海\n苏州\n苏州市天平山风景名胜区拙政园\n15\n15分钟起\n上海\n南京\n红山森林动物园栖霞山\n122\n59分钟起\n上海\n湖州\n云上草原莫干山风景名胜区\n32\n25分钟起\n广告\n广告\n广告\n广告\n广告\n广告\n广告\n同程旅行更多产品\nAI行程规划\n顺风车\n一日游\n跟团游\n民宿公寓\n低价打车\n出行保险\n康养旅居\n城市空间站\n周边游\n电影票\n港澳酒店\n同程旅行服务协议及经营执照公示\n首页\n订单\n我的\n目的地\n您有优惠券待领取\n福利中心\n里程积分:0价值0元\n11月\n2026年 12月\n1月\n一\n二\n三\n四\n五\n六\n日"
+        },
+        {
+          "provider": "wx104a1a20c3f81ec2",
+          "route": "page/home/miniTransit/miniTransit",
+          "exported": {
+            "type": "object",
+            "keys": [
+              "getData",
+              "setData"
+            ]
+          },
+          "currentPage": {
+            "webviewId": 3,
+            "path": "page/home/miniTransit/miniTransit",
+            "query": {},
+            "frameName": "wxa-webview-3"
+          },
+          "loaded": [
+            "app-service.js",
+            "page/home/subPackages/finger/app-service.js",
+            "page/home/subPackages/mall/app-service.js",
+            "page/home/ordernew/app-service.js",
+            "page/home/my/app-service.js",
+            "page/home/mallstore/app-service.js",
+            "page/pubBusiness/app-service.js",
+            "page/AC/app-service.js",
+            "page/home/miniTransit/app-service.js"
+          ],
+          "errors": [
+            {
+              "kind": "service",
+              "webviewId": 0,
+              "api": "getScreenRecordingState",
+              "message": "wx.getScreenRecordingState 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+            },
+            {
+              "kind": "service",
+              "webviewId": 0,
+              "api": "getBackgroundFetchData",
+              "message": "wx.getBackgroundFetchData 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+            }
+          ],
+          "registeredCode": [],
+          "render": {
+            "text": "",
+            "elements": []
+          },
+          "text": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n定制游\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n定制游\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n火车票\n机票\n酒店\n汽车船票\n打车租车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月11日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n权益中心\n火车票盲盒\n火车票账号\n租车·船票\n折扣火车票\n6折以内\n上海\n杭州\n12-11 周五出发 二等座\n76\n5.6折\n上海\n苏州\n12-11 周五出发 二等座\n24\n4.6折\n上海\n南京\n12-11 周五出发 二等座\n58\n5.8折\n火车小时达\n1小时内到达\n上海\n苏州\n苏州市天平山风景名胜区拙政园\n15\n15分钟起\n上海\n南京\n红山森林动物园栖霞山\n122\n59分钟起\n上海\n湖州\n云上草原莫干山风景名胜区\n32\n25分钟起\n广告\n广告\n广告\n广告\n广告\n广告\n广告\n同程旅行更多产品\nAI行程规划\n顺风车\n一日游\n跟团游\n民宿公寓\n低价打车\n出行保险\n康养旅居\n城市空间站\n周边游\n电影票\n港澳酒店\n同程旅行服务协议及经营执照公示\n首页\n订单\n我的\n目的地\n您有优惠券待领取\n福利中心\n里程积分:0价值0元\n11月\n2026年 12月\n1月\n一\n二\n三\n四\n五\n六\n日\n"
+        },
+        {
+          "provider": "wx9db2c16d0633c2e7",
+          "route": "page/home/subPackages/wxinvoice/wxinvoice",
+          "exported": {
+            "type": "object",
+            "keys": []
+          },
+          "currentPage": {
+            "webviewId": 4,
+            "path": "page/home/subPackages/wxinvoice/wxinvoice",
+            "query": {},
+            "frameName": "wxa-webview-4"
+          },
+          "loaded": [
+            "app-service.js",
+            "page/home/subPackages/finger/app-service.js",
+            "page/home/subPackages/mall/app-service.js",
+            "page/home/ordernew/app-service.js",
+            "page/home/my/app-service.js",
+            "page/home/mallstore/app-service.js",
+            "page/pubBusiness/app-service.js",
+            "page/AC/app-service.js",
+            "page/home/miniTransit/app-service.js",
+            "page/home/subPackages/wxinvoice/app-service.js"
+          ],
+          "errors": [
+            {
+              "kind": "service",
+              "webviewId": 0,
+              "api": "getScreenRecordingState",
+              "message": "wx.getScreenRecordingState 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+            },
+            {
+              "kind": "service",
+              "webviewId": 0,
+              "api": "getBackgroundFetchData",
+              "message": "wx.getBackgroundFetchData 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+            }
+          ],
+          "registeredCode": [],
+          "render": {
+            "text": "",
+            "elements": []
+          },
+          "text": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n定制游\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n定制游\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n火车票\n机票\n酒店\n汽车船票\n打车租车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月11日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n权益中心\n火车票盲盒\n火车票账号\n租车·船票\n折扣火车票\n6折以内\n上海\n杭州\n12-11 周五出发 二等座\n76\n5.6折\n上海\n苏州\n12-11 周五出发 二等座\n24\n4.6折\n上海\n南京\n12-11 周五出发 二等座\n58\n5.8折\n火车小时达\n1小时内到达\n上海\n苏州\n苏州市天平山风景名胜区拙政园\n15\n15分钟起\n上海\n南京\n红山森林动物园栖霞山\n122\n59分钟起\n上海\n湖州\n云上草原莫干山风景名胜区\n32\n25分钟起\n广告\n广告\n广告\n广告\n广告\n广告\n广告\n同程旅行更多产品\nAI行程规划\n顺风车\n一日游\n跟团游\n民宿公寓\n低价打车\n出行保险\n康养旅居\n城市空间站\n周边游\n电影票\n港澳酒店\n同程旅行服务协议及经营执照公示\n首页\n订单\n我的\n目的地\n您有优惠券待领取\n福利中心\n里程积分:0价值0元\n11月\n2026年 12月\n1月\n一\n二\n三\n四\n五\n六\n日\n\n"
+        }
+      ],
+      "browserErrors": [],
+      "home": {
+        "ready": true,
+        "page": {
+          "webviewId": 1,
+          "path": "page/home/index/index",
+          "query": {},
+          "frameName": "wxa-webview-1"
+        },
+        "errors": [
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "api": "getScreenRecordingState",
+            "message": "wx.getScreenRecordingState 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+          },
+          {
+            "kind": "service",
+            "webviewId": 0,
+            "api": "getBackgroundFetchData",
+            "message": "wx.getBackgroundFetchData 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+          }
+        ]
+      },
+      "homeText": "搜索目的地/酒店/景点等\n搜索\n程心AI\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n定制游\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n低价打车\n借钱\n船票游船\n钟点房\n旅游度假\n签证办理\n公交地铁\n一日游\n跟团游\n周边游\n免押租车\n演出赛事\n电影票\n定制游\n港澳酒店\n保险服务\n旅途好物\n短租\n企业商旅\n火车票\n机票\n酒店\n汽车船票\n打车租车\n门票\n火车\n机票\n酒店\n汽车票\n打车\n门票\n上海\n北京\n12月11日\n明天出发\n1\n成人\n0\n儿童\n高铁/动车\n学生票\n火车票查询\n权益中心\n火车票盲盒\n火车票账号\n租车·船票\n折扣火车票\n6折以内\n上海\n杭州\n12-11 周五出发 二等座\n76\n5.6折\n上海\n苏州\n12-11 周五出发 二等座\n24\n4.6折\n上海\n南京\n12-11 周五出发 二等座\n58\n5.8折\n火车小时达\n1小时内到达\n上海\n苏州\n苏州市天平山风景名胜区拙政园\n15\n15分钟起\n上海\n南京\n红山森林动物园栖霞山\n122\n59分钟起\n上海\n湖州\n云上草原莫干山风景名胜区\n32\n25分钟起\n广告\n广告\n广告\n广告\n广告\n广告\n广告\n同程旅行更多产品\nAI行程规划\n顺风车\n一日游\n跟团游\n民宿公寓\n低价打车\n出行保险\n康养旅居\n城市空间站\n周边游\n电影票\n港澳酒店\n同程旅行服务协议及经营执照公示\n"
+    }
+  ],
+  "picker": {
+    "total": 39,
+    "enabled": 39
+  }
+}
