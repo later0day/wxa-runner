@@ -7,6 +7,38 @@ afterEach(() => {
 });
 
 describe('FileStore 的浏览器兼容性', () => {
+  it('atomically replaces cache files and moves directory children without sharing instances', () => {
+    const a = new FileStore(['/user']),
+      b = new FileStore(['/user']);
+    a.write('/user/temp', 'new');
+    a.write('/user/cache', 'old');
+    a.execute('rename', { oldPath: '/user/temp', newPath: '/user/cache' });
+    expect(new TextDecoder().decode(a.read('/user/cache'))).toBe('new');
+    expect(a.stat('/user/temp')).toBeUndefined();
+    expect(b.stat('/user/cache')).toBeUndefined();
+    a.mkdir('/user/old');
+    a.write('/user/old/file', 'value');
+    a.execute('rename', { oldPath: '/user/old', newPath: '/user/new' });
+    expect(new TextDecoder().decode(a.read('/user/new/file'))).toBe('value');
+    expect(a.stat('/user/old')).toBeUndefined();
+  });
+  it('rejects missing parents, protected roots, incompatible targets and self-descendants without corrupting files', () => {
+    const a = new FileStore(['/user']);
+    a.mkdir('/user/folder');
+    a.write('/user/folder/a', 'A');
+    a.write('/user/file', 'F');
+    for (const [oldPath, newPath] of [
+      ['/user', '/moved'],
+      ['/user/folder', '/user/folder/sub'],
+      ['/user/file', '/missing/file'],
+      ['/user/file', '/user/folder'],
+      ['/user/folder', '/user/file']
+    ]) {
+      const before = JSON.stringify(a.snapshot());
+      expect(() => a.execute('rename', { oldPath, newPath })).toThrow();
+      expect(JSON.stringify(a.snapshot())).toBe(before);
+    }
+  });
   it('文件存储源码不依赖 Node，供 Service Worker 直接使用', () => {
     const source = readFileSync(new URL('../../packages/core/src/server/FileStore.ts', import.meta.url), 'utf8');
     expect(source).not.toMatch(/node:|\bBuffer(?:Encoding)?\b|from\s+['"]crypto['"]/);

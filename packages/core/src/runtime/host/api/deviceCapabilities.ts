@@ -16,6 +16,7 @@ export class DeviceCapabilities {
   private wakeRequest?: Promise<void>;
   private disposed = false;
   private wifiStarted = false;
+  private enableDebug: boolean;
   constructor(
     private readonly options: {
       device: DeviceProfile;
@@ -26,6 +27,7 @@ export class DeviceCapabilities {
     }
   ) {
     this.source = options.device.fingerprint?.systemInfo || {};
+    this.enableDebug = this.source.enableDebug ?? false;
     const brightness = options.loadBrightness?.() ?? this.source.brightness ?? this.source.screenBrightness ?? 0.8;
     this.brightness = Number.isFinite(brightness) && brightness >= 0 && brightness <= 1 ? brightness : 0.8;
     const win = options.window;
@@ -67,6 +69,9 @@ export class DeviceCapabilities {
   battery() {
     const s = this.source;
     return { level: s.batteryLevel ?? s.battery?.level ?? 100, isCharging: s.isCharging ?? s.battery?.isCharging ?? true };
+  }
+  debug() {
+    return this.enableDebug;
   }
   private async setWakeLock(enabled: boolean) {
     if (!enabled) {
@@ -180,6 +185,11 @@ export class DeviceCapabilities {
   apis(): Record<string, ApiHandler> {
     const unsupported: ApiHandler = (_args, { api }) => fail(api, DEVICE_UNSUPPORTED);
     return {
+      setEnableDebug: (args, { api }) => {
+        if (typeof args.enableDebug !== 'boolean') return fail(api, 'enableDebug must be boolean');
+        this.enableDebug = args.enableDebug;
+        return ok(api);
+      },
       getNetworkType: (_args, { api }) => ok(api, this.network()),
       getBatteryInfo: (_args, { api }) => ok(api, this.battery()),
       getBatteryInfoSync: (_args, { api }) => ok(api, this.battery()),

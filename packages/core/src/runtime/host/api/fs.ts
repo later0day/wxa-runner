@@ -52,6 +52,7 @@ export function createFileSystemApis(customRequest?: FileRequest): Record<string
     'rmdir',
     'getFileInfo',
     'copyFile',
+    'rename',
     'readFile',
     'readCompressedFile'
   ]) {

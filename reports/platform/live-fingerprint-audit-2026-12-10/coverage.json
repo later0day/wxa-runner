@@ -1,0 +1,3862 @@
+{
+  "checkedAt": "2026-12-10T10:49:32.098Z",
+  "scope": "Six actual production devices using original templates; native mapping replay of all 519 templates is a separate check, not 519 browser E2Es.",
+  "devices": [
+    {
+      "id": "54775505-04f6-4e32-8f7e-904eb189120c",
+      "name": "指纹验收-京东-ios-iPhone 11 Pro Max<iPhone12,5>",
+      "appid": "wx91d27dbf599dff74",
+      "version": "900",
+      "proxyId": "fc096a59-c7f0-4370-ba12-0843b6955a7e",
+      "model": "iPhone 11 Pro Max<iPhone12,5>",
+      "runnerReady": true,
+      "sdkAvailableMs": 1307,
+      "fields": [
+        {
+          "field": "safeArea",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": {
+            "bottom": 862,
+            "height": 818,
+            "top": 44,
+            "width": 414,
+            "left": 0,
+            "right": 414
+          },
+          "expected": {
+            "left": 0,
+            "right": 414,
+            "top": 44,
+            "bottom": 862,
+            "width": 414,
+            "height": 818
+          },
+          "actual": {
+            "left": 0,
+            "right": 414,
+            "top": 44,
+            "bottom": 862,
+            "width": 414,
+            "height": 818
+          }
+        },
+        {
+          "field": "fontSizeSetting",
+          "policy": "template",
+          "status": "matched",
+          "source": 20,
+          "expected": 20,
+          "actual": 20
+        },
+        {
+          "field": "notificationAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "batteryLevel",
+          "policy": "template",
+          "status": "matched",
+          "source": 96,
+          "expected": 96,
+          "actual": 96
+        },
+        {
+          "field": "locationEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "bluetoothEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "fontSizeScaleFactor",
+          "policy": "template",
+          "status": "matched",
+          "source": 1.1764705882352942,
+          "expected": 1.1764705882352942,
+          "actual": 1.1764705882352942
+        },
+        {
+          "field": "version",
+          "policy": "template",
+          "status": "matched",
+          "source": "8.0.42",
+          "expected": "8.0.42",
+          "actual": "8.0.42"
+        },
+        {
+          "field": "screenWidth",
+          "policy": "template",
+          "status": "matched",
+          "source": 414,
+          "expected": 414,
+          "actual": 414
+        },
+        {
+          "field": "system",
+          "policy": "template",
+          "status": "matched",
+          "source": "iOS 13.6",
+          "expected": "iOS 13.6",
+          "actual": "iOS 13.6"
+        },
+        {
+          "field": "pixelRatio",
+          "policy": "template",
+          "status": "matched",
+          "source": 3,
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "field": "locationAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "windowHeight",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 896,
+          "expected": 812,
+          "actual": 812
+        },
+        {
+          "field": "model",
+          "policy": "template",
+          "status": "matched",
+          "source": "iPhone 11 Pro Max<iPhone12,5>",
+          "expected": "iPhone 11 Pro Max<iPhone12,5>",
+          "actual": "iPhone 11 Pro Max<iPhone12,5>"
+        },
+        {
+          "field": "phoneCalendarAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "wifiEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "bluetoothAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "memorySize",
+          "policy": "standalone-memory-column",
+          "status": "matched",
+          "source": 3741,
+          "expected": 3741,
+          "actual": 3741
+        },
+        {
+          "field": "screenHeight",
+          "policy": "template",
+          "status": "matched",
+          "source": 896,
+          "expected": 896,
+          "actual": 896
+        },
+        {
+          "field": "locationReducedAccuracy",
+          "policy": "template",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "statusBarHeight",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 0,
+          "expected": 44,
+          "actual": 44
+        },
+        {
+          "field": "windowWidth",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 414,
+          "expected": 414,
+          "actual": 414
+        },
+        {
+          "field": "albumAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "notificationAlertAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "benchmarkLevel",
+          "policy": "template",
+          "status": "matched",
+          "source": 34,
+          "expected": 34,
+          "actual": 34
+        },
+        {
+          "field": "notificationBadgeAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "language",
+          "policy": "template",
+          "status": "matched",
+          "source": "zh_CN",
+          "expected": "zh_CN",
+          "actual": "zh_CN"
+        },
+        {
+          "field": "screenTop",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 0,
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "field": "notificationSoundAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "microphoneAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "cameraAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "deviceOrientation",
+          "policy": "template",
+          "status": "matched",
+          "source": "portrait",
+          "expected": "portrait",
+          "actual": "portrait"
+        },
+        {
+          "field": "brand",
+          "policy": "template",
+          "status": "matched",
+          "source": "iPhone",
+          "expected": "iPhone",
+          "actual": "iPhone"
+        },
+        {
+          "field": "platform",
+          "policy": "template",
+          "status": "matched",
+          "source": "ios",
+          "expected": "ios",
+          "actual": "ios"
+        },
+        {
+          "field": "SDKVersion",
+          "policy": "actual-runtime-version",
+          "status": "matched",
+          "source": "3.1.5",
+          "expected": "3.18.2",
+          "actual": "3.18.2"
+        },
+        {
+          "field": "enableDebug",
+          "policy": "template",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "devicePixelRatio",
+          "policy": "template",
+          "status": "matched",
+          "source": 3,
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "field": "host",
+          "policy": "template",
+          "status": "matched",
+          "source": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402663986
+          },
+          "expected": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402663986
+          },
+          "actual": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402663986
+          }
+        },
+        {
+          "field": "mode",
+          "policy": "template",
+          "status": "matched",
+          "source": "embedded",
+          "expected": "embedded",
+          "actual": "embedded"
+        }
+      ],
+      "mismatchCount": 0,
+      "logicalUaMatches": true,
+      "rendererUaMatches": true,
+      "rendererApiUaMatches": true,
+      "snapshotUnchanged": true,
+      "brightnessRoundtrip": true,
+      "clipboardRoundtrip": true,
+      "storageRoundtrip": true,
+      "canvasMatches": true,
+      "wxEcho": {
+        "outcome": "fail",
+        "error": "request:fail request:fail connect ECONNREFUSED 116.62.142.87:33001"
+      },
+      "rendererEcho": {
+        "error": "Unexpected token 'c', \"connect EC\"... is not valid JSON"
+      },
+      "serviceWorkerControlled": true,
+      "nativeBusinessCalls": {
+        "getNetworkType": 16,
+        "getPermissionBytes": 129,
+        "getABTestConfig": 6,
+        "getSystemInfo": 104,
+        "readFile": 6,
+        "operateWXData": 8,
+        "batchGetContact": 4,
+        "verifyPlugin": 2,
+        "getStorage": 17,
+        "readdir": 2,
+        "stat": 19,
+        "traceEvent": 666,
+        "sendAutoMessage": 1,
+        "mkdirSync": 2,
+        "getStorageSync": 382,
+        "setStorageSync": 86,
+        "createRequestTask": 78,
+        "getStorageInfo": 7,
+        "setStorage": 136,
+        "getBackgroundFetchData": 3,
+        "login": 2,
+        "getMenuButtonBoundingClientRect": 1,
+        "fs_rename": 2,
+        "injectSubPackages": 4,
+        "removeStorage": 3,
+        "createDownloadTask": 14,
+        "getDeviceBenchmarkInfo": 4,
+        "reportIDKey": 5,
+        "access": 4,
+        "getLocation": 3,
+        "systemLog": 2,
+        "reportKeyValue": 15,
+        "showShareMenu": 1,
+        "getGlobalStorage": 6,
+        "setGlobalStorage": 2,
+        "loadJsFiles": 2,
+        "initRenderDone": 1,
+        "removeGlobalStorage": 1,
+        "initReady": 1,
+        "listenTapStatusBar": 1,
+        "createLoadSubPackageTask": 4,
+        "checkIsOpenAccessibility": 3,
+        "getScreenBrightness": 3,
+        "getHCEState": 3,
+        "getBeacons": 3,
+        "getConnectedWifi": 3,
+        "getScreenRecordingState": 3,
+        "remoteDebugInfo": 1,
+        "getBatteryInfo": 3,
+        "noticePerformanceMetrics": 1,
+        "reportUIStable": 1,
+        "writeFile": 1,
+        "fs_appendFile": 1,
+        "preloadWebview": 1
+      },
+      "systemPropertyBusinessCalls": {
+        "(aggregate)": 33,
+        "windowInfo": 4,
+        "appBaseInfo": 14,
+        "deviceInfo": 21,
+        "albumAuthorized": 1,
+        "bluetoothAuthorized": 1,
+        "cameraAuthorized": 1,
+        "locationAuthorized": 1,
+        "locationReducedAccuracy": 1,
+        "microphoneAuthorized": 1,
+        "notificationAlertAuthorized": 1,
+        "notificationAuthorized": 1,
+        "notificationBadgeAuthorized": 1,
+        "notificationSoundAuthorized": 1,
+        "phoneCalendarAuthorized": 1,
+        "bluetoothEnabled": 3,
+        "deviceOrientation": 3,
+        "locationEnabled": 3,
+        "wifiEnabled": 3,
+        "systemSetting": 9
+      },
+      "apiOutcomes": {
+        "getSystemInfoSync": {
+          "outcome": "returned"
+        },
+        "getDeviceInfo": {
+          "outcome": "returned"
+        },
+        "getWindowInfo": {
+          "outcome": "returned"
+        },
+        "getAppBaseInfo": {
+          "outcome": "returned"
+        },
+        "getAppAuthorizeSetting": {
+          "outcome": "returned"
+        },
+        "getSystemSetting": {
+          "outcome": "returned"
+        },
+        "getBatteryInfoSync": {
+          "outcome": "returned"
+        },
+        "getStorageInfoSync": {
+          "outcome": "returned"
+        },
+        "getLaunchOptionsSync": {
+          "outcome": "returned"
+        },
+        "getEnterOptionsSync": {
+          "outcome": "returned"
+        },
+        "getAccountInfoSync": {
+          "outcome": "returned"
+        },
+        "getSystemInfo": {
+          "outcome": "success"
+        },
+        "getSystemInfoAsync": {
+          "outcome": "success"
+        },
+        "getNetworkType": {
+          "outcome": "success"
+        },
+        "getBatteryInfo": {
+          "outcome": "success"
+        },
+        "getScreenBrightness": {
+          "outcome": "success"
+        },
+        "getRendererUserAgent": {
+          "outcome": "success"
+        },
+        "startWifi": {
+          "outcome": "fail",
+          "reason": "startWifi:fail not supported in browser runtime: Wi-Fi details not configured"
+        },
+        "getConnectedWifi": {
+          "outcome": "fail",
+          "reason": "getConnectedWifi:fail Wi-Fi not initialized; call startWifi first"
+        },
+        "stopWifi": {
+          "outcome": "success"
+        },
+        "getLocalIPAddress": {
+          "outcome": "fail",
+          "reason": "getLocalIPAddress:fail not supported in browser runtime: local IP not configured"
+        },
+        "getLocation": {
+          "outcome": "fail",
+          "reason": "getLocation:fail location not configured; configure device coordinates or setup mock"
+        },
+        "checkIsOpenAccessibility": {
+          "outcome": "fail",
+          "reason": "checkIsOpenAccessibility:fail not supported in browser runtime: accessibility state not configured"
+        },
+        "getDeviceBenchmarkInfo": {
+          "outcome": "success"
+        },
+        "getScreenRecordingState": {
+          "outcome": "fail",
+          "reason": "getScreenRecordingState:fail not supported in browser runtime"
+        },
+        "getRiskControlFingerprint": {
+          "outcome": "fail",
+          "reason": "getRiskControlFingerprint:fail not supported in browser runtime"
+        },
+        "getUserProfile": {
+          "outcome": "fail",
+          "reason": "getUserProfile:fail can only be invoked by user TAP gesture."
+        },
+        "checkSession": {
+          "outcome": "fail",
+          "reason": "checkSession:fail 发布包预览尚未建立登录会话"
+        },
+        "checkIsSupportSoterAuthentication": {
+          "outcome": "success"
+        },
+        "checkIsSoterEnrolledInDevice": {
+          "outcome": "fail",
+          "reason": "checkIsSoterEnrolledInDevice:fail not supported in browser runtime"
+        },
+        "startSoterAuthentication": {
+          "outcome": "fail",
+          "reason": "startSoterAuthentication:fail not supported in browser runtime"
+        },
+        "startAccelerometer": {
+          "outcome": "fail",
+          "reason": "startAccelerometer:fail not supported in browser runtime: no sensor samples"
+        },
+        "startGyroscope": {
+          "outcome": "fail",
+          "reason": "startGyroscope:fail not supported in browser runtime: no sensor samples"
+        },
+        "startCompass": {
+          "outcome": "fail",
+          "reason": "startCompass:fail not supported in browser runtime: no sensor samples"
+        },
+        "startDeviceMotionListening": {
+          "outcome": "fail",
+          "reason": "startDeviceMotionListening:fail not supported in browser runtime: no sensor samples"
+        },
+        "stopAccelerometer": {
+          "outcome": "success"
+        },
+        "stopGyroscope": {
+          "outcome": "success"
+        },
+        "stopCompass": {
+          "outcome": "success"
+        },
+        "stopDeviceMotionListening": {
+          "outcome": "success"
+        }
+      },
+      "warnings": [
+        "CSV 网络类型缺少有效来源，保留 unknown；没有从 UA 猜测网络类型。"
+      ]
+    },
+    {
+      "id": "856b6aeb-2bbb-48bc-9e0f-ee369995271a",
+      "name": "指纹验收-京东-ios-iPhone 14 Pro Max<iPhone15,3>",
+      "appid": "wx91d27dbf599dff74",
+      "version": "900",
+      "proxyId": "b35bb225-22c0-4976-9774-262320335f6a",
+      "model": "iPhone 14 Pro Max<iPhone15,3>",
+      "runnerReady": true,
+      "sdkAvailableMs": 1355,
+      "fields": [
+        {
+          "field": "safeArea",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": {
+            "bottom": 898,
+            "height": 839,
+            "top": 59,
+            "width": 430,
+            "left": 0,
+            "right": 430
+          },
+          "expected": {
+            "left": 0,
+            "right": 430,
+            "top": 59,
+            "bottom": 898,
+            "width": 430,
+            "height": 839
+          },
+          "actual": {
+            "left": 0,
+            "right": 430,
+            "top": 59,
+            "bottom": 898,
+            "width": 430,
+            "height": 839
+          }
+        },
+        {
+          "field": "fontSizeSetting",
+          "policy": "template",
+          "status": "matched",
+          "source": 17,
+          "expected": 17,
+          "actual": 17
+        },
+        {
+          "field": "notificationAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "batteryLevel",
+          "policy": "template",
+          "status": "matched",
+          "source": 45,
+          "expected": 45,
+          "actual": 45
+        },
+        {
+          "field": "locationEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "bluetoothEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "fontSizeScaleFactor",
+          "policy": "template",
+          "status": "matched",
+          "source": 1,
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "field": "version",
+          "policy": "template",
+          "status": "matched",
+          "source": "8.0.49",
+          "expected": "8.0.49",
+          "actual": "8.0.49"
+        },
+        {
+          "field": "screenWidth",
+          "policy": "template",
+          "status": "matched",
+          "source": 430,
+          "expected": 430,
+          "actual": 430
+        },
+        {
+          "field": "system",
+          "policy": "template",
+          "status": "matched",
+          "source": "iOS 17.5.1",
+          "expected": "iOS 17.5.1",
+          "actual": "iOS 17.5.1"
+        },
+        {
+          "field": "pixelRatio",
+          "policy": "template",
+          "status": "matched",
+          "source": 3,
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "field": "locationAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "windowHeight",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 790,
+          "expected": 848,
+          "actual": 848
+        },
+        {
+          "field": "model",
+          "policy": "template",
+          "status": "matched",
+          "source": "iPhone 14 Pro Max<iPhone15,3>",
+          "expected": "iPhone 14 Pro Max<iPhone15,3>",
+          "actual": "iPhone 14 Pro Max<iPhone15,3>"
+        },
+        {
+          "field": "phoneCalendarAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "wifiEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "bluetoothAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "memorySize",
+          "policy": "standalone-memory-column",
+          "status": "matched",
+          "source": 5610,
+          "expected": 5610,
+          "actual": 5610
+        },
+        {
+          "field": "screenHeight",
+          "policy": "template",
+          "status": "matched",
+          "source": 932,
+          "expected": 932,
+          "actual": 932
+        },
+        {
+          "field": "locationReducedAccuracy",
+          "policy": "template",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "statusBarHeight",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 0,
+          "expected": 59,
+          "actual": 59
+        },
+        {
+          "field": "windowWidth",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 430,
+          "expected": 430,
+          "actual": 430
+        },
+        {
+          "field": "albumAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "notificationAlertAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "benchmarkLevel",
+          "policy": "template",
+          "status": "matched",
+          "source": 41,
+          "expected": 41,
+          "actual": 41
+        },
+        {
+          "field": "notificationBadgeAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "language",
+          "policy": "template",
+          "status": "matched",
+          "source": "zh_CN",
+          "expected": "zh_CN",
+          "actual": "zh_CN"
+        },
+        {
+          "field": "screenTop",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 0,
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "field": "notificationSoundAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "microphoneAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "cameraAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "deviceOrientation",
+          "policy": "template",
+          "status": "matched",
+          "source": "portrait",
+          "expected": "portrait",
+          "actual": "portrait"
+        },
+        {
+          "field": "brand",
+          "policy": "template",
+          "status": "matched",
+          "source": "iPhone",
+          "expected": "iPhone",
+          "actual": "iPhone"
+        },
+        {
+          "field": "platform",
+          "policy": "template",
+          "status": "matched",
+          "source": "ios",
+          "expected": "ios",
+          "actual": "ios"
+        },
+        {
+          "field": "SDKVersion",
+          "policy": "actual-runtime-version",
+          "status": "matched",
+          "source": "3.4.10",
+          "expected": "3.18.2",
+          "actual": "3.18.2"
+        },
+        {
+          "field": "enableDebug",
+          "policy": "template",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "devicePixelRatio",
+          "policy": "template",
+          "status": "matched",
+          "source": 3,
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "field": "host",
+          "policy": "template",
+          "status": "matched",
+          "source": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402665783
+          },
+          "expected": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402665783
+          },
+          "actual": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402665783
+          }
+        },
+        {
+          "field": "mode",
+          "policy": "template",
+          "status": "matched",
+          "source": "embedded",
+          "expected": "embedded",
+          "actual": "embedded"
+        }
+      ],
+      "mismatchCount": 0,
+      "logicalUaMatches": true,
+      "rendererUaMatches": true,
+      "rendererApiUaMatches": true,
+      "snapshotUnchanged": true,
+      "brightnessRoundtrip": true,
+      "clipboardRoundtrip": true,
+      "storageRoundtrip": true,
+      "canvasMatches": true,
+      "wxEcho": {
+        "outcome": "fail",
+        "error": "request:fail request:fail connect ECONNREFUSED 116.62.142.87:29768"
+      },
+      "rendererEcho": {
+        "error": "Unexpected token 'c', \"connect EC\"... is not valid JSON"
+      },
+      "serviceWorkerControlled": true,
+      "nativeBusinessCalls": {
+        "getNetworkType": 16,
+        "getPermissionBytes": 126,
+        "getABTestConfig": 6,
+        "getSystemInfo": 109,
+        "readFile": 6,
+        "operateWXData": 8,
+        "batchGetContact": 4,
+        "verifyPlugin": 2,
+        "getStorage": 15,
+        "readdir": 2,
+        "stat": 13,
+        "sendAutoMessage": 1,
+        "traceEvent": 546,
+        "fs_rename": 2,
+        "systemLog": 2,
+        "reportIDKey": 5,
+        "mkdirSync": 2,
+        "getStorageSync": 165,
+        "setStorageSync": 26,
+        "createRequestTask": 83,
+        "getStorageInfo": 7,
+        "setStorage": 148,
+        "getBackgroundFetchData": 3,
+        "login": 2,
+        "getMenuButtonBoundingClientRect": 1,
+        "injectSubPackages": 4,
+        "removeStorage": 2,
+        "createDownloadTask": 8,
+        "getDeviceBenchmarkInfo": 4,
+        "access": 4,
+        "getLocation": 3,
+        "reportKeyValue": 16,
+        "checkIsOpenAccessibility": 3,
+        "getScreenBrightness": 3,
+        "getHCEState": 3,
+        "getConnectedWifi": 3,
+        "getScreenRecordingState": 3,
+        "getBatteryInfo": 3,
+        "showShareMenu": 1,
+        "getGlobalStorage": 6,
+        "setGlobalStorage": 2,
+        "loadJsFiles": 2,
+        "initRenderDone": 1,
+        "removeGlobalStorage": 1,
+        "initReady": 1,
+        "createLoadSubPackageTask": 3,
+        "remoteDebugInfo": 1,
+        "noticePerformanceMetrics": 1,
+        "writeFile": 1,
+        "fs_appendFile": 1,
+        "preloadWebview": 1,
+        "reportUIStable": 1
+      },
+      "systemPropertyBusinessCalls": {
+        "(aggregate)": 30,
+        "windowInfo": 4,
+        "appBaseInfo": 16,
+        "deviceInfo": 23,
+        "albumAuthorized": 1,
+        "bluetoothAuthorized": 1,
+        "cameraAuthorized": 1,
+        "locationAuthorized": 1,
+        "locationReducedAccuracy": 1,
+        "microphoneAuthorized": 1,
+        "notificationAlertAuthorized": 1,
+        "notificationAuthorized": 1,
+        "notificationBadgeAuthorized": 1,
+        "notificationSoundAuthorized": 1,
+        "phoneCalendarAuthorized": 1,
+        "bluetoothEnabled": 4,
+        "deviceOrientation": 4,
+        "locationEnabled": 4,
+        "wifiEnabled": 4,
+        "systemSetting": 9
+      },
+      "apiOutcomes": {
+        "getSystemInfoSync": {
+          "outcome": "returned"
+        },
+        "getDeviceInfo": {
+          "outcome": "returned"
+        },
+        "getWindowInfo": {
+          "outcome": "returned"
+        },
+        "getAppBaseInfo": {
+          "outcome": "returned"
+        },
+        "getAppAuthorizeSetting": {
+          "outcome": "returned"
+        },
+        "getSystemSetting": {
+          "outcome": "returned"
+        },
+        "getBatteryInfoSync": {
+          "outcome": "returned"
+        },
+        "getStorageInfoSync": {
+          "outcome": "returned"
+        },
+        "getLaunchOptionsSync": {
+          "outcome": "returned"
+        },
+        "getEnterOptionsSync": {
+          "outcome": "returned"
+        },
+        "getAccountInfoSync": {
+          "outcome": "returned"
+        },
+        "getSystemInfo": {
+          "outcome": "success"
+        },
+        "getSystemInfoAsync": {
+          "outcome": "success"
+        },
+        "getNetworkType": {
+          "outcome": "success"
+        },
+        "getBatteryInfo": {
+          "outcome": "success"
+        },
+        "getScreenBrightness": {
+          "outcome": "success"
+        },
+        "getRendererUserAgent": {
+          "outcome": "success"
+        },
+        "startWifi": {
+          "outcome": "fail",
+          "reason": "startWifi:fail not supported in browser runtime: Wi-Fi details not configured"
+        },
+        "getConnectedWifi": {
+          "outcome": "fail",
+          "reason": "getConnectedWifi:fail Wi-Fi not initialized; call startWifi first"
+        },
+        "stopWifi": {
+          "outcome": "success"
+        },
+        "getLocalIPAddress": {
+          "outcome": "fail",
+          "reason": "getLocalIPAddress:fail not supported in browser runtime: local IP not configured"
+        },
+        "getLocation": {
+          "outcome": "fail",
+          "reason": "getLocation:fail location not configured; configure device coordinates or setup mock"
+        },
+        "checkIsOpenAccessibility": {
+          "outcome": "fail",
+          "reason": "checkIsOpenAccessibility:fail not supported in browser runtime: accessibility state not configured"
+        },
+        "getDeviceBenchmarkInfo": {
+          "outcome": "success"
+        },
+        "getScreenRecordingState": {
+          "outcome": "fail",
+          "reason": "getScreenRecordingState:fail not supported in browser runtime"
+        },
+        "getRiskControlFingerprint": {
+          "outcome": "fail",
+          "reason": "getRiskControlFingerprint:fail not supported in browser runtime"
+        },
+        "getUserProfile": {
+          "outcome": "fail",
+          "reason": "getUserProfile:fail can only be invoked by user TAP gesture."
+        },
+        "checkSession": {
+          "outcome": "fail",
+          "reason": "checkSession:fail 发布包预览尚未建立登录会话"
+        },
+        "checkIsSupportSoterAuthentication": {
+          "outcome": "success"
+        },
+        "checkIsSoterEnrolledInDevice": {
+          "outcome": "fail",
+          "reason": "checkIsSoterEnrolledInDevice:fail not supported in browser runtime"
+        },
+        "startSoterAuthentication": {
+          "outcome": "fail",
+          "reason": "startSoterAuthentication:fail not supported in browser runtime"
+        },
+        "startAccelerometer": {
+          "outcome": "fail",
+          "reason": "startAccelerometer:fail not supported in browser runtime: no sensor samples"
+        },
+        "startGyroscope": {
+          "outcome": "fail",
+          "reason": "startGyroscope:fail not supported in browser runtime: no sensor samples"
+        },
+        "startCompass": {
+          "outcome": "fail",
+          "reason": "startCompass:fail not supported in browser runtime: no sensor samples"
+        },
+        "startDeviceMotionListening": {
+          "outcome": "fail",
+          "reason": "startDeviceMotionListening:fail not supported in browser runtime: no sensor samples"
+        },
+        "stopAccelerometer": {
+          "outcome": "success"
+        },
+        "stopGyroscope": {
+          "outcome": "success"
+        },
+        "stopCompass": {
+          "outcome": "success"
+        },
+        "stopDeviceMotionListening": {
+          "outcome": "success"
+        }
+      },
+      "warnings": [
+        "CSV 网络类型缺少有效来源，保留 unknown；没有从 UA 猜测网络类型。"
+      ]
+    },
+    {
+      "id": "a806a53c-5e25-46fa-adb7-c6d5a863305e",
+      "name": "指纹验收-拼多多-ios-iPhone 12<iPhone13,2>",
+      "appid": "wx32540bd863b27570",
+      "version": "1878",
+      "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+      "model": "iPhone 12<iPhone13,2>",
+      "runnerReady": true,
+      "sdkAvailableMs": 1252,
+      "fields": [
+        {
+          "field": "safeArea",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": {
+            "bottom": 810,
+            "height": 763,
+            "top": 47,
+            "width": 390,
+            "left": 0,
+            "right": 390
+          },
+          "expected": {
+            "left": 0,
+            "right": 390,
+            "top": 47,
+            "bottom": 810,
+            "width": 390,
+            "height": 763
+          },
+          "actual": {
+            "left": 0,
+            "right": 390,
+            "top": 47,
+            "bottom": 810,
+            "width": 390,
+            "height": 763
+          }
+        },
+        {
+          "field": "fontSizeSetting",
+          "policy": "template",
+          "status": "matched",
+          "source": 17,
+          "expected": 17,
+          "actual": 17
+        },
+        {
+          "field": "notificationAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "locationEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "batteryLevel",
+          "policy": "template",
+          "status": "matched",
+          "source": 63,
+          "expected": 63,
+          "actual": 63
+        },
+        {
+          "field": "bluetoothEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "fontSizeScaleFactor",
+          "policy": "template",
+          "status": "matched",
+          "source": 1,
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "field": "version",
+          "policy": "template",
+          "status": "matched",
+          "source": "8.0.61",
+          "expected": "8.0.61",
+          "actual": "8.0.61"
+        },
+        {
+          "field": "screenWidth",
+          "policy": "template",
+          "status": "matched",
+          "source": 390,
+          "expected": 390,
+          "actual": 390
+        },
+        {
+          "field": "system",
+          "policy": "template",
+          "status": "matched",
+          "source": "iOS 15.0",
+          "expected": "iOS 15.0",
+          "actual": "iOS 15.0"
+        },
+        {
+          "field": "pixelRatio",
+          "policy": "template",
+          "status": "matched",
+          "source": 3,
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "field": "locationAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "model",
+          "policy": "template",
+          "status": "matched",
+          "source": "iPhone 12<iPhone13,2>",
+          "expected": "iPhone 12<iPhone13,2>",
+          "actual": "iPhone 12<iPhone13,2>"
+        },
+        {
+          "field": "windowHeight",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 709,
+          "expected": 760,
+          "actual": 760
+        },
+        {
+          "field": "phoneCalendarAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "microphoneEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "wifiEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "bluetoothAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "locationReducedAccuracy",
+          "policy": "template",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "memorySize",
+          "policy": "standalone-memory-column",
+          "status": "matched",
+          "source": 3703,
+          "expected": 3703,
+          "actual": 3703
+        },
+        {
+          "field": "screenHeight",
+          "policy": "template",
+          "status": "matched",
+          "source": 844,
+          "expected": 844,
+          "actual": 844
+        },
+        {
+          "field": "statusBarHeight",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 0,
+          "expected": 47,
+          "actual": 47
+        },
+        {
+          "field": "windowWidth",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 390,
+          "expected": 390,
+          "actual": 390
+        },
+        {
+          "field": "translateLanguage",
+          "policy": "template",
+          "status": "matched",
+          "source": "zh_CN",
+          "expected": "zh_CN",
+          "actual": "zh_CN"
+        },
+        {
+          "field": "albumAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "notificationAlertAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "benchmarkLevel",
+          "policy": "template",
+          "status": "matched",
+          "source": 35,
+          "expected": 35,
+          "actual": 35
+        },
+        {
+          "field": "notificationBadgeAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "language",
+          "policy": "template",
+          "status": "matched",
+          "source": "zh_CN",
+          "expected": "zh_CN",
+          "actual": "zh_CN"
+        },
+        {
+          "field": "screenTop",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 0,
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "field": "notificationSoundAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "microphoneAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "cameraAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "deviceOrientation",
+          "policy": "template",
+          "status": "matched",
+          "source": "portrait",
+          "expected": "portrait",
+          "actual": "portrait"
+        },
+        {
+          "field": "brand",
+          "policy": "template",
+          "status": "matched",
+          "source": "iPhone",
+          "expected": "iPhone",
+          "actual": "iPhone"
+        },
+        {
+          "field": "platform",
+          "policy": "template",
+          "status": "matched",
+          "source": "ios",
+          "expected": "ios",
+          "actual": "ios"
+        },
+        {
+          "field": "SDKVersion",
+          "policy": "actual-runtime-version",
+          "status": "matched",
+          "source": "3.9.3",
+          "expected": "3.18.2",
+          "actual": "3.18.2"
+        },
+        {
+          "field": "enableDebug",
+          "policy": "template",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "host",
+          "policy": "template",
+          "status": "matched",
+          "source": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402668857
+          },
+          "expected": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402668857
+          },
+          "actual": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402668857
+          }
+        },
+        {
+          "field": "mode",
+          "policy": "template",
+          "status": "matched",
+          "source": "embedded",
+          "expected": "embedded",
+          "actual": "embedded"
+        },
+        {
+          "field": "appName",
+          "policy": "template",
+          "status": "matched",
+          "source": "weixin",
+          "expected": "weixin",
+          "actual": "weixin"
+        },
+        {
+          "field": "devicePixelRatio",
+          "policy": "template",
+          "status": "matched",
+          "source": 3,
+          "expected": 3,
+          "actual": 3
+        }
+      ],
+      "mismatchCount": 0,
+      "logicalUaMatches": true,
+      "rendererUaMatches": true,
+      "rendererApiUaMatches": true,
+      "snapshotUnchanged": true,
+      "brightnessRoundtrip": true,
+      "clipboardRoundtrip": true,
+      "storageRoundtrip": true,
+      "canvasMatches": true,
+      "wxEcho": {
+        "outcome": "fail",
+        "error": "request:fail request:fail connect ECONNREFUSED 116.62.142.87:32905"
+      },
+      "rendererEcho": {
+        "error": "Unexpected token 'c', \"connect EC\"... is not valid JSON"
+      },
+      "serviceWorkerControlled": true,
+      "nativeBusinessCalls": {
+        "getNetworkType": 5,
+        "getPermissionBytes": 215,
+        "getABTestConfig": 6,
+        "getSystemInfo": 91,
+        "readFile": 5,
+        "operateWXData": 5,
+        "batchGetContact": 4,
+        "verifyPlugin": 1,
+        "getStorage": 5,
+        "readdir": 2,
+        "stat": 5,
+        "traceEvent": 584,
+        "sendAutoMessage": 1,
+        "fs_rename": 2,
+        "getStorageSync": 75,
+        "systemLog": 2,
+        "reportIDKey": 4,
+        "createRequestTask": 152,
+        "reportTransportFallback": 2,
+        "getLocalIPAddress": 4,
+        "getScreenBrightness": 4,
+        "checkIsOpenAccessibility": 5,
+        "refreshSession": 1,
+        "getScreenRecordingState": 1,
+        "login": 4,
+        "createDownloadTask": 1,
+        "setStorageSync": 31,
+        "access": 4,
+        "getBatteryInfo": 3,
+        "reportKeyValue": 17,
+        "setStorage": 8,
+        "showShareMenu": 1,
+        "setTabBarStyle": 1,
+        "getGlobalStorage": 6,
+        "setGlobalStorage": 2,
+        "saveInitialRenderingCache": 1,
+        "initRenderDone": 1,
+        "removeGlobalStorage": 1,
+        "getMenuButtonBoundingClientRect": 2,
+        "initReady": 1,
+        "remoteDebugInfo": 1,
+        "noticePerformanceMetrics": 1,
+        "writeFile": 1,
+        "createLoadSubPackageTask": 1,
+        "reportUIStable": 1,
+        "fs_appendFile": 1,
+        "getStorageInfo": 1
+      },
+      "systemPropertyBusinessCalls": {
+        "(aggregate)": 84,
+        "windowInfo": 4,
+        "appBaseInfo": 1,
+        "deviceInfo": 2
+      },
+      "apiOutcomes": {
+        "getSystemInfoSync": {
+          "outcome": "returned"
+        },
+        "getDeviceInfo": {
+          "outcome": "returned"
+        },
+        "getWindowInfo": {
+          "outcome": "returned"
+        },
+        "getAppBaseInfo": {
+          "outcome": "returned"
+        },
+        "getAppAuthorizeSetting": {
+          "outcome": "returned"
+        },
+        "getSystemSetting": {
+          "outcome": "returned"
+        },
+        "getBatteryInfoSync": {
+          "outcome": "returned"
+        },
+        "getStorageInfoSync": {
+          "outcome": "returned"
+        },
+        "getLaunchOptionsSync": {
+          "outcome": "returned"
+        },
+        "getEnterOptionsSync": {
+          "outcome": "returned"
+        },
+        "getAccountInfoSync": {
+          "outcome": "returned"
+        },
+        "getSystemInfo": {
+          "outcome": "success"
+        },
+        "getSystemInfoAsync": {
+          "outcome": "success"
+        },
+        "getNetworkType": {
+          "outcome": "success"
+        },
+        "getBatteryInfo": {
+          "outcome": "success"
+        },
+        "getScreenBrightness": {
+          "outcome": "success"
+        },
+        "getRendererUserAgent": {
+          "outcome": "success"
+        },
+        "startWifi": {
+          "outcome": "fail",
+          "reason": "startWifi:fail not supported in browser runtime: Wi-Fi details not configured"
+        },
+        "getConnectedWifi": {
+          "outcome": "fail",
+          "reason": "getConnectedWifi:fail Wi-Fi not initialized; call startWifi first"
+        },
+        "stopWifi": {
+          "outcome": "success"
+        },
+        "getLocalIPAddress": {
+          "outcome": "fail",
+          "reason": "getLocalIPAddress:fail not supported in browser runtime: local IP not configured"
+        },
+        "getLocation": {
+          "outcome": "fail",
+          "reason": "getLocation:fail location not configured; configure device coordinates or setup mock"
+        },
+        "checkIsOpenAccessibility": {
+          "outcome": "fail",
+          "reason": "checkIsOpenAccessibility:fail not supported in browser runtime: accessibility state not configured"
+        },
+        "getDeviceBenchmarkInfo": {
+          "outcome": "success"
+        },
+        "getScreenRecordingState": {
+          "outcome": "fail",
+          "reason": "getScreenRecordingState:fail not supported in browser runtime"
+        },
+        "getRiskControlFingerprint": {
+          "outcome": "fail",
+          "reason": "getRiskControlFingerprint:fail not supported in browser runtime"
+        },
+        "getUserProfile": {
+          "outcome": "fail",
+          "reason": "getUserProfile:fail can only be invoked by user TAP gesture."
+        },
+        "checkSession": {
+          "outcome": "fail",
+          "reason": "checkSession:fail 发布包预览尚未建立登录会话"
+        },
+        "checkIsSupportSoterAuthentication": {
+          "outcome": "success"
+        },
+        "checkIsSoterEnrolledInDevice": {
+          "outcome": "fail",
+          "reason": "checkIsSoterEnrolledInDevice:fail not supported in browser runtime"
+        },
+        "startSoterAuthentication": {
+          "outcome": "fail",
+          "reason": "startSoterAuthentication:fail not supported in browser runtime"
+        },
+        "startAccelerometer": {
+          "outcome": "fail",
+          "reason": "startAccelerometer:fail not supported in browser runtime: no sensor samples"
+        },
+        "startGyroscope": {
+          "outcome": "fail",
+          "reason": "startGyroscope:fail not supported in browser runtime: no sensor samples"
+        },
+        "startCompass": {
+          "outcome": "fail",
+          "reason": "startCompass:fail not supported in browser runtime: no sensor samples"
+        },
+        "startDeviceMotionListening": {
+          "outcome": "fail",
+          "reason": "startDeviceMotionListening:fail not supported in browser runtime: no sensor samples"
+        },
+        "stopAccelerometer": {
+          "outcome": "success"
+        },
+        "stopGyroscope": {
+          "outcome": "success"
+        },
+        "stopCompass": {
+          "outcome": "success"
+        },
+        "stopDeviceMotionListening": {
+          "outcome": "success"
+        }
+      },
+      "warnings": [
+        "CSV 网络类型缺少有效来源，保留 unknown；没有从 UA 猜测网络类型。"
+      ]
+    },
+    {
+      "id": "4f685861-11bb-45b8-af0b-407a3f49e28e",
+      "name": "指纹验收-拼多多-ios-iPhone 14 Pro<iPhone15,2>",
+      "appid": "wx32540bd863b27570",
+      "version": "1878",
+      "proxyId": "f7456cde-9a0d-47c5-9770-d3e87345f91d",
+      "model": "iPhone 14 Pro<iPhone15,2>",
+      "runnerReady": true,
+      "sdkAvailableMs": 1231,
+      "fields": [
+        {
+          "field": "safeArea",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": {
+            "bottom": 818,
+            "height": 759,
+            "top": 59,
+            "width": 393,
+            "left": 0,
+            "right": 393
+          },
+          "expected": {
+            "left": 0,
+            "right": 393,
+            "top": 59,
+            "bottom": 818,
+            "width": 393,
+            "height": 759
+          },
+          "actual": {
+            "left": 0,
+            "right": 393,
+            "top": 59,
+            "bottom": 818,
+            "width": 393,
+            "height": 759
+          }
+        },
+        {
+          "field": "fontSizeSetting",
+          "policy": "template",
+          "status": "matched",
+          "source": 17,
+          "expected": 17,
+          "actual": 17
+        },
+        {
+          "field": "notificationAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "locationEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "batteryLevel",
+          "policy": "template",
+          "status": "matched",
+          "source": 50,
+          "expected": 50,
+          "actual": 50
+        },
+        {
+          "field": "bluetoothEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "fontSizeScaleFactor",
+          "policy": "template",
+          "status": "matched",
+          "source": 1,
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "field": "version",
+          "policy": "template",
+          "status": "matched",
+          "source": "8.0.61",
+          "expected": "8.0.61",
+          "actual": "8.0.61"
+        },
+        {
+          "field": "screenWidth",
+          "policy": "template",
+          "status": "matched",
+          "source": 393,
+          "expected": 393,
+          "actual": 393
+        },
+        {
+          "field": "system",
+          "policy": "template",
+          "status": "matched",
+          "source": "iOS 18.6.2",
+          "expected": "iOS 18.6.2",
+          "actual": "iOS 18.6.2"
+        },
+        {
+          "field": "pixelRatio",
+          "policy": "template",
+          "status": "matched",
+          "source": 3,
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "field": "locationAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "model",
+          "policy": "template",
+          "status": "matched",
+          "source": "iPhone 14 Pro<iPhone15,2>",
+          "expected": "iPhone 14 Pro<iPhone15,2>",
+          "actual": "iPhone 14 Pro<iPhone15,2>"
+        },
+        {
+          "field": "windowHeight",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 710,
+          "expected": 768,
+          "actual": 768
+        },
+        {
+          "field": "phoneCalendarAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "microphoneEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "wifiEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "bluetoothAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "locationReducedAccuracy",
+          "policy": "template",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "memorySize",
+          "policy": "standalone-memory-column",
+          "status": "matched",
+          "source": 5665,
+          "expected": 5665,
+          "actual": 5665
+        },
+        {
+          "field": "screenHeight",
+          "policy": "template",
+          "status": "matched",
+          "source": 852,
+          "expected": 852,
+          "actual": 852
+        },
+        {
+          "field": "statusBarHeight",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 0,
+          "expected": 59,
+          "actual": 59
+        },
+        {
+          "field": "windowWidth",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 393,
+          "expected": 393,
+          "actual": 393
+        },
+        {
+          "field": "translateLanguage",
+          "policy": "template",
+          "status": "matched",
+          "source": "en",
+          "expected": "en",
+          "actual": "en"
+        },
+        {
+          "field": "albumAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "notificationAlertAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "benchmarkLevel",
+          "policy": "template",
+          "status": "matched",
+          "source": 41,
+          "expected": 41,
+          "actual": 41
+        },
+        {
+          "field": "notificationBadgeAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "language",
+          "policy": "template",
+          "status": "matched",
+          "source": "zh_CN",
+          "expected": "zh_CN",
+          "actual": "zh_CN"
+        },
+        {
+          "field": "screenTop",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 0,
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "field": "notificationSoundAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "microphoneAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "cameraAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "deviceOrientation",
+          "policy": "template",
+          "status": "matched",
+          "source": "portrait",
+          "expected": "portrait",
+          "actual": "portrait"
+        },
+        {
+          "field": "brand",
+          "policy": "template",
+          "status": "matched",
+          "source": "iPhone",
+          "expected": "iPhone",
+          "actual": "iPhone"
+        },
+        {
+          "field": "platform",
+          "policy": "template",
+          "status": "matched",
+          "source": "ios",
+          "expected": "ios",
+          "actual": "ios"
+        },
+        {
+          "field": "SDKVersion",
+          "policy": "actual-runtime-version",
+          "status": "matched",
+          "source": "3.9.3",
+          "expected": "3.18.2",
+          "actual": "3.18.2"
+        },
+        {
+          "field": "enableDebug",
+          "policy": "template",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "host",
+          "policy": "template",
+          "status": "matched",
+          "source": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402668857
+          },
+          "expected": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402668857
+          },
+          "actual": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402668857
+          }
+        },
+        {
+          "field": "mode",
+          "policy": "template",
+          "status": "matched",
+          "source": "embedded",
+          "expected": "embedded",
+          "actual": "embedded"
+        },
+        {
+          "field": "appName",
+          "policy": "template",
+          "status": "matched",
+          "source": "weixin",
+          "expected": "weixin",
+          "actual": "weixin"
+        },
+        {
+          "field": "devicePixelRatio",
+          "policy": "template",
+          "status": "matched",
+          "source": 3,
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "field": "network",
+          "policy": "normalized-network-and-actual-proxy",
+          "status": "matched",
+          "source": {
+            "hasSystemProxy": false,
+            "errMsg": "getNetworkType:ok",
+            "networkType": "5g",
+            "weakNet": false
+          },
+          "expected": {
+            "hasSystemProxy": true,
+            "errMsg": "getNetworkType:ok",
+            "networkType": "5g",
+            "weakNet": false,
+            "signalStrength": 100
+          },
+          "actual": {
+            "hasSystemProxy": true,
+            "errMsg": "getNetworkType:ok",
+            "networkType": "5g",
+            "weakNet": false,
+            "signalStrength": 100
+          }
+        }
+      ],
+      "mismatchCount": 0,
+      "logicalUaMatches": true,
+      "rendererUaMatches": true,
+      "rendererApiUaMatches": true,
+      "snapshotUnchanged": true,
+      "brightnessRoundtrip": true,
+      "clipboardRoundtrip": true,
+      "storageRoundtrip": true,
+      "canvasMatches": true,
+      "wxEcho": {
+        "outcome": "fail",
+        "error": "request:fail request:fail connect ECONNREFUSED 116.62.142.87:24440"
+      },
+      "rendererEcho": {
+        "error": "Unexpected token 'c', \"connect EC\"... is not valid JSON"
+      },
+      "serviceWorkerControlled": true,
+      "nativeBusinessCalls": {
+        "getNetworkType": 5,
+        "getPermissionBytes": 216,
+        "getABTestConfig": 6,
+        "getSystemInfo": 91,
+        "readFile": 5,
+        "operateWXData": 5,
+        "batchGetContact": 4,
+        "verifyPlugin": 1,
+        "getStorage": 5,
+        "readdir": 2,
+        "stat": 5,
+        "traceEvent": 584,
+        "sendAutoMessage": 1,
+        "fs_rename": 2,
+        "getStorageSync": 75,
+        "systemLog": 2,
+        "reportIDKey": 4,
+        "createRequestTask": 153,
+        "reportTransportFallback": 2,
+        "getLocalIPAddress": 4,
+        "getScreenBrightness": 4,
+        "checkIsOpenAccessibility": 5,
+        "refreshSession": 1,
+        "getScreenRecordingState": 1,
+        "login": 4,
+        "createDownloadTask": 1,
+        "setStorageSync": 31,
+        "access": 4,
+        "getBatteryInfo": 3,
+        "reportKeyValue": 17,
+        "setStorage": 8,
+        "showShareMenu": 1,
+        "setTabBarStyle": 1,
+        "getGlobalStorage": 6,
+        "setGlobalStorage": 2,
+        "saveInitialRenderingCache": 1,
+        "initRenderDone": 1,
+        "removeGlobalStorage": 1,
+        "getMenuButtonBoundingClientRect": 2,
+        "initReady": 1,
+        "remoteDebugInfo": 1,
+        "writeFile": 1,
+        "noticePerformanceMetrics": 1,
+        "createLoadSubPackageTask": 1,
+        "reportUIStable": 1,
+        "fs_appendFile": 1,
+        "getStorageInfo": 1
+      },
+      "systemPropertyBusinessCalls": {
+        "(aggregate)": 84,
+        "windowInfo": 4,
+        "appBaseInfo": 1,
+        "deviceInfo": 2
+      },
+      "apiOutcomes": {
+        "getSystemInfoSync": {
+          "outcome": "returned"
+        },
+        "getDeviceInfo": {
+          "outcome": "returned"
+        },
+        "getWindowInfo": {
+          "outcome": "returned"
+        },
+        "getAppBaseInfo": {
+          "outcome": "returned"
+        },
+        "getAppAuthorizeSetting": {
+          "outcome": "returned"
+        },
+        "getSystemSetting": {
+          "outcome": "returned"
+        },
+        "getBatteryInfoSync": {
+          "outcome": "returned"
+        },
+        "getStorageInfoSync": {
+          "outcome": "returned"
+        },
+        "getLaunchOptionsSync": {
+          "outcome": "returned"
+        },
+        "getEnterOptionsSync": {
+          "outcome": "returned"
+        },
+        "getAccountInfoSync": {
+          "outcome": "returned"
+        },
+        "getSystemInfo": {
+          "outcome": "success"
+        },
+        "getSystemInfoAsync": {
+          "outcome": "success"
+        },
+        "getNetworkType": {
+          "outcome": "success"
+        },
+        "getBatteryInfo": {
+          "outcome": "success"
+        },
+        "getScreenBrightness": {
+          "outcome": "success"
+        },
+        "getRendererUserAgent": {
+          "outcome": "success"
+        },
+        "startWifi": {
+          "outcome": "fail",
+          "reason": "startWifi:fail not supported in browser runtime: Wi-Fi details not configured"
+        },
+        "getConnectedWifi": {
+          "outcome": "fail",
+          "reason": "getConnectedWifi:fail Wi-Fi not initialized; call startWifi first"
+        },
+        "stopWifi": {
+          "outcome": "success"
+        },
+        "getLocalIPAddress": {
+          "outcome": "fail",
+          "reason": "getLocalIPAddress:fail not supported in browser runtime: local IP not configured"
+        },
+        "getLocation": {
+          "outcome": "fail",
+          "reason": "getLocation:fail location not configured; configure device coordinates or setup mock"
+        },
+        "checkIsOpenAccessibility": {
+          "outcome": "fail",
+          "reason": "checkIsOpenAccessibility:fail not supported in browser runtime: accessibility state not configured"
+        },
+        "getDeviceBenchmarkInfo": {
+          "outcome": "success"
+        },
+        "getScreenRecordingState": {
+          "outcome": "fail",
+          "reason": "getScreenRecordingState:fail not supported in browser runtime"
+        },
+        "getRiskControlFingerprint": {
+          "outcome": "fail",
+          "reason": "getRiskControlFingerprint:fail not supported in browser runtime"
+        },
+        "getUserProfile": {
+          "outcome": "fail",
+          "reason": "getUserProfile:fail can only be invoked by user TAP gesture."
+        },
+        "checkSession": {
+          "outcome": "fail",
+          "reason": "checkSession:fail 发布包预览尚未建立登录会话"
+        },
+        "checkIsSupportSoterAuthentication": {
+          "outcome": "success"
+        },
+        "checkIsSoterEnrolledInDevice": {
+          "outcome": "fail",
+          "reason": "checkIsSoterEnrolledInDevice:fail not supported in browser runtime"
+        },
+        "startSoterAuthentication": {
+          "outcome": "fail",
+          "reason": "startSoterAuthentication:fail not supported in browser runtime"
+        },
+        "startAccelerometer": {
+          "outcome": "fail",
+          "reason": "startAccelerometer:fail not supported in browser runtime: no sensor samples"
+        },
+        "startGyroscope": {
+          "outcome": "fail",
+          "reason": "startGyroscope:fail not supported in browser runtime: no sensor samples"
+        },
+        "startCompass": {
+          "outcome": "fail",
+          "reason": "startCompass:fail not supported in browser runtime: no sensor samples"
+        },
+        "startDeviceMotionListening": {
+          "outcome": "fail",
+          "reason": "startDeviceMotionListening:fail not supported in browser runtime: no sensor samples"
+        },
+        "stopAccelerometer": {
+          "outcome": "success"
+        },
+        "stopGyroscope": {
+          "outcome": "success"
+        },
+        "stopCompass": {
+          "outcome": "success"
+        },
+        "stopDeviceMotionListening": {
+          "outcome": "success"
+        }
+      },
+      "warnings": []
+    },
+    {
+      "id": "f8d2dc50-c0f9-4437-a31f-55744d08b81f",
+      "name": "指纹验收-美团-ios-iPhone 15<iPhone15,4>",
+      "appid": "wxde8ac0a21135c07d",
+      "version": "1599",
+      "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661",
+      "model": "iPhone 15<iPhone15,4>",
+      "runnerReady": true,
+      "sdkAvailableMs": 1862,
+      "fields": [
+        {
+          "field": "safeArea",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": {
+            "bottom": 818,
+            "height": 759,
+            "top": 59,
+            "width": 393,
+            "left": 0,
+            "right": 393
+          },
+          "expected": {
+            "left": 0,
+            "right": 393,
+            "top": 59,
+            "bottom": 818,
+            "width": 393,
+            "height": 759
+          },
+          "actual": {
+            "left": 0,
+            "right": 393,
+            "top": 59,
+            "bottom": 818,
+            "width": 393,
+            "height": 759
+          }
+        },
+        {
+          "field": "fontSizeSetting",
+          "policy": "template",
+          "status": "matched",
+          "source": 18,
+          "expected": 18,
+          "actual": 18
+        },
+        {
+          "field": "notificationAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "locationEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "batteryLevel",
+          "policy": "template",
+          "status": "matched",
+          "source": 15.000000953674316,
+          "expected": 15.000000953674316,
+          "actual": 15.000000953674316
+        },
+        {
+          "field": "bluetoothEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "fontSizeScaleFactor",
+          "policy": "template",
+          "status": "matched",
+          "source": 1.0588235294117647,
+          "expected": 1.0588235294117647,
+          "actual": 1.0588235294117647
+        },
+        {
+          "field": "version",
+          "policy": "template",
+          "status": "matched",
+          "source": "8.0.61",
+          "expected": "8.0.61",
+          "actual": "8.0.61"
+        },
+        {
+          "field": "screenWidth",
+          "policy": "template",
+          "status": "matched",
+          "source": 393,
+          "expected": 393,
+          "actual": 393
+        },
+        {
+          "field": "system",
+          "policy": "template",
+          "status": "matched",
+          "source": "iOS 18.6",
+          "expected": "iOS 18.6",
+          "actual": "iOS 18.6"
+        },
+        {
+          "field": "pixelRatio",
+          "policy": "template",
+          "status": "matched",
+          "source": 3,
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "field": "locationAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "model",
+          "policy": "template",
+          "status": "matched",
+          "source": "iPhone 15<iPhone15,4>",
+          "expected": "iPhone 15<iPhone15,4>",
+          "actual": "iPhone 15<iPhone15,4>"
+        },
+        {
+          "field": "windowHeight",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 710,
+          "expected": 749,
+          "actual": 749
+        },
+        {
+          "field": "phoneCalendarAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "microphoneEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "wifiEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "bluetoothAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "locationReducedAccuracy",
+          "policy": "template",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "memorySize",
+          "policy": "standalone-memory-column",
+          "status": "matched",
+          "source": 5689,
+          "expected": 5689,
+          "actual": 5689
+        },
+        {
+          "field": "screenHeight",
+          "policy": "template",
+          "status": "matched",
+          "source": 852,
+          "expected": 852,
+          "actual": 852
+        },
+        {
+          "field": "statusBarHeight",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 0,
+          "expected": 59,
+          "actual": 59
+        },
+        {
+          "field": "windowWidth",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 393,
+          "expected": 393,
+          "actual": 393
+        },
+        {
+          "field": "translateLanguage",
+          "policy": "template",
+          "status": "matched",
+          "source": "zh_CN",
+          "expected": "zh_CN",
+          "actual": "zh_CN"
+        },
+        {
+          "field": "albumAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "notificationAlertAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "benchmarkLevel",
+          "policy": "template",
+          "status": "matched",
+          "source": 41,
+          "expected": 41,
+          "actual": 41
+        },
+        {
+          "field": "notificationBadgeAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "language",
+          "policy": "template",
+          "status": "matched",
+          "source": "zh_CN",
+          "expected": "zh_CN",
+          "actual": "zh_CN"
+        },
+        {
+          "field": "screenTop",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 0,
+          "expected": 103,
+          "actual": 103
+        },
+        {
+          "field": "notificationSoundAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "microphoneAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "cameraAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "deviceOrientation",
+          "policy": "template",
+          "status": "matched",
+          "source": "portrait",
+          "expected": "portrait",
+          "actual": "portrait"
+        },
+        {
+          "field": "brand",
+          "policy": "template",
+          "status": "matched",
+          "source": "iPhone",
+          "expected": "iPhone",
+          "actual": "iPhone"
+        },
+        {
+          "field": "platform",
+          "policy": "template",
+          "status": "matched",
+          "source": "ios",
+          "expected": "ios",
+          "actual": "ios"
+        },
+        {
+          "field": "SDKVersion",
+          "policy": "actual-runtime-version",
+          "status": "matched",
+          "source": "3.9.3",
+          "expected": "3.18.2",
+          "actual": "3.18.2"
+        },
+        {
+          "field": "enableDebug",
+          "policy": "template",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "host",
+          "policy": "template",
+          "status": "matched",
+          "source": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402668857
+          },
+          "expected": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402668857
+          },
+          "actual": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402668857
+          }
+        },
+        {
+          "field": "mode",
+          "policy": "template",
+          "status": "matched",
+          "source": "embedded",
+          "expected": "embedded",
+          "actual": "embedded"
+        },
+        {
+          "field": "appName",
+          "policy": "template",
+          "status": "matched",
+          "source": "weixin",
+          "expected": "weixin",
+          "actual": "weixin"
+        },
+        {
+          "field": "devicePixelRatio",
+          "policy": "template",
+          "status": "matched",
+          "source": 3,
+          "expected": 3,
+          "actual": 3
+        }
+      ],
+      "mismatchCount": 0,
+      "logicalUaMatches": true,
+      "rendererUaMatches": true,
+      "rendererApiUaMatches": true,
+      "snapshotUnchanged": true,
+      "brightnessRoundtrip": true,
+      "clipboardRoundtrip": true,
+      "storageRoundtrip": true,
+      "canvasMatches": true,
+      "wxEcho": {
+        "outcome": "fail",
+        "error": "request:fail request:fail connect ECONNREFUSED 116.62.142.87:27805"
+      },
+      "rendererEcho": {
+        "error": "Unexpected token 'c', \"connect EC\"... is not valid JSON"
+      },
+      "serviceWorkerControlled": true,
+      "nativeBusinessCalls": {
+        "getNetworkType": 29,
+        "getPermissionBytes": 163,
+        "getABTestConfig": 6,
+        "getSystemInfo": 71,
+        "readFile": 4,
+        "operateWXData": 14,
+        "batchGetContact": 5,
+        "verifyPlugin": 1,
+        "getStorage": 10,
+        "readdir": 2,
+        "traceEvent": 1058,
+        "sendAutoMessage": 1,
+        "getStorageSync": 384,
+        "setStorageSync": 1,
+        "getScreenBrightness": 1,
+        "getStorageInfo": 14,
+        "getBeacons": 1,
+        "getScreenRecordingState": 1,
+        "getLocalIPAddress": 2,
+        "login": 20,
+        "removeStorage": 1,
+        "setStorage": 12,
+        "getBackgroundFetchData": 1,
+        "createRequestTask": 94,
+        "getDeviceBenchmarkInfo": 2,
+        "getGlobalStorage": 16,
+        "setGlobalStorage": 7,
+        "getMenuButtonBoundingClientRect": 1,
+        "startWifi": 1,
+        "access": 4,
+        "injectSubPackages": 8,
+        "statSync": 2,
+        "getBatteryInfo": 1,
+        "reportTransportFallback": 3,
+        "reportIDKey": 13,
+        "getLocation": 4,
+        "enableAccelerometer": 1,
+        "enableCompass": 1,
+        "systemLog": 3,
+        "reportKeyValue": 82,
+        "showToast": 5,
+        "redirectTo": 4,
+        "showShareMenu": 1,
+        "showShareTimelineMenu": 1,
+        "removeStorageSync": 3,
+        "saveInitialRenderingCache": 5,
+        "initRenderDone": 5,
+        "removeGlobalStorage": 1,
+        "initReady": 5,
+        "remoteDebugInfo": 5,
+        "noticePerformanceMetrics": 5,
+        "createLoadSubPackageTask": 5,
+        "stat": 3,
+        "writeFile": 1,
+        "reportUIStable": 2,
+        "fs_appendFile": 1,
+        "createDownloadTask": 3
+      },
+      "systemPropertyBusinessCalls": {
+        "(aggregate)": 54,
+        "windowInfo": 7,
+        "appBaseInfo": 2,
+        "deviceInfo": 8
+      },
+      "apiOutcomes": {
+        "getSystemInfoSync": {
+          "outcome": "returned"
+        },
+        "getDeviceInfo": {
+          "outcome": "returned"
+        },
+        "getWindowInfo": {
+          "outcome": "returned"
+        },
+        "getAppBaseInfo": {
+          "outcome": "returned"
+        },
+        "getAppAuthorizeSetting": {
+          "outcome": "returned"
+        },
+        "getSystemSetting": {
+          "outcome": "returned"
+        },
+        "getBatteryInfoSync": {
+          "outcome": "returned"
+        },
+        "getStorageInfoSync": {
+          "outcome": "returned"
+        },
+        "getLaunchOptionsSync": {
+          "outcome": "returned"
+        },
+        "getEnterOptionsSync": {
+          "outcome": "returned"
+        },
+        "getAccountInfoSync": {
+          "outcome": "returned"
+        },
+        "getSystemInfo": {
+          "outcome": "success"
+        },
+        "getSystemInfoAsync": {
+          "outcome": "success"
+        },
+        "getNetworkType": {
+          "outcome": "success"
+        },
+        "getBatteryInfo": {
+          "outcome": "success"
+        },
+        "getScreenBrightness": {
+          "outcome": "success"
+        },
+        "getRendererUserAgent": {
+          "outcome": "success"
+        },
+        "startWifi": {
+          "outcome": "fail",
+          "reason": "startWifi:fail not supported in browser runtime: Wi-Fi details not configured"
+        },
+        "getConnectedWifi": {
+          "outcome": "fail",
+          "reason": "getConnectedWifi:fail Wi-Fi not initialized; call startWifi first"
+        },
+        "stopWifi": {
+          "outcome": "success"
+        },
+        "getLocalIPAddress": {
+          "outcome": "fail",
+          "reason": "getLocalIPAddress:fail not supported in browser runtime: local IP not configured"
+        },
+        "getLocation": {
+          "outcome": "fail",
+          "reason": "getLocation:fail location not configured; configure device coordinates or setup mock"
+        },
+        "checkIsOpenAccessibility": {
+          "outcome": "fail",
+          "reason": "checkIsOpenAccessibility:fail not supported in browser runtime: accessibility state not configured"
+        },
+        "getDeviceBenchmarkInfo": {
+          "outcome": "success"
+        },
+        "getScreenRecordingState": {
+          "outcome": "fail",
+          "reason": "getScreenRecordingState:fail not supported in browser runtime"
+        },
+        "getRiskControlFingerprint": {
+          "outcome": "fail",
+          "reason": "getRiskControlFingerprint:fail not supported in browser runtime"
+        },
+        "getUserProfile": {
+          "outcome": "fail",
+          "reason": "getUserProfile:fail can only be invoked by user TAP gesture."
+        },
+        "checkSession": {
+          "outcome": "fail",
+          "reason": "checkSession:fail 发布包预览尚未建立登录会话"
+        },
+        "checkIsSupportSoterAuthentication": {
+          "outcome": "success"
+        },
+        "checkIsSoterEnrolledInDevice": {
+          "outcome": "fail",
+          "reason": "checkIsSoterEnrolledInDevice:fail not supported in browser runtime"
+        },
+        "startSoterAuthentication": {
+          "outcome": "fail",
+          "reason": "startSoterAuthentication:fail not supported in browser runtime"
+        },
+        "startAccelerometer": {
+          "outcome": "fail",
+          "reason": "startAccelerometer:fail not supported in browser runtime: no sensor samples"
+        },
+        "startGyroscope": {
+          "outcome": "fail",
+          "reason": "startGyroscope:fail not supported in browser runtime: no sensor samples"
+        },
+        "startCompass": {
+          "outcome": "fail",
+          "reason": "startCompass:fail not supported in browser runtime: no sensor samples"
+        },
+        "startDeviceMotionListening": {
+          "outcome": "fail",
+          "reason": "startDeviceMotionListening:fail not supported in browser runtime: no sensor samples"
+        },
+        "stopAccelerometer": {
+          "outcome": "success"
+        },
+        "stopGyroscope": {
+          "outcome": "success"
+        },
+        "stopCompass": {
+          "outcome": "success"
+        },
+        "stopDeviceMotionListening": {
+          "outcome": "success"
+        }
+      },
+      "warnings": [
+        "CSV 网络类型缺少有效来源，保留 unknown；没有从 UA 猜测网络类型。"
+      ]
+    },
+    {
+      "id": "f54a62bf-7a57-4471-8750-c567d8630df8",
+      "name": "指纹验收-小象-ios-iPhone 13<iPhone14,5>",
+      "appid": "wx92916b3adca84096",
+      "version": "704",
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "model": "iPhone 13<iPhone14,5>",
+      "runnerReady": true,
+      "sdkAvailableMs": 1307,
+      "fields": [
+        {
+          "field": "safeArea",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": {
+            "bottom": 810,
+            "height": 763,
+            "top": 47,
+            "width": 390,
+            "left": 0,
+            "right": 390
+          },
+          "expected": {
+            "left": 0,
+            "right": 390,
+            "top": 47,
+            "bottom": 810,
+            "width": 390,
+            "height": 763
+          },
+          "actual": {
+            "left": 0,
+            "right": 390,
+            "top": 47,
+            "bottom": 810,
+            "width": 390,
+            "height": 763
+          }
+        },
+        {
+          "field": "fontSizeSetting",
+          "policy": "template",
+          "status": "matched",
+          "source": 17,
+          "expected": 17,
+          "actual": 17
+        },
+        {
+          "field": "notificationAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "batteryLevel",
+          "policy": "template",
+          "status": "matched",
+          "source": 39,
+          "expected": 39,
+          "actual": 39
+        },
+        {
+          "field": "locationEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "bluetoothEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "fontSizeScaleFactor",
+          "policy": "template",
+          "status": "matched",
+          "source": 1,
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "field": "version",
+          "policy": "template",
+          "status": "matched",
+          "source": "8.0.34",
+          "expected": "8.0.34",
+          "actual": "8.0.34"
+        },
+        {
+          "field": "screenWidth",
+          "policy": "template",
+          "status": "matched",
+          "source": 390,
+          "expected": 390,
+          "actual": 390
+        },
+        {
+          "field": "system",
+          "policy": "template",
+          "status": "matched",
+          "source": "iOS 16.0.3",
+          "expected": "iOS 16.0.3",
+          "actual": "iOS 16.0.3"
+        },
+        {
+          "field": "pixelRatio",
+          "policy": "template",
+          "status": "matched",
+          "source": 3,
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "field": "locationAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "windowHeight",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 697,
+          "expected": 760,
+          "actual": 760
+        },
+        {
+          "field": "model",
+          "policy": "template",
+          "status": "matched",
+          "source": "iPhone 13<iPhone14,5>",
+          "expected": "iPhone 13<iPhone14,5>",
+          "actual": "iPhone 13<iPhone14,5>"
+        },
+        {
+          "field": "phoneCalendarAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "wifiEnabled",
+          "policy": "template",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "bluetoothAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "memorySize",
+          "policy": "standalone-memory-column",
+          "status": "matched",
+          "source": 3647,
+          "expected": 3647,
+          "actual": 3647
+        },
+        {
+          "field": "screenHeight",
+          "policy": "template",
+          "status": "matched",
+          "source": 844,
+          "expected": 844,
+          "actual": 844
+        },
+        {
+          "field": "locationReducedAccuracy",
+          "policy": "template",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "statusBarHeight",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 0,
+          "expected": 47,
+          "actual": 47
+        },
+        {
+          "field": "windowWidth",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 390,
+          "expected": 390,
+          "actual": 390
+        },
+        {
+          "field": "albumAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "notificationAlertAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "benchmarkLevel",
+          "policy": "template",
+          "status": "matched",
+          "source": 39,
+          "expected": 39,
+          "actual": 39
+        },
+        {
+          "field": "notificationBadgeAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "language",
+          "policy": "template",
+          "status": "matched",
+          "source": "zh_CN",
+          "expected": "zh_CN",
+          "actual": "zh_CN"
+        },
+        {
+          "field": "screenTop",
+          "policy": "shell-derived-geometry",
+          "status": "matched",
+          "source": 0,
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "field": "notificationSoundAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "microphoneAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "cameraAuthorized",
+          "policy": "legacy-boolean-modern-enum",
+          "status": "matched",
+          "source": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "field": "deviceOrientation",
+          "policy": "template",
+          "status": "matched",
+          "source": "portrait",
+          "expected": "portrait",
+          "actual": "portrait"
+        },
+        {
+          "field": "brand",
+          "policy": "template",
+          "status": "matched",
+          "source": "iPhone",
+          "expected": "iPhone",
+          "actual": "iPhone"
+        },
+        {
+          "field": "platform",
+          "policy": "template",
+          "status": "matched",
+          "source": "ios",
+          "expected": "ios",
+          "actual": "ios"
+        },
+        {
+          "field": "SDKVersion",
+          "policy": "actual-runtime-version",
+          "status": "matched",
+          "source": "2.31.1",
+          "expected": "3.18.2",
+          "actual": "3.18.2"
+        },
+        {
+          "field": "enableDebug",
+          "policy": "template",
+          "status": "matched",
+          "source": false,
+          "expected": false,
+          "actual": false
+        },
+        {
+          "field": "devicePixelRatio",
+          "policy": "template",
+          "status": "matched",
+          "source": 3,
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "field": "host",
+          "policy": "template",
+          "status": "matched",
+          "source": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402661940
+          },
+          "expected": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402661940
+          },
+          "actual": {
+            "env": "WeChat",
+            "appId": "",
+            "version": 402661940
+          }
+        },
+        {
+          "field": "mode",
+          "policy": "template",
+          "status": "matched",
+          "source": "embedded",
+          "expected": "embedded",
+          "actual": "embedded"
+        },
+        {
+          "field": "network",
+          "policy": "normalized-network-and-actual-proxy",
+          "status": "matched",
+          "source": {
+            "hasSystemProxy": false,
+            "errMsg": "getNetworkType:ok",
+            "networkType": "4g"
+          },
+          "expected": {
+            "hasSystemProxy": true,
+            "errMsg": "getNetworkType:ok",
+            "networkType": "4g",
+            "signalStrength": 100,
+            "weakNet": false
+          },
+          "actual": {
+            "hasSystemProxy": true,
+            "errMsg": "getNetworkType:ok",
+            "networkType": "4g",
+            "signalStrength": 100,
+            "weakNet": false
+          }
+        }
+      ],
+      "mismatchCount": 0,
+      "logicalUaMatches": true,
+      "rendererUaMatches": true,
+      "rendererApiUaMatches": true,
+      "snapshotUnchanged": true,
+      "brightnessRoundtrip": true,
+      "clipboardRoundtrip": true,
+      "storageRoundtrip": true,
+      "canvasMatches": true,
+      "wxEcho": {
+        "outcome": "fail",
+        "error": "request:fail request:fail connect ECONNREFUSED 39.99.241.78:23497"
+      },
+      "rendererEcho": {
+        "error": "Unexpected token 'c', \"connect EC\"... is not valid JSON"
+      },
+      "serviceWorkerControlled": true,
+      "nativeBusinessCalls": {
+        "getNetworkType": 10,
+        "getPermissionBytes": 66,
+        "getABTestConfig": 6,
+        "getSystemInfo": 27,
+        "readFile": 5,
+        "operateWXData": 5,
+        "getStorage": 3,
+        "readdir": 2,
+        "stat": 5,
+        "traceEvent": 1274,
+        "sendAutoMessage": 1,
+        "fs_rename": 2,
+        "systemLog": 2,
+        "reportIDKey": 4,
+        "getStorageSync": 83,
+        "createRequestTask": 34,
+        "login": 9,
+        "getLocalIPAddress": 2,
+        "setStorage": 3,
+        "removeStorageSync": 7,
+        "setBackgroundFetchToken": 3,
+        "getBackgroundFetchData": 1,
+        "getScreenBrightness": 1,
+        "getStorageInfo": 2,
+        "getBeacons": 1,
+        "getScreenRecordingState": 1,
+        "getMenuButtonBoundingClientRect": 2,
+        "startWifi": 1,
+        "access": 4,
+        "injectSubPackages": 6,
+        "setStorageSync": 1,
+        "statSync": 2,
+        "getBatteryInfo": 1,
+        "reportKeyValue": 27,
+        "getDeviceBenchmarkInfo": 1,
+        "enableAccelerometer": 1,
+        "enableCompass": 1,
+        "checkIsOpenAccessibility": 1,
+        "showShareMenu": 1,
+        "createDownloadTask": 6,
+        "getGlobalStorage": 6,
+        "setGlobalStorage": 2,
+        "saveInitialRenderingCache": 1,
+        "initRenderDone": 1,
+        "removeGlobalStorage": 1,
+        "showNavigationBarLoading": 1,
+        "getLocation": 1,
+        "listenTapStatusBar": 1,
+        "initReady": 1,
+        "remoteDebugInfo": 1,
+        "setTabBarBadge": 1,
+        "noticePerformanceMetrics": 1,
+        "createLoadSubPackageTask": 7,
+        "reportUIStable": 1,
+        "writeFile": 1,
+        "hideNavigationBarLoading": 1,
+        "fs_appendFile": 1
+      },
+      "systemPropertyBusinessCalls": {
+        "(aggregate)": 14,
+        "windowInfo": 3,
+        "appBaseInfo": 2,
+        "deviceInfo": 3,
+        "bluetoothEnabled": 1,
+        "deviceOrientation": 1,
+        "locationEnabled": 1,
+        "wifiEnabled": 1,
+        "systemSetting": 1
+      },
+      "apiOutcomes": {
+        "getSystemInfoSync": {
+          "outcome": "returned"
+        },
+        "getDeviceInfo": {
+          "outcome": "returned"
+        },
+        "getWindowInfo": {
+          "outcome": "returned"
+        },
+        "getAppBaseInfo": {
+          "outcome": "returned"
+        },
+        "getAppAuthorizeSetting": {
+          "outcome": "returned"
+        },
+        "getSystemSetting": {
+          "outcome": "returned"
+        },
+        "getBatteryInfoSync": {
+          "outcome": "returned"
+        },
+        "getStorageInfoSync": {
+          "outcome": "returned"
+        },
+        "getLaunchOptionsSync": {
+          "outcome": "returned"
+        },
+        "getEnterOptionsSync": {
+          "outcome": "returned"
+        },
+        "getAccountInfoSync": {
+          "outcome": "returned"
+        },
+        "getSystemInfo": {
+          "outcome": "success"
+        },
+        "getSystemInfoAsync": {
+          "outcome": "success"
+        },
+        "getNetworkType": {
+          "outcome": "success"
+        },
+        "getBatteryInfo": {
+          "outcome": "success"
+        },
+        "getScreenBrightness": {
+          "outcome": "success"
+        },
+        "getRendererUserAgent": {
+          "outcome": "success"
+        },
+        "startWifi": {
+          "outcome": "fail",
+          "reason": "startWifi:fail not supported in browser runtime: Wi-Fi details not configured"
+        },
+        "getConnectedWifi": {
+          "outcome": "fail",
+          "reason": "getConnectedWifi:fail Wi-Fi not initialized; call startWifi first"
+        },
+        "stopWifi": {
+          "outcome": "success"
+        },
+        "getLocalIPAddress": {
+          "outcome": "fail",
+          "reason": "getLocalIPAddress:fail not supported in browser runtime: local IP not configured"
+        },
+        "getLocation": {
+          "outcome": "fail",
+          "reason": "getLocation:fail location not configured; configure device coordinates or setup mock"
+        },
+        "checkIsOpenAccessibility": {
+          "outcome": "fail",
+          "reason": "checkIsOpenAccessibility:fail not supported in browser runtime: accessibility state not configured"
+        },
+        "getDeviceBenchmarkInfo": {
+          "outcome": "success"
+        },
+        "getScreenRecordingState": {
+          "outcome": "fail",
+          "reason": "getScreenRecordingState:fail not supported in browser runtime"
+        },
+        "getRiskControlFingerprint": {
+          "outcome": "fail",
+          "reason": "getRiskControlFingerprint:fail not supported in browser runtime"
+        },
+        "getUserProfile": {
+          "outcome": "fail",
+          "reason": "getUserProfile:fail can only be invoked by user TAP gesture."
+        },
+        "checkSession": {
+          "outcome": "fail",
+          "reason": "checkSession:fail 发布包预览尚未建立登录会话"
+        },
+        "checkIsSupportSoterAuthentication": {
+          "outcome": "success"
+        },
+        "checkIsSoterEnrolledInDevice": {
+          "outcome": "fail",
+          "reason": "checkIsSoterEnrolledInDevice:fail not supported in browser runtime"
+        },
+        "startSoterAuthentication": {
+          "outcome": "fail",
+          "reason": "startSoterAuthentication:fail not supported in browser runtime"
+        },
+        "startAccelerometer": {
+          "outcome": "fail",
+          "reason": "startAccelerometer:fail not supported in browser runtime: no sensor samples"
+        },
+        "startGyroscope": {
+          "outcome": "fail",
+          "reason": "startGyroscope:fail not supported in browser runtime: no sensor samples"
+        },
+        "startCompass": {
+          "outcome": "fail",
+          "reason": "startCompass:fail not supported in browser runtime: no sensor samples"
+        },
+        "startDeviceMotionListening": {
+          "outcome": "fail",
+          "reason": "startDeviceMotionListening:fail not supported in browser runtime: no sensor samples"
+        },
+        "stopAccelerometer": {
+          "outcome": "success"
+        },
+        "stopGyroscope": {
+          "outcome": "success"
+        },
+        "stopCompass": {
+          "outcome": "success"
+        },
+        "stopDeviceMotionListening": {
+          "outcome": "success"
+        }
+      },
+      "warnings": []
+    }
+  ],
+  "csv": {
+    "rows": 2252,
+    "unique": 519,
+    "duplicates": 1733,
+    "parseErrors": [],
+    "fieldCount": 44,
+    "fields": {
+      "safeArea": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "fontSizeSetting": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "notificationAuthorized": {
+        "occurrences": 518,
+        "matched": 518,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "batteryLevel": {
+        "occurrences": 518,
+        "matched": 518,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "locationEnabled": {
+        "occurrences": 518,
+        "matched": 518,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "bluetoothEnabled": {
+        "occurrences": 517,
+        "matched": 517,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "fontSizeScaleFactor": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "version": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "screenWidth": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "system": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "pixelRatio": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "locationAuthorized": {
+        "occurrences": 518,
+        "matched": 518,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "windowHeight": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "model": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "phoneCalendarAuthorized": {
+        "occurrences": 517,
+        "matched": 517,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "wifiEnabled": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "bluetoothAuthorized": {
+        "occurrences": 517,
+        "matched": 517,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "memorySize": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "screenHeight": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "locationReducedAccuracy": {
+        "occurrences": 518,
+        "matched": 518,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "statusBarHeight": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "windowWidth": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "albumAuthorized": {
+        "occurrences": 517,
+        "matched": 517,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "notificationAlertAuthorized": {
+        "occurrences": 518,
+        "matched": 518,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "benchmarkLevel": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "notificationBadgeAuthorized": {
+        "occurrences": 518,
+        "matched": 518,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "language": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "screenTop": {
+        "occurrences": 509,
+        "matched": 509,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "notificationSoundAuthorized": {
+        "occurrences": 518,
+        "matched": 518,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "microphoneAuthorized": {
+        "occurrences": 517,
+        "matched": 517,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "cameraAuthorized": {
+        "occurrences": 517,
+        "matched": 517,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "deviceOrientation": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "brand": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "platform": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "SDKVersion": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "enableDebug": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "devicePixelRatio": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "host": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "mode": {
+        "occurrences": 519,
+        "matched": 519,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "network": {
+        "occurrences": 361,
+        "matched": 361,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "microphoneEnabled": {
+        "occurrences": 403,
+        "matched": 403,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "translateLanguage": {
+        "occurrences": 345,
+        "matched": 345,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "appName": {
+        "occurrences": 212,
+        "matched": 212,
+        "metadata": 0,
+        "mismatches": 0
+      },
+      "errMsg": {
+        "occurrences": 3,
+        "matched": 0,
+        "metadata": 3,
+        "mismatches": 0
+      }
+    },
+    "mismatches": []
+  }
+}

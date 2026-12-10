@@ -1,0 +1,106 @@
+{
+  "checkedAt": "2026-12-10T10:54:03.906Z",
+  "scope": "One manual check per proxy, not an availability guarantee. Credentials excluded.",
+  "checks": [
+    {
+      "id": "fb13cf80-2373-4802-b7d0-ad318b3db9da",
+      "endpoint": "socks5://116.62.142.87:25653",
+      "health": "healthy",
+      "proxyId": "fb13cf80-2373-4802-b7d0-ad318b3db9da",
+      "createdAt": "2026-12-10T10:54:03.915Z",
+      "ok": true,
+      "ip": "123.147.244.52",
+      "latencyMs": 1822
+    },
+    {
+      "id": "2c7f6274-d10c-4ef2-9c04-18a360cc70b7",
+      "endpoint": "socks5://116.62.142.87:26890",
+      "health": "healthy",
+      "proxyId": "2c7f6274-d10c-4ef2-9c04-18a360cc70b7",
+      "createdAt": "2026-12-10T10:54:03.918Z",
+      "ok": true,
+      "ip": "117.136.107.249",
+      "latencyMs": 2339
+    },
+    {
+      "id": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+      "endpoint": "socks5://116.62.142.87:32905",
+      "health": "healthy",
+      "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+      "createdAt": "2026-12-10T10:54:06.456Z",
+      "ok": true,
+      "ip": "171.10.113.107",
+      "latencyMs": 3033
+    },
+    {
+      "id": "b35bb225-22c0-4976-9774-262320335f6a",
+      "endpoint": "socks5://116.62.142.87:29768",
+      "health": "healthy",
+      "proxyId": "b35bb225-22c0-4976-9774-262320335f6a",
+      "createdAt": "2026-12-10T10:54:06.453Z",
+      "ok": true,
+      "ip": "27.128.10.221",
+      "latencyMs": 4779
+    },
+    {
+      "id": "0ed15ff1-aa9b-4fb7-a105-139adca64b20",
+      "endpoint": "socks5://39.99.241.78:32470",
+      "health": "healthy",
+      "proxyId": "0ed15ff1-aa9b-4fb7-a105-139adca64b20",
+      "createdAt": "2026-12-10T10:54:11.260Z",
+      "ok": true,
+      "ip": "218.12.22.63",
+      "latencyMs": 1469
+    },
+    {
+      "id": "9093686f-89ef-4938-b74e-c5b29c17f81e",
+      "endpoint": "socks5://116.62.142.87:27982",
+      "health": "healthy",
+      "proxyId": "9093686f-89ef-4938-b74e-c5b29c17f81e",
+      "createdAt": "2026-12-10T10:54:11.267Z",
+      "ok": true,
+      "ip": "124.160.205.5",
+      "latencyMs": 2266
+    },
+    {
+      "id": "b1305237-1275-48f1-9a4e-0084dc0b8661",
+      "endpoint": "socks5://116.62.142.87:27805",
+      "health": "healthy",
+      "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661",
+      "createdAt": "2026-12-10T10:54:13.547Z",
+      "ok": true,
+      "ip": "140.224.201.173",
+      "latencyMs": 1407
+    },
+    {
+      "id": "fc096a59-c7f0-4370-ba12-0843b6955a7e",
+      "endpoint": "socks5://116.62.142.87:33001",
+      "health": "degraded",
+      "proxyId": "fc096a59-c7f0-4370-ba12-0843b6955a7e",
+      "createdAt": "2026-12-10T10:54:13.553Z",
+      "ok": false,
+      "error": "Socks5 proxy rejected connection - TTLExpired",
+      "latencyMs": 15334
+    },
+    {
+      "id": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "endpoint": "socks5://39.99.241.78:23497",
+      "health": "healthy",
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "createdAt": "2026-12-10T10:54:28.982Z",
+      "ok": true,
+      "ip": "39.144.181.159",
+      "latencyMs": 1649
+    },
+    {
+      "id": "f7456cde-9a0d-47c5-9770-d3e87345f91d",
+      "endpoint": "socks5://116.62.142.87:24440",
+      "health": "degraded",
+      "proxyId": "f7456cde-9a0d-47c5-9770-d3e87345f91d",
+      "createdAt": "2026-12-10T10:54:28.985Z",
+      "ok": false,
+      "error": "Socks5 proxy rejected connection - TTLExpired",
+      "latencyMs": 15291
+    }
+  ]
+}

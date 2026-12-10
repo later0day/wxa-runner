@@ -1,0 +1,395 @@
+[
+  {
+    "id": "54775505-04f6-4e32-8f7e-904eb189120c",
+    "name": "指纹验收-京东-ios-iPhone 11 Pro Max<iPhone12,5>",
+    "proxyId": "fc096a59-c7f0-4370-ba12-0843b6955a7e",
+    "checkedAt": "2026-12-10T10:49:31.116Z",
+    "sdk": {
+      "attempts": [
+        {
+          "outcome": "fail",
+          "error": "request:fail request:fail timeout"
+        },
+        {
+          "outcome": "timeout"
+        },
+        {
+          "outcome": "success",
+          "status": 200,
+          "error": "request:ok",
+          "origin": "36.21.134.206",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.42(0x18002a32) NetType/WIFI Language/zh_CN",
+          "referer": "https://servicewechat.com/wx91d27dbf599dff74/900/page-frame.html"
+        }
+      ],
+      "wake": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      },
+      "release": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      }
+    },
+    "networkEvents": [
+      {
+        "networkType": "none",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "networkType": "none",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "networkType": "unknown",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": true
+      },
+      {
+        "networkType": "unknown",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": true
+      }
+    ],
+    "renderer": {
+      "error": "signal timed out"
+    }
+  },
+  {
+    "id": "856b6aeb-2bbb-48bc-9e0f-ee369995271a",
+    "name": "指纹验收-京东-ios-iPhone 14 Pro Max<iPhone15,3>",
+    "proxyId": "b35bb225-22c0-4976-9774-262320335f6a",
+    "checkedAt": "2026-12-10T10:50:28.169Z",
+    "sdk": {
+      "attempts": [
+        {
+          "outcome": "success",
+          "status": 200,
+          "error": "request:ok",
+          "origin": "27.128.10.221",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.49(0x18003137) NetType/4G Language/zh_CN",
+          "referer": "https://servicewechat.com/wx91d27dbf599dff74/900/page-frame.html"
+        }
+      ],
+      "wake": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      },
+      "release": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      }
+    },
+    "networkEvents": [
+      {
+        "networkType": "none",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "networkType": "none",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "networkType": "unknown",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": true
+      },
+      {
+        "networkType": "unknown",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": true
+      }
+    ],
+    "renderer": {
+      "status": 200,
+      "origin": "27.128.10.221",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.49(0x18003137) NetType/4G Language/zh_CN",
+      "referer": "https://servicewechat.com/wx91d27dbf599dff74/900/page-frame.html",
+      "serviceWorkerControlled": true
+    }
+  },
+  {
+    "id": "a806a53c-5e25-46fa-adb7-c6d5a863305e",
+    "name": "指纹验收-拼多多-ios-iPhone 12<iPhone13,2>",
+    "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+    "checkedAt": "2026-12-10T10:50:40.420Z",
+    "sdk": {
+      "attempts": [
+        {
+          "outcome": "success",
+          "status": 200,
+          "error": "request:ok",
+          "origin": "171.10.113.107",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.61(0x18003d39) NetType/WIFI Language/zh_CN",
+          "referer": "https://servicewechat.com/wx32540bd863b27570/1878/page-frame.html"
+        }
+      ],
+      "wake": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      },
+      "release": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      }
+    },
+    "networkEvents": [
+      {
+        "networkType": "none",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "networkType": "none",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "networkType": "unknown",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": true
+      },
+      {
+        "networkType": "unknown",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": true
+      }
+    ],
+    "renderer": {
+      "status": 200,
+      "origin": "171.10.113.107",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.61(0x18003d39) NetType/WIFI Language/zh_CN",
+      "referer": "https://servicewechat.com/wx32540bd863b27570/1878/page-frame.html",
+      "serviceWorkerControlled": true
+    }
+  },
+  {
+    "id": "4f685861-11bb-45b8-af0b-407a3f49e28e",
+    "name": "指纹验收-拼多多-ios-iPhone 14 Pro<iPhone15,2>",
+    "proxyId": "f7456cde-9a0d-47c5-9770-d3e87345f91d",
+    "checkedAt": "2026-12-10T10:50:52.402Z",
+    "sdk": {
+      "attempts": [
+        {
+          "outcome": "fail",
+          "error": "request:fail request:fail timeout"
+        },
+        {
+          "outcome": "success",
+          "status": 200,
+          "error": "request:ok",
+          "origin": "39.144.124.143",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.61(0x18003d39) NetType/4G Language/zh_CN",
+          "referer": "https://servicewechat.com/wx32540bd863b27570/1878/page-frame.html"
+        }
+      ],
+      "wake": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      },
+      "release": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      }
+    },
+    "networkEvents": [
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "none",
+        "weakNet": false,
+        "signalStrength": 100,
+        "isConnected": false
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "none",
+        "weakNet": false,
+        "signalStrength": 100,
+        "isConnected": false
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "5g",
+        "weakNet": false,
+        "signalStrength": 100,
+        "isConnected": true
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "5g",
+        "weakNet": false,
+        "signalStrength": 100,
+        "isConnected": true
+      }
+    ],
+    "renderer": {
+      "status": 200,
+      "origin": "39.144.124.143",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.61(0x18003d39) NetType/4G Language/zh_CN",
+      "referer": "https://servicewechat.com/wx32540bd863b27570/1878/page-frame.html",
+      "serviceWorkerControlled": true
+    }
+  },
+  {
+    "id": "f8d2dc50-c0f9-4437-a31f-55744d08b81f",
+    "name": "指纹验收-美团-ios-iPhone 15<iPhone15,4>",
+    "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661",
+    "checkedAt": "2026-12-10T10:51:13.676Z",
+    "sdk": {
+      "attempts": [
+        {
+          "outcome": "success",
+          "status": 200,
+          "error": "request:ok",
+          "origin": "140.224.201.173",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.61(0x18003d39) NetType/4G Language/zh_CN",
+          "referer": "https://servicewechat.com/wxde8ac0a21135c07d/1599/page-frame.html"
+        }
+      ],
+      "wake": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      },
+      "release": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      }
+    },
+    "networkEvents": [
+      {
+        "networkType": "none",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "networkType": "none",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "networkType": "unknown",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": true
+      },
+      {
+        "networkType": "unknown",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": true
+      }
+    ],
+    "renderer": {
+      "status": 200,
+      "origin": "140.224.201.173",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.61(0x18003d39) NetType/4G Language/zh_CN",
+      "referer": "https://servicewechat.com/wxde8ac0a21135c07d/1599/page-frame.html",
+      "serviceWorkerControlled": true
+    }
+  },
+  {
+    "id": "f54a62bf-7a57-4471-8750-c567d8630df8",
+    "name": "指纹验收-小象-ios-iPhone 13<iPhone14,5>",
+    "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+    "checkedAt": "2026-12-10T10:51:29.119Z",
+    "sdk": {
+      "attempts": [
+        {
+          "outcome": "success",
+          "status": 200,
+          "error": "request:ok",
+          "origin": "39.144.181.159",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_0_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.34(0x18002234) NetType/4G Language/zh_CN",
+          "referer": "https://servicewechat.com/wx92916b3adca84096/704/page-frame.html"
+        }
+      ],
+      "wake": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      },
+      "release": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      }
+    },
+    "networkEvents": [
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "none",
+        "signalStrength": 100,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "none",
+        "signalStrength": 100,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "4g",
+        "signalStrength": 100,
+        "weakNet": false,
+        "isConnected": true
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "4g",
+        "signalStrength": 100,
+        "weakNet": false,
+        "isConnected": true
+      }
+    ],
+    "renderer": {
+      "status": 200,
+      "origin": "39.144.181.159",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_0_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.34(0x18002234) NetType/4G Language/zh_CN",
+      "referer": "https://servicewechat.com/wx92916b3adca84096/704/page-frame.html",
+      "serviceWorkerControlled": true
+    }
+  }
+]

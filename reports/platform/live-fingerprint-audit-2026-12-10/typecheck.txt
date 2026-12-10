@@ -1,0 +1,31 @@
+packages/core/src/platform/proxy.ts(45,69): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(entries: Iterable<readonly [PropertyKey, OutgoingHttpHeader | undefined]>): { [k: string]: OutgoingHttpHeader | undefined; }', gave the following error.
+    Argument of type 'Headers' is not assignable to parameter of type 'Iterable<readonly [PropertyKey, OutgoingHttpHeader | undefined]>'.
+      Property '[Symbol.iterator]' is missing in type 'Headers' but required in type 'Iterable<readonly [PropertyKey, OutgoingHttpHeader | undefined]>'.
+  Overload 2 of 2, '(entries: Iterable<readonly any[]>): any', gave the following error.
+    Argument of type 'Headers' is not assignable to parameter of type 'Iterable<readonly any[]>'.
+      Property '[Symbol.iterator]' is missing in type 'Headers' but required in type 'Iterable<readonly any[]>'.
+packages/core/src/project/compiledRequires.ts(90,23): error TS2339: Property 'expression' does not exist on type 'Statement | ModuleDeclaration'.
+  Property 'expression' does not exist on type 'BlockStatement'.
+packages/core/src/runtime/compiled.ts(186,36): error TS2339: Property 'then' does not exist on type '{}'.
+packages/core/src/runtime/compiled.ts(186,50): error TS2339: Property 'then' does not exist on type '{}'.
+packages/core/src/runtime/compiled.ts(269,28): error TS2550: Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+packages/core/src/runtime/game.ts(245,28): error TS2339: Property 'clientX' does not exist on type 'Event'.
+packages/core/src/runtime/game.ts(246,28): error TS2339: Property 'clientY' does not exist on type 'Event'.
+packages/core/src/runtime/game.ts(249,31): error TS2339: Property 'pointerId' does not exist on type 'Event'.
+packages/core/src/runtime/game.ts(254,26): error TS2339: Property 'pressure' does not exist on type 'Event'.
+packages/core/src/runtime/game.ts(256,60): error TS2339: Property 'pointerId' does not exist on type 'Event'.
+packages/core/src/runtime/game.ts(257,60): error TS2339: Property 'pointerId' does not exist on type 'Event'.
+packages/core/src/runtime/game.ts(259,43): error TS2339: Property 'pointerId' does not exist on type 'Event'.
+packages/core/src/runtime/game.ts(260,34): error TS2339: Property 'pointerId' does not exist on type 'Event'.
+tests/e2e/isolatedContext.test.ts(60,110): error TS2339: Property '__wxaContexts' does not exist on type 'Window'.
+tests/e2e/platform.test.ts(191,32): error TS2550: Property 'findLast' does not exist on type 'any[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2023' or later.
+tests/e2e/platform.test.ts(191,41): error TS7006: Parameter 'r' implicitly has an 'any' type.
+tests/e2e/platform.test.ts(214,32): error TS2550: Property 'findLast' does not exist on type 'any[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2023' or later.
+tests/e2e/platform.test.ts(214,41): error TS7006: Parameter 'r' implicitly has an 'any' type.
+tests/e2e/platform.test.ts(225,21): error TS2550: Property 'findLast' does not exist on type 'any[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2023' or later.
+tests/e2e/platform.test.ts(225,30): error TS7006: Parameter 'r' implicitly has an 'any' type.
+tests/e2e/platform.test.ts(317,26): error TS2339: Property 'add' does not exist on type 'FontFaceSet'.
+tests/fixtures/uni-app/wxa.setup.ts(1,19): error TS7031: Binding element 'env' implicitly has an 'any' type.
+tests/integration/wechatDiagnostics.test.ts(5,17): error TS2322: Type 'VitestUtils' is not assignable to type 'Awaitable<void>'.
+tests/platform/server.test.ts(100,101): error TS2550: Property 'replaceAll' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2021' or later.

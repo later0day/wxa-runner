@@ -15,6 +15,7 @@ Page({
  async brightness(value) {await ask('setScreenBrightness',{value}); return ask('getScreenBrightness');},
  async clipboard(value) {await ask('setClipboardData',{data:value});return ask('getClipboardData');},
  wake(value) {return ask('setKeepScreenOn',{keepScreenOn:value});},
+ async debug(value) {await ask('setEnableDebug',{enableDebug:value});return this.system();},
  async unsupported() {
   const rows={}; for(const api of ['getScreenRecordingState','getRiskControlFingerprint','checkIsSoterEnrolledInDevice','startSoterAuthentication','getBackgroundFetchData','setBackgroundFetchToken','getBackgroundFetchToken','getBeacons','getHCEState'])
    rows[api]=await ask(api,{checkAuthMode:'fingerPrint',requestAuthModes:['fingerPrint'],challenge:'local-test',authContent:'local-test',token:'local-test',fetchType:'pre'});
@@ -69,6 +70,11 @@ describe.skipIf(!e2eReady)('real SDK device capability contracts', () => {
               version: '8.0.60',
               SDKVersion: '2.10.0',
               language: 'en',
+              enableDebug: false,
+              fontSizeScaleFactor: 1.2,
+              appName: 'WeChat',
+              translateLanguage: 'en',
+              microphoneEnabled: false,
               brightness: 0.23,
               batteryLevel: 62,
               isCharging: false,
@@ -99,6 +105,10 @@ describe.skipIf(!e2eReady)('real SDK device capability contracts', () => {
     expect(r.device.platform).toBe('android');
     expect(r.permissions).toMatchObject({ cameraAuthorized: 'denied', bluetoothAuthorized: 'not determined' });
     expect(r.app).toMatchObject({ version: '8.0.60', language: 'en', SDKVersion: '3.18.2' });
+    for (const value of [r.sync, r.async, r.app])
+      expect(value).toMatchObject({ enableDebug: false, fontSizeScaleFactor: 1.2, appName: 'WeChat', translateLanguage: 'en' });
+    expect(r.sync).toMatchObject({ batteryLevel: 62, memorySize: 6144, microphoneEnabled: false });
+    expect(r.settings.microphoneEnabled).toBe(false);
     expect(r.device.memorySize).toBe(6144);
     expect(r.network).toMatchObject({ networkType: 'wifi', signalStrength: 37, hasSystemProxy: true, weakNet: true });
     expect(r.battery).toMatchObject({ level: 62, isCharging: false });
@@ -110,6 +120,14 @@ describe.skipIf(!e2eReady)('real SDK device capability contracts', () => {
     expect(r.location).toMatchObject({ outcome: 'success', latitude: 31.23, longitude: 121.47 });
     expect(r.wifi.wifi).toMatchObject({ SSID: 'Lab', BSSID: '02:00:00:00:00:01' });
     expect(r.ip).toMatchObject({ localip: '192.0.2.31', netmask: '255.255.255.0' });
+  });
+  it('keeps debug state consistent across legacy, async and dedicated app APIs', async () => {
+    try {
+      const r = await call('debug', true);
+      for (const value of [r.sync, r.async, r.app]) expect(value.enableDebug).toBe(true);
+    } finally {
+      await call('debug', false);
+    }
   });
   it('makes brightness get/set stateful through the SDK', async () => {
     expect(await call('brightness', 0.41)).toMatchObject({ value: 0.41 });

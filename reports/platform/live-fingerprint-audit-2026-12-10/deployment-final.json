@@ -1,0 +1,77 @@
+{
+  "checkedAt": "2026-12-10T11:07:22.796Z",
+  "devices": 10,
+  "proxies": 10,
+  "fingerprints": 519,
+  "packages": 39,
+  "newDevicesStopped": true,
+  "proxyHealth": [
+    {
+      "id": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "endpoint": "socks5://39.99.241.78:23497",
+      "health": "healthy",
+      "lastCheckedAt": "2026-12-10T11:04:38.594Z"
+    },
+    {
+      "id": "f7456cde-9a0d-47c5-9770-d3e87345f91d",
+      "endpoint": "socks5://116.62.142.87:24440",
+      "health": "healthy",
+      "lastCheckedAt": "2026-12-10T11:04:53.295Z"
+    },
+    {
+      "id": "fc096a59-c7f0-4370-ba12-0843b6955a7e",
+      "endpoint": "socks5://116.62.142.87:33001",
+      "health": "healthy",
+      "lastCheckedAt": "2026-12-10T11:04:38.242Z"
+    },
+    {
+      "id": "b1305237-1275-48f1-9a4e-0084dc0b8661",
+      "endpoint": "socks5://116.62.142.87:27805",
+      "health": "healthy",
+      "lastCheckedAt": "2026-12-10T11:04:23.516Z"
+    },
+    {
+      "id": "9093686f-89ef-4938-b74e-c5b29c17f81e",
+      "endpoint": "socks5://116.62.142.87:27982",
+      "health": "healthy",
+      "lastCheckedAt": "2026-12-10T11:04:24.442Z"
+    },
+    {
+      "id": "0ed15ff1-aa9b-4fb7-a105-139adca64b20",
+      "endpoint": "socks5://39.99.241.78:32470",
+      "health": "healthy",
+      "lastCheckedAt": "2026-12-10T11:04:23.783Z"
+    },
+    {
+      "id": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+      "endpoint": "socks5://116.62.142.87:32905",
+      "health": "healthy",
+      "lastCheckedAt": "2026-12-10T11:04:18.918Z"
+    },
+    {
+      "id": "b35bb225-22c0-4976-9774-262320335f6a",
+      "endpoint": "socks5://116.62.142.87:29768",
+      "health": "healthy",
+      "lastCheckedAt": "2026-12-10T11:04:19.970Z"
+    },
+    {
+      "id": "fb13cf80-2373-4802-b7d0-ad318b3db9da",
+      "endpoint": "socks5://116.62.142.87:25653",
+      "health": "healthy",
+      "lastCheckedAt": "2026-12-10T11:04:13.543Z"
+    },
+    {
+      "id": "2c7f6274-d10c-4ef2-9c04-18a360cc70b7",
+      "endpoint": "socks5://116.62.142.87:26890",
+      "health": "healthy",
+      "lastCheckedAt": "2026-12-10T11:04:13.287Z"
+    }
+  ],
+  "integrity": {
+    "integrity_check": "ok"
+  },
+  "maintenanceSessionsDuringOwnCheck": 1,
+  "maintenanceSessionsAfterCheck": 0,
+  "serviceActive": true,
+  "rootHttpStatus": 200
+}

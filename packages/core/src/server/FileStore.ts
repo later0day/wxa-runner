@@ -209,6 +209,26 @@ export class FileStore {
       this.write(destPath, this.read(srcPath));
       return {};
     },
+    rename: ({ oldPath, newPath }) => {
+      const source = this.normalize(oldPath),
+        target = this.normalize(newPath);
+      const node = this.existing(source);
+      if (source === target) return {};
+      if (source === '/' || target === '/') throw new Error('operation not permitted');
+      this.assertNotRoot(source);
+      this.assertNotRoot(target);
+      if (node.dir && target.startsWith(source + '/')) throw new Error('cannot move a directory into itself');
+      const parent = target.slice(0, target.lastIndexOf('/')) || '/';
+      if (!this.nodes.get(parent)?.dir) throw new Error(`no such file or directory ${newPath}`);
+      const destination = this.nodes.get(target);
+      if (destination && (node.dir !== destination.dir || (destination.dir && this.readdir(target).length)))
+        throw new Error(`destination type mismatch or directory not empty ${newPath}`);
+      // Validate everything before changing the map; cache-file replacement is atomic.
+      const moved = [...this.nodes.entries()].filter(([name]) => name === source || name.startsWith(source + '/'));
+      for (const [name] of moved) this.nodes.delete(name);
+      for (const [name, value] of moved) this.nodes.set(target + name.slice(source.length), value);
+      return {};
+    },
     access: ({ path }) => {
       this.existing(path);
       return {};

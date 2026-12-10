@@ -81,6 +81,7 @@ export function createSystemApis(options: SystemApiOptions): Record<string, ApiH
     ...Object.fromEntries(
       ['fontSizeScaleFactor', 'appName', 'translateLanguage'].filter(key => source[key] !== undefined).map(key => [key, source[key]])
     ),
+    enableDebug: capabilities.debug(),
     SDKVersion: options.baseLibVersion
   });
 

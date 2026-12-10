@@ -4,6 +4,17 @@ import { Readable } from 'node:stream';
 import { ProxyAgent } from 'proxy-agent';
 import { createGunzip, createInflate, createBrotliDecompress } from 'node:zlib';
 import type { CookieJar } from 'tough-cookie';
+import { isIP } from 'node:net';
+
+/** Accept a real IP, never a successful HTML error page or an ambiguous IP chain. */
+export function parseProxyExitIP(body: string): string {
+  let value: unknown = body.trim();
+  try {
+    const parsed = JSON.parse(body);
+    value = typeof parsed === 'string' ? parsed : (parsed?.ip ?? parsed?.origin);
+  } catch {}
+  return typeof value === 'string' && isIP(value.trim()) ? value.trim() : '';
+}
 
 export function validateProxy(value: any) {
   const url = new URL(String(value.url || ''));

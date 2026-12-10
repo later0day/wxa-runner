@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-10T10:55:43.220Z",
+  "regression": {
+    "filesPassed": 12,
+    "testsPassed": 179,
+    "skipped": 0
+  },
+  "build": "core JavaScript + DTS passed",
+  "lint": "changed code and reusable scripts: passed, 0 warnings",
+  "rootTypecheck": {
+    "passed": false,
+    "diagnostics": 24,
+    "note": "Existing root-project errors remain; core DTS build passes. No diagnostics in newly added scripts or new mapping/rename lines.",
+    "baselineComparison": "typecheck-comparison.json: baseline and current both 24 identical diagnostic messages"
+  },
+  "evidenceHashes": {
+    "regression-final.log": "35aac04411d782952546de9f44f8a50244eab6b16eac420eed8bafb85519051b",
+    "build.log": "bec6b1f4c007642397b5d9fdf631bc2ebd7d5d08021670f9aa1e1c409d8fb710",
+    "typecheck-final.log": "4ecf0a74d6369854e7ad05ae666563c7099fbdceb1645652fb6263ce6f9eb0ae",
+    "coverage.json": "c96d5c638cb3c786b749abf83d922a6348b9ef506e024e56faecd4154b5bae48",
+    "network-recheck.json": "c4e5cfef3e6642bdce115b590bc1d6b5694fb4eb666d2a3a15d705219f9a4847"
+  }
+}

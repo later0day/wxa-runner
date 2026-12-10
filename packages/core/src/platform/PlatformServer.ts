@@ -13,7 +13,7 @@ import { CatalogServer, CatalogServerOptions } from '../server/CatalogServer';
 import { listen } from '../server/DevServer';
 import { PlatformStore } from './store';
 import { fingerprint, fingerprintCsv, fingerprintWindowInsets } from './fingerprints';
-import { validateProxy, outboundFetch, decodeBody } from './proxy';
+import { validateProxy, outboundFetch, decodeBody, parseProxyExitIP } from './proxy';
 import { proxyFetch } from '../server/proxyFetch';
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
@@ -1033,12 +1033,7 @@ export class PlatformServer {
       const response = await send(this.settings().checkUrl, { signal: AbortSignal.timeout(this.settings().checkTimeoutMs) });
       requireValue(response.ok, '巡检返回 HTTP ' + response.status);
       const body = (await decodeBody(response)).toString();
-      let ip = '';
-      try {
-        ip = JSON.parse(body).ip || '';
-      } catch {
-        ip = body.trim();
-      }
+      const ip = parseProxyExitIP(body);
       requireValue(isIP(ip) > 0, '巡检未返回有效出口 IP');
       Object.assign(check, { ok: true, ip, latencyMs: Date.now() - started });
       this.store.put('proxies', { ...p, health: 'healthy', failures: 0, lastCheckedAt: now(), lastCheck: check });

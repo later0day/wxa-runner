@@ -28,6 +28,7 @@ Page({
     try {
       if (api === 'writeFileSync' || api === 'appendFileSync') fs[api](args.filePath, args.data, args.encoding);
       else if (api === 'copyFileSync') fs[api](args.srcPath, args.destPath);
+      else if (api === 'renameSync') fs[api](args.oldPath, args.newPath);
       else fs[api](args.filePath);
       return { ok: true };
     } catch (error) { return { error: error.message }; }
@@ -95,6 +96,19 @@ describe.skipIf(!e2eReady)('下载文件的二进制读取与用户目录复制'
     expect(await call('callFs', 'readFile', { filePath })).toMatchObject({ data: [...bytes] });
     expect(await call('callFs', 'stat', { path: filePath })).toMatchObject({ stats: { size: bytes.length } });
     expect(await call('callFs', 'access', { path: filePath })).toMatchObject({ errMsg: 'access:ok' });
+  });
+  it('renames fingerprint cache files through actual SDK sync and async aliases', async () => {
+    await runner.open('/?path=pages/index/index');
+    const root = await call('userPath'),
+      a = root + '/audit.tmp',
+      b = root + '/audit.cache',
+      c = root + '/audit.final';
+    expect(await call('callFsSync', 'writeFileSync', { filePath: a, data: 'fingerprint-cache', encoding: 'utf8' })).toEqual({ ok: true });
+    expect(await call('callFsSync', 'renameSync', { oldPath: a, newPath: b })).toEqual({ ok: true });
+    expect(await call('read', b, 'utf8')).toEqual({ data: 'fingerprint-cache' });
+    expect((await call('callFs', 'rename', { oldPath: b, newPath: c })).errMsg).toMatch(/:ok$/);
+    expect(await call('read', c, 'utf8')).toEqual({ data: 'fingerprint-cache' });
+    expect((await call('read', b, 'utf8')).error).toBeTruthy();
   });
 
   it('复制到用户目录后可读取、上传和覆盖；删除后所有接口和资源 URL 一起失效', async () => {
@@ -271,13 +285,17 @@ describe.skipIf(!e2eReady)('下载文件的二进制读取与用户目录复制'
       // 基础库启动时会读不存在的 wxfile://ad/…，getLogManager 先 access 再 mkdir http://usr/miniprogramLog/
       await runner.open('/?path=pages/index/index');
       await call('log', 'hello-log');
-      await vi.waitFor(async () => {
-        const { files } = await call('callFs', 'readdir', { dirPath: 'http://usr/miniprogramLog' });
-        expect(files?.length).toBeGreaterThan(0);
-        const contents = await Promise.all(files.map((file: string) =>
-          call('callFs', 'readFile', { filePath: 'http://usr/miniprogramLog/' + file, encoding: 'utf8' })));
-        expect(contents.map(content => content.data).join('')).toContain('hello-log');
-      }, { timeout: 5000 });
+      await vi.waitFor(
+        async () => {
+          const { files } = await call('callFs', 'readdir', { dirPath: 'http://usr/miniprogramLog' });
+          expect(files?.length).toBeGreaterThan(0);
+          const contents = await Promise.all(
+            files.map((file: string) => call('callFs', 'readFile', { filePath: 'http://usr/miniprogramLog/' + file, encoding: 'utf8' }))
+          );
+          expect(contents.map(content => content.data).join('')).toContain('hello-log');
+        },
+        { timeout: 5000 }
+      );
       expect((await call('callFs', 'access', { path: 'http://usr/missing' })).errMsg).toMatch(/^access:fail no such file/);
       expect(failedRequests).toEqual([]);
     } finally {

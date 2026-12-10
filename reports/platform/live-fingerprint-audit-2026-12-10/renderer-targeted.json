@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-12-10T11:06:25.919Z",
+  "id": "54775505-04f6-4e32-8f7e-904eb189120c",
+  "proxyId": "fc096a59-c7f0-4370-ba12-0843b6955a7e",
+  "attempts": [
+    {
+      "status": 200,
+      "origin": "36.21.134.206",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.42(0x18002a32) NetType/WIFI Language/zh_CN",
+      "referer": "https://servicewechat.com/wx91d27dbf599dff74/900/page-frame.html",
+      "serviceWorkerControlled": true
+    }
+  ],
+  "fsRenameErrors": []
+}

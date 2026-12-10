@@ -29,13 +29,29 @@ export function installDeviceApiAdapters(wx: Record<string, any>, host: HostApi,
     (fn as any)[ADAPTED] = true;
     Object.defineProperty(wx, name, { value: fn, writable: true, configurable: true, enumerable: true });
   }
-  // The devtools SDK may rewrite platform after the native reply. Keep its
-  // validation/caching and normalize only the explicitly selected device value.
-  for (const name of ['getSystemInfoSync', 'getDeviceInfo']) {
+  // The devtools SDK rewrites platform/debug and drops captured fields in legacy
+  // aggregates. Keep SDK validation, then use the same normalized native source
+  // as the dedicated device/app/settings APIs (never an unvalidated CSV blob).
+  const nativeSystem = (type?: string) => {
+    let fields: Record<string, any> = {};
+    host.invoke(kind, win, 'getSystemInfo', type ? { type } : {}, result => {
+      if (result && typeof result === 'object' && !String(result.errMsg || '').includes(':fail')) {
+        const { errMsg: _message, ...data } = result;
+        fields = data;
+      }
+    });
+    return fields;
+  };
+  for (const [name, type] of [
+    ['getSystemInfoSync', undefined],
+    ['getDeviceInfo', 'deviceInfo'],
+    ['getAppBaseInfo', 'appBaseInfo'],
+    ['getSystemSetting', 'systemSetting']
+  ] as const) {
     if (!host.device.fingerprint || typeof wx[name] !== 'function' || wx[name][ADAPTED]) continue;
     const original = wx[name];
     const fn = function (this: unknown, ...args: unknown[]) {
-      return { ...original.apply(this, args), platform: host.device.platform };
+      return { ...original.apply(this, args), ...nativeSystem(type) };
     };
     (fn as any)[ADAPTED] = true;
     Object.defineProperty(wx, name, { value: fn, configurable: true, writable: true, enumerable: true });
@@ -48,7 +64,7 @@ export function installDeviceApiAdapters(wx: Record<string, any>, host: HostApi,
         original.call(this, {
           ...options,
           success: (result: any) => {
-            const value = { ...result, platform: host.device.platform };
+            const value = { ...result, ...nativeSystem() };
             resolve(value);
             try {
               options.success?.(value);

@@ -1,5 +1,5 @@
 import { beforeAll, afterAll, describe, it, expect } from 'vitest';
-import { outboundFetch } from '../../packages/core/src/platform/proxy';
+import { outboundFetch, parseProxyExitIP } from '../../packages/core/src/platform/proxy';
 import { proxyFetch } from '../../packages/core/src/server/proxyFetch';
 import { createProxyMatrix } from './proxyFixtures';
 let fixture: Awaited<ReturnType<typeof createProxyMatrix>>, ports: any, hits: any[];
@@ -9,6 +9,19 @@ beforeAll(async () => {
   hits = fixture.hits;
 });
 afterAll(async () => fixture?.close());
+
+describe('proxy exit inspection response formats', () => {
+  it.each([
+    ['{"ip":"192.0.2.1"}', '192.0.2.1'],
+    ['{"origin":"192.0.2.2"}', '192.0.2.2'],
+    [' 2001:db8::1\n', '2001:db8::1'],
+    ['"192.0.2.3"', '192.0.2.3'],
+    ['{"origin":"192.0.2.1, 192.0.2.2"}', ''],
+    ['<html>200 OK</html>', ''],
+    ['{"ip":null}', ''],
+    ['null', '']
+  ])('validates %s', (body, expected) => expect(parseProxyExitIP(body)).toBe(expected));
+});
 
 describe('controlled authenticated proxy matrix', () => {
   for (const protocol of ['http', 'https', 'socks5'])
