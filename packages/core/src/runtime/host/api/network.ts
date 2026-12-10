@@ -1,3 +1,4 @@
+import { DeviceWebSocket } from '../../deviceSocket';
 /**
  * 网络 API：wx.request / downloadFile / uploadFile / connectSocket
  *
@@ -83,10 +84,10 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
     const error = transportError(attempt.api, attempt.transport);
     options.onRequest?.(request);
     traffic({ id, ...request, state: 'pending', startedAt: Date.now(), degraded: true });
-    traffic({ id, state: 'fail', error: error.errMsg, degraded: true, fallback: 'http', duration: 0 });
+    traffic({ id, state: 'fail', error: error.errMsg, degraded: true, fallback: 'http', fallbackVerified: false, duration: 0 });
   };
   const checkHttp = (url: string, api: string) => {
-    if (options.transport !== 'http-only') return;
+    if (options.transport !== 'http-only' && options.transport !== 'http-ws-proxy') return;
     const protocol = new URL(url).protocol;
     if (!['http:', 'https:'].includes(protocol)) {
       const error = transportError(api, protocol.replace(':', '').toUpperCase());
@@ -94,7 +95,7 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
     }
   };
   const nativeFallback: Record<string, ApiHandler> = {};
-  if (options.transport === 'http-only') {
+  if (options.transport === 'http-only' || options.transport === 'http-ws-proxy') {
     const names = {
       TCP: [
         'createTCPSocket',
@@ -331,6 +332,17 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
     return ok(api, { uploadTaskId });
   };
 
+  const socketTraces = new Map<string, number>();
+  const socketTraffic = (args: Record<string, any>) => {
+    if (!socketTraces.has(args.trace)) {
+      if (args.state !== 'pending') return;
+      socketTraces.set(args.trace, ++trafficSeq);
+      options.onRequest?.({ url: args.url, method: 'WEBSOCKET', header: args.header || {}, data: undefined, routedBy: null });
+    }
+    const id = socketTraces.get(args.trace)!;
+    traffic({ ...args, id });
+    if (['closed', 'fail'].includes(args.state)) socketTraces.delete(args.trace);
+  };
   const createSocketTask: ApiHandler = (args, { api }) => {
     if (options.transport === 'http-only') {
       reportFallback({ api: 'connectSocket', transport: 'WebSocket', url: args.url });
@@ -339,7 +351,12 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
     const socketTaskId = String(++taskSeq);
     let socket: WebSocket;
     try {
-      socket = new WebSocket(args.url, args.protocols && args.protocols.length ? args.protocols : undefined);
+      if (options.transport === 'http-ws-proxy') {
+        const trace = crypto.randomUUID();
+        socket = new DeviceWebSocket(args.url, args.protocols || [], args.header || {}, detail =>
+          socketTraffic({ ...detail, trace })
+        ) as unknown as WebSocket;
+      } else socket = new WebSocket(args.url, args.protocols && args.protocols.length ? args.protocols : undefined);
     } catch (error) {
       return fail(api, reason(error));
     }
@@ -396,6 +413,10 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
 
   return {
     ...nativeFallback,
+    reportSocketTraffic: args => {
+      socketTraffic(args);
+      return ok('reportSocketTraffic');
+    },
     reportTransportFallback: (args, { api }) => {
       reportFallback(args as TransportAttempt);
       return ok(api);

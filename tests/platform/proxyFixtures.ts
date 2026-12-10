@@ -107,6 +107,35 @@ export async function createProxyMatrix() {
       req.pipe(request);
     };
   }
+  function upgradeProxy(server: http.Server, localAddress: string) {
+    server.on('upgrade', (req, socket, head) => {
+      if (req.headers['proxy-authorization'] !== 'Basic ' + Buffer.from('test:password').toString('base64')) {
+        socket.end('HTTP/1.1 407 Proxy Authentication Required\r\n\r\n');
+        return;
+      }
+      const u = new URL(req.url!);
+      const headers = { ...req.headers };
+      delete headers['proxy-authorization'];
+      const upstream = http.request(u, { headers, localAddress });
+      upstream.on('upgrade', (res, peer, first) => {
+        socket.write(
+          'HTTP/1.1 101 Switching Protocols\r\n' +
+            Object.entries(res.headers)
+              .map(([k, v]) => k + ': ' + v)
+              .join('\r\n') +
+            '\r\n\r\n'
+        );
+        if (first.length) socket.write(first);
+        if (head.length) peer.write(head);
+        socket.pipe(peer).pipe(socket);
+        peer.on('error', () => socket.destroy());
+        socket.on('error', () => peer.destroy());
+        socket.on('close', () => peer.destroy());
+      });
+      upstream.on('error', () => socket.destroy());
+      upstream.end();
+    });
+  }
   root = fs.mkdtempSync(path.join(os.tmpdir(), 'wxa-proxy-tls-'));
   execFileSync(
     'openssl',
@@ -139,9 +168,11 @@ export async function createProxyMatrix() {
   ports.tlsTarget = await listen(secure);
   const httpProxy = http.createServer(forward('127.0.0.2'));
   tunnel(httpProxy, '127.0.0.2');
+  upgradeProxy(httpProxy, '127.0.0.2');
   ports.http = await listen(httpProxy);
   const httpsProxy = https.createServer({ key, cert }, forward('127.0.0.3'));
   tunnel(httpsProxy, '127.0.0.3');
+  upgradeProxy(httpsProxy, '127.0.0.3');
   ports.https = await listen(httpsProxy);
   const socks = net.createServer(socket => {
     let stage = 0,
@@ -196,6 +227,7 @@ export async function createProxyMatrix() {
 
   return {
     ports,
+    targets: { plain, secure },
     hits,
     close: async () => {
       for (const s of connections) s.destroy();

@@ -514,6 +514,15 @@ function platformClient() {
         field('name', '3. 设备名称', d?.name || '') +
         field('wxid', '微信账号 wxid（可选）', d?.wxid || '') +
         select(
+          'networkTransport',
+          '业务传输策略',
+          [
+            { id: 'http-only', name: '仅 HTTP：阻止 WS，通知业务自行回退' },
+            { id: 'http-ws-proxy', name: 'HTTP + WebSocket：通过设备绑定代理转发' }
+          ],
+          d?.networkTransport || 'http-only'
+        ) +
+        select(
           'connection',
           '4. 业务网络',
           [{ id: 'direct', name: '直连（明确不使用代理）' }, ...data.proxies],
@@ -792,7 +801,7 @@ function platformClient() {
           }
         )
       ),
-      act('流量列表', async () => details('设备业务 HTTP 流量', await api('devices/' + d.id + '/traffic'))),
+      act('流量列表', async () => details('设备业务 HTTP / WebSocket 流量', await api('devices/' + d.id + '/traffic'))),
       act('运行错误', async () => details('设备运行错误', await api('devices/' + d.id + '/errors'))),
       act('存储', async () => details('设备存储', await api('devices/' + d.id + '/storage'))),
       act('清空数据', async () => {

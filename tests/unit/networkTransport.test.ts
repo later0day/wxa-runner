@@ -88,3 +88,27 @@ describe('HTTP-only transport boundaries', () => {
     });
   });
 });
+
+describe('HTTP + proxied WS policy', () => {
+  it('retains the SDK socket API while raw TCP/UDP/QUIC still fail and report no verified HTTP fallback', async () => {
+    vi.useFakeTimers();
+    const connectSocket = vi.fn(),
+      wx: any = { connectSocket, canIUse: () => true };
+    installTransportFallbacks(wx, { mode: 'http-ws-proxy' });
+    expect(wx.connectSocket).toBe(connectSocket);
+    expect(wx.canIUse('connectSocket')).toBe(true);
+    for (const name of ['TCP', 'UDP', 'QUIC']) {
+      expect(wx.canIUse('create' + name + 'Socket')).toBe(false);
+      const error = vi.fn(),
+        task = wx['create' + name + 'Socket']();
+      task.onError(error);
+      task.connect?.({ address: '127.0.0.1', port: 9 });
+      task.send?.({ address: '127.0.0.1', port: 9, message: 'blocked' });
+      await vi.runAllTimersAsync();
+      expect(error).toHaveBeenCalledOnce();
+      expect(error).toHaveBeenCalledWith(expect.objectContaining({ code: 'WXA_HTTP_ONLY' }));
+    }
+    const apis = createNetworkApis({ transport: 'http-ws-proxy', emit() {}, defaultTimeout: () => 0 });
+    expect(apis.createTCPSocket({}, { api: 'createTCPSocket', from: 'service', webviewId: 0 })).toMatchObject({ code: 'WXA_HTTP_ONLY' });
+  });
+});

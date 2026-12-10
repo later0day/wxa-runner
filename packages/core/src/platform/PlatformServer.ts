@@ -15,6 +15,7 @@ import { listen } from '../server/DevServer';
 import { PlatformStore } from './store';
 import { fingerprint, fingerprintCsv, fingerprintWindowInsets } from './fingerprints';
 import { deviceCapture } from './deviceCapture';
+import { DeviceSockets } from './deviceSockets';
 import { generateEnvironment, resolveEnvironment } from './deviceEnvironment';
 import { validateProxy, outboundFetch, decodeBody, parseProxyExitIP } from './proxy';
 import { proxyFetch } from '../server/proxyFetch';
@@ -63,6 +64,7 @@ export class PlatformServer {
       attached?: string;
       sequence?: number;
       heartbeats: Set<WebSocket>;
+      sockets: DeviceSockets;
       send: ReturnType<typeof outboundFetch>;
     }
   >();
@@ -726,6 +728,21 @@ export class PlatformServer {
         });
         return;
       }
+      const business = /^\/__devices__\/([\da-f-]+)\/session\/([\da-f-]+)\/__platform__\/socket\/([\da-f-]+)$/.exec(req.url || '');
+      if (business) {
+        const live = this.runners.get(business[1]);
+        if (
+          !live ||
+          live.lease !== business[2] ||
+          !this.authorized(req as any) ||
+          !['http://' + req.headers.host, 'https://' + req.headers.host].includes(String(req.headers.origin))
+        ) {
+          socket.destroy();
+          return;
+        }
+        live.sockets.upgrade(business[3], req, socket, head);
+        return;
+      }
       const m = /^\/__devices__\/([\da-f-]+)\/session\/([\da-f-]+)(\/__wxa__\/ws.*)$/.exec(req.url || '');
       const live = m && this.runners.get(m[1]);
       if (!m || !live || live.lease !== m[2] || !this.authorized(req as any)) {
@@ -811,7 +828,10 @@ export class PlatformServer {
     const proxyId = input.proxyId === undefined ? (old?.proxyId ?? null) : input.proxyId;
     if (proxyId) requireValue(this.store.get('proxies', proxyId), '代理不存在');
     else requireValue(input.direct === true || old?.direct === true, '请选择代理或明确选择直连');
+    const networkTransport = input.networkTransport ?? old?.networkTransport ?? 'http-only';
+    requireValue(['http-only', 'http-ws-proxy'].includes(networkTransport), '无效业务传输策略');
     return {
+      networkTransport,
       name: String(input.name ?? old?.name ?? '新设备'),
       wxid: String(input.wxid ?? old?.wxid ?? ''),
       fingerprint: JSON.parse(JSON.stringify(f)),
@@ -891,11 +911,20 @@ export class PlatformServer {
         },
         deviceSession: { id: d.id, fileSession: d.fileSession, directory: this.deviceDirectory(d.id) },
         codeApi: { ...this.codeApi(), wxid: d.wxid, lockedWxid: true },
-        networkTransport: 'http-only'
+        networkTransport: d.networkTransport || 'http-only'
       });
       allocated = server;
       await server.start();
-      this.runners.set(id, { server, lease, owner, seen: Date.now(), send, heartbeats: new Set() });
+      const sockets = new DeviceSockets({
+        proxyUrl: proxy ? this.store.decrypt(proxy.secret) : undefined,
+        userAgent: d.fingerprint.userAgent,
+        referer: `https://servicewechat.com/${d.appid}/${encodeURIComponent(String(pkg.version))}/page-frame.html`,
+        jar,
+        saveCookies: () => this.store.put('cookies', { id, jar: jar.toJSON() }),
+        active: () => this.runners.get(id)?.lease === lease,
+        record: value => this.store.put('traffic', { ...value, deviceId: id, proxyId: d.proxyId, scope: 'WebSocket' })
+      });
+      this.runners.set(id, { server, lease, owner, seen: Date.now(), send, sockets, heartbeats: new Set() });
       this.store.put('devices', { ...d, state: 'previewing', lastUsedAt: now() });
       return { url: publicPath + '/', lease };
     } catch (error) {
@@ -919,6 +948,7 @@ export class PlatformServer {
     this.runners.delete(id);
     if (live) {
       for (const ws of live.heartbeats) ws.close(4001, 'Preview ended');
+      live.sockets.close();
       live.send.close();
       await live.server.close();
     }
@@ -934,6 +964,13 @@ export class PlatformServer {
     res.setHeader('Content-Security-Policy', "frame-src 'self' blob:; form-action 'none'; base-uri 'self'");
     const d = this.device(id),
       prefix = this.previewUrl(id, lease).replace(/\/$/, '');
+    if (tail === '/__platform__/socket') {
+      requireValue(req.method === 'POST', 'WebSocket ticket requires POST');
+      requireValue(d.networkTransport === 'http-ws-proxy', '设备 WebSocket 代理未启用');
+      const ticket = live.sockets.prepare(await this.readJson(req, 32 * 1024));
+      res.set('Cache-Control', 'no-store').json({ url: prefix + '/__platform__/socket/' + ticket });
+      return;
+    }
     if (tail === '/__platform__/sw.js') {
       res
         .set({ 'Service-Worker-Allowed': prefix + '/', 'Cache-Control': 'no-store' })

@@ -8,7 +8,15 @@ const entries: Array<[string, string, string, string, string, Record<string, str
     'write',
     'POST',
     '/devices',
-    { packageId: 'string', fingerprintId: 'string', name: 'string', wxid: 'string?', proxyId: 'string|null', direct: 'boolean' }
+    {
+      packageId: 'string',
+      fingerprintId: 'string',
+      name: 'string',
+      wxid: 'string?',
+      proxyId: 'string|null',
+      direct: 'boolean',
+      networkTransport: 'http-only|http-ws-proxy?'
+    }
   ],
   [
     'devices.update',
@@ -16,7 +24,15 @@ const entries: Array<[string, string, string, string, string, Record<string, str
     'write',
     'PUT',
     '/devices/:id',
-    { id: 'string', name: 'string?', wxid: 'string?', fingerprintId: 'string?', proxyId: 'string|null', direct: 'boolean?' }
+    {
+      id: 'string',
+      name: 'string?',
+      wxid: 'string?',
+      fingerprintId: 'string?',
+      proxyId: 'string|null',
+      direct: 'boolean?',
+      networkTransport: 'http-only|http-ws-proxy?'
+    }
   ],
   ['devices.delete', '删除停止的设备', 'write', 'DELETE', '/devices/:id', { id: 'string' }],
   [

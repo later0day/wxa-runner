@@ -154,7 +154,7 @@ describe.skipIf(!e2eReady)('HTTP-only: real SDK business failures trigger actual
       expect(connections).toBe(0);
       expect(errors).toEqual([]);
       await page.locator('.wxa-traffic-toggle').click();
-      expect(await page.locator('.wxa-traffic').innerText()).toContain('已降级');
+      expect(await page.locator('.wxa-traffic').innerText()).toContain('已阻止');
       expect(await page.locator('.wxa-traffic-row').count()).toBe(10);
       // Miniapp host sockets stay available; a game's window is its business realm.
       expect(

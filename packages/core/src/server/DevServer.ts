@@ -92,7 +92,7 @@ export interface DevServerOptions {
   codeApi?: CodeApiOptions;
   trafficPanel?: boolean;
   /** Business transports; debugging/HMR connections are unaffected. */
-  networkTransport?: 'browser' | 'http-only';
+  networkTransport?: 'browser' | 'http-only' | 'http-ws-proxy';
   compiled?: CompiledAppOptions;
   /** 不传时从 3000 起找空闲的端口；指定的端口被占用时启动失败；传 0 使用随机端口 */
   port?: number;

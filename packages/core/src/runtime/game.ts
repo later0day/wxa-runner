@@ -387,6 +387,7 @@ async function boot() {
   if (!g.wx || typeof g.define !== 'function') throw new Error('WAGame 基础库未完成初始化');
   installTransportFallbacks(g.wx, {
     mode: info.networkTransport,
+    onSocketTraffic: detail => apis.invoke('reportSocketTraffic', detail, { api: 'reportSocketTraffic', from: 'service', webviewId: 0 }),
     global: g,
     onFallback: attempt =>
       apis.invoke('reportTransportFallback', attempt, { api: 'reportTransportFallback', from: 'service', webviewId: 0 })

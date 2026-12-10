@@ -1,0 +1,287 @@
+{
+  "startedAt": "2026-12-10T19:50:06.076Z",
+  "deviceId": "784ed26c-e1f6-4105-abb3-ef4c5fe54690",
+  "samples": [
+    {
+      "elapsedMs": 10235,
+      "connections": [
+        {
+          "id": "af58cfda-6995-4075-8233-b891c89a8154",
+          "createdAt": "2026-12-10T19:50:12.991Z",
+          "url": "wss://titan-ws.pinduoduo.com/",
+          "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+          "state": "open",
+          "status": 101,
+          "sentBytes": 2410,
+          "receivedBytes": 6729,
+          "sentMessages": 3,
+          "receivedMessages": 3,
+          "latencyMs": 834
+        }
+      ]
+    },
+    {
+      "elapsedMs": 15334,
+      "connections": [
+        {
+          "id": "af58cfda-6995-4075-8233-b891c89a8154",
+          "createdAt": "2026-12-10T19:50:12.991Z",
+          "url": "wss://titan-ws.pinduoduo.com/",
+          "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+          "state": "open",
+          "status": 101,
+          "sentBytes": 10648,
+          "receivedBytes": 14093,
+          "sentMessages": 10,
+          "receivedMessages": 9,
+          "latencyMs": 834
+        }
+      ]
+    },
+    {
+      "elapsedMs": 20388,
+      "connections": [
+        {
+          "id": "af58cfda-6995-4075-8233-b891c89a8154",
+          "createdAt": "2026-12-10T19:50:12.991Z",
+          "url": "wss://titan-ws.pinduoduo.com/",
+          "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+          "state": "open",
+          "status": 101,
+          "sentBytes": 17515,
+          "receivedBytes": 19575,
+          "sentMessages": 16,
+          "receivedMessages": 16,
+          "latencyMs": 834
+        }
+      ]
+    },
+    {
+      "elapsedMs": 25479,
+      "connections": [
+        {
+          "id": "af58cfda-6995-4075-8233-b891c89a8154",
+          "createdAt": "2026-12-10T19:50:12.991Z",
+          "url": "wss://titan-ws.pinduoduo.com/",
+          "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+          "state": "open",
+          "status": 101,
+          "sentBytes": 17515,
+          "receivedBytes": 19575,
+          "sentMessages": 16,
+          "receivedMessages": 16,
+          "latencyMs": 834
+        }
+      ]
+    },
+    {
+      "elapsedMs": 30528,
+      "connections": [
+        {
+          "id": "af58cfda-6995-4075-8233-b891c89a8154",
+          "createdAt": "2026-12-10T19:50:12.991Z",
+          "url": "wss://titan-ws.pinduoduo.com/",
+          "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+          "state": "open",
+          "status": 101,
+          "sentBytes": 17515,
+          "receivedBytes": 19575,
+          "sentMessages": 16,
+          "receivedMessages": 16,
+          "latencyMs": 834
+        }
+      ]
+    },
+    {
+      "elapsedMs": 35573,
+      "connections": [
+        {
+          "id": "af58cfda-6995-4075-8233-b891c89a8154",
+          "createdAt": "2026-12-10T19:50:12.991Z",
+          "url": "wss://titan-ws.pinduoduo.com/",
+          "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+          "state": "open",
+          "status": 101,
+          "sentBytes": 17515,
+          "receivedBytes": 19575,
+          "sentMessages": 16,
+          "receivedMessages": 16,
+          "latencyMs": 834
+        }
+      ]
+    },
+    {
+      "elapsedMs": 40663,
+      "connections": [
+        {
+          "id": "af58cfda-6995-4075-8233-b891c89a8154",
+          "createdAt": "2026-12-10T19:50:12.991Z",
+          "url": "wss://titan-ws.pinduoduo.com/",
+          "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+          "state": "open",
+          "status": 101,
+          "sentBytes": 17515,
+          "receivedBytes": 19575,
+          "sentMessages": 16,
+          "receivedMessages": 16,
+          "latencyMs": 834
+        }
+      ]
+    },
+    {
+      "elapsedMs": 45737,
+      "connections": [
+        {
+          "id": "af58cfda-6995-4075-8233-b891c89a8154",
+          "createdAt": "2026-12-10T19:50:12.991Z",
+          "url": "wss://titan-ws.pinduoduo.com/",
+          "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+          "state": "open",
+          "status": 101,
+          "sentBytes": 17515,
+          "receivedBytes": 19575,
+          "sentMessages": 16,
+          "receivedMessages": 16,
+          "latencyMs": 834
+        }
+      ]
+    },
+    {
+      "elapsedMs": 50787,
+      "connections": [
+        {
+          "id": "af58cfda-6995-4075-8233-b891c89a8154",
+          "createdAt": "2026-12-10T19:50:12.991Z",
+          "url": "wss://titan-ws.pinduoduo.com/",
+          "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+          "state": "open",
+          "status": 101,
+          "sentBytes": 17515,
+          "receivedBytes": 19575,
+          "sentMessages": 16,
+          "receivedMessages": 16,
+          "latencyMs": 834
+        }
+      ]
+    },
+    {
+      "elapsedMs": 55832,
+      "connections": [
+        {
+          "id": "af58cfda-6995-4075-8233-b891c89a8154",
+          "createdAt": "2026-12-10T19:50:12.991Z",
+          "url": "wss://titan-ws.pinduoduo.com/",
+          "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+          "state": "open",
+          "status": 101,
+          "sentBytes": 17531,
+          "receivedBytes": 19593,
+          "sentMessages": 17,
+          "receivedMessages": 17,
+          "latencyMs": 834
+        }
+      ]
+    },
+    {
+      "elapsedMs": 60877,
+      "connections": [
+        {
+          "id": "af58cfda-6995-4075-8233-b891c89a8154",
+          "createdAt": "2026-12-10T19:50:12.991Z",
+          "url": "wss://titan-ws.pinduoduo.com/",
+          "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+          "state": "open",
+          "status": 101,
+          "sentBytes": 17531,
+          "receivedBytes": 19593,
+          "sentMessages": 17,
+          "receivedMessages": 17,
+          "latencyMs": 834
+        }
+      ]
+    },
+    {
+      "elapsedMs": 65934,
+      "connections": [
+        {
+          "id": "af58cfda-6995-4075-8233-b891c89a8154",
+          "createdAt": "2026-12-10T19:50:12.991Z",
+          "url": "wss://titan-ws.pinduoduo.com/",
+          "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+          "state": "open",
+          "status": 101,
+          "sentBytes": 17531,
+          "receivedBytes": 19593,
+          "sentMessages": 17,
+          "receivedMessages": 17,
+          "latencyMs": 834
+        }
+      ]
+    }
+  ],
+  "browserSockets": [
+    {
+      "localRelay": true,
+      "sentFrames": 17,
+      "receivedFrames": 17,
+      "sentBytes": 17531,
+      "receivedBytes": 19593,
+      "closed": true
+    }
+  ],
+  "httpStatuses": {
+    "200": 47,
+    "409": 1,
+    "424": 1
+  },
+  "identitySupplied": false,
+  "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+  "transport": "http-ws-proxy",
+  "pageCrashes": 0,
+  "runnerStartMs": 4473,
+  "hostReadyMs": 5174,
+  "panelText": "网络流量\n清空\nWEBSOCKET\n已连接\nwss://titan-ws.pinduoduo.com/\n901ms\n等待业务 HTTP / WebSocket 请求。包含真实请求和 Mock 请求；响应文本最多显示 256 KiB。",
+  "visibleFrames": [
+    {
+      "url": "http://127.0.0.1:3000/__devices__/784ed26c-e1f6-4105-abb3-ef4c5fe54690/session/207f3030-dcbb-4d06-a175-f5566ac5391c/__wxa__/webview/pages/index/index.html",
+      "text": "零食\n热门\n食品\n百货\n母婴\n医药\n女装\n鞋包\n车品\n内衣\n电器\n家纺\n运动\n美妆\n男装\n水果\n家装\n家具\n饰品\n电脑\n手机\n海淘\n特殊食品\n限时秒杀\n充值中心\n补贴多人团\n多多果园\n其他\n绘图区域\n顶部"
+    }
+  ],
+  "stopInitiatedAt": "2026-12-10T19:51:12.571Z",
+  "connections": [
+    {
+      "id": "af58cfda-6995-4075-8233-b891c89a8154",
+      "createdAt": "2026-12-10T19:50:12.991Z",
+      "url": "wss://titan-ws.pinduoduo.com/",
+      "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+      "state": "closed",
+      "status": 101,
+      "sentBytes": 17531,
+      "receivedBytes": 19593,
+      "sentMessages": 17,
+      "receivedMessages": 17,
+      "latencyMs": 834,
+      "durationMs": 59584,
+      "closeCode": 1001
+    }
+  ],
+  "onlyBoundProxy": true,
+  "actualHandshakes": 1,
+  "actualBidirectional": 1,
+  "businessAuthenticationVerified": false,
+  "otherDevicePoliciesUnchanged": true,
+  "finalDevice": {
+    "id": "784ed26c-e1f6-4105-abb3-ef4c5fe54690",
+    "state": "stopped",
+    "networkTransport": "http-ws-proxy",
+    "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7"
+  },
+  "completedAt": "2026-12-10T19:51:12.680Z",
+  "remainingHttpFailures": [
+    {
+      "status": 424,
+      "method": "GET",
+      "target": "https/api.pinduoduo.com/api/flow/doom/ext/order/user/me"
+    }
+  ]
+}

@@ -1,5 +1,6 @@
+import { DeviceWebSocket, type SocketTrace } from './deviceSocket';
 /** Business transport policy; runner HMR/debug sockets live in the host realm. */
-export type NetworkTransport = 'browser' | 'http-only';
+export type NetworkTransport = 'browser' | 'http-only' | 'http-ws-proxy';
 export type Transport = 'TCP' | 'UDP' | 'QUIC' | 'WebSocket';
 export interface TransportAttempt {
   api: string;
@@ -25,9 +26,9 @@ export function transportError(api: string, transport: string) {
 /** Keep failure objects callable so existing onError/close-to-HTTP fallbacks run. */
 export function installTransportFallbacks(
   wx: Record<string, any>,
-  options: { mode?: NetworkTransport; onFallback?: (attempt: TransportAttempt) => void; global?: any }
+  options: { mode?: NetworkTransport; onFallback?: (attempt: TransportAttempt) => void; onSocketTraffic?: SocketTrace; global?: any }
 ) {
-  if (options.mode !== 'http-only') return;
+  if (options.mode !== 'http-only' && options.mode !== 'http-ws-proxy') return;
   const schedule = setTimeout;
   const report = (attempt: TransportAttempt) => options.onFallback?.(attempt);
   const legacy = new Map<string, Set<(value: any) => void>>();
@@ -172,41 +173,55 @@ export function installTransportFallbacks(
     [string, Transport]
   >)
     replace(api, () => new ClosedSocket(transport, api));
-  replace('connectSocket', (args: any = {}) => {
-    const task = (lastSocket = new ClosedSocket('WebSocket', 'connectSocket'));
-    task.reject(args);
-    return task;
-  });
-  for (const event of ['Error', 'Close', 'Open', 'Message']) {
-    const key = event.toLowerCase();
-    // Older business clients use the global socket event API.
-    if (typeof wx['onSocket' + event] === 'function') {
-      replace('onSocket' + event, (fn: (value: any) => void) => {
-        if (!legacy.has(key)) legacy.set(key, new Set());
-        legacy.get(key)!.add(fn);
-      });
-      replace('offSocket' + event, (fn?: (value: any) => void) => {
-        if (fn) legacy.get(key)?.delete(fn);
-        else legacy.delete(key);
-      });
+  if (options.mode === 'http-only') {
+    replace('connectSocket', (args: any = {}) => {
+      const task = (lastSocket = new ClosedSocket('WebSocket', 'connectSocket'));
+      task.reject(args);
+      return task;
+    });
+    for (const event of ['Error', 'Close', 'Open', 'Message']) {
+      const key = event.toLowerCase();
+      // Older business clients use the global socket event API.
+      if (typeof wx['onSocket' + event] === 'function') {
+        replace('onSocket' + event, (fn: (value: any) => void) => {
+          if (!legacy.has(key)) legacy.set(key, new Set());
+          legacy.get(key)!.add(fn);
+        });
+        replace('offSocket' + event, (fn?: (value: any) => void) => {
+          if (fn) legacy.get(key)?.delete(fn);
+          else legacy.delete(key);
+        });
+      }
     }
+    if (typeof wx.sendSocketMessage === 'function')
+      replace('sendSocketMessage', (args: any = {}) => (lastSocket ?? new ClosedSocket('WebSocket', 'sendSocketMessage')).send(args));
+    if (typeof wx.closeSocket === 'function')
+      replace('closeSocket', (args: any = {}) => (lastSocket ?? new ClosedSocket('WebSocket', 'closeSocket')).close(args));
   }
-  if (typeof wx.sendSocketMessage === 'function')
-    replace('sendSocketMessage', (args: any = {}) => (lastSocket ?? new ClosedSocket('WebSocket', 'sendSocketMessage')).send(args));
-  if (typeof wx.closeSocket === 'function')
-    replace('closeSocket', (args: any = {}) => (lastSocket ?? new ClosedSocket('WebSocket', 'closeSocket')).close(args));
   if (typeof wx.canIUse === 'function' && !wx.canIUse[MARK]) {
     const original = wx.canIUse;
     replace('canIUse', (name: string) =>
-      /^(?:createTCPSocket|createUDPSocket|createQUICSocket|connectSocket|TCPSocket|UDPSocket|QUICSocket|SocketTask)(?:\.|$)/.test(
-        String(name)
-      )
+      (options.mode === 'http-only'
+        ? /^(?:createTCPSocket|createUDPSocket|createQUICSocket|connectSocket|TCPSocket|UDPSocket|QUICSocket|SocketTask)(?:\.|$)/
+        : /^(?:createTCPSocket|createUDPSocket|createQUICSocket|TCPSocket|UDPSocket|QUICSocket)(?:\.|$)/
+      ).test(String(name))
         ? false
         : original.call(wx, name)
     );
   }
   const target = options.global;
   if (!target || target.WebSocket?.[MARK]) return;
+  if (options.mode === 'http-ws-proxy') {
+    class ProxiedWebSocket extends DeviceWebSocket {
+      constructor(url: string | URL, protocols: string | string[] = []) {
+        const trace = crypto.randomUUID();
+        super(url, protocols, {}, detail => options.onSocketTraffic?.({ ...detail, trace }));
+      }
+    }
+    (ProxiedWebSocket as any)[MARK] = true;
+    target.WebSocket = ProxiedWebSocket;
+    return;
+  }
   class BlockedWebSocket extends NativeEventTarget {
     static readonly CONNECTING = 0;
     static readonly OPEN = 1;

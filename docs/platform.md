@@ -42,7 +42,11 @@ wx Storage、SDK global storage、业务 DOM Storage/Cookie、服务端 HTTP Coo
 
 支持带账号密码的 HTTP、HTTPS、SOCKS5 代理。每台设备独立 agent 和 Cookie jar，业务请求按固定 appid/包版本补齐原生微信 Referer，并使用模板 UA；业务 HTTP/HTTPS 请求、上传下载和浏览器外部图片/CSS/字体/音视频走设备代理，重定向继续使用同一个代理，保留流与 Range。
 
-业务代码启动前必须由设备范围 Service Worker 接管。不能接管会明确启动失败；外部网页导航被阻止。需要 localhost 或 HTTPS 安全上下文。代理断开明确失败，不直连、不切换代理。TCP/UDP/QUIC/业务 WebSocket 继续明确失败，触发业务已有 HTTP 回退；没有通用协议转换网关。
+业务代码启动前必须由设备范围 Service Worker 接管。不能接管会明确启动失败；外部网页导航被阻止。需要 localhost 或 HTTPS 安全上下文。代理断开明确失败，不直连、不切换代理。设备业务传输策略默认 `http-only`：TCP/UDP/QUIC/WebSocket 明确失败，通知业务尝试自身已有的 HTTP 回退；仅触发错误回调不代表回退成功，没有通用协议转换网关。
+
+停止设备后，可在创建/编辑设备中选择 `http-ws-proxy`（HTTP + WebSocket）。此模式的 `wx.connectSocket`、业务全局 WebSocket 使用同端口设备会话转发，再由服务器通过设备绑定的 HTTP/HTTPS/SOCKS5 代理建立原始 WS/WSS 连接。TCP/UDP/QUIC 仍禁止。仅显式选择直连的设备才允许服务器直连。代理凭据保存在服务端；业务 UA、固定 appid/版本 Referer 和 Cookie jar 与 HTTP 共用设备配置，文本、二进制、子协议与关闭码保留。Worker 的 SocketTask API 仍不支持，Worker 全局 WebSocket 继续明确阻止；本次启用范围为小程序逻辑层和小游戏业务上下文，不把 Worker 改判为已支持。
+
+浏览器先用已认证的有效设备会话申请 15 秒有效的一次性连接票据，随后同站 Upgrade；服务器等待真实上游握手成功才向浏览器返回 101。票据不能跨设备或预览会话使用，停止/接管会销毁票据和活动连接。上游握手超时 10 秒，每设备最多 16 个活动连接、32 个待用票据，单条消息上限 16 MiB。失败不切换代理或尝试直连，WS 重定向不自动跟随，明确失败。流量面板分别标记已阻止、已连接、已关闭、失败；服务端流量保存设备/代理归属、握手结果、消息数和字节数，不保存 WS 消息正文。101 及消息收发只证明传输建立，业务登录/协议鉴权仍须另外验证。
 
 平台资源、基础库和统一 code API 属于控制面。设置中配置 code API 的 URL、方法、code 字段路径和可选请求头；设备 wx.login 使用固定 appid 和设备 wxid 请求该接口。密钥和代理凭据只留在服务端。没有配置可用 code 服务时，真实登录、手机号授权及依赖账号的交易仍不能验收。测试里的可控 code 接口仅验证路由和隔离。
 
@@ -58,7 +62,7 @@ wx Storage、SDK global storage、业务 DOM Storage/Cookie、服务端 HTTP Coo
 
 `/tools` 返回同一能力注册表中的名称、方法、参数、示例及读写属性。MCP 页面只展示目录，`mcpAvailable: false`；当前没有 MCP 传输服务、连接地址或调用接口。
 
-设备会话心跳使用独立 Worker 和同端口的已认证 WebSocket 控制通道，避免同步业务脚本或浏览器 HTTP 连接排队导致误回收。关闭/崩溃后仍按原心跳超时回收；该控制通道不用于业务传输，不改变业务非 HTTP 协议明确失败的策略。
+设备会话心跳使用独立 Worker 和同端口的已认证 WebSocket 控制通道，避免同步业务脚本或浏览器 HTTP 连接排队导致误回收。关闭/崩溃后仍按原心跳超时回收；该控制通道不用于业务传输，独立于设备的 `http-only` / `http-ws-proxy` 策略。
 
 ## 备份、恢复与部署回滚
 

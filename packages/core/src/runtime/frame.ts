@@ -137,6 +137,7 @@ function hookRequire() {
       installDeviceApiAdapters(g.wx, host, window, kind);
       installTransportFallbacks(g.wx, {
         mode: host.networkTransport,
+        onSocketTraffic: detail => host.invoke(kind, window, 'reportSocketTraffic', detail),
         global: g,
         onFallback: attempt => host.invoke(kind, window, 'reportTransportFallback', attempt)
       });
