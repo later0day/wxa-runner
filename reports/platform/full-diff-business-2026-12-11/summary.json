@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-10T19:02:58.287Z",
+  "deletedDevices": 18,
+  "createdDevices": 4,
+  "reportRows": 541,
+  "runtimeRelevantRows": 184,
+  "byApp": {
+    "jd": {
+      "rows": 229,
+      "runtimeRelevantRows": 26
+    },
+    "pdd": {
+      "rows": 188,
+      "runtimeRelevantRows": 119
+    },
+    "meituan": {
+      "rows": 41,
+      "runtimeRelevantRows": 18
+    },
+    "xiaoxiang": {
+      "rows": 83,
+      "runtimeRelevantRows": 21
+    }
+  },
+  "sourceFieldChecks": 172,
+  "sourceMismatches": 0,
+  "nativeReadChecks": 1453,
+  "nativeReadMismatches": 0,
+  "pddFields": 46,
+  "pddActualPackets": 5,
+  "pddEmptyClassification": {
+    "有值/不等于有效": 18,
+    "空值": 13,
+    "编码默认值": 8,
+    "条件未发送": 6,
+    "无效会话": 1
+  },
+  "pddWireMappingChecks": 240,
+  "pddLiveGeometry": {
+    "system": 760,
+    "window": 760
+  },
+  "pddWireMappingMismatches": [],
+  "allBusinessPassed": false
+}

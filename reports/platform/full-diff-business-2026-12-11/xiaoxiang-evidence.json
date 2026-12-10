@@ -1,0 +1,3052 @@
+{
+  "id": "f0412d08-77a2-4bce-b6be-45dae6ad176b",
+  "appid": "wx92916b3adca84096",
+  "version": "704",
+  "checkedAt": "2026-12-10T18:41:00.950Z",
+  "sdkAvailableMs": 4540,
+  "templateFields": 43,
+  "templateMismatches": 0,
+  "nativeReadChecks": [
+    {
+      "api": "getNetworkType",
+      "sample": 0,
+      "field": "hasSystemProxy",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 0,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 0,
+      "field": "signalStrength",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 0,
+      "field": "weakNet",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 1,
+      "field": "hasSystemProxy",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 1,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 1,
+      "field": "signalStrength",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 1,
+      "field": "weakNet",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 2,
+      "field": "hasSystemProxy",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 2,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 2,
+      "field": "signalStrength",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 2,
+      "field": "weakNet",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 3,
+      "field": "hasSystemProxy",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 3,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 3,
+      "field": "signalStrength",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 3,
+      "field": "weakNet",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 4,
+      "field": "hasSystemProxy",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 4,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 4,
+      "field": "signalStrength",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 4,
+      "field": "weakNet",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "notificationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "batteryLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "locationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "phoneCalendarAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "microphoneEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "bluetoothAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "locationReducedAccuracy",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "albumAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "notificationAlertAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "notificationBadgeAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "notificationSoundAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "microphoneAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "cameraAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "devicePixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "network",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "locations",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "localIPAddress",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "simulatedRecordingState",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "notificationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "batteryLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "locationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "phoneCalendarAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "microphoneEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "bluetoothAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "locationReducedAccuracy",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "albumAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "notificationAlertAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "notificationBadgeAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "notificationSoundAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "microphoneAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "cameraAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "devicePixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "network",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "locations",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "localIPAddress",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "simulatedRecordingState",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "notificationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "batteryLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "locationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "phoneCalendarAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "microphoneEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "bluetoothAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "locationReducedAccuracy",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "albumAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "notificationAlertAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "notificationBadgeAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "notificationSoundAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "microphoneAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "cameraAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "devicePixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "network",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "locations",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "localIPAddress",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "simulatedRecordingState",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "notificationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "batteryLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "locationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "phoneCalendarAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "microphoneEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "bluetoothAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "locationReducedAccuracy",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "albumAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "notificationAlertAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "notificationBadgeAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "notificationSoundAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "microphoneAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "cameraAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "devicePixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "network",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "locations",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "localIPAddress",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "simulatedRecordingState",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "notificationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "batteryLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "locationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "phoneCalendarAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "microphoneEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "bluetoothAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "locationReducedAccuracy",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "albumAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "notificationAlertAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "notificationBadgeAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "notificationSoundAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "microphoneAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "cameraAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "devicePixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "network",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "locations",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "localIPAddress",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "simulatedRecordingState",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:bluetoothEnabled",
+      "sample": 0,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceOrientation",
+      "sample": 0,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:locationEnabled",
+      "sample": 0,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:wifiEnabled",
+      "sample": 0,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:systemSetting",
+      "sample": 0,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:systemSetting",
+      "sample": 0,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:systemSetting",
+      "sample": 0,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:systemSetting",
+      "sample": 0,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:systemSetting",
+      "sample": 0,
+      "field": "microphoneEnabled",
+      "matched": true
+    },
+    {
+      "api": "getScreenBrightness",
+      "sample": 0,
+      "field": "value",
+      "matched": true
+    },
+    {
+      "api": "getBatteryInfo",
+      "sample": 0,
+      "field": "level",
+      "matched": true
+    },
+    {
+      "api": "getBatteryInfo",
+      "sample": 0,
+      "field": "isCharging",
+      "matched": true
+    }
+  ],
+  "nativeReadMismatches": 0,
+  "uaMatches": [
+    true,
+    true,
+    true
+  ],
+  "wxEcho": {
+    "outcome": "success",
+    "statusCode": 200,
+    "origin": "218.12.22.63",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.63(0x18003f2f) NetType/WIFI Language/zh_CN",
+    "referer": "https://servicewechat.com/wx92916b3adca84096/704/page-frame.html",
+    "error": "request:ok"
+  },
+  "rendererEcho": {
+    "status": 200,
+    "origin": "218.12.22.63",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.63(0x18003f2f) NetType/WIFI Language/zh_CN",
+    "referer": "https://servicewechat.com/wx92916b3adca84096/704/page-frame.html"
+  },
+  "snapshotUnchanged": true,
+  "businessErrors": [],
+  "moduleExecution": [
+    {
+      "module": "b07c.js",
+      "functionCount": 290,
+      "functionsCalled": 216,
+      "signals": [
+        "jsdfpVersion"
+      ]
+    },
+    {
+      "module": "pages/skuDetail/4717.js",
+      "functionCount": 29,
+      "functionsCalled": 4,
+      "signals": [
+        "purchase-process"
+      ]
+    },
+    {
+      "module": "subPackages/comment/4717.js",
+      "functionCount": 29,
+      "functionsCalled": 4,
+      "signals": [
+        "purchase-process"
+      ]
+    },
+    {
+      "module": "feature-payment/0d91.js",
+      "functionCount": 9,
+      "functionsCalled": 6,
+      "signals": []
+    },
+    {
+      "module": "feature-payment/14ee.js",
+      "functionCount": 6,
+      "functionsCalled": 5,
+      "signals": []
+    },
+    {
+      "module": "feature-payment/16c1.js",
+      "functionCount": 18,
+      "functionsCalled": 8,
+      "signals": []
+    },
+    {
+      "module": "feature-payment/18f2.js",
+      "functionCount": 3,
+      "functionsCalled": 3,
+      "signals": []
+    },
+    {
+      "module": "feature-payment/1cdc.js",
+      "functionCount": 3,
+      "functionsCalled": 2,
+      "signals": []
+    },
+    {
+      "module": "feature-payment/3368.js",
+      "functionCount": 13,
+      "functionsCalled": 7,
+      "signals": []
+    },
+    {
+      "module": "feature-payment/3c6b.js",
+      "functionCount": 10,
+      "functionsCalled": 5,
+      "signals": []
+    },
+    {
+      "module": "feature-payment/5868.js",
+      "functionCount": 5,
+      "functionsCalled": 5,
+      "signals": []
+    },
+    {
+      "module": "feature-payment/6069.js",
+      "functionCount": 5,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "feature-payment/6bb7.js",
+      "functionCount": 6,
+      "functionsCalled": 5,
+      "signals": []
+    },
+    {
+      "module": "feature-payment/7042.js",
+      "functionCount": 9,
+      "functionsCalled": 6,
+      "signals": [
+        "getFingerPrint"
+      ]
+    },
+    {
+      "module": "feature-payment/8ad9.js",
+      "functionCount": 20,
+      "functionsCalled": 15,
+      "signals": []
+    },
+    {
+      "module": "feature-payment/9f14.js",
+      "functionCount": 2,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "feature-payment/da36.js",
+      "functionCount": 17,
+      "functionsCalled": 15,
+      "signals": []
+    },
+    {
+      "module": "feature-payment/pages/contract/index.js",
+      "functionCount": 42,
+      "functionsCalled": 29,
+      "signals": [
+        "nb_fingerprint",
+        "getFingerPrint"
+      ]
+    },
+    {
+      "module": "feature-payment/pages/deductSign/index.js",
+      "functionCount": 16,
+      "functionsCalled": 11,
+      "signals": [
+        "nb_fingerprint",
+        "getFingerPrint"
+      ]
+    },
+    {
+      "module": "login/account-ext/32df.js",
+      "functionCount": 32,
+      "functionsCalled": 8,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/376a.js",
+      "functionCount": 57,
+      "functionsCalled": 7,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/5213.js",
+      "functionCount": 22,
+      "functionsCalled": 6,
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "module": "login/account-ext/7da2.js",
+      "functionCount": 12,
+      "functionsCalled": 6,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/91be.js",
+      "functionCount": 2,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/9cf8.js",
+      "functionCount": 23,
+      "functionsCalled": 12,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/a0e8.js",
+      "functionCount": 10,
+      "functionsCalled": 6,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/a55c.js",
+      "functionCount": 3,
+      "functionsCalled": 3,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/c62a.js",
+      "functionCount": 24,
+      "functionsCalled": 3,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/cde9.js",
+      "functionCount": 99,
+      "functionsCalled": 35,
+      "signals": [
+        "getFingerPrint"
+      ]
+    },
+    {
+      "module": "login/account-ext/de5f.js",
+      "functionCount": 18,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/dfe0.js",
+      "functionCount": 25,
+      "functionsCalled": 20,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/047d.js",
+      "functionCount": 17,
+      "functionsCalled": 8,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/pages/entry/index.js",
+      "functionCount": 34,
+      "functionsCalled": 12,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/37d0.js",
+      "functionCount": 17,
+      "functionsCalled": 4,
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "module": "login/account-ext/77a0.js",
+      "functionCount": 13,
+      "functionsCalled": 2,
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "module": "login/account-ext/9b5c.js",
+      "functionCount": 29,
+      "functionsCalled": 5,
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "module": "login/account-ext/d3b6.js",
+      "functionCount": 27,
+      "functionsCalled": 6,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/pages/empty/index.js",
+      "functionCount": 7,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/pages/guide-change-phone/index.js",
+      "functionCount": 13,
+      "functionsCalled": 6,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/pages/secondary-mobile/index.js",
+      "functionCount": 15,
+      "functionsCalled": 6,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/pages/webview/index.js",
+      "functionCount": 40,
+      "functionsCalled": 12,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/5d95.js",
+      "functionCount": 21,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/7b57.js",
+      "functionCount": 10,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/7c3b.js",
+      "functionCount": 13,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/7c97.js",
+      "functionCount": 9,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/7ff2.js",
+      "functionCount": 14,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/f93d.js",
+      "functionCount": 9,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/fb60.js",
+      "functionCount": 8,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/pages/change-bind-phone/index.js",
+      "functionCount": 32,
+      "functionsCalled": 6,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/8379.js",
+      "functionCount": 5,
+      "functionsCalled": 2,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/ede1.js",
+      "functionCount": 5,
+      "functionsCalled": 2,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/pages/personal-profile/index.js",
+      "functionCount": 31,
+      "functionsCalled": 6,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/b3b0.js",
+      "functionCount": 14,
+      "functionsCalled": 6,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/f356.js",
+      "functionCount": 12,
+      "functionsCalled": 6,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/pages/activate-ok/index.js",
+      "functionCount": 15,
+      "functionsCalled": 6,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/pages/activate/index.js",
+      "functionCount": 13,
+      "functionsCalled": 6,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/pages/bind/index.js",
+      "functionCount": 30,
+      "functionsCalled": 6,
+      "signals": []
+    },
+    {
+      "module": "login/account-ext/pages/confirm-phone/index.js",
+      "functionCount": 13,
+      "functionsCalled": 4,
+      "signals": []
+    }
+  ],
+  "sourceModules": [
+    {
+      "file": "app-service.js",
+      "module": "508f.js",
+      "sha256": "cc445f217829792b54c4b085b16fa317baddd8a714b26729b048a04c592d9152",
+      "signals": []
+    },
+    {
+      "file": "app-service.js",
+      "module": "5095.js",
+      "sha256": "06f19dd13296ba5b2439b6ca262037f3768030471b039da5e78edac83522f446",
+      "signals": []
+    },
+    {
+      "file": "app-service.js",
+      "module": "8328.js",
+      "sha256": "21336043f596bd118c05d220ac63238683ce11709d1635991df40920f76741d9",
+      "signals": []
+    },
+    {
+      "file": "app-service.js",
+      "module": "b07c.js",
+      "sha256": "af397e5d01c9848cec13c5c09cd7f1cfd44ce6dd959bd0a67653335a3ebd84d9",
+      "signals": [
+        "fingerPrintData"
+      ]
+    },
+    {
+      "file": "app-service.js",
+      "module": "b851.js",
+      "sha256": "4ad1344cc444aa9c615dbdc2c5ca18f9d81e036d93dfed08d7c07d0d72d16870",
+      "signals": []
+    },
+    {
+      "file": "app-service.js",
+      "module": "c0f2.js",
+      "sha256": "b8f59488be02b6883bcc9b3d4ff46c38e1d6f0978fe7d1e609097b0c744bdc82",
+      "signals": []
+    },
+    {
+      "file": "app-service.js",
+      "module": "d3d9.js",
+      "sha256": "493910e173fcaaea99f13e97722e1252597cf3bd33bb45fa74aff1ce75953f5e",
+      "signals": [
+        "getFingerPrint"
+      ]
+    },
+    {
+      "file": "app-service.js",
+      "module": "d9d2.js",
+      "sha256": "b6c406c7fa46a55834f97ebee6b307746fc4d4bdf3a17e9a63f164f739ead93c",
+      "signals": []
+    },
+    {
+      "file": "feature-payment/app-service.js",
+      "module": "feature-payment/pages/contract/index.js",
+      "sha256": "c4afa4c185b247b6bc0666ee65784ba58983e3b9dc769c766e9c683ca83c6cf2",
+      "signals": [
+        "getFingerPrint",
+        "nb_fingerprint"
+      ]
+    },
+    {
+      "file": "feature-payment/app-service.js",
+      "module": "feature-payment/pages/deductSign/index.js",
+      "sha256": "5eed043dd0146cb8e52dd6b88c1628784a1ccb825c3933e7850f30da42b21f3d",
+      "signals": [
+        "getFingerPrint",
+        "nb_fingerprint"
+      ]
+    },
+    {
+      "file": "pages/skuDetail/app-service.js",
+      "module": "pages/skuDetail/4717.js",
+      "sha256": "ff6b2e88cef0eb6721221bdc756d2af6ed8858d50c2dd4e1b08958d9fc264aa0",
+      "signals": [
+        "purchase-process",
+        "signPlatform"
+      ]
+    },
+    {
+      "file": "subPackages/comment/app-service.js",
+      "module": "subPackages/comment/4717.js",
+      "sha256": "ff6b2e88cef0eb6721221bdc756d2af6ed8858d50c2dd4e1b08958d9fc264aa0",
+      "signals": [
+        "purchase-process",
+        "signPlatform"
+      ]
+    }
+  ],
+  "eventRegistrations": [
+    {
+      "api": "onNetworkStatusChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onAccelerometerChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onDeviceMotionChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onGyroscopeChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onCompassChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onUserCaptureScreen",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onScreenRecordingStateChanged",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onMemoryWarning",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onKeyboardHeightChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onAppShow",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onAppHide",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onWindowResize",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    }
+  ],
+  "diagnostics": {
+    "nativeProfileProvider": {
+      "scope": "native handler only; bypasses SDK tap gate, not a successful public API call",
+      "errMsg": "getUserProfile:fail real user profile source not configured",
+      "keys": [
+        "errMsg"
+      ]
+    },
+    "missingSources": {
+      "location": false,
+      "wifi": true,
+      "localIPAddress": false
+    },
+    "sensorEnvironment": {
+      "secureContext": true,
+      "deviceMotionEvent": "function",
+      "deviceOrientationEvent": "function"
+    },
+    "eventObservationMs": 20000,
+    "syntheticEventsInjected": false
+  },
+  "steps": [
+    {
+      "phase": "homepage",
+      "route": "pages/index/index",
+      "requestCount": 28,
+      "errors": [],
+      "action": "homepage"
+    },
+    {
+      "action": "navigate original business route",
+      "target": "pages/userCenter/index",
+      "navigation": {
+        "errMsg": "switchTab:ok"
+      },
+      "before": {
+        "phase": "pages/userCenter/index",
+        "route": "pages/userCenter/index",
+        "requestCount": 44,
+        "errors": []
+      },
+      "controlledTouch": true,
+      "after": {
+        "phase": "pages/userCenter/index",
+        "route": "pages/userCenter/index",
+        "requestCount": 46,
+        "errors": []
+      }
+    },
+    {
+      "action": "navigate original business route",
+      "target": "pages/skuDetail/index",
+      "navigation": {
+        "errMsg": "redirectTo:ok"
+      },
+      "before": {
+        "phase": "pages/skuDetail/index",
+        "route": "pages/skuDetail/index",
+        "requestCount": 60,
+        "errors": []
+      },
+      "controlledTouch": true,
+      "after": {
+        "phase": "pages/skuDetail/index",
+        "route": "pages/skuDetail/index",
+        "requestCount": 61,
+        "errors": []
+      }
+    },
+    {
+      "action": "navigate original business route",
+      "target": "subPackages/comment/pages/list/index",
+      "navigation": {
+        "errMsg": "redirectTo:ok"
+      },
+      "before": {
+        "phase": "subPackages/comment/pages/list/index",
+        "route": "subPackages/comment/pages/list/index",
+        "requestCount": 74,
+        "errors": []
+      },
+      "controlledTouch": true,
+      "after": {
+        "phase": "subPackages/comment/pages/list/index",
+        "route": "subPackages/comment/pages/list/index",
+        "requestCount": 76,
+        "errors": []
+      }
+    },
+    {
+      "action": "navigate original business route",
+      "target": "feature-payment/pages/contract/index?deductType=3",
+      "navigation": {
+        "errMsg": "redirectTo:ok"
+      },
+      "before": {
+        "phase": "feature-payment/pages/contract/index?deductType=3",
+        "route": "feature-payment/pages/contract/index",
+        "requestCount": 80,
+        "errors": []
+      },
+      "commonParams": {
+        "keys": [
+          "source",
+          "token",
+          "userid",
+          "openid",
+          "app_id",
+          "nb_appversion",
+          "nb_os",
+          "nb_uuid",
+          "nb_location",
+          "nb_ci",
+          "pay_success_url",
+          "nb_version",
+          "sdkVersion",
+          "tradeno",
+          "from",
+          "wxSDKVersion",
+          "outer_business_data"
+        ],
+        "nb_fingerprint": {
+          "type": "undefined",
+          "nonEmpty": false
+        }
+      },
+      "controlledTouch": true,
+      "after": {
+        "phase": "feature-payment/pages/contract/index?deductType=3",
+        "route": "feature-payment/pages/contract/index",
+        "requestCount": 81,
+        "errors": []
+      }
+    },
+    {
+      "action": "navigate original business route",
+      "target": "feature-payment/pages/deductSign/index",
+      "navigation": {
+        "errMsg": "redirectTo:ok"
+      },
+      "before": {
+        "phase": "feature-payment/pages/deductSign/index",
+        "route": "feature-payment/pages/deductSign/index",
+        "requestCount": 82,
+        "errors": []
+      },
+      "commonParams": {
+        "keys": [
+          "source",
+          "token",
+          "userid",
+          "openid",
+          "app_id",
+          "nb_appversion",
+          "nb_os",
+          "nb_uuid",
+          "nb_location",
+          "nb_ci",
+          "pay_success_url",
+          "nb_version",
+          "sdkVersion",
+          "tradeno",
+          "from",
+          "wxSDKVersion",
+          "outer_business_data"
+        ],
+        "nb_fingerprint": {
+          "type": "undefined",
+          "nonEmpty": false
+        }
+      },
+      "controlledTouch": true,
+      "after": {
+        "phase": "feature-payment/pages/deductSign/index",
+        "route": "feature-payment/pages/deductSign/index",
+        "requestCount": 82,
+        "errors": []
+      }
+    },
+    {
+      "action": "navigate original business route",
+      "target": "subPackages/location/pages/locationEdit/index",
+      "navigation": {
+        "errMsg": "redirectTo:ok"
+      },
+      "before": {
+        "phase": "subPackages/location/pages/locationEdit/index",
+        "route": "login/account-ext/pages/entry/index",
+        "requestCount": 92,
+        "errors": []
+      },
+      "controlledTouch": true,
+      "after": {
+        "phase": "subPackages/location/pages/locationEdit/index",
+        "route": "login/account-ext/pages/entry/index",
+        "requestCount": 95,
+        "errors": []
+      }
+    }
+  ],
+  "events": {
+    "homepage:onAppRoute": 1,
+    "homepage:onRequestTaskStateChange": 38,
+    "homepage:onLoadSubPackageTaskStateChange": 14,
+    "homepage:onAppRouteDone": 1,
+    "pages/userCenter/index:onRequestTaskStateChange": 52,
+    "pages/userCenter/index:onAppRoute": 1,
+    "pages/userCenter/index:onAppRouteDone": 1,
+    "pages/userCenter/index:onLoadSubPackageTaskStateChange": 8,
+    "pages/skuDetail/index:onRequestTaskStateChange": 32,
+    "pages/skuDetail/index:onAppRoute": 1,
+    "pages/skuDetail/index:onViewDidResize": 1,
+    "pages/skuDetail/index:onKeyboardHeightChange": 1,
+    "pages/skuDetail/index:onAppRouteDone": 1,
+    "pages/skuDetail/index:onLoadSubPackageTaskStateChange": 2,
+    "subPackages/comment/pages/list/index:onAppRoute": 1,
+    "subPackages/comment/pages/list/index:onAppRouteDone": 1,
+    "subPackages/comment/pages/list/index:onRequestTaskStateChange": 28,
+    "feature-payment/pages/contract/index?deductType=3:onAppRoute": 1,
+    "feature-payment/pages/contract/index?deductType=3:onRequestTaskStateChange": 10,
+    "feature-payment/pages/contract/index?deductType=3:onAppRouteDone": 1,
+    "feature-payment/pages/deductSign/index:onRequestTaskStateChange": 4,
+    "feature-payment/pages/deductSign/index:onAppRoute": 1,
+    "feature-payment/pages/deductSign/index:onAppRouteDone": 1,
+    "subPackages/location/pages/locationEdit/index:onAppRoute": 2,
+    "subPackages/location/pages/locationEdit/index:onAppRouteDone": 2,
+    "subPackages/location/pages/locationEdit/index:onRequestTaskStateChange": 24,
+    "subPackages/location/pages/locationEdit/index:onViewDidResize": 1,
+    "subPackages/location/pages/locationEdit/index:onKeyboardHeightChange": 1,
+    "controlled-original-member-sign-construction:onRequestTaskStateChange": 10
+  },
+  "nonEmptyRequestFieldOccurrences": {
+    "mtgsig": 17,
+    "fingerprint": 3,
+    "fingerPrintData": 2,
+    "oneid_mini_program": 11,
+    "oneid_platform": 11,
+    "oneid_sdk_version": 11,
+    "oneid_wechat_localid": 11,
+    "oneid_backfill": 11,
+    "oneid_iswxid": 11,
+    "pageId": 15,
+    "__reqTraceID": 13,
+    "longitude": 22,
+    "latitude": 22,
+    "traceids": 15,
+    "signPlatform": 2
+  },
+  "countsAreBoundedObservation": true,
+  "nativeCallSampleCount": 1048,
+  "nativeCallSampleCap": 10000,
+  "nativeCountsTruncated": false,
+  "consumerBreakpoints": [
+    {
+      "kind": "member-sign",
+      "phase": "controlled-original-member-sign-construction",
+      "fields": [
+        {
+          "name": "cardId",
+          "type": "string",
+          "nonEmpty": true,
+          "length": 17
+        },
+        {
+          "name": "poiId",
+          "type": "object",
+          "nonEmpty": false
+        },
+        {
+          "name": "app",
+          "type": "string",
+          "nonEmpty": true,
+          "length": 5
+        },
+        {
+          "name": "buyScene",
+          "type": "number",
+          "nonEmpty": true,
+          "value": 3
+        },
+        {
+          "name": "signPlatform",
+          "type": "string",
+          "nonEmpty": true,
+          "length": 6,
+          "value": "iphone"
+        },
+        {
+          "name": "longitude",
+          "type": "number",
+          "nonEmpty": true,
+          "value": 114.4847287639408
+        },
+        {
+          "name": "latitude",
+          "type": "number",
+          "nonEmpty": true,
+          "value": 38.042117573820754
+        },
+        {
+          "name": "fingerprint",
+          "type": "string",
+          "nonEmpty": true,
+          "length": 41
+        }
+      ],
+      "evaluationFailed": false
+    },
+    {
+      "kind": "member-sign",
+      "phase": "controlled-original-member-sign-construction",
+      "fields": [
+        {
+          "name": "cardId",
+          "type": "string",
+          "nonEmpty": true,
+          "length": 17
+        },
+        {
+          "name": "poiId",
+          "type": "object",
+          "nonEmpty": false
+        },
+        {
+          "name": "app",
+          "type": "string",
+          "nonEmpty": true,
+          "length": 5
+        },
+        {
+          "name": "buyScene",
+          "type": "number",
+          "nonEmpty": true,
+          "value": 3
+        },
+        {
+          "name": "signPlatform",
+          "type": "string",
+          "nonEmpty": true,
+          "length": 6,
+          "value": "iphone"
+        },
+        {
+          "name": "longitude",
+          "type": "number",
+          "nonEmpty": true,
+          "value": 114.4847287639408
+        },
+        {
+          "name": "latitude",
+          "type": "number",
+          "nonEmpty": true,
+          "value": 38.042117573820754
+        },
+        {
+          "name": "fingerprint",
+          "type": "string",
+          "nonEmpty": true,
+          "length": 41
+        }
+      ],
+      "evaluationFailed": false
+    }
+  ],
+  "memberConsumerDryRuns": [
+    {
+      "module": "pages/skuDetail/4717.js",
+      "outcome": "rejected",
+      "message": "数据加载失败"
+    },
+    {
+      "module": "subPackages/comment/4717.js",
+      "outcome": "rejected",
+      "message": "数据加载失败"
+    }
+  ],
+  "guardedRequests": [
+    {
+      "phase": "feature-payment/pages/contract/index?deductType=3",
+      "pattern": "**/api/wallet/nopass/**"
+    },
+    {
+      "phase": "feature-payment/pages/deductSign/index",
+      "pattern": "**/cashier/directpay**"
+    },
+    {
+      "phase": "controlled-original-member-sign-construction",
+      "pattern": "**/mallmember/member/autopay/purchase-process**"
+    },
+    {
+      "phase": "controlled-original-member-sign-construction",
+      "pattern": "**/mallmember/member/autopay/purchase-process**"
+    }
+  ],
+  "serializerInputs": [],
+  "observerErrors": [],
+  "applicationResponseStatusCounts": [
+    {
+      "status": 200,
+      "application": {},
+      "count": 47
+    },
+    {
+      "status": 200,
+      "application": {
+        "code": 0
+      },
+      "count": 32
+    },
+    {
+      "status": 200,
+      "application": {
+        "code": 200
+      },
+      "count": 1
+    },
+    {
+      "status": 200,
+      "application": {
+        "status": 200
+      },
+      "count": 9
+    },
+    {
+      "status": 403,
+      "application": {},
+      "count": 4
+    },
+    {
+      "status": 599,
+      "application": {},
+      "count": 4
+    },
+    {
+      "status": 200,
+      "application": {
+        "code": 5
+      },
+      "count": 2
+    }
+  ]
+}

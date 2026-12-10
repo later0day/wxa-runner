@@ -151,6 +151,10 @@ export class Host implements HostApi {
   }
 
   async start(target: LaunchTarget) {
+    // App.onLaunch and fingerprint collectors can read geometry before the first
+    // PageView exists. Resolve its chrome first, using the same rules as activate.
+    this.shell.setNavigation(this.navigationFor(target.path));
+    this.shell.renderTabBar(this.tabPaths.has(target.path) ? target.path : null);
     const frame = document.createElement('iframe');
     frame.name = 'wxa-appservice';
     frame.style.display = 'none';

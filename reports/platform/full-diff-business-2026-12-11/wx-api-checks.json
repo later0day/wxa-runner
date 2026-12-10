@@ -1,0 +1,4205 @@
+{
+  "jd": [
+    {
+      "api": "getSystemInfoSync",
+      "reportListed": true,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo": 90
+      },
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "getAppBaseInfo",
+              "line": 913,
+              "column": 41740
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "(anonymous)",
+              "line": 913,
+              "column": 52208
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "t",
+              "line": 913,
+              "column": 49635
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "(anonymous)",
+              "line": 913,
+              "column": 49995
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "pTcnN",
+              "line": 913,
+              "column": 61403
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "getDeviceInfo",
+              "line": 913,
+              "column": 41530
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "(anonymous)",
+              "line": 913,
+              "column": 52208
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "t",
+              "line": 913,
+              "column": 49635
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "(anonymous)",
+              "line": 913,
+              "column": 49995
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "pTcnN",
+              "line": 913,
+              "column": 61403
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "getAppBaseInfo",
+              "line": 913,
+              "column": 41740
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "(anonymous)",
+              "line": 913,
+              "column": 52208
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "t",
+              "line": 913,
+              "column": 49635
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "(anonymous)",
+              "line": 913,
+              "column": 49995
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "FgWrz",
+              "line": 913,
+              "column": 58393
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getDeviceInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo:deviceInfo": 5
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getWindowInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo:windowInfo": 3
+      },
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "pages/common-js-lib/hourly_order/hourly_order.js",
+              "function": "r",
+              "line": 148,
+              "column": 146
+            },
+            {
+              "module": "pages/common-js-lib/hourly_order/hourly_order.js",
+              "function": "l",
+              "line": 148,
+              "column": 1635
+            },
+            {
+              "module": "pages/common-js-lib/hourly_order/hourly_order.js",
+              "function": "value",
+              "line": 148,
+              "column": 3375
+            },
+            {
+              "module": "pages/index/top-tab/index.js",
+              "function": "(anonymous)",
+              "line": 1073,
+              "column": 6533
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "getAppBaseInfo",
+              "line": 913,
+              "column": 41740
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "(anonymous)",
+              "line": 913,
+              "column": 52208
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "t",
+              "line": 913,
+              "column": 49635
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "(anonymous)",
+              "line": 913,
+              "column": 49995
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "pTcnN",
+              "line": 913,
+              "column": 61403
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "getDeviceInfo",
+              "line": 913,
+              "column": 41530
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "(anonymous)",
+              "line": 913,
+              "column": 52208
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "t",
+              "line": 913,
+              "column": 49635
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "(anonymous)",
+              "line": 913,
+              "column": 49995
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "pTcnN",
+              "line": 913,
+              "column": 61403
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getAppBaseInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo:appBaseInfo": 5
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getAppAuthorizeSetting",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getSystemSetting",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getBatteryInfoSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getStorageInfoSync",
+      "reportListed": true,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {
+        "getStorageInfo": 5
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getLaunchOptionsSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getEnterOptionsSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getAccountInfoSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getSystemInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo": 90
+      },
+      "publicBusinessSamples": [
+        {
+          "phase": "pages/search_taro/pages/searchMiddle/index",
+          "callers": [
+            {
+              "module": "pages/search_taro/taro.js",
+              "function": "(anonymous)",
+              "line": 12285,
+              "column": 16303
+            },
+            {
+              "module": "pages/search_taro/taro.js",
+              "function": "e.<computed>",
+              "line": 12285,
+              "column": 15857
+            },
+            {
+              "module": "pages/search_taro/vendors.js",
+              "function": "(anonymous)",
+              "line": 12287,
+              "column": 65113
+            },
+            {
+              "module": "pages/search_taro/vendors.js",
+              "function": "n",
+              "line": 12287,
+              "column": 196606
+            },
+            {
+              "module": "pages/search_taro/vendors.js",
+              "function": "(anonymous)",
+              "line": 12287,
+              "column": 197693
+            }
+          ]
+        },
+        {
+          "phase": "pages/search_taro/pages/searchMiddle/index",
+          "callers": [
+            {
+              "module": "pages/search_entry/taro.js",
+              "function": "(anonymous)",
+              "line": 19,
+              "column": 12282
+            },
+            {
+              "module": "pages/search_entry/taro.js",
+              "function": "e.<computed>",
+              "line": 19,
+              "column": 11836
+            },
+            {
+              "module": "pages/search_entry/vendors.js",
+              "function": "(anonymous)",
+              "line": 21,
+              "column": 58329
+            },
+            {
+              "module": "pages/search_entry/vendors.js",
+              "function": "t",
+              "line": 21,
+              "column": 190804
+            },
+            {
+              "module": "pages/search_entry/vendors.js",
+              "function": "(anonymous)",
+              "line": 21,
+              "column": 191891
+            }
+          ]
+        },
+        {
+          "phase": "pages/search_taro/pages/searchMiddle/index",
+          "callers": [
+            {
+              "module": "pages/search_entry/taro.js",
+              "function": "(anonymous)",
+              "line": 19,
+              "column": 12282
+            },
+            {
+              "module": "pages/search_entry/taro.js",
+              "function": "e.<computed>",
+              "line": 19,
+              "column": 11836
+            },
+            {
+              "module": "pages/search_entry/vendors.js",
+              "function": "(anonymous)",
+              "line": 21,
+              "column": 58329
+            },
+            {
+              "module": "pages/search_entry/vendors.js",
+              "function": "t",
+              "line": 21,
+              "column": 190804
+            },
+            {
+              "module": "pages/search_entry/vendors.js",
+              "function": "(anonymous)",
+              "line": 21,
+              "column": 191891
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getSystemInfoAsync",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo": 90
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getNetworkType",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getNetworkType": 14
+      },
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "api/Ptag/v.js",
+              "function": "(anonymous)",
+              "line": 471,
+              "column": 1629
+            },
+            {
+              "module": "libs/promise.min.js",
+              "function": "s",
+              "line": 737,
+              "column": 1607
+            },
+            {
+              "module": "libs/promise.min.js",
+              "function": "r",
+              "line": 737,
+              "column": 531
+            },
+            {
+              "module": "api/Ptag/v.js",
+              "function": "exports.initAppReport",
+              "line": 471,
+              "column": 1598
+            },
+            {
+              "module": "api/Ptag/Pv_utils.js",
+              "function": "value",
+              "line": 445,
+              "column": 1027
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "pages/jdwebm/miniprogram_npm/@mfe/mini-jdwebm/index.js",
+              "function": "(anonymous)",
+              "line": 50,
+              "column": 14310
+            },
+            {
+              "module": "pages/jdwebm/miniprogram_npm/@mfe/mini-jdwebm/index.js",
+              "function": "y",
+              "line": 50,
+              "column": 13500
+            },
+            {
+              "module": "pages/jdwebm/miniprogram_npm/@mfe/mini-jdwebm/index.js",
+              "function": "(anonymous)",
+              "line": 50,
+              "column": 14667
+            },
+            {
+              "module": "pages/jdwebm/miniprogram_npm/@mfe/mini-jdwebm/index.js",
+              "function": "p",
+              "line": 50,
+              "column": 14644
+            },
+            {
+              "module": "pages/jdwebm/miniprogram_npm/@mfe/mini-jdwebm/index.js",
+              "function": "u",
+              "line": 50,
+              "column": 22941
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "pages/jdwebm/miniprogram_npm/@mfe/mini-jdwebm/index.js",
+              "function": "(anonymous)",
+              "line": 50,
+              "column": 17811
+            },
+            {
+              "module": "pages/jdwebm/miniprogram_npm/@mfe/mini-jdwebm/index.js",
+              "function": "p",
+              "line": 50,
+              "column": 17664
+            },
+            {
+              "module": "pages/jdwebm/miniprogram_npm/@mfe/mini-jdwebm/index.js",
+              "function": "u",
+              "line": 50,
+              "column": 22941
+            },
+            {
+              "module": "pages/jdwebm/miniprogram_npm/@mfe/mini-jdwebm/index.js",
+              "function": "s",
+              "line": 50,
+              "column": 24033
+            },
+            {
+              "module": "pages/jdwebm/miniprogram_npm/@mfe/mini-jdwebm/index.js",
+              "function": "(anonymous)",
+              "line": 50,
+              "column": 24286
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getBatteryInfo",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getScreenBrightness",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getScreenBrightness": 1
+      },
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "getAppBaseInfo",
+              "line": 913,
+              "column": 41740
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "(anonymous)",
+              "line": 913,
+              "column": 52208
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "t",
+              "line": 913,
+              "column": 49635
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "(anonymous)",
+              "line": 913,
+              "column": 49995
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "FgWrz",
+              "line": 913,
+              "column": 58393
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "getDeviceInfo",
+              "line": 913,
+              "column": 41530
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "(anonymous)",
+              "line": 913,
+              "column": 52208
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "t",
+              "line": 913,
+              "column": 49635
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "(anonymous)",
+              "line": 913,
+              "column": 49995
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "FgWrz",
+              "line": 913,
+              "column": 58393
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "app.js",
+              "function": "isAgentEnv",
+              "line": 995,
+              "column": 2254
+            },
+            {
+              "module": "miniprogram_npm/@mfe/mini-interceptor/dist/index.js",
+              "function": "l",
+              "line": 915,
+              "column": 2712
+            },
+            {
+              "module": "miniprogram_npm/@mfe/mini-interceptor/dist/index.js",
+              "function": "value",
+              "line": 915,
+              "column": 8441
+            },
+            {
+              "module": "common/request/http.js",
+              "function": "value",
+              "line": 607,
+              "column": 998
+            },
+            {
+              "module": "libs/async.min.js",
+              "function": "(anonymous)",
+              "line": 733,
+              "column": 12502
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getRendererUserAgent",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startWifi",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startWifi:fail not supported in browser runtime: Wi-Fi details not configured"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getConnectedWifi",
+      "reportListed": true,
+      "probe": {
+        "outcome": "fail",
+        "error": "getConnectedWifi:fail Wi-Fi not initialized; call startWifi first"
+      },
+      "nativeBusinessEvidence": {
+        "getConnectedWifi": 1
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopWifi",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getLocalIPAddress",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getLocation",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getLocation": 1
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "checkIsOpenAccessibility",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "checkIsOpenAccessibility:fail not supported in browser runtime: accessibility state not configured"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getDeviceBenchmarkInfo",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getScreenRecordingState",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getRiskControlFingerprint",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "getRiskControlFingerprint:fail not supported in browser runtime"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getUserProfile",
+      "reportListed": true,
+      "probe": {
+        "outcome": "fail",
+        "error": "getUserProfile:fail can only be invoked by user TAP gesture."
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "checkSession",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "checkSession:fail 发布包预览尚未建立登录会话"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "checkIsSupportSoterAuthentication",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "checkIsSoterEnrolledInDevice",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "checkIsSoterEnrolledInDevice:fail not supported in browser runtime"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startSoterAuthentication",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startSoterAuthentication:fail not supported in browser runtime"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startAccelerometer",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startAccelerometer:fail not supported in browser runtime: no sensor samples"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startGyroscope",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startGyroscope:fail not supported in browser runtime: no sensor samples"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startCompass",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startCompass:fail not supported in browser runtime: no sensor samples"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startDeviceMotionListening",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startDeviceMotionListening:fail not supported in browser runtime: no sensor samples"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopAccelerometer",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopGyroscope",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopCompass",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopDeviceMotionListening",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "onNetworkStatusChange",
+      "reportListed": true,
+      "probe": {
+        "outcome": "delivered-offline-and-online"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    },
+    {
+      "api": "setClipboardData",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    },
+    {
+      "api": "getStorageSync",
+      "reportListed": true,
+      "probe": {
+        "outcome": "roundtrip-matched"
+      },
+      "nativeBusinessEvidence": {
+        "getStorageSync": 362
+      },
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "miniprogram_npm/@mfe/mini-interceptor/dist/index.js",
+              "function": "value",
+              "line": 915,
+              "column": 8458
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "(anonymous)",
+              "line": 913,
+              "column": 59421
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "(anonymous)",
+              "line": 913,
+              "column": 59230
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "value",
+              "line": 913,
+              "column": 59736
+            },
+            {
+              "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+              "function": "value",
+              "line": 913,
+              "column": 56507
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "api/JDReport/weixinAppReport.js",
+              "function": "p",
+              "line": 439,
+              "column": 5535
+            },
+            {
+              "module": "api/JDReport/weixinAppReport.js",
+              "function": "i",
+              "line": 439,
+              "column": 1191
+            },
+            {
+              "module": "api/JDReport/weixinAppReport.js",
+              "function": "(anonymous)",
+              "line": 439,
+              "column": 11636
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "miniprogram_npm/@mfe/mini-interceptor/dist/index.js",
+              "function": "value",
+              "line": 915,
+              "column": 8458
+            },
+            {
+              "module": "pages/union/core/libs/apm.mini.js",
+              "function": "(anonymous)",
+              "line": 173,
+              "column": 13606
+            },
+            {
+              "module": "pages/union/core/libs/apm.mini.js",
+              "function": "value",
+              "line": 173,
+              "column": 13577
+            },
+            {
+              "module": "pages/union/core/libs/apm.mini.js",
+              "function": "(anonymous)",
+              "line": 173,
+              "column": 58185
+            },
+            {
+              "module": "pages/union/core/libs/apm.mini.js",
+              "function": "n",
+              "line": 173,
+              "column": 3423
+            }
+          ]
+        }
+      ],
+      "attach": "attached"
+    },
+    {
+      "api": "setStorageSync",
+      "reportListed": true,
+      "probe": {
+        "outcome": "roundtrip-matched"
+      },
+      "nativeBusinessEvidence": {
+        "setStorageSync": 84
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    },
+    {
+      "api": "onMemoryWarning",
+      "reportListed": true,
+      "probe": {
+        "outcome": "registered-only"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    },
+    {
+      "api": "createOffscreenCanvas",
+      "reportListed": true,
+      "probe": {
+        "outcome": "pixel-matched"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    }
+  ],
+  "pdd": [
+    {
+      "api": "getSystemInfoSync",
+      "reportListed": true,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo": 34
+      },
+      "publicBusinessSamples": [],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getDeviceInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo:deviceInfo": 2
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getWindowInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo:windowInfo": 3
+      },
+      "publicBusinessSamples": [],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getAppBaseInfo",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getAppAuthorizeSetting",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getSystemSetting",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getBatteryInfoSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getStorageInfoSync",
+      "reportListed": true,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {
+        "getStorageInfo": 1
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getLaunchOptionsSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getEnterOptionsSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getAccountInfoSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getSystemInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo": 34
+      },
+      "publicBusinessSamples": [],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getSystemInfoAsync",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo": 34
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getNetworkType",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getNetworkType": 5
+      },
+      "publicBusinessSamples": [],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getBatteryInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getBatteryInfo": 3
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getScreenBrightness",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getScreenBrightness": 4
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getRendererUserAgent",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startWifi",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startWifi:fail not supported in browser runtime: Wi-Fi details not configured"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getConnectedWifi",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "getConnectedWifi:fail Wi-Fi not initialized; call startWifi first"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopWifi",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getLocalIPAddress",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getLocalIPAddress": 1
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getLocation",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "checkIsOpenAccessibility",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "checkIsOpenAccessibility:fail not supported in browser runtime: accessibility state not configured"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getDeviceBenchmarkInfo",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getScreenRecordingState",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getScreenRecordingState": 1
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getRiskControlFingerprint",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "getRiskControlFingerprint:fail not supported in browser runtime"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getUserProfile",
+      "reportListed": true,
+      "probe": {
+        "outcome": "fail",
+        "error": "getUserProfile:fail can only be invoked by user TAP gesture."
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "checkSession",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "checkSession:fail 发布包预览尚未建立登录会话"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "checkIsSupportSoterAuthentication",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "checkIsSoterEnrolledInDevice",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "checkIsSoterEnrolledInDevice:fail not supported in browser runtime"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startSoterAuthentication",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startSoterAuthentication:fail not supported in browser runtime"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startAccelerometer",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startAccelerometer:fail not supported in browser runtime: no sensor samples"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startGyroscope",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startGyroscope:fail not supported in browser runtime: no sensor samples"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startCompass",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startCompass:fail not supported in browser runtime: no sensor samples"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startDeviceMotionListening",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startDeviceMotionListening:fail not supported in browser runtime: no sensor samples"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopAccelerometer",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopGyroscope",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopCompass",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopDeviceMotionListening",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "onNetworkStatusChange",
+      "reportListed": true,
+      "probe": {
+        "outcome": "delivered-offline-and-online"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    },
+    {
+      "api": "onUserCaptureScreen",
+      "reportListed": true,
+      "probe": {
+        "outcome": "registered-only"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    },
+    {
+      "api": "onScreenRecordingStateChanged",
+      "reportListed": true,
+      "probe": {
+        "outcome": "registered-only"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    },
+    {
+      "api": "getClipboardData",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    },
+    {
+      "api": "setClipboardData",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    },
+    {
+      "api": "getStorageSync",
+      "reportListed": true,
+      "probe": {
+        "outcome": "roundtrip-matched"
+      },
+      "nativeBusinessEvidence": {
+        "getStorageSync": 51
+      },
+      "publicBusinessSamples": [],
+      "attach": "attached"
+    },
+    {
+      "api": "setStorageSync",
+      "reportListed": true,
+      "probe": {
+        "outcome": "roundtrip-matched"
+      },
+      "nativeBusinessEvidence": {
+        "setStorageSync": 3
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    },
+    {
+      "api": "setKeepScreenOn",
+      "reportListed": true,
+      "probe": {
+        "outcome": "acquired-and-released"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    },
+    {
+      "api": "onMemoryWarning",
+      "reportListed": true,
+      "probe": {
+        "outcome": "registered-only"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    },
+    {
+      "api": "createOffscreenCanvas",
+      "reportListed": true,
+      "probe": {
+        "outcome": "pixel-matched"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    }
+  ],
+  "meituan": [
+    {
+      "api": "getSystemInfoSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getDeviceInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo:deviceInfo": 5
+      },
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "npm/@mtfe/wx-proxy-api/dist/esm/index.js",
+              "function": "value",
+              "line": 2018,
+              "column": 1621
+            },
+            {
+              "module": "utils/util.js",
+              "function": "exports.isIphoneX",
+              "line": 2696,
+              "column": 16673
+            },
+            {
+              "module": "mt/components/food/intelli-order-entrance/intelli-order-entrance.js",
+              "function": "define.isPage",
+              "line": 2704,
+              "column": 828
+            },
+            {
+              "module": "mt/components/food/intelli-order-entrance/intelli-order-entrance.js",
+              "function": "(anonymous)",
+              "line": 2705,
+              "column": 138
+            },
+            {
+              "module": "mt/components/food/intelli-order-entrance/intelli-order-entrance.js",
+              "function": "(anonymous)",
+              "line": 2705,
+              "column": 118
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "npm/@mtfe/wx-proxy-api/dist/esm/index.js",
+              "function": "value",
+              "line": 2018,
+              "column": 1621
+            },
+            {
+              "module": "utils/util.js",
+              "function": "exports.isIphoneX",
+              "line": 2696,
+              "column": 16673
+            },
+            {
+              "module": "mt/components/food/poi-bottom-tabs/poi-bottom-tabs.js",
+              "function": "define.isPage",
+              "line": 3171,
+              "column": 1497
+            },
+            {
+              "module": "mt/components/food/poi-bottom-tabs/poi-bottom-tabs.js",
+              "function": "(anonymous)",
+              "line": 3172,
+              "column": 124
+            },
+            {
+              "module": "mt/components/food/poi-bottom-tabs/poi-bottom-tabs.js",
+              "function": "(anonymous)",
+              "line": 3172,
+              "column": 104
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "npm/@mtfe/wx-proxy-api/dist/esm/index.js",
+              "function": "value",
+              "line": 2018,
+              "column": 1621
+            },
+            {
+              "module": "utils/util.js",
+              "function": "exports.isIphoneX",
+              "line": 2696,
+              "column": 16673
+            },
+            {
+              "module": "mt/components/product-bottom-bar/index.js",
+              "function": "define.isPage",
+              "line": 6244,
+              "column": 475
+            },
+            {
+              "module": "mt/components/product-bottom-bar/index.js",
+              "function": "(anonymous)",
+              "line": 6245,
+              "column": 112
+            },
+            {
+              "module": "mt/components/product-bottom-bar/index.js",
+              "function": "(anonymous)",
+              "line": 6245,
+              "column": 92
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getWindowInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo:windowInfo": 3
+      },
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "npm/@mtfe/wx-proxy-api/dist/esm/index.js",
+              "function": "value",
+              "line": 2018,
+              "column": 1621
+            },
+            {
+              "module": "utils/util.js",
+              "function": "exports.isIphoneX",
+              "line": 2696,
+              "column": 16673
+            },
+            {
+              "module": "mt/components/food/intelli-order-entrance/intelli-order-entrance.js",
+              "function": "define.isPage",
+              "line": 2704,
+              "column": 828
+            },
+            {
+              "module": "mt/components/food/intelli-order-entrance/intelli-order-entrance.js",
+              "function": "(anonymous)",
+              "line": 2705,
+              "column": 138
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "npm/@mtfe/wx-proxy-api/dist/esm/index.js",
+              "function": "value",
+              "line": 2018,
+              "column": 1621
+            },
+            {
+              "module": "utils/util.js",
+              "function": "exports.isIphoneX",
+              "line": 2696,
+              "column": 16673
+            },
+            {
+              "module": "mt/components/food/poi-bottom-tabs/poi-bottom-tabs.js",
+              "function": "define.isPage",
+              "line": 3171,
+              "column": 1497
+            },
+            {
+              "module": "mt/components/food/poi-bottom-tabs/poi-bottom-tabs.js",
+              "function": "(anonymous)",
+              "line": 3172,
+              "column": 124
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "npm/@mtfe/wx-proxy-api/dist/esm/index.js",
+              "function": "value",
+              "line": 2018,
+              "column": 1621
+            },
+            {
+              "module": "utils/util.js",
+              "function": "exports.isIphoneX",
+              "line": 2696,
+              "column": 16673
+            },
+            {
+              "module": "mt/components/product-bottom-bar/index.js",
+              "function": "define.isPage",
+              "line": 6244,
+              "column": 475
+            },
+            {
+              "module": "mt/components/product-bottom-bar/index.js",
+              "function": "(anonymous)",
+              "line": 6245,
+              "column": 112
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getAppBaseInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo:appBaseInfo": 2
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getAppAuthorizeSetting",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getSystemSetting",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getBatteryInfoSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getStorageInfoSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getLaunchOptionsSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getEnterOptionsSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "(anonymous)",
+              "line": 1700,
+              "column": 1353
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "i",
+              "line": 1700,
+              "column": 1316
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "(anonymous)",
+              "line": 1700,
+              "column": 217
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "exports.getEnv",
+              "line": 1700,
+              "column": 116
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/npm/@bike/fe-mp-ble/dist/index.js",
+              "function": "define.isPage",
+              "line": 1686,
+              "column": 2131
+            },
+            {
+              "module": "mobike/utils/sdk.js",
+              "function": "define.isPage",
+              "line": 1918,
+              "column": 464
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/npm/@bike/fe-mp-ble/dist/index.js",
+              "function": "b",
+              "line": 1686,
+              "column": 3279
+            },
+            {
+              "module": "mobike/npm/@bike/fe-mp-ble/dist/index.js",
+              "function": "value",
+              "line": 1686,
+              "column": 4793
+            },
+            {
+              "module": "mobike/npm/@bike/fe-mp-ble/dist/index.js",
+              "function": "value",
+              "line": 1686,
+              "column": 4146
+            },
+            {
+              "module": "mobike/npm/@bike/fe-mp-ble/dist/index.js",
+              "function": "e",
+              "line": 1686,
+              "column": 3997
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getAccountInfoSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getSystemInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo": 112
+      },
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "(anonymous)",
+              "line": 1700,
+              "column": 1353
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "i",
+              "line": 1700,
+              "column": 1316
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "(anonymous)",
+              "line": 1700,
+              "column": 217
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "exports.getEnv",
+              "line": 1700,
+              "column": 116
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "(anonymous)",
+              "line": 1700,
+              "column": 1353
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "i",
+              "line": 1700,
+              "column": 1316
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "(anonymous)",
+              "line": 1700,
+              "column": 217
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "exports.getEnv",
+              "line": 1700,
+              "column": 116
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "(anonymous)",
+              "line": 1744,
+              "column": 39917
+            },
+            {
+              "module": "mobike/npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "getSessionId",
+              "line": 1744,
+              "column": 40130
+            },
+            {
+              "module": "mobike/npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "ue",
+              "line": 1744,
+              "column": 37761
+            },
+            {
+              "module": "mobike/npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "(anonymous)",
+              "line": 1744,
+              "column": 65702
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getSystemInfoAsync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getNetworkType",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getNetworkType": 58
+      },
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "npm/@mtfe/wx-proxy-api/dist/esm/index.js",
+              "function": "value",
+              "line": 2018,
+              "column": 1621
+            },
+            {
+              "module": "waimai-mt/npm/analytics/wechat-sdk3_17_6/lib/index.js",
+              "function": "(anonymous)",
+              "line": 6376,
+              "column": 16805
+            },
+            {
+              "module": "waimai-mt/npm/promise-polyfill6_0_2/promise.js",
+              "function": "s",
+              "line": 6430,
+              "column": 1402
+            },
+            {
+              "module": "waimai-mt/npm/promise-polyfill6_0_2/promise.js",
+              "function": "i",
+              "line": 6430,
+              "column": 340
+            },
+            {
+              "module": "waimai-mt/npm/analytics/wechat-sdk3_17_6/lib/index.js",
+              "function": "(anonymous)",
+              "line": 6376,
+              "column": 16540
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "i",
+              "line": 2016,
+              "column": 69965
+            },
+            {
+              "module": "npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "n",
+              "line": 2016,
+              "column": 42812
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "(anonymous)",
+              "line": 1700,
+              "column": 1160
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "c",
+              "line": 1700,
+              "column": 974
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "(anonymous)",
+              "line": 1700,
+              "column": 213
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "exports.getEnv",
+              "line": 1700,
+              "column": 116
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getBatteryInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getBatteryInfo": 2
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getScreenBrightness",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getRendererUserAgent",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startWifi",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startWifi:fail not supported in browser runtime: Wi-Fi details not configured"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getConnectedWifi",
+      "reportListed": true,
+      "probe": {
+        "outcome": "fail",
+        "error": "getConnectedWifi:fail Wi-Fi not initialized; call startWifi first"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "npm/@mtfe/weapp-api-systeminfo/dist/esm/index.js",
+              "function": "(anonymous)",
+              "line": 1948,
+              "column": 1139
+            },
+            {
+              "module": "npm/@mtfe/wx-proxy-api/dist/esm/index.js",
+              "function": "value",
+              "line": 2018,
+              "column": 1597
+            },
+            {
+              "module": "mt/components/shop-prepaid/shop-prepaid.js",
+              "function": "define.isPage",
+              "line": 6517,
+              "column": 761
+            },
+            {
+              "module": "mt/components/shop-prepaid/shop-prepaid.js",
+              "function": "(anonymous)",
+              "line": 6518,
+              "column": 113
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "async-common/npm/@bfe/logan-rtl-js/dist/llog.js",
+              "function": "(anonymous)",
+              "line": 22,
+              "column": 3516
+            },
+            {
+              "module": "async-common/npm/@bfe/logan-rtl-js/dist/llog.js",
+              "function": "setItem",
+              "line": 22,
+              "column": 3488
+            },
+            {
+              "module": "async-common/npm/@bfe/logan-rtl-js/dist/llog.js",
+              "function": "persist",
+              "line": 22,
+              "column": 9758
+            },
+            {
+              "module": "async-common/npm/@bfe/logan-rtl-js/dist/llog.js",
+              "function": "persistLog",
+              "line": 22,
+              "column": 9700
+            },
+            {
+              "module": "async-common/npm/@bfe/logan-rtl-js/dist/llog.js",
+              "function": "(anonymous)",
+              "line": 22,
+              "column": 11865
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "i",
+              "line": 2016,
+              "column": 69025
+            },
+            {
+              "module": "npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "n",
+              "line": 2016,
+              "column": 42812
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopWifi",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getLocalIPAddress",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getLocalIPAddress": 4
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getLocation",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "checkIsOpenAccessibility",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "checkIsOpenAccessibility:fail not supported in browser runtime: accessibility state not configured"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getDeviceBenchmarkInfo",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getScreenRecordingState",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getRiskControlFingerprint",
+      "reportListed": true,
+      "probe": {
+        "outcome": "fail",
+        "error": "getRiskControlFingerprint:fail not supported in browser runtime"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getUserProfile",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "getUserProfile:fail can only be invoked by user TAP gesture."
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "checkSession",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "checkSession:fail 发布包预览尚未建立登录会话"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/libs/main.js",
+              "function": "(anonymous)",
+              "line": 1526,
+              "column": 133934
+            },
+            {
+              "module": "mobike/libs/main.js",
+              "function": "(anonymous)",
+              "line": 1526,
+              "column": 134044
+            },
+            {
+              "module": "mobike/libs/main.js",
+              "function": "n",
+              "line": 1526,
+              "column": 1429
+            },
+            {
+              "module": "mobike/libs/main.js",
+              "function": "(anonymous)",
+              "line": 1526,
+              "column": 144585
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/libs/main.js",
+              "function": "K",
+              "line": 1526,
+              "column": 147275
+            },
+            {
+              "module": "mobike/libs/main.js",
+              "function": "value",
+              "line": 1526,
+              "column": 177238
+            },
+            {
+              "module": "mobike/libs/main.js",
+              "function": "t",
+              "line": 1526,
+              "column": 172854
+            },
+            {
+              "module": "mobike/libs/main.js",
+              "function": "(anonymous)",
+              "line": 1526,
+              "column": 159881
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/libs/main.js",
+              "function": "value",
+              "line": 1526,
+              "column": 177383
+            },
+            {
+              "module": "mobike/libs/main.js",
+              "function": "t",
+              "line": 1526,
+              "column": 172854
+            },
+            {
+              "module": "mobike/libs/main.js",
+              "function": "(anonymous)",
+              "line": 1526,
+              "column": 159881
+            },
+            {
+              "module": "mobike/libs/main.js",
+              "function": "value",
+              "line": 1526,
+              "column": 159854
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "checkIsSupportSoterAuthentication",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "c",
+              "line": 1700,
+              "column": 905
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "(anonymous)",
+              "line": 1700,
+              "column": 213
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "exports.getEnv",
+              "line": 1700,
+              "column": 116
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/index.js",
+              "function": "value",
+              "line": 1706,
+              "column": 1736
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "(anonymous)",
+              "line": 1700,
+              "column": 1353
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "i",
+              "line": 1700,
+              "column": 1316
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "(anonymous)",
+              "line": 1700,
+              "column": 217
+            },
+            {
+              "module": "mobike/npm/@dp/owl-wxapp/es6/env.js",
+              "function": "exports.getEnv",
+              "line": 1700,
+              "column": 116
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "(anonymous)",
+              "line": 1744,
+              "column": 39917
+            },
+            {
+              "module": "mobike/npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "getSessionId",
+              "line": 1744,
+              "column": 40130
+            },
+            {
+              "module": "mobike/npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "ue",
+              "line": 1744,
+              "column": 37761
+            },
+            {
+              "module": "mobike/npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "(anonymous)",
+              "line": 1744,
+              "column": 65702
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "checkIsSoterEnrolledInDevice",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "checkIsSoterEnrolledInDevice:fail not supported in browser runtime"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startSoterAuthentication",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startSoterAuthentication:fail not supported in browser runtime"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startAccelerometer",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startAccelerometer:fail not supported in browser runtime: no sensor samples"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startGyroscope",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startGyroscope:fail not supported in browser runtime: no sensor samples"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/store/global/systemInfo.js",
+              "function": "define.isPage",
+              "line": 1804,
+              "column": 318
+            },
+            {
+              "module": "mobike/store/global/main.js",
+              "function": "define.isPage",
+              "line": 1802,
+              "column": 322
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/utils/mbk_util.js",
+              "function": "define.isPage",
+              "line": 1876,
+              "column": 5895
+            },
+            {
+              "module": "mobike/utils/common.js",
+              "function": "define.isPage",
+              "line": 1846,
+              "column": 1687
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/utils/unlock/check.js",
+              "function": "define.isPage",
+              "line": 1964,
+              "column": 7565
+            },
+            {
+              "module": "mobike/utils/unlock/main.js",
+              "function": "define.isPage",
+              "line": 1966,
+              "column": 81
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startCompass",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startCompass:fail not supported in browser runtime: no sensor samples"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/utils/unlock/check.js",
+              "function": "define.isPage",
+              "line": 1964,
+              "column": 9252
+            },
+            {
+              "module": "mobike/utils/unlock/main.js",
+              "function": "define.isPage",
+              "line": 1966,
+              "column": 81
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/utils/ticker/ble_new.js",
+              "function": "define.isPage",
+              "line": 1930,
+              "column": 938
+            },
+            {
+              "module": "mobike/utils/ticker/main.js",
+              "function": "define.isPage",
+              "line": 1950,
+              "column": 539
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/utils/requestSubscribeMessage.js",
+              "function": "define.isPage",
+              "line": 1892,
+              "column": 3058
+            },
+            {
+              "module": "mobike/utils/main.js",
+              "function": "define.isPage",
+              "line": 1868,
+              "column": 2826
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startDeviceMotionListening",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startDeviceMotionListening:fail not supported in browser runtime: no sensor samples"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/utils/requests/main.js",
+              "function": "define.isPage",
+              "line": 1894,
+              "column": 639
+            },
+            {
+              "module": "mobike/utils/main.js",
+              "function": "define.isPage",
+              "line": 1868,
+              "column": 6901
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/utils/mbk_util.js",
+              "function": "getPlatformCode",
+              "line": 1876,
+              "column": 12008
+            },
+            {
+              "module": "mobike/utils/common/pike_standard.js",
+              "function": "define.isPage",
+              "line": 1848,
+              "column": 729
+            },
+            {
+              "module": "mobike/app.js",
+              "function": "define.isPage",
+              "line": 1468,
+              "column": 542
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "mobike/npm/@bike/mozzy-pt/dist/mozzy.pt.js",
+              "function": "(anonymous)",
+              "line": 1688,
+              "column": 7946
+            },
+            {
+              "module": "mobike/npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "ue",
+              "line": 1744,
+              "column": 36989
+            },
+            {
+              "module": "mobike/npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "(anonymous)",
+              "line": 1744,
+              "column": 65702
+            },
+            {
+              "module": "mobike/npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "init",
+              "line": 1744,
+              "column": 65675
+            },
+            {
+              "module": "mobike/app.js",
+              "function": "define.isPage",
+              "line": 1468,
+              "column": 1127
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopAccelerometer",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopGyroscope",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopCompass",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopDeviceMotionListening",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "onUserCaptureScreen",
+      "reportListed": true,
+      "probe": {
+        "outcome": "registered-only"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "attached"
+    },
+    {
+      "api": "onScreenRecordingStateChanged",
+      "reportListed": true,
+      "probe": {
+        "outcome": "registered-only"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    },
+    {
+      "api": "setClipboardData",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "i",
+              "line": 2016,
+              "column": 69057
+            },
+            {
+              "module": "npm/@mtfe/wx-jsguard/dist/jsguard.js",
+              "function": "n",
+              "line": 2016,
+              "column": 42812
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "npm/@mtfe/wx-proxy-api/dist/esm/index.js",
+              "function": "value",
+              "line": 2018,
+              "column": 1621
+            },
+            {
+              "module": "waimai-mt/npm/analytics/wechat-sdk3_17_6/lib/index.js",
+              "function": "fr.init",
+              "line": 6376,
+              "column": 42686
+            },
+            {
+              "module": "waimai-mt/npm/analytics/wechat-sdk3_17_6/lib/index.js",
+              "function": "vr",
+              "line": 6376,
+              "column": 39196
+            },
+            {
+              "module": "waimai-mt/npm/analytics/wechat-sdk3_17_6/lib/index.js",
+              "function": "(anonymous)",
+              "line": 6376,
+              "column": 41281
+            },
+            {
+              "module": "waimai-mt/npm/promise-polyfill6_0_2/promise.js",
+              "function": "(anonymous)",
+              "line": 6430,
+              "column": 522
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "npm/@mtfe/wx-proxy-api/dist/esm/index.js",
+              "function": "value",
+              "line": 2018,
+              "column": 1621
+            },
+            {
+              "module": "waimai-mt/npm/analytics/wechat-sdk3_17_6/lib/index.js",
+              "function": "fr.start",
+              "line": 6376,
+              "column": 47567
+            },
+            {
+              "module": "waimai-mt/npm/analytics/wechat-sdk3_17_6/lib/index.js",
+              "function": "(anonymous)",
+              "line": 6376,
+              "column": 42197
+            },
+            {
+              "module": "waimai-mt/npm/promise-polyfill6_0_2/promise.js",
+              "function": "(anonymous)",
+              "line": 6430,
+              "column": 522
+            }
+          ]
+        }
+      ],
+      "attach": "attached"
+    }
+  ],
+  "xiaoxiang": [
+    {
+      "api": "getSystemInfoSync",
+      "reportListed": true,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo": 26
+      },
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "e34a.js",
+              "function": "p.<computed>",
+              "line": 6075,
+              "column": 2115
+            },
+            {
+              "module": "e34a.js",
+              "function": "p.<computed>",
+              "line": 6075,
+              "column": 2745
+            },
+            {
+              "module": "0c4d.js",
+              "function": "onShow",
+              "line": 5333,
+              "column": 11253
+            },
+            {
+              "module": "a843.js",
+              "function": "i",
+              "line": 5851,
+              "column": 50623
+            },
+            {
+              "module": "a843.js",
+              "function": "forEach.e.<computed>",
+              "line": 5851,
+              "column": 51576
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "e34a.js",
+              "function": "p.<computed>",
+              "line": 6075,
+              "column": 2115
+            },
+            {
+              "module": "e34a.js",
+              "function": "p.<computed>",
+              "line": 6075,
+              "column": 2745
+            },
+            {
+              "module": "90f2.js",
+              "function": "U",
+              "line": 5795,
+              "column": 3583
+            },
+            {
+              "module": "pages/index/index.js",
+              "function": "setupReachTopObserver",
+              "line": 12784,
+              "column": 45961
+            },
+            {
+              "module": "pages/index/index.js",
+              "function": "onReady",
+              "line": 12784,
+              "column": 28108
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "e34a.js",
+              "function": "p.<computed>",
+              "line": 6075,
+              "column": 2115
+            },
+            {
+              "module": "e34a.js",
+              "function": "p.<computed>",
+              "line": 6075,
+              "column": 2745
+            },
+            {
+              "module": "90f2.js",
+              "function": "U",
+              "line": 5795,
+              "column": 3641
+            },
+            {
+              "module": "pages/index/index.js",
+              "function": "setupReachTopObserver",
+              "line": 12784,
+              "column": 45961
+            },
+            {
+              "module": "pages/index/index.js",
+              "function": "onReady",
+              "line": 12784,
+              "column": 28108
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getDeviceInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo:deviceInfo": 2
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getWindowInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo:windowInfo": 3
+      },
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "e34a.js",
+              "function": "t.<computed>.test.test.p.<computed>",
+              "line": 6075,
+              "column": 2263
+            },
+            {
+              "module": "fd27.js",
+              "function": "setEncryptStorage",
+              "line": 6169,
+              "column": 567
+            },
+            {
+              "module": "app.js",
+              "function": "(anonymous)",
+              "line": 6183,
+              "column": 25943
+            },
+            {
+              "module": "6640.js",
+              "function": "e",
+              "line": 5637,
+              "column": 53
+            },
+            {
+              "module": "6640.js",
+              "function": "c",
+              "line": 5637,
+              "column": 269
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "8328.js",
+              "function": "_",
+              "line": 5729,
+              "column": 276
+            },
+            {
+              "module": "8328.js",
+              "function": "(anonymous)",
+              "line": 5729,
+              "column": 359
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "e34a.js",
+              "function": "t.<computed>.test.test.p.<computed>",
+              "line": 6075,
+              "column": 2263
+            },
+            {
+              "module": "ebe5.js",
+              "function": "(anonymous)",
+              "line": 6121,
+              "column": 864
+            },
+            {
+              "module": "ebe5.js",
+              "function": "v",
+              "line": 6121,
+              "column": 1609
+            },
+            {
+              "module": "ebe5.js",
+              "function": "(anonymous)",
+              "line": 6121,
+              "column": 4396
+            },
+            {
+              "module": "dff2.js",
+              "function": "(anonymous)",
+              "line": 6061,
+              "column": 262
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getAppBaseInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo:appBaseInfo": 2
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getAppAuthorizeSetting",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getSystemSetting",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getBatteryInfoSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getStorageInfoSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getLaunchOptionsSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getEnterOptionsSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getAccountInfoSync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "returned"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getSystemInfo",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getSystemInfo": 26
+      },
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "fc9c.js",
+              "function": "(anonymous)",
+              "line": 6167,
+              "column": 4765
+            },
+            {
+              "module": "fc9c.js",
+              "function": "(anonymous)",
+              "line": 6167,
+              "column": 4743
+            },
+            {
+              "module": "fc9c.js",
+              "function": "uploadDeploy",
+              "line": 6167,
+              "column": 5082
+            },
+            {
+              "module": "fc9c.js",
+              "function": "requestQueue",
+              "line": 6167,
+              "column": 5348
+            },
+            {
+              "module": "fc9c.js",
+              "function": "report",
+              "line": 6167,
+              "column": 6534
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getSystemInfoAsync",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getNetworkType",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getNetworkType": 10
+      },
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "fc9c.js",
+              "function": "(anonymous)",
+              "line": 6167,
+              "column": 4845
+            },
+            {
+              "module": "fc9c.js",
+              "function": "(anonymous)",
+              "line": 6167,
+              "column": 4827
+            },
+            {
+              "module": "fc9c.js",
+              "function": "uploadDeploy",
+              "line": 6167,
+              "column": 5082
+            },
+            {
+              "module": "fc9c.js",
+              "function": "requestQueue",
+              "line": 6167,
+              "column": 5348
+            },
+            {
+              "module": "fc9c.js",
+              "function": "report",
+              "line": 6167,
+              "column": 6534
+            }
+          ]
+        },
+        {
+          "phase": "pages/userCenter/index",
+          "callers": [
+            {
+              "module": "b07c.js",
+              "function": "i",
+              "line": 5885,
+              "column": 69375
+            },
+            {
+              "module": "b07c.js",
+              "function": "t",
+              "line": 5885,
+              "column": 42281
+            }
+          ]
+        }
+      ],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getBatteryInfo",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getScreenBrightness",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getScreenBrightness": 1
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getRendererUserAgent",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startWifi",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startWifi:fail not supported in browser runtime: Wi-Fi details not configured"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getConnectedWifi",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "getConnectedWifi:fail Wi-Fi not initialized; call startWifi first"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopWifi",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getLocalIPAddress",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getLocation",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getLocation": 1
+      },
+      "publicBusinessSamples": [],
+      "attach": "attached",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "checkIsOpenAccessibility",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "checkIsOpenAccessibility:fail not supported in browser runtime: accessibility state not configured"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getDeviceBenchmarkInfo",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getScreenRecordingState",
+      "reportListed": true,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {
+        "getScreenRecordingState": 1
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getRiskControlFingerprint",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "getRiskControlFingerprint:fail not supported in browser runtime"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "getUserProfile",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "getUserProfile:fail can only be invoked by user TAP gesture."
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "checkSession",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "checkSession:fail 发布包预览尚未建立登录会话"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "checkIsSupportSoterAuthentication",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "checkIsSoterEnrolledInDevice",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "checkIsSoterEnrolledInDevice:fail not supported in browser runtime"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startSoterAuthentication",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startSoterAuthentication:fail not supported in browser runtime"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startAccelerometer",
+      "reportListed": true,
+      "probe": {
+        "outcome": "fail",
+        "error": "startAccelerometer:fail not supported in browser runtime: no sensor samples"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startGyroscope",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startGyroscope:fail not supported in browser runtime: no sensor samples"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startCompass",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startCompass:fail not supported in browser runtime: no sensor samples"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "startDeviceMotionListening",
+      "reportListed": false,
+      "probe": {
+        "outcome": "fail",
+        "error": "startDeviceMotionListening:fail not supported in browser runtime: no sensor samples"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopAccelerometer",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopGyroscope",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopCompass",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "stopDeviceMotionListening",
+      "reportListed": false,
+      "probe": {
+        "outcome": "success"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "not requested",
+      "attributionLimit": "初始执行后才附加；SDK 缓存函数引用、条件分支及采样上限可能导致未观察。共享 native 入口不区分 public API 变体。"
+    },
+    {
+      "api": "onNetworkStatusChange",
+      "reportListed": true,
+      "probe": {
+        "outcome": "delivered-offline-and-online"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    },
+    {
+      "api": "onUserCaptureScreen",
+      "reportListed": true,
+      "probe": {
+        "outcome": "registered-only"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "attached"
+    },
+    {
+      "api": "onScreenRecordingStateChanged",
+      "reportListed": true,
+      "probe": {
+        "outcome": "registered-only"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    },
+    {
+      "api": "getStorageSync",
+      "reportListed": true,
+      "probe": {
+        "outcome": "roundtrip-matched"
+      },
+      "nativeBusinessEvidence": {
+        "getStorageSync": 81
+      },
+      "publicBusinessSamples": [
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "a843.js",
+              "function": "Dn",
+              "line": 5851,
+              "column": 24474
+            },
+            {
+              "module": "a843.js",
+              "function": "re",
+              "line": 5851,
+              "column": 5849
+            },
+            {
+              "module": "a843.js",
+              "function": "oe",
+              "line": 5851,
+              "column": 7727
+            },
+            {
+              "module": "a843.js",
+              "function": "ce",
+              "line": 5851,
+              "column": 8237
+            },
+            {
+              "module": "a843.js",
+              "function": "(anonymous)",
+              "line": 5851,
+              "column": 9346
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "d3d9.js",
+              "function": "get",
+              "line": 6025,
+              "column": 3163
+            },
+            {
+              "module": "d3d9.js",
+              "function": "getAuthInfoSync",
+              "line": 6025,
+              "column": 14775
+            },
+            {
+              "module": "d3d9.js",
+              "function": "r.value",
+              "line": 6025,
+              "column": 10981
+            },
+            {
+              "module": "29cb.js",
+              "function": "(anonymous)",
+              "line": 5429,
+              "column": 1283
+            },
+            {
+              "module": "29cb.js",
+              "function": "(anonymous)",
+              "line": 5429,
+              "column": 1334
+            }
+          ]
+        },
+        {
+          "phase": "homepage",
+          "callers": [
+            {
+              "module": "d3d9.js",
+              "function": "get",
+              "line": 6025,
+              "column": 3163
+            },
+            {
+              "module": "d3d9.js",
+              "function": "getAuthInfoSync",
+              "line": 6025,
+              "column": 14775
+            },
+            {
+              "module": "d3d9.js",
+              "function": "r.value",
+              "line": 6025,
+              "column": 10981
+            },
+            {
+              "module": "4c08.js",
+              "function": "getToken",
+              "line": 5555,
+              "column": 1693
+            },
+            {
+              "module": "app.js",
+              "function": "params",
+              "line": 6183,
+              "column": 9622
+            }
+          ]
+        }
+      ],
+      "attach": "attached"
+    },
+    {
+      "api": "setStorageSync",
+      "reportListed": true,
+      "probe": {
+        "outcome": "roundtrip-matched"
+      },
+      "nativeBusinessEvidence": {
+        "setStorageSync": 1
+      },
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    },
+    {
+      "api": "onAccelerometerChange",
+      "reportListed": true,
+      "probe": {
+        "outcome": "registered-only"
+      },
+      "nativeBusinessEvidence": {},
+      "publicBusinessSamples": [],
+      "attach": "unsupported breakpoint: cdpSession.send: Protocol error (Debugger.setBreakpointOnFunctionCall): Breakpoint at spec"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-10T18:57:07.996Z",
+  "httpStatus": 200,
+  "devices": [
+    {
+      "id": "f0412d08-77a2-4bce-b6be-45dae6ad176b",
+      "state": "stopped"
+    },
+    {
+      "id": "4f787f6a-0d88-4a78-98eb-6531c20cf1c5",
+      "state": "stopped"
+    },
+    {
+      "id": "784ed26c-e1f6-4105-abb3-ef4c5fe54690",
+      "state": "stopped"
+    },
+    {
+      "id": "3cad74e8-7588-4e38-94eb-68d9cad51171",
+      "state": "stopped"
+    }
+  ],
+  "proxyCredentialScan": "no matches in text artifacts",
+  "testResults": {
+    "startupAndCapabilities": 15,
+    "customTabsAndLazyPackages": 24,
+    "decoderUnitTests": 4,
+    "reportIntegrity": "541 rows / 184 criteria / 72 API entries / 46 fields"
+  },
+  "allBusinessPassed": false
+}

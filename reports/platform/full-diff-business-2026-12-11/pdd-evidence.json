@@ -1,0 +1,8251 @@
+{
+  "id": "784ed26c-e1f6-4105-abb3-ef4c5fe54690",
+  "appid": "wx32540bd863b27570",
+  "version": "1878",
+  "checkedAt": "2026-12-10T18:39:31.449Z",
+  "sdkAvailableMs": 5221,
+  "templateFields": 43,
+  "templateMismatches": 0,
+  "nativeReadChecks": [
+    {
+      "api": "getNetworkType",
+      "sample": 0,
+      "field": "hasSystemProxy",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 0,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 0,
+      "field": "signalStrength",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 0,
+      "field": "weakNet",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 1,
+      "field": "hasSystemProxy",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 1,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 1,
+      "field": "signalStrength",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 1,
+      "field": "weakNet",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 2,
+      "field": "hasSystemProxy",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 2,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 2,
+      "field": "signalStrength",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 2,
+      "field": "weakNet",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 3,
+      "field": "hasSystemProxy",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 3,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 3,
+      "field": "signalStrength",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 3,
+      "field": "weakNet",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 4,
+      "field": "hasSystemProxy",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 4,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 4,
+      "field": "signalStrength",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 4,
+      "field": "weakNet",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "notificationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "batteryLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "locationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "phoneCalendarAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "microphoneEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "bluetoothAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "locationReducedAccuracy",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "albumAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "notificationAlertAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "notificationBadgeAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "notificationSoundAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "microphoneAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "cameraAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "devicePixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "network",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "locations",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "localIPAddress",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "simulatedRecordingState",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "notificationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "batteryLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "locationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "phoneCalendarAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "microphoneEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "bluetoothAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "locationReducedAccuracy",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "albumAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "notificationAlertAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "notificationBadgeAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "notificationSoundAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "microphoneAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "cameraAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "devicePixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "network",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "locations",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "localIPAddress",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "simulatedRecordingState",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "notificationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "batteryLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "locationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "phoneCalendarAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "microphoneEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "bluetoothAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "locationReducedAccuracy",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "albumAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "notificationAlertAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "notificationBadgeAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "notificationSoundAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "microphoneAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "cameraAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "devicePixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "network",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "locations",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "localIPAddress",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "simulatedRecordingState",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "notificationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "batteryLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "locationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "phoneCalendarAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "microphoneEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "bluetoothAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "locationReducedAccuracy",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "albumAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "notificationAlertAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "notificationBadgeAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "notificationSoundAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "microphoneAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "cameraAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "devicePixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "network",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "locations",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "localIPAddress",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "simulatedRecordingState",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "notificationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "batteryLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "locationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "phoneCalendarAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "microphoneEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "bluetoothAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "locationReducedAccuracy",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "albumAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "notificationAlertAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "notificationBadgeAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "notificationSoundAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "microphoneAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "cameraAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "devicePixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "network",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "locations",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "localIPAddress",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "simulatedRecordingState",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getScreenBrightness",
+      "sample": 0,
+      "field": "value",
+      "matched": true
+    },
+    {
+      "api": "getScreenBrightness",
+      "sample": 1,
+      "field": "value",
+      "matched": true
+    },
+    {
+      "api": "getScreenBrightness",
+      "sample": 2,
+      "field": "value",
+      "matched": true
+    },
+    {
+      "api": "getScreenBrightness",
+      "sample": 3,
+      "field": "value",
+      "matched": true
+    },
+    {
+      "api": "getBatteryInfo",
+      "sample": 0,
+      "field": "level",
+      "matched": true
+    },
+    {
+      "api": "getBatteryInfo",
+      "sample": 0,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getBatteryInfo",
+      "sample": 1,
+      "field": "level",
+      "matched": true
+    },
+    {
+      "api": "getBatteryInfo",
+      "sample": 1,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getBatteryInfo",
+      "sample": 2,
+      "field": "level",
+      "matched": true
+    },
+    {
+      "api": "getBatteryInfo",
+      "sample": 2,
+      "field": "isCharging",
+      "matched": true
+    }
+  ],
+  "nativeReadMismatches": 0,
+  "uaMatches": [
+    true,
+    true,
+    true
+  ],
+  "wxEcho": {
+    "outcome": "success",
+    "statusCode": 200,
+    "origin": "171.10.113.107",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.63(0x18003f2f) NetType/WIFI Language/zh_CN",
+    "referer": "https://servicewechat.com/wx32540bd863b27570/1878/page-frame.html",
+    "error": "request:ok"
+  },
+  "rendererEcho": {
+    "status": 200,
+    "origin": "171.10.113.107",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.63(0x18003f2f) NetType/WIFI Language/zh_CN",
+    "referer": "https://servicewechat.com/wx32540bd863b27570/1878/page-frame.html"
+  },
+  "snapshotUnchanged": true,
+  "businessErrors": [],
+  "moduleExecution": [
+    {
+      "module": "144.js",
+      "compiledDefineSHA256": "a6eda6cde6f0522ae5d6f57bcf589acc5ddb9558d074d78c237558aa67ce704d",
+      "compiledDefineBytes": 779,
+      "functionCount": 1,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "26.js",
+      "compiledDefineSHA256": "fd55416afa41e0f7471aa2ab76b93c26c8bcbd5d7da40e8d6d0a1aba0fe739be",
+      "compiledDefineBytes": 15537,
+      "functionCount": 55,
+      "functionsCalled": 26,
+      "signals": []
+    },
+    {
+      "module": "39.js",
+      "compiledDefineSHA256": "0191d6cb83e76fc91795b4112036cdc7dc078e47d9bf6107bddeea7e66e20df8",
+      "compiledDefineBytes": 1160,
+      "functionCount": 9,
+      "functionsCalled": 6,
+      "signals": []
+    },
+    {
+      "module": "40.js",
+      "compiledDefineSHA256": "35194751a3ebd04158a297b97edff707f7cc5c3d25582fb548a33b9b8574bec0",
+      "compiledDefineBytes": 890,
+      "functionCount": 1,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "43.js",
+      "compiledDefineSHA256": "4dbfb8b4311d288ae5ef08ba932cdf7c01b93452691a11c99c8757b175cc5fa5",
+      "compiledDefineBytes": 11553,
+      "functionCount": 35,
+      "functionsCalled": 25,
+      "signals": []
+    },
+    {
+      "module": "44.js",
+      "compiledDefineSHA256": "8322e948393c84e9c6e926f776c80a5490fe037118c619f6335d7e9d6f5436fc",
+      "compiledDefineBytes": 4031,
+      "functionCount": 20,
+      "functionsCalled": 18,
+      "signals": []
+    },
+    {
+      "module": "50.js",
+      "compiledDefineSHA256": "865ada9c3a08ec9a36745887e37a57d6feb0c5fe4564c667c7980bab0bfa3f21",
+      "compiledDefineBytes": 1973,
+      "functionCount": 15,
+      "functionsCalled": 11,
+      "signals": []
+    },
+    {
+      "module": "55.js",
+      "compiledDefineSHA256": "059e8641853fbf2e0da892011e71e8ab9337da33c568868fee894a123b568395",
+      "compiledDefineBytes": 9966,
+      "functionCount": 33,
+      "functionsCalled": 19,
+      "signals": []
+    },
+    {
+      "module": "67.js",
+      "compiledDefineSHA256": "9f3d5a75d443a9932644243c1e3ca669a282f70841d4f92bbf8d6b240ecfc0ff",
+      "compiledDefineBytes": 7106,
+      "functionCount": 34,
+      "functionsCalled": 20,
+      "signals": []
+    },
+    {
+      "module": "libs/lightMiniApp.js",
+      "compiledDefineSHA256": "c526ca96d5fd0b7e98d95dde2216d400870d0e7a5fe32209aca2db55f74793c8",
+      "compiledDefineBytes": 55564,
+      "functionCount": 318,
+      "functionsCalled": 238,
+      "signals": []
+    },
+    {
+      "module": "250.js",
+      "compiledDefineSHA256": "a33d2a87bcff6852ba7965bb6345268c1cf1439e6265b9c16842beb81e6f1bf4",
+      "compiledDefineBytes": 3111,
+      "functionCount": 9,
+      "functionsCalled": 2,
+      "signals": []
+    },
+    {
+      "module": "281.js",
+      "compiledDefineSHA256": "78cca5b69be88dc648a114a0813bf66d4e36ea175f435362561396adc0abae07",
+      "compiledDefineBytes": 8146,
+      "functionCount": 27,
+      "functionsCalled": 2,
+      "signals": []
+    }
+  ],
+  "sourceModules": [
+    {
+      "file": "app-service.js",
+      "module": "26.js",
+      "sha256": "a279cf4eb14e1c74ca1d7d4d1597e8053a439bf9a2460d3fc371c1a95047750e",
+      "signals": []
+    },
+    {
+      "file": "app-service.js",
+      "module": "43.js",
+      "sha256": "4829a206a5f788fbcdcb0f9315e9803625b12bffa70ed5ba6ac4c45ddb3ecfca",
+      "signals": [
+        "getFingerAsync"
+      ]
+    },
+    {
+      "file": "app-service.js",
+      "module": "7.js",
+      "sha256": "a2612be0ddcfeaa72c4ca11a24d3f4b0ae6d0f3d4507edfa9c9e517f8cff64c8",
+      "signals": []
+    },
+    {
+      "file": "app-service.js",
+      "module": "libs/lightMiniApp.js",
+      "sha256": "48d2c33f3235941d9d4361b86f3a07090ddbb283d99842175cd9bda072112f8e",
+      "signals": [
+        "getFingerAsync"
+      ]
+    }
+  ],
+  "eventRegistrations": [
+    {
+      "api": "onNetworkStatusChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onAccelerometerChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onDeviceMotionChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onGyroscopeChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onCompassChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onUserCaptureScreen",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onScreenRecordingStateChanged",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onMemoryWarning",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onKeyboardHeightChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onAppShow",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onAppHide",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onWindowResize",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    }
+  ],
+  "diagnostics": {
+    "nativeProfileProvider": {
+      "scope": "native handler only; bypasses SDK tap gate, not a successful public API call",
+      "errMsg": "getUserProfile:fail real user profile source not configured",
+      "keys": [
+        "errMsg"
+      ]
+    },
+    "missingSources": {
+      "location": false,
+      "wifi": true,
+      "localIPAddress": false
+    },
+    "sensorEnvironment": {
+      "secureContext": true,
+      "deviceMotionEvent": "function",
+      "deviceOrientationEvent": "function"
+    },
+    "eventObservationMs": 20000,
+    "syntheticEventsInjected": false
+  },
+  "steps": [
+    {
+      "phase": "homepage",
+      "route": "pages/index/index",
+      "requestCount": 22,
+      "errors": [],
+      "action": "homepage"
+    },
+    {
+      "action": "navigate original business route",
+      "target": "package_a/search_result/search_result?search_key=wxa-audit-query",
+      "navigation": {
+        "errMsg": "redirectTo:ok"
+      },
+      "before": {
+        "phase": "package_a/search_result/search_result?search_key=wxa-audit-query",
+        "route": "package_a/search_result/search_result",
+        "requestCount": 48,
+        "errors": []
+      },
+      "controlledTouch": true,
+      "after": {
+        "phase": "package_a/search_result/search_result?search_key=wxa-audit-query",
+        "route": "package_a/search_result/search_result",
+        "requestCount": 65,
+        "errors": []
+      }
+    },
+    {
+      "action": "navigate original business route",
+      "target": "pages/personal/personal",
+      "navigation": {
+        "errMsg": "switchTab:ok"
+      },
+      "before": {
+        "phase": "pages/personal/personal",
+        "route": "pages/personal/personal",
+        "requestCount": 99,
+        "errors": []
+      },
+      "controlledTouch": true,
+      "after": {
+        "phase": "pages/personal/personal",
+        "route": "pages/personal/personal",
+        "requestCount": 134,
+        "errors": []
+      }
+    },
+    {
+      "action": "navigate original business route",
+      "target": "package_c/goods/goods",
+      "navigation": {
+        "errMsg": "redirectTo:ok"
+      },
+      "before": {
+        "phase": "package_c/goods/goods",
+        "route": "package_c/goods/goods",
+        "requestCount": 186,
+        "errors": []
+      },
+      "controlledTouch": true,
+      "after": {
+        "phase": "package_c/goods/goods",
+        "route": "package_c/goods/goods",
+        "requestCount": 228,
+        "errors": []
+      }
+    },
+    {
+      "action": "navigate original business route",
+      "target": "package_e/order/order",
+      "navigation": {
+        "errMsg": "redirectTo:ok"
+      },
+      "before": {
+        "phase": "package_e/order/order",
+        "route": "package_e/order/order",
+        "requestCount": 283,
+        "errors": []
+      },
+      "controlledTouch": true,
+      "after": {
+        "phase": "package_e/order/order",
+        "route": "package_e/order/order",
+        "requestCount": 327,
+        "errors": []
+      }
+    }
+  ],
+  "events": {
+    "homepage:onAppRoute": 1,
+    "homepage:onRequestTaskStateChange": 20,
+    "homepage:onAppRouteDone": 1,
+    "homepage:onLoadSubPackageTaskStateChange": 2,
+    "package_a/search_result/search_result?search_key=wxa-audit-query:onRequestTaskStateChange": 74,
+    "package_a/search_result/search_result?search_key=wxa-audit-query:onAppRoute": 1,
+    "package_a/search_result/search_result?search_key=wxa-audit-query:onAppRouteDone": 1,
+    "package_a/search_result/search_result?search_key=wxa-audit-query:onKeyboardHeightChange": 1,
+    "pages/personal/personal:onRequestTaskStateChange": 102,
+    "pages/personal/personal:onAppRoute": 1,
+    "pages/personal/personal:onAppRouteDone": 1,
+    "pages/personal/personal:onLoadSubPackageTaskStateChange": 2,
+    "package_c/goods/goods:onRequestTaskStateChange": 114,
+    "package_c/goods/goods:onAppRoute": 1,
+    "package_c/goods/goods:onAppRouteDone": 1,
+    "package_c/goods/goods:onLoadSubPackageTaskStateChange": 4,
+    "package_e/order/order:onRequestTaskStateChange": 148,
+    "package_e/order/order:onAppRoute": 1,
+    "package_e/order/order:onAppRouteDone": 1
+  },
+  "nonEmptyRequestFieldOccurrences": {
+    "moduleId": 52,
+    "anti_content": 33,
+    "rfp": 21,
+    "anti-content": 21
+  },
+  "countsAreBoundedObservation": true,
+  "nativeCallSampleCount": 1031,
+  "nativeCallSampleCap": 10000,
+  "nativeCountsTruncated": false,
+  "consumerBreakpoints": [],
+  "memberConsumerDryRuns": [],
+  "guardedRequests": [],
+  "serializerInputs": [
+    {
+      "phase": "homepage",
+      "fields": [
+        {
+          "number": 1,
+          "field": "sys",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "brand",
+            "model",
+            "pixelRatio",
+            "screenWidth",
+            "screenHeight",
+            "windowWidth",
+            "windowHeight",
+            "statusBarHeight",
+            "language",
+            "version",
+            "system",
+            "platform",
+            "fontSizeSetting",
+            "SDKVersion",
+            "benchmarkLevel",
+            "albumAuthorized",
+            "cameraAuthorized",
+            "locationAuthorized",
+            "microphoneAuthorized",
+            "notificationAuthorized",
+            "notificationAlertAuthorized",
+            "notificationBadgeAuthorized",
+            "notificationSoundAuthorized",
+            "bluetoothEnabled",
+            "locationEnabled",
+            "wifiEnabled",
+            "safeAreaStr",
+            "theme",
+            "host",
+            "enableDebug",
+            "deviceOrientation"
+          ],
+          "present": true
+        },
+        {
+          "number": 2,
+          "field": "batteryInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "level",
+            "isCharging"
+          ],
+          "present": true
+        },
+        {
+          "number": 3,
+          "field": "networkType",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "data",
+            "signalStrength",
+            "hasSystemProxy"
+          ],
+          "present": true
+        },
+        {
+          "number": 4,
+          "field": "jsCode",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 5,
+          "field": "FKGJ",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 15,
+          "present": true
+        },
+        {
+          "number": 6,
+          "field": "cookie",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 32,
+          "present": true
+        },
+        {
+          "number": 7,
+          "field": "reportVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 5,
+          "present": true,
+          "reportVersion": "1.3.1"
+        },
+        {
+          "number": 8,
+          "field": "uid",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 9,
+          "field": "reportTimestamp",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 13,
+          "present": true
+        },
+        {
+          "number": 10,
+          "field": "scene",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 4,
+          "present": true
+        },
+        {
+          "number": 11,
+          "field": "shareTicket",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 12,
+          "field": "app",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 14,
+          "present": true
+        },
+        {
+          "number": 13,
+          "field": "appVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 6,
+          "present": true
+        },
+        {
+          "number": 14,
+          "field": "loginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 15,
+          "field": "apiLoginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 16,
+          "field": "accelerometerData",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 17,
+          "field": "deviceMotionData",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 18,
+          "field": "gyroscopeData",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 19,
+          "field": "location",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 20,
+          "field": "pages",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 21,
+          "field": "hooks",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 22,
+          "field": "move",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 23,
+          "field": "deviceInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "abi",
+            "deviceAbi",
+            "benchmarkLevel",
+            "brand",
+            "model",
+            "system",
+            "platform",
+            "cpuType",
+            "memorySize"
+          ],
+          "present": true
+        },
+        {
+          "number": 24,
+          "field": "localip",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "localip",
+            "netmask"
+          ],
+          "present": true
+        },
+        {
+          "number": 25,
+          "field": "brightness",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 3,
+          "present": true
+        },
+        {
+          "number": 26,
+          "field": "modelMove",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 27,
+          "field": "enterOptions",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "path",
+            "scene",
+            "query",
+            "shareTicket",
+            "referrerInfo",
+            "forwardMaterials",
+            "chatType",
+            "apiCategory",
+            "hostExtraData"
+          ],
+          "present": true
+        },
+        {
+          "number": 28,
+          "field": "serialNum",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 29,
+          "field": "keysWmpf",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 30,
+          "field": "sCapture",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 31,
+          "field": "sRecord",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 32,
+          "field": "qUrl",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 33,
+          "field": "wxenv",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 164,
+          "present": true
+        },
+        {
+          "number": 34,
+          "field": "inputEvents",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "count",
+            "val",
+            "interval"
+          ],
+          "present": true
+        },
+        {
+          "number": 35,
+          "field": "ogid",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 36,
+          "field": "cpsSequence",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 37,
+          "field": "grsSequence",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 38,
+          "field": "hookFuncs",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 2,
+          "present": true,
+          "parsedType": "array",
+          "parsedSize": 0
+        },
+        {
+          "number": 39,
+          "field": "rendererUserAgent",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 171,
+          "present": true
+        },
+        {
+          "number": 40,
+          "field": "record",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 41,
+          "field": "appLifeCL",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 42,
+          "field": "kbHeight",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 43,
+          "field": "mmWar",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 44,
+          "field": "sLink",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 45,
+          "field": "isOpenAccessibility",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 46,
+          "field": "wxSessionState",
+          "conditional": true,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 7,
+          "present": true,
+          "sessionState": "expired"
+        }
+      ]
+    },
+    {
+      "phase": "homepage",
+      "fields": [
+        {
+          "number": 1,
+          "field": "sys",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "brand",
+            "model",
+            "pixelRatio",
+            "screenWidth",
+            "screenHeight",
+            "windowWidth",
+            "windowHeight",
+            "statusBarHeight",
+            "language",
+            "version",
+            "system",
+            "platform",
+            "fontSizeSetting",
+            "SDKVersion",
+            "benchmarkLevel",
+            "albumAuthorized",
+            "cameraAuthorized",
+            "locationAuthorized",
+            "microphoneAuthorized",
+            "notificationAuthorized",
+            "notificationAlertAuthorized",
+            "notificationBadgeAuthorized",
+            "notificationSoundAuthorized",
+            "bluetoothEnabled",
+            "locationEnabled",
+            "wifiEnabled",
+            "safeAreaStr",
+            "theme",
+            "host",
+            "enableDebug",
+            "deviceOrientation"
+          ],
+          "present": true
+        },
+        {
+          "number": 2,
+          "field": "batteryInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "level",
+            "isCharging"
+          ],
+          "present": true
+        },
+        {
+          "number": 3,
+          "field": "networkType",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "data",
+            "signalStrength",
+            "hasSystemProxy"
+          ],
+          "present": true
+        },
+        {
+          "number": 4,
+          "field": "jsCode",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 5,
+          "field": "FKGJ",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 15,
+          "present": true
+        },
+        {
+          "number": 6,
+          "field": "cookie",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 32,
+          "present": true
+        },
+        {
+          "number": 7,
+          "field": "reportVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 5,
+          "present": true,
+          "reportVersion": "1.3.1"
+        },
+        {
+          "number": 8,
+          "field": "uid",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 9,
+          "field": "reportTimestamp",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 13,
+          "present": true
+        },
+        {
+          "number": 10,
+          "field": "scene",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 4,
+          "present": true
+        },
+        {
+          "number": 11,
+          "field": "shareTicket",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 12,
+          "field": "app",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 14,
+          "present": true
+        },
+        {
+          "number": 13,
+          "field": "appVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 6,
+          "present": true
+        },
+        {
+          "number": 14,
+          "field": "loginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 15,
+          "field": "apiLoginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 16,
+          "field": "accelerometerData",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 17,
+          "field": "deviceMotionData",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 18,
+          "field": "gyroscopeData",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 19,
+          "field": "location",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 20,
+          "field": "pages",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 21,
+          "field": "hooks",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 22,
+          "field": "move",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 23,
+          "field": "deviceInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "abi",
+            "deviceAbi",
+            "benchmarkLevel",
+            "brand",
+            "model",
+            "system",
+            "platform",
+            "cpuType",
+            "memorySize"
+          ],
+          "present": true
+        },
+        {
+          "number": 24,
+          "field": "localip",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "localip",
+            "netmask"
+          ],
+          "present": true
+        },
+        {
+          "number": 25,
+          "field": "brightness",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 3,
+          "present": true
+        },
+        {
+          "number": 26,
+          "field": "modelMove",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 27,
+          "field": "enterOptions",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "path",
+            "scene",
+            "query",
+            "shareTicket",
+            "referrerInfo",
+            "forwardMaterials",
+            "chatType",
+            "apiCategory",
+            "hostExtraData"
+          ],
+          "present": true
+        },
+        {
+          "number": 28,
+          "field": "serialNum",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 29,
+          "field": "keysWmpf",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 30,
+          "field": "sCapture",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 31,
+          "field": "sRecord",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 32,
+          "field": "qUrl",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 33,
+          "field": "wxenv",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 164,
+          "present": true
+        },
+        {
+          "number": 34,
+          "field": "inputEvents",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "count",
+            "val",
+            "interval"
+          ],
+          "present": true
+        },
+        {
+          "number": 35,
+          "field": "ogid",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 36,
+          "field": "cpsSequence",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 37,
+          "field": "grsSequence",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 38,
+          "field": "hookFuncs",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 2,
+          "present": true,
+          "parsedType": "array",
+          "parsedSize": 0
+        },
+        {
+          "number": 39,
+          "field": "rendererUserAgent",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 171,
+          "present": true
+        },
+        {
+          "number": 40,
+          "field": "record",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 41,
+          "field": "appLifeCL",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 42,
+          "field": "kbHeight",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 43,
+          "field": "mmWar",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 44,
+          "field": "sLink",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 45,
+          "field": "isOpenAccessibility",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 46,
+          "field": "wxSessionState",
+          "conditional": true,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 7,
+          "present": true,
+          "sessionState": "expired"
+        }
+      ]
+    },
+    {
+      "phase": "homepage",
+      "fields": [
+        {
+          "number": 1,
+          "field": "sys",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "brand",
+            "model",
+            "pixelRatio",
+            "screenWidth",
+            "screenHeight",
+            "windowWidth",
+            "windowHeight",
+            "statusBarHeight",
+            "language",
+            "version",
+            "system",
+            "platform",
+            "fontSizeSetting",
+            "SDKVersion",
+            "benchmarkLevel",
+            "albumAuthorized",
+            "cameraAuthorized",
+            "locationAuthorized",
+            "microphoneAuthorized",
+            "notificationAuthorized",
+            "notificationAlertAuthorized",
+            "notificationBadgeAuthorized",
+            "notificationSoundAuthorized",
+            "bluetoothEnabled",
+            "locationEnabled",
+            "wifiEnabled",
+            "safeAreaStr",
+            "theme",
+            "host",
+            "enableDebug",
+            "deviceOrientation"
+          ],
+          "present": true
+        },
+        {
+          "number": 2,
+          "field": "batteryInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "level",
+            "isCharging"
+          ],
+          "present": true
+        },
+        {
+          "number": 3,
+          "field": "networkType",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "data",
+            "signalStrength",
+            "hasSystemProxy"
+          ],
+          "present": true
+        },
+        {
+          "number": 4,
+          "field": "jsCode",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 5,
+          "field": "FKGJ",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 15,
+          "present": true
+        },
+        {
+          "number": 6,
+          "field": "cookie",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 32,
+          "present": true
+        },
+        {
+          "number": 7,
+          "field": "reportVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 5,
+          "present": true,
+          "reportVersion": "1.3.1"
+        },
+        {
+          "number": 8,
+          "field": "uid",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 9,
+          "field": "reportTimestamp",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 13,
+          "present": true
+        },
+        {
+          "number": 10,
+          "field": "scene",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 4,
+          "present": true
+        },
+        {
+          "number": 11,
+          "field": "shareTicket",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 12,
+          "field": "app",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 14,
+          "present": true
+        },
+        {
+          "number": 13,
+          "field": "appVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 6,
+          "present": true
+        },
+        {
+          "number": 14,
+          "field": "loginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 15,
+          "field": "apiLoginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 16,
+          "field": "accelerometerData",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 17,
+          "field": "deviceMotionData",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 18,
+          "field": "gyroscopeData",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 19,
+          "field": "location",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 20,
+          "field": "pages",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 21,
+          "field": "hooks",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 22,
+          "field": "move",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 23,
+          "field": "deviceInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "abi",
+            "deviceAbi",
+            "benchmarkLevel",
+            "brand",
+            "model",
+            "system",
+            "platform",
+            "cpuType",
+            "memorySize"
+          ],
+          "present": true
+        },
+        {
+          "number": 24,
+          "field": "localip",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "localip",
+            "netmask"
+          ],
+          "present": true
+        },
+        {
+          "number": 25,
+          "field": "brightness",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 3,
+          "present": true
+        },
+        {
+          "number": 26,
+          "field": "modelMove",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 27,
+          "field": "enterOptions",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "path",
+            "scene",
+            "query",
+            "shareTicket",
+            "referrerInfo",
+            "forwardMaterials",
+            "chatType",
+            "apiCategory",
+            "hostExtraData"
+          ],
+          "present": true
+        },
+        {
+          "number": 28,
+          "field": "serialNum",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 29,
+          "field": "keysWmpf",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 30,
+          "field": "sCapture",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 31,
+          "field": "sRecord",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 32,
+          "field": "qUrl",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 33,
+          "field": "wxenv",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 164,
+          "present": true
+        },
+        {
+          "number": 34,
+          "field": "inputEvents",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "count",
+            "val",
+            "interval"
+          ],
+          "present": true
+        },
+        {
+          "number": 35,
+          "field": "ogid",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 36,
+          "field": "cpsSequence",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 37,
+          "field": "grsSequence",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 38,
+          "field": "hookFuncs",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 2,
+          "present": true,
+          "parsedType": "array",
+          "parsedSize": 0
+        },
+        {
+          "number": 39,
+          "field": "rendererUserAgent",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 171,
+          "present": true
+        },
+        {
+          "number": 40,
+          "field": "record",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 41,
+          "field": "appLifeCL",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 42,
+          "field": "kbHeight",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 43,
+          "field": "mmWar",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 44,
+          "field": "sLink",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 45,
+          "field": "isOpenAccessibility",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 46,
+          "field": "wxSessionState",
+          "conditional": true,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 7,
+          "present": true,
+          "sessionState": "expired"
+        }
+      ]
+    },
+    {
+      "phase": "homepage",
+      "fields": [
+        {
+          "number": 1,
+          "field": "sys",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "brand",
+            "model",
+            "pixelRatio",
+            "screenWidth",
+            "screenHeight",
+            "windowWidth",
+            "windowHeight",
+            "statusBarHeight",
+            "language",
+            "version",
+            "system",
+            "platform",
+            "fontSizeSetting",
+            "SDKVersion",
+            "benchmarkLevel",
+            "albumAuthorized",
+            "cameraAuthorized",
+            "locationAuthorized",
+            "microphoneAuthorized",
+            "notificationAuthorized",
+            "notificationAlertAuthorized",
+            "notificationBadgeAuthorized",
+            "notificationSoundAuthorized",
+            "bluetoothEnabled",
+            "locationEnabled",
+            "wifiEnabled",
+            "safeAreaStr",
+            "theme",
+            "host",
+            "enableDebug",
+            "deviceOrientation"
+          ],
+          "present": true
+        },
+        {
+          "number": 2,
+          "field": "batteryInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "level",
+            "isCharging"
+          ],
+          "present": true
+        },
+        {
+          "number": 3,
+          "field": "networkType",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "data",
+            "signalStrength",
+            "hasSystemProxy"
+          ],
+          "present": true
+        },
+        {
+          "number": 4,
+          "field": "jsCode",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 5,
+          "field": "FKGJ",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 15,
+          "present": true
+        },
+        {
+          "number": 6,
+          "field": "cookie",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 32,
+          "present": true
+        },
+        {
+          "number": 7,
+          "field": "reportVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 5,
+          "present": true,
+          "reportVersion": "1.3.1"
+        },
+        {
+          "number": 8,
+          "field": "uid",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 9,
+          "field": "reportTimestamp",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 13,
+          "present": true
+        },
+        {
+          "number": 10,
+          "field": "scene",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 4,
+          "present": true
+        },
+        {
+          "number": 11,
+          "field": "shareTicket",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 12,
+          "field": "app",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 14,
+          "present": true
+        },
+        {
+          "number": 13,
+          "field": "appVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 6,
+          "present": true
+        },
+        {
+          "number": 14,
+          "field": "loginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 15,
+          "field": "apiLoginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 16,
+          "field": "accelerometerData",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 17,
+          "field": "deviceMotionData",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 18,
+          "field": "gyroscopeData",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 19,
+          "field": "location",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 20,
+          "field": "pages",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 21,
+          "field": "hooks",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 22,
+          "field": "move",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 23,
+          "field": "deviceInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "abi",
+            "deviceAbi",
+            "benchmarkLevel",
+            "brand",
+            "model",
+            "system",
+            "platform",
+            "cpuType",
+            "memorySize"
+          ],
+          "present": true
+        },
+        {
+          "number": 24,
+          "field": "localip",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "localip",
+            "netmask"
+          ],
+          "present": true
+        },
+        {
+          "number": 25,
+          "field": "brightness",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 3,
+          "present": true
+        },
+        {
+          "number": 26,
+          "field": "modelMove",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 27,
+          "field": "enterOptions",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "path",
+            "scene",
+            "query",
+            "shareTicket",
+            "referrerInfo",
+            "forwardMaterials",
+            "chatType",
+            "apiCategory",
+            "hostExtraData"
+          ],
+          "present": true
+        },
+        {
+          "number": 28,
+          "field": "serialNum",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 29,
+          "field": "keysWmpf",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 30,
+          "field": "sCapture",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 31,
+          "field": "sRecord",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 32,
+          "field": "qUrl",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 33,
+          "field": "wxenv",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 164,
+          "present": true
+        },
+        {
+          "number": 34,
+          "field": "inputEvents",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "count",
+            "val",
+            "interval"
+          ],
+          "present": true
+        },
+        {
+          "number": 35,
+          "field": "ogid",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 36,
+          "field": "cpsSequence",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 37,
+          "field": "grsSequence",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 38,
+          "field": "hookFuncs",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 2,
+          "present": true,
+          "parsedType": "array",
+          "parsedSize": 0
+        },
+        {
+          "number": 39,
+          "field": "rendererUserAgent",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 171,
+          "present": true
+        },
+        {
+          "number": 40,
+          "field": "record",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 41,
+          "field": "appLifeCL",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 42,
+          "field": "kbHeight",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 43,
+          "field": "mmWar",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 44,
+          "field": "sLink",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 45,
+          "field": "isOpenAccessibility",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 46,
+          "field": "wxSessionState",
+          "conditional": true,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 7,
+          "present": true,
+          "sessionState": "expired"
+        }
+      ]
+    },
+    {
+      "phase": "homepage",
+      "fields": [
+        {
+          "number": 1,
+          "field": "sys",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "brand",
+            "model",
+            "pixelRatio",
+            "screenWidth",
+            "screenHeight",
+            "windowWidth",
+            "windowHeight",
+            "statusBarHeight",
+            "language",
+            "version",
+            "system",
+            "platform",
+            "fontSizeSetting",
+            "SDKVersion",
+            "benchmarkLevel",
+            "albumAuthorized",
+            "cameraAuthorized",
+            "locationAuthorized",
+            "microphoneAuthorized",
+            "notificationAuthorized",
+            "notificationAlertAuthorized",
+            "notificationBadgeAuthorized",
+            "notificationSoundAuthorized",
+            "bluetoothEnabled",
+            "locationEnabled",
+            "wifiEnabled",
+            "safeAreaStr",
+            "theme",
+            "host",
+            "enableDebug",
+            "deviceOrientation"
+          ],
+          "present": true
+        },
+        {
+          "number": 2,
+          "field": "batteryInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "level",
+            "isCharging"
+          ],
+          "present": true
+        },
+        {
+          "number": 3,
+          "field": "networkType",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "data",
+            "signalStrength",
+            "hasSystemProxy"
+          ],
+          "present": true
+        },
+        {
+          "number": 4,
+          "field": "jsCode",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 5,
+          "field": "FKGJ",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 15,
+          "present": true
+        },
+        {
+          "number": 6,
+          "field": "cookie",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 32,
+          "present": true
+        },
+        {
+          "number": 7,
+          "field": "reportVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 5,
+          "present": true,
+          "reportVersion": "1.3.1"
+        },
+        {
+          "number": 8,
+          "field": "uid",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 9,
+          "field": "reportTimestamp",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 13,
+          "present": true
+        },
+        {
+          "number": 10,
+          "field": "scene",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 4,
+          "present": true
+        },
+        {
+          "number": 11,
+          "field": "shareTicket",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 12,
+          "field": "app",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 14,
+          "present": true
+        },
+        {
+          "number": 13,
+          "field": "appVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 6,
+          "present": true
+        },
+        {
+          "number": 14,
+          "field": "loginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 15,
+          "field": "apiLoginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 16,
+          "field": "accelerometerData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 17,
+          "field": "deviceMotionData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 18,
+          "field": "gyroscopeData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 19,
+          "field": "location",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 20,
+          "field": "pages",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "present": true
+        },
+        {
+          "number": 21,
+          "field": "hooks",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 22,
+          "field": "move",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 23,
+          "field": "deviceInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "abi",
+            "deviceAbi",
+            "benchmarkLevel",
+            "brand",
+            "model",
+            "system",
+            "platform",
+            "cpuType",
+            "memorySize"
+          ],
+          "present": true
+        },
+        {
+          "number": 24,
+          "field": "localip",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "localip",
+            "netmask"
+          ],
+          "present": true
+        },
+        {
+          "number": 25,
+          "field": "brightness",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 3,
+          "present": true
+        },
+        {
+          "number": 26,
+          "field": "modelMove",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 27,
+          "field": "enterOptions",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "path",
+            "scene",
+            "query",
+            "shareTicket",
+            "referrerInfo",
+            "forwardMaterials",
+            "chatType",
+            "apiCategory",
+            "hostExtraData"
+          ],
+          "present": true
+        },
+        {
+          "number": 28,
+          "field": "serialNum",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 29,
+          "field": "keysWmpf",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 30,
+          "field": "sCapture",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 31,
+          "field": "sRecord",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 32,
+          "field": "qUrl",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 17,
+          "present": true
+        },
+        {
+          "number": 33,
+          "field": "wxenv",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 164,
+          "present": true
+        },
+        {
+          "number": 34,
+          "field": "inputEvents",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "count",
+            "val",
+            "interval"
+          ],
+          "present": true
+        },
+        {
+          "number": 35,
+          "field": "ogid",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 36,
+          "field": "cpsSequence",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 37,
+          "field": "grsSequence",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 38,
+          "field": "hookFuncs",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 2,
+          "present": true,
+          "parsedType": "array",
+          "parsedSize": 0
+        },
+        {
+          "number": 39,
+          "field": "rendererUserAgent",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 171,
+          "present": true
+        },
+        {
+          "number": 40,
+          "field": "record",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 41,
+          "field": "appLifeCL",
+          "conditional": true,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 42,
+          "field": "kbHeight",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 43,
+          "field": "mmWar",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 44,
+          "field": "sLink",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 45,
+          "field": "isOpenAccessibility",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 46,
+          "field": "wxSessionState",
+          "conditional": true,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 7,
+          "present": true,
+          "sessionState": "expired"
+        }
+      ]
+    },
+    {
+      "phase": "package_a/search_result/search_result?search_key=wxa-audit-query",
+      "fields": [
+        {
+          "number": 1,
+          "field": "sys",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "brand",
+            "model",
+            "pixelRatio",
+            "screenWidth",
+            "screenHeight",
+            "windowWidth",
+            "windowHeight",
+            "statusBarHeight",
+            "language",
+            "version",
+            "system",
+            "platform",
+            "fontSizeSetting",
+            "SDKVersion",
+            "benchmarkLevel",
+            "albumAuthorized",
+            "cameraAuthorized",
+            "locationAuthorized",
+            "microphoneAuthorized",
+            "notificationAuthorized",
+            "notificationAlertAuthorized",
+            "notificationBadgeAuthorized",
+            "notificationSoundAuthorized",
+            "bluetoothEnabled",
+            "locationEnabled",
+            "wifiEnabled",
+            "safeAreaStr",
+            "theme",
+            "host",
+            "enableDebug",
+            "deviceOrientation"
+          ],
+          "present": true
+        },
+        {
+          "number": 2,
+          "field": "batteryInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "level",
+            "isCharging"
+          ],
+          "present": true
+        },
+        {
+          "number": 3,
+          "field": "networkType",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "data",
+            "signalStrength",
+            "hasSystemProxy"
+          ],
+          "present": true
+        },
+        {
+          "number": 4,
+          "field": "jsCode",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 5,
+          "field": "FKGJ",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 15,
+          "present": true
+        },
+        {
+          "number": 6,
+          "field": "cookie",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 32,
+          "present": true
+        },
+        {
+          "number": 7,
+          "field": "reportVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 5,
+          "present": true,
+          "reportVersion": "1.3.1"
+        },
+        {
+          "number": 8,
+          "field": "uid",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 9,
+          "field": "reportTimestamp",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 13,
+          "present": true
+        },
+        {
+          "number": 10,
+          "field": "scene",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 4,
+          "present": true
+        },
+        {
+          "number": 11,
+          "field": "shareTicket",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 12,
+          "field": "app",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 14,
+          "present": true
+        },
+        {
+          "number": 13,
+          "field": "appVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 6,
+          "present": true
+        },
+        {
+          "number": 14,
+          "field": "loginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 15,
+          "field": "apiLoginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 16,
+          "field": "accelerometerData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 17,
+          "field": "deviceMotionData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 18,
+          "field": "gyroscopeData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 19,
+          "field": "location",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 20,
+          "field": "pages",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "present": true
+        },
+        {
+          "number": 21,
+          "field": "hooks",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 22,
+          "field": "move",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 23,
+          "field": "deviceInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "abi",
+            "deviceAbi",
+            "benchmarkLevel",
+            "brand",
+            "model",
+            "system",
+            "platform",
+            "cpuType",
+            "memorySize"
+          ],
+          "present": true
+        },
+        {
+          "number": 24,
+          "field": "localip",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "localip",
+            "netmask"
+          ],
+          "present": true
+        },
+        {
+          "number": 25,
+          "field": "brightness",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 3,
+          "present": true
+        },
+        {
+          "number": 26,
+          "field": "modelMove",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 27,
+          "field": "enterOptions",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "path",
+            "scene",
+            "query",
+            "shareTicket",
+            "referrerInfo",
+            "forwardMaterials",
+            "chatType",
+            "apiCategory",
+            "hostExtraData"
+          ],
+          "present": true
+        },
+        {
+          "number": 28,
+          "field": "serialNum",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 29,
+          "field": "keysWmpf",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 30,
+          "field": "sCapture",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 31,
+          "field": "sRecord",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 32,
+          "field": "qUrl",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 64,
+          "present": true
+        },
+        {
+          "number": 33,
+          "field": "wxenv",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 164,
+          "present": true
+        },
+        {
+          "number": 34,
+          "field": "inputEvents",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "count",
+            "val",
+            "interval"
+          ],
+          "present": true
+        },
+        {
+          "number": 35,
+          "field": "ogid",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 36,
+          "field": "cpsSequence",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 37,
+          "field": "grsSequence",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 38,
+          "field": "hookFuncs",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 2,
+          "present": true,
+          "parsedType": "array",
+          "parsedSize": 0
+        },
+        {
+          "number": 39,
+          "field": "rendererUserAgent",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 171,
+          "present": true
+        },
+        {
+          "number": 40,
+          "field": "record",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 41,
+          "field": "appLifeCL",
+          "conditional": true,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 42,
+          "field": "kbHeight",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 43,
+          "field": "mmWar",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 44,
+          "field": "sLink",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 45,
+          "field": "isOpenAccessibility",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 46,
+          "field": "wxSessionState",
+          "conditional": true,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 7,
+          "present": true,
+          "sessionState": "expired"
+        }
+      ]
+    },
+    {
+      "phase": "package_a/search_result/search_result?search_key=wxa-audit-query",
+      "fields": [
+        {
+          "number": 1,
+          "field": "sys",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "brand",
+            "model",
+            "pixelRatio",
+            "screenWidth",
+            "screenHeight",
+            "windowWidth",
+            "windowHeight",
+            "statusBarHeight",
+            "language",
+            "version",
+            "system",
+            "platform",
+            "fontSizeSetting",
+            "SDKVersion",
+            "benchmarkLevel",
+            "albumAuthorized",
+            "cameraAuthorized",
+            "locationAuthorized",
+            "microphoneAuthorized",
+            "notificationAuthorized",
+            "notificationAlertAuthorized",
+            "notificationBadgeAuthorized",
+            "notificationSoundAuthorized",
+            "bluetoothEnabled",
+            "locationEnabled",
+            "wifiEnabled",
+            "safeAreaStr",
+            "theme",
+            "host",
+            "enableDebug",
+            "deviceOrientation"
+          ],
+          "present": true
+        },
+        {
+          "number": 2,
+          "field": "batteryInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "level",
+            "isCharging"
+          ],
+          "present": true
+        },
+        {
+          "number": 3,
+          "field": "networkType",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "data",
+            "signalStrength",
+            "hasSystemProxy"
+          ],
+          "present": true
+        },
+        {
+          "number": 4,
+          "field": "jsCode",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 5,
+          "field": "FKGJ",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 15,
+          "present": true
+        },
+        {
+          "number": 6,
+          "field": "cookie",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 32,
+          "present": true
+        },
+        {
+          "number": 7,
+          "field": "reportVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 5,
+          "present": true,
+          "reportVersion": "1.3.1"
+        },
+        {
+          "number": 8,
+          "field": "uid",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 9,
+          "field": "reportTimestamp",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 13,
+          "present": true
+        },
+        {
+          "number": 10,
+          "field": "scene",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 4,
+          "present": true
+        },
+        {
+          "number": 11,
+          "field": "shareTicket",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 12,
+          "field": "app",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 14,
+          "present": true
+        },
+        {
+          "number": 13,
+          "field": "appVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 6,
+          "present": true
+        },
+        {
+          "number": 14,
+          "field": "loginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 15,
+          "field": "apiLoginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 16,
+          "field": "accelerometerData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 17,
+          "field": "deviceMotionData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 18,
+          "field": "gyroscopeData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 19,
+          "field": "location",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 20,
+          "field": "pages",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "present": true
+        },
+        {
+          "number": 21,
+          "field": "hooks",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 22,
+          "field": "move",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 23,
+          "field": "deviceInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "abi",
+            "deviceAbi",
+            "benchmarkLevel",
+            "brand",
+            "model",
+            "system",
+            "platform",
+            "cpuType",
+            "memorySize"
+          ],
+          "present": true
+        },
+        {
+          "number": 24,
+          "field": "localip",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "localip",
+            "netmask"
+          ],
+          "present": true
+        },
+        {
+          "number": 25,
+          "field": "brightness",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 3,
+          "present": true
+        },
+        {
+          "number": 26,
+          "field": "modelMove",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 27,
+          "field": "enterOptions",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "path",
+            "scene",
+            "query",
+            "shareTicket",
+            "referrerInfo",
+            "forwardMaterials",
+            "chatType",
+            "apiCategory",
+            "hostExtraData"
+          ],
+          "present": true
+        },
+        {
+          "number": 28,
+          "field": "serialNum",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 29,
+          "field": "keysWmpf",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 30,
+          "field": "sCapture",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 31,
+          "field": "sRecord",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 32,
+          "field": "qUrl",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 33,
+          "field": "wxenv",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 164,
+          "present": true
+        },
+        {
+          "number": 34,
+          "field": "inputEvents",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "count",
+            "val",
+            "interval"
+          ],
+          "present": true
+        },
+        {
+          "number": 35,
+          "field": "ogid",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 36,
+          "field": "cpsSequence",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 37,
+          "field": "grsSequence",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 38,
+          "field": "hookFuncs",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 2,
+          "present": true,
+          "parsedType": "array",
+          "parsedSize": 0
+        },
+        {
+          "number": 39,
+          "field": "rendererUserAgent",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 171,
+          "present": true
+        },
+        {
+          "number": 40,
+          "field": "record",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 41,
+          "field": "appLifeCL",
+          "conditional": true,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 42,
+          "field": "kbHeight",
+          "conditional": true,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 1,
+          "present": true
+        },
+        {
+          "number": 43,
+          "field": "mmWar",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 44,
+          "field": "sLink",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 45,
+          "field": "isOpenAccessibility",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 46,
+          "field": "wxSessionState",
+          "conditional": true,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 7,
+          "present": true,
+          "sessionState": "expired"
+        }
+      ]
+    },
+    {
+      "phase": "package_a/search_result/search_result?search_key=wxa-audit-query",
+      "fields": [
+        {
+          "number": 1,
+          "field": "sys",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "brand",
+            "model",
+            "pixelRatio",
+            "screenWidth",
+            "screenHeight",
+            "windowWidth",
+            "windowHeight",
+            "statusBarHeight",
+            "language",
+            "version",
+            "system",
+            "platform",
+            "fontSizeSetting",
+            "SDKVersion",
+            "benchmarkLevel",
+            "albumAuthorized",
+            "cameraAuthorized",
+            "locationAuthorized",
+            "microphoneAuthorized",
+            "notificationAuthorized",
+            "notificationAlertAuthorized",
+            "notificationBadgeAuthorized",
+            "notificationSoundAuthorized",
+            "bluetoothEnabled",
+            "locationEnabled",
+            "wifiEnabled",
+            "safeAreaStr",
+            "theme",
+            "host",
+            "enableDebug",
+            "deviceOrientation"
+          ],
+          "present": true
+        },
+        {
+          "number": 2,
+          "field": "batteryInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "level",
+            "isCharging"
+          ],
+          "present": true
+        },
+        {
+          "number": 3,
+          "field": "networkType",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "data",
+            "signalStrength",
+            "hasSystemProxy"
+          ],
+          "present": true
+        },
+        {
+          "number": 4,
+          "field": "jsCode",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 5,
+          "field": "FKGJ",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 15,
+          "present": true
+        },
+        {
+          "number": 6,
+          "field": "cookie",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 32,
+          "present": true
+        },
+        {
+          "number": 7,
+          "field": "reportVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 5,
+          "present": true,
+          "reportVersion": "1.3.1"
+        },
+        {
+          "number": 8,
+          "field": "uid",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 9,
+          "field": "reportTimestamp",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 13,
+          "present": true
+        },
+        {
+          "number": 10,
+          "field": "scene",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 4,
+          "present": true
+        },
+        {
+          "number": 11,
+          "field": "shareTicket",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 12,
+          "field": "app",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 14,
+          "present": true
+        },
+        {
+          "number": 13,
+          "field": "appVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 6,
+          "present": true
+        },
+        {
+          "number": 14,
+          "field": "loginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 15,
+          "field": "apiLoginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 16,
+          "field": "accelerometerData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 17,
+          "field": "deviceMotionData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 18,
+          "field": "gyroscopeData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 19,
+          "field": "location",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 20,
+          "field": "pages",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "present": true
+        },
+        {
+          "number": 21,
+          "field": "hooks",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 22,
+          "field": "move",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "present": true
+        },
+        {
+          "number": 23,
+          "field": "deviceInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "abi",
+            "deviceAbi",
+            "benchmarkLevel",
+            "brand",
+            "model",
+            "system",
+            "platform",
+            "cpuType",
+            "memorySize"
+          ],
+          "present": true
+        },
+        {
+          "number": 24,
+          "field": "localip",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "localip",
+            "netmask"
+          ],
+          "present": true
+        },
+        {
+          "number": 25,
+          "field": "brightness",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 3,
+          "present": true
+        },
+        {
+          "number": 26,
+          "field": "modelMove",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "present": true
+        },
+        {
+          "number": 27,
+          "field": "enterOptions",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "path",
+            "scene",
+            "query",
+            "shareTicket",
+            "referrerInfo",
+            "forwardMaterials",
+            "chatType",
+            "apiCategory",
+            "hostExtraData"
+          ],
+          "present": true
+        },
+        {
+          "number": 28,
+          "field": "serialNum",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 29,
+          "field": "keysWmpf",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 30,
+          "field": "sCapture",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 31,
+          "field": "sRecord",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 32,
+          "field": "qUrl",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 33,
+          "field": "wxenv",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 164,
+          "present": true
+        },
+        {
+          "number": 34,
+          "field": "inputEvents",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "count",
+            "val",
+            "interval"
+          ],
+          "present": true
+        },
+        {
+          "number": 35,
+          "field": "ogid",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 36,
+          "field": "cpsSequence",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 37,
+          "field": "grsSequence",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 38,
+          "field": "hookFuncs",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 2,
+          "present": true,
+          "parsedType": "array",
+          "parsedSize": 0
+        },
+        {
+          "number": 39,
+          "field": "rendererUserAgent",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 171,
+          "present": true
+        },
+        {
+          "number": 40,
+          "field": "record",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 41,
+          "field": "appLifeCL",
+          "conditional": true,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 42,
+          "field": "kbHeight",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 43,
+          "field": "mmWar",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 44,
+          "field": "sLink",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 45,
+          "field": "isOpenAccessibility",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 46,
+          "field": "wxSessionState",
+          "conditional": true,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 7,
+          "present": true,
+          "sessionState": "expired"
+        }
+      ]
+    },
+    {
+      "phase": "pages/personal/personal",
+      "fields": [
+        {
+          "number": 1,
+          "field": "sys",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "brand",
+            "model",
+            "pixelRatio",
+            "screenWidth",
+            "screenHeight",
+            "windowWidth",
+            "windowHeight",
+            "statusBarHeight",
+            "language",
+            "version",
+            "system",
+            "platform",
+            "fontSizeSetting",
+            "SDKVersion",
+            "benchmarkLevel",
+            "albumAuthorized",
+            "cameraAuthorized",
+            "locationAuthorized",
+            "microphoneAuthorized",
+            "notificationAuthorized",
+            "notificationAlertAuthorized",
+            "notificationBadgeAuthorized",
+            "notificationSoundAuthorized",
+            "bluetoothEnabled",
+            "locationEnabled",
+            "wifiEnabled",
+            "safeAreaStr",
+            "theme",
+            "host",
+            "enableDebug",
+            "deviceOrientation"
+          ],
+          "present": true
+        },
+        {
+          "number": 2,
+          "field": "batteryInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "level",
+            "isCharging"
+          ],
+          "present": true
+        },
+        {
+          "number": 3,
+          "field": "networkType",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "data",
+            "signalStrength",
+            "hasSystemProxy"
+          ],
+          "present": true
+        },
+        {
+          "number": 4,
+          "field": "jsCode",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 5,
+          "field": "FKGJ",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 15,
+          "present": true
+        },
+        {
+          "number": 6,
+          "field": "cookie",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 32,
+          "present": true
+        },
+        {
+          "number": 7,
+          "field": "reportVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 5,
+          "present": true,
+          "reportVersion": "1.3.1"
+        },
+        {
+          "number": 8,
+          "field": "uid",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 9,
+          "field": "reportTimestamp",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 13,
+          "present": true
+        },
+        {
+          "number": 10,
+          "field": "scene",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 4,
+          "present": true
+        },
+        {
+          "number": 11,
+          "field": "shareTicket",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 12,
+          "field": "app",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 14,
+          "present": true
+        },
+        {
+          "number": 13,
+          "field": "appVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 6,
+          "present": true
+        },
+        {
+          "number": 14,
+          "field": "loginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 15,
+          "field": "apiLoginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 16,
+          "field": "accelerometerData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 17,
+          "field": "deviceMotionData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 18,
+          "field": "gyroscopeData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 19,
+          "field": "location",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 20,
+          "field": "pages",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "present": true
+        },
+        {
+          "number": 21,
+          "field": "hooks",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 22,
+          "field": "move",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 23,
+          "field": "deviceInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "abi",
+            "deviceAbi",
+            "benchmarkLevel",
+            "brand",
+            "model",
+            "system",
+            "platform",
+            "cpuType",
+            "memorySize"
+          ],
+          "present": true
+        },
+        {
+          "number": 24,
+          "field": "localip",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "localip",
+            "netmask"
+          ],
+          "present": true
+        },
+        {
+          "number": 25,
+          "field": "brightness",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 3,
+          "present": true
+        },
+        {
+          "number": 26,
+          "field": "modelMove",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 27,
+          "field": "enterOptions",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "path",
+            "scene",
+            "query",
+            "shareTicket",
+            "referrerInfo",
+            "forwardMaterials",
+            "chatType",
+            "apiCategory",
+            "hostExtraData"
+          ],
+          "present": true
+        },
+        {
+          "number": 28,
+          "field": "serialNum",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 29,
+          "field": "keysWmpf",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 30,
+          "field": "sCapture",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 31,
+          "field": "sRecord",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 32,
+          "field": "qUrl",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 23,
+          "present": true
+        },
+        {
+          "number": 33,
+          "field": "wxenv",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 164,
+          "present": true
+        },
+        {
+          "number": 34,
+          "field": "inputEvents",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "count",
+            "val",
+            "interval"
+          ],
+          "present": true
+        },
+        {
+          "number": 35,
+          "field": "ogid",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 36,
+          "field": "cpsSequence",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 37,
+          "field": "grsSequence",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 38,
+          "field": "hookFuncs",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 2,
+          "present": true,
+          "parsedType": "array",
+          "parsedSize": 0
+        },
+        {
+          "number": 39,
+          "field": "rendererUserAgent",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 171,
+          "present": true
+        },
+        {
+          "number": 40,
+          "field": "record",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 41,
+          "field": "appLifeCL",
+          "conditional": true,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 42,
+          "field": "kbHeight",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 43,
+          "field": "mmWar",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 44,
+          "field": "sLink",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 45,
+          "field": "isOpenAccessibility",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 46,
+          "field": "wxSessionState",
+          "conditional": true,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 7,
+          "present": true,
+          "sessionState": "expired"
+        }
+      ]
+    },
+    {
+      "phase": "pages/personal/personal",
+      "fields": [
+        {
+          "number": 1,
+          "field": "sys",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "brand",
+            "model",
+            "pixelRatio",
+            "screenWidth",
+            "screenHeight",
+            "windowWidth",
+            "windowHeight",
+            "statusBarHeight",
+            "language",
+            "version",
+            "system",
+            "platform",
+            "fontSizeSetting",
+            "SDKVersion",
+            "benchmarkLevel",
+            "albumAuthorized",
+            "cameraAuthorized",
+            "locationAuthorized",
+            "microphoneAuthorized",
+            "notificationAuthorized",
+            "notificationAlertAuthorized",
+            "notificationBadgeAuthorized",
+            "notificationSoundAuthorized",
+            "bluetoothEnabled",
+            "locationEnabled",
+            "wifiEnabled",
+            "safeAreaStr",
+            "theme",
+            "host",
+            "enableDebug",
+            "deviceOrientation"
+          ],
+          "present": true
+        },
+        {
+          "number": 2,
+          "field": "batteryInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "level",
+            "isCharging"
+          ],
+          "present": true
+        },
+        {
+          "number": 3,
+          "field": "networkType",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "data",
+            "signalStrength",
+            "hasSystemProxy"
+          ],
+          "present": true
+        },
+        {
+          "number": 4,
+          "field": "jsCode",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 5,
+          "field": "FKGJ",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 15,
+          "present": true
+        },
+        {
+          "number": 6,
+          "field": "cookie",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 32,
+          "present": true
+        },
+        {
+          "number": 7,
+          "field": "reportVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 5,
+          "present": true,
+          "reportVersion": "1.3.1"
+        },
+        {
+          "number": 8,
+          "field": "uid",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 9,
+          "field": "reportTimestamp",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 13,
+          "present": true
+        },
+        {
+          "number": 10,
+          "field": "scene",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 4,
+          "present": true
+        },
+        {
+          "number": 11,
+          "field": "shareTicket",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 12,
+          "field": "app",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 14,
+          "present": true
+        },
+        {
+          "number": 13,
+          "field": "appVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 6,
+          "present": true
+        },
+        {
+          "number": 14,
+          "field": "loginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 15,
+          "field": "apiLoginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 16,
+          "field": "accelerometerData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 17,
+          "field": "deviceMotionData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 18,
+          "field": "gyroscopeData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 19,
+          "field": "location",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 20,
+          "field": "pages",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "present": true
+        },
+        {
+          "number": 21,
+          "field": "hooks",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 22,
+          "field": "move",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "present": true
+        },
+        {
+          "number": 23,
+          "field": "deviceInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "abi",
+            "deviceAbi",
+            "benchmarkLevel",
+            "brand",
+            "model",
+            "system",
+            "platform",
+            "cpuType",
+            "memorySize"
+          ],
+          "present": true
+        },
+        {
+          "number": 24,
+          "field": "localip",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "localip",
+            "netmask"
+          ],
+          "present": true
+        },
+        {
+          "number": 25,
+          "field": "brightness",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 3,
+          "present": true
+        },
+        {
+          "number": 26,
+          "field": "modelMove",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "present": true
+        },
+        {
+          "number": 27,
+          "field": "enterOptions",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "path",
+            "scene",
+            "query",
+            "shareTicket",
+            "referrerInfo",
+            "forwardMaterials",
+            "chatType",
+            "apiCategory",
+            "hostExtraData"
+          ],
+          "present": true
+        },
+        {
+          "number": 28,
+          "field": "serialNum",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 29,
+          "field": "keysWmpf",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 30,
+          "field": "sCapture",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 31,
+          "field": "sRecord",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 32,
+          "field": "qUrl",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 33,
+          "field": "wxenv",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 164,
+          "present": true
+        },
+        {
+          "number": 34,
+          "field": "inputEvents",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "count",
+            "val",
+            "interval"
+          ],
+          "present": true
+        },
+        {
+          "number": 35,
+          "field": "ogid",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 36,
+          "field": "cpsSequence",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 37,
+          "field": "grsSequence",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 38,
+          "field": "hookFuncs",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 2,
+          "present": true,
+          "parsedType": "array",
+          "parsedSize": 0
+        },
+        {
+          "number": 39,
+          "field": "rendererUserAgent",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 171,
+          "present": true
+        },
+        {
+          "number": 40,
+          "field": "record",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 41,
+          "field": "appLifeCL",
+          "conditional": true,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 42,
+          "field": "kbHeight",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 43,
+          "field": "mmWar",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 44,
+          "field": "sLink",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 45,
+          "field": "isOpenAccessibility",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 46,
+          "field": "wxSessionState",
+          "conditional": true,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 7,
+          "present": true,
+          "sessionState": "expired"
+        }
+      ]
+    },
+    {
+      "phase": "package_c/goods/goods",
+      "fields": [
+        {
+          "number": 1,
+          "field": "sys",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "brand",
+            "model",
+            "pixelRatio",
+            "screenWidth",
+            "screenHeight",
+            "windowWidth",
+            "windowHeight",
+            "statusBarHeight",
+            "language",
+            "version",
+            "system",
+            "platform",
+            "fontSizeSetting",
+            "SDKVersion",
+            "benchmarkLevel",
+            "albumAuthorized",
+            "cameraAuthorized",
+            "locationAuthorized",
+            "microphoneAuthorized",
+            "notificationAuthorized",
+            "notificationAlertAuthorized",
+            "notificationBadgeAuthorized",
+            "notificationSoundAuthorized",
+            "bluetoothEnabled",
+            "locationEnabled",
+            "wifiEnabled",
+            "safeAreaStr",
+            "theme",
+            "host",
+            "enableDebug",
+            "deviceOrientation"
+          ],
+          "present": true
+        },
+        {
+          "number": 2,
+          "field": "batteryInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "level",
+            "isCharging"
+          ],
+          "present": true
+        },
+        {
+          "number": 3,
+          "field": "networkType",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "data",
+            "signalStrength",
+            "hasSystemProxy"
+          ],
+          "present": true
+        },
+        {
+          "number": 4,
+          "field": "jsCode",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 5,
+          "field": "FKGJ",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 15,
+          "present": true
+        },
+        {
+          "number": 6,
+          "field": "cookie",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 32,
+          "present": true
+        },
+        {
+          "number": 7,
+          "field": "reportVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 5,
+          "present": true,
+          "reportVersion": "1.3.1"
+        },
+        {
+          "number": 8,
+          "field": "uid",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 9,
+          "field": "reportTimestamp",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 13,
+          "present": true
+        },
+        {
+          "number": 10,
+          "field": "scene",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 4,
+          "present": true
+        },
+        {
+          "number": 11,
+          "field": "shareTicket",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 12,
+          "field": "app",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 14,
+          "present": true
+        },
+        {
+          "number": 13,
+          "field": "appVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 6,
+          "present": true
+        },
+        {
+          "number": 14,
+          "field": "loginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 15,
+          "field": "apiLoginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 16,
+          "field": "accelerometerData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 17,
+          "field": "deviceMotionData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 18,
+          "field": "gyroscopeData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 19,
+          "field": "location",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 20,
+          "field": "pages",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "present": true
+        },
+        {
+          "number": 21,
+          "field": "hooks",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 22,
+          "field": "move",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 23,
+          "field": "deviceInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "abi",
+            "deviceAbi",
+            "benchmarkLevel",
+            "brand",
+            "model",
+            "system",
+            "platform",
+            "cpuType",
+            "memorySize"
+          ],
+          "present": true
+        },
+        {
+          "number": 24,
+          "field": "localip",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "localip",
+            "netmask"
+          ],
+          "present": true
+        },
+        {
+          "number": 25,
+          "field": "brightness",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 3,
+          "present": true
+        },
+        {
+          "number": 26,
+          "field": "modelMove",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 27,
+          "field": "enterOptions",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "path",
+            "scene",
+            "query",
+            "shareTicket",
+            "referrerInfo",
+            "forwardMaterials",
+            "chatType",
+            "apiCategory",
+            "hostExtraData"
+          ],
+          "present": true
+        },
+        {
+          "number": 28,
+          "field": "serialNum",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 29,
+          "field": "keysWmpf",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 30,
+          "field": "sCapture",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 31,
+          "field": "sRecord",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 32,
+          "field": "qUrl",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 21,
+          "present": true
+        },
+        {
+          "number": 33,
+          "field": "wxenv",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 164,
+          "present": true
+        },
+        {
+          "number": 34,
+          "field": "inputEvents",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "count",
+            "val",
+            "interval"
+          ],
+          "present": true
+        },
+        {
+          "number": 35,
+          "field": "ogid",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 36,
+          "field": "cpsSequence",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 37,
+          "field": "grsSequence",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 38,
+          "field": "hookFuncs",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 2,
+          "present": true,
+          "parsedType": "array",
+          "parsedSize": 0
+        },
+        {
+          "number": 39,
+          "field": "rendererUserAgent",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 171,
+          "present": true
+        },
+        {
+          "number": 40,
+          "field": "record",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 41,
+          "field": "appLifeCL",
+          "conditional": true,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 42,
+          "field": "kbHeight",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 43,
+          "field": "mmWar",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 44,
+          "field": "sLink",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 45,
+          "field": "isOpenAccessibility",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 46,
+          "field": "wxSessionState",
+          "conditional": true,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 7,
+          "present": true,
+          "sessionState": "expired"
+        }
+      ]
+    },
+    {
+      "phase": "package_e/order/order",
+      "fields": [
+        {
+          "number": 1,
+          "field": "sys",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "brand",
+            "model",
+            "pixelRatio",
+            "screenWidth",
+            "screenHeight",
+            "windowWidth",
+            "windowHeight",
+            "statusBarHeight",
+            "language",
+            "version",
+            "system",
+            "platform",
+            "fontSizeSetting",
+            "SDKVersion",
+            "benchmarkLevel",
+            "albumAuthorized",
+            "cameraAuthorized",
+            "locationAuthorized",
+            "microphoneAuthorized",
+            "notificationAuthorized",
+            "notificationAlertAuthorized",
+            "notificationBadgeAuthorized",
+            "notificationSoundAuthorized",
+            "bluetoothEnabled",
+            "locationEnabled",
+            "wifiEnabled",
+            "safeAreaStr",
+            "theme",
+            "host",
+            "enableDebug",
+            "deviceOrientation"
+          ],
+          "present": true
+        },
+        {
+          "number": 2,
+          "field": "batteryInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "level",
+            "isCharging"
+          ],
+          "present": true
+        },
+        {
+          "number": 3,
+          "field": "networkType",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "data",
+            "signalStrength",
+            "hasSystemProxy"
+          ],
+          "present": true
+        },
+        {
+          "number": 4,
+          "field": "jsCode",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 5,
+          "field": "FKGJ",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 15,
+          "present": true
+        },
+        {
+          "number": 6,
+          "field": "cookie",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 32,
+          "present": true
+        },
+        {
+          "number": 7,
+          "field": "reportVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 5,
+          "present": true,
+          "reportVersion": "1.3.1"
+        },
+        {
+          "number": 8,
+          "field": "uid",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 9,
+          "field": "reportTimestamp",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 13,
+          "present": true
+        },
+        {
+          "number": 10,
+          "field": "scene",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 4,
+          "present": true
+        },
+        {
+          "number": 11,
+          "field": "shareTicket",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 12,
+          "field": "app",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 14,
+          "present": true
+        },
+        {
+          "number": 13,
+          "field": "appVersion",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 6,
+          "present": true
+        },
+        {
+          "number": 14,
+          "field": "loginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 15,
+          "field": "apiLoginFlag",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 16,
+          "field": "accelerometerData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 17,
+          "field": "deviceMotionData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 18,
+          "field": "gyroscopeData",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 19,
+          "field": "location",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 20,
+          "field": "pages",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": true,
+          "length": 1,
+          "keys": [
+            "0"
+          ],
+          "present": true
+        },
+        {
+          "number": 21,
+          "field": "hooks",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 22,
+          "field": "move",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 23,
+          "field": "deviceInfo",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "abi",
+            "deviceAbi",
+            "benchmarkLevel",
+            "brand",
+            "model",
+            "system",
+            "platform",
+            "cpuType",
+            "memorySize"
+          ],
+          "present": true
+        },
+        {
+          "number": 24,
+          "field": "localip",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "localip",
+            "netmask"
+          ],
+          "present": true
+        },
+        {
+          "number": 25,
+          "field": "brightness",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 3,
+          "present": true
+        },
+        {
+          "number": 26,
+          "field": "modelMove",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 27,
+          "field": "enterOptions",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "path",
+            "scene",
+            "query",
+            "shareTicket",
+            "referrerInfo",
+            "forwardMaterials",
+            "chatType",
+            "apiCategory",
+            "hostExtraData"
+          ],
+          "present": true
+        },
+        {
+          "number": 28,
+          "field": "serialNum",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": false,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 29,
+          "field": "keysWmpf",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 30,
+          "field": "sCapture",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 31,
+          "field": "sRecord",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": false,
+          "length": 0,
+          "present": true
+        },
+        {
+          "number": 32,
+          "field": "qUrl",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 21,
+          "present": true
+        },
+        {
+          "number": 33,
+          "field": "wxenv",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 164,
+          "present": true
+        },
+        {
+          "number": 34,
+          "field": "inputEvents",
+          "conditional": false,
+          "type": "object",
+          "nonEmpty": true,
+          "keys": [
+            "count",
+            "val",
+            "interval"
+          ],
+          "present": true
+        },
+        {
+          "number": 35,
+          "field": "ogid",
+          "conditional": false,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 36,
+          "field": "cpsSequence",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 37,
+          "field": "grsSequence",
+          "conditional": false,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 38,
+          "field": "hookFuncs",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 2,
+          "present": true,
+          "parsedType": "array",
+          "parsedSize": 0
+        },
+        {
+          "number": 39,
+          "field": "rendererUserAgent",
+          "conditional": false,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 171,
+          "present": true
+        },
+        {
+          "number": 40,
+          "field": "record",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 41,
+          "field": "appLifeCL",
+          "conditional": true,
+          "type": "array",
+          "nonEmpty": false,
+          "length": 0,
+          "keys": [],
+          "present": true
+        },
+        {
+          "number": 42,
+          "field": "kbHeight",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 43,
+          "field": "mmWar",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 44,
+          "field": "sLink",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 45,
+          "field": "isOpenAccessibility",
+          "conditional": true,
+          "type": "undefined",
+          "nonEmpty": false,
+          "present": false
+        },
+        {
+          "number": 46,
+          "field": "wxSessionState",
+          "conditional": true,
+          "type": "string",
+          "nonEmpty": true,
+          "length": 7,
+          "present": true,
+          "sessionState": "expired"
+        }
+      ]
+    }
+  ],
+  "observerErrors": [],
+  "applicationResponseStatusCounts": [
+    {
+      "status": null,
+      "application": {},
+      "count": 148
+    },
+    {
+      "status": 200,
+      "application": {
+        "error_code": 1000000,
+        "success": true
+      },
+      "count": 3
+    },
+    {
+      "status": 200,
+      "application": {},
+      "count": 197
+    },
+    {
+      "status": 424,
+      "application": {
+        "error_code": 40001
+      },
+      "count": 3
+    },
+    {
+      "status": 200,
+      "application": {
+        "errorCode": 200,
+        "success": true
+      },
+      "count": 12
+    },
+    {
+      "status": 200,
+      "application": {
+        "success": true
+      },
+      "count": 4
+    },
+    {
+      "status": 403,
+      "application": {
+        "error_code": 40001,
+        "status": 403,
+        "success": false
+      },
+      "count": 9
+    },
+    {
+      "status": 400,
+      "application": {
+        "error_code": 40003,
+        "success": false
+      },
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,3191 @@
+[
+  {
+    "number": 1,
+    "field": "sys",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 1,
+        "field": "sys",
+        "conditional": false,
+        "present": true,
+        "name": "sys",
+        "encodedDefault": false,
+        "length": 821,
+        "parsedType": "object",
+        "parsedSize": 31,
+        "objectKeys": [
+          "brand",
+          "model",
+          "pixelRatio",
+          "screenWidth",
+          "screenHeight",
+          "windowWidth",
+          "windowHeight",
+          "statusBarHeight",
+          "language",
+          "version",
+          "system",
+          "platform",
+          "fontSizeSetting",
+          "SDKVersion",
+          "benchmarkLevel",
+          "albumAuthorized",
+          "cameraAuthorized",
+          "locationAuthorized",
+          "microphoneAuthorized",
+          "notificationAuthorized",
+          "notificationAlertAuthorized",
+          "notificationBadgeAuthorized",
+          "notificationSoundAuthorized",
+          "bluetoothEnabled",
+          "locationEnabled",
+          "wifiEnabled",
+          "safeAreaStr",
+          "theme",
+          "host",
+          "enableDebug",
+          "deviceOrientation"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 1,
+        "field": "sys",
+        "conditional": false,
+        "present": true,
+        "name": "sys",
+        "encodedDefault": false,
+        "length": 821,
+        "parsedType": "object",
+        "parsedSize": 31,
+        "objectKeys": [
+          "brand",
+          "model",
+          "pixelRatio",
+          "screenWidth",
+          "screenHeight",
+          "windowWidth",
+          "windowHeight",
+          "statusBarHeight",
+          "language",
+          "version",
+          "system",
+          "platform",
+          "fontSizeSetting",
+          "SDKVersion",
+          "benchmarkLevel",
+          "albumAuthorized",
+          "cameraAuthorized",
+          "locationAuthorized",
+          "microphoneAuthorized",
+          "notificationAuthorized",
+          "notificationAlertAuthorized",
+          "notificationBadgeAuthorized",
+          "notificationSoundAuthorized",
+          "bluetoothEnabled",
+          "locationEnabled",
+          "wifiEnabled",
+          "safeAreaStr",
+          "theme",
+          "host",
+          "enableDebug",
+          "deviceOrientation"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 1,
+        "field": "sys",
+        "conditional": false,
+        "present": true,
+        "name": "sys",
+        "encodedDefault": false,
+        "length": 821,
+        "parsedType": "object",
+        "parsedSize": 31,
+        "objectKeys": [
+          "brand",
+          "model",
+          "pixelRatio",
+          "screenWidth",
+          "screenHeight",
+          "windowWidth",
+          "windowHeight",
+          "statusBarHeight",
+          "language",
+          "version",
+          "system",
+          "platform",
+          "fontSizeSetting",
+          "SDKVersion",
+          "benchmarkLevel",
+          "albumAuthorized",
+          "cameraAuthorized",
+          "locationAuthorized",
+          "microphoneAuthorized",
+          "notificationAuthorized",
+          "notificationAlertAuthorized",
+          "notificationBadgeAuthorized",
+          "notificationSoundAuthorized",
+          "bluetoothEnabled",
+          "locationEnabled",
+          "wifiEnabled",
+          "safeAreaStr",
+          "theme",
+          "host",
+          "enableDebug",
+          "deviceOrientation"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 1,
+        "field": "sys",
+        "conditional": false,
+        "present": true,
+        "name": "sys",
+        "encodedDefault": false,
+        "length": 821,
+        "parsedType": "object",
+        "parsedSize": 31,
+        "objectKeys": [
+          "brand",
+          "model",
+          "pixelRatio",
+          "screenWidth",
+          "screenHeight",
+          "windowWidth",
+          "windowHeight",
+          "statusBarHeight",
+          "language",
+          "version",
+          "system",
+          "platform",
+          "fontSizeSetting",
+          "SDKVersion",
+          "benchmarkLevel",
+          "albumAuthorized",
+          "cameraAuthorized",
+          "locationAuthorized",
+          "microphoneAuthorized",
+          "notificationAuthorized",
+          "notificationAlertAuthorized",
+          "notificationBadgeAuthorized",
+          "notificationSoundAuthorized",
+          "bluetoothEnabled",
+          "locationEnabled",
+          "wifiEnabled",
+          "safeAreaStr",
+          "theme",
+          "host",
+          "enableDebug",
+          "deviceOrientation"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 1,
+        "field": "sys",
+        "conditional": false,
+        "present": true,
+        "name": "sys",
+        "encodedDefault": false,
+        "length": 821,
+        "parsedType": "object",
+        "parsedSize": 31,
+        "objectKeys": [
+          "brand",
+          "model",
+          "pixelRatio",
+          "screenWidth",
+          "screenHeight",
+          "windowWidth",
+          "windowHeight",
+          "statusBarHeight",
+          "language",
+          "version",
+          "system",
+          "platform",
+          "fontSizeSetting",
+          "SDKVersion",
+          "benchmarkLevel",
+          "albumAuthorized",
+          "cameraAuthorized",
+          "locationAuthorized",
+          "microphoneAuthorized",
+          "notificationAuthorized",
+          "notificationAlertAuthorized",
+          "notificationBadgeAuthorized",
+          "notificationSoundAuthorized",
+          "bluetoothEnabled",
+          "locationEnabled",
+          "wifiEnabled",
+          "safeAreaStr",
+          "theme",
+          "host",
+          "enableDebug",
+          "deviceOrientation"
+        ],
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "原业务实际编码系统字段；windowHeight 随页面/壳几何变化，与先前探针的差异单独列出，不能按 CSV 常量认定。"
+  },
+  {
+    "number": 2,
+    "field": "batteryInfo",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 2,
+        "field": "batteryInfo",
+        "conditional": false,
+        "present": true,
+        "name": "batteryInfo",
+        "encodedDefault": false,
+        "length": 30,
+        "parsedType": "object",
+        "parsedSize": 2,
+        "objectKeys": [
+          "level",
+          "isCharging"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 2,
+        "field": "batteryInfo",
+        "conditional": false,
+        "present": true,
+        "name": "batteryInfo",
+        "encodedDefault": false,
+        "length": 30,
+        "parsedType": "object",
+        "parsedSize": 2,
+        "objectKeys": [
+          "level",
+          "isCharging"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 2,
+        "field": "batteryInfo",
+        "conditional": false,
+        "present": true,
+        "name": "batteryInfo",
+        "encodedDefault": false,
+        "length": 30,
+        "parsedType": "object",
+        "parsedSize": 2,
+        "objectKeys": [
+          "level",
+          "isCharging"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 2,
+        "field": "batteryInfo",
+        "conditional": false,
+        "present": true,
+        "name": "batteryInfo",
+        "encodedDefault": false,
+        "length": 30,
+        "parsedType": "object",
+        "parsedSize": 2,
+        "objectKeys": [
+          "level",
+          "isCharging"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 2,
+        "field": "batteryInfo",
+        "conditional": false,
+        "present": true,
+        "name": "batteryInfo",
+        "encodedDefault": false,
+        "length": 30,
+        "parsedType": "object",
+        "parsedSize": 2,
+        "objectKeys": [
+          "level",
+          "isCharging"
+        ],
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "与模板电量及 API 结果比较；参考数据不是电池实采。"
+  },
+  {
+    "number": 3,
+    "field": "networkType",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 3,
+        "field": "networkType",
+        "conditional": false,
+        "present": true,
+        "name": "networkType",
+        "encodedDefault": false,
+        "length": 59,
+        "parsedType": "object",
+        "parsedSize": 3,
+        "objectKeys": [
+          "data",
+          "signalStrength",
+          "hasSystemProxy"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 3,
+        "field": "networkType",
+        "conditional": false,
+        "present": true,
+        "name": "networkType",
+        "encodedDefault": false,
+        "length": 59,
+        "parsedType": "object",
+        "parsedSize": 3,
+        "objectKeys": [
+          "data",
+          "signalStrength",
+          "hasSystemProxy"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 3,
+        "field": "networkType",
+        "conditional": false,
+        "present": true,
+        "name": "networkType",
+        "encodedDefault": false,
+        "length": 59,
+        "parsedType": "object",
+        "parsedSize": 3,
+        "objectKeys": [
+          "data",
+          "signalStrength",
+          "hasSystemProxy"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 3,
+        "field": "networkType",
+        "conditional": false,
+        "present": true,
+        "name": "networkType",
+        "encodedDefault": false,
+        "length": 59,
+        "parsedType": "object",
+        "parsedSize": 3,
+        "objectKeys": [
+          "data",
+          "signalStrength",
+          "hasSystemProxy"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 3,
+        "field": "networkType",
+        "conditional": false,
+        "present": true,
+        "name": "networkType",
+        "encodedDefault": false,
+        "length": 59,
+        "parsedType": "object",
+        "parsedSize": 3,
+        "objectKeys": [
+          "data",
+          "signalStrength",
+          "hasSystemProxy"
+        ],
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "与 API 网络结果对照，hasSystemProxy=true；不是 Wi-Fi SSID/BSSID 采集。"
+  },
+  {
+    "number": 4,
+    "field": "jsCode",
+    "status": "空值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 4,
+        "field": "jsCode",
+        "conditional": false,
+        "present": true,
+        "name": "jsCode",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "object",
+        "parsedSize": 0,
+        "objectKeys": [],
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 4,
+        "field": "jsCode",
+        "conditional": false,
+        "present": true,
+        "name": "jsCode",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "object",
+        "parsedSize": 0,
+        "objectKeys": [],
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 4,
+        "field": "jsCode",
+        "conditional": false,
+        "present": true,
+        "name": "jsCode",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "object",
+        "parsedSize": 0,
+        "objectKeys": [],
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 4,
+        "field": "jsCode",
+        "conditional": false,
+        "present": true,
+        "name": "jsCode",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "object",
+        "parsedSize": 0,
+        "objectKeys": [],
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 4,
+        "field": "jsCode",
+        "conditional": false,
+        "present": true,
+        "name": "jsCode",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "object",
+        "parsedSize": 0,
+        "objectKeys": [],
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "缺微信登录 code；实际 {}，不是有效 code。"
+  },
+  {
+    "number": 5,
+    "field": "FKGJ",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 5,
+        "field": "FKGJ",
+        "conditional": false,
+        "present": true,
+        "name": "FKGJ",
+        "encodedDefault": false,
+        "length": 15,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 5,
+        "field": "FKGJ",
+        "conditional": false,
+        "present": true,
+        "name": "FKGJ",
+        "encodedDefault": false,
+        "length": 15,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 5,
+        "field": "FKGJ",
+        "conditional": false,
+        "present": true,
+        "name": "FKGJ",
+        "encodedDefault": false,
+        "length": 15,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 5,
+        "field": "FKGJ",
+        "conditional": false,
+        "present": true,
+        "name": "FKGJ",
+        "encodedDefault": false,
+        "length": 15,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 5,
+        "field": "FKGJ",
+        "conditional": false,
+        "present": true,
+        "name": "FKGJ",
+        "encodedDefault": false,
+        "length": 15,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "原程序当前数值非空，仅结构观察，未验证私有语义。"
+  },
+  {
+    "number": 6,
+    "field": "cookie",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 6,
+        "field": "cookie",
+        "conditional": false,
+        "present": true,
+        "name": "cookie",
+        "encodedDefault": false,
+        "length": 32,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 6,
+        "field": "cookie",
+        "conditional": false,
+        "present": true,
+        "name": "cookie",
+        "encodedDefault": false,
+        "length": 32,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 6,
+        "field": "cookie",
+        "conditional": false,
+        "present": true,
+        "name": "cookie",
+        "encodedDefault": false,
+        "length": 32,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 6,
+        "field": "cookie",
+        "conditional": false,
+        "present": true,
+        "name": "cookie",
+        "encodedDefault": false,
+        "length": 32,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 6,
+        "field": "cookie",
+        "conditional": false,
+        "present": true,
+        "name": "cookie",
+        "encodedDefault": false,
+        "length": 32,
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "原程序生成的本地标识，未导出值；不代表真实微信身份。"
+  },
+  {
+    "number": 7,
+    "field": "reportVersion",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 7,
+        "field": "reportVersion",
+        "conditional": false,
+        "present": true,
+        "name": "reportVersion",
+        "encodedDefault": false,
+        "length": 5,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 7,
+        "field": "reportVersion",
+        "conditional": false,
+        "present": true,
+        "name": "reportVersion",
+        "encodedDefault": false,
+        "length": 5,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 7,
+        "field": "reportVersion",
+        "conditional": false,
+        "present": true,
+        "name": "reportVersion",
+        "encodedDefault": false,
+        "length": 5,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 7,
+        "field": "reportVersion",
+        "conditional": false,
+        "present": true,
+        "name": "reportVersion",
+        "encodedDefault": false,
+        "length": 5,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 7,
+        "field": "reportVersion",
+        "conditional": false,
+        "present": true,
+        "name": "reportVersion",
+        "encodedDefault": false,
+        "length": 5,
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "原程序协议版本字段存在；不等于账号/传感器有效。"
+  },
+  {
+    "number": 8,
+    "field": "uid",
+    "status": "编码默认值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 8,
+        "field": "uid",
+        "conditional": false,
+        "present": true,
+        "name": "uid",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 8,
+        "field": "uid",
+        "conditional": false,
+        "present": true,
+        "name": "uid",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 8,
+        "field": "uid",
+        "conditional": false,
+        "present": true,
+        "name": "uid",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 8,
+        "field": "uid",
+        "conditional": false,
+        "present": true,
+        "name": "uid",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 8,
+        "field": "uid",
+        "conditional": false,
+        "present": true,
+        "name": "uid",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "没有真实拼多多账号 ID；编码值 undefined。"
+  },
+  {
+    "number": 9,
+    "field": "reportTimestamp",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 9,
+        "field": "reportTimestamp",
+        "conditional": false,
+        "present": true,
+        "name": "reportTimestamp",
+        "encodedDefault": false,
+        "length": 13,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 9,
+        "field": "reportTimestamp",
+        "conditional": false,
+        "present": true,
+        "name": "reportTimestamp",
+        "encodedDefault": false,
+        "length": 13,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 9,
+        "field": "reportTimestamp",
+        "conditional": false,
+        "present": true,
+        "name": "reportTimestamp",
+        "encodedDefault": false,
+        "length": 13,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 9,
+        "field": "reportTimestamp",
+        "conditional": false,
+        "present": true,
+        "name": "reportTimestamp",
+        "encodedDefault": false,
+        "length": 13,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 9,
+        "field": "reportTimestamp",
+        "conditional": false,
+        "present": true,
+        "name": "reportTimestamp",
+        "encodedDefault": false,
+        "length": 13,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "原程序上报时间非空，未验证全部时钟偏差策略。"
+  },
+  {
+    "number": 10,
+    "field": "scene",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 10,
+        "field": "scene",
+        "conditional": false,
+        "present": true,
+        "name": "scene",
+        "encodedDefault": false,
+        "length": 4,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 10,
+        "field": "scene",
+        "conditional": false,
+        "present": true,
+        "name": "scene",
+        "encodedDefault": false,
+        "length": 4,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 10,
+        "field": "scene",
+        "conditional": false,
+        "present": true,
+        "name": "scene",
+        "encodedDefault": false,
+        "length": 4,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 10,
+        "field": "scene",
+        "conditional": false,
+        "present": true,
+        "name": "scene",
+        "encodedDefault": false,
+        "length": 4,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 10,
+        "field": "scene",
+        "conditional": false,
+        "present": true,
+        "name": "scene",
+        "encodedDefault": false,
+        "length": 4,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "当前浏览器入口的运行器场景，非真实扫码/分享入口认证。"
+  },
+  {
+    "number": 11,
+    "field": "shareTicket",
+    "status": "编码默认值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 11,
+        "field": "shareTicket",
+        "conditional": false,
+        "present": true,
+        "name": "shareTicket",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 11,
+        "field": "shareTicket",
+        "conditional": false,
+        "present": true,
+        "name": "shareTicket",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 11,
+        "field": "shareTicket",
+        "conditional": false,
+        "present": true,
+        "name": "shareTicket",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 11,
+        "field": "shareTicket",
+        "conditional": false,
+        "present": true,
+        "name": "shareTicket",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 11,
+        "field": "shareTicket",
+        "conditional": false,
+        "present": true,
+        "name": "shareTicket",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "本次非真实分享群场景；undefined，不人为生成票据。"
+  },
+  {
+    "number": 12,
+    "field": "app",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 12,
+        "field": "app",
+        "conditional": false,
+        "present": true,
+        "name": "app",
+        "encodedDefault": false,
+        "length": 14,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 12,
+        "field": "app",
+        "conditional": false,
+        "present": true,
+        "name": "app",
+        "encodedDefault": false,
+        "length": 14,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 12,
+        "field": "app",
+        "conditional": false,
+        "present": true,
+        "name": "app",
+        "encodedDefault": false,
+        "length": 14,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 12,
+        "field": "app",
+        "conditional": false,
+        "present": true,
+        "name": "app",
+        "encodedDefault": false,
+        "length": 14,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 12,
+        "field": "app",
+        "conditional": false,
+        "present": true,
+        "name": "app",
+        "encodedDefault": false,
+        "length": 14,
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "原程序应用字段存在，不等于已登录身份。"
+  },
+  {
+    "number": 13,
+    "field": "appVersion",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 13,
+        "field": "appVersion",
+        "conditional": false,
+        "present": true,
+        "name": "appVersion",
+        "encodedDefault": false,
+        "length": 6,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 13,
+        "field": "appVersion",
+        "conditional": false,
+        "present": true,
+        "name": "appVersion",
+        "encodedDefault": false,
+        "length": 6,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 13,
+        "field": "appVersion",
+        "conditional": false,
+        "present": true,
+        "name": "appVersion",
+        "encodedDefault": false,
+        "length": 6,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 13,
+        "field": "appVersion",
+        "conditional": false,
+        "present": true,
+        "name": "appVersion",
+        "encodedDefault": false,
+        "length": 6,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 13,
+        "field": "appVersion",
+        "conditional": false,
+        "present": true,
+        "name": "appVersion",
+        "encodedDefault": false,
+        "length": 6,
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "当前包业务版本字段存在；绑定版本 1878。"
+  },
+  {
+    "number": 14,
+    "field": "loginFlag",
+    "status": "编码默认值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 14,
+        "field": "loginFlag",
+        "conditional": false,
+        "present": true,
+        "name": "loginFlag",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 14,
+        "field": "loginFlag",
+        "conditional": false,
+        "present": true,
+        "name": "loginFlag",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 14,
+        "field": "loginFlag",
+        "conditional": false,
+        "present": true,
+        "name": "loginFlag",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 14,
+        "field": "loginFlag",
+        "conditional": false,
+        "present": true,
+        "name": "loginFlag",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 14,
+        "field": "loginFlag",
+        "conditional": false,
+        "present": true,
+        "name": "loginFlag",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "没有有效登录状态；编码值 undefined。"
+  },
+  {
+    "number": 15,
+    "field": "apiLoginFlag",
+    "status": "编码默认值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 15,
+        "field": "apiLoginFlag",
+        "conditional": false,
+        "present": true,
+        "name": "apiLoginFlag",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 15,
+        "field": "apiLoginFlag",
+        "conditional": false,
+        "present": true,
+        "name": "apiLoginFlag",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 15,
+        "field": "apiLoginFlag",
+        "conditional": false,
+        "present": true,
+        "name": "apiLoginFlag",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 15,
+        "field": "apiLoginFlag",
+        "conditional": false,
+        "present": true,
+        "name": "apiLoginFlag",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 15,
+        "field": "apiLoginFlag",
+        "conditional": false,
+        "present": true,
+        "name": "apiLoginFlag",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "没有有效 API 登录态；编码值 undefined。"
+  },
+  {
+    "number": 16,
+    "field": "accelerometerData",
+    "status": "空值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 16,
+        "field": "accelerometerData",
+        "conditional": false,
+        "present": true,
+        "name": "accelerometerData",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 16,
+        "field": "accelerometerData",
+        "conditional": false,
+        "present": true,
+        "name": "accelerometerData",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 16,
+        "field": "accelerometerData",
+        "conditional": false,
+        "present": true,
+        "name": "accelerometerData",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 16,
+        "field": "accelerometerData",
+        "conditional": false,
+        "present": true,
+        "name": "accelerometerData",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 16,
+        "field": "accelerometerData",
+        "conditional": false,
+        "present": true,
+        "name": "accelerometerData",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "无真实加速度样本。"
+  },
+  {
+    "number": 17,
+    "field": "deviceMotionData",
+    "status": "空值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 17,
+        "field": "deviceMotionData",
+        "conditional": false,
+        "present": true,
+        "name": "deviceMotionData",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 17,
+        "field": "deviceMotionData",
+        "conditional": false,
+        "present": true,
+        "name": "deviceMotionData",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 17,
+        "field": "deviceMotionData",
+        "conditional": false,
+        "present": true,
+        "name": "deviceMotionData",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 17,
+        "field": "deviceMotionData",
+        "conditional": false,
+        "present": true,
+        "name": "deviceMotionData",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 17,
+        "field": "deviceMotionData",
+        "conditional": false,
+        "present": true,
+        "name": "deviceMotionData",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "无真实姿态样本。"
+  },
+  {
+    "number": 18,
+    "field": "gyroscopeData",
+    "status": "空值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 18,
+        "field": "gyroscopeData",
+        "conditional": false,
+        "present": true,
+        "name": "gyroscopeData",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 18,
+        "field": "gyroscopeData",
+        "conditional": false,
+        "present": true,
+        "name": "gyroscopeData",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 18,
+        "field": "gyroscopeData",
+        "conditional": false,
+        "present": true,
+        "name": "gyroscopeData",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 18,
+        "field": "gyroscopeData",
+        "conditional": false,
+        "present": true,
+        "name": "gyroscopeData",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 18,
+        "field": "gyroscopeData",
+        "conditional": false,
+        "present": true,
+        "name": "gyroscopeData",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "无真实陀螺仪样本。"
+  },
+  {
+    "number": 19,
+    "field": "location",
+    "status": "空值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 19,
+        "field": "location",
+        "conditional": false,
+        "present": true,
+        "name": "location",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "object",
+        "parsedSize": 0,
+        "objectKeys": [],
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 19,
+        "field": "location",
+        "conditional": false,
+        "present": true,
+        "name": "location",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "object",
+        "parsedSize": 0,
+        "objectKeys": [],
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 19,
+        "field": "location",
+        "conditional": false,
+        "present": true,
+        "name": "location",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "object",
+        "parsedSize": 0,
+        "objectKeys": [],
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 19,
+        "field": "location",
+        "conditional": false,
+        "present": true,
+        "name": "location",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "object",
+        "parsedSize": 0,
+        "objectKeys": [],
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 19,
+        "field": "location",
+        "conditional": false,
+        "present": true,
+        "name": "location",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "object",
+        "parsedSize": 0,
+        "objectKeys": [],
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "getLocation 探针成功但真实业务报文仍 {}；采集器未在本轮业务窗口完成位置写入，不能用探针覆盖业务缺口。"
+  },
+  {
+    "number": 20,
+    "field": "pages",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 20,
+        "field": "pages",
+        "conditional": false,
+        "present": true,
+        "name": "pages",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 20,
+        "field": "pages",
+        "conditional": false,
+        "present": true,
+        "name": "pages",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 20,
+        "field": "pages",
+        "conditional": false,
+        "present": true,
+        "name": "pages",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 20,
+        "field": "pages",
+        "conditional": false,
+        "present": true,
+        "name": "pages",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 20,
+        "field": "pages",
+        "conditional": false,
+        "present": true,
+        "name": "pages",
+        "encodedDefault": false,
+        "length": 21,
+        "parsedType": "array",
+        "parsedSize": 1,
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "当前真实页面栈有值；只代表本轮已走访页面。"
+  },
+  {
+    "number": 21,
+    "field": "hooks",
+    "status": "空值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 21,
+        "field": "hooks",
+        "conditional": false,
+        "present": true,
+        "name": "hooks",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 21,
+        "field": "hooks",
+        "conditional": false,
+        "present": true,
+        "name": "hooks",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 21,
+        "field": "hooks",
+        "conditional": false,
+        "present": true,
+        "name": "hooks",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 21,
+        "field": "hooks",
+        "conditional": false,
+        "present": true,
+        "name": "hooks",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 21,
+        "field": "hooks",
+        "conditional": false,
+        "present": true,
+        "name": "hooks",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "空数组不能证明完整性检测各分支完成。"
+  },
+  {
+    "number": 22,
+    "field": "move",
+    "status": "空值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 22,
+        "field": "move",
+        "conditional": false,
+        "present": true,
+        "name": "move",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 22,
+        "field": "move",
+        "conditional": false,
+        "present": true,
+        "name": "move",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 22,
+        "field": "move",
+        "conditional": false,
+        "present": true,
+        "name": "move",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 22,
+        "field": "move",
+        "conditional": false,
+        "present": true,
+        "name": "move",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 22,
+        "field": "move",
+        "conditional": false,
+        "present": true,
+        "name": "move",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "触控/滚动已执行，但线上包仍为空；未证明轨迹捕获。"
+  },
+  {
+    "number": 23,
+    "field": "deviceInfo",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 23,
+        "field": "deviceInfo",
+        "conditional": false,
+        "present": true,
+        "name": "deviceInfo",
+        "encodedDefault": false,
+        "length": 179,
+        "parsedType": "object",
+        "parsedSize": 9,
+        "objectKeys": [
+          "abi",
+          "deviceAbi",
+          "benchmarkLevel",
+          "brand",
+          "model",
+          "system",
+          "platform",
+          "cpuType",
+          "memorySize"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 23,
+        "field": "deviceInfo",
+        "conditional": false,
+        "present": true,
+        "name": "deviceInfo",
+        "encodedDefault": false,
+        "length": 179,
+        "parsedType": "object",
+        "parsedSize": 9,
+        "objectKeys": [
+          "abi",
+          "deviceAbi",
+          "benchmarkLevel",
+          "brand",
+          "model",
+          "system",
+          "platform",
+          "cpuType",
+          "memorySize"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 23,
+        "field": "deviceInfo",
+        "conditional": false,
+        "present": true,
+        "name": "deviceInfo",
+        "encodedDefault": false,
+        "length": 179,
+        "parsedType": "object",
+        "parsedSize": 9,
+        "objectKeys": [
+          "abi",
+          "deviceAbi",
+          "benchmarkLevel",
+          "brand",
+          "model",
+          "system",
+          "platform",
+          "cpuType",
+          "memorySize"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 23,
+        "field": "deviceInfo",
+        "conditional": false,
+        "present": true,
+        "name": "deviceInfo",
+        "encodedDefault": false,
+        "length": 179,
+        "parsedType": "object",
+        "parsedSize": 9,
+        "objectKeys": [
+          "abi",
+          "deviceAbi",
+          "benchmarkLevel",
+          "brand",
+          "model",
+          "system",
+          "platform",
+          "cpuType",
+          "memorySize"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 23,
+        "field": "deviceInfo",
+        "conditional": false,
+        "present": true,
+        "name": "deviceInfo",
+        "encodedDefault": false,
+        "length": 179,
+        "parsedType": "object",
+        "parsedSize": 9,
+        "objectKeys": [
+          "abi",
+          "deviceAbi",
+          "benchmarkLevel",
+          "brand",
+          "model",
+          "system",
+          "platform",
+          "cpuType",
+          "memorySize"
+        ],
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "原业务实际编码设备字段，与探针/模板映射逐项比较。"
+  },
+  {
+    "number": 24,
+    "field": "localip",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 24,
+        "field": "localip",
+        "conditional": false,
+        "present": true,
+        "name": "localip",
+        "encodedDefault": false,
+        "length": 54,
+        "parsedType": "object",
+        "parsedSize": 2,
+        "objectKeys": [
+          "localip",
+          "netmask"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 24,
+        "field": "localip",
+        "conditional": false,
+        "present": true,
+        "name": "localip",
+        "encodedDefault": false,
+        "length": 54,
+        "parsedType": "object",
+        "parsedSize": 2,
+        "objectKeys": [
+          "localip",
+          "netmask"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 24,
+        "field": "localip",
+        "conditional": false,
+        "present": true,
+        "name": "localip",
+        "encodedDefault": false,
+        "length": 54,
+        "parsedType": "object",
+        "parsedSize": 2,
+        "objectKeys": [
+          "localip",
+          "netmask"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 24,
+        "field": "localip",
+        "conditional": false,
+        "present": true,
+        "name": "localip",
+        "encodedDefault": false,
+        "length": 54,
+        "parsedType": "object",
+        "parsedSize": 2,
+        "objectKeys": [
+          "localip",
+          "netmask"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 24,
+        "field": "localip",
+        "conditional": false,
+        "present": true,
+        "name": "localip",
+        "encodedDefault": false,
+        "length": 54,
+        "parsedType": "object",
+        "parsedSize": 2,
+        "objectKeys": [
+          "localip",
+          "netmask"
+        ],
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "与设备持久化随机 LAN 模拟值一致，不是实际局域网采集。"
+  },
+  {
+    "number": 25,
+    "field": "brightness",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 25,
+        "field": "brightness",
+        "conditional": false,
+        "present": true,
+        "name": "brightness",
+        "encodedDefault": false,
+        "length": 3,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 25,
+        "field": "brightness",
+        "conditional": false,
+        "present": true,
+        "name": "brightness",
+        "encodedDefault": false,
+        "length": 3,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 25,
+        "field": "brightness",
+        "conditional": false,
+        "present": true,
+        "name": "brightness",
+        "encodedDefault": false,
+        "length": 3,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 25,
+        "field": "brightness",
+        "conditional": false,
+        "present": true,
+        "name": "brightness",
+        "encodedDefault": false,
+        "length": 3,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 25,
+        "field": "brightness",
+        "conditional": false,
+        "present": true,
+        "name": "brightness",
+        "encodedDefault": false,
+        "length": 3,
+        "parsedType": "number",
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "当前模板/运行器亮度返回，不是真机屏幕测量。"
+  },
+  {
+    "number": 26,
+    "field": "modelMove",
+    "status": "空值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 26,
+        "field": "modelMove",
+        "conditional": false,
+        "present": true,
+        "name": "modelMove",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 26,
+        "field": "modelMove",
+        "conditional": false,
+        "present": true,
+        "name": "modelMove",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 26,
+        "field": "modelMove",
+        "conditional": false,
+        "present": true,
+        "name": "modelMove",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 26,
+        "field": "modelMove",
+        "conditional": false,
+        "present": true,
+        "name": "modelMove",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 26,
+        "field": "modelMove",
+        "conditional": false,
+        "present": true,
+        "name": "modelMove",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "实际线上字段为空，未证明行为轨迹。"
+  },
+  {
+    "number": 27,
+    "field": "enterOptions",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 27,
+        "field": "enterOptions",
+        "conditional": false,
+        "present": true,
+        "name": "enterOptions",
+        "encodedDefault": false,
+        "length": 94,
+        "parsedType": "object",
+        "parsedSize": 5,
+        "objectKeys": [
+          "path",
+          "scene",
+          "query",
+          "referrerInfo",
+          "apiCategory"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 27,
+        "field": "enterOptions",
+        "conditional": false,
+        "present": true,
+        "name": "enterOptions",
+        "encodedDefault": false,
+        "length": 94,
+        "parsedType": "object",
+        "parsedSize": 5,
+        "objectKeys": [
+          "path",
+          "scene",
+          "query",
+          "referrerInfo",
+          "apiCategory"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 27,
+        "field": "enterOptions",
+        "conditional": false,
+        "present": true,
+        "name": "enterOptions",
+        "encodedDefault": false,
+        "length": 94,
+        "parsedType": "object",
+        "parsedSize": 5,
+        "objectKeys": [
+          "path",
+          "scene",
+          "query",
+          "referrerInfo",
+          "apiCategory"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 27,
+        "field": "enterOptions",
+        "conditional": false,
+        "present": true,
+        "name": "enterOptions",
+        "encodedDefault": false,
+        "length": 94,
+        "parsedType": "object",
+        "parsedSize": 5,
+        "objectKeys": [
+          "path",
+          "scene",
+          "query",
+          "referrerInfo",
+          "apiCategory"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 27,
+        "field": "enterOptions",
+        "conditional": false,
+        "present": true,
+        "name": "enterOptions",
+        "encodedDefault": false,
+        "length": 94,
+        "parsedType": "object",
+        "parsedSize": 5,
+        "objectKeys": [
+          "path",
+          "scene",
+          "query",
+          "referrerInfo",
+          "apiCategory"
+        ],
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "当前运行器启动参数有值；不伪造加密分享票据。"
+  },
+  {
+    "number": 28,
+    "field": "serialNum",
+    "status": "空值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 28,
+        "field": "serialNum",
+        "conditional": false,
+        "present": true,
+        "name": "serialNum",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "object",
+        "parsedSize": 0,
+        "objectKeys": [],
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 28,
+        "field": "serialNum",
+        "conditional": false,
+        "present": true,
+        "name": "serialNum",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "object",
+        "parsedSize": 0,
+        "objectKeys": [],
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 28,
+        "field": "serialNum",
+        "conditional": false,
+        "present": true,
+        "name": "serialNum",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "object",
+        "parsedSize": 0,
+        "objectKeys": [],
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 28,
+        "field": "serialNum",
+        "conditional": false,
+        "present": true,
+        "name": "serialNum",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "object",
+        "parsedSize": 0,
+        "objectKeys": [],
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 28,
+        "field": "serialNum",
+        "conditional": false,
+        "present": true,
+        "name": "serialNum",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "object",
+        "parsedSize": 0,
+        "objectKeys": [],
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "无 WMPF 真环境；实际空对象。"
+  },
+  {
+    "number": 29,
+    "field": "keysWmpf",
+    "status": "空值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 29,
+        "field": "keysWmpf",
+        "conditional": false,
+        "present": true,
+        "name": "keysWmpf",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 29,
+        "field": "keysWmpf",
+        "conditional": false,
+        "present": true,
+        "name": "keysWmpf",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 29,
+        "field": "keysWmpf",
+        "conditional": false,
+        "present": true,
+        "name": "keysWmpf",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 29,
+        "field": "keysWmpf",
+        "conditional": false,
+        "present": true,
+        "name": "keysWmpf",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 29,
+        "field": "keysWmpf",
+        "conditional": false,
+        "present": true,
+        "name": "keysWmpf",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "无 WMPF 真环境；实际空数组。"
+  },
+  {
+    "number": 30,
+    "field": "sCapture",
+    "status": "编码默认值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 30,
+        "field": "sCapture",
+        "conditional": false,
+        "present": true,
+        "name": "sCapture",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 30,
+        "field": "sCapture",
+        "conditional": false,
+        "present": true,
+        "name": "sCapture",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 30,
+        "field": "sCapture",
+        "conditional": false,
+        "present": true,
+        "name": "sCapture",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 30,
+        "field": "sCapture",
+        "conditional": false,
+        "present": true,
+        "name": "sCapture",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 30,
+        "field": "sCapture",
+        "conditional": false,
+        "present": true,
+        "name": "sCapture",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "没有真机截图事件；undefined。"
+  },
+  {
+    "number": 31,
+    "field": "sRecord",
+    "status": "编码默认值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 31,
+        "field": "sRecord",
+        "conditional": false,
+        "present": true,
+        "name": "sRecord",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 31,
+        "field": "sRecord",
+        "conditional": false,
+        "present": true,
+        "name": "sRecord",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 31,
+        "field": "sRecord",
+        "conditional": false,
+        "present": true,
+        "name": "sRecord",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 31,
+        "field": "sRecord",
+        "conditional": false,
+        "present": true,
+        "name": "sRecord",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 31,
+        "field": "sRecord",
+        "conditional": false,
+        "present": true,
+        "name": "sRecord",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "没有真实录屏变化事件；状态查询模拟成功不能替代此事件字段。"
+  },
+  {
+    "number": 32,
+    "field": "qUrl",
+    "status": "编码默认值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 32,
+        "field": "qUrl",
+        "conditional": false,
+        "present": true,
+        "name": "qUrl",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 32,
+        "field": "qUrl",
+        "conditional": false,
+        "present": true,
+        "name": "qUrl",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 32,
+        "field": "qUrl",
+        "conditional": false,
+        "present": true,
+        "name": "qUrl",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 32,
+        "field": "qUrl",
+        "conditional": false,
+        "present": true,
+        "name": "qUrl",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 32,
+        "field": "qUrl",
+        "conditional": false,
+        "present": true,
+        "name": "qUrl",
+        "encodedDefault": false,
+        "length": 17,
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "当前入口无此上下文；undefined。"
+  },
+  {
+    "number": 33,
+    "field": "wxenv",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 33,
+        "field": "wxenv",
+        "conditional": false,
+        "present": true,
+        "name": "wxenv",
+        "encodedDefault": false,
+        "length": 164,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 33,
+        "field": "wxenv",
+        "conditional": false,
+        "present": true,
+        "name": "wxenv",
+        "encodedDefault": false,
+        "length": 164,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 33,
+        "field": "wxenv",
+        "conditional": false,
+        "present": true,
+        "name": "wxenv",
+        "encodedDefault": false,
+        "length": 164,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 33,
+        "field": "wxenv",
+        "conditional": false,
+        "present": true,
+        "name": "wxenv",
+        "encodedDefault": false,
+        "length": 164,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 33,
+        "field": "wxenv",
+        "conditional": false,
+        "present": true,
+        "name": "wxenv",
+        "encodedDefault": false,
+        "length": 164,
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "浏览器运行器提供的环境标识，不能当真实微信原生执行证明。"
+  },
+  {
+    "number": 34,
+    "field": "inputEvents",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 34,
+        "field": "inputEvents",
+        "conditional": false,
+        "present": true,
+        "name": "inputEvents",
+        "encodedDefault": false,
+        "length": 35,
+        "parsedType": "object",
+        "parsedSize": 3,
+        "objectKeys": [
+          "count",
+          "val",
+          "interval"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 34,
+        "field": "inputEvents",
+        "conditional": false,
+        "present": true,
+        "name": "inputEvents",
+        "encodedDefault": false,
+        "length": 35,
+        "parsedType": "object",
+        "parsedSize": 3,
+        "objectKeys": [
+          "count",
+          "val",
+          "interval"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 34,
+        "field": "inputEvents",
+        "conditional": false,
+        "present": true,
+        "name": "inputEvents",
+        "encodedDefault": false,
+        "length": 35,
+        "parsedType": "object",
+        "parsedSize": 3,
+        "objectKeys": [
+          "count",
+          "val",
+          "interval"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 34,
+        "field": "inputEvents",
+        "conditional": false,
+        "present": true,
+        "name": "inputEvents",
+        "encodedDefault": false,
+        "length": 35,
+        "parsedType": "object",
+        "parsedSize": 3,
+        "objectKeys": [
+          "count",
+          "val",
+          "interval"
+        ],
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 34,
+        "field": "inputEvents",
+        "conditional": false,
+        "present": true,
+        "name": "inputEvents",
+        "encodedDefault": false,
+        "length": 35,
+        "parsedType": "object",
+        "parsedSize": 3,
+        "objectKeys": [
+          "count",
+          "val",
+          "interval"
+        ],
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "仅结构 count/val/interval 存在；没有导出明文输入，也未证实非零采样与 CRC32 结果正确。"
+  },
+  {
+    "number": 35,
+    "field": "ogid",
+    "status": "编码默认值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 35,
+        "field": "ogid",
+        "conditional": false,
+        "present": true,
+        "name": "ogid",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 35,
+        "field": "ogid",
+        "conditional": false,
+        "present": true,
+        "name": "ogid",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 35,
+        "field": "ogid",
+        "conditional": false,
+        "present": true,
+        "name": "ogid",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 35,
+        "field": "ogid",
+        "conditional": false,
+        "present": true,
+        "name": "ogid",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 35,
+        "field": "ogid",
+        "conditional": false,
+        "present": true,
+        "name": "ogid",
+        "encodedDefault": true,
+        "length": 9,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "无账号/该业务上下文；undefined。"
+  },
+  {
+    "number": 36,
+    "field": "cpsSequence",
+    "status": "空值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 36,
+        "field": "cpsSequence",
+        "conditional": false,
+        "present": true,
+        "name": "cpsSequence",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 36,
+        "field": "cpsSequence",
+        "conditional": false,
+        "present": true,
+        "name": "cpsSequence",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 36,
+        "field": "cpsSequence",
+        "conditional": false,
+        "present": true,
+        "name": "cpsSequence",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 36,
+        "field": "cpsSequence",
+        "conditional": false,
+        "present": true,
+        "name": "cpsSequence",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 36,
+        "field": "cpsSequence",
+        "conditional": false,
+        "present": true,
+        "name": "cpsSequence",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "无真实罗盘序列。"
+  },
+  {
+    "number": 37,
+    "field": "grsSequence",
+    "status": "空值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 37,
+        "field": "grsSequence",
+        "conditional": false,
+        "present": true,
+        "name": "grsSequence",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 37,
+        "field": "grsSequence",
+        "conditional": false,
+        "present": true,
+        "name": "grsSequence",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 37,
+        "field": "grsSequence",
+        "conditional": false,
+        "present": true,
+        "name": "grsSequence",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 37,
+        "field": "grsSequence",
+        "conditional": false,
+        "present": true,
+        "name": "grsSequence",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 37,
+        "field": "grsSequence",
+        "conditional": false,
+        "present": true,
+        "name": "grsSequence",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "无真实陀螺仪序列。"
+  },
+  {
+    "number": 38,
+    "field": "hookFuncs",
+    "status": "空值",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 38,
+        "field": "hookFuncs",
+        "conditional": false,
+        "present": true,
+        "name": "hookFuncs",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 38,
+        "field": "hookFuncs",
+        "conditional": false,
+        "present": true,
+        "name": "hookFuncs",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 38,
+        "field": "hookFuncs",
+        "conditional": false,
+        "present": true,
+        "name": "hookFuncs",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 38,
+        "field": "hookFuncs",
+        "conditional": false,
+        "present": true,
+        "name": "hookFuncs",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      },
+      {
+        "number": 38,
+        "field": "hookFuncs",
+        "conditional": false,
+        "present": true,
+        "name": "hookFuncs",
+        "encodedDefault": false,
+        "length": 2,
+        "parsedType": "array",
+        "parsedSize": 0,
+        "structurallyNonEmpty": false
+      }
+    ],
+    "conclusion": "空数组不能证明无 hook 或检测完成。"
+  },
+  {
+    "number": 39,
+    "field": "rendererUserAgent",
+    "status": "有值/不等于有效",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 39,
+        "field": "rendererUserAgent",
+        "conditional": false,
+        "present": true,
+        "name": "rendererUserAgent",
+        "encodedDefault": false,
+        "length": 171,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 39,
+        "field": "rendererUserAgent",
+        "conditional": false,
+        "present": true,
+        "name": "rendererUserAgent",
+        "encodedDefault": false,
+        "length": 171,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 39,
+        "field": "rendererUserAgent",
+        "conditional": false,
+        "present": true,
+        "name": "rendererUserAgent",
+        "encodedDefault": false,
+        "length": 171,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 39,
+        "field": "rendererUserAgent",
+        "conditional": false,
+        "present": true,
+        "name": "rendererUserAgent",
+        "encodedDefault": false,
+        "length": 171,
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 39,
+        "field": "rendererUserAgent",
+        "conditional": false,
+        "present": true,
+        "name": "rendererUserAgent",
+        "encodedDefault": false,
+        "length": 171,
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "与模板/API/业务 UA 对照。"
+  },
+  {
+    "number": 40,
+    "field": "record",
+    "status": "条件未发送",
+    "presentSamples": 0,
+    "samples": [
+      {
+        "number": 40,
+        "field": "record",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 40,
+        "field": "record",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 40,
+        "field": "record",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 40,
+        "field": "record",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 40,
+        "field": "record",
+        "conditional": true,
+        "present": false
+      }
+    ],
+    "conclusion": "条件字段未进入本轮原始报文。"
+  },
+  {
+    "number": 41,
+    "field": "appLifeCL",
+    "status": "条件未发送",
+    "presentSamples": 0,
+    "samples": [
+      {
+        "number": 41,
+        "field": "appLifeCL",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 41,
+        "field": "appLifeCL",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 41,
+        "field": "appLifeCL",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 41,
+        "field": "appLifeCL",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 41,
+        "field": "appLifeCL",
+        "conditional": true,
+        "present": false
+      }
+    ],
+    "conclusion": "路由桥事件发生，但条件序列未进入本轮原始报文；不等同 App hide/show 真生命周期。"
+  },
+  {
+    "number": 42,
+    "field": "kbHeight",
+    "status": "条件未发送",
+    "presentSamples": 0,
+    "samples": [
+      {
+        "number": 42,
+        "field": "kbHeight",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 42,
+        "field": "kbHeight",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 42,
+        "field": "kbHeight",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 42,
+        "field": "kbHeight",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 42,
+        "field": "kbHeight",
+        "conditional": true,
+        "present": false
+      }
+    ],
+    "conclusion": "0 是有效数值但不证明真实手机键盘高度变化采集。"
+  },
+  {
+    "number": 43,
+    "field": "mmWar",
+    "status": "条件未发送",
+    "presentSamples": 0,
+    "samples": [
+      {
+        "number": 43,
+        "field": "mmWar",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 43,
+        "field": "mmWar",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 43,
+        "field": "mmWar",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 43,
+        "field": "mmWar",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 43,
+        "field": "mmWar",
+        "conditional": true,
+        "present": false
+      }
+    ],
+    "conclusion": "未施加 OOM 伪造内存告警；条件字段未出现。"
+  },
+  {
+    "number": 44,
+    "field": "sLink",
+    "status": "条件未发送",
+    "presentSamples": 0,
+    "samples": [
+      {
+        "number": 44,
+        "field": "sLink",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 44,
+        "field": "sLink",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 44,
+        "field": "sLink",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 44,
+        "field": "sLink",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 44,
+        "field": "sLink",
+        "conditional": true,
+        "present": false
+      }
+    ],
+    "conclusion": "没有此真实外部入口上下文；条件字段未出现。"
+  },
+  {
+    "number": 45,
+    "field": "isOpenAccessibility",
+    "status": "条件未发送",
+    "presentSamples": 0,
+    "samples": [
+      {
+        "number": 45,
+        "field": "isOpenAccessibility",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 45,
+        "field": "isOpenAccessibility",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 45,
+        "field": "isOpenAccessibility",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 45,
+        "field": "isOpenAccessibility",
+        "conditional": true,
+        "present": false
+      },
+      {
+        "number": 45,
+        "field": "isOpenAccessibility",
+        "conditional": true,
+        "present": false
+      }
+    ],
+    "conclusion": "缺真实辅助功能状态；条件字段未发送，API 探针明确失败。"
+  },
+  {
+    "number": 46,
+    "field": "wxSessionState",
+    "status": "无效会话",
+    "presentSamples": 5,
+    "samples": [
+      {
+        "number": 46,
+        "field": "wxSessionState",
+        "conditional": true,
+        "present": true,
+        "name": "wxSessionState",
+        "encodedDefault": false,
+        "length": 7,
+        "sessionState": "expired",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 46,
+        "field": "wxSessionState",
+        "conditional": true,
+        "present": true,
+        "name": "wxSessionState",
+        "encodedDefault": false,
+        "length": 7,
+        "sessionState": "expired",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 46,
+        "field": "wxSessionState",
+        "conditional": true,
+        "present": true,
+        "name": "wxSessionState",
+        "encodedDefault": false,
+        "length": 7,
+        "sessionState": "expired",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 46,
+        "field": "wxSessionState",
+        "conditional": true,
+        "present": true,
+        "name": "wxSessionState",
+        "encodedDefault": false,
+        "length": 7,
+        "sessionState": "expired",
+        "structurallyNonEmpty": true
+      },
+      {
+        "number": 46,
+        "field": "wxSessionState",
+        "conditional": true,
+        "present": true,
+        "name": "wxSessionState",
+        "encodedDefault": false,
+        "length": 7,
+        "sessionState": "expired",
+        "structurallyNonEmpty": true
+      }
+    ],
+    "conclusion": "实际 expired，无有效登录会话；非空字符串不是有效会话。"
+  }
+]

@@ -1,0 +1,1704 @@
+[
+  {
+    "id": "3cad74e8-7588-4e38-94eb-68d9cad51171",
+    "report": "jd",
+    "checkedAt": "2026-12-10T18:50:17.600Z",
+    "steps": [
+      {
+        "phase": "homepage",
+        "route": "pages/index/index",
+        "requestCount": 17,
+        "errors": [],
+        "action": "homepage"
+      },
+      {
+        "action": "navigate original business route",
+        "target": "pages/jcapWebview/jcapWebview",
+        "navigation": {
+          "errMsg": "redirectTo:ok"
+        },
+        "before": {
+          "phase": "pages/jcapWebview/jcapWebview",
+          "route": "pages/jcapWebview/jcapWebview",
+          "requestCount": 38,
+          "errors": []
+        },
+        "controlledTouch": true,
+        "after": {
+          "phase": "pages/jcapWebview/jcapWebview",
+          "route": "pages/jcapWebview/jcapWebview",
+          "requestCount": 44,
+          "errors": []
+        }
+      },
+      {
+        "action": "navigate original business route",
+        "target": "uap/miniProgram/face",
+        "navigation": {
+          "errMsg": "redirectTo:ok"
+        },
+        "before": {
+          "phase": "uap/miniProgram/face",
+          "route": "uap/miniProgram/face",
+          "requestCount": 61,
+          "errors": []
+        },
+        "controlledTouch": true,
+        "after": {
+          "phase": "uap/miniProgram/face",
+          "route": "uap/miniProgram/face",
+          "requestCount": 75,
+          "errors": []
+        }
+      },
+      {
+        "action": "navigate original business route",
+        "target": "uap/eidFace",
+        "navigation": {
+          "errMsg": "redirectTo:ok"
+        },
+        "before": {
+          "phase": "uap/eidFace",
+          "route": "uap/eidFace",
+          "requestCount": 80,
+          "errors": []
+        },
+        "controlledTouch": true,
+        "after": {
+          "phase": "uap/eidFace",
+          "route": "uap/eidFace",
+          "requestCount": 81,
+          "errors": []
+        }
+      }
+    ],
+    "errors": [],
+    "moduleExecution": [
+      {
+        "module": "npm/js-cookie/src/js.cookie.js",
+        "functionCount": 13,
+        "functionsCalled": 5,
+        "signals": []
+      },
+      {
+        "module": "pages/union/core/api/JDReport/JDReport.js",
+        "functionCount": 7,
+        "functionsCalled": 6,
+        "signals": []
+      },
+      {
+        "module": "pages/union/core/api/JDReport/unifyReoprtAdapter.js",
+        "functionCount": 3,
+        "functionsCalled": 3,
+        "signals": []
+      },
+      {
+        "module": "pages/union/core/api/JDReport/weixinAppReport.js",
+        "functionCount": 139,
+        "functionsCalled": 93,
+        "signals": []
+      },
+      {
+        "module": "pages/union/core/common/cookie-v2/cookie.js",
+        "functionCount": 13,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "pages/union/core/common/finger-report/fm.min-1.1.2.6.js",
+        "functionCount": 30,
+        "functionsCalled": 2,
+        "signals": []
+      },
+      {
+        "module": "pages/union/core/common/finger-report/index.js",
+        "functionCount": 17,
+        "functionsCalled": 10,
+        "signals": []
+      },
+      {
+        "module": "pages/union/core/common/login/login.js",
+        "functionCount": 20,
+        "functionsCalled": 3,
+        "signals": []
+      },
+      {
+        "module": "pages/union/core/common/request/params-sign.js",
+        "functionCount": 9,
+        "functionsCalled": 3,
+        "signals": []
+      },
+      {
+        "module": "pages/union/core/common/request/plugins/setCookie.js",
+        "functionCount": 16,
+        "functionsCalled": 9,
+        "signals": []
+      },
+      {
+        "module": "pages/union/core/npm_base/cookie/index.js",
+        "functionCount": 16,
+        "functionsCalled": 8,
+        "signals": []
+      },
+      {
+        "module": "pages/union/core/npm_base/cookie/lib/get-expires.js",
+        "functionCount": 2,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "pages/union/core/npm_base/js-security-jdxcx/index.js",
+        "functionCount": 209,
+        "functionsCalled": 91,
+        "signals": [
+          "h5st"
+        ]
+      },
+      {
+        "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+        "functionCount": 258,
+        "functionsCalled": 108,
+        "signals": [
+          "h5st"
+        ]
+      },
+      {
+        "module": "api/JDReport/JDReport.js",
+        "functionCount": 9,
+        "functionsCalled": 8,
+        "signals": []
+      },
+      {
+        "module": "api/JDReport/unifyReoprtAdapter.js",
+        "functionCount": 2,
+        "functionsCalled": 2,
+        "signals": []
+      },
+      {
+        "module": "api/JDReport/unifyStore.js",
+        "functionCount": 12,
+        "functionsCalled": 7,
+        "signals": []
+      },
+      {
+        "module": "api/JDReport/weixinAppReport.js",
+        "functionCount": 133,
+        "functionsCalled": 93,
+        "signals": []
+      },
+      {
+        "module": "common/cookie-v2/cookie.js",
+        "functionCount": 15,
+        "functionsCalled": 10,
+        "signals": []
+      },
+      {
+        "module": "common/finger-report/fm.min-1.1.2.6.js",
+        "functionCount": 52,
+        "functionsCalled": 31,
+        "signals": []
+      },
+      {
+        "module": "common/finger-report/index.js",
+        "functionCount": 25,
+        "functionsCalled": 22,
+        "signals": []
+      },
+      {
+        "module": "common/login/gateway.js",
+        "functionCount": 7,
+        "functionsCalled": 2,
+        "signals": [
+          "h5st"
+        ]
+      },
+      {
+        "module": "common/login/login.js",
+        "functionCount": 43,
+        "functionsCalled": 18,
+        "signals": []
+      },
+      {
+        "module": "common/login/loginv1.js",
+        "functionCount": 1,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "common/request/params-sign.js",
+        "functionCount": 9,
+        "functionsCalled": 7,
+        "signals": []
+      },
+      {
+        "module": "common/request/plugins/setCookie.js",
+        "functionCount": 16,
+        "functionsCalled": 9,
+        "signals": []
+      },
+      {
+        "module": "common/request_v2/params-sign.js",
+        "functionCount": 9,
+        "functionsCalled": 3,
+        "signals": []
+      },
+      {
+        "module": "common/request_v2/plugins/cookieFilter.js",
+        "functionCount": 8,
+        "functionsCalled": 6,
+        "signals": []
+      },
+      {
+        "module": "common/request_v2/plugins/setCookie.js",
+        "functionCount": 16,
+        "functionsCalled": 9,
+        "signals": []
+      },
+      {
+        "module": "components/nav-bar/JDReport.js",
+        "functionCount": 6,
+        "functionsCalled": 2,
+        "signals": []
+      },
+      {
+        "module": "miniprogram_npm/@base/cookie/index.js",
+        "functionCount": 21,
+        "functionsCalled": 18,
+        "signals": []
+      },
+      {
+        "module": "miniprogram_npm/@base/cookie/lib/get-expires.js",
+        "functionCount": 2,
+        "functionsCalled": 2,
+        "signals": []
+      },
+      {
+        "module": "miniprogram_npm/@legos/js-security-jdxcx/index.js",
+        "functionCount": 352,
+        "functionsCalled": 315,
+        "signals": [
+          "h5st"
+        ]
+      },
+      {
+        "module": "pages/index/pages/components/halfScreenLogin.js",
+        "functionCount": 5,
+        "functionsCalled": 2,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/bind-layer/features/login/account/api.js",
+        "functionCount": 2,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/bind-layer/features/login/account/index.js",
+        "functionCount": 3,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/bind-layer/features/login/index.js",
+        "functionCount": 12,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/bind-layer/features/login/init/api.js",
+        "functionCount": 4,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/bind-layer/features/login/init/index.js",
+        "functionCount": 10,
+        "functionsCalled": 2,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/bind-layer/features/login/mobile/api.js",
+        "functionCount": 5,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/bind-layer/features/login/mobile/index.js",
+        "functionCount": 3,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/bind-layer/features/login/verify/api.js",
+        "functionCount": 6,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/bind-layer/features/login/verify/index.js",
+        "functionCount": 1,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/bind-layer/features/login/wx/api.js",
+        "functionCount": 3,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/bind-layer/features/login/wx/index.js",
+        "functionCount": 3,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/bind-layer/shared/config/login.js",
+        "functionCount": 1,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/bind-layer/shared/libs/cookie.js",
+        "functionCount": 4,
+        "functionsCalled": 2,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/consistency-judge/shared/libs/cookie.js",
+        "functionCount": 4,
+        "functionsCalled": 2,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/login-layer/login-layer.js",
+        "functionCount": 22,
+        "functionsCalled": 5,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/bind-layer/widgets/mobile-login/mobile-login.js",
+        "functionCount": 44,
+        "functionsCalled": 3,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/bind-layer/widgets/pwd-login/pwd-login.js",
+        "functionCount": 29,
+        "functionsCalled": 3,
+        "signals": []
+      },
+      {
+        "module": "pages/common-components/consistency-judge/components/relogin/relogin.js",
+        "functionCount": 6,
+        "functionsCalled": 2,
+        "signals": []
+      }
+    ]
+  },
+  {
+    "id": "784ed26c-e1f6-4105-abb3-ef4c5fe54690",
+    "report": "pdd",
+    "checkedAt": "2026-12-10T18:50:53.518Z",
+    "steps": [
+      {
+        "phase": "homepage",
+        "route": "pages/index/index",
+        "requestCount": 22,
+        "errors": [],
+        "action": "homepage"
+      },
+      {
+        "action": "navigate original business route",
+        "target": "package_d/risk_control/risk_control",
+        "navigation": {
+          "errMsg": "redirectTo:ok"
+        },
+        "before": {
+          "phase": "package_d/risk_control/risk_control",
+          "route": "package_d/risk_control/risk_control",
+          "requestCount": 48,
+          "errors": []
+        },
+        "controlledTouch": true,
+        "after": {
+          "phase": "package_d/risk_control/risk_control",
+          "route": "package_d/risk_control/risk_control",
+          "requestCount": 70,
+          "errors": []
+        }
+      }
+    ],
+    "errors": [],
+    "moduleExecution": [
+      {
+        "module": "libs/lightMiniApp.js",
+        "functionCount": 314,
+        "functionsCalled": 221,
+        "signals": []
+      }
+    ]
+  },
+  {
+    "id": "4f787f6a-0d88-4a78-98eb-6531c20cf1c5",
+    "report": "meituan",
+    "checkedAt": "2026-12-10T18:51:13.597Z",
+    "steps": [
+      {
+        "phase": "homepage",
+        "route": "index/pages/mt/mt",
+        "requestCount": 25,
+        "errors": [
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          }
+        ],
+        "action": "homepage"
+      },
+      {
+        "action": "navigate original business route",
+        "target": "finance-member/pages/balance/index",
+        "navigation": {
+          "errMsg": "redirectTo:ok"
+        },
+        "before": {
+          "phase": "finance-member/pages/balance/index",
+          "route": "finance-member/pages/balance/index",
+          "requestCount": 56,
+          "errors": [
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openI"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'ope"
+            },
+            {
+              "message": "undefined"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            }
+          ]
+        },
+        "controlledTouch": true,
+        "after": {
+          "phase": "finance-member/pages/balance/index",
+          "route": "finance-member/pages/balance/index",
+          "requestCount": 61,
+          "errors": [
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openI"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'ope"
+            },
+            {
+              "message": "undefined"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            }
+          ]
+        }
+      },
+      {
+        "action": "navigate original business route",
+        "target": "finance-member/pages/recharge/index",
+        "navigation": {
+          "errMsg": "redirectTo:ok"
+        },
+        "before": {
+          "phase": "finance-member/pages/recharge/index",
+          "route": "finance-member/pages/recharge/index",
+          "requestCount": 65,
+          "errors": [
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openI"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'ope"
+            },
+            {
+              "message": "undefined"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=undefined&ci=&isAll=true&app=waimai_program&version_name=10.48.01&platform=ios, Cannot read properties of undefined (r"
+            }
+          ]
+        },
+        "controlledTouch": true,
+        "after": {
+          "phase": "finance-member/pages/recharge/index",
+          "route": "finance-member/pages/recharge/index",
+          "requestCount": 70,
+          "errors": [
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openI"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'ope"
+            },
+            {
+              "message": "undefined"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=undefined&ci=&isAll=true&app=waimai_program&version_name=10.48.01&platform=ios, Cannot read properties of undefined (r"
+            }
+          ]
+        }
+      },
+      {
+        "action": "navigate original business route",
+        "target": "kangaroo-chat/pages/chat/index",
+        "navigation": {
+          "errMsg": "redirectTo:ok"
+        },
+        "before": {
+          "phase": "kangaroo-chat/pages/chat/index",
+          "route": "account/account-ext/pages/entry/index",
+          "requestCount": 79,
+          "errors": [
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openI"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'ope"
+            },
+            {
+              "message": "undefined"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=undefined&ci=&isAll=true&app=waimai_program&version_name=10.48.01&platform=ios, Cannot read properties of undefined (r"
+            },
+            {
+              "message": "undefined"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://pike-lb.dianping.com/loadbalanceV2, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            }
+          ]
+        },
+        "controlledTouch": true,
+        "after": {
+          "phase": "kangaroo-chat/pages/chat/index",
+          "route": "account/account-ext/pages/entry/index",
+          "requestCount": 83,
+          "errors": [
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openI"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'ope"
+            },
+            {
+              "message": "undefined"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=undefined&ci=&isAll=true&app=waimai_program&version_name=10.48.01&platform=ios, Cannot read properties of undefined (r"
+            },
+            {
+              "message": "undefined"
+            },
+            {
+              "message": "[mt-weapp-request failed]: https://pike-lb.dianping.com/loadbalanceV2, Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            },
+            {
+              "message": "Cannot read properties of undefined (reading 'openId')"
+            }
+          ]
+        }
+      }
+    ],
+    "errors": [],
+    "moduleExecution": [
+      {
+        "module": "utils/novelLogin.js",
+        "functionCount": 11,
+        "functionsCalled": 2,
+        "signals": []
+      },
+      {
+        "module": "utils/util.js",
+        "functionCount": 30,
+        "functionsCalled": 4,
+        "signals": [
+          "getRiskControlFingerprint"
+        ]
+      },
+      {
+        "module": "components/login-reminder/index.js",
+        "functionCount": 4,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "npm/@mtfe/weapp-safety-request/dist/standard/utils/yoda.js",
+        "functionCount": 19,
+        "functionsCalled": 11,
+        "signals": []
+      },
+      {
+        "module": "npm/@mtfe/wx-jsguard/dist/jsguard.js",
+        "functionCount": 292,
+        "functionsCalled": 217,
+        "signals": [
+          "jsdfpVersion"
+        ]
+      },
+      {
+        "module": "npm/@mtfe/wx-rc-finger/dist/finger.js",
+        "functionCount": 3,
+        "functionsCalled": 3,
+        "signals": []
+      },
+      {
+        "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/image/imageAPI.js",
+        "functionCount": 11,
+        "functionsCalled": 5,
+        "signals": []
+      },
+      {
+        "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/inference/inferenceSDK.js",
+        "functionCount": 17,
+        "functionsCalled": 3,
+        "signals": []
+      },
+      {
+        "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/sdk/common.min.js",
+        "functionCount": 62,
+        "functionsCalled": 7,
+        "signals": []
+      },
+      {
+        "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/sdk/fenvp.min.js",
+        "functionCount": 23,
+        "functionsCalled": 2,
+        "signals": []
+      },
+      {
+        "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/slider/sliderAPI.js",
+        "functionCount": 12,
+        "functionsCalled": 7,
+        "signals": []
+      },
+      {
+        "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/slider/sliderSDK.js",
+        "functionCount": 21,
+        "functionsCalled": 5,
+        "signals": [
+          "getRiskControlFingerprint"
+        ]
+      },
+      {
+        "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/utils/api.js",
+        "functionCount": 31,
+        "functionsCalled": 7,
+        "signals": []
+      },
+      {
+        "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/utils/config.js",
+        "functionCount": 9,
+        "functionsCalled": 5,
+        "signals": []
+      },
+      {
+        "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/utils/format.js",
+        "functionCount": 2,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/utils/union.js",
+        "functionCount": 2,
+        "functionsCalled": 2,
+        "signals": []
+      },
+      {
+        "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/utils/yodaOwl.js",
+        "functionCount": 22,
+        "functionsCalled": 11,
+        "signals": []
+      },
+      {
+        "module": "npm/@wmfe/wxapp-component-utils/src/wx/login.js",
+        "functionCount": 2,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "qrcodeLogin/index.js",
+        "functionCount": 20,
+        "functionsCalled": 5,
+        "signals": [
+          "getFingerPrint"
+        ]
+      },
+      {
+        "module": "qrcodeLogin/utils/config.js",
+        "functionCount": 5,
+        "functionsCalled": 3,
+        "signals": []
+      },
+      {
+        "module": "qrcodeLogin/utils/modules.js",
+        "functionCount": 1,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "qrcodeLogin/utils/utils.js",
+        "functionCount": 16,
+        "functionsCalled": 5,
+        "signals": [
+          "getFingerPrint"
+        ]
+      },
+      {
+        "module": "utils/nfc-login.js",
+        "functionCount": 9,
+        "functionsCalled": 3,
+        "signals": []
+      },
+      {
+        "module": "index/pages/login/login.js",
+        "functionCount": 11,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/image/image.js",
+        "functionCount": 19,
+        "functionsCalled": 4,
+        "signals": [
+          "getRiskControlFingerprint"
+        ]
+      },
+      {
+        "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/inference/inference.js",
+        "functionCount": 34,
+        "functionsCalled": 6,
+        "signals": [
+          "getRiskControlFingerprint"
+        ]
+      },
+      {
+        "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/slider/slider.js",
+        "functionCount": 22,
+        "functionsCalled": 5,
+        "signals": [
+          "getRiskControlFingerprint"
+        ]
+      },
+      {
+        "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/yoda/yoda.js",
+        "functionCount": 26,
+        "functionsCalled": 5,
+        "signals": []
+      },
+      {
+        "module": "promotion-h5/modules/jsguard.js",
+        "functionCount": 2,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "promotion-h5/npm/jsguard.js",
+        "functionCount": 161,
+        "functionsCalled": 15,
+        "signals": [
+          "jsdfpVersion"
+        ]
+      },
+      {
+        "module": "mtpt-async/index-mine-components/npm/usercenter-member/bundles/bundle-member/dist/outComponents/member-util/exposure-fingerprint.js",
+        "functionCount": 4,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt/components/login-sdkV2/config.js",
+        "functionCount": 1,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt/components/login-sdkV2/index.js",
+        "functionCount": 23,
+        "functionsCalled": 3,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt/components/login-sdkV2/log.js",
+        "functionCount": 11,
+        "functionsCalled": 2,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt/mmb/wx/login/index.js",
+        "functionCount": 38,
+        "functionsCalled": 21,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt/mmb/wx/yoda/index.js",
+        "functionCount": 3,
+        "functionsCalled": 2,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt/utils/getFinger.js",
+        "functionCount": 3,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt/utils/init-login-sdk.js",
+        "functionCount": 4,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt/utils/loginService.js",
+        "functionCount": 20,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt/utils/yoda-sdk.js",
+        "functionCount": 5,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt/packages/finance-pay/pages/cashier/index.js",
+        "functionCount": 8,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt/packages/yoda/modules/index/index.js",
+        "functionCount": 8,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt/packages/yoda/yoda-middle/yoda-middle.js",
+        "functionCount": 8,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt/packages/yoda/yoda-silder/yoda-silder.js",
+        "functionCount": 8,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt/pages/login/login.js",
+        "functionCount": 8,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt/pages/loginAuth/loginAuth.js",
+        "functionCount": 12,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt/pages/loginV2/login.js",
+        "functionCount": 11,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt-sub-4/packages/im/utils/loginService.js",
+        "functionCount": 14,
+        "functionsCalled": 3,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt-sub-6/sub_address/address/pages/store/store.js",
+        "functionCount": 24,
+        "functionsCalled": 2,
+        "signals": [
+          "getRiskControlFingerprint"
+        ]
+      },
+      {
+        "module": "waimai-mt-sub-6/sub_address/address/pages/utils/loginUtil.js",
+        "functionCount": 4,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt-sub-6/packages/finance-pay/pages/cashier/index.js",
+        "functionCount": 8,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "waimai-mt-sub-13/packages/waimai-self-pick/homepage/mach_pro_waimai_homepage_self_pick/bundle.js",
+        "functionCount": 2,
+        "functionsCalled": 1,
+        "signals": [
+          "getRiskControlFingerprint"
+        ]
+      },
+      {
+        "module": "food/pages/mt/services/orderService.js",
+        "functionCount": 27,
+        "functionsCalled": 1,
+        "signals": [
+          "getRiskControlFingerprint"
+        ]
+      },
+      {
+        "module": "food/pages/mt/sec-kill-deal/components/WXLoginTip/index.js",
+        "functionCount": 8,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "food2/pages/channel-sublist/home/utils/api.js",
+        "functionCount": 40,
+        "functionsCalled": 8,
+        "signals": [
+          "getRiskControlFingerprint"
+        ]
+      },
+      {
+        "module": "food2/pages/channel-sublist/home/utils/mix/login/index.weapp.js",
+        "functionCount": 2,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "food2/pages/channel-sublist/home/utils/mix/yodaVerify/index.weapp.js",
+        "functionCount": 2,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "food2/pages/npm/_max/meituan-uni-fingerprint_1.0.1/lib/wechat-miniprogram/index.js",
+        "functionCount": 4,
+        "functionsCalled": 1,
+        "signals": [
+          "getRiskControlFingerprint"
+        ]
+      },
+      {
+        "module": "hotel/pages/buy-cnt/utils/login.js",
+        "functionCount": 2,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "hotel/components/login-comp/index.js",
+        "functionCount": 8,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "finance-member/utils/coupon-claim.js",
+        "functionCount": 17,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "finance-member/utils/coupon-constants.js",
+        "functionCount": 1,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "finance-member/utils/getAppConfig.js",
+        "functionCount": 6,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "finance-member/utils/getHost.js",
+        "functionCount": 4,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "finance-member/utils/host.js",
+        "functionCount": 5,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "finance-member/utils/member.js",
+        "functionCount": 22,
+        "functionsCalled": 2,
+        "signals": []
+      },
+      {
+        "module": "finance-member/utils/money.js",
+        "functionCount": 2,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "finance-member/utils/openIdToken.js",
+        "functionCount": 6,
+        "functionsCalled": 1,
+        "signals": [
+          "openIdToken"
+        ]
+      },
+      {
+        "module": "finance-member/utils/owl.js",
+        "functionCount": 3,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "finance-member/utils/request.js",
+        "functionCount": 9,
+        "functionsCalled": 3,
+        "signals": [
+          "x-auth-token",
+          "openIdToken"
+        ]
+      },
+      {
+        "module": "finance-member/pages/balance-records/index.js",
+        "functionCount": 16,
+        "functionsCalled": 9,
+        "signals": []
+      },
+      {
+        "module": "finance-member/pages/balance/index.js",
+        "functionCount": 14,
+        "functionsCalled": 7,
+        "signals": []
+      },
+      {
+        "module": "finance-member/pages/consume-detail/index.js",
+        "functionCount": 9,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "finance-member/pages/consume-records/index.js",
+        "functionCount": 13,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "finance-member/pages/coupon-detail/index.js",
+        "functionCount": 12,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "finance-member/pages/coupon-list/index.js",
+        "functionCount": 18,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "finance-member/pages/member-detail/index.js",
+        "functionCount": 30,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "finance-member/pages/member-register/index.js",
+        "functionCount": 21,
+        "functionsCalled": 4,
+        "signals": [
+          "openIdToken"
+        ]
+      },
+      {
+        "module": "finance-member/pages/poi-list/index.js",
+        "functionCount": 10,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "finance-member/pages/recharge-detail/index.js",
+        "functionCount": 9,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "finance-member/pages/recharge-success/index.js",
+        "functionCount": 14,
+        "functionsCalled": 9,
+        "signals": []
+      },
+      {
+        "module": "finance-member/pages/recharge/index.js",
+        "functionCount": 26,
+        "functionsCalled": 5,
+        "signals": [
+          "openIdToken"
+        ]
+      },
+      {
+        "module": "mt/components/food/prompt-login-module/index.js",
+        "functionCount": 8,
+        "functionsCalled": 4,
+        "signals": []
+      },
+      {
+        "module": "mobike/npm/@mtfe/wx-jsguard/dist/jsguard.js",
+        "functionCount": 223,
+        "functionsCalled": 145,
+        "signals": [
+          "jsdfpVersion"
+        ]
+      },
+      {
+        "module": "mobike/utils/login.js",
+        "functionCount": 14,
+        "functionsCalled": 3,
+        "signals": []
+      },
+      {
+        "module": "mobikeDynamic/subPackages/verify_mpsdk/utils/login.js",
+        "functionCount": 2,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "mobikeDynamic/utils/login.js",
+        "functionCount": 14,
+        "functionsCalled": 3,
+        "signals": []
+      },
+      {
+        "module": "account/account-ext/login/index.js",
+        "functionCount": 1,
+        "functionsCalled": 1,
+        "signals": []
+      },
+      {
+        "module": "account/account-ext/login/index2.js",
+        "functionCount": 100,
+        "functionsCalled": 36,
+        "signals": [
+          "getFingerPrint"
+        ]
+      },
+      {
+        "module": "account/account-ext/components/login-card/index.js",
+        "functionCount": 19,
+        "functionsCalled": 4,
+        "signals": []
+      }
+    ]
+  }
+]

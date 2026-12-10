@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-10T19:02:58.287Z",
+  "httpStatus": 200,
+  "deviceCount": 4,
+  "oldDeviceIdsAbsent": 18,
+  "allFourNamesVisible": true,
+  "devices": [
+    {
+      "id": "f0412d08-77a2-4bce-b6be-45dae6ad176b",
+      "name": "Diff全项验证-小象-704",
+      "state": "stopped"
+    },
+    {
+      "id": "4f787f6a-0d88-4a78-98eb-6531c20cf1c5",
+      "name": "Diff全项验证-美团-1599",
+      "state": "stopped"
+    },
+    {
+      "id": "784ed26c-e1f6-4105-abb3-ef4c5fe54690",
+      "name": "Diff全项验证-拼多多-1878",
+      "state": "stopped"
+    },
+    {
+      "id": "3cad74e8-7588-4e38-94eb-68d9cad51171",
+      "name": "Diff全项验证-京东-900",
+      "state": "stopped"
+    }
+  ],
+  "publicForwardingNote": "Browser UI was verified against backend 127.0.0.1:3000; ambient host-forwarded localhost:61940 is not independently reachable from this container."
+}

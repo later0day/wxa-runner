@@ -1,0 +1,4641 @@
+{
+  "id": "4f787f6a-0d88-4a78-98eb-6531c20cf1c5",
+  "appid": "wxde8ac0a21135c07d",
+  "version": "1599",
+  "checkedAt": "2026-12-10T18:40:17.031Z",
+  "sdkAvailableMs": 4647,
+  "templateFields": 43,
+  "templateMismatches": 0,
+  "nativeReadChecks": [
+    {
+      "api": "getNetworkType",
+      "sample": 0,
+      "field": "hasSystemProxy",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 0,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 0,
+      "field": "signalStrength",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 0,
+      "field": "weakNet",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 1,
+      "field": "hasSystemProxy",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 1,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 1,
+      "field": "signalStrength",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 1,
+      "field": "weakNet",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 2,
+      "field": "hasSystemProxy",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 2,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 2,
+      "field": "signalStrength",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 2,
+      "field": "weakNet",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 3,
+      "field": "hasSystemProxy",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 3,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 3,
+      "field": "signalStrength",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 3,
+      "field": "weakNet",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 4,
+      "field": "hasSystemProxy",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 4,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 4,
+      "field": "signalStrength",
+      "matched": true
+    },
+    {
+      "api": "getNetworkType",
+      "sample": 4,
+      "field": "weakNet",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "notificationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "batteryLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "locationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "phoneCalendarAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "microphoneEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "bluetoothAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "locationReducedAccuracy",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "albumAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "notificationAlertAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "notificationBadgeAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "notificationSoundAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "microphoneAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "cameraAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "devicePixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "network",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "locations",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "localIPAddress",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "simulatedRecordingState",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 0,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "notificationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "batteryLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "locationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "phoneCalendarAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "microphoneEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "bluetoothAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "locationReducedAccuracy",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "albumAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "notificationAlertAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "notificationBadgeAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "notificationSoundAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "microphoneAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "cameraAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "devicePixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "network",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "locations",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "localIPAddress",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "simulatedRecordingState",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 1,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "notificationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "batteryLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "locationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "phoneCalendarAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "microphoneEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "bluetoothAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "locationReducedAccuracy",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "albumAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "notificationAlertAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "notificationBadgeAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "notificationSoundAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "microphoneAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "cameraAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "devicePixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "network",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "locations",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "localIPAddress",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "simulatedRecordingState",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 2,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "notificationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "batteryLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "locationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "phoneCalendarAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "microphoneEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "bluetoothAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "locationReducedAccuracy",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "albumAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "notificationAlertAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "notificationBadgeAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "notificationSoundAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "microphoneAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "cameraAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "devicePixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "network",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "locations",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "localIPAddress",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "simulatedRecordingState",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 3,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "notificationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "locationEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "batteryLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "bluetoothEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "locationAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "phoneCalendarAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "microphoneEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "wifiEnabled",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "bluetoothAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "locationReducedAccuracy",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "albumAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "notificationAlertAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "notificationBadgeAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "notificationSoundAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "microphoneAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "cameraAuthorized",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "deviceOrientation",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "devicePixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "network",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "locations",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "localIPAddress",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "simulatedRecordingState",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "networkType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo",
+      "sample": 4,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 0,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 1,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "pixelRatio",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "screenWidth",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "screenHeight",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "windowTop",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "windowBottom",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:windowInfo",
+      "sample": 2,
+      "field": "safeAreaInsets",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 0,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "enableDebug",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "language",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "version",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "theme",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "fontSizeSetting",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "host",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "fontSizeScaleFactor",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "appName",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "translateLanguage",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:appBaseInfo",
+      "sample": 1,
+      "field": "SDKVersion",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 0,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 1,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 2,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 2,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 2,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 2,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 2,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 2,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 2,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 2,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 2,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 2,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 3,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 3,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 3,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 3,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 3,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 3,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 3,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 3,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 3,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 3,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 4,
+      "field": "brand",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 4,
+      "field": "benchmarkLevel",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 4,
+      "field": "abi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 4,
+      "field": "deviceAbi",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 4,
+      "field": "cpuType",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 4,
+      "field": "mode",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 4,
+      "field": "model",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 4,
+      "field": "system",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 4,
+      "field": "platform",
+      "matched": true
+    },
+    {
+      "api": "getSystemInfo:deviceInfo",
+      "sample": 4,
+      "field": "memorySize",
+      "matched": true
+    },
+    {
+      "api": "getScreenBrightness",
+      "sample": 0,
+      "field": "value",
+      "matched": true
+    },
+    {
+      "api": "getScreenBrightness",
+      "sample": 1,
+      "field": "value",
+      "matched": true
+    },
+    {
+      "api": "getBatteryInfo",
+      "sample": 0,
+      "field": "level",
+      "matched": true
+    },
+    {
+      "api": "getBatteryInfo",
+      "sample": 0,
+      "field": "isCharging",
+      "matched": true
+    },
+    {
+      "api": "getBatteryInfo",
+      "sample": 1,
+      "field": "level",
+      "matched": true
+    },
+    {
+      "api": "getBatteryInfo",
+      "sample": 1,
+      "field": "isCharging",
+      "matched": true
+    }
+  ],
+  "nativeReadMismatches": 0,
+  "uaMatches": [
+    true,
+    true,
+    true
+  ],
+  "wxEcho": {
+    "outcome": "success",
+    "statusCode": 200,
+    "origin": "27.148.88.235",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.63(0x18003f2f) NetType/WIFI Language/zh_CN",
+    "referer": "https://servicewechat.com/wxde8ac0a21135c07d/1599/page-frame.html",
+    "error": "request:ok"
+  },
+  "rendererEcho": {
+    "status": 200,
+    "origin": "27.148.88.235",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.63(0x18003f2f) NetType/WIFI Language/zh_CN",
+    "referer": "https://servicewechat.com/wxde8ac0a21135c07d/1599/page-frame.html"
+  },
+  "snapshotUnchanged": true,
+  "businessErrors": [
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "undefined"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "Cannot read properties of undefined (reading 'openId')"
+    },
+    {
+      "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openId')"
+    }
+  ],
+  "moduleExecution": [
+    {
+      "module": "utils/novelLogin.js",
+      "functionCount": 11,
+      "functionsCalled": 2,
+      "signals": []
+    },
+    {
+      "module": "utils/util.js",
+      "functionCount": 30,
+      "functionsCalled": 4,
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "module": "components/login-reminder/index.js",
+      "functionCount": 4,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "npm/@mtfe/weapp-safety-request/dist/standard/utils/yoda.js",
+      "functionCount": 19,
+      "functionsCalled": 11,
+      "signals": []
+    },
+    {
+      "module": "npm/@mtfe/wx-jsguard/dist/jsguard.js",
+      "functionCount": 292,
+      "functionsCalled": 220,
+      "signals": [
+        "jsdfpVersion"
+      ]
+    },
+    {
+      "module": "npm/@mtfe/wx-rc-finger/dist/finger.js",
+      "functionCount": 3,
+      "functionsCalled": 3,
+      "signals": []
+    },
+    {
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/image/imageAPI.js",
+      "functionCount": 11,
+      "functionsCalled": 5,
+      "signals": []
+    },
+    {
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/inference/inferenceSDK.js",
+      "functionCount": 17,
+      "functionsCalled": 3,
+      "signals": []
+    },
+    {
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/sdk/common.min.js",
+      "functionCount": 62,
+      "functionsCalled": 7,
+      "signals": []
+    },
+    {
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/sdk/fenvp.min.js",
+      "functionCount": 56,
+      "functionsCalled": 37,
+      "signals": []
+    },
+    {
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/slider/sliderAPI.js",
+      "functionCount": 12,
+      "functionsCalled": 7,
+      "signals": []
+    },
+    {
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/slider/sliderSDK.js",
+      "functionCount": 21,
+      "functionsCalled": 5,
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/utils/api.js",
+      "functionCount": 35,
+      "functionsCalled": 9,
+      "signals": []
+    },
+    {
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/utils/config.js",
+      "functionCount": 10,
+      "functionsCalled": 9,
+      "signals": []
+    },
+    {
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/utils/format.js",
+      "functionCount": 2,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/utils/union.js",
+      "functionCount": 2,
+      "functionsCalled": 2,
+      "signals": []
+    },
+    {
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/utils/yodaOwl.js",
+      "functionCount": 22,
+      "functionsCalled": 13,
+      "signals": []
+    },
+    {
+      "module": "npm/@wmfe/wxapp-component-utils/src/wx/login.js",
+      "functionCount": 2,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "qrcodeLogin/index.js",
+      "functionCount": 20,
+      "functionsCalled": 5,
+      "signals": [
+        "getFingerPrint"
+      ]
+    },
+    {
+      "module": "qrcodeLogin/utils/config.js",
+      "functionCount": 5,
+      "functionsCalled": 3,
+      "signals": []
+    },
+    {
+      "module": "qrcodeLogin/utils/modules.js",
+      "functionCount": 1,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "qrcodeLogin/utils/utils.js",
+      "functionCount": 16,
+      "functionsCalled": 5,
+      "signals": [
+        "getFingerPrint"
+      ]
+    },
+    {
+      "module": "utils/nfc-login.js",
+      "functionCount": 9,
+      "functionsCalled": 3,
+      "signals": []
+    },
+    {
+      "module": "index/pages/login/login.js",
+      "functionCount": 13,
+      "functionsCalled": 8,
+      "signals": []
+    },
+    {
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/image/image.js",
+      "functionCount": 73,
+      "functionsCalled": 33,
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/inference/inference.js",
+      "functionCount": 68,
+      "functionsCalled": 19,
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/slider/slider.js",
+      "functionCount": 44,
+      "functionsCalled": 25,
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/yoda/yoda.js",
+      "functionCount": 34,
+      "functionsCalled": 14,
+      "signals": []
+    },
+    {
+      "module": "promotion-h5/modules/jsguard.js",
+      "functionCount": 2,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "promotion-h5/npm/jsguard.js",
+      "functionCount": 161,
+      "functionsCalled": 15,
+      "signals": [
+        "jsdfpVersion"
+      ]
+    },
+    {
+      "module": "mtpt-async/index-mine-components/npm/usercenter-member/bundles/bundle-member/dist/outComponents/member-util/exposure-fingerprint.js",
+      "functionCount": 4,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt/components/login-sdkV2/config.js",
+      "functionCount": 1,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt/components/login-sdkV2/index.js",
+      "functionCount": 23,
+      "functionsCalled": 3,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt/components/login-sdkV2/log.js",
+      "functionCount": 11,
+      "functionsCalled": 2,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt/mmb/wx/login/index.js",
+      "functionCount": 38,
+      "functionsCalled": 21,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt/mmb/wx/yoda/index.js",
+      "functionCount": 3,
+      "functionsCalled": 2,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt/utils/getFinger.js",
+      "functionCount": 3,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt/utils/init-login-sdk.js",
+      "functionCount": 4,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt/utils/loginService.js",
+      "functionCount": 20,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt/utils/yoda-sdk.js",
+      "functionCount": 5,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt/packages/finance-pay/pages/cashier/index.js",
+      "functionCount": 8,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt/packages/yoda/modules/index/index.js",
+      "functionCount": 8,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt/packages/yoda/yoda-middle/yoda-middle.js",
+      "functionCount": 8,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt/packages/yoda/yoda-silder/yoda-silder.js",
+      "functionCount": 8,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt/pages/login/login.js",
+      "functionCount": 8,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt/pages/loginAuth/loginAuth.js",
+      "functionCount": 12,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt/pages/loginV2/login.js",
+      "functionCount": 11,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt-sub-4/packages/im/utils/loginService.js",
+      "functionCount": 14,
+      "functionsCalled": 3,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt-sub-6/sub_address/address/pages/store/store.js",
+      "functionCount": 24,
+      "functionsCalled": 2,
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "module": "waimai-mt-sub-6/sub_address/address/pages/utils/loginUtil.js",
+      "functionCount": 4,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt-sub-6/packages/finance-pay/pages/cashier/index.js",
+      "functionCount": 8,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "waimai-mt-sub-13/packages/waimai-self-pick/homepage/mach_pro_waimai_homepage_self_pick/bundle.js",
+      "functionCount": 2,
+      "functionsCalled": 1,
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "module": "food/pages/mt/services/orderService.js",
+      "functionCount": 27,
+      "functionsCalled": 1,
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "module": "food/pages/mt/sec-kill-deal/components/WXLoginTip/index.js",
+      "functionCount": 8,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "food2/pages/channel-sublist/home/utils/api.js",
+      "functionCount": 40,
+      "functionsCalled": 8,
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "module": "food2/pages/channel-sublist/home/utils/mix/login/index.weapp.js",
+      "functionCount": 2,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "food2/pages/channel-sublist/home/utils/mix/yodaVerify/index.weapp.js",
+      "functionCount": 2,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "food2/pages/npm/_max/meituan-uni-fingerprint_1.0.1/lib/wechat-miniprogram/index.js",
+      "functionCount": 4,
+      "functionsCalled": 1,
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "module": "hotel/pages/buy-cnt/utils/login.js",
+      "functionCount": 2,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "hotel/components/login-comp/index.js",
+      "functionCount": 8,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "mt/components/food/prompt-login-module/index.js",
+      "functionCount": 8,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "mobike/npm/@mtfe/wx-jsguard/dist/jsguard.js",
+      "functionCount": 229,
+      "functionsCalled": 151,
+      "signals": [
+        "jsdfpVersion"
+      ]
+    },
+    {
+      "module": "mobike/utils/login.js",
+      "functionCount": 14,
+      "functionsCalled": 3,
+      "signals": []
+    },
+    {
+      "module": "account/account-ext/login/index.js",
+      "functionCount": 1,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "account/account-ext/login/index2.js",
+      "functionCount": 101,
+      "functionsCalled": 39,
+      "signals": [
+        "getFingerPrint"
+      ]
+    },
+    {
+      "module": "account/account-ext/components/login-card/index.js",
+      "functionCount": 19,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "free-novel/pages/login.js",
+      "functionCount": 5,
+      "functionsCalled": 2,
+      "signals": []
+    },
+    {
+      "module": "mobikeDynamic/subPackages/verify_mpsdk/utils/login.js",
+      "functionCount": 2,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "mobikeDynamic/utils/login.js",
+      "functionCount": 14,
+      "functionsCalled": 3,
+      "signals": []
+    },
+    {
+      "module": "intelligent-order-home/lib/modules/jsguard.js",
+      "functionCount": 9,
+      "functionsCalled": 8,
+      "signals": [
+        "getFingerPrint"
+      ]
+    },
+    {
+      "module": "intelligent-order-home/lib/npm/jsguard.js",
+      "functionCount": 220,
+      "functionsCalled": 138,
+      "signals": [
+        "jsdfpVersion"
+      ]
+    },
+    {
+      "module": "finance-member/utils/coupon-claim.js",
+      "functionCount": 17,
+      "functionsCalled": 3,
+      "signals": []
+    },
+    {
+      "module": "finance-member/utils/coupon-constants.js",
+      "functionCount": 1,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "finance-member/utils/getAppConfig.js",
+      "functionCount": 6,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "finance-member/utils/getHost.js",
+      "functionCount": 4,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "finance-member/utils/host.js",
+      "functionCount": 5,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "finance-member/utils/member.js",
+      "functionCount": 22,
+      "functionsCalled": 2,
+      "signals": []
+    },
+    {
+      "module": "finance-member/utils/money.js",
+      "functionCount": 2,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "finance-member/utils/openIdToken.js",
+      "functionCount": 6,
+      "functionsCalled": 1,
+      "signals": [
+        "openIdToken"
+      ]
+    },
+    {
+      "module": "finance-member/utils/owl.js",
+      "functionCount": 3,
+      "functionsCalled": 1,
+      "signals": []
+    },
+    {
+      "module": "finance-member/utils/request.js",
+      "functionCount": 9,
+      "functionsCalled": 3,
+      "signals": [
+        "x-auth-token",
+        "openIdToken"
+      ]
+    },
+    {
+      "module": "finance-member/pages/balance-records/index.js",
+      "functionCount": 14,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "finance-member/pages/balance/index.js",
+      "functionCount": 13,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "finance-member/pages/consume-detail/index.js",
+      "functionCount": 9,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "finance-member/pages/consume-records/index.js",
+      "functionCount": 13,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "finance-member/pages/coupon-detail/index.js",
+      "functionCount": 12,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "finance-member/pages/coupon-list/index.js",
+      "functionCount": 18,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "finance-member/pages/member-detail/index.js",
+      "functionCount": 32,
+      "functionsCalled": 9,
+      "signals": []
+    },
+    {
+      "module": "finance-member/pages/member-register/index.js",
+      "functionCount": 22,
+      "functionsCalled": 7,
+      "signals": [
+        "openIdToken"
+      ]
+    },
+    {
+      "module": "finance-member/pages/poi-list/index.js",
+      "functionCount": 10,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "finance-member/pages/recharge-detail/index.js",
+      "functionCount": 9,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "finance-member/pages/recharge-success/index.js",
+      "functionCount": 11,
+      "functionsCalled": 4,
+      "signals": []
+    },
+    {
+      "module": "finance-member/pages/recharge/index.js",
+      "functionCount": 25,
+      "functionsCalled": 2,
+      "signals": [
+        "openIdToken"
+      ]
+    }
+  ],
+  "sourceModules": [
+    {
+      "file": "app-service.js",
+      "module": "account/account-core/index.js",
+      "sha256": "1bdd4ebc2c73c65647ebaf5b5c7716a4f1260a22ba94de774dd8266e024e9d48",
+      "signals": [
+        "getFingerPrint"
+      ]
+    },
+    {
+      "file": "app-service.js",
+      "module": "baseline.js",
+      "sha256": "4f3ff87551dbeff03d4ef5d37a0e1491eb780656f18382a8f3b6a8760832b1a9",
+      "signals": []
+    },
+    {
+      "file": "app-service.js",
+      "module": "npm/@mtfe/weapp-sdk-baseline/baseline.js",
+      "sha256": "3ac88d08de31ee1e8eff14facace0cb0e763fcc63393a1fafaed2bd5a231f830",
+      "signals": []
+    },
+    {
+      "file": "app-service.js",
+      "module": "npm/@mtfe/wx-jsguard/dist/jsguard.js",
+      "sha256": "b22969df4fd1a60cb4cd3869bbef4e3b23798118c10f1884d8f6afa05421f012",
+      "signals": [
+        "fingerPrintData"
+      ]
+    },
+    {
+      "file": "app-service.js",
+      "module": "npm/@mtfe/wx-rc-finger/dist/finger.js",
+      "sha256": "77f9c2a9961f688aca5185e21056b04f5c3534233df13813efad47b151fa040d",
+      "signals": []
+    },
+    {
+      "file": "app-service.js",
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/slider/sliderSDK.js",
+      "sha256": "8862d2086e137985bf7848b24e795e8816ae14abbb8ab0be55f6368194cf6a21",
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "file": "app-service.js",
+      "module": "npm/@wmfe/kangaroox-core/dist/es6/lib/api-core/native-api.js",
+      "sha256": "a50740677ef65c1d8434084b42fe18da20d9a1f2efc146296c218e7808a4bfbe",
+      "signals": [
+        "Soter"
+      ]
+    },
+    {
+      "file": "app-service.js",
+      "module": "qrcodeLogin/index.js",
+      "sha256": "e2c23a82725e8489d7b4180f61e4fbe1eac8787e20da39b8874698eab4a4c286",
+      "signals": [
+        "getFingerPrint"
+      ]
+    },
+    {
+      "file": "app-service.js",
+      "module": "qrcodeLogin/utils/modules.js",
+      "sha256": "1169a100602adc9f225cce843e3c74a649df598166ecb6bed013720558cb2deb",
+      "signals": []
+    },
+    {
+      "file": "app-service.js",
+      "module": "qrcodeLogin/utils/utils.js",
+      "sha256": "4f0aba76a55e8056eefa1f970ed67cd3e5d6f7c76288c675c4809bd7a9cab309",
+      "signals": [
+        "getFingerPrint"
+      ]
+    },
+    {
+      "file": "app-service.js",
+      "module": "app.js",
+      "sha256": "ec6ea26e7c775ae2155cd9738db235c99e73be72c5cfb53ab4f79da1e6505903",
+      "signals": []
+    },
+    {
+      "file": "app-service.js",
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/image/image.js",
+      "sha256": "4023185ea34e3fc59108a8eb3c3e131963a1ef0966aec22c4edd56c50f282393",
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "file": "app-service.js",
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/inference/inference.js",
+      "sha256": "bb72fe0d10494b4851b282a5220c8d66e09e30e7ee6580d5cf7a17efe5a28b82",
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    },
+    {
+      "file": "app-service.js",
+      "module": "npm/@mtfe/yoda-static-weapp/yoda_modules/component/slider/slider.js",
+      "sha256": "8f27f8a235a393d4b50008eb9937265c870bec3efc5e96109924589053c6c29e",
+      "signals": [
+        "getRiskControlFingerprint"
+      ]
+    }
+  ],
+  "eventRegistrations": [
+    {
+      "api": "onNetworkStatusChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onAccelerometerChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onDeviceMotionChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onGyroscopeChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onCompassChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onUserCaptureScreen",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onScreenRecordingStateChanged",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onMemoryWarning",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onKeyboardHeightChange",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onAppShow",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onAppHide",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    },
+    {
+      "api": "onWindowResize",
+      "outcome": "registered-only",
+      "callbacks": 0,
+      "invalid": 0
+    }
+  ],
+  "diagnostics": {
+    "nativeProfileProvider": {
+      "scope": "native handler only; bypasses SDK tap gate, not a successful public API call",
+      "errMsg": "getUserProfile:fail real user profile source not configured",
+      "keys": [
+        "errMsg"
+      ]
+    },
+    "missingSources": {
+      "location": false,
+      "wifi": true,
+      "localIPAddress": false
+    },
+    "sensorEnvironment": {
+      "secureContext": true,
+      "deviceMotionEvent": "function",
+      "deviceOrientationEvent": "function"
+    },
+    "eventObservationMs": 20000,
+    "syntheticEventsInjected": false
+  },
+  "steps": [
+    {
+      "phase": "homepage",
+      "route": "index/pages/mt/mt",
+      "requestCount": 23,
+      "errors": [
+        {
+          "message": "Cannot read properties of undefined (reading 'openId')"
+        },
+        {
+          "message": "Cannot read properties of undefined (reading 'openId')"
+        },
+        {
+          "message": "Cannot read properties of undefined (reading 'openId')"
+        }
+      ],
+      "action": "homepage"
+    },
+    {
+      "action": "navigate original business route",
+      "target": "index/pages/mine/mine",
+      "navigation": {
+        "errMsg": "switchTab:ok"
+      },
+      "before": {
+        "phase": "index/pages/mine/mine",
+        "route": "account/account-ext/pages/entry/index",
+        "requestCount": 48,
+        "errors": [
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openI"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "undefined"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'ope"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          }
+        ]
+      },
+      "controlledTouch": true,
+      "after": {
+        "phase": "index/pages/mine/mine",
+        "route": "account/account-ext/pages/entry/index",
+        "requestCount": 62,
+        "errors": [
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openI"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "undefined"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'ope"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          }
+        ]
+      }
+    },
+    {
+      "action": "navigate original business route",
+      "target": "index/pages/login/login",
+      "navigation": {
+        "errMsg": "redirectTo:ok"
+      },
+      "before": {
+        "phase": "index/pages/login/login",
+        "route": "account/account-ext/pages/entry/index",
+        "requestCount": 70,
+        "errors": [
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openI"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "undefined"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'ope"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=undefined&ci=&isAll=true&app=waimai_program&version_name=10.48.01&platform=ios, Cannot read properties of undefined (r"
+          }
+        ]
+      },
+      "controlledTouch": true,
+      "after": {
+        "phase": "index/pages/login/login",
+        "route": "account/account-ext/pages/entry/index",
+        "requestCount": 74,
+        "errors": [
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openI"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "undefined"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'ope"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=undefined&ci=&isAll=true&app=waimai_program&version_name=10.48.01&platform=ios, Cannot read properties of undefined (r"
+          }
+        ]
+      }
+    },
+    {
+      "action": "navigate original business route",
+      "target": "intelligent-order-home/pages/order-home/index",
+      "navigation": {
+        "errMsg": "redirectTo:ok"
+      },
+      "before": {
+        "phase": "intelligent-order-home/pages/order-home/index",
+        "route": "account/account-ext/pages/entry/index",
+        "requestCount": 91,
+        "errors": [
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openI"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "undefined"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'ope"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=undefined&ci=&isAll=true&app=waimai_program&version_name=10.48.01&platform=ios, Cannot read properties of undefined (r"
+          },
+          {
+            "message": "undefined"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://pike-lb.dianping.com/loadbalanceV2, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "用户从登录入口页面退出\nSDKAPI: login\nSDKAPI: login"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          }
+        ]
+      },
+      "controlledTouch": true,
+      "after": {
+        "phase": "intelligent-order-home/pages/order-home/index",
+        "route": "account/account-ext/pages/entry/index",
+        "requestCount": 101,
+        "errors": [
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openI"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "undefined"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'ope"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=undefined&ci=&isAll=true&app=waimai_program&version_name=10.48.01&platform=ios, Cannot read properties of undefined (r"
+          },
+          {
+            "message": "undefined"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://pike-lb.dianping.com/loadbalanceV2, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "用户从登录入口页面退出\nSDKAPI: login\nSDKAPI: login"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          }
+        ]
+      }
+    },
+    {
+      "action": "navigate original business route",
+      "target": "index/pages/antiReq/index",
+      "navigation": {
+        "errMsg": "redirectTo:ok"
+      },
+      "before": {
+        "phase": "index/pages/antiReq/index",
+        "route": "index/pages/antiReq/index",
+        "requestCount": 112,
+        "errors": [
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openI"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "undefined"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'ope"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=undefined&ci=&isAll=true&app=waimai_program&version_name=10.48.01&platform=ios, Cannot read properties of undefined (r"
+          },
+          {
+            "message": "undefined"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://pike-lb.dianping.com/loadbalanceV2, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "用户从登录入口页面退出\nSDKAPI: login\nSDKAPI: login"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          }
+        ]
+      },
+      "controlledTouch": true,
+      "after": {
+        "phase": "index/pages/antiReq/index",
+        "route": "index/pages/antiReq/index",
+        "requestCount": 121,
+        "errors": [
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openI"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "undefined"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'ope"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=undefined&ci=&isAll=true&app=waimai_program&version_name=10.48.01&platform=ios, Cannot read properties of undefined (r"
+          },
+          {
+            "message": "undefined"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://pike-lb.dianping.com/loadbalanceV2, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "用户从登录入口页面退出\nSDKAPI: login\nSDKAPI: login"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          }
+        ]
+      }
+    },
+    {
+      "action": "navigate original business route",
+      "target": "finance-member/pages/member-register/index",
+      "navigation": {
+        "errMsg": "redirectTo:ok"
+      },
+      "before": {
+        "phase": "finance-member/pages/member-register/index",
+        "route": "index/pages/login/login",
+        "requestCount": 129,
+        "errors": [
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openI"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "undefined"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'ope"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=undefined&ci=&isAll=true&app=waimai_program&version_name=10.48.01&platform=ios, Cannot read properties of undefined (r"
+          },
+          {
+            "message": "undefined"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://pike-lb.dianping.com/loadbalanceV2, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "用户从登录入口页面退出\nSDKAPI: login\nSDKAPI: login"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          }
+        ]
+      },
+      "controlledTouch": true,
+      "after": {
+        "phase": "finance-member/pages/member-register/index",
+        "route": "index/pages/login/login",
+        "requestCount": 133,
+        "errors": [
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://hreport.meituan.com/delivery/api/configFile, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/iplocate?key=mb262dc45d574eaaaefa124851d3f9bw&ret_coordtype=GCJ02, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lbsapi.meituan.com/v1/location/regeo, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=1&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'openI"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://s3.meituan.net/v1/mss_24c1e05b968a4937bf34e2f4ff68639e/thunders/prod/mt-mads_config/source/index.json, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://lx0.meituan.com/wxapi/trackblk/wxapp/config, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "undefined"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=null&ci=825&isAll=true&app=wechat&version_name=10.48.1&platform=ios, Cannot read properties of undefined (reading 'ope"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://apimobile.meituan.com/abtest/v2/getClientAbTestResult?uuid=&openid=undefined&ci=&isAll=true&app=waimai_program&version_name=10.48.01&platform=ios, Cannot read properties of undefined (r"
+          },
+          {
+            "message": "undefined"
+          },
+          {
+            "message": "[mt-weapp-request failed]: https://pike-lb.dianping.com/loadbalanceV2, Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "用户从登录入口页面退出\nSDKAPI: login\nSDKAPI: login"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          },
+          {
+            "message": "Cannot read properties of undefined (reading 'openId')"
+          }
+        ]
+      }
+    }
+  ],
+  "events": {
+    "homepage:onAppRoute": 1,
+    "homepage:onRequestTaskStateChange": 20,
+    "homepage:onLoadSubPackageTaskStateChange": 10,
+    "homepage:onAppRouteDone": 1,
+    "index/pages/mine/mine:onRequestTaskStateChange": 94,
+    "index/pages/mine/mine:onAppRoute": 2,
+    "index/pages/mine/mine:onAppRouteDone": 2,
+    "index/pages/mine/mine:onLoadSubPackageTaskStateChange": 2,
+    "index/pages/mine/mine:onViewDidResize": 1,
+    "index/pages/mine/mine:onKeyboardHeightChange": 1,
+    "index/pages/login/login:onRequestTaskStateChange": 22,
+    "index/pages/login/login:onAppRoute": 2,
+    "index/pages/login/login:onAppRouteDone": 2,
+    "intelligent-order-home/pages/order-home/index:onRequestTaskStateChange": 52,
+    "intelligent-order-home/pages/order-home/index:onAppRoute": 3,
+    "intelligent-order-home/pages/order-home/index:onViewDidResize": 2,
+    "intelligent-order-home/pages/order-home/index:onKeyboardHeightChange": 1,
+    "intelligent-order-home/pages/order-home/index:onLoadSubPackageTaskStateChange": 2,
+    "intelligent-order-home/pages/order-home/index:onAppRouteDone": 2,
+    "index/pages/antiReq/index:onAppRoute": 1,
+    "index/pages/antiReq/index:onRequestTaskStateChange": 36,
+    "index/pages/antiReq/index:onAppRouteDone": 1,
+    "finance-member/pages/member-register/index:onAppRoute": 2,
+    "finance-member/pages/member-register/index:onRequestTaskStateChange": 46,
+    "finance-member/pages/member-register/index:onAppRouteDone": 2
+  },
+  "nonEmptyRequestFieldOccurrences": {
+    "M-TRACEID": 16,
+    "mtgsig": 14,
+    "fingerPrintData": 4,
+    "oneid_mini_program": 18,
+    "oneid_platform": 18,
+    "oneid_sdk_version": 18,
+    "oneid_wechat_localid": 18,
+    "oneid_backfill": 18,
+    "oneid_iswxid": 18,
+    "longitude": 16,
+    "latitude": 16,
+    "entranceId": 1,
+    "appletsFingerprint": 1,
+    "browseLatitudeGcj02": 1,
+    "browseLongitudeGcj02": 1,
+    "actualLatitudeGcj02": 1,
+    "actualLongitudeGcj02": 1
+  },
+  "countsAreBoundedObservation": true,
+  "nativeCallSampleCount": 2593,
+  "nativeCallSampleCap": 10000,
+  "nativeCountsTruncated": false,
+  "consumerBreakpoints": [],
+  "memberConsumerDryRuns": [],
+  "guardedRequests": [],
+  "serializerInputs": [],
+  "observerErrors": [],
+  "applicationResponseStatusCounts": [
+    {
+      "status": null,
+      "application": {},
+      "count": 5
+    },
+    {
+      "status": 200,
+      "application": {},
+      "count": 86
+    },
+    {
+      "status": 200,
+      "application": {
+        "code": 0
+      },
+      "count": 19
+    },
+    {
+      "status": 304,
+      "application": {},
+      "count": 5
+    },
+    {
+      "status": 200,
+      "application": {
+        "code": 200
+      },
+      "count": 7
+    },
+    {
+      "status": 200,
+      "application": {
+        "status": 200
+      },
+      "count": 13
+    },
+    {
+      "status": 403,
+      "application": {},
+      "count": 1
+    },
+    {
+      "status": 200,
+      "application": {
+        "code": 1
+      },
+      "count": 1
+    },
+    {
+      "status": 200,
+      "application": {
+        "code": 10001,
+        "success": false
+      },
+      "count": 3
+    }
+  ]
+}

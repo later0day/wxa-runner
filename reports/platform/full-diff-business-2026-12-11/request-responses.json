@@ -1,0 +1,1793 @@
+[
+  {
+    "id": "3cad74e8-7588-4e38-94eb-68d9cad51171",
+    "report": "jd",
+    "checkedAt": "2026-12-10T18:47:42.203Z",
+    "observeMs": 15000,
+    "observation": {
+      "route": "pages/index/index",
+      "requestCount": 35,
+      "requests": [
+        {
+          "endpoint": "https://neptune.jd.com/log/m/v3",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 18
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 15
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 13
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 11
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 25
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 25
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 25
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 30
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 30
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": [
+            {
+              "name": "data",
+              "type": "array",
+              "nonEmpty": true,
+              "length": 10
+            }
+          ]
+        },
+        {
+          "endpoint": "https://neptune.jd.com/log/m/v3",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 30
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 30
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 30
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 28
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 27
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 27
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 27
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 27
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 27
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 27
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": [
+            {
+              "name": "data",
+              "type": "array",
+              "nonEmpty": true,
+              "length": 10
+            }
+          ]
+        },
+        {
+          "endpoint": "https://neptune.jd.com/log/m/v3",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 27
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 27
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 27
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 24
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 22
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": [
+            {
+              "name": "data",
+              "type": "array",
+              "nonEmpty": true,
+              "length": 5
+            }
+          ]
+        },
+        {
+          "endpoint": "https://neptune.jd.com/log/m/v3",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 26
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 26
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 26
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 26
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 26
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 26
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 26
+            },
+            {
+              "name": "eid",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 30
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": [
+            {
+              "name": "data",
+              "type": "array",
+              "nonEmpty": true,
+              "length": 8
+            }
+          ]
+        },
+        {
+          "endpoint": "https://api.m.jd.com/client.action",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "h5st",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 679
+            }
+          ],
+          "bodyEncoding": "form",
+          "encodedPayload": []
+        }
+      ],
+      "appState": [],
+      "applicationResponses": [
+        {
+          "endpoint": "https://api.m.jd.com/client.action",
+          "transportState": "fail",
+          "application": {}
+        },
+        {
+          "endpoint": "https://api.m.jd.com/client.action",
+          "transportState": "fail",
+          "application": {}
+        }
+      ]
+    },
+    "responses": [
+      {
+        "endpoint": "https://neptune.jd.com/log/m/v3",
+        "status": 200,
+        "proxyId": "fc096a59-c7f0-4370-ba12-0843b6955a7e"
+      }
+    ]
+  },
+  {
+    "id": "784ed26c-e1f6-4105-abb3-ef4c5fe54690",
+    "report": "pdd",
+    "checkedAt": "2026-12-10T18:48:01.261Z",
+    "observeMs": 15000,
+    "observation": {
+      "route": "pages/index/index",
+      "requestCount": 68,
+      "requests": [
+        {
+          "endpoint": "https://api.pinduoduo.com/api/flow/doom/ext/order/user/me",
+          "method": "GET",
+          "fields": [
+            {
+              "name": "anti_content",
+              "where": "query",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 152
+            },
+            {
+              "name": "rfp",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 32
+            },
+            {
+              "name": "anti-content",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 152
+            },
+            {
+              "name": "anti_content",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 152
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://api.pinduoduo.com/api/xcxv/v1/gray",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "rfp",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 32
+            },
+            {
+              "name": "anti-content",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 148
+            },
+            {
+              "name": "anti_content",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 148
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://xg.pinduoduo.com/xg/pfb/wxapp",
+          "method": "POST",
+          "fields": [],
+          "bodyEncoding": "json",
+          "encodedPayload": [
+            {
+              "name": "data",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 1813
+            }
+          ]
+        },
+        {
+          "endpoint": "https://xg.pinduoduo.com/xg/pfb/wxapp",
+          "method": "POST",
+          "fields": [],
+          "bodyEncoding": "json",
+          "encodedPayload": [
+            {
+              "name": "data",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 1813
+            }
+          ]
+        },
+        {
+          "endpoint": "https://xg.pinduoduo.com/xg/pfb/wxapp",
+          "method": "POST",
+          "fields": [],
+          "bodyEncoding": "json",
+          "encodedPayload": [
+            {
+              "name": "data",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 1813
+            }
+          ]
+        },
+        {
+          "endpoint": "https://xg.pinduoduo.com/xg/pfb/wxapp",
+          "method": "POST",
+          "fields": [],
+          "bodyEncoding": "json",
+          "encodedPayload": [
+            {
+              "name": "data",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 1813
+            }
+          ]
+        },
+        {
+          "endpoint": "https://xg.pinduoduo.com/xg/pfb/wxapp",
+          "method": "POST",
+          "fields": [],
+          "bodyEncoding": "json",
+          "encodedPayload": [
+            {
+              "name": "data",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 1828
+            }
+          ]
+        },
+        {
+          "endpoint": "https://api.pinduoduo.com/api/social/we/chat/query/entrance",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "rfp",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 32
+            },
+            {
+              "name": "anti-content",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 154
+            },
+            {
+              "name": "anti_content",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 154
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://api.pinduoduo.com/api/alexa/homepage/hub",
+          "method": "GET",
+          "fields": [
+            {
+              "name": "anti_content",
+              "where": "query",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 155
+            },
+            {
+              "name": "rfp",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 32
+            },
+            {
+              "name": "anti-content",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 155
+            },
+            {
+              "name": "anti_content",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 155
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://api.pinduoduo.com/api/aquarius/hungary/global/mini_program",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "rfp",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 32
+            },
+            {
+              "name": "anti-content",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 155
+            },
+            {
+              "name": "anti_content",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 155
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        }
+      ],
+      "appState": [],
+      "applicationResponses": [
+        {
+          "endpoint": "https://api.pinduoduo.com/api/flow/doom/ext/order/user/me",
+          "transportState": "success",
+          "status": 424,
+          "application": {
+            "error_code": 40001
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://api.pinduoduo.com/api/xcxv/v1/gray",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "success": true,
+            "error_code": 1000000
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://xg.pinduoduo.com/xg/pfb/wxapp",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "success": true,
+            "errorCode": 200
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://xg.pinduoduo.com/xg/pfb/wxapp",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "success": true,
+            "errorCode": 200
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://xg.pinduoduo.com/xg/pfb/wxapp",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "success": true,
+            "errorCode": 200
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://xg.pinduoduo.com/xg/pfb/wxapp",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "success": true,
+            "errorCode": 200
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://xg.pinduoduo.com/xg/pfb/wxapp",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "success": true,
+            "errorCode": 200
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://api.pinduoduo.com/api/social/we/chat/query/entrance",
+          "transportState": "success",
+          "status": 424,
+          "application": {
+            "error_code": 40001
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://api.pinduoduo.com/api/aquarius/hungary/global/mini_program",
+          "transportState": "success",
+          "status": 200,
+          "application": {},
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://api.pinduoduo.com/api/alexa/homepage/hub",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "success": true
+          },
+          "tokenFields": []
+        }
+      ]
+    },
+    "responses": [
+      {
+        "endpoint": "https://api.pinduoduo.com/api/aquarius/hungary/global/mini_program",
+        "status": 200,
+        "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7"
+      },
+      {
+        "endpoint": "https://api.pinduoduo.com/api/alexa/homepage/hub",
+        "status": 200,
+        "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7"
+      },
+      {
+        "endpoint": "https://api.pinduoduo.com/api/social/we/chat/query/entrance",
+        "status": 424,
+        "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7"
+      },
+      {
+        "endpoint": "https://xg.pinduoduo.com/xg/pfb/wxapp",
+        "status": 200,
+        "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7"
+      },
+      {
+        "endpoint": "https://xg.pinduoduo.com/xg/pfb/wxapp",
+        "status": 200,
+        "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7"
+      },
+      {
+        "endpoint": "https://xg.pinduoduo.com/xg/pfb/wxapp",
+        "status": 200,
+        "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7"
+      },
+      {
+        "endpoint": "https://xg.pinduoduo.com/xg/pfb/wxapp",
+        "status": 200,
+        "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7"
+      },
+      {
+        "endpoint": "https://xg.pinduoduo.com/xg/pfb/wxapp",
+        "status": 200,
+        "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7"
+      },
+      {
+        "endpoint": "https://api.pinduoduo.com/api/xcxv/v1/gray",
+        "status": 200,
+        "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7"
+      },
+      {
+        "endpoint": "https://api.pinduoduo.com/api/flow/doom/ext/order/user/me",
+        "status": 424,
+        "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7"
+      }
+    ]
+  },
+  {
+    "id": "4f787f6a-0d88-4a78-98eb-6531c20cf1c5",
+    "report": "meituan",
+    "checkedAt": "2026-12-10T18:48:21.881Z",
+    "observeMs": 15000,
+    "observation": {
+      "route": "index/pages/mt/mt",
+      "requestCount": 55,
+      "requests": [
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn/v1/modules/JSGuard_Bioanalysis/prod",
+          "method": "GET",
+          "fields": [],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://msp.meituan.com/fingerprint/v1/notapp/bio/info/report",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 992
+            },
+            {
+              "name": "jsgVersion",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 5
+            },
+            {
+              "name": "fingerPrintData",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 2558
+            },
+            {
+              "name": "encryptVersion",
+              "where": "body",
+              "type": "number",
+              "nonEmpty": true
+            },
+            {
+              "name": "jsdfpVersion",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 5
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": [
+            {
+              "name": "fingerPrintData",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 2558
+            }
+          ]
+        },
+        {
+          "endpoint": "https://msp.meituan.com/v1/wxdfpid",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 992
+            },
+            {
+              "name": "jsgVersion",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 5
+            },
+            {
+              "name": "jsdfpVersion",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 5
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": [
+            {
+              "name": "data",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 7358
+            }
+          ]
+        },
+        {
+          "endpoint": "https://api-unionid.meituan.com/openid/config",
+          "method": "GET",
+          "fields": [
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 992
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn",
+          "method": "GET",
+          "fields": [
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 992
+            }
+          ],
+          "bodyEncoding": "opaque",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://mars.meituan.com/locate/v3/sdk/loc",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 992
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://mars.meituan.com/locate/v3/sdk/loc",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 1040
+            },
+            {
+              "name": "longitude",
+              "where": "body",
+              "type": "number",
+              "nonEmpty": true
+            },
+            {
+              "name": "latitude",
+              "where": "body",
+              "type": "number",
+              "nonEmpty": true
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://web.meituan.com/api/miniprogram/index/aggregate",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 1040
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://web.meituan.com/api/miniprogram/index/popWindow",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 1064
+            },
+            {
+              "name": "appletsFingerprint",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 3562
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn/v1/modules/JSGuard_Bioanalysis/prod",
+          "method": "GET",
+          "fields": [],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://bike.meituan.com/api/v3/app/appLaunchConfig",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "latitude",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 18
+            },
+            {
+              "name": "longitude",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 18
+            },
+            {
+              "name": "latitude",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 18
+            },
+            {
+              "name": "longitude",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 18
+            }
+          ],
+          "bodyEncoding": "form",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://appsec-mobile.meituan.com/fingerprint/v1/notapp/bio/info/report",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 960
+            },
+            {
+              "name": "jsgVersion",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 5
+            },
+            {
+              "name": "fingerPrintData",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 2602
+            },
+            {
+              "name": "encryptVersion",
+              "where": "body",
+              "type": "number",
+              "nonEmpty": true
+            },
+            {
+              "name": "jsdfpVersion",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 5
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": [
+            {
+              "name": "fingerPrintData",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 2602
+            }
+          ]
+        },
+        {
+          "endpoint": "https://appsec-mobile.meituan.com/v1/wxdfpid",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 960
+            },
+            {
+              "name": "jsgVersion",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 5
+            },
+            {
+              "name": "jsdfpVersion",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 5
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": [
+            {
+              "name": "data",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 7786
+            }
+          ]
+        },
+        {
+          "endpoint": "https://mars.meituan.com/locate/v3/sdk/loc",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 1064
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        }
+      ],
+      "appState": [
+        {
+          "name": "finger",
+          "type": "object",
+          "nonEmpty": true,
+          "methods": []
+        }
+      ],
+      "applicationResponses": [
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn",
+          "transportState": "success",
+          "status": 200,
+          "application": {},
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn/v1/modules/JSGuard_Bioanalysis/prod",
+          "transportState": "success",
+          "status": 200,
+          "application": {},
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn",
+          "transportState": "success",
+          "status": 200,
+          "application": {},
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn",
+          "transportState": "success",
+          "status": 304,
+          "application": {}
+        },
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn",
+          "transportState": "success",
+          "status": 200,
+          "application": {},
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://msp.meituan.com/fingerprint/v1/notapp/bio/info/report",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 0
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://msp.meituan.com/v1/wxdfpid",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 200
+          },
+          "tokenFields": [
+            {
+              "name": "dfp",
+              "nonEmpty": true
+            }
+          ]
+        },
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn",
+          "transportState": "success",
+          "status": 200,
+          "application": {},
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://mars.meituan.com/locate/v3/sdk/loc",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 200
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://api-unionid.meituan.com/openid/config",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 0
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://mars.meituan.com/locate/v3/sdk/loc",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 200
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn",
+          "transportState": "success",
+          "status": 200,
+          "application": {},
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn",
+          "transportState": "success",
+          "status": 200,
+          "application": {},
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn",
+          "transportState": "success",
+          "status": 200,
+          "application": {},
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn",
+          "transportState": "success",
+          "status": 200,
+          "application": {},
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://api-unionid.meituan.com/openid/config",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 0
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn",
+          "transportState": "success",
+          "status": 200,
+          "application": {},
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://web.meituan.com/api/miniprogram/index/aggregate",
+          "transportState": "success",
+          "status": 403,
+          "application": {}
+        },
+        {
+          "endpoint": "https://api-unionid.meituan.com/openid/config",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 0
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn/v1/modules/JSGuard_Bioanalysis/prod",
+          "transportState": "success",
+          "status": 200,
+          "application": {},
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://bike.meituan.com/api/v3/app/appLaunchConfig",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 0
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://appsec-mobile.meituan.com/fingerprint/v1/notapp/bio/info/report",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 0
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn",
+          "transportState": "success",
+          "status": 200,
+          "application": {},
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://appsec-mobile.meituan.com/v1/wxdfpid",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 200
+          },
+          "tokenFields": [
+            {
+              "name": "dfp",
+              "nonEmpty": true
+            }
+          ]
+        },
+        {
+          "endpoint": "https://mars.meituan.com/locate/v3/sdk/loc",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 200
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://web.meituan.com/api/miniprogram/index/popWindow",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 1
+          },
+          "tokenFields": []
+        }
+      ]
+    },
+    "responses": [
+      {
+        "endpoint": "https://web.meituan.com/api/miniprogram/index/popWindow",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://mars.meituan.com/locate/v3/sdk/loc",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://appsec-mobile.meituan.com/v1/wxdfpid",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://portal-portm.meituan.com/horn",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://appsec-mobile.meituan.com/fingerprint/v1/notapp/bio/info/report",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://bike.meituan.com/api/v3/app/appLaunchConfig",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://portal-portm.meituan.com/horn/v1/modules/JSGuard_Bioanalysis/prod",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://api-unionid.meituan.com/openid/config",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://web.meituan.com/api/miniprogram/index/aggregate",
+        "status": 403,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://portal-portm.meituan.com/horn",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://api-unionid.meituan.com/openid/config",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://portal-portm.meituan.com/horn",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://portal-portm.meituan.com/horn",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://portal-portm.meituan.com/horn",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://portal-portm.meituan.com/horn",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://mars.meituan.com/locate/v3/sdk/loc",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://api-unionid.meituan.com/openid/config",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://mars.meituan.com/locate/v3/sdk/loc",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://portal-portm.meituan.com/horn",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://msp.meituan.com/v1/wxdfpid",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://msp.meituan.com/fingerprint/v1/notapp/bio/info/report",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://portal-portm.meituan.com/horn",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://portal-portm.meituan.com/horn",
+        "status": 304,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://portal-portm.meituan.com/horn",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://portal-portm.meituan.com/horn/v1/modules/JSGuard_Bioanalysis/prod",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      },
+      {
+        "endpoint": "https://portal-portm.meituan.com/horn",
+        "status": 200,
+        "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661"
+      }
+    ]
+  },
+  {
+    "id": "f0412d08-77a2-4bce-b6be-45dae6ad176b",
+    "report": "xiaoxiang",
+    "checkedAt": "2026-12-10T18:48:41.681Z",
+    "observeMs": 15000,
+    "observation": {
+      "route": "pages/index/index",
+      "requestCount": 37,
+      "requests": [
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn/v1/modules/JSGuard_Bioanalysis/prod",
+          "method": "GET",
+          "fields": [],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://vela.meituan.com/api/c/grocery/risk/external/fingerprint/sync",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 992
+            },
+            {
+              "name": "fingerprint",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 3198
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://msp.meituan.com/fingerprint/v1/notapp/bio/info/report",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 992
+            },
+            {
+              "name": "jsgVersion",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 5
+            },
+            {
+              "name": "fingerPrintData",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 2154
+            },
+            {
+              "name": "encryptVersion",
+              "where": "body",
+              "type": "number",
+              "nonEmpty": true
+            },
+            {
+              "name": "jsdfpVersion",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 5
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": [
+            {
+              "name": "fingerPrintData",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 2154
+            }
+          ]
+        },
+        {
+          "endpoint": "https://msp.meituan.com/v1/wxdfpid",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 992
+            },
+            {
+              "name": "jsgVersion",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 5
+            },
+            {
+              "name": "jsdfpVersion",
+              "where": "body",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 5
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": [
+            {
+              "name": "data",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 6014
+            }
+          ]
+        },
+        {
+          "endpoint": "https://mall.meituan.com/api/c/location/geo",
+          "method": "GET",
+          "fields": [
+            {
+              "name": "longitude",
+              "where": "query",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 17
+            },
+            {
+              "name": "latitude",
+              "where": "query",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 18
+            },
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 1040
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://mall.meituan.com/api/c/malluser/settings/privacy/info",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 1040
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://mall.meituan.com/api/c/poi/location/lbs/v2",
+          "method": "GET",
+          "fields": [
+            {
+              "name": "longitude",
+              "where": "query",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 17
+            },
+            {
+              "name": "latitude",
+              "where": "query",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 18
+            },
+            {
+              "name": "mtgsig",
+              "where": "header",
+              "type": "string",
+              "nonEmpty": true,
+              "length": 1040
+            }
+          ],
+          "bodyEncoding": "json",
+          "encodedPayload": []
+        },
+        {
+          "endpoint": "https://catfront.dianping.com/api/log",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "latitude",
+              "where": "body",
+              "type": "number",
+              "nonEmpty": true
+            },
+            {
+              "name": "longitude",
+              "where": "body",
+              "type": "number",
+              "nonEmpty": true
+            },
+            {
+              "name": "latitude",
+              "where": "body",
+              "type": "number",
+              "nonEmpty": true
+            },
+            {
+              "name": "longitude",
+              "where": "body",
+              "type": "number",
+              "nonEmpty": true
+            }
+          ],
+          "bodyEncoding": "form",
+          "encodedPayload": []
+        }
+      ],
+      "appState": [
+        {
+          "name": "$jsGuardPromise",
+          "type": "object",
+          "nonEmpty": true,
+          "methods": []
+        }
+      ],
+      "applicationResponses": [
+        {
+          "endpoint": "https://portal-portm.meituan.com/horn/v1/modules/JSGuard_Bioanalysis/prod",
+          "transportState": "success",
+          "status": 200,
+          "application": {},
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://vela.meituan.com/api/c/grocery/risk/external/fingerprint/sync",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 0
+          },
+          "tokenFields": [
+            {
+              "name": "fingerprint",
+              "nonEmpty": true
+            }
+          ]
+        },
+        {
+          "endpoint": "https://msp.meituan.com/fingerprint/v1/notapp/bio/info/report",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 0
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://msp.meituan.com/v1/wxdfpid",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 200
+          },
+          "tokenFields": [
+            {
+              "name": "dfp",
+              "nonEmpty": true
+            }
+          ]
+        },
+        {
+          "endpoint": "https://mall.meituan.com/api/c/malluser/settings/privacy/info",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 0
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://mall.meituan.com/api/c/location/geo",
+          "transportState": "success",
+          "status": 200,
+          "application": {
+            "code": 0
+          },
+          "tokenFields": []
+        },
+        {
+          "endpoint": "https://mall.meituan.com/api/c/poi/location/lbs/v2",
+          "transportState": "success",
+          "status": 403,
+          "application": {}
+        },
+        {
+          "endpoint": "https://catfront.dianping.com/api/log",
+          "transportState": "success",
+          "status": 200,
+          "application": {},
+          "tokenFields": []
+        }
+      ]
+    },
+    "responses": [
+      {
+        "endpoint": "https://catfront.dianping.com/api/log",
+        "status": 200,
+        "proxyId": "0ed15ff1-aa9b-4fb7-a105-139adca64b20"
+      },
+      {
+        "endpoint": "https://mall.meituan.com/api/c/poi/location/lbs/v2",
+        "status": 403,
+        "proxyId": "0ed15ff1-aa9b-4fb7-a105-139adca64b20"
+      },
+      {
+        "endpoint": "https://mall.meituan.com/api/c/location/geo",
+        "status": 200,
+        "proxyId": "0ed15ff1-aa9b-4fb7-a105-139adca64b20"
+      },
+      {
+        "endpoint": "https://mall.meituan.com/api/c/malluser/settings/privacy/info",
+        "status": 200,
+        "proxyId": "0ed15ff1-aa9b-4fb7-a105-139adca64b20"
+      },
+      {
+        "endpoint": "https://msp.meituan.com/v1/wxdfpid",
+        "status": 200,
+        "proxyId": "0ed15ff1-aa9b-4fb7-a105-139adca64b20"
+      },
+      {
+        "endpoint": "https://msp.meituan.com/fingerprint/v1/notapp/bio/info/report",
+        "status": 200,
+        "proxyId": "0ed15ff1-aa9b-4fb7-a105-139adca64b20"
+      },
+      {
+        "endpoint": "https://vela.meituan.com/api/c/grocery/risk/external/fingerprint/sync",
+        "status": 200,
+        "proxyId": "0ed15ff1-aa9b-4fb7-a105-139adca64b20"
+      },
+      {
+        "endpoint": "https://portal-portm.meituan.com/horn/v1/modules/JSGuard_Bioanalysis/prod",
+        "status": 200,
+        "proxyId": "0ed15ff1-aa9b-4fb7-a105-139adca64b20"
+      }
+    ]
+  }
+]
