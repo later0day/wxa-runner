@@ -78,6 +78,11 @@ describe('device capability state and data sources', () => {
     const state = new DeviceCapabilities({ device: profile({ location: { latitude: 31.23, longitude: 121.47, type: 'gcj02' } }) });
     expect(invoke(state, 'getLocation', { type: 'gcj02' })).toMatchObject({ latitude: 31.23, longitude: 121.47 });
     expect(invoke(state, 'getLocation', { type: 'wgs84' }).errMsg).toContain(':fail');
+    expect(invoke(state, 'getLocation').errMsg).toContain(':fail');
+    const denied = new DeviceCapabilities({ device: profile({ location: { latitude: 0, longitude: 0 }, locationAuthorized: 'denied' }) });
+    expect(invoke(denied, 'getLocation').errMsg).toContain('permission denied');
+    const disabled = new DeviceCapabilities({ device: profile({ wifiEnabled: false, wifi: { SSID: 'Lab', BSSID: '02:00:00:00:00:01' } }) });
+    expect(invoke(disabled, 'startWifi').errCode).toBe(12005);
   });
   it('returns complete configured local network data and rejects absence', () => {
     const missing = new DeviceCapabilities({ device: profile() });

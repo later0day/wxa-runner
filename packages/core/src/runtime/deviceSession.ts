@@ -1,5 +1,6 @@
 import { installDeviceBrowserState } from './deviceBrowserState';
 import { appBasePath } from './appUrl';
+import { startDeviceHeartbeat } from './deviceHeartbeat';
 import type { KeyValueStore } from './host/api/storage';
 
 export async function prepareDeviceSession(info: any): Promise<KeyValueStore | undefined> {
@@ -98,6 +99,7 @@ export async function prepareDeviceSession(info: any): Promise<KeyValueStore | u
     try {
       await save();
       await registration.unregister();
+      stopHeartbeat();
     } catch (error) {
       frozen = false;
       throw error;
@@ -112,22 +114,15 @@ export async function prepareDeviceSession(info: any): Promise<KeyValueStore | u
   };
   window.addEventListener('error', e => report(e.message));
   window.addEventListener('unhandledrejection', e => report(String(e.reason?.message || e.reason)));
-  const heartbeat = setInterval(() => {
-    fetch(base + '/__platform__/heartbeat', { method: 'POST', headers: { 'x-wxa-controller': client } })
-      .then(r => {
-        if (!r.ok) {
-          clearInterval(heartbeat);
-          void registration.unregister();
-          document.body.textContent = '设备预览已结束或被接管';
-          for (const frame of Array.from(document.querySelectorAll('iframe'))) frame.remove();
-        }
-      })
-      .catch(() => {});
-  }, 5000);
+  const stopHeartbeat = startDeviceHeartbeat(base, client, () => {
+    void registration.unregister();
+    document.body.textContent = '设备预览已结束或被接管';
+    for (const frame of Array.from(document.querySelectorAll('iframe'))) frame.remove();
+  });
   window.addEventListener(
     'pagehide',
     () => {
-      clearInterval(heartbeat);
+      stopHeartbeat();
       navigator.sendBeacon(base + '/__platform__/storage', JSON.stringify({ __wxaSnapshot: true, sequence: ++sequence, values }));
       navigator.sendBeacon(base + '/__platform__/detach', JSON.stringify({ client }));
     },

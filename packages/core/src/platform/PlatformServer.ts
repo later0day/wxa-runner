@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
+import { WebSocketServer, type WebSocket } from 'ws';
 import { isIP, type Socket } from 'node:net';
 import express from 'express';
 import compression from 'compression';
@@ -13,6 +14,7 @@ import { CatalogServer, CatalogServerOptions } from '../server/CatalogServer';
 import { listen } from '../server/DevServer';
 import { PlatformStore } from './store';
 import { fingerprint, fingerprintCsv, fingerprintWindowInsets } from './fingerprints';
+import { deviceCapture } from './deviceCapture';
 import { validateProxy, outboundFetch, decodeBody, parseProxyExitIP } from './proxy';
 import { proxyFetch } from '../server/proxyFetch';
 import { Readable } from 'node:stream';
@@ -59,10 +61,12 @@ export class PlatformServer {
       seen: number;
       attached?: string;
       sequence?: number;
+      heartbeats: Set<WebSocket>;
       send: ReturnType<typeof outboundFetch>;
     }
   >();
   private starting = new Set<string>();
+  private heartbeatSockets = new WebSocketServer({ noServer: true, maxPayload: 1024 });
   private connections = new Set<Socket>();
   private timer?: ReturnType<typeof setInterval>;
   private checking = new Set<string>();
@@ -387,12 +391,31 @@ export class PlatformServer {
       '/fingerprints',
       safe((req: any, res: any) => res.json(this.store.put('fingerprints', { ...fingerprint(req.body), createdAt: now() })))
     );
+    api.post(
+      '/fingerprints/capture/preview',
+      safe((req: any, res: any) => res.json(deviceCapture(req.body.capture, req.body.name)))
+    );
+    api.post(
+      '/fingerprints/capture/import',
+      safe((req: any, res: any) => {
+        const profile = deviceCapture(req.body.capture, req.body.name);
+        res.json(this.store.put('fingerprints', { ...profile, createdAt: now() }));
+      })
+    );
     api.put(
       '/fingerprints/:id',
       safe((req: any, res: any) => {
         const old = this.store.get('fingerprints', req.params.id);
         requireValue(old, '模板不存在');
-        res.json(this.store.put('fingerprints', { ...old, ...fingerprint({ ...old, ...req.body }), id: old.id }));
+        const next = fingerprint({ ...old, ...req.body });
+        res.json(
+          this.store.put('fingerprints', {
+            ...old,
+            ...next,
+            id: old.id,
+            ...(old.capture && next.hash !== old.hash ? { capture: { ...old.capture, editedAfterImport: true } } : {})
+          })
+        );
       })
     );
     api.post(
@@ -634,6 +657,41 @@ export class PlatformServer {
     });
     // Only the device's live lease may open its inspector/hot-reload socket.
     this.server.on('upgrade', (req, socket, head) => {
+      const heartbeat = /^\/__devices__\/([\da-f-]+)\/session\/([\da-f-]+)\/__platform__\/heartbeat-ws\?client=([\da-f-]+)$/.exec(
+        req.url || ''
+      );
+      if (heartbeat) {
+        const live = this.runners.get(heartbeat[1]);
+        if (
+          !live ||
+          live.lease !== heartbeat[2] ||
+          live.attached !== heartbeat[3] ||
+          !this.authorized(req as any) ||
+          !['http://' + req.headers.host, 'https://' + req.headers.host].includes(String(req.headers.origin))
+        ) {
+          socket.destroy();
+          return;
+        }
+        this.heartbeatSockets.handleUpgrade(req, socket, head, ws => {
+          live.heartbeats.add(ws);
+          ws.on('close', () => live.heartbeats.delete(ws));
+          ws.on('error', () => ws.terminate());
+          ws.on('message', data => {
+            if (
+              data.toString() !== 'heartbeat' ||
+              this.runners.get(heartbeat[1]) !== live ||
+              live.attached !== heartbeat[3] ||
+              !this.authorized(req as any)
+            ) {
+              ws.close(4001, 'Preview ended');
+              return;
+            }
+            live.seen = Date.now();
+            ws.send('ok');
+          });
+        });
+        return;
+      }
       const m = /^\/__devices__\/([\da-f-]+)\/session\/([\da-f-]+)(\/__wxa__\/ws.*)$/.exec(req.url || '');
       const live = m && this.runners.get(m[1]);
       if (!m || !live || live.lease !== m[2] || !this.authorized(req as any)) {
@@ -799,7 +857,7 @@ export class PlatformServer {
       });
       allocated = server;
       await server.start();
-      this.runners.set(id, { server, lease, owner, seen: Date.now(), send });
+      this.runners.set(id, { server, lease, owner, seen: Date.now(), send, heartbeats: new Set() });
       this.store.put('devices', { ...d, state: 'previewing', lastUsedAt: now() });
       return { url: publicPath + '/', lease };
     } catch (error) {
@@ -822,6 +880,7 @@ export class PlatformServer {
     const live = this.runners.get(id);
     this.runners.delete(id);
     if (live) {
+      for (const ws of live.heartbeats) ws.close(4001, 'Preview ended');
       live.send.close();
       await live.server.close();
     }
@@ -1331,6 +1390,7 @@ export class PlatformServer {
       }
       while (this.starting.size) await new Promise(r => setTimeout(r, 20));
       for (const id of [...this.runners.keys()]) await this.stopDevice(id);
+      this.heartbeatSockets.close();
       await this.legacy?.close();
       await this.patrol;
       await Promise.allSettled([...this.pendingJobs]);

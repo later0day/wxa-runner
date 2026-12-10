@@ -83,6 +83,22 @@ const entries: Array<[string, string, string, string, string, Record<string, str
   ),
   ['fingerprints.preview', 'CSV 全量预检', 'read', 'POST', '/fingerprints/preview', { csv: 'string' }],
   ['fingerprints.import', '导入 CSV', 'write', 'POST', '/fingerprints/import', { csv: 'string', source: 'string?' }],
+  [
+    'fingerprints.capture.preview',
+    '预检真机采集快照（客户端声明来源）',
+    'read',
+    'POST',
+    '/fingerprints/capture/preview',
+    { capture: 'object', name: 'string?' }
+  ],
+  [
+    'fingerprints.capture.import',
+    '导入真机采集为独立模板',
+    'write',
+    'POST',
+    '/fingerprints/capture/import',
+    { capture: 'object', name: 'string?' }
+  ],
   ['fingerprints.copy', '复制模板', 'write', 'POST', '/fingerprints/:id/copy', { id: 'string' }],
   [
     'packages.import',

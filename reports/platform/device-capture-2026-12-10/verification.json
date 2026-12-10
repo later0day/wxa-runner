@@ -1,0 +1,338 @@
+{
+  "checkedAt": "2026-12-10T13:58:09.363Z",
+  "baseline": "0a0604c",
+  "version": "0.11.0",
+  "baseLib": "3.18.2",
+  "newPhysicalCapturesReceived": 0,
+  "tests": {
+    "unitAndApi": {
+      "passed": 53,
+      "failed": 0,
+      "skipped": 0
+    },
+    "browser": {
+      "passed": 21,
+      "failed": 0,
+      "skipped": 0
+    },
+    "build": "JS/DTS passed",
+    "lint": "passed",
+    "typecheck": {
+      "baseline": "7d1086e",
+      "baselineDiagnostics": 24,
+      "currentDiagnostics": 24,
+      "unchangedIgnoringLineNumbersAndOrder": true
+    }
+  },
+  "production": {
+    "httpStatus": 200,
+    "devices": 14,
+    "fingerprints": 519,
+    "stopped": true,
+    "deviceSnapshotsUnchanged": true,
+    "templatesUnchanged": true,
+    "newProductionTemplates": 0,
+    "dbIntegrity": "ok",
+    "backup": "/root/wxa/platform-data/backups/pre-device-capture-2026-12-10T13-22-49-673Z.sqlite"
+  },
+  "csvReplay": {
+    "rows": 2252,
+    "unique": 519,
+    "duplicates": 1733,
+    "fieldCount": 44,
+    "fieldChecks": 21535,
+    "mismatches": 0,
+    "scope": "Native mapping replay, not 519 browser sessions",
+    "protocolMetadataChecks": 3,
+    "valueChecks": 21532
+  },
+  "devices": [
+    {
+      "id": "9ef7db25-3ba7-4c08-a3fc-e90bb6b7773c",
+      "name": "Diff专项-京东-900",
+      "appid": "wx91d27dbf599dff74",
+      "version": "900",
+      "runnerReady": true,
+      "sdkAvailableMs": 1369,
+      "wxEchoStatus": 200,
+      "rendererEchoStatus": 200,
+      "fieldChecks": 39,
+      "fieldMismatches": 0,
+      "uaMatches": [
+        true,
+        true,
+        true
+      ],
+      "snapshotUnchanged": true,
+      "businessErrorCount": 1,
+      "failure": false,
+      "sourceAvailable": {
+        "locations": false,
+        "wifi": false,
+        "localIPAddress": false,
+        "accessibility": false
+      },
+      "probes": {
+        "startWifi": {
+          "outcome": "fail",
+          "error": "startWifi:fail not supported in browser runtime: Wi-Fi details not configured"
+        },
+        "getConnectedWifi": {
+          "outcome": "fail",
+          "error": "getConnectedWifi:fail Wi-Fi not initialized; call startWifi first"
+        },
+        "getLocalIPAddress": {
+          "outcome": "fail",
+          "error": "getLocalIPAddress:fail not supported in browser runtime: local IP not configured"
+        },
+        "getLocation": {
+          "outcome": "fail",
+          "error": "getLocation:fail location not configured; configure device coordinates or setup mock"
+        },
+        "checkIsOpenAccessibility": {
+          "outcome": "fail",
+          "error": "checkIsOpenAccessibility:fail not supported in browser runtime: accessibility state not configured"
+        },
+        "getUserProfile": {
+          "outcome": "fail",
+          "error": "getUserProfile:fail can only be invoked by user TAP gesture."
+        },
+        "checkSession": {
+          "outcome": "fail",
+          "error": "checkSession:fail 发布包预览尚未建立登录会话"
+        },
+        "getScreenRecordingState": {
+          "outcome": "fail",
+          "error": "getScreenRecordingState:fail not supported in browser runtime"
+        },
+        "getRiskControlFingerprint": {
+          "outcome": "fail",
+          "error": "getRiskControlFingerprint:fail not supported in browser runtime"
+        },
+        "startAccelerometer": {
+          "outcome": "fail",
+          "error": "startAccelerometer:fail not supported in browser runtime: no sensor samples"
+        }
+      },
+      "templateKeys": 39,
+      "protocolMetadataKeys": 0
+    },
+    {
+      "id": "66261ef5-4bdc-47b5-92e3-3c7a5cfa7551",
+      "name": "Diff专项-拼多多-1878",
+      "appid": "wx32540bd863b27570",
+      "version": "1878",
+      "runnerReady": true,
+      "sdkAvailableMs": 1283,
+      "wxEchoStatus": 200,
+      "rendererEchoStatus": 200,
+      "fieldChecks": 42,
+      "fieldMismatches": 0,
+      "uaMatches": [
+        true,
+        true,
+        true
+      ],
+      "snapshotUnchanged": true,
+      "businessErrorCount": 0,
+      "failure": false,
+      "sourceAvailable": {
+        "locations": false,
+        "wifi": false,
+        "localIPAddress": false,
+        "accessibility": false
+      },
+      "probes": {
+        "startWifi": {
+          "outcome": "fail",
+          "error": "startWifi:fail not supported in browser runtime: Wi-Fi details not configured"
+        },
+        "getConnectedWifi": {
+          "outcome": "fail",
+          "error": "getConnectedWifi:fail Wi-Fi not initialized; call startWifi first"
+        },
+        "getLocalIPAddress": {
+          "outcome": "fail",
+          "error": "getLocalIPAddress:fail not supported in browser runtime: local IP not configured"
+        },
+        "getLocation": {
+          "outcome": "fail",
+          "error": "getLocation:fail location not configured; configure device coordinates or setup mock"
+        },
+        "checkIsOpenAccessibility": {
+          "outcome": "fail",
+          "error": "checkIsOpenAccessibility:fail not supported in browser runtime: accessibility state not configured"
+        },
+        "getUserProfile": {
+          "outcome": "fail",
+          "error": "getUserProfile:fail can only be invoked by user TAP gesture."
+        },
+        "checkSession": {
+          "outcome": "fail",
+          "error": "checkSession:fail 发布包预览尚未建立登录会话"
+        },
+        "getScreenRecordingState": {
+          "outcome": "fail",
+          "error": "getScreenRecordingState:fail not supported in browser runtime"
+        },
+        "getRiskControlFingerprint": {
+          "outcome": "fail",
+          "error": "getRiskControlFingerprint:fail not supported in browser runtime"
+        },
+        "startAccelerometer": {
+          "outcome": "fail",
+          "error": "startAccelerometer:fail not supported in browser runtime: no sensor samples"
+        }
+      },
+      "templateKeys": 42,
+      "protocolMetadataKeys": 0
+    },
+    {
+      "id": "379ea251-c1cc-424f-a28e-0276c5e337f9",
+      "name": "Diff专项-美团-1599",
+      "appid": "wxde8ac0a21135c07d",
+      "version": "1599",
+      "runnerReady": true,
+      "sdkAvailableMs": 1846,
+      "wxEchoStatus": 200,
+      "rendererEchoStatus": 200,
+      "fieldChecks": 42,
+      "fieldMismatches": 0,
+      "uaMatches": [
+        true,
+        true,
+        true
+      ],
+      "snapshotUnchanged": true,
+      "businessErrorCount": 3,
+      "failure": false,
+      "sourceAvailable": {
+        "locations": false,
+        "wifi": false,
+        "localIPAddress": false,
+        "accessibility": false
+      },
+      "probes": {
+        "startWifi": {
+          "outcome": "fail",
+          "error": "startWifi:fail not supported in browser runtime: Wi-Fi details not configured"
+        },
+        "getConnectedWifi": {
+          "outcome": "fail",
+          "error": "getConnectedWifi:fail Wi-Fi not initialized; call startWifi first"
+        },
+        "getLocalIPAddress": {
+          "outcome": "fail",
+          "error": "getLocalIPAddress:fail not supported in browser runtime: local IP not configured"
+        },
+        "getLocation": {
+          "outcome": "fail",
+          "error": "getLocation:fail location not configured; configure device coordinates or setup mock"
+        },
+        "checkIsOpenAccessibility": {
+          "outcome": "fail",
+          "error": "checkIsOpenAccessibility:fail not supported in browser runtime: accessibility state not configured"
+        },
+        "getUserProfile": {
+          "outcome": "fail",
+          "error": "getUserProfile:fail can only be invoked by user TAP gesture."
+        },
+        "checkSession": {
+          "outcome": "fail",
+          "error": "checkSession:fail 发布包预览尚未建立登录会话"
+        },
+        "getScreenRecordingState": {
+          "outcome": "fail",
+          "error": "getScreenRecordingState:fail not supported in browser runtime"
+        },
+        "getRiskControlFingerprint": {
+          "outcome": "fail",
+          "error": "getRiskControlFingerprint:fail not supported in browser runtime"
+        },
+        "startAccelerometer": {
+          "outcome": "fail",
+          "error": "startAccelerometer:fail not supported in browser runtime: no sensor samples"
+        }
+      },
+      "templateKeys": 42,
+      "protocolMetadataKeys": 0
+    },
+    {
+      "id": "897a4cc9-b3f1-444b-b37b-ba862deec637",
+      "name": "Diff专项-小象-704",
+      "appid": "wx92916b3adca84096",
+      "version": "704",
+      "runnerReady": true,
+      "sdkAvailableMs": 1311,
+      "wxEchoStatus": 200,
+      "rendererEchoStatus": 200,
+      "fieldChecks": 40,
+      "fieldMismatches": 0,
+      "uaMatches": [
+        true,
+        true,
+        true
+      ],
+      "snapshotUnchanged": true,
+      "businessErrorCount": 0,
+      "failure": false,
+      "sourceAvailable": {
+        "locations": false,
+        "wifi": false,
+        "localIPAddress": false,
+        "accessibility": false
+      },
+      "probes": {
+        "startWifi": {
+          "outcome": "fail",
+          "error": "startWifi:fail not supported in browser runtime: Wi-Fi details not configured"
+        },
+        "getConnectedWifi": {
+          "outcome": "fail",
+          "error": "getConnectedWifi:fail Wi-Fi not initialized; call startWifi first"
+        },
+        "getLocalIPAddress": {
+          "outcome": "fail",
+          "error": "getLocalIPAddress:fail not supported in browser runtime: local IP not configured"
+        },
+        "getLocation": {
+          "outcome": "fail",
+          "error": "getLocation:fail location not configured; configure device coordinates or setup mock"
+        },
+        "checkIsOpenAccessibility": {
+          "outcome": "fail",
+          "error": "checkIsOpenAccessibility:fail not supported in browser runtime: accessibility state not configured"
+        },
+        "getUserProfile": {
+          "outcome": "fail",
+          "error": "getUserProfile:fail can only be invoked by user TAP gesture."
+        },
+        "checkSession": {
+          "outcome": "fail",
+          "error": "checkSession:fail 发布包预览尚未建立登录会话"
+        },
+        "getScreenRecordingState": {
+          "outcome": "fail",
+          "error": "getScreenRecordingState:fail not supported in browser runtime"
+        },
+        "getRiskControlFingerprint": {
+          "outcome": "fail",
+          "error": "getRiskControlFingerprint:fail not supported in browser runtime"
+        },
+        "startAccelerometer": {
+          "outcome": "fail",
+          "error": "startAccelerometer:fail not supported in browser runtime: no sensor samples"
+        }
+      },
+      "templateKeys": 40,
+      "protocolMetadataKeys": 0
+    }
+  ],
+  "remaining": {
+    "originalExplicitApiFailures": 13,
+    "originalRegisteredOnly": 9,
+    "status": "Not reclassified as passed: real capture/native/identity sources not received; see REAL_DEVICE_CAPTURE.md",
+    "pddSerializer": "Previous original 46-slot observations retained; no new identity/native inputs, not reclassified",
+    "xiaoxiangSigning": "Not executed"
+  }
+}

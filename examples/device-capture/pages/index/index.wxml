@@ -1,0 +1,10 @@
+<view class="page">
+  <view class="title">采集这台手机的真实信息</view>
+  <view>请在自有小程序真机环境执行。采集失败会原样保留，不补默认值。数据只留在本页，点击复制后可到平台“指纹 → 导入真机采集”粘贴。</view>
+  <view class="option">包含 Wi-Fi / 本地 IP（含网络标识）<switch checked="{{networkDetails}}" bindchange="networkChanged" /></view>
+  <view class="option">包含定位（需系统授权和小程序接口权限）<switch checked="{{location}}" bindchange="locationChanged" /></view>
+  <button loading="{{busy}}" disabled="{{busy}}" bindtap="collect">开始采集</button>
+  <button disabled="{{!capture || busy}}" bindtap="copy">复制采集 JSON</button>
+  <text class="summary" selectable>{{summary}}</text>
+  <view>采集结果是静态快照。不会采集账号凭据，也不能替代实时传感器、截屏/录屏事件或微信原生认证。</view>
+</view>

@@ -227,6 +227,7 @@ function platformClient() {
     if (section === 'fingerprints')
       commands.append(
         act('导入 CSV', () => importCsv(), 'primary'),
+        act('导入真机采集', () => importCapture()),
         act('新建模板', () => editFingerprint())
       );
     if (section === 'packages')
@@ -307,6 +308,14 @@ function platformClient() {
           r =>
             '<td>' +
             esc(r.name) +
+            (r.capture
+              ? '<small>' +
+                esc(r.capture.environment === 'devtools' ? '开发者工具采样' : '真机采样 · 客户端声明') +
+                (r.capture.editedAfterImport ? ' · 已手动修改' : '') +
+                '<br>' +
+                esc(date(r.capture.capturedAt)) +
+                '</small>'
+              : '') +
             '</td><td>' +
             esc(r.systemInfo.system) +
             '<small>微信 ' +
@@ -326,6 +335,7 @@ function platformClient() {
             rowActions(td, [
               act('创建设备', () => editDevice(undefined, r.id)),
               act('编辑', () => editFingerprint(r)),
+              ...(r.capture ? [act('采集详情', () => details('采集来源与缺项', r.capture))] : []),
               act('复制', async () => {
                 await api('fingerprints/' + r.id + '/copy', 'POST', {});
                 await load();
@@ -572,6 +582,53 @@ function platformClient() {
         } catch (e) {
           toast((e as Error).message);
         }
+    };
+  }
+  function importCapture() {
+    let checked: any;
+    const d = modal(
+      '导入真机采集',
+      '<p>从自有小程序真机采集页导出 JSON，或粘贴同格式 API 采集结果。先预检，再保存为独立模板；已有设备不会自动改变。</p>' +
+        '<p class="muted">采集示例：仓库 examples/device-capture。来源是客户端声明，不是硬件认证。位置、Wi-Fi、IP 是采集时快照；传感器、录屏事件和微信身份仍需实时来源。</p>' +
+        field('name', '模板名称（可选）') +
+        '<label><span>JSON 文件（可选）</span><input name="file" type="file" accept=".json,application/json"></label>' +
+        '<label><span>采集 JSON</span><textarea required name="capture" placeholder="粘贴 wxa-device-capture JSON"></textarea></label>' +
+        '<button type="button" id="capture-check">预检采集</button><pre id="capture-result">尚未预检</pre>',
+      async f => {
+        const v = values(f);
+        if (checked !== String(v.capture)) throw new Error('请先预检当前采集内容');
+        await api('fingerprints/capture/import', 'POST', { capture: JSON.parse(String(v.capture)), name: v.name });
+      }
+    );
+    const text = d.querySelector<HTMLTextAreaElement>('textarea')!;
+    d.querySelector<HTMLInputElement>('input[type=file]')!.onchange = async e => {
+      const file = (e.target as HTMLInputElement).files?.[0];
+      if (file) {
+        text.value = await file.text();
+        checked = undefined;
+      }
+    };
+    d.querySelector<HTMLButtonElement>('#capture-check')!.onclick = async () => {
+      checked = undefined;
+      try {
+        const result = await api('fingerprints/capture/preview', 'POST', { capture: JSON.parse(text.value) });
+        checked = text.value;
+        d.querySelector('pre')!.textContent = JSON.stringify(
+          {
+            model: result.systemInfo.model,
+            network: result.network,
+            memorySize: result.memorySize,
+            coordinates: Object.keys(result.systemInfo.locations || {}),
+            wifi: !!result.systemInfo.wifi,
+            localIPAddress: !!result.systemInfo.localIPAddress,
+            capture: result.capture
+          },
+          null,
+          2
+        );
+      } catch (e) {
+        d.querySelector('pre')!.textContent = (e as Error).message;
+      }
     };
   }
   function editProxy(r?: any) {

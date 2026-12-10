@@ -8,6 +8,7 @@ import { beforeAll, afterAll, describe, it, expect } from 'vitest';
 import { PlatformServer } from '../../packages/core/src/platform/PlatformServer';
 import { createProject, REPO_ROOT } from '../helpers';
 import { createProxyMatrix } from '../platform/proxyFixtures';
+import { captureFixture } from '../platform/deviceCapture.fixture';
 import { chromeLaunchOptions, e2eReady } from './runner';
 describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
   let server: PlatformServer,
@@ -52,6 +53,14 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
   }
   const call = (frame: Frame, name: string, ...args: any[]) =>
     frame.evaluate(([name, args]) => (window as any).__wxa_test_api__.callPageMethod(name, ...args), [name, args] as const);
+  async function capturedPreview(name: string) {
+    const fp = await api('fingerprints/capture/import', 'POST', { capture: captureFixture(), name: name + ' profile' });
+    const pkg = (await api('packages')).find((r: any) => r.version === '1');
+    const d = await api('devices', 'POST', { name, fingerprintId: fp.id, packageId: pkg.id, direct: true });
+    await page.goto(base + '/?device=' + d.id);
+    await page.getByRole('button', { name: '打开预览', exact: true }).click();
+    return { device: d, frame: await host() };
+  }
   beforeAll(async () => {
     matrix = await createProxyMatrix();
     root = fs.mkdtempSync(path.join(os.tmpdir(), 'wxa-platform-browser-'));
@@ -60,6 +69,11 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
       req.on('data', c => (body += c));
       req.on('end', () => {
         received.push({ url: req.url, headers: req.headers, body });
+        if (req.url?.startsWith('/hold')) {
+          const timer = setTimeout(() => res.end('released'), 19500);
+          res.on('close', () => clearTimeout(timer));
+          return;
+        }
         if (req.url === '/image') {
           res.setHeader('content-type', 'image/svg+xml');
           res.end('<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8"><rect width="8" height="8" fill="red"/></svg>');
@@ -82,10 +96,15 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     target = 'http://127.0.0.1:' + (upstream.address() as AddressInfo).port;
     project = createProject({
       'project.config.json': { appid },
-      'app.json': { pages: ['pages/index/index'], workers: 'workers' },
+      'app.json': {
+        pages: ['pages/index/index'],
+        workers: 'workers',
+        requiredPrivateInfos: ['getLocation'],
+        permission: { 'scope.userLocation': { desc: 'Controlled location fixture' } }
+      },
       'app.js': 'App({});',
       'pages/index/index.wxml': '<view id="business">设备业务界面</view>',
-      'pages/index/index.js': `Page({async capabilities(value){if(value){await wx.setScreenBrightness({value:value.brightness});await wx.setClipboardData({data:value.clipboard})}return {brightness:(await wx.getScreenBrightness()).value,clipboard:(await wx.getClipboardData()).data}},write(value){wx.setStorageSync('key',value);const f=wx.getFileSystemManager(),p=wx.env.USER_DATA_PATH+'/test.txt';f.writeFileSync(p,value,'utf8')},read(){const f=wx.getFileSystemManager();let file='';try{file=f.readFileSync(wx.env.USER_DATA_PATH+'/test.txt','utf8')}catch{}return {value:wx.getStorageSync('key'),file}},async identity(){return {system:wx.getSystemInfoSync(),network:await wx.getNetworkType()}},request(path,value){return new Promise(resolve=>wx.request({url:'${target}'+path,method:value?'POST':'GET',data:value||'',success:r=>resolve(r.data),fail:resolve}))},login(){return new Promise(resolve=>wx.login({complete:resolve}))},worker(value){return new Promise(resolve=>{const w=wx.createWorker('workers/index.js');w.onMessage(r=>{w.terminate();resolve(r)});w.postMessage(value)})}});`,
+      'pages/index/index.js': `Page({async captured(){const ask=(name,args={})=>new Promise(resolve=>wx[name]({...args,complete:resolve}));await ask('startWifi');return {wgs84:await ask('getLocation'),gcj02:await ask('getLocation',{type:'gcj02'}),wifi:await ask('getConnectedWifi'),ip:await ask('getLocalIPAddress'),ua:await ask('getRendererUserAgent'),battery:await ask('getBatteryInfo'),accessibility:await ask('checkIsOpenAccessibility')}},async capabilities(value){if(value){await wx.setScreenBrightness({value:value.brightness});await wx.setClipboardData({data:value.clipboard})}return {brightness:(await wx.getScreenBrightness()).value,clipboard:(await wx.getClipboardData()).data}},write(value){wx.setStorageSync('key',value);const f=wx.getFileSystemManager(),p=wx.env.USER_DATA_PATH+'/test.txt';f.writeFileSync(p,value,'utf8')},read(){const f=wx.getFileSystemManager();let file='';try{file=f.readFileSync(wx.env.USER_DATA_PATH+'/test.txt','utf8')}catch{}return {value:wx.getStorageSync('key'),file}},async identity(){return {system:wx.getSystemInfoSync(),network:await wx.getNetworkType()}},request(path,value){return new Promise(resolve=>wx.request({url:'${target}'+path,method:value?'POST':'GET',data:value||'',success:r=>resolve(r.data),fail:resolve}))},login(){return new Promise(resolve=>wx.login({complete:resolve}))},worker(value){return new Promise(resolve=>{const w=wx.createWorker('workers/index.js');w.onMessage(r=>{w.terminate();resolve(r)});w.postMessage(value)})}});`,
       'workers/index.js': 'let previous=0;worker.onMessage(value=>{worker.postMessage({value,previous});previous=value;});'
     });
     server = new PlatformServer({
@@ -468,4 +487,90 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     await page.locator('tbody tr').filter({ hasText: 'UI edited device' }).getByRole('button', { name: '删除', exact: true }).click();
     await page.waitForFunction(() => !document.querySelector('tbody')?.textContent?.includes('UI edited device'));
   }, 90000);
+  it('keeps a live preview lease while synchronous business JS blocks the main thread beyond the disconnect timeout', async () => {
+    const { device, frame } = await capturedPreview('CPU blocking acceptance');
+    try {
+      await frame.evaluate(() => {
+        const until = performance.now() + 19000;
+        while (performance.now() < until) {
+          /* Simulate the JD synchronous workload. */
+        }
+      });
+      expect((await api('devices/' + device.id)).state).toBe('previewing');
+      expect(await call(frame, 'read')).toBeTruthy();
+    } finally {
+      await page.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
+      await page.locator('iframe.preview').waitFor({ state: 'detached' });
+    }
+  }, 45000);
+  it('keeps the control lease when all six browser HTTP connections are occupied by long business requests', async () => {
+    const { device, frame } = await capturedPreview('HTTP queue acceptance');
+    try {
+      for (let i = 0; i < 30 && !(server as any).runners.get(device.id).heartbeats.size; i++)
+        await new Promise(resolve => setTimeout(resolve, 100));
+      expect((server as any).runners.get(device.id).heartbeats.size).toBe(1);
+      const before = received.filter(r => r.url?.startsWith('/hold')).length;
+      await frame.evaluate(url => {
+        (window as any).__holds = Promise.all(Array.from({ length: 6 }, (_, i) => fetch(url + '?n=' + i).then(r => r.text())));
+      }, target + '/hold');
+      for (let i = 0; i < 50 && received.filter(r => r.url?.startsWith('/hold')).length < before + 6; i++)
+        await new Promise(resolve => setTimeout(resolve, 100));
+      expect(received.filter(r => r.url?.startsWith('/hold')).length).toBe(before + 6);
+      await new Promise(resolve => setTimeout(resolve, 17000));
+      expect((await api('devices/' + device.id)).state).toBe('previewing');
+      expect(await frame.evaluate(() => (window as any).__holds)).toEqual(Array(6).fill('released'));
+      expect(await call(frame, 'read')).toBeTruthy();
+    } finally {
+      await page.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
+      await page.locator('iframe.preview').waitFor({ state: 'detached' });
+    }
+  }, 45000);
+  it('imports captured JSON through the UI, explicitly binds it, and reads it through the actual SDK', async () => {
+    await page.locator('[data-section=fingerprints]').click();
+    await page.getByRole('button', { name: '导入真机采集', exact: true }).click();
+    await page.locator('dialog input[name=name]').fill('Controlled capture UI');
+    await page
+      .locator('dialog input[type=file]')
+      .setInputFiles({ name: 'capture.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(captureFixture())) });
+    await page.locator('#capture-check').click();
+    await page.locator('#capture-result').filter({ hasText: 'client-declared' }).waitFor();
+    await page.locator('dialog button.primary').click();
+    await page.locator('dialog').waitFor({ state: 'hidden' });
+    const importedRow = page.locator('tbody tr').filter({ hasText: 'Controlled capture UI' });
+    await importedRow.getByRole('button', { name: '采集详情', exact: true }).click();
+    expect(await page.locator('dialog pre').innerText()).toContain('静态快照');
+    await page.locator('dialog button').click();
+    const fp = (await api('fingerprints')).find((r: any) => r.name === 'Controlled capture UI');
+    await importedRow.getByRole('button', { name: '创建设备', exact: true }).click();
+    const pkg = (await api('packages')).find((r: any) => r.version === '1');
+    await page.locator('dialog select[name=packageId]').selectOption(pkg.id);
+    expect(await page.locator('dialog select[name=fingerprintId]').inputValue()).toBe(fp.id);
+    await page.locator('dialog input[name=name]').fill('Captured device');
+    await page.locator('dialog select[name=connection]').selectOption('direct');
+    await page.locator('dialog button.primary').click();
+    await page.locator('dialog').waitFor({ state: 'hidden' });
+    const captured = (await api('devices')).find((r: any) => r.name === 'Captured device');
+    expect(captured.state).toBe('stopped');
+    await page.locator('[data-section=devices]').click();
+    await page.locator('tbody tr').filter({ hasText: 'Captured device' }).getByRole('button', { name: '详情', exact: true }).click();
+    await page.getByRole('button', { name: '打开预览', exact: true }).click();
+    const frame = await host();
+    try {
+      const result = await call(frame, 'captured');
+      expect(result.wgs84).toMatchObject({ latitude: 31.23, longitude: 121.47 });
+      expect(result.gcj02).toMatchObject({ latitude: 31.24, longitude: 121.48 });
+      expect(result.wifi.wifi.SSID).toBe('Controlled fixture');
+      expect(result.ip).toMatchObject({ localip: '192.0.2.2', netmask: '255.255.255.0' });
+      expect(result.battery).toMatchObject({ level: 0, isCharging: false, isLowPowerModeEnabled: true });
+      expect(result.accessibility.open).toBe(false);
+      expect(result.ua.userAgent).toBe(fp.userAgent);
+      const identity = await call(frame, 'identity');
+      expect(identity.system.SDKVersion).toBe('3.18.2');
+      expect(identity.system.cpuType).toBe('fixture-cpu');
+      expect((await call(frame, 'request', '/echo')).ua).toBe(fp.userAgent);
+    } finally {
+      await page.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
+      await page.locator('iframe.preview').waitFor({ state: 'detached' });
+    }
+  }, 60000);
 });

@@ -6,6 +6,7 @@ import WebSocket from 'ws';
 import { beforeEach, afterEach, describe, it, expect } from 'vitest';
 import { PlatformServer } from '../../packages/core/src/platform/PlatformServer';
 import { capabilities } from '../../packages/core/src/platform/capabilities';
+import { captureFixture } from './deviceCapture.fixture';
 import { createProject, REPO_ROOT } from '../helpers';
 const appid = 'wx0123456789abcdef';
 const template = {
@@ -95,6 +96,63 @@ afterEach(async () => {
   fs.rmSync(project, { recursive: true, force: true });
 });
 describe('platform management', () => {
+  it('authenticates the independent heartbeat socket by admin, origin, live lease and claimed controller', async () => {
+    const d = await device();
+    const started = (await call('devices/' + d.id + '/start', 'POST', { owner: 'heartbeat-owner' })).data;
+    const client = '12345678-1234-1234-1234-123456789abc';
+    await fetch(base + started.url + '__platform__/claim', {
+      method: 'POST',
+      headers: { cookie, 'content-type': 'application/json' },
+      body: JSON.stringify({ client })
+    });
+    const url = base.replace('http:', 'ws:') + started.url + '__platform__/heartbeat-ws?client=' + client;
+    const rejected = (target: string, headers: Record<string, string>) =>
+      new Promise(resolve => {
+        const ws = new WebSocket(target, { headers });
+        ws.on('error', () => resolve(true));
+        ws.on('open', () => {
+          ws.close();
+          resolve(false);
+        });
+      });
+    expect(await rejected(url, { origin: base })).toBe(true);
+    expect(await rejected(url, { cookie, origin: 'https://attacker.invalid' })).toBe(true);
+    expect(await rejected(url.replace(client, '12345678-1234-1234-1234-123456789abd'), { cookie, origin: base })).toBe(true);
+    const ws = new WebSocket(url, { headers: { cookie, origin: base } });
+    await new Promise<void>((resolve, reject) => {
+      ws.once('open', resolve);
+      ws.once('error', reject);
+    });
+    const ack = new Promise(resolve => ws.once('message', data => resolve(data.toString())));
+    ws.send('heartbeat');
+    expect(await ack).toBe('ok');
+    const closed = new Promise(resolve => ws.once('close', resolve));
+    await call('devices/' + d.id + '/stop', 'POST', {});
+    expect(await closed).toBe(4001);
+    expect(await rejected(url, { cookie, origin: base })).toBe(true);
+  });
+  it('protects snapshot ingestion, validates before writing and binds only explicitly selected stopped devices', async () => {
+    const capture = captureFixture();
+    const d = await device();
+    const before = (await call('fingerprints')).data.length;
+    expect((await call('fingerprints/capture/import', 'POST', { capture }, false)).status).toBe(401);
+    const bad = structuredClone(capture);
+    bad.results.getLocalIPAddress.value.localip = 'invalid';
+    expect((await call('fingerprints/capture/import', 'POST', { capture: bad })).status).toBe(400);
+    expect((await call('fingerprints/capture/preview', 'POST', { capture })).status).toBe(200);
+    expect((await call('fingerprints')).data.length).toBe(before);
+    const imported = (await call('fingerprints/capture/import', 'POST', { capture, name: 'Controlled capture' })).data;
+    expect(imported.capture.attestation).toBe('client-declared');
+    expect((await call('devices/' + d.id)).data.fingerprintId).toBe(d.fingerprintId);
+    expect((await call('devices/' + d.id, 'PUT', { fingerprintId: imported.id })).status).toBe(200);
+    expect((await call('devices/' + d.id)).data.fingerprint.systemInfo.localIPAddress.localip).toBe('192.0.2.2');
+    await call('fingerprints/' + imported.id, 'PUT', { memorySize: 1024 });
+    expect((await call('fingerprints/' + imported.id)).data.capture.editedAfterImport).toBe(true);
+    expect((await call('devices/' + d.id)).data.fingerprint.memorySize).toBe(6144);
+    await call('devices/' + d.id + '/start', 'POST', { owner: 'capture-owner' });
+    expect((await call('devices/' + d.id, 'PUT', { fingerprintId: d.fingerprintId })).status).toBe(400);
+    await call('devices/' + d.id + '/stop', 'POST', {});
+  });
   it('previews CSV duplicates against saved templates and retains source metadata', async () => {
     const csv =
       'user_agent,system_info,network,memory_size\n' + 'UA,"' + JSON.stringify(template.systemInfo).replaceAll('"', '""') + '",wifi,4096\n';

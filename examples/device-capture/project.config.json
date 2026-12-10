@@ -1,0 +1,6 @@
+{
+  "appid": "touristappid",
+  "projectname": "device-capture",
+  "compileType": "miniprogram",
+  "setting": { "es6": true }
+}

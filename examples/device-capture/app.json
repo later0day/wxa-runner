@@ -1,0 +1,6 @@
+{
+  "pages": ["pages/index/index"],
+  "window": { "navigationBarTitleText": "设备信息采集" },
+  "requiredPrivateInfos": ["getLocation"],
+  "permission": { "scope.userLocation": { "desc": "采集您选择导出的设备定位快照" } }
+}

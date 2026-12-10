@@ -50,8 +50,7 @@ export function fingerprint(input: any) {
     if (info[key] !== undefined && (!Number.isFinite(info[key]) || info[key] < 0 || info[key] > 1))
       throw new Error(key + ' 必须为 0–1 的数字');
   }
-  if (info.location !== undefined) {
-    const location = info.location;
+  const validateLocation = (location: any, label: string) => {
     if (
       !location ||
       !Number.isFinite(location.latitude) ||
@@ -59,9 +58,29 @@ export function fingerprint(input: any) {
       !Number.isFinite(location.longitude) ||
       Math.abs(location.longitude) > 180
     )
-      throw new Error('location 经纬度无效');
-    if (location.type !== undefined && !['wgs84', 'gcj02'].includes(location.type)) throw new Error('location.type 必须为 wgs84 或 gcj02');
+      throw new Error(label + ' 经纬度无效');
+    if (location.type !== undefined && !['wgs84', 'gcj02'].includes(location.type)) throw new Error(label + '.type 必须为 wgs84 或 gcj02');
+    for (const key of ['speed', 'accuracy', 'altitude', 'verticalAccuracy', 'horizontalAccuracy'])
+      if (
+        location[key] !== undefined &&
+        (!Number.isFinite(location[key]) || (['accuracy', 'verticalAccuracy', 'horizontalAccuracy'].includes(key) && location[key] < 0))
+      )
+        throw new Error(label + '.' + key + ' 无效');
+  };
+  if (info.location !== undefined) validateLocation(info.location, 'location');
+  if (info.locations !== undefined) {
+    if (!info.locations || typeof info.locations !== 'object' || Array.isArray(info.locations) || !Object.keys(info.locations).length)
+      throw new Error('locations 必须为按坐标系区分的定位对象');
+    for (const [type, location] of Object.entries(info.locations) as Array<[string, any]>) {
+      if (!['wgs84', 'gcj02'].includes(type) || location?.type !== type) throw new Error('locations 坐标系不一致');
+      validateLocation(location, 'locations.' + type);
+    }
   }
+  if (info.batteryLevel !== undefined && (!Number.isFinite(info.batteryLevel) || info.batteryLevel < 0 || info.batteryLevel > 100))
+    throw new Error('batteryLevel 必须为 0–100 的数字');
+  if (info.isCharging !== undefined && typeof info.isCharging !== 'boolean') throw new Error('isCharging 必须为 boolean');
+  if (info.isLowPowerModeEnabled !== undefined && typeof info.isLowPowerModeEnabled !== 'boolean')
+    throw new Error('isLowPowerModeEnabled 必须为 boolean');
   if (info.isOpenAccessibility !== undefined && typeof info.isOpenAccessibility !== 'boolean')
     throw new Error('isOpenAccessibility 必须为 boolean');
   if (info.wifi !== undefined) {
@@ -72,6 +91,15 @@ export function fingerprint(input: any) {
   const local = info.localIPAddress ?? info.localip;
   if (local !== undefined && (!local || !isIP(typeof local === 'string' ? local : local.localip || '')))
     throw new Error('本地 IP 格式无效');
+  const netmask = typeof local === 'object' ? local?.netmask : info.netmask;
+  if (netmask !== undefined && netmask !== '') {
+    if (typeof netmask !== 'string' || isIP(netmask) !== 4) throw new Error('netmask 必须为 IPv4 子网掩码');
+    const bits = netmask
+      .split('.')
+      .map((n: string) => Number(n).toString(2).padStart(8, '0'))
+      .join('');
+    if (!/^1*0*$/.test(bits)) throw new Error('netmask 必须为连续子网掩码');
+  }
   const normalized = { userAgent: ua, systemInfo: info, network, memorySize: memory };
   return {
     ...normalized,

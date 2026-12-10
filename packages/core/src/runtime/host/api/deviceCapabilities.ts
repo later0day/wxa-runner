@@ -68,7 +68,12 @@ export class DeviceCapabilities {
   }
   battery() {
     const s = this.source;
-    return { level: s.batteryLevel ?? s.battery?.level ?? 100, isCharging: s.isCharging ?? s.battery?.isCharging ?? true };
+    const lowPower = s.isLowPowerModeEnabled ?? s.battery?.isLowPowerModeEnabled;
+    return {
+      level: s.batteryLevel ?? s.battery?.level ?? 100,
+      isCharging: s.isCharging ?? s.battery?.isCharging ?? true,
+      ...(typeof lowPower === 'boolean' ? { isLowPowerModeEnabled: lowPower } : {})
+    };
   }
   debug() {
     return this.enableDebug;
@@ -209,6 +214,7 @@ export class DeviceCapabilities {
       getDeviceBenchmarkInfo: (_args, { api }) =>
         ok(api, { benchmarkLevel: this.source.benchmarkLevel ?? -1, modelLevel: this.source.modelLevel ?? 0 }),
       startWifi: (_args, { api }) => {
+        if (this.source.wifiEnabled === false) return fail(api, 'Wi-Fi disabled', { errCode: 12005 });
         const wifi = this.source.wifi?.wifi || this.source.wifi;
         if (!wifi?.SSID || !wifi?.BSSID) return fail(api, DEVICE_UNSUPPORTED + ': Wi-Fi details not configured', { errCode: 12001 });
         this.wifiStarted = true;
@@ -235,11 +241,18 @@ export class DeviceCapabilities {
           ? ok(api, { open: this.source.isOpenAccessibility })
           : fail(api, DEVICE_UNSUPPORTED + ': accessibility state not configured'),
       getLocation: (args, { api }) => {
-        const location = this.source.location;
+        const type = args.type || 'wgs84';
+        if (!['wgs84', 'gcj02'].includes(type)) return fail(api, 'invalid coordinate type');
+        if (
+          this.source.locationEnabled === false ||
+          this.source.locationAuthorized === false ||
+          this.source.locationAuthorized === 'denied'
+        )
+          return fail(api, 'location permission denied or location disabled');
+        const location = this.source.locations?.[type] || this.source.location;
         if (!location || !Number.isFinite(location.latitude) || !Number.isFinite(location.longitude))
           return fail(api, 'location not configured; configure device coordinates or setup mock');
-        if (args.type && args.type !== (location.type || 'wgs84'))
-          return fail(api, 'configured location coordinate system differs from requested type');
+        if (type !== (location.type || 'wgs84')) return fail(api, 'configured location coordinate system differs from requested type');
         return ok(api, { speed: 0, accuracy: 0, altitude: 0, verticalAccuracy: 0, horizontalAccuracy: 0, ...location });
       },
       enableAccelerometer: (args, { api }) => this.sensor('accelerometer', args, api),

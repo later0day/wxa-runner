@@ -166,8 +166,7 @@ try {
 }
 const summary = {
   checkedAt: new Date().toISOString(),
-  scope:
-    'Six actual production devices using original templates; native mapping replay of all 519 templates is a separate check, not 519 browser E2Es.',
+  scope: `${rows.length} production devices using original templates; native mapping replay of all 519 templates is a separate check, not 519 browser E2Es.`,
   devices: rows,
   csv: csvSummary
 };
