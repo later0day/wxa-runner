@@ -4,6 +4,7 @@
 
 import type { DeviceProfile } from '../../types';
 import { ApiHandler, ok } from './registry';
+import { DeviceCapabilities } from './deviceCapabilities';
 
 export interface SystemApiOptions {
   device: DeviceProfile;
@@ -12,6 +13,7 @@ export interface SystemApiOptions {
   windowHeight: () => number;
   /** 当前页面窗口顶部到屏幕顶部的距离，自定义导航栏时为 0 */
   screenTop: () => number;
+  capabilities?: DeviceCapabilities;
 }
 
 export const NAVIGATION_BAR_HEIGHT = 44;
@@ -30,6 +32,7 @@ export function createSystemApis(options: SystemApiOptions): Record<string, ApiH
   const { device } = options;
   const fingerprint = device.fingerprint;
   const source = fingerprint?.systemInfo || {};
+  const capabilities = options.capabilities || new DeviceCapabilities({ device });
   const pick = (defaults: Record<string, any>) =>
     Object.fromEntries(Object.entries(defaults).map(([key, value]) => [key, source[key] ?? value]));
 
@@ -58,7 +61,8 @@ export function createSystemApis(options: SystemApiOptions): Record<string, ApiH
   };
 
   const deviceInfo = () => ({
-    ...pick({ brand: 'devtools', benchmarkLevel: 1, abi: 'arm64', deviceAbi: 'arm64', cpuType: 'unknown' }),
+    ...pick({ brand: 'devtools', benchmarkLevel: -1, abi: 'arm64', deviceAbi: 'arm64', cpuType: 'unknown' }),
+    ...(source.mode !== undefined ? { mode: source.mode } : {}),
     model: device.model,
     system: device.system,
     platform: device.platform,
@@ -74,6 +78,9 @@ export function createSystemApis(options: SystemApiOptions): Record<string, ApiH
       fontSizeSetting: 16,
       host: { env: 'WeChat', appId: '' }
     }),
+    ...Object.fromEntries(
+      ['fontSizeScaleFactor', 'appName', 'translateLanguage'].filter(key => source[key] !== undefined).map(key => [key, source[key]])
+    ),
     SDKVersion: options.baseLibVersion
   });
 
@@ -88,18 +95,23 @@ export function createSystemApis(options: SystemApiOptions): Record<string, ApiH
           locationReducedAccuracy: false,
           microphoneAuthorized: 'authorized',
           notificationAuthorized: 'authorized',
+          notificationAlertAuthorized: 'authorized',
+          notificationBadgeAuthorized: 'authorized',
+          notificationSoundAuthorized: 'authorized',
           phoneCalendarAuthorized: 'authorized'
         })
       ).map(([key, value]) => [key, key.endsWith('Authorized') && typeof value === 'boolean' ? (value ? 'authorized' : 'denied') : value])
     );
 
-  const systemSetting = () =>
-    pick({
+  const systemSetting = () => ({
+    ...pick({
       bluetoothEnabled: true,
       locationEnabled: true,
       wifiEnabled: true,
       deviceOrientation: 'portrait'
-    });
+    }),
+    ...(source.microphoneEnabled !== undefined ? { microphoneEnabled: source.microphoneEnabled } : {})
+  });
 
   const systemInfo: ApiHandler = (args, { api }) => {
     switch (args.type) {
@@ -114,27 +126,24 @@ export function createSystemApis(options: SystemApiOptions): Record<string, ApiH
       case 'systemSetting':
         return ok(api, systemSetting());
     }
-    return ok(api, {
+    const permissions = authorizeSetting();
+    // 3.18.2 queries individual properties, not the grouped type used by older SDKs.
+    if (args.type && Object.prototype.hasOwnProperty.call(permissions, args.type)) return ok(api, { [args.type]: permissions[args.type] });
+    const info: Record<string, any> = {
       ...source,
       ...deviceInfo(),
       ...windowInfo(),
       ...appBaseInfo(),
       ...systemSetting(),
-      albumAuthorized: true,
-      cameraAuthorized: true,
-      locationAuthorized: true,
-      microphoneAuthorized: true,
-      notificationAuthorized: true,
-      ...pick({
-        albumAuthorized: true,
-        cameraAuthorized: true,
-        locationAuthorized: true,
-        microphoneAuthorized: true,
-        notificationAuthorized: true
-      }),
-      networkType: fingerprint?.network || 'wifi',
-      batteryLevel: source.batteryLevel ?? 100
-    });
+      ...Object.fromEntries(
+        Object.entries(permissions).map(([key, value]) => [key, key.endsWith('Authorized') ? value === 'authorized' : value])
+      ),
+      network: capabilities.network(),
+      networkType: capabilities.network().networkType,
+      batteryLevel: capabilities.battery().level,
+      isCharging: capabilities.battery().isCharging
+    };
+    return ok(api, args.type && Object.prototype.hasOwnProperty.call(info, args.type) ? { [args.type]: info[args.type] } : info);
   };
 
   return {
@@ -146,26 +155,8 @@ export function createSystemApis(options: SystemApiOptions): Record<string, ApiH
     getAppBaseInfo: (_args, { api }) => ok(api, appBaseInfo()),
     getAppAuthorizeSetting: (_args, { api }) => ok(api, authorizeSetting()),
     getSystemSetting: (_args, { api }) => ok(api, systemSetting()),
-    getNetworkType: (_args, { api }) =>
-      ok(api, {
-        networkType: fingerprint?.network || 'wifi',
-        signalStrength: source.signalStrength ?? 100,
-        hasSystemProxy: !!source.hasSystemProxy
-      }),
-    getBatteryInfo: (_args, { api }) =>
-      ok(api, {
-        level: source.batteryLevel ?? source.battery?.level ?? 100,
-        isCharging: source.isCharging ?? source.battery?.isCharging ?? true
-      }),
-    getBatteryInfoSync: (_args, { api }) =>
-      ok(api, {
-        level: source.batteryLevel ?? source.battery?.level ?? 100,
-        isCharging: source.isCharging ?? source.battery?.isCharging ?? true
-      }),
+    ...capabilities.apis(),
     getMenuButtonBoundingClientRect: (_args, { api }) => ok(api, menuButtonRect(device)),
-    getScreenBrightness: (_args, { api }) => ok(api, { value: 0.8 }),
-    setScreenBrightness: () => undefined,
-    setKeepScreenOn: () => undefined,
     vibrateShort: () => undefined,
     vibrateLong: () => undefined
   };

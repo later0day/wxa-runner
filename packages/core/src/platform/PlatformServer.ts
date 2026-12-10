@@ -790,7 +790,8 @@ export class PlatformServer {
           ...fingerprintWindowInsets(info),
           system: info.system,
           platform: info.platform,
-          fingerprint: d.fingerprint
+          fingerprint: d.fingerprint,
+          hasSystemProxy: !!d.proxyId
         },
         deviceSession: { id: d.id, fileSession: d.fileSession, directory: this.deviceDirectory(d.id) },
         codeApi: { ...this.codeApi(), wxid: d.wxid, lockedWxid: true },

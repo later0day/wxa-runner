@@ -25,6 +25,7 @@ import { createStorageApis, MiniProgramStorage } from './api/storage';
 import { createSubpackageApis } from './api/subpackages';
 import { injectCompiledPackages, injectCompiledScriptFiles } from '../compiled';
 import { createSystemApis } from './api/system';
+import { DeviceCapabilities } from './api/deviceCapabilities';
 import { tempFileRootPath } from './api/tempFiles';
 import { createUiApis } from './api/ui';
 import { createWebViewApis } from './api/webView';
@@ -105,6 +106,7 @@ export class Host implements HostApi {
   private routeListeners: Array<(page: PageView, openType: OpenType) => void> = [];
   /** 渲染层报来的 2d、webgl 画布，按编号记下所在页面和最近的位置，供 placeCanvas 认出逻辑层的画布元素 */
   private readonly canvases = new Map<number, CanvasRecord>();
+  private readonly deviceCapabilities: DeviceCapabilities;
   private readonly forwarder: ConsoleForwarder;
 
   /** @param sendReport 把报错发给开发服务器打印到终端，见 AppInfo.forwardConsole */
@@ -129,6 +131,15 @@ export class Host implements HostApi {
       deviceStorage || window.localStorage,
       info.deviceSession ? info.deviceSession.id + ':' + info.appid : info.appid
     );
+    const brightnessKey =
+      'brightness:' + String(info.device.fingerprint?.systemInfo.brightness ?? info.device.fingerprint?.systemInfo.screenBrightness ?? 0.8);
+    this.deviceCapabilities = new DeviceCapabilities({
+      device: this.device,
+      window,
+      emit: (event, data) => this.emitToService(event, data),
+      loadBrightness: () => this.storage.get('device-state', brightnessKey)?.data as number | undefined,
+      saveBrightness: value => this.storage.set('device-state', brightnessKey, value)
+    });
 
     const tabBar = info.wxConfig.tabBar
       ? { ...info.wxConfig.tabBar, list: info.wxConfig.tabBar.list.map((item: any) => ({ ...item, pagePath: stripHtml(item.pagePath) })) }
@@ -172,6 +183,16 @@ export class Host implements HostApi {
       this.service = { win, bridge };
     } else {
       this.pages.get(webviewId)?.attach(win, bridge);
+      this.deviceCapabilities.attachViewport(
+        win,
+        () => ({
+          windowWidth: this.device.screenWidth,
+          windowHeight: this.shell.windowHeight(),
+          deviceOrientation: this.device.screenWidth > this.device.screenHeight ? 'landscape' : 'portrait'
+        }),
+        () => this.currentPage()?.id === webviewId,
+        webviewId
+      );
     }
   }
 
@@ -643,7 +664,8 @@ export class Host implements HostApi {
         device: this.device,
         baseLibVersion: this.info.baseLibVersion,
         windowHeight: () => this.shell.windowHeight(),
-        screenTop: () => this.shell.screenTop()
+        screenTop: () => this.shell.screenTop(),
+        capabilities: this.deviceCapabilities
       }),
       ...createNetworkApis({
         transport: this.info.networkTransport,
@@ -689,12 +711,15 @@ export class Host implements HostApi {
         devtoolsLogin: this.info.devtoolsLogin,
         codeApiLogin: this.info.codeApiLogin,
         mockLogin: !this.info.wxConfig.__wxaCompiled,
+        loadClipboard: () => this.storage.get('device-state', 'clipboard')?.data as string | undefined,
+        saveClipboard: value => this.storage.set('device-state', 'clipboard', value),
         checkSession: (args, context) => this.api.invoke('checkSession', args, context),
         getSetting: (args, context) => this.api.invoke('getSetting', args, context),
         getUserInfo: (args, context) => this.api.invoke('getUserInfo', args, context),
         getUserProfile: (args, context) => this.api.invoke('getUserProfile', args, context),
         onDevtoolsLoginFail: (api, reason) => this.shell.showNotice(`wx.${api} 借用开发者工具登录态失败`, reason)
-      })
+      }),
+      ...this.deviceCapabilities.apis()
     });
   }
 }

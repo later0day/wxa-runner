@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-12-10T10:12:47.262Z",
+  "url": "http://127.0.0.1:3000/",
+  "httpStatus": 200,
+  "title": "wxa 设备管理",
+  "visibleHeading": "管理员登录",
+  "pageErrors": [],
+  "scope": "production unauthenticated management entry; authenticated operations verified separately in isolated platform E2E",
+  "service": "wxa-miniapp-preview.service",
+  "state": "active/running",
+  "databaseBackup": "/root/wxa/platform-data/backups/pre-wx-api-20261210-181120.sqlite",
+  "backupIntegrity": "ok",
+  "dataCounts": {
+    "packages": 39,
+    "fingerprints": 519,
+    "devices": 4
+  },
+  "publicEntry": "http://localhost:58075/"
+}

@@ -1,0 +1,76 @@
+import type { FrameKind, HostApi } from './types';
+
+const ADAPTED = Symbol.for('wxa-runner.deviceApiAdapters');
+/** SDK-owned wrappers that otherwise use desktop-only data or omit a native API. */
+export function installDeviceApiAdapters(wx: Record<string, any>, host: HostApi, win: Window, kind: FrameKind) {
+  for (const name of ['getDeviceBenchmarkInfo', 'getRiskControlFingerprint', ...(host.device.fingerprint ? ['getNetworkType'] : [])]) {
+    if (wx[name]?.[ADAPTED]) continue;
+    const fn = (options: any = {}) => {
+      const promise = new Promise((resolve, reject) => {
+        host.invoke(kind, win, name, {}, result => {
+          const value = result as Record<string, any>;
+          try {
+            if (value.errMsg?.includes(':fail')) {
+              reject(value);
+              options.fail?.(value);
+            } else {
+              resolve(value);
+              options.success?.(value);
+            }
+          } finally {
+            options.complete?.(value);
+          }
+        });
+      });
+      // Callback-only callers must not produce unhandled rejection warnings.
+      promise.catch(() => undefined);
+      return promise;
+    };
+    (fn as any)[ADAPTED] = true;
+    Object.defineProperty(wx, name, { value: fn, writable: true, configurable: true, enumerable: true });
+  }
+  // The devtools SDK may rewrite platform after the native reply. Keep its
+  // validation/caching and normalize only the explicitly selected device value.
+  for (const name of ['getSystemInfoSync', 'getDeviceInfo']) {
+    if (!host.device.fingerprint || typeof wx[name] !== 'function' || wx[name][ADAPTED]) continue;
+    const original = wx[name];
+    const fn = function (this: unknown, ...args: unknown[]) {
+      return { ...original.apply(this, args), platform: host.device.platform };
+    };
+    (fn as any)[ADAPTED] = true;
+    Object.defineProperty(wx, name, { value: fn, configurable: true, writable: true, enumerable: true });
+  }
+  for (const name of ['getSystemInfo', 'getSystemInfoAsync']) {
+    if (!host.device.fingerprint || typeof wx[name] !== 'function' || wx[name][ADAPTED]) continue;
+    const original = wx[name];
+    const fn = function (this: unknown, options: any = {}) {
+      const promise = new Promise((resolve, reject) => {
+        original.call(this, {
+          ...options,
+          success: (result: any) => {
+            const value = { ...result, platform: host.device.platform };
+            resolve(value);
+            try {
+              options.success?.(value);
+            } finally {
+              options.complete?.(value);
+            }
+          },
+          fail: (result: any) => {
+            reject(result);
+            try {
+              options.fail?.(result);
+            } finally {
+              options.complete?.(result);
+            }
+          },
+          complete: undefined
+        });
+      });
+      promise.catch(() => undefined);
+      return promise;
+    };
+    (fn as any)[ADAPTED] = true;
+    Object.defineProperty(wx, name, { value: fn, configurable: true, writable: true, enumerable: true });
+  }
+}

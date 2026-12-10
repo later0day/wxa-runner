@@ -1,0 +1,327 @@
+{
+  "scope": "46 fields accounted for; not 46 production business passes",
+  "fields": [
+    {
+      "number": 1,
+      "field": "sys",
+      "conditional": false,
+      "status": "已映射并验证 SDK 返回",
+      "evidence": "系统/设备/应用/窗口及权限 API；实际 SDKVersion=3.18.2，几何由虚拟设备与外壳重算。"
+    },
+    {
+      "number": 2,
+      "field": "batteryInfo",
+      "conditional": false,
+      "status": "已映射并验证 SDK 返回",
+      "evidence": "模板 batteryLevel/isCharging 或 battery.level/isCharging；默认 100/true 是模拟设备默认值。"
+    },
+    {
+      "number": 3,
+      "field": "networkType",
+      "conditional": false,
+      "status": "已映射并验证 SDK 返回",
+      "evidence": "独立网络列优先；保留嵌套 signalStrength/weakNet，平台实际代理绑定覆盖模板 hasSystemProxy。"
+    },
+    {
+      "number": 4,
+      "field": "jsCode",
+      "conditional": false,
+      "status": "业务 SDK 上下文，报文未验收",
+      "evidence": "由原 SDK/业务传入或计算，不能凭字段名替换为静态指纹。"
+    },
+    {
+      "number": 5,
+      "field": "FKGJ",
+      "conditional": false,
+      "status": "业务 SDK 上下文，报文未验收",
+      "evidence": "保留原 SDK 实现；未猜测其含义、未伪造结果。"
+    },
+    {
+      "number": 6,
+      "field": "cookie",
+      "conditional": false,
+      "status": "隔离/保存恢复已验证，报文未验收",
+      "evidence": "同 appid 两设备 Cookie、SDK global/local storage 隔离；不等于原 pfb cookie 内容已被服务器接受。"
+    },
+    {
+      "number": 7,
+      "field": "reportVersion",
+      "conditional": false,
+      "status": "源码确认",
+      "evidence": "原 SDK 常量 1.3.1，不由设备模板覆盖。"
+    },
+    {
+      "number": 8,
+      "field": "uid",
+      "conditional": false,
+      "status": "依赖真实账号",
+      "evidence": "没有向业务注入假用户身份；统一 code API 尚未配置。"
+    },
+    {
+      "number": 9,
+      "field": "reportTimestamp",
+      "conditional": false,
+      "status": "原 SDK 时钟",
+      "evidence": "不是模板字段；本轮未验证服务端时间校验。"
+    },
+    {
+      "number": 10,
+      "field": "scene",
+      "conditional": false,
+      "status": "启动接口已验证，外部场景未验收",
+      "evidence": "当前 runner appLaunch 场景为 1001，不伪造来自微信的外部启动身份。"
+    },
+    {
+      "number": 11,
+      "field": "shareTicket",
+      "conditional": false,
+      "status": "依赖微信原生上下文",
+      "evidence": "没有真实分享票据，不生成假 ticket。"
+    },
+    {
+      "number": 12,
+      "field": "app",
+      "conditional": false,
+      "status": "业务 SDK 上下文，报文未验收",
+      "evidence": "原调用方 app 参数；本地包 appid 已确认，但不能据此认定报文值正确。"
+    },
+    {
+      "number": 13,
+      "field": "appVersion",
+      "conditional": false,
+      "status": "业务 SDK 上下文，报文未验收",
+      "evidence": "已确认原包版本 1878；不把包版本核对当作该报文字段通过。"
+    },
+    {
+      "number": 14,
+      "field": "loginFlag",
+      "conditional": false,
+      "status": "依赖真实登录",
+      "evidence": "保留业务 SDK 的实际状态；不把未登录改成已登录。"
+    },
+    {
+      "number": 15,
+      "field": "apiLoginFlag",
+      "conditional": false,
+      "status": "依赖真实登录",
+      "evidence": "统一 code API 可接入；线上身份流转未验收。"
+    },
+    {
+      "number": 16,
+      "field": "accelerometerData",
+      "conditional": false,
+      "status": "事件桥已验证，实机采样未验收",
+      "evidence": "DeviceMotion accelerationIncludingGravity 转 g；无样本 750ms 明确失败，受控事件不是实机数据。"
+    },
+    {
+      "number": 17,
+      "field": "deviceMotionData",
+      "conditional": false,
+      "status": "事件桥已验证，实机采样未验收",
+      "evidence": "DeviceOrientation alpha/beta/gamma；启动/停止及隔离已验证。"
+    },
+    {
+      "number": 18,
+      "field": "gyroscopeData",
+      "conditional": false,
+      "status": "事件桥已验证，实机采样未验收",
+      "evidence": "rotationRate 角度/秒转弧度/秒；节流、停止和清理已验证。"
+    },
+    {
+      "number": 19,
+      "field": "location",
+      "conditional": false,
+      "status": "配置坐标与失败路径已验证",
+      "evidence": "明确配置 latitude/longitude/type；禁止无配置返回北京，也禁止错标 wgs84/gcj02。"
+    },
+    {
+      "number": 20,
+      "field": "pages",
+      "conditional": false,
+      "status": "运行器页面栈，报文未验收",
+      "evidence": "保留 getCurrentPages 和导航；未验证 pfb 编码后内容。"
+    },
+    {
+      "number": 21,
+      "field": "hooks",
+      "conditional": false,
+      "status": "保留实际环境检测",
+      "evidence": "不伪装检测通过，不把真实 hooks 结果替换为模板。"
+    },
+    {
+      "number": 22,
+      "field": "move",
+      "conditional": false,
+      "status": "输入桥存在，采集器报文未验收",
+      "evidence": "实际用户交互数据；未用生成轨迹冒充真实输入。"
+    },
+    {
+      "number": 23,
+      "field": "deviceInfo",
+      "conditional": false,
+      "status": "已映射并验证 SDK 返回",
+      "evidence": "model/platform/system/brand/memorySize/性能字段；未知性能等级明确为 -1/0。"
+    },
+    {
+      "number": 24,
+      "field": "localip",
+      "conditional": false,
+      "status": "配置值与缺省失败已验证",
+      "evidence": "localIPAddress 或 localip；不把服务端代理出口地址冒充设备局域网 IP。"
+    },
+    {
+      "number": 25,
+      "field": "brightness",
+      "conditional": false,
+      "status": "SDK 与设备保存恢复已验证",
+      "evidence": "设备独立亮度 get/set，0 合法；停止重开、跨浏览器上下文恢复。不是物理显示器亮度控制。"
+    },
+    {
+      "number": 26,
+      "field": "modelMove",
+      "conditional": false,
+      "status": "业务 SDK 行为，报文未验收",
+      "evidence": "保留原采集器；不是静态指纹字段。"
+    },
+    {
+      "number": 27,
+      "field": "enterOptions",
+      "conditional": false,
+      "status": "启动接口已验证，真实外部上下文未验收",
+      "evidence": "path/query/scene 来自真实 runner 启动参数。"
+    },
+    {
+      "number": 28,
+      "field": "serialNum",
+      "conditional": false,
+      "status": "原生能力不可用",
+      "evidence": "WMPF 序列号在普通浏览器中不存在；不生成替代序列号。"
+    },
+    {
+      "number": 29,
+      "field": "keysWmpf",
+      "conditional": false,
+      "status": "原生能力不可用",
+      "evidence": "普通浏览器没有 WMPF 原生密钥来源。"
+    },
+    {
+      "number": 30,
+      "field": "sCapture",
+      "conditional": false,
+      "status": "原生事件不可用",
+      "evidence": "浏览器无法获知操作系统截图；监听注册不算截图事件采集通过。"
+    },
+    {
+      "number": 31,
+      "field": "sRecord",
+      "conditional": false,
+      "status": "原生能力不可用，明确失败已验证",
+      "evidence": "getScreenRecordingState 明确 fail；没有操作系统录屏状态事件源。"
+    },
+    {
+      "number": 32,
+      "field": "qUrl",
+      "conditional": false,
+      "status": "业务调用参数，报文未验收",
+      "evidence": "保留业务传入值；没有按字段名猜测含义。"
+    },
+    {
+      "number": 33,
+      "field": "wxenv",
+      "conditional": false,
+      "status": "设备文件系统已验证",
+      "evidence": "wx.env.USER_DATA_PATH 为 runner 设备沙箱路径；文件隔离/恢复已验证，非 WMPF 手机原路径。"
+    },
+    {
+      "number": 34,
+      "field": "inputEvents",
+      "conditional": false,
+      "status": "输入桥存在，采集器报文未验收",
+      "evidence": "原 SDK 行为采集；没有以模拟输入替代线上行为验收。"
+    },
+    {
+      "number": 35,
+      "field": "ogid",
+      "conditional": false,
+      "status": "依赖真实群上下文",
+      "evidence": "没有真实 openGid 票据。"
+    },
+    {
+      "number": 36,
+      "field": "cpsSequence",
+      "conditional": false,
+      "status": "事件桥已验证，实机采样未验收",
+      "evidence": "绝对朝向或 webkitCompassHeading；不把相对朝向冒充磁北罗盘。"
+    },
+    {
+      "number": 37,
+      "field": "grsSequence",
+      "conditional": false,
+      "status": "事件桥已验证，实机采样未验收",
+      "evidence": "复用真实陀螺仪事件源；不伪造序列。"
+    },
+    {
+      "number": 38,
+      "field": "hookFuncs",
+      "conditional": false,
+      "status": "保留实际环境检测",
+      "evidence": "函数包装如实存在；不隐藏适配器或伪造原生函数。"
+    },
+    {
+      "number": 39,
+      "field": "rendererUserAgent",
+      "conditional": false,
+      "status": "已映射并验证 SDK 返回",
+      "evidence": "模板 UA 同步到逻辑层、渲染层 navigator 与 getRendererUserAgent；业务 HTTP UA 保持同源配置。"
+    },
+    {
+      "number": 40,
+      "field": "record",
+      "conditional": true,
+      "status": "业务 SDK 条件字段，报文未验收",
+      "evidence": "仅由原 SDK 业务分支提供，不编造静态值。"
+    },
+    {
+      "number": 41,
+      "field": "appLifeCL",
+      "conditional": true,
+      "status": "运行器生命周期，采集器报文未验收",
+      "evidence": "保留实际前后台/页面生命周期；未核对原 SDK 编码报文。"
+    },
+    {
+      "number": 42,
+      "field": "kbHeight",
+      "conditional": true,
+      "status": "事件桥已验证，采集器报文未验收",
+      "evidence": "visualViewport+焦点测量；桌面物理键盘为 0，受控单测验证软键盘高度 250。"
+    },
+    {
+      "number": 43,
+      "field": "mmWar",
+      "conditional": true,
+      "status": "原生事件不可用",
+      "evidence": "不把模板 memory_size 或 JS heap 估算当作微信 onMemoryWarning。"
+    },
+    {
+      "number": 44,
+      "field": "sLink",
+      "conditional": true,
+      "status": "业务调用参数，报文未验收",
+      "evidence": "条件序列化字段；保留原 SDK 调用值。"
+    },
+    {
+      "number": 45,
+      "field": "isOpenAccessibility",
+      "conditional": true,
+      "status": "配置值与缺省失败已验证",
+      "evidence": "checkIsOpenAccessibility 返回 open；无配置明确 fail，不默认隐藏辅助功能状态。"
+    },
+    {
+      "number": 46,
+      "field": "wxSessionState",
+      "conditional": true,
+      "status": "真实会话未验收",
+      "evidence": "来自 checkSession/refreshSession；发布包未建立会话时 fail，不返回假 valid。"
+    }
+  ]
+}

@@ -41,6 +41,7 @@ export const chromeLaunchOptions: LaunchOptions =
     : { executablePath: CHROME };
 
 export interface RunnerOptions {
+  device?: DevServerOptions['device'];
   chromeArgs?: string[];
   /** 授予页面的浏览器权限，如 camera */
   permissions?: string[];
@@ -81,6 +82,7 @@ export async function startRunner(project: Record<string, string | object> | str
             ...project
           }),
     port: 0,
+    device: options.device,
     watch: false,
     baseLibVersion: options.baseLibVersion,
     baseLibCacheDir: options.baseLibCacheDir,

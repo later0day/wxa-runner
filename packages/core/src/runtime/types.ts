@@ -39,6 +39,8 @@ export interface HostApi {
 }
 
 export interface DeviceProfile {
+  /** Actual configured outbound proxy, authoritative over imported network snapshots. */
+  hasSystemProxy?: boolean;
   fingerprint?: { userAgent: string; systemInfo: Record<string, any>; network: string; memorySize: number };
   model: string;
   screenWidth: number;

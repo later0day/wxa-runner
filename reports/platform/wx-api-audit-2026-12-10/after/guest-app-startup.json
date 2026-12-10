@@ -1,0 +1,108 @@
+[
+  {
+    "appid": "wx91d27dbf599dff74",
+    "name": "京东",
+    "version": "900",
+    "scope": "fresh guest startup only",
+    "errors": [],
+    "readyMs": 3366,
+    "observed": {
+      "current": {
+        "path": "pages/index/index",
+        "webviewId": 1
+      },
+      "textLength": 19,
+      "mediaElements": 0,
+      "runtimeErrors": [
+        {
+          "message": "getLocation:fail location not configured; configure device coordinates or setup mock"
+        },
+        {
+          "message": "Cannot read properties of undefined (reading 'limiter')"
+        }
+      ],
+      "requestCount": 61,
+      "pddFingerprintReportRequests": 0,
+      "businessAcceptance": "not verified: code API, native WeChat capabilities and authenticated workflows unavailable"
+    }
+  },
+  {
+    "appid": "wx32540bd863b27570",
+    "name": "拼多多",
+    "version": "1878",
+    "scope": "fresh guest startup only",
+    "errors": [],
+    "readyMs": 1993,
+    "observed": {
+      "current": {
+        "path": "package_d/risk_control/risk_control",
+        "webviewId": 2
+      },
+      "textLength": 0,
+      "mediaElements": 0,
+      "runtimeErrors": [],
+      "requestCount": 77,
+      "pddFingerprintReportRequests": 8,
+      "businessAcceptance": "not verified: code API, native WeChat capabilities and authenticated workflows unavailable"
+    }
+  },
+  {
+    "appid": "wxde8ac0a21135c07d",
+    "name": "美团",
+    "version": "1599",
+    "scope": "fresh guest startup only",
+    "errors": [],
+    "readyMs": 2982,
+    "observed": {
+      "current": {
+        "path": "index/pages/mt/mt",
+        "webviewId": 1
+      },
+      "textLength": 196,
+      "mediaElements": 0,
+      "runtimeErrors": [
+        {
+          "message": "Cannot read properties of undefined (reading 'openId')"
+        },
+        {
+          "message": "Cannot read properties of undefined (reading 'openId')"
+        },
+        {
+          "message": "Cannot read properties of undefined (reading 'openId')"
+        },
+        {
+          "message": "Cannot read properties of undefined (reading 'openId')"
+        },
+        {
+          "message": "Cannot read properties of undefined (reading 'openId')"
+        },
+        {
+          "message": "Cannot read properties of undefined (reading 'openId')"
+        }
+      ],
+      "requestCount": 49,
+      "pddFingerprintReportRequests": 0,
+      "businessAcceptance": "not verified: code API, native WeChat capabilities and authenticated workflows unavailable"
+    }
+  },
+  {
+    "appid": "wx92916b3adca84096",
+    "name": "小象超市",
+    "version": "704",
+    "scope": "fresh guest startup only",
+    "errors": [],
+    "readyMs": 2172,
+    "observed": {
+      "current": {
+        "path": "pages/index/index",
+        "webviewId": 1
+      },
+      "textLength": 12,
+      "mediaElements": 0,
+      "runtimeErrors": [],
+      "requestCount": 32,
+      "pddFingerprintReportRequests": 0,
+      "businessAcceptance": "not verified: code API, native WeChat capabilities and authenticated workflows unavailable"
+    }
+  }
+]

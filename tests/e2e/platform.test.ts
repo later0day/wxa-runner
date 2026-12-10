@@ -85,7 +85,7 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
       'app.json': { pages: ['pages/index/index'], workers: 'workers' },
       'app.js': 'App({});',
       'pages/index/index.wxml': '<view id="business">设备业务界面</view>',
-      'pages/index/index.js': `Page({write(value){wx.setStorageSync('key',value);const f=wx.getFileSystemManager(),p=wx.env.USER_DATA_PATH+'/test.txt';f.writeFileSync(p,value,'utf8')},read(){const f=wx.getFileSystemManager();let file='';try{file=f.readFileSync(wx.env.USER_DATA_PATH+'/test.txt','utf8')}catch{}return {value:wx.getStorageSync('key'),file}},identity(){return {system:wx.getSystemInfoSync(),network:wx.getNetworkType}},request(path,value){return new Promise(resolve=>wx.request({url:'${target}'+path,method:value?'POST':'GET',data:value||'',success:r=>resolve(r.data),fail:resolve}))},login(){return new Promise(resolve=>wx.login({complete:resolve}))},worker(value){return new Promise(resolve=>{const w=wx.createWorker('workers/index.js');w.onMessage(r=>{w.terminate();resolve(r)});w.postMessage(value)})}});`,
+      'pages/index/index.js': `Page({async capabilities(value){if(value){await wx.setScreenBrightness({value:value.brightness});await wx.setClipboardData({data:value.clipboard})}return {brightness:(await wx.getScreenBrightness()).value,clipboard:(await wx.getClipboardData()).data}},write(value){wx.setStorageSync('key',value);const f=wx.getFileSystemManager(),p=wx.env.USER_DATA_PATH+'/test.txt';f.writeFileSync(p,value,'utf8')},read(){const f=wx.getFileSystemManager();let file='';try{file=f.readFileSync(wx.env.USER_DATA_PATH+'/test.txt','utf8')}catch{}return {value:wx.getStorageSync('key'),file}},async identity(){return {system:wx.getSystemInfoSync(),network:await wx.getNetworkType()}},request(path,value){return new Promise(resolve=>wx.request({url:'${target}'+path,method:value?'POST':'GET',data:value||'',success:r=>resolve(r.data),fail:resolve}))},login(){return new Promise(resolve=>wx.login({complete:resolve}))},worker(value){return new Promise(resolve=>{const w=wx.createWorker('workers/index.js');w.onMessage(r=>{w.terminate();resolve(r)});w.postMessage(value)})}});`,
       'workers/index.js': 'let previous=0;worker.onMessage(value=>{worker.postMessage({value,previous});previous=value;});'
     });
     server = new PlatformServer({
@@ -171,10 +171,15 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     const business = f.childFrames().find(x => x.name().startsWith('wxa-webview-'))!;
     expect(await business.locator('#business').innerText()).toBe('设备业务界面');
     expect((await call(f, 'identity')).system).toMatchObject({ model: 'iPhone 13', SDKVersion: '3.18.2' });
+    expect((await call(f, 'identity')).network.hasSystemProxy).toBe(false);
   }, 90000);
   it('isolates same-app storage, files, SDK global storage, cookies, workers, wxid and UA', async () => {
     const a = await host();
     await call(a, 'write', 'saved-A');
+    expect(await call(a, 'capabilities', { brightness: 0.31, clipboard: 'clipboard-A' })).toEqual({
+      brightness: 0.31,
+      clipboard: 'clipboard-A'
+    });
     await a.evaluate(() => {
       localStorage.setItem('raw-key', 'raw-A');
       document.cookie = 'raw-cookie=A; Path=/';
@@ -197,6 +202,9 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     await p.getByRole('button', { name: '打开预览', exact: true }).click();
     const b = await host(p);
     expect(await call(b, 'read')).toEqual({ value: '', file: '' });
+    expect(await call(b, 'capabilities')).toEqual({ brightness: 0.8, clipboard: '' });
+    await call(b, 'capabilities', { brightness: 0.62, clipboard: 'clipboard-B' });
+    expect(await call(a, 'capabilities')).toEqual({ brightness: 0.31, clipboard: 'clipboard-A' });
     expect(await b.evaluate(() => ({ raw: localStorage.getItem('raw-key'), cookie: document.cookie }))).toEqual({ raw: null, cookie: '' });
     expect(await b.evaluate(() => (window as any).__wxaHost.storage.get('global', 'cookie-cache'))).toBe(null);
     expect(await call(b, 'request', '/echo')).toMatchObject({ cookie: '' });
@@ -243,6 +251,7 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     await page.getByRole('button', { name: '打开预览', exact: true }).click();
     let f = await host();
     expect(await call(f, 'read')).toEqual({ value: 'saved-A', file: 'saved-A' });
+    expect(await call(f, 'capabilities')).toEqual({ brightness: 0.31, clipboard: 'clipboard-A' });
     expect(await f.evaluate(() => ({ raw: localStorage.getItem('raw-key'), cookie: document.cookie }))).toEqual({
       raw: 'raw-A',
       cookie: 'raw-cookie=A'
@@ -258,6 +267,7 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     await p.getByRole('button', { name: '打开预览', exact: true }).click();
     f = await host(p);
     expect(await call(f, 'read')).toEqual({ value: 'saved-A', file: 'saved-A' });
+    expect(await call(f, 'capabilities')).toEqual({ brightness: 0.31, clipboard: 'clipboard-A' });
     expect(await f.evaluate(() => ({ raw: localStorage.getItem('raw-key'), cookie: document.cookie }))).toEqual({
       raw: 'raw-A',
       cookie: 'raw-cookie=A'
@@ -283,6 +293,7 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
       await api('devices/' + device.id, 'PUT', { proxyId: p.id });
       await page.getByRole('button', { name: '打开预览', exact: true }).click();
       const f = await host();
+      expect((await call(f, 'identity')).network.hasSystemProxy).toBe(true);
       for (const secure of [false, true]) {
         const origin = (secure ? 'https' : 'http') + '://127.0.0.1:' + matrix.ports[secure ? 'tlsTarget' : 'target'];
         const result = await f.evaluate(async origin => {

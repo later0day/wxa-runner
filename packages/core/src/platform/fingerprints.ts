@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import { parse } from 'csv-parse/sync';
+import { isIP } from 'node:net';
 
 function canonical(value: any): string {
   if (Array.isArray(value)) return '[' + value.map(canonical).join(',') + ']';
@@ -45,6 +46,32 @@ export function fingerprint(input: any) {
       0
   );
   if (!Number.isFinite(memory) || memory < 0) throw new Error('无效内存');
+  for (const key of ['brightness', 'screenBrightness']) {
+    if (info[key] !== undefined && (!Number.isFinite(info[key]) || info[key] < 0 || info[key] > 1))
+      throw new Error(key + ' 必须为 0–1 的数字');
+  }
+  if (info.location !== undefined) {
+    const location = info.location;
+    if (
+      !location ||
+      !Number.isFinite(location.latitude) ||
+      Math.abs(location.latitude) > 90 ||
+      !Number.isFinite(location.longitude) ||
+      Math.abs(location.longitude) > 180
+    )
+      throw new Error('location 经纬度无效');
+    if (location.type !== undefined && !['wgs84', 'gcj02'].includes(location.type)) throw new Error('location.type 必须为 wgs84 或 gcj02');
+  }
+  if (info.isOpenAccessibility !== undefined && typeof info.isOpenAccessibility !== 'boolean')
+    throw new Error('isOpenAccessibility 必须为 boolean');
+  if (info.wifi !== undefined) {
+    const wifi = info.wifi?.wifi || info.wifi;
+    if (!wifi || typeof wifi.SSID !== 'string' || !wifi.SSID || typeof wifi.BSSID !== 'string' || !wifi.BSSID)
+      throw new Error('wifi 必须包含 SSID 和 BSSID');
+  }
+  const local = info.localIPAddress ?? info.localip;
+  if (local !== undefined && (!local || !isIP(typeof local === 'string' ? local : local.localip || '')))
+    throw new Error('本地 IP 格式无效');
   const normalized = { userAgent: ua, systemInfo: info, network, memorySize: memory };
   return {
     ...normalized,
@@ -79,7 +106,10 @@ export function fingerprintCsv(text: string) {
     info: true,
     relax_column_count: true,
     skip_records_with_error: true,
-    on_skip: (error: any) => errors.push({ line: error.lines, error: error.message })
+    on_skip: (error: any) => {
+      errors.push({ line: error.lines, error: error.message });
+      return undefined;
+    }
   });
   rows.forEach(({ record: row, info }: any) => {
     try {

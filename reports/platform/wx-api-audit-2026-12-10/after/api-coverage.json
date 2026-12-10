@@ -1,0 +1,151 @@
+{
+  "scope": "Explicit API inventory in four reports, not all WeChat APIs",
+  "count": 29,
+  "apis": [
+    {
+      "api": "createOffscreenCanvas",
+      "status": "浏览器画布 + 像素验证",
+      "evidence": "2D 红色像素 [255,0,0,255]；不据此保证微信真机 GPU/WebGL 指纹一致。"
+    },
+    {
+      "api": "getAppBaseInfo",
+      "status": "配置映射 + SDK 验证",
+      "evidence": "实际基础库、平台、权限类型和虚拟设备几何；窗口/安全区按外壳规则重算。"
+    },
+    {
+      "api": "getBatteryInfo",
+      "status": "配置/状态 + SDK 验证",
+      "evidence": "统一设备状态；网络上下线、代理实际绑定、亮度保存恢复及 UA 已验证。"
+    },
+    {
+      "api": "getClipboardData",
+      "status": "设备虚拟剪贴板 + SDK 验证",
+      "evidence": "设备隔离、服务端保存/重开恢复；不会读取或改写管理员 OS 剪贴板。"
+    },
+    {
+      "api": "getConnectedWifi",
+      "status": "条件支持 + SDK 验证",
+      "evidence": "配置 SSID/BSSID，startWifi→getConnectedWifi→stopWifi；未初始化返回 12000，缺来源明确失败。"
+    },
+    {
+      "api": "getDeviceInfo",
+      "status": "配置映射 + SDK 验证",
+      "evidence": "实际基础库、平台、权限类型和虚拟设备几何；窗口/安全区按外壳规则重算。"
+    },
+    {
+      "api": "getLocalIPAddress",
+      "status": "条件支持 + SDK 验证",
+      "evidence": "使用明确配置的设备数据；缺失/坐标系不匹配明确失败。"
+    },
+    {
+      "api": "getLocation",
+      "status": "条件支持 + SDK 验证",
+      "evidence": "使用明确配置的设备数据；缺失/坐标系不匹配明确失败。"
+    },
+    {
+      "api": "getNetworkType",
+      "status": "配置/状态 + SDK 验证",
+      "evidence": "统一设备状态；网络上下线、代理实际绑定、亮度保存恢复及 UA 已验证。"
+    },
+    {
+      "api": "getRendererUserAgent",
+      "status": "配置/状态 + SDK 验证",
+      "evidence": "统一设备状态；网络上下线、代理实际绑定、亮度保存恢复及 UA 已验证。"
+    },
+    {
+      "api": "getRiskControlFingerprint",
+      "status": "原生能力不可用，失败已验证",
+      "evidence": "不返回空 success，不生成官方凭据或虚假状态。"
+    },
+    {
+      "api": "getScreenBrightness",
+      "status": "配置/状态 + SDK 验证",
+      "evidence": "统一设备状态；网络上下线、代理实际绑定、亮度保存恢复及 UA 已验证。"
+    },
+    {
+      "api": "getScreenRecordingState",
+      "status": "原生能力不可用，失败已验证",
+      "evidence": "不返回空 success，不生成官方凭据或虚假状态。"
+    },
+    {
+      "api": "getStorageInfoSync",
+      "status": "既有支持 + 本轮回归",
+      "evidence": "独立设备命名空间；持久化、跨上下文、服务重启/崩溃恢复测试。"
+    },
+    {
+      "api": "getStorageSync",
+      "status": "既有支持 + 本轮回归",
+      "evidence": "独立设备命名空间；持久化、跨上下文、服务重启/崩溃恢复测试。"
+    },
+    {
+      "api": "getSystemInfo",
+      "status": "配置映射 + SDK 验证",
+      "evidence": "实际基础库、平台、权限类型和虚拟设备几何；窗口/安全区按外壳规则重算。"
+    },
+    {
+      "api": "getSystemInfoAsync",
+      "status": "配置映射 + SDK 验证",
+      "evidence": "实际基础库、平台、权限类型和虚拟设备几何；窗口/安全区按外壳规则重算。"
+    },
+    {
+      "api": "getSystemInfoSync",
+      "status": "配置映射 + SDK 验证",
+      "evidence": "实际基础库、平台、权限类型和虚拟设备几何；窗口/安全区按外壳规则重算。"
+    },
+    {
+      "api": "getUserProfile",
+      "status": "依赖外部身份，明确失败",
+      "evidence": "发布包不再返回假用户；source fixture/mock 模式仍允许测试 mock。"
+    },
+    {
+      "api": "getWindowInfo",
+      "status": "配置映射 + SDK 验证",
+      "evidence": "实际基础库、平台、权限类型和虚拟设备几何；窗口/安全区按外壳规则重算。"
+    },
+    {
+      "api": "onAccelerometerChange",
+      "status": "条件支持 + 受控 SDK 事件验证",
+      "evidence": "有浏览器传感器来源才成功；无数据 750ms fail，停止后无事件，非物理手机验收。"
+    },
+    {
+      "api": "onMemoryWarning",
+      "status": "缺原生事件源",
+      "evidence": "允许 SDK 监听注册，但不声称能获知 OS 截图、录屏或微信原生内存告警。"
+    },
+    {
+      "api": "onNetworkStatusChange",
+      "status": "事件已验证",
+      "evidence": "实际浏览器 offline/online 和 off() 注销。"
+    },
+    {
+      "api": "onScreenRecordingStateChanged",
+      "status": "缺原生事件源",
+      "evidence": "允许 SDK 监听注册，但不声称能获知 OS 截图、录屏或微信原生内存告警。"
+    },
+    {
+      "api": "onUserCaptureScreen",
+      "status": "缺原生事件源",
+      "evidence": "允许 SDK 监听注册，但不声称能获知 OS 截图、录屏或微信原生内存告警。"
+    },
+    {
+      "api": "setClipboardData",
+      "status": "设备虚拟剪贴板 + SDK 验证",
+      "evidence": "设备隔离、服务端保存/重开恢复；不会读取或改写管理员 OS 剪贴板。"
+    },
+    {
+      "api": "setKeepScreenOn",
+      "status": "条件支持 + 成功/失败路径验证",
+      "evidence": "使用浏览器 Screen Wake Lock；缺能力明确 fail，停止/隐藏释放。"
+    },
+    {
+      "api": "setStorageSync",
+      "status": "既有支持 + 本轮回归",
+      "evidence": "独立设备命名空间；持久化、跨上下文、服务重启/崩溃恢复测试。"
+    },
+    {
+      "api": "startAccelerometer",
+      "status": "条件支持 + 受控 SDK 事件验证",
+      "evidence": "有浏览器传感器来源才成功；无数据 750ms fail，停止后无事件，非物理手机验收。"
+    }
+  ]
+}

@@ -1,0 +1,1485 @@
+{
+  "generatedAt": "2026-12-10T09:06:30.131Z",
+  "baseLibVersion": "3.18.2",
+  "csv": {
+    "total": 2252,
+    "unique": 519,
+    "duplicates": 1733,
+    "errors": [],
+    "fields": {
+      "safeArea": 519,
+      "fontSizeSetting": 519,
+      "notificationAuthorized": 518,
+      "batteryLevel": 518,
+      "locationEnabled": 518,
+      "bluetoothEnabled": 517,
+      "fontSizeScaleFactor": 519,
+      "version": 519,
+      "screenWidth": 519,
+      "system": 519,
+      "pixelRatio": 519,
+      "locationAuthorized": 518,
+      "windowHeight": 519,
+      "model": 519,
+      "phoneCalendarAuthorized": 517,
+      "wifiEnabled": 519,
+      "bluetoothAuthorized": 517,
+      "memorySize": 519,
+      "screenHeight": 519,
+      "locationReducedAccuracy": 518,
+      "statusBarHeight": 519,
+      "windowWidth": 519,
+      "albumAuthorized": 517,
+      "notificationAlertAuthorized": 518,
+      "benchmarkLevel": 519,
+      "notificationBadgeAuthorized": 518,
+      "language": 519,
+      "screenTop": 509,
+      "notificationSoundAuthorized": 518,
+      "microphoneAuthorized": 517,
+      "cameraAuthorized": 517,
+      "deviceOrientation": 519,
+      "brand": 519,
+      "platform": 519,
+      "SDKVersion": 519,
+      "enableDebug": 519,
+      "devicePixelRatio": 519,
+      "host": 519,
+      "mode": 519,
+      "network": 361,
+      "microphoneEnabled": 403,
+      "translateLanguage": 345,
+      "appName": 212,
+      "errMsg": 3
+    },
+    "nested": {
+      "network.hasSystemProxy": 348,
+      "network.errMsg": 348,
+      "network.networkType": 361,
+      "network.signalStrength": 157,
+      "safeArea.bottom": 519,
+      "safeArea.height": 519,
+      "safeArea.top": 519,
+      "safeArea.width": 519,
+      "safeArea.left": 519,
+      "safeArea.right": 519,
+      "network.weakNet": 273,
+      "network.isConnected": 13
+    },
+    "networkMismatch": {
+      "signalStrength": 157,
+      "hasSystemProxy": 0
+    }
+  },
+  "source": {
+    "getDeviceInfo": {
+      "registeredInSystemOrMisc": true,
+      "result": {
+        "brand": "AuditBrand",
+        "benchmarkLevel": 1,
+        "abi": "arm64",
+        "deviceAbi": "arm64",
+        "cpuType": "unknown",
+        "model": "AuditPhone",
+        "system": "Android 14",
+        "platform": "android",
+        "memorySize": 6144,
+        "errMsg": "getDeviceInfo:ok"
+      }
+    },
+    "getAppBaseInfo": {
+      "registeredInSystemOrMisc": true,
+      "result": {
+        "enableDebug": false,
+        "language": "zh_CN",
+        "version": "8.0.60",
+        "theme": "light",
+        "fontSizeSetting": 16,
+        "host": {
+          "env": "WeChat",
+          "appId": ""
+        },
+        "SDKVersion": "3.18.2",
+        "errMsg": "getAppBaseInfo:ok"
+      }
+    },
+    "getWindowInfo": {
+      "registeredInSystemOrMisc": true,
+      "result": {
+        "pixelRatio": 3,
+        "screenWidth": 390,
+        "screenHeight": 844,
+        "windowWidth": 390,
+        "windowHeight": 700,
+        "windowTop": 0,
+        "windowBottom": 0,
+        "statusBarHeight": 47,
+        "safeArea": {
+          "left": 0,
+          "right": 390,
+          "top": 47,
+          "bottom": 810,
+          "width": 390,
+          "height": 763
+        },
+        "safeAreaInsets": {
+          "top": 47,
+          "left": 0,
+          "right": 0,
+          "bottom": 34
+        },
+        "screenTop": 0,
+        "errMsg": "getWindowInfo:ok"
+      }
+    },
+    "getSystemInfoSync": {
+      "registeredInSystemOrMisc": true,
+      "result": {
+        "brand": "AuditBrand",
+        "model": "AuditPhone",
+        "system": "Android 14",
+        "platform": "android",
+        "version": "8.0.60",
+        "SDKVersion": "3.18.2",
+        "screenWidth": 390,
+        "screenHeight": 844,
+        "pixelRatio": 3,
+        "statusBarHeight": 47,
+        "safeArea": {
+          "left": 0,
+          "right": 390,
+          "top": 47,
+          "bottom": 810,
+          "width": 390,
+          "height": 763
+        },
+        "batteryLevel": 62,
+        "isCharging": false,
+        "network": {
+          "networkType": "wifi",
+          "signalStrength": 37,
+          "hasSystemProxy": true
+        },
+        "brightness": 0.23,
+        "rendererUserAgent": "AuditRenderer/1.0",
+        "localip": "192.0.2.31",
+        "location": {
+          "latitude": 31.23,
+          "longitude": 121.47
+        },
+        "isOpenAccessibility": true,
+        "cameraAuthorized": "denied",
+        "benchmarkLevel": 1,
+        "abi": "arm64",
+        "deviceAbi": "arm64",
+        "cpuType": "unknown",
+        "memorySize": 6144,
+        "windowWidth": 390,
+        "windowHeight": 700,
+        "windowTop": 0,
+        "windowBottom": 0,
+        "safeAreaInsets": {
+          "top": 47,
+          "left": 0,
+          "right": 0,
+          "bottom": 34
+        },
+        "screenTop": 0,
+        "enableDebug": false,
+        "language": "zh_CN",
+        "theme": "light",
+        "fontSizeSetting": 16,
+        "host": {
+          "env": "WeChat",
+          "appId": ""
+        },
+        "bluetoothEnabled": true,
+        "locationEnabled": true,
+        "wifiEnabled": true,
+        "deviceOrientation": "portrait",
+        "albumAuthorized": true,
+        "locationAuthorized": true,
+        "microphoneAuthorized": true,
+        "notificationAuthorized": true,
+        "networkType": "5g",
+        "errMsg": "getSystemInfoSync:ok"
+      }
+    },
+    "getNetworkType": {
+      "registeredInSystemOrMisc": true,
+      "result": {
+        "networkType": "5g",
+        "signalStrength": 100,
+        "hasSystemProxy": false,
+        "errMsg": "getNetworkType:ok"
+      }
+    },
+    "getBatteryInfo": {
+      "registeredInSystemOrMisc": true,
+      "result": {
+        "level": 62,
+        "isCharging": false,
+        "errMsg": "getBatteryInfo:ok"
+      }
+    },
+    "getScreenBrightness": {
+      "registeredInSystemOrMisc": true,
+      "result": {
+        "value": 0.8,
+        "errMsg": "getScreenBrightness:ok"
+      }
+    },
+    "getLocation": {
+      "registeredInSystemOrMisc": true,
+      "result": {
+        "latitude": 39.908823,
+        "longitude": 116.39747,
+        "speed": 0,
+        "accuracy": 65,
+        "altitude": 0,
+        "verticalAccuracy": 65,
+        "horizontalAccuracy": 65,
+        "errMsg": "getLocation:ok"
+      }
+    },
+    "getRendererUserAgent": {
+      "registeredInSystemOrMisc": false,
+      "result": {
+        "errMsg": "getRendererUserAgent:ok"
+      }
+    },
+    "getLocalIPAddress": {
+      "registeredInSystemOrMisc": false,
+      "result": {
+        "errMsg": "getLocalIPAddress:ok"
+      }
+    },
+    "getConnectedWifi": {
+      "registeredInSystemOrMisc": false,
+      "result": {
+        "errMsg": "getConnectedWifi:ok"
+      }
+    },
+    "getScreenRecordingState": {
+      "registeredInSystemOrMisc": false,
+      "result": {
+        "errMsg": "getScreenRecordingState:ok"
+      }
+    },
+    "getRiskControlFingerprint": {
+      "registeredInSystemOrMisc": false,
+      "result": {
+        "errMsg": "getRiskControlFingerprint:ok"
+      }
+    },
+    "startAccelerometer": {
+      "registeredInSystemOrMisc": false,
+      "result": {
+        "errMsg": "startAccelerometer:ok"
+      }
+    },
+    "startDeviceMotionListening": {
+      "registeredInSystemOrMisc": false,
+      "result": {
+        "errMsg": "startDeviceMotionListening:ok"
+      }
+    },
+    "startGyroscope": {
+      "registeredInSystemOrMisc": false,
+      "result": {
+        "errMsg": "startGyroscope:ok"
+      }
+    },
+    "startCompass": {
+      "registeredInSystemOrMisc": false,
+      "result": {
+        "errMsg": "startCompass:ok"
+      }
+    },
+    "brightnessAfterSet": {
+      "value": 0.8,
+      "errMsg": "getScreenBrightness:ok"
+    }
+  },
+  "browser": {
+    "records": [
+      {
+        "api": "getSystemInfoSync",
+        "outcome": "returned",
+        "result": {
+          "brand": "AuditBrand",
+          "model": "AuditPhone",
+          "system": "Android 14",
+          "platform": "android",
+          "benchmarkLevel": 1,
+          "pixelRatio": 3,
+          "screenWidth": 390,
+          "screenHeight": 844,
+          "windowWidth": 390,
+          "windowHeight": 753,
+          "statusBarHeight": 47,
+          "safeArea": {
+            "left": 0,
+            "right": 390,
+            "top": 47,
+            "bottom": 810,
+            "width": 390,
+            "height": 763
+          },
+          "language": "zh_CN",
+          "version": "8.0.60",
+          "fontSizeSetting": 16,
+          "SDKVersion": "3.18.2",
+          "theme": "light",
+          "host": {
+            "env": "WeChat",
+            "appId": ""
+          },
+          "enableDebug": false,
+          "deviceOrientation": "portrait",
+          "bluetoothEnabled": true,
+          "locationEnabled": true,
+          "wifiEnabled": true,
+          "albumAuthorized": true,
+          "cameraAuthorized": "denied",
+          "locationAuthorized": true,
+          "microphoneAuthorized": true,
+          "notificationAuthorized": true
+        },
+        "native": [
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {}
+          },
+          {
+            "api": "getPermissionBytes",
+            "registered": false
+          }
+        ]
+      },
+      {
+        "api": "getSystemInfo",
+        "outcome": "success",
+        "result": {
+          "brand": "AuditBrand",
+          "model": "AuditPhone",
+          "system": "Android 14",
+          "platform": "android",
+          "benchmarkLevel": 1,
+          "pixelRatio": 3,
+          "screenWidth": 390,
+          "screenHeight": 844,
+          "windowWidth": 390,
+          "windowHeight": 753,
+          "statusBarHeight": 47,
+          "safeArea": {
+            "left": 0,
+            "right": 390,
+            "top": 47,
+            "bottom": 810,
+            "width": 390,
+            "height": 763
+          },
+          "language": "zh_CN",
+          "version": "8.0.60",
+          "fontSizeSetting": 16,
+          "SDKVersion": "3.18.2",
+          "theme": "light",
+          "host": {
+            "env": "WeChat",
+            "appId": ""
+          },
+          "enableDebug": false,
+          "deviceOrientation": "portrait",
+          "bluetoothEnabled": true,
+          "locationEnabled": true,
+          "wifiEnabled": true,
+          "albumAuthorized": true,
+          "cameraAuthorized": "denied",
+          "locationAuthorized": true,
+          "microphoneAuthorized": true,
+          "notificationAuthorized": true,
+          "errMsg": "getSystemInfo:ok"
+        },
+        "native": []
+      },
+      {
+        "api": "getSystemInfoAsync",
+        "outcome": "success",
+        "result": {
+          "brand": "AuditBrand",
+          "model": "AuditPhone",
+          "system": "Android 14",
+          "platform": "android",
+          "version": "8.0.60",
+          "SDKVersion": "3.18.2",
+          "screenWidth": 390,
+          "screenHeight": 844,
+          "pixelRatio": 3,
+          "statusBarHeight": 47,
+          "safeArea": {
+            "left": 0,
+            "right": 390,
+            "top": 47,
+            "bottom": 810,
+            "width": 390,
+            "height": 763
+          },
+          "batteryLevel": 62,
+          "isCharging": false,
+          "network": {
+            "networkType": "wifi",
+            "signalStrength": 37,
+            "hasSystemProxy": true
+          },
+          "brightness": 0.23,
+          "rendererUserAgent": "AuditRenderer/1.0",
+          "localip": "192.0.2.31",
+          "location": {
+            "latitude": 31.23,
+            "longitude": 121.47
+          },
+          "isOpenAccessibility": true,
+          "cameraAuthorized": "denied",
+          "benchmarkLevel": 1,
+          "abi": "arm64",
+          "deviceAbi": "arm64",
+          "cpuType": "unknown",
+          "memorySize": 6144,
+          "windowWidth": 390,
+          "windowHeight": 753,
+          "windowTop": 0,
+          "windowBottom": 0,
+          "safeAreaInsets": {
+            "top": 47,
+            "left": 0,
+            "right": 0,
+            "bottom": 34
+          },
+          "screenTop": 91,
+          "enableDebug": false,
+          "language": "zh_CN",
+          "theme": "light",
+          "fontSizeSetting": 16,
+          "host": {
+            "env": "WeChat",
+            "appId": ""
+          },
+          "bluetoothEnabled": true,
+          "locationEnabled": true,
+          "wifiEnabled": true,
+          "deviceOrientation": "portrait",
+          "albumAuthorized": true,
+          "locationAuthorized": true,
+          "microphoneAuthorized": true,
+          "notificationAuthorized": true,
+          "networkType": "5g",
+          "errMsg": "getSystemInfo:ok"
+        },
+        "native": [
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {}
+          },
+          {
+            "api": "getPermissionBytes",
+            "registered": false
+          }
+        ]
+      },
+      {
+        "api": "getDeviceInfo",
+        "outcome": "returned",
+        "result": {
+          "brand": "AuditBrand",
+          "benchmarkLevel": 1,
+          "abi": "arm64",
+          "deviceAbi": "arm64",
+          "cpuType": "unknown",
+          "model": "AuditPhone",
+          "system": "Android 14",
+          "platform": "android",
+          "memorySize": 6144
+        },
+        "native": []
+      },
+      {
+        "api": "getWindowInfo",
+        "outcome": "returned",
+        "result": {
+          "pixelRatio": 3,
+          "screenWidth": 390,
+          "screenHeight": 844,
+          "windowWidth": 390,
+          "windowHeight": 753,
+          "windowTop": 0,
+          "windowBottom": 0,
+          "statusBarHeight": 47,
+          "safeArea": {
+            "left": 0,
+            "right": 390,
+            "top": 47,
+            "bottom": 810,
+            "width": 390,
+            "height": 763
+          },
+          "safeAreaInsets": {
+            "top": 47,
+            "left": 0,
+            "right": 0,
+            "bottom": 34
+          },
+          "screenTop": 91
+        },
+        "native": []
+      },
+      {
+        "api": "getAppBaseInfo",
+        "outcome": "returned",
+        "result": {
+          "enableDebug": false,
+          "language": "zh_CN",
+          "version": "8.0.60",
+          "theme": "light",
+          "fontSizeSetting": 16,
+          "host": {
+            "env": "WeChat",
+            "appId": ""
+          },
+          "SDKVersion": "3.18.2"
+        },
+        "native": []
+      },
+      {
+        "api": "getAppAuthorizeSetting",
+        "outcome": "returned",
+        "result": {
+          "albumAuthorized": true,
+          "cameraAuthorized": "denied",
+          "locationAuthorized": true,
+          "microphoneAuthorized": true,
+          "notificationAuthorized": true
+        },
+        "native": [
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {
+              "type": "albumAuthorized"
+            }
+          },
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {
+              "type": "bluetoothAuthorized"
+            }
+          },
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {
+              "type": "cameraAuthorized"
+            }
+          },
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {
+              "type": "locationAuthorized"
+            }
+          },
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {
+              "type": "locationReducedAccuracy"
+            }
+          },
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {
+              "type": "microphoneAuthorized"
+            }
+          },
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {
+              "type": "notificationAlertAuthorized"
+            }
+          },
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {
+              "type": "notificationAuthorized"
+            }
+          },
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {
+              "type": "notificationBadgeAuthorized"
+            }
+          },
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {
+              "type": "notificationSoundAuthorized"
+            }
+          },
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {
+              "type": "phoneCalendarAuthorized"
+            }
+          }
+        ]
+      },
+      {
+        "api": "getSystemSetting",
+        "outcome": "returned",
+        "result": {
+          "bluetoothEnabled": true,
+          "deviceOrientation": "portrait",
+          "locationEnabled": true,
+          "wifiEnabled": true
+        },
+        "native": [
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {
+              "type": "bluetoothEnabled"
+            }
+          },
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {
+              "type": "deviceOrientation"
+            }
+          },
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {
+              "type": "locationEnabled"
+            }
+          },
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {
+              "type": "wifiEnabled"
+            }
+          }
+        ]
+      },
+      {
+        "api": "getBatteryInfo",
+        "outcome": "success",
+        "result": {
+          "level": 62,
+          "isCharging": false,
+          "errMsg": "getBatteryInfo:ok"
+        },
+        "native": [
+          {
+            "api": "getBatteryInfo",
+            "registered": true
+          }
+        ]
+      },
+      {
+        "api": "getBatteryInfoSync",
+        "outcome": "returned",
+        "result": {
+          "level": 62,
+          "isCharging": false,
+          "errMsg": "getBatteryInfoSync:ok"
+        },
+        "native": [
+          {
+            "api": "getBatteryInfo",
+            "registered": true
+          }
+        ]
+      },
+      {
+        "api": "getNetworkType",
+        "outcome": "success",
+        "result": {
+          "networkType": "5g",
+          "signalStrength": 100,
+          "hasSystemProxy": false,
+          "errMsg": "getNetworkType:ok",
+          "weakNet": false
+        },
+        "native": []
+      },
+      {
+        "api": "getConnectedWifi",
+        "outcome": "success",
+        "result": {
+          "errMsg": "getConnectedWifi:ok"
+        },
+        "native": [
+          {
+            "api": "getConnectedWifi",
+            "registered": false
+          }
+        ]
+      },
+      {
+        "api": "getLocalIPAddress",
+        "outcome": "success",
+        "result": {
+          "errMsg": "getLocalIPAddress:ok"
+        },
+        "native": [
+          {
+            "api": "getLocalIPAddress",
+            "registered": false
+          }
+        ]
+      },
+      {
+        "api": "getRendererUserAgent",
+        "outcome": "success",
+        "result": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36 (iPhone; wxa-runner) MicroMessenger/8.0.50 miniProgram",
+          "errMsg": "getRendererUserAgent:ok"
+        },
+        "native": []
+      },
+      {
+        "api": "getScreenBrightness",
+        "outcome": "success",
+        "result": {
+          "value": 0.8,
+          "errMsg": "getScreenBrightness:ok"
+        },
+        "native": [
+          {
+            "api": "getScreenBrightness",
+            "registered": true
+          }
+        ]
+      },
+      {
+        "api": "getScreenRecordingState",
+        "outcome": "success",
+        "result": {
+          "errMsg": "getScreenRecordingState:ok"
+        },
+        "native": [
+          {
+            "api": "getScreenRecordingState",
+            "registered": false
+          }
+        ]
+      },
+      {
+        "api": "getRiskControlFingerprint",
+        "outcome": "missing-sdk-function",
+        "native": []
+      },
+      {
+        "api": "getLocation",
+        "outcome": "success",
+        "result": {
+          "latitude": 39.908823,
+          "longitude": 116.39747,
+          "speed": 0,
+          "accuracy": 65,
+          "verticalAccuracy": 65,
+          "horizontalAccuracy": 65,
+          "errMsg": "getLocation:ok"
+        },
+        "native": [
+          {
+            "api": "readFile",
+            "registered": true
+          },
+          {
+            "api": "stat",
+            "registered": true
+          },
+          {
+            "api": "stat",
+            "registered": true
+          },
+          {
+            "api": "writeFile",
+            "registered": true
+          },
+          {
+            "api": "getPermissionBytes",
+            "registered": false
+          },
+          {
+            "api": "createRequestTask",
+            "registered": true
+          },
+          {
+            "api": "getPermissionBytes",
+            "registered": false
+          },
+          {
+            "api": "createRequestTask",
+            "registered": true
+          },
+          {
+            "api": "reportKeyValue",
+            "registered": false
+          },
+          {
+            "api": "reportKeyValue",
+            "registered": false
+          },
+          {
+            "api": "noticePerformanceMetrics",
+            "registered": false
+          },
+          {
+            "api": "operateWXData",
+            "registered": true
+          },
+          {
+            "api": "access",
+            "registered": true
+          },
+          {
+            "api": "getLocation",
+            "registered": true
+          }
+        ]
+      },
+      {
+        "api": "getStorageInfoSync",
+        "outcome": "returned",
+        "result": {
+          "keys": [],
+          "currentSize": 0,
+          "limitSize": 10240
+        },
+        "native": [
+          {
+            "api": "getStorageInfoSync",
+            "registered": true
+          }
+        ]
+      },
+      {
+        "api": "getClipboardData",
+        "outcome": "success",
+        "result": {
+          "data": "",
+          "errMsg": "getClipboardData:ok"
+        },
+        "native": [
+          {
+            "api": "getClipboardData",
+            "registered": true
+          },
+          {
+            "api": "loadWAFile",
+            "registered": true
+          }
+        ]
+      },
+      {
+        "api": "getUserProfile",
+        "outcome": "fail",
+        "result": {
+          "errMsg": "getUserProfile:fail can only be invoked by user TAP gesture."
+        },
+        "native": []
+      },
+      {
+        "api": "getLaunchOptionsSync",
+        "outcome": "returned",
+        "result": {
+          "path": "pages/index/index",
+          "query": {},
+          "scene": 1001,
+          "referrerInfo": {},
+          "apiCategory": "default"
+        },
+        "native": []
+      },
+      {
+        "api": "getEnterOptionsSync",
+        "outcome": "returned",
+        "result": {
+          "path": "pages/index/index",
+          "query": {},
+          "scene": 1001,
+          "referrerInfo": {},
+          "apiCategory": "default"
+        },
+        "native": []
+      },
+      {
+        "api": "startAccelerometer",
+        "outcome": "success",
+        "result": {
+          "errMsg": "startAccelerometer:ok"
+        },
+        "native": [
+          {
+            "api": "enableAccelerometer",
+            "registered": false
+          }
+        ]
+      },
+      {
+        "api": "startDeviceMotionListening",
+        "outcome": "success",
+        "result": {
+          "errMsg": "startDeviceMotionListening:ok"
+        },
+        "native": [
+          {
+            "api": "enableDeviceMotionChangeListening",
+            "registered": false
+          }
+        ]
+      },
+      {
+        "api": "startGyroscope",
+        "outcome": "success",
+        "result": {
+          "errMsg": "startGyroscope:ok"
+        },
+        "native": [
+          {
+            "api": "enableGyroscope",
+            "registered": false
+          }
+        ]
+      },
+      {
+        "api": "startCompass",
+        "outcome": "success",
+        "result": {
+          "errMsg": "startCompass:ok"
+        },
+        "native": [
+          {
+            "api": "enableCompass",
+            "registered": false
+          }
+        ]
+      },
+      {
+        "api": "checkSession",
+        "outcome": "success",
+        "result": {
+          "errMsg": "checkSession:ok"
+        },
+        "native": [
+          {
+            "api": "refreshSession",
+            "registered": true
+          },
+          {
+            "api": "getStorageInfo",
+            "registered": true
+          },
+          {
+            "api": "setStorage",
+            "registered": true
+          }
+        ]
+      },
+      {
+        "api": "checkIsOpenAccessibility",
+        "outcome": "success",
+        "result": {
+          "errMsg": "checkIsOpenAccessibility:ok"
+        },
+        "native": [
+          {
+            "api": "checkIsOpenAccessibility",
+            "registered": false
+          }
+        ]
+      },
+      {
+        "api": "getDeviceBenchmarkInfo",
+        "outcome": "success",
+        "result": {
+          "benchmarkLevel": -1,
+          "modelLevel": 0,
+          "errMsg": "getDeviceBenchmarkInfo:ok"
+        },
+        "native": [
+          {
+            "api": "readFile",
+            "registered": true
+          },
+          {
+            "api": "operateWXData",
+            "registered": true
+          },
+          {
+            "api": "access",
+            "registered": true
+          }
+        ]
+      },
+      {
+        "api": "checkIsSupportSoterAuthentication",
+        "outcome": "success",
+        "result": {
+          "errMsg": "checkIsSupportSoterAuthentication:ok"
+        },
+        "native": [
+          {
+            "api": "checkIsSupportSoterAuthentication",
+            "registered": false
+          }
+        ]
+      },
+      {
+        "api": "checkIsSoterEnrolledInDevice",
+        "outcome": "success",
+        "result": {
+          "errMsg": "checkIsSoterEnrolledInDevice:ok"
+        },
+        "native": [
+          {
+            "api": "checkIsSoterEnrolledInDevice",
+            "registered": false
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "api": "onNetworkStatusChange",
+        "outcome": "registered-only",
+        "callbacksIn50ms": 0,
+        "native": [
+          {
+            "api": "getSystemInfo",
+            "registered": true,
+            "args": {
+              "type": "appBaseInfo"
+            }
+          },
+          {
+            "api": "measureTextString",
+            "registered": false
+          },
+          {
+            "api": "measureTextString",
+            "registered": false
+          },
+          {
+            "api": "measureTextString",
+            "registered": false
+          },
+          {
+            "api": "measureTextString",
+            "registered": false
+          },
+          {
+            "api": "measureTextString",
+            "registered": false
+          },
+          {
+            "api": "insertTextView",
+            "registered": false
+          },
+          {
+            "api": "insertTextView",
+            "registered": false
+          },
+          {
+            "api": "insertTextView",
+            "registered": false
+          },
+          {
+            "api": "insertTextView",
+            "registered": false
+          },
+          {
+            "api": "insertTextView",
+            "registered": false
+          },
+          {
+            "api": "updateTextView",
+            "registered": false
+          },
+          {
+            "api": "mkdir",
+            "registered": true
+          },
+          {
+            "api": "systemLog",
+            "registered": false
+          },
+          {
+            "api": "reportIDKey",
+            "registered": false
+          },
+          {
+            "api": "reportKeyValue",
+            "registered": false
+          },
+          {
+            "api": "reportKeyValue",
+            "registered": false
+          },
+          {
+            "api": "reportKeyValue",
+            "registered": false
+          },
+          {
+            "api": "reportIDKey",
+            "registered": false
+          },
+          {
+            "api": "reportKeyValue",
+            "registered": false
+          },
+          {
+            "api": "stat",
+            "registered": true
+          },
+          {
+            "api": "stat",
+            "registered": true
+          },
+          {
+            "api": "writeFile",
+            "registered": true
+          }
+        ]
+      },
+      {
+        "api": "onAccelerometerChange",
+        "outcome": "registered-only",
+        "callbacksIn50ms": 0,
+        "native": []
+      },
+      {
+        "api": "onDeviceMotionChange",
+        "outcome": "registered-only",
+        "callbacksIn50ms": 0,
+        "native": [
+          {
+            "api": "operateWXData",
+            "registered": true
+          }
+        ]
+      },
+      {
+        "api": "onGyroscopeChange",
+        "outcome": "registered-only",
+        "callbacksIn50ms": 0,
+        "native": [
+          {
+            "api": "operateWXData",
+            "registered": true
+          },
+          {
+            "api": "operateWXData",
+            "registered": true
+          },
+          {
+            "api": "operateWXData",
+            "registered": true
+          },
+          {
+            "api": "operateWXData",
+            "registered": true
+          },
+          {
+            "api": "operateWXData",
+            "registered": true
+          }
+        ]
+      },
+      {
+        "api": "onCompassChange",
+        "outcome": "registered-only",
+        "callbacksIn50ms": 0,
+        "native": [
+          {
+            "api": "traceEvent",
+            "registered": false
+          },
+          {
+            "api": "getPermissionBytes",
+            "registered": false
+          },
+          {
+            "api": "traceEvent",
+            "registered": false
+          },
+          {
+            "api": "traceEvent",
+            "registered": false
+          },
+          {
+            "api": "traceEvent",
+            "registered": false
+          },
+          {
+            "api": "traceEvent",
+            "registered": false
+          },
+          {
+            "api": "traceEvent",
+            "registered": false
+          },
+          {
+            "api": "getGlobalStorage",
+            "registered": true
+          },
+          {
+            "api": "setGlobalStorage",
+            "registered": true
+          },
+          {
+            "api": "getGlobalStorage",
+            "registered": true
+          },
+          {
+            "api": "traceEvent",
+            "registered": false
+          },
+          {
+            "api": "traceEvent",
+            "registered": false
+          },
+          {
+            "api": "traceEvent",
+            "registered": false
+          },
+          {
+            "api": "traceEvent",
+            "registered": false
+          },
+          {
+            "api": "traceEvent",
+            "registered": false
+          },
+          {
+            "api": "traceEvent",
+            "registered": false
+          },
+          {
+            "api": "reportKeyValue",
+            "registered": false
+          },
+          {
+            "api": "getPermissionBytes",
+            "registered": false
+          }
+        ]
+      },
+      {
+        "api": "onUserCaptureScreen",
+        "outcome": "registered-only",
+        "callbacksIn50ms": 0,
+        "native": []
+      },
+      {
+        "api": "onScreenRecordingStateChanged",
+        "outcome": "registered-only",
+        "callbacksIn50ms": 0,
+        "native": []
+      },
+      {
+        "api": "onMemoryWarning",
+        "outcome": "registered-only",
+        "callbacksIn50ms": 0,
+        "native": []
+      },
+      {
+        "api": "onKeyboardHeightChange",
+        "outcome": "registered-only",
+        "callbacksIn50ms": 0,
+        "native": [
+          {
+            "api": "reportUIStable",
+            "registered": false
+          },
+          {
+            "api": "reportKeyValue",
+            "registered": false
+          }
+        ]
+      },
+      {
+        "api": "onAppShow",
+        "outcome": "registered-only",
+        "callbacksIn50ms": 0,
+        "native": []
+      },
+      {
+        "api": "onAppHide",
+        "outcome": "registered-only",
+        "callbacksIn50ms": 0,
+        "native": []
+      },
+      {
+        "api": "onWindowResize",
+        "outcome": "registered-only",
+        "callbacksIn50ms": 0,
+        "native": []
+      }
+    ],
+    "canvas": {
+      "outcome": "drawn",
+      "pixel": [
+        255,
+        0,
+        0,
+        255
+      ]
+    },
+    "storageRoundtrip": {
+      "isolatedFixture": true
+    },
+    "logicalUserAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36 (iPhone; wxa-runner) MicroMessenger/8.0.50 miniProgram",
+    "errors": [
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "api": "getConnectedWifi",
+        "message": "wx.getConnectedWifi 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "api": "getLocalIPAddress",
+        "message": "wx.getLocalIPAddress 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "api": "getScreenRecordingState",
+        "message": "wx.getScreenRecordingState 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "api": "checkIsOpenAccessibility",
+        "message": "wx.checkIsOpenAccessibility 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "api": "checkIsSupportSoterAuthentication",
+        "message": "wx.checkIsSupportSoterAuthentication 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+      },
+      {
+        "kind": "service",
+        "webviewId": 0,
+        "api": "checkIsSoterEnrolledInDevice",
+        "message": "wx.checkIsSoterEnrolledInDevice 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+      }
+    ],
+    "pageErrors": []
+  },
+  "scope": "Diagnostic observations, not a business E2E pass. Isolated source fixture; no production device writes. Fixture checkSession uses mock mode.",
+  "packages": [
+    {
+      "name": "京东",
+      "appid": "wx91d27dbf599dff74",
+      "target": "900",
+      "installed": "900",
+      "matches": true,
+      "manifestSha256": "6208b7b64595bbb20e0bb36d9639861da08b58275b5c37b9999ad6b9420012a2"
+    },
+    {
+      "name": "拼多多",
+      "appid": "wx32540bd863b27570",
+      "target": "1878",
+      "installed": "1878",
+      "matches": true,
+      "manifestSha256": "7b58c1e2e07fd80a5ba3c97ff152cbb2657f9bd8f463340f8b9686d6a2c1b4bc"
+    },
+    {
+      "name": "美团",
+      "appid": "wxde8ac0a21135c07d",
+      "target": "1599",
+      "installed": "1599",
+      "matches": true,
+      "manifestSha256": "bff83cee4d4d3deebd8084b40efa3888d16afe29839b2d04741d7ab94407f5c7"
+    },
+    {
+      "name": "小象超市",
+      "appid": "wx92916b3adca84096",
+      "target": "704",
+      "installed": "704",
+      "matches": true,
+      "manifestSha256": "fa0574f653e0e3a98c2a1f97c3189b8fdd24248f0585ac74845836e8dbf581e0"
+    }
+  ],
+  "pddSerializer": {
+    "count": 46,
+    "fields": [
+      "sys",
+      "batteryInfo",
+      "networkType",
+      "jsCode",
+      "FKGJ",
+      "cookie",
+      "reportVersion",
+      "uid",
+      "reportTimestamp",
+      "scene",
+      "shareTicket",
+      "app",
+      "appVersion",
+      "loginFlag",
+      "apiLoginFlag",
+      "accelerometerData",
+      "deviceMotionData",
+      "gyroscopeData",
+      "location",
+      "pages",
+      "hooks",
+      "move",
+      "deviceInfo",
+      "localip",
+      "brightness",
+      "modelMove",
+      "enterOptions",
+      "serialNum",
+      "keysWmpf",
+      "sCapture",
+      "sRecord",
+      "qUrl",
+      "wxenv",
+      "inputEvents",
+      "ogid",
+      "cpsSequence",
+      "grsSequence",
+      "hookFuncs",
+      "rendererUserAgent",
+      "record",
+      "appLifeCL",
+      "kbHeight",
+      "mmWar",
+      "sLink",
+      "isOpenAccessibility",
+      "wxSessionState"
+    ],
+    "matchesReported46InOrder": true,
+    "sourceSha256": "ed1939f16b5e5193fdd75b8782ab4474525093b1d8c2ef76039f20292db22d2a"
+  }
+}

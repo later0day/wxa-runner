@@ -29,7 +29,8 @@ describe.skipIf(!e2eReady)('未实现的 wx API', () => {
     runner = await startRunner({
       'app.json': { pages: ['pages/index/index'] },
       'pages/index/index.json': {},
-      'pages/index/index.wxml': '<view id="contact">{{contact}}</view><button id="invoice" bindtap="onChooseInvoice">选发票抬头</button><view id="invoice-title">{{invoice}}</view>',
+      'pages/index/index.wxml':
+        '<view id="contact">{{contact}}</view><button id="invoice" bindtap="onChooseInvoice">选发票抬头</button><view id="invoice-title">{{invoice}}</view>',
       'pages/index/index.js': PAGE_JS
     });
   });
@@ -44,7 +45,12 @@ describe.skipIf(!e2eReady)('未实现的 wx API', () => {
 
     const errors = await runner.page.evaluate(() => window.__wxa_test_api__.errors());
     expect(errors).toEqual([
-      expect.objectContaining({ kind: 'service', webviewId: 0, api: 'addPhoneContact', message: expect.stringContaining('wx.addPhoneContact') })
+      expect.objectContaining({
+        kind: 'service',
+        webviewId: 0,
+        api: 'addPhoneContact',
+        message: expect.stringContaining('wx.addPhoneContact')
+      })
     ]);
   });
 
@@ -66,19 +72,22 @@ describe.skipIf(!e2eReady)('基础库内部调用的原生接口', () => {
       let runner: Runner;
 
       beforeAll(async () => {
-        runner = await startRunner({
-          'app.json': {
-            pages: ['pages/index/index', 'pages/privacy/privacy'],
-            permission: { 'scope.userLocation': { desc: '展示附近的门店' } },
-            requiredPrivateInfos: ['getLocation']
-          },
-          'pages/index/index.json': {},
-          // 原生组件和第一次调用 wx API 时，基础库会调用一些运行时没有实现的内部接口
-          'pages/index/index.wxml': '<video src="/missing.mp4"></video><map latitude="0" longitude="0"></map><canvas type="2d"></canvas><view id="step">{{step}}</view>',
-          'pages/index/index.js': "Page({ data: { step: '' }, onLoad() { wx.getClipboardData({}); this.setData({ step: '已调用' }); } });",
-          'pages/privacy/privacy.json': {},
-          'pages/privacy/privacy.wxml': '<view>{{done}}</view>',
-          'pages/privacy/privacy.js': `Page({
+        runner = await startRunner(
+          {
+            'app.json': {
+              pages: ['pages/index/index', 'pages/privacy/privacy'],
+              permission: { 'scope.userLocation': { desc: '展示附近的门店' } },
+              requiredPrivateInfos: ['getLocation']
+            },
+            'pages/index/index.json': {},
+            // 原生组件和第一次调用 wx API 时，基础库会调用一些运行时没有实现的内部接口
+            'pages/index/index.wxml':
+              '<video src="/missing.mp4"></video><map latitude="0" longitude="0"></map><canvas type="2d"></canvas><view id="step">{{step}}</view>',
+            'pages/index/index.js':
+              "Page({ data: { step: '' }, onLoad() { wx.getClipboardData({}); this.setData({ step: '已调用' }); } });",
+            'pages/privacy/privacy.json': {},
+            'pages/privacy/privacy.wxml': '<view>{{done}}</view>',
+            'pages/privacy/privacy.js': `Page({
             data: { done: 0, results: {} },
             onLoad() {
               const record = name => res => this.setData({ done: this.data.done + 1, ['results.' + name]: res.errMsg });
@@ -87,7 +96,9 @@ describe.skipIf(!e2eReady)('基础库内部调用的原生接口', () => {
               wx.getClipboardData({ complete: record('getClipboardData') });
             }
           });`
-        }, { baseLibVersion: version });
+          },
+          { baseLibVersion: version }
+        );
       });
 
       afterAll(async () => {
@@ -104,11 +115,17 @@ describe.skipIf(!e2eReady)('基础库内部调用的原生接口', () => {
       it('业务调用要做隐私检查的接口（授权、定位、剪贴板）都能收到回调', async () => {
         const { page } = runner;
         await runner.open('/?path=pages/privacy/privacy');
-        await page.waitForFunction(() => window.__wxa_test_api__.pageData()?.done === 3, undefined, { timeout: 5000 }).catch(() => undefined);
+        await page
+          .waitForFunction(() => window.__wxa_test_api__.pageData()?.done === 3, undefined, { timeout: 5000 })
+          .catch(() => undefined);
 
         expect(await page.evaluate(() => window.__wxa_test_api__.pageData())).toEqual({
           done: 3,
-          results: { authorize: 'authorize:ok', getLocation: 'getLocation:ok', getClipboardData: 'getClipboardData:ok' }
+          results: {
+            authorize: 'authorize:ok',
+            getLocation: 'getLocation:fail location not configured; configure device coordinates or setup mock',
+            getClipboardData: 'getClipboardData:ok'
+          }
         });
       });
     });

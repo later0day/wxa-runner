@@ -96,7 +96,13 @@ function platformClient() {
       )
       .join('') +
     '</select></label>';
-  const values = (f: HTMLFormElement) => Object.fromEntries(new FormData(f));
+  const values = (f: HTMLFormElement) => {
+    const result: Record<string, FormDataEntryValue> = {};
+    new FormData(f).forEach((value, key) => {
+      result[key] = value;
+    });
+    return result;
+  };
   function details(title: string, value: any) {
     modal(title, '<pre>' + esc(JSON.stringify(value, null, 2)) + '</pre>');
   }
@@ -535,7 +541,7 @@ function platformClient() {
             2
           )
         ) +
-        '</textarea></label>',
+        '</textarea><small>可选状态：brightness（0–1）、isCharging、location（latitude/longitude/type，type 为 wgs84 或 gcj02）、wifi（SSID/BSSID）、localIPAddress（localip/netmask）、isOpenAccessibility。未配置定位、本地 IP 和 Wi-Fi 详情时会明确失败；微信原生认证与录屏能力在浏览器不可用。</small></label>',
       async f => {
         const v: any = values(f);
         v.systemInfo = JSON.parse(v.systemInfo);

@@ -20,6 +20,9 @@ export interface MiscApiOptions {
   getSetting?: ApiHandler;
   getUserInfo?: ApiHandler;
   getUserProfile?: ApiHandler;
+  /** Virtual device clipboard; never reads or changes the administrator's OS clipboard. */
+  loadClipboard?: () => string | undefined;
+  saveClipboard?: (value: string) => void;
   /** 经开发服务器向微信取结果失败时触发，用来在页面上提示开发者；业务代码照常收到 fail */
   onDevtoolsLoginFail?: (api: string, reason: string) => void;
 }
@@ -28,6 +31,9 @@ export interface MiscApiOptions {
 const SERVICE_MARKET = 'webapi_servicemarket_jsapi_comm';
 
 export function createMiscApis(appid: string, options?: MiscApiOptions): Record<string, ApiHandler> {
+  let clipboard = options?.loadClipboard?.() ?? '';
+  const userInfo: ApiHandler =
+    options?.mockLogin === false ? (_args, { api }) => fail(api, 'real user profile source not configured') : getUserInfo;
   const checkSession: ApiHandler = (_args, { api }) =>
     options?.codeApiLogin || (options?.mockLogin === false && !options.devtoolsLogin) ? fail(api, '发布包预览尚未建立登录会话') : ok(api);
   /** 经开发服务器借开发者工具的登录态向微信取结果 */
@@ -77,7 +83,7 @@ export function createMiscApis(appid: string, options?: MiscApiOptions): Record<
       }
       if (['webapi_getuserinfo', 'webapi_getuserprofile'].includes(args.data?.api_name)) {
         const name = args.data.api_name === 'webapi_getuserinfo' ? 'getUserInfo' : 'getUserProfile';
-        return Promise.resolve((options?.[name] ?? getUserInfo)(args, { ...context, api: name })).then(result => {
+        return Promise.resolve((options?.[name] ?? userInfo)(args, { ...context, api: name })).then(result => {
           if (result && typeof result === 'object' && result.errMsg?.includes(':fail')) {
             return fail(api, result.errMsg.replace(/^getUser(?:Info|Profile):fail\s*/, ''));
           }
@@ -117,7 +123,13 @@ export function createMiscApis(appid: string, options?: MiscApiOptions): Record<
       : options?.codeApiLogin
         ? (_args, { api }) => fail(api, '登录 code API 不提供手机号授权，请接入真实手机号授权来源')
         : (_args, { api }) =>
-            ok(api, { data: JSON.stringify({ code: `mock_phone_code_${Date.now()}` }), encryptedData: 'mock_encrypted', iv: 'mock_iv' }),
+            options?.mockLogin === false
+              ? fail(api, 'real phone authorization source not configured')
+              : ok(api, {
+                  data: JSON.stringify({ code: `mock_phone_code_${Date.now()}` }),
+                  encryptedData: 'mock_encrypted',
+                  iv: 'mock_iv'
+                }),
     checkSession,
     refreshSession: (args, context) =>
       Promise.resolve((options?.checkSession ?? checkSession)(args, { ...context, api: 'checkSession' })).then(result =>
@@ -128,26 +140,17 @@ export function createMiscApis(appid: string, options?: MiscApiOptions): Record<
     authorize: () => undefined,
     getSetting,
     openSetting: (_args, { api }) => ok(api, { authSetting: {} }),
-    getUserInfo,
-    getUserProfile: getUserInfo,
+    getUserInfo: userInfo,
+    getUserProfile: userInfo,
     getAccountInfoSync: (_args, { api }) => ok(api, { miniProgram: { appId: appid, envVersion: 'develop', version: '' } }),
     requestPayment: (_args, { api }) =>
       fail(api, '浏览器运行时不支持支付，请在测试中通过 __wxa_test_api__.mock("requestPayment", ...) 模拟'),
-    getLocation: (_args, { api }) =>
-      ok(api, {
-        latitude: 39.908823,
-        longitude: 116.39747,
-        speed: 0,
-        accuracy: 65,
-        altitude: 0,
-        verticalAccuracy: 65,
-        horizontalAccuracy: 65
-      }),
+    getLocation: (_args, { api }) => fail(api, 'location not configured; configure device coordinates or setup mock'),
     scanCode: (_args, { api }) => fail(api, 'cancel'),
 
-    setClipboardData: async args => {
+    setClipboardData: args => {
       clipboard = String(args.data ?? '');
-      await navigator.clipboard?.writeText(clipboard).catch(() => undefined);
+      options?.saveClipboard?.(clipboard);
     },
     getClipboardData: (_args, { api }) => ok(api, { data: clipboard }),
     makePhoneCall: args => console.info(`[wxa-runner] makePhoneCall ${args.phoneNumber}`),
@@ -156,8 +159,6 @@ export function createMiscApis(appid: string, options?: MiscApiOptions): Record<
     updateShareMenu: () => undefined
   };
 }
-
-let clipboard = '';
 
 const getSetting: ApiHandler = (_args, { api }) =>
   ok(api, {

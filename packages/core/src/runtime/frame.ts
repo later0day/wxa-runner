@@ -1,4 +1,4 @@
-import {installDeviceBrowserState} from './deviceBrowserState';
+import { installDeviceBrowserState } from './deviceBrowserState';
 import { appUrl } from './appUrl';
 import { installTransportFallbacks } from './networkTransport';
 /**
@@ -18,6 +18,7 @@ import { installWeixinJSContext } from './context';
 import { fileSession } from './fileSession';
 import { PROXY_PREFIX, toServerPath } from './networkPanel';
 import { installApiStubs } from './sdkStubs';
+import { installDeviceApiAdapters } from './deviceApiAdapters';
 import type { FrameBridge, FrameKind, HostApi } from './types';
 import { createWeixinWorker } from './workers';
 
@@ -29,8 +30,8 @@ const webviewId = Number(script.dataset.webviewId || 0);
 const subContextId = Number(script.dataset.contextId || 0);
 const host = ((subContextId ? window.parent.parent : window.parent) as any).__wxaHost as HostApi;
 const g = window as any;
-const hostWindow=(subContextId?window.parent.parent:window.parent) as any;
-if(hostWindow.__wxaDeviceBrowserStore)installDeviceBrowserState(window,hostWindow.__wxaDeviceBrowserStore,hostWindow.location.pathname);
+const hostWindow = (subContextId ? window.parent.parent : window.parent) as any;
+if (hostWindow.__wxaDeviceBrowserStore) installDeviceBrowserState(window, hostWindow.__wxaDeviceBrowserStore, hostWindow.location.pathname);
 
 g.__global = g;
 // 用户目录按浏览器会话隔离（见 fileSession.ts），基础库读 __wxConfig 前换好。子上下文没有自己的 __wxConfig
@@ -133,6 +134,7 @@ function hookRequire() {
   const wrapper = function (this: unknown, ...args: unknown[]) {
     if (g.wx) {
       installApiStubs(g.wx);
+      installDeviceApiAdapters(g.wx, host, window, kind);
       installTransportFallbacks(g.wx, {
         mode: host.networkTransport,
         global: g,
@@ -334,7 +336,7 @@ function runLoadCallbacksEarly() {
 }
 
 function overrideUserAgent() {
-  const ua = `${navigator.userAgent} (iPhone; wxa-runner) MicroMessenger/8.0.50 miniProgram`;
+  const ua = host.device.fingerprint?.userAgent || `${navigator.userAgent} (iPhone; wxa-runner) MicroMessenger/8.0.50 miniProgram`;
   try {
     Object.defineProperty(navigator, 'userAgent', { get: () => ua, configurable: true });
   } catch {

@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-10T10:13:18.590767+00:00",
+  "baseLibVersion": "3.18.2",
+  "filesPassed": 9,
+  "testsPassed": 119,
+  "testsSkipped": 0,
+  "testFiles": [
+    {
+      "file": "tests/unit/apis.test.ts",
+      "testsPassed": 42
+    },
+    {
+      "file": "tests/unit/deviceCapabilities.test.ts",
+      "testsPassed": 24
+    },
+    {
+      "file": "tests/e2e/deviceCapabilities.test.ts",
+      "testsPassed": 10
+    },
+    {
+      "file": "tests/e2e/compiledStyles.test.ts",
+      "testsPassed": 6
+    },
+    {
+      "file": "tests/e2e/http-only.test.ts",
+      "testsPassed": 2
+    },
+    {
+      "file": "tests/e2e/plugin.test.ts",
+      "testsPassed": 8
+    },
+    {
+      "file": "tests/e2e/unimplementedApis.test.ts",
+      "testsPassed": 16
+    },
+    {
+      "file": "tests/e2e/platform.test.ts",
+      "testsPassed": 7
+    },
+    {
+      "file": "tests/platform/fingerprints.test.ts",
+      "testsPassed": 4
+    }
+  ],
+  "coreJsAndDtsBuild": "passed",
+  "newFileLint": "passed",
+  "fullRepositoryTypecheck": {
+    "status": "failed",
+    "errorCount": 24,
+    "scope": "Existing repository errors, including pre-existing findLast/FontFaceSet errors in the extended platform E2E file; no errors in newly added files."
+  },
+  "csv": {
+    "rows": 2252,
+    "unique": 519,
+    "duplicates": 1733,
+    "errors": 0,
+    "networkSignalMismatch": 0,
+    "networkProxyMismatch": 0
+  },
+  "limits": [
+    "Controlled sensor/viewport events are not physical hardware acceptance.",
+    "Unsupported native APIs fail explicitly; this does not implement native capabilities.",
+    "Four real apps are not fully accepted; see guest-app-startup.json.",
+    "Code API is unconfigured; real identity and authenticated business flows are not verified."
+  ]
+}

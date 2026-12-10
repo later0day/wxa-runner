@@ -1,0 +1,237 @@
+{
+  "source": "installed PDD 1878 app-service.js function To",
+  "count": 46,
+  "reportMatchesSource": true,
+  "fields": [
+    {
+      "number": 1,
+      "field": "sys",
+      "conditional": false
+    },
+    {
+      "number": 2,
+      "field": "batteryInfo",
+      "conditional": false
+    },
+    {
+      "number": 3,
+      "field": "networkType",
+      "conditional": false
+    },
+    {
+      "number": 4,
+      "field": "jsCode",
+      "conditional": false
+    },
+    {
+      "number": 5,
+      "field": "FKGJ",
+      "conditional": false
+    },
+    {
+      "number": 6,
+      "field": "cookie",
+      "conditional": false
+    },
+    {
+      "number": 7,
+      "field": "reportVersion",
+      "conditional": false
+    },
+    {
+      "number": 8,
+      "field": "uid",
+      "conditional": false
+    },
+    {
+      "number": 9,
+      "field": "reportTimestamp",
+      "conditional": false
+    },
+    {
+      "number": 10,
+      "field": "scene",
+      "conditional": false
+    },
+    {
+      "number": 11,
+      "field": "shareTicket",
+      "conditional": false
+    },
+    {
+      "number": 12,
+      "field": "app",
+      "conditional": false
+    },
+    {
+      "number": 13,
+      "field": "appVersion",
+      "conditional": false
+    },
+    {
+      "number": 14,
+      "field": "loginFlag",
+      "conditional": false
+    },
+    {
+      "number": 15,
+      "field": "apiLoginFlag",
+      "conditional": false
+    },
+    {
+      "number": 16,
+      "field": "accelerometerData",
+      "conditional": false
+    },
+    {
+      "number": 17,
+      "field": "deviceMotionData",
+      "conditional": false
+    },
+    {
+      "number": 18,
+      "field": "gyroscopeData",
+      "conditional": false
+    },
+    {
+      "number": 19,
+      "field": "location",
+      "conditional": false
+    },
+    {
+      "number": 20,
+      "field": "pages",
+      "conditional": false
+    },
+    {
+      "number": 21,
+      "field": "hooks",
+      "conditional": false
+    },
+    {
+      "number": 22,
+      "field": "move",
+      "conditional": false
+    },
+    {
+      "number": 23,
+      "field": "deviceInfo",
+      "conditional": false
+    },
+    {
+      "number": 24,
+      "field": "localip",
+      "conditional": false
+    },
+    {
+      "number": 25,
+      "field": "brightness",
+      "conditional": false
+    },
+    {
+      "number": 26,
+      "field": "modelMove",
+      "conditional": false
+    },
+    {
+      "number": 27,
+      "field": "enterOptions",
+      "conditional": false
+    },
+    {
+      "number": 28,
+      "field": "serialNum",
+      "conditional": false
+    },
+    {
+      "number": 29,
+      "field": "keysWmpf",
+      "conditional": false
+    },
+    {
+      "number": 30,
+      "field": "sCapture",
+      "conditional": false
+    },
+    {
+      "number": 31,
+      "field": "sRecord",
+      "conditional": false
+    },
+    {
+      "number": 32,
+      "field": "qUrl",
+      "conditional": false
+    },
+    {
+      "number": 33,
+      "field": "wxenv",
+      "conditional": false
+    },
+    {
+      "number": 34,
+      "field": "inputEvents",
+      "conditional": false
+    },
+    {
+      "number": 35,
+      "field": "ogid",
+      "conditional": false
+    },
+    {
+      "number": 36,
+      "field": "cpsSequence",
+      "conditional": false
+    },
+    {
+      "number": 37,
+      "field": "grsSequence",
+      "conditional": false
+    },
+    {
+      "number": 38,
+      "field": "hookFuncs",
+      "conditional": false
+    },
+    {
+      "number": 39,
+      "field": "rendererUserAgent",
+      "conditional": false
+    },
+    {
+      "number": 40,
+      "field": "record",
+      "conditional": true
+    },
+    {
+      "number": 41,
+      "field": "appLifeCL",
+      "conditional": true
+    },
+    {
+      "number": 42,
+      "field": "kbHeight",
+      "conditional": true
+    },
+    {
+      "number": 43,
+      "field": "mmWar",
+      "conditional": true
+    },
+    {
+      "number": 44,
+      "field": "sLink",
+      "conditional": true
+    },
+    {
+      "number": 45,
+      "field": "isOpenAccessibility",
+      "conditional": true
+    },
+    {
+      "number": 46,
+      "field": "wxSessionState",
+      "conditional": true
+    }
+  ]
+}
