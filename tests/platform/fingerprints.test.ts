@@ -80,3 +80,36 @@ describe('fingerprints', () => {
     }
   );
 });
+
+describe('public reference fingerprint provenance', () => {
+  const input = JSON.parse(fs.readFileSync('config/fingerprints/iphone12-reference/fingerprint.json', 'utf8'));
+  it('round trips generated CSV, verifies geometry, and keeps source snapshot distinct from actual SDK', () => {
+    const profile = fingerprint(input);
+    const imported = fingerprintCsv(fs.readFileSync('config/fingerprints/iphone12-reference/fingerprint.csv', 'utf8'));
+    expect(imported.errors).toEqual([]);
+    expect(imported.templates[0].hash).toBe(profile.hash);
+    expect(imported.templates[0].reference.attestation).toBe('not-device-capture');
+    expect(profile.systemInfo.screenWidth * profile.systemInfo.pixelRatio).toBe(1170);
+    expect(profile.systemInfo.screenHeight * profile.systemInfo.pixelRatio).toBe(2532);
+    expect(profile.hash).not.toBe(profile.reference!.sourceRowHash);
+    expect(profile).not.toHaveProperty('capture');
+    const copy = structuredClone(input);
+    copy.reference.generatedAt = new Date().toISOString();
+    expect(fingerprint(copy).hash).toBe(profile.hash);
+    const apis = createSystemApis({
+      device: { ...profile.systemInfo, safeAreaBottom: 34, fingerprint: profile },
+      baseLibVersion: '3.18.2',
+      windowHeight: () => 700,
+      screenTop: () => 0
+    });
+    expect(apis.getAppBaseInfo({}, { api: 'getAppBaseInfo' } as any)).toMatchObject({ version: '8.0.63', SDKVersion: '3.18.2' });
+  });
+  it('rejects credential-bearing source URLs and never accepts a real-capture attestation', () => {
+    const bad = structuredClone(input);
+    bad.reference.sources = ['https://user:password@example.com/'];
+    expect(() => fingerprint(bad)).toThrow();
+    const forged = structuredClone(input);
+    forged.reference.attestation = 'physical';
+    expect(fingerprint(forged).reference!.attestation).toBe('not-device-capture');
+  });
+});

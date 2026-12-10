@@ -44,29 +44,34 @@ export function outboundFetch(proxyUrl?: string, userAgent?: string, cookies?: {
         url,
         { method: init.method || 'GET', headers: Object.fromEntries(headers), agent, signal: init.signal || undefined },
         response => {
-          const h = new Headers();
-          for (const [key, value] of Object.entries(response.headers))
-            if (value !== undefined && !['transfer-encoding', 'connection', 'content-encoding', 'content-length'].includes(key)) {
-              if (Array.isArray(value)) for (const item of value) h.append(key, item);
-              else h.set(key, value);
+          try {
+            const h = new Headers();
+            for (const [key, value] of Object.entries(response.headers))
+              if (value !== undefined && !['transfer-encoding', 'connection', 'content-encoding', 'content-length'].includes(key)) {
+                if (Array.isArray(value)) for (const item of value) h.append(key, item);
+                else h.set(key, value);
+              }
+            if (cookies) {
+              for (const value of response.headers['set-cookie'] || []) cookies.jar.setCookieSync(value, url.href, { ignoreError: true });
+              cookies.save();
             }
-          if (cookies) {
-            for (const value of response.headers['set-cookie'] || []) cookies.jar.setCookieSync(value, url.href, { ignoreError: true });
-            cookies.save();
+            const status = response.statusCode || 502;
+            let stream: Readable = response;
+            const decoder = ({ gzip: createGunzip, deflate: createInflate, br: createBrotliDecompress } as any)[
+              response.headers['content-encoding'] || ''
+            ];
+            if (decoder) {
+              const transform = decoder();
+              response.on('error', error => transform.destroy(error));
+              stream = response.pipe(transform);
+            }
+            const body = init.method === 'HEAD' || [204, 205, 304].includes(status) ? null : (Readable.toWeb(stream) as any);
+            if (!body) response.resume();
+            resolve(new Response(body, { status, headers: h }));
+          } catch (error) {
+            response.resume();
+            reject(error);
           }
-          const status = response.statusCode || 502;
-          let stream: Readable = response;
-          const decoder = ({ gzip: createGunzip, deflate: createInflate, br: createBrotliDecompress } as any)[
-            response.headers['content-encoding'] || ''
-          ];
-          if (decoder) {
-            const transform = decoder();
-            response.on('error', error => transform.destroy(error));
-            stream = response.pipe(transform);
-          }
-          const body = init.method === 'HEAD' || [204, 205, 304].includes(status) ? null : (Readable.toWeb(stream) as any);
-          if (!body) response.resume();
-          resolve(new Response(body, { status, headers: h }));
         }
       );
       request.setTimeout(30000, () => request.destroy(new Error('代理连接超时')));

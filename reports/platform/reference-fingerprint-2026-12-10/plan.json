@@ -1,0 +1,54 @@
+{
+  "createdAt": "2026-12-10T15:04:52.242Z",
+  "scope": "Four original apps, public reference profile, guest read-only verification; not hardware attestation",
+  "devices": [
+    {
+      "id": "4af37152-1dc6-4cc2-bb26-c2f367ba2c24",
+      "name": "参考指纹全验-京东-900",
+      "appid": "wx91d27dbf599dff74",
+      "version": "900",
+      "report": "jd",
+      "model": "iPhone 12<iPhone13,2>",
+      "platform": "ios",
+      "fingerprintId": "855e9c5e-95ad-4022-b4fc-83dc1cb12765",
+      "proxyId": "fc096a59-c7f0-4370-ba12-0843b6955a7e",
+      "state": "stopped"
+    },
+    {
+      "id": "1bc024b5-af5b-4e80-9ab2-ce2fbd6d748a",
+      "name": "参考指纹全验-拼多多-1878",
+      "appid": "wx32540bd863b27570",
+      "version": "1878",
+      "report": "pdd",
+      "model": "iPhone 12<iPhone13,2>",
+      "platform": "ios",
+      "fingerprintId": "855e9c5e-95ad-4022-b4fc-83dc1cb12765",
+      "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+      "state": "stopped"
+    },
+    {
+      "id": "dc55d74a-476d-4714-8f91-599297b1625f",
+      "name": "参考指纹全验-美团-1599",
+      "appid": "wxde8ac0a21135c07d",
+      "version": "1599",
+      "report": "meituan",
+      "model": "iPhone 12<iPhone13,2>",
+      "platform": "ios",
+      "fingerprintId": "855e9c5e-95ad-4022-b4fc-83dc1cb12765",
+      "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661",
+      "state": "stopped"
+    },
+    {
+      "id": "a619061c-a9ea-4f44-a317-c8639d98cb17",
+      "name": "参考指纹全验-小象-704",
+      "appid": "wx92916b3adca84096",
+      "version": "704",
+      "report": "xiaoxiang",
+      "model": "iPhone 12<iPhone13,2>",
+      "platform": "ios",
+      "fingerprintId": "855e9c5e-95ad-4022-b4fc-83dc1cb12765",
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "state": "stopped"
+    }
+  ]
+}

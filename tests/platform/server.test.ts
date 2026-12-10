@@ -126,10 +126,36 @@ describe('platform management', () => {
     const ack = new Promise(resolve => ws.once('message', data => resolve(data.toString())));
     ws.send('heartbeat');
     expect(await ack).toBe('ok');
+    const write = (id: number, body: any) =>
+      new Promise<any>(resolve => {
+        ws.once('message', data => resolve(JSON.parse(data.toString())));
+        ws.send(JSON.stringify({ type: 'storage', id, snapshot: JSON.stringify(body) }));
+      });
+    expect(await write(1, { __wxaSnapshot: true, sequence: 1, values: { key: 'confirmed-control-value' } })).toMatchObject({
+      ok: true,
+      id: 1
+    });
+    expect(server.store.get('storage', d.id)?.values).toEqual({ key: 'confirmed-control-value' });
+    expect(await write(2, { __wxaSnapshot: true, sequence: 1, values: { key: 'stale' } })).toMatchObject({ ok: false });
+    expect(await write(3, { __wxaSnapshot: true, sequence: 2, values: { key: { invalid: true } } })).toMatchObject({ ok: false });
+    expect(server.store.get('storage', d.id)?.values).toEqual({ key: 'confirmed-control-value' });
+    expect(await write(4, { __wxaSnapshot: true, sequence: 2, values: { key: 'x'.repeat(4096) } })).toMatchObject({ ok: true });
+
     const closed = new Promise(resolve => ws.once('close', resolve));
     await call('devices/' + d.id + '/stop', 'POST', {});
     expect(await closed).toBe(4001);
     expect(await rejected(url, { cookie, origin: base })).toBe(true);
+  });
+  it('keeps public reference provenance through CRUD and copy without marking it as a device capture', async () => {
+    const reference = JSON.parse(fs.readFileSync(path.resolve('config/fingerprints/iphone12-reference/fingerprint.json'), 'utf8'));
+    const saved = (await call('fingerprints', 'POST', reference)).data;
+    expect(saved.reference.attestation).toBe('not-device-capture');
+    expect(saved.capture).toBeUndefined();
+    const copy = (await call('fingerprints/' + saved.id + '/copy', 'POST', {})).data;
+    expect(copy.reference).toEqual(saved.reference);
+    const edited = (await call('fingerprints/' + saved.id, 'PUT', { systemInfo: { ...saved.systemInfo, fontSizeSetting: 22 } })).data;
+    expect(edited.reference.editedAfterImport).toBe(true);
+    expect((await call('fingerprints')).data.find((r: any) => r.id === saved.id).reference.csvSHA256).toBe(reference.reference.csvSHA256);
   });
   it('protects snapshot ingestion, validates before writing and binds only explicitly selected stopped devices', async () => {
     const capture = captureFixture();

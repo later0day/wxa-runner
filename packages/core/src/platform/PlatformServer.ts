@@ -66,7 +66,7 @@ export class PlatformServer {
     }
   >();
   private starting = new Set<string>();
-  private heartbeatSockets = new WebSocketServer({ noServer: true, maxPayload: 1024 });
+  private heartbeatSockets = new WebSocketServer({ noServer: true, maxPayload: 32 * 1024 * 1024 + 65536 });
   private connections = new Set<Socket>();
   private timer?: ReturnType<typeof setInterval>;
   private checking = new Set<string>();
@@ -413,7 +413,8 @@ export class PlatformServer {
             ...old,
             ...next,
             id: old.id,
-            ...(old.capture && next.hash !== old.hash ? { capture: { ...old.capture, editedAfterImport: true } } : {})
+            ...(old.capture && next.hash !== old.hash ? { capture: { ...old.capture, editedAfterImport: true } } : {}),
+            ...(old.reference && next.hash !== old.hash ? { reference: { ...old.reference, editedAfterImport: true } } : {})
           })
         );
       })
@@ -677,17 +678,39 @@ export class PlatformServer {
           ws.on('close', () => live.heartbeats.delete(ws));
           ws.on('error', () => ws.terminate());
           ws.on('message', data => {
-            if (
-              data.toString() !== 'heartbeat' ||
-              this.runners.get(heartbeat[1]) !== live ||
-              live.attached !== heartbeat[3] ||
-              !this.authorized(req as any)
-            ) {
+            if (this.runners.get(heartbeat[1]) !== live || live.attached !== heartbeat[3] || !this.authorized(req as any)) {
               ws.close(4001, 'Preview ended');
               return;
             }
-            live.seen = Date.now();
-            ws.send('ok');
+            if (data.toString() === 'heartbeat') {
+              live.seen = Date.now();
+              ws.send('ok');
+              return;
+            }
+            let message: any;
+            try {
+              message = JSON.parse(data.toString());
+              requireValue(message.type === 'storage' && Number.isSafeInteger(message.id) && message.id > 0, '无效控制命令');
+              requireValue(typeof message.snapshot === 'string' && Buffer.byteLength(message.snapshot) <= 16 * 1024 * 1024, '无效快照大小');
+              const body = JSON.parse(message.snapshot);
+              requireValue(
+                body.__wxaSnapshot === true && Number.isSafeInteger(body.sequence) && body.sequence > (live.sequence ?? -1),
+                '存储快照已过期'
+              );
+              requireValue(
+                body.values &&
+                  typeof body.values === 'object' &&
+                  !Array.isArray(body.values) &&
+                  Object.values(body.values).every(v => typeof v === 'string'),
+                '无效存储快照'
+              );
+              this.store.put('storage', { id: heartbeat[1], values: body.values });
+              live.sequence = body.sequence;
+              ws.send(JSON.stringify({ type: 'storage-ack', id: message.id, ok: true }));
+            } catch {
+              if (Number.isSafeInteger(message?.id)) ws.send(JSON.stringify({ type: 'storage-ack', id: message.id, ok: false }));
+              else ws.close(1008, 'Invalid control command');
+            }
           });
         });
         return;

@@ -1,12 +1,33 @@
-/** Keep the preview lease alive independently of synchronous business JS.
- * The worker dies with the document/renderer; no lease timeout is extended. */
+/** Authenticated control channel: independent of the business HTTP pool.
+ * The worker dies with the document; no preview lease timeout is extended. */
 export function startDeviceHeartbeat(base: string, client: string, ended: () => void): () => void {
-  let stopped = false;
-  let stop: () => void;
+  return startDeviceControl(base, client, ended).stop;
+}
+export function startDeviceControl(base: string, client: string, ended: () => void) {
+  let stopped = false,
+    worker: Worker | undefined,
+    serial = 0;
+  const writes = new Map<number, { resolve(): void; reject(error: Error): void; timer: ReturnType<typeof setTimeout> }>();
+  let cleanup: () => void;
+  const failWrites = () => {
+    for (const entry of writes.values()) {
+      clearTimeout(entry.timer);
+      entry.reject(new Error('设备控制通道已断开，存储未确认'));
+    }
+    writes.clear();
+  };
+  const stop = () => {
+    if (!stopped) {
+      stopped = true;
+      cleanup();
+      failWrites();
+    }
+  };
   const lost = () => {
-    if (stopped) return;
-    stop();
-    ended();
+    if (!stopped) {
+      stop();
+      ended();
+    }
   };
   const fallback = () => {
     const timer = setInterval(() => {
@@ -18,48 +39,92 @@ export function startDeviceHeartbeat(base: string, client: string, ended: () => 
     }, 5000);
     return () => clearInterval(timer);
   };
-  let cleanup: () => void;
   try {
     const url = URL.createObjectURL(new Blob([`(${heartbeatWorker.toString()})();`], { type: 'text/javascript' }));
-    let worker: Worker;
     try {
       worker = new Worker(url);
     } finally {
       URL.revokeObjectURL(url);
     }
-    cleanup = () => worker.terminate();
+    cleanup = () => worker?.terminate();
     worker.onmessage = event => {
-      if (event.data === 'ended') lost();
+      if (event.data === 'ended') {
+        lost();
+        return;
+      }
+      if (event.data?.type !== 'storage-ack') return;
+      const entry = writes.get(event.data.id);
+      if (!entry) return;
+      writes.delete(event.data.id);
+      clearTimeout(entry.timer);
+      if (event.data.ok) entry.resolve();
+      else entry.reject(new Error('设备存储保存失败，服务端未确认'));
     };
     worker.onerror = event => {
       event.preventDefault();
-      worker.terminate();
+      worker?.terminate();
+      worker = undefined;
+      failWrites();
       if (!stopped) cleanup = fallback();
     };
     worker.postMessage({ url: new URL(base + '/__platform__/heartbeat', location.href).href, client });
   } catch {
+    worker?.terminate();
+    worker = undefined;
     cleanup = fallback();
   }
-  stop = () => {
-    if (!stopped) {
-      stopped = true;
-      cleanup();
+  return {
+    stop,
+    save(snapshot: string): Promise<void> {
+      if (stopped) return Promise.reject(new Error('设备控制通道已停止'));
+      if (!worker)
+        return fetch(base + '/__platform__/storage', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: snapshot,
+          signal: AbortSignal.timeout(15000)
+        }).then(response => {
+          if (!response.ok) throw new Error('设备存储保存失败');
+        });
+      if (writes.size) return Promise.reject(new Error('已有存储快照等待确认'));
+      const id = ++serial;
+      return new Promise<void>((resolve, reject) => {
+        const timer = setTimeout(() => {
+          writes.delete(id);
+          worker?.postMessage({ type: 'cancel-storage', id });
+          reject(new Error('设备存储保存超时，服务端未确认'));
+        }, 15000);
+        writes.set(id, { resolve, reject, timer });
+        worker!.postMessage({ type: 'storage', id, snapshot });
+      });
     }
   };
-  return stop;
 }
 function heartbeatWorker() {
-  const scope = self as unknown as {
-    onmessage: (event: MessageEvent) => void;
-    postMessage(value: unknown): void;
-    close(): void;
+  const scope = self as unknown as { onmessage: (event: MessageEvent) => void; postMessage(value: unknown): void; close(): void };
+  let timer: ReturnType<typeof setInterval> | undefined,
+    pending = false,
+    socket: WebSocket | undefined;
+  // Main thread coalesces snapshots. Keep only one unsent command here.
+  let queued: { type: string; id: number; snapshot: string } | undefined;
+  const flush = () => {
+    if (queued && socket?.readyState === WebSocket.OPEN) {
+      socket.send(JSON.stringify(queued));
+      queued = undefined;
+    }
   };
-  let timer: ReturnType<typeof setInterval> | undefined;
-  let pending = false;
   scope.onmessage = event => {
+    if (event.data?.type === 'storage') {
+      queued = event.data;
+      flush();
+      return;
+    }
+    if (event.data?.type === 'cancel-storage') {
+      if (queued?.id === event.data.id) queued = undefined;
+      return;
+    }
     if (timer) return;
     const { url, client } = event.data;
-    let socket: WebSocket | undefined;
     const finish = () => {
       scope.postMessage('ended');
       scope.close();
@@ -70,7 +135,17 @@ function heartbeatWorker() {
       target.pathname += '-ws';
       target.searchParams.set('client', client);
       socket = new WebSocket(target.href);
-      socket.onopen = () => socket?.send('heartbeat');
+      socket.onopen = () => {
+        socket?.send('heartbeat');
+        flush();
+      };
+      socket.onmessage = event => {
+        if (event.data === 'ok') return;
+        try {
+          const message = JSON.parse(event.data);
+          if (message.type === 'storage-ack') scope.postMessage(message);
+        } catch {}
+      };
       socket.onclose = event => {
         if (event.code === 4001) finish();
         else setTimeout(connect, 1000);
@@ -85,17 +160,15 @@ function heartbeatWorker() {
       if (pending) return;
       pending = true;
       try {
-        const response = await fetch(url, {
+        const r = await fetch(url, {
           method: 'POST',
           credentials: 'same-origin',
           headers: { 'x-wxa-controller': client },
           signal: AbortSignal.timeout(10000)
         });
-        if (!response.ok) {
-          finish();
-        }
+        if (!r.ok) finish();
       } catch {
-        /* Temporary network failure: existing server lease still expires normally. */
+        /* Transient errors leave the original server lease expiry in force. */
       } finally {
         pending = false;
       }

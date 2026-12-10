@@ -1,6 +1,6 @@
 import { installDeviceBrowserState } from './deviceBrowserState';
 import { appBasePath } from './appUrl';
-import { startDeviceHeartbeat } from './deviceHeartbeat';
+import { startDeviceControl } from './deviceHeartbeat';
 import type { KeyValueStore } from './host/api/storage';
 
 export async function prepareDeviceSession(info: any): Promise<KeyValueStore | undefined> {
@@ -39,6 +39,11 @@ export async function prepareDeviceSession(info: any): Promise<KeyValueStore | u
   const response = await fetch(base + '/__platform__/storage');
   if (!response.ok) throw new Error('读取设备存储失败');
   const values: Record<string, string> = await response.json();
+  const control = startDeviceControl(base, client, () => {
+    void registration.unregister();
+    document.body.textContent = '设备预览已结束或被接管';
+    for (const frame of Array.from(document.querySelectorAll('iframe'))) frame.remove();
+  });
   let pending: Promise<void> | undefined,
     sequence = 0,
     dirty = false,
@@ -54,12 +59,7 @@ export async function prepareDeviceSession(info: any): Promise<KeyValueStore | u
             dirty = false;
             const snapshot = JSON.stringify({ __wxaSnapshot: true, sequence: ++sequence, values });
             try {
-              const r = await fetch(base + '/__platform__/storage', {
-                method: 'POST',
-                headers: { 'content-type': 'application/json' },
-                body: snapshot
-              });
-              if (!r.ok) throw new Error('设备存储保存失败');
+              await control.save(snapshot);
             } catch (error) {
               dirty = true;
               throw error;
@@ -98,8 +98,10 @@ export async function prepareDeviceSession(info: any): Promise<KeyValueStore | u
     frozen = true;
     try {
       await save();
-      await registration.unregister();
-      stopHeartbeat();
+      // Persistence acknowledgement is the stop barrier. Unregister can wait
+      // behind active SW fetch jobs; detaching the preview releases those jobs.
+      control.stop();
+      void registration.unregister().catch(() => {});
     } catch (error) {
       frozen = false;
       throw error;
@@ -114,15 +116,10 @@ export async function prepareDeviceSession(info: any): Promise<KeyValueStore | u
   };
   window.addEventListener('error', e => report(e.message));
   window.addEventListener('unhandledrejection', e => report(String(e.reason?.message || e.reason)));
-  const stopHeartbeat = startDeviceHeartbeat(base, client, () => {
-    void registration.unregister();
-    document.body.textContent = '设备预览已结束或被接管';
-    for (const frame of Array.from(document.querySelectorAll('iframe'))) frame.remove();
-  });
   window.addEventListener(
     'pagehide',
     () => {
-      stopHeartbeat();
+      control.stop();
       navigator.sendBeacon(base + '/__platform__/storage', JSON.stringify({ __wxaSnapshot: true, sequence: ++sequence, values }));
       navigator.sendBeacon(base + '/__platform__/detach', JSON.stringify({ client }));
     },

@@ -104,7 +104,7 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
       },
       'app.js': 'App({});',
       'pages/index/index.wxml': '<view id="business">设备业务界面</view>',
-      'pages/index/index.js': `Page({async captured(){const ask=(name,args={})=>new Promise(resolve=>wx[name]({...args,complete:resolve}));await ask('startWifi');return {wgs84:await ask('getLocation'),gcj02:await ask('getLocation',{type:'gcj02'}),wifi:await ask('getConnectedWifi'),ip:await ask('getLocalIPAddress'),ua:await ask('getRendererUserAgent'),battery:await ask('getBatteryInfo'),accessibility:await ask('checkIsOpenAccessibility')}},async capabilities(value){if(value){await wx.setScreenBrightness({value:value.brightness});await wx.setClipboardData({data:value.clipboard})}return {brightness:(await wx.getScreenBrightness()).value,clipboard:(await wx.getClipboardData()).data}},write(value){wx.setStorageSync('key',value);const f=wx.getFileSystemManager(),p=wx.env.USER_DATA_PATH+'/test.txt';f.writeFileSync(p,value,'utf8')},read(){const f=wx.getFileSystemManager();let file='';try{file=f.readFileSync(wx.env.USER_DATA_PATH+'/test.txt','utf8')}catch{}return {value:wx.getStorageSync('key'),file}},async identity(){return {system:wx.getSystemInfoSync(),network:await wx.getNetworkType()}},request(path,value){return new Promise(resolve=>wx.request({url:'${target}'+path,method:value?'POST':'GET',data:value||'',success:r=>resolve(r.data),fail:resolve}))},login(){return new Promise(resolve=>wx.login({complete:resolve}))},worker(value){return new Promise(resolve=>{const w=wx.createWorker('workers/index.js');w.onMessage(r=>{w.terminate();resolve(r)});w.postMessage(value)})}});`,
+      'pages/index/index.js': `Page({writeStorage(value){wx.setStorageSync('key',value)},async captured(){const ask=(name,args={})=>new Promise(resolve=>wx[name]({...args,complete:resolve}));await ask('startWifi');return {wgs84:await ask('getLocation'),gcj02:await ask('getLocation',{type:'gcj02'}),wifi:await ask('getConnectedWifi'),ip:await ask('getLocalIPAddress'),ua:await ask('getRendererUserAgent'),battery:await ask('getBatteryInfo'),accessibility:await ask('checkIsOpenAccessibility')}},async capabilities(value){if(value){await wx.setScreenBrightness({value:value.brightness});await wx.setClipboardData({data:value.clipboard})}return {brightness:(await wx.getScreenBrightness()).value,clipboard:(await wx.getClipboardData()).data}},write(value){wx.setStorageSync('key',value);const f=wx.getFileSystemManager(),p=wx.env.USER_DATA_PATH+'/test.txt';f.writeFileSync(p,value,'utf8')},read(){const f=wx.getFileSystemManager();let file='';try{file=f.readFileSync(wx.env.USER_DATA_PATH+'/test.txt','utf8')}catch{}return {value:wx.getStorageSync('key'),file}},async identity(){return {system:wx.getSystemInfoSync(),network:await wx.getNetworkType()}},request(path,value){return new Promise(resolve=>wx.request({url:'${target}'+path,method:value?'POST':'GET',data:value||'',success:r=>resolve(r.data),fail:resolve}))},login(){return new Promise(resolve=>wx.login({complete:resolve}))},worker(value){return new Promise(resolve=>{const w=wx.createWorker('workers/index.js');w.onMessage(r=>{w.terminate();resolve(r)});w.postMessage(value)})}});`,
       'workers/index.js': 'let previous=0;worker.onMessage(value=>{worker.postMessage({value,previous});previous=value;});'
     });
     server = new PlatformServer({
@@ -525,6 +525,33 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
       await page.locator('iframe.preview').waitFor({ state: 'detached' });
     }
   }, 45000);
+  it('confirms storage and closes preview while all business HTTP slots are still occupied', async () => {
+    const { device: d, frame } = await capturedPreview('Storage queue acceptance');
+    try {
+      const before = received.filter(r => r.url?.startsWith('/hold')).length;
+      await frame.evaluate(url => {
+        (window as any).__holds = Promise.all(Array.from({ length: 6 }, (_, i) => fetch(url + '?n=' + i).then(r => r.text())));
+      }, target + '/hold');
+      for (let i = 0; i < 50 && received.filter(r => r.url?.startsWith('/hold')).length < before + 6; i++)
+        await new Promise(r => setTimeout(r, 100));
+      expect(received.filter(r => r.url?.startsWith('/hold')).length).toBe(before + 6);
+      await frame.evaluate(() => {
+        const unregister = ServiceWorkerRegistration.prototype.unregister;
+        ServiceWorkerRegistration.prototype.unregister = function () {
+          void unregister.call(this).catch(() => {});
+          return new Promise<boolean>(() => {}); // Cleanup completion must not block a confirmed stop.
+        };
+      });
+      await call(frame, 'writeStorage', 'confirmed-before-business-release');
+      await frame.evaluate(() => (window as any).__wxaStorageSaved);
+      expect(JSON.stringify(server.store.get('storage', d.id)?.values)).toContain('confirmed-before-business-release');
+      await page.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
+      await page.locator('iframe.preview').waitFor({ state: 'detached', timeout: 5000 });
+      expect((await api('devices/' + d.id)).state).toBe('stopped');
+    } finally {
+      await api('devices/' + d.id + '/stop', 'POST', {});
+    }
+  }, 15000);
   it('imports captured JSON through the UI, explicitly binds it, and reads it through the actual SDK', async () => {
     await page.locator('[data-section=fingerprints]').click();
     await page.getByRole('button', { name: '导入真机采集', exact: true }).click();

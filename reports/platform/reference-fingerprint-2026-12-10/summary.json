@@ -1,0 +1,77 @@
+{
+  "checkedAt": "2026-12-10T15:22:03.376Z",
+  "apiChecks": 72,
+  "apiOutcomes": {
+    "success": 22,
+    "returned": 16,
+    "delivered-offline-and-online": 3,
+    "fail": 13,
+    "roundtrip-matched": 6,
+    "registered-only": 9,
+    "pixel-matched": 2,
+    "acquired-and-released": 1
+  },
+  "sourceFieldChecks": 172,
+  "sourceMismatches": 0,
+  "nativeReadChecks": 1442,
+  "nativeReadMismatches": 0,
+  "pddSerializerSamples": 3,
+  "pddFields": 46,
+  "pddPresent": 28,
+  "pddStructurallyNonEmpty": 18,
+  "pddValueChecks": 123,
+  "pddValueMismatches": 0,
+  "referenceIsRealDeviceCapture": false,
+  "businessFullyVerified": false,
+  "regression": {
+    "unitTests": 32,
+    "platformBrowserTests": 11,
+    "priorUnaffectedCapabilityCaptureAndVerificationTests": 43,
+    "build": "passed",
+    "lint": "passed",
+    "typecheck": "24 unchanged baseline diagnostics"
+  },
+  "businessErrors": [
+    {
+      "report": "jd",
+      "errors": [
+        {
+          "message": "getLocation:fail location not configured; configure device coordinates or setup mock"
+        }
+      ],
+      "pageErrors": [],
+      "crashed": false
+    },
+    {
+      "report": "pdd",
+      "errors": [],
+      "pageErrors": [],
+      "crashed": false
+    },
+    {
+      "report": "meituan",
+      "errors": [
+        {
+          "message": "Cannot read properties of undefined (reading 'openId')"
+        },
+        {
+          "message": "Cannot read properties of undefined (reading 'openId')"
+        },
+        {
+          "message": "Cannot read properties of undefined (reading 'openId')"
+        }
+      ],
+      "pageErrors": [
+        "undefined",
+        "undefined"
+      ],
+      "crashed": false
+    },
+    {
+      "report": "xiaoxiang",
+      "errors": [],
+      "pageErrors": [],
+      "crashed": false
+    }
+  ]
+}

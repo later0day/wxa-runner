@@ -102,7 +102,7 @@ const rows = records.map(d => {
   };
 });
 // Re-run all unique original profiles through the source native mapping; keep this
-// separate from the six production-device real SDK checks above.
+// separate from the production-device real SDK checks above.
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'wxa-field-mapping-'));
 let csvSummary;
 try {
@@ -166,7 +166,7 @@ try {
 }
 const summary = {
   checkedAt: new Date().toISOString(),
-  scope: `${rows.length} production devices using original templates; native mapping replay of all 519 templates is a separate check, not 519 browser E2Es.`,
+  scope: `${rows.length} production devices using their saved fingerprint snapshots; native mapping replay of all 519 source CSV templates is a separate check, not 519 browser E2Es.`,
   devices: rows,
   csv: csvSummary
 };

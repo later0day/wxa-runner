@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { parse } from 'csv-parse/sync';
 import { isIP } from 'node:net';
+import { fingerprintReference } from './fingerprintReference';
 
 function canonical(value: any): string {
   if (Array.isArray(value)) return '[' + value.map(canonical).join(',') + ']';
@@ -100,11 +101,17 @@ export function fingerprint(input: any) {
       .join('');
     if (!/^1*0*$/.test(bits)) throw new Error('netmask 必须为连续子网掩码');
   }
+  const reference = input.reference
+    ? fingerprintReference(typeof input.reference === 'string' ? JSON.parse(input.reference) : input.reference)
+    : undefined;
   const normalized = { userAgent: ua, systemInfo: info, network, memorySize: memory };
   return {
     ...normalized,
+    ...(reference ? { reference } : {}),
     name: String(input.name || [info.model, info.system, info.version].filter(Boolean).join(' · ')),
-    hash: createHash('sha256').update(canonical(normalized)).digest('hex'),
+    hash: createHash('sha256')
+      .update(canonical({ ...normalized, ...(reference ? { referenceKind: reference.kind } : {}) }))
+      .digest('hex'),
     raw: input.raw ?? input
   };
 }

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "4af37152-1dc6-4cc2-bb26-c2f367ba2c24",
+    "report": "jd",
+    "checkedAt": "2026-12-10T15:21:11.073Z",
+    "scope": "Browser offline/online and Wake Lock; no phone screenshot/recording/memory/sensor event injected",
+    "wake": {
+      "acquire": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      },
+      "release": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      }
+    },
+    "networkEvents": [
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "none",
+        "signalStrength": -100,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "none",
+        "signalStrength": -100,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "wifi",
+        "signalStrength": -100,
+        "weakNet": false,
+        "isConnected": true
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "wifi",
+        "signalStrength": -100,
+        "weakNet": false,
+        "isConnected": true
+      }
+    ],
+    "stop": {
+      "outcome": "confirmed",
+      "elapsedMs": 18
+    }
+  },
+  {
+    "id": "1bc024b5-af5b-4e80-9ab2-ce2fbd6d748a",
+    "report": "pdd",
+    "checkedAt": "2026-12-10T15:21:13.695Z",
+    "scope": "Browser offline/online and Wake Lock; no phone screenshot/recording/memory/sensor event injected",
+    "wake": {
+      "acquire": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      },
+      "release": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      }
+    },
+    "networkEvents": [
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "none",
+        "signalStrength": -100,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "none",
+        "signalStrength": -100,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "wifi",
+        "signalStrength": -100,
+        "weakNet": false,
+        "isConnected": true
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "wifi",
+        "signalStrength": -100,
+        "weakNet": false,
+        "isConnected": true
+      }
+    ],
+    "stop": {
+      "outcome": "confirmed",
+      "elapsedMs": 5
+    }
+  },
+  {
+    "id": "dc55d74a-476d-4714-8f91-599297b1625f",
+    "report": "meituan",
+    "checkedAt": "2026-12-10T15:21:15.736Z",
+    "scope": "Browser offline/online and Wake Lock; no phone screenshot/recording/memory/sensor event injected",
+    "wake": {
+      "acquire": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      },
+      "release": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      }
+    },
+    "networkEvents": [
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "none",
+        "signalStrength": -100,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "none",
+        "signalStrength": -100,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "wifi",
+        "signalStrength": -100,
+        "weakNet": false,
+        "isConnected": true
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "wifi",
+        "signalStrength": -100,
+        "weakNet": false,
+        "isConnected": true
+      }
+    ],
+    "stop": {
+      "outcome": "confirmed",
+      "elapsedMs": 28
+    }
+  },
+  {
+    "id": "a619061c-a9ea-4f44-a317-c8639d98cb17",
+    "report": "xiaoxiang",
+    "checkedAt": "2026-12-10T15:21:18.677Z",
+    "scope": "Browser offline/online and Wake Lock; no phone screenshot/recording/memory/sensor event injected",
+    "wake": {
+      "acquire": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      },
+      "release": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      }
+    },
+    "networkEvents": [
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "none",
+        "signalStrength": -100,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "none",
+        "signalStrength": -100,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "wifi",
+        "signalStrength": -100,
+        "weakNet": false,
+        "isConnected": true
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "wifi",
+        "signalStrength": -100,
+        "weakNet": false,
+        "isConnected": true
+      }
+    ],
+    "stop": {
+      "outcome": "confirmed",
+      "elapsedMs": 3
+    }
+  }
+]

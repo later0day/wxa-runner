@@ -2,6 +2,8 @@ import { beforeAll, afterAll, describe, it, expect } from 'vitest';
 import { outboundFetch, parseProxyExitIP } from '../../packages/core/src/platform/proxy';
 import { proxyFetch } from '../../packages/core/src/server/proxyFetch';
 import { createProxyMatrix } from './proxyFixtures';
+import { createRequire } from 'node:module';
+const { CookieJar } = createRequire(new URL('../../packages/core/package.json', import.meta.url))('tough-cookie');
 let fixture: Awaited<ReturnType<typeof createProxyMatrix>>, ports: any, hits: any[];
 beforeAll(async () => {
   fixture = await createProxyMatrix();
@@ -24,6 +26,19 @@ describe('proxy exit inspection response formats', () => {
 });
 
 describe('controlled authenticated proxy matrix', () => {
+  it('rejects a response when cookie persistence fails without throwing out of the request callback', async () => {
+    const send = outboundFetch(undefined, undefined, {
+      jar: new CookieJar(),
+      save() {
+        throw new Error('cookie persistence unavailable');
+      }
+    });
+    try {
+      await expect(send('http://127.0.0.1:' + ports.target + '/echo')).rejects.toThrow('cookie persistence unavailable');
+    } finally {
+      send.close();
+    }
+  });
   for (const protocol of ['http', 'https', 'socks5'])
     it(protocol + ' proxies HTTP, HTTPS, redirects, uploads and media Range without leaking auth', async () => {
       const send = outboundFetch(

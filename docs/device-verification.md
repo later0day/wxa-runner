@@ -1,5 +1,7 @@
 # 通用真机信息与 wx 能力验证
 
+新增：公开资料核对、可导入的[通用参考指纹](./reference-fingerprint.md)及[四应用全量复验](../reports/platform/reference-fingerprint-2026-12-10/README.md)。参考模板不会把实时采样和微信凭据的缺项改判通过。
+
 适用于微信真机、开发者工具、wxa-runner；调研与实现日期：2026-12-10。目标是复查四份 diff 中原来的 **13 个失败项、9 个仅注册监听项**。按 API 去重后为 **11 类检查、22 个应用检查项**，不是全部 wx API 的兼容认证。
 
 交付包括可运行的小程序探针、原设备运行脚本、离线报告生成器和业务验收模板。定位、Wi-Fi、局域网 IP、传感器、微信身份不能从现有 CSV 推导；工具会把缺失来源保留下来。真机信息导入见 [REAL_DEVICE_CAPTURE.md](../reports/platform/REAL_DEVICE_CAPTURE.md)，四个原应用链路见 [APP_FINGERPRINT_CHAINS.md](../reports/platform/APP_FINGERPRINT_CHAINS.md)。

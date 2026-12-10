@@ -308,6 +308,9 @@ function platformClient() {
           r =>
             '<td>' +
             esc(r.name) +
+            (r.reference
+              ? '<small>公开规格与 CSV 参考 · 非真机采集' + (r.reference.editedAfterImport ? ' · 已修改' : '') + '</small>'
+              : '') +
             (r.capture
               ? '<small>' +
                 esc(r.capture.environment === 'devtools' ? '开发者工具采样' : '真机采样 · 客户端声明') +
@@ -335,6 +338,7 @@ function platformClient() {
             rowActions(td, [
               act('创建设备', () => editDevice(undefined, r.id)),
               act('编辑', () => editFingerprint(r)),
+              ...(r.reference ? [act('参考来源', () => details('参考来源、已核实字段和缺项', r.reference))] : []),
               ...(r.capture ? [act('采集详情', () => details('采集来源与缺项', r.capture))] : []),
               act('复制', async () => {
                 await api('fingerprints/' + r.id + '/copy', 'POST', {});
