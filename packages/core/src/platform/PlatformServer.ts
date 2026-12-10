@@ -12,7 +12,7 @@ import { execFile } from 'node:child_process';
 import { CatalogServer, CatalogServerOptions } from '../server/CatalogServer';
 import { listen } from '../server/DevServer';
 import { PlatformStore } from './store';
-import { fingerprint, fingerprintCsv } from './fingerprints';
+import { fingerprint, fingerprintCsv, fingerprintWindowInsets } from './fingerprints';
 import { validateProxy, outboundFetch, decodeBody } from './proxy';
 import { proxyFetch } from '../server/proxyFetch';
 import { Readable } from 'node:stream';
@@ -765,8 +765,7 @@ export class PlatformServer {
           screenWidth: Number(info.screenWidth),
           screenHeight: Number(info.screenHeight),
           pixelRatio: Number(info.pixelRatio),
-          statusBarHeight: Number(info.statusBarHeight || 0),
-          safeAreaBottom: Math.max(0, Number(info.screenHeight) - Number(info.safeArea?.bottom || info.screenHeight)),
+          ...fingerprintWindowInsets(info),
           system: info.system,
           platform: info.platform,
           fingerprint: d.fingerprint

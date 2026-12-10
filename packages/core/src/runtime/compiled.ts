@@ -249,3 +249,23 @@ export function injectCompiledPackages(win: Window, roots: string[], files: stri
     }
   }
 }
+
+/** Glass Easel loads style chunks through loadJsFiles, independently of the
+ * service's injectSubPackages. Imported phone frames already contain those
+ * chunks; execute their declared frame entry in the requesting webview. */
+export function injectCompiledScriptFiles(win: Window, paths: string[], files: string[], service = false) {
+  const roots = new Set<string>();
+  for (const path of paths) {
+    const file = path.replace(/^\//, '');
+    if (file.split('/').some(part => !part || part === '.' || part === '..')) throw new Error(`非法的发布包脚本路径：${path}`);
+    const prefix = file.slice(0, file.lastIndexOf('/') + 1);
+    const name = file.slice(prefix.length);
+    const entry = files.find(entry => entry.slice(0, entry.lastIndexOf('/') + 1) === prefix);
+    const pattern = service
+      ? /^(?:common\.app|appservice\.app|chunk_\d+\.(?:common|appservice))\.js$/
+      : /^(?:common\.app|webview\.app|chunk_\d+\.(?:common|webview))\.js$/;
+    if (!entry || (file !== entry && !pattern.test(name))) throw new Error(`发布包缺少${service ? '逻辑' : '渲染'}脚本：${path}`);
+    roots.add(prefix ? prefix.slice(0, -1) : '__APP__');
+  }
+  injectCompiledPackages(win, [...roots], files, service);
+}

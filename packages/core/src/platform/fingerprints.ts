@@ -53,6 +53,22 @@ export function fingerprint(input: any) {
     raw: input.raw ?? input
   };
 }
+/** Some captured profiles report a zero status bar alongside a positive safe
+ * area. Keep the source snapshot, but reserve that inset in runtime geometry. */
+export function fingerprintWindowInsets(info: Record<string, any>) {
+  const height = Number(info.screenHeight);
+  const inset = (value: unknown) => {
+    const n = Number(value);
+    return Number.isFinite(n) && n >= 0 && n < height ? n : 0;
+  };
+  const statusBarHeight = inset(info.statusBarHeight) || inset(info.safeArea?.top);
+  const bottom = Number(info.safeArea?.bottom);
+  return {
+    statusBarHeight,
+    safeAreaBottom: Number.isFinite(bottom) && bottom > statusBarHeight && bottom <= height ? height - bottom : 0
+  };
+}
+
 export function fingerprintCsv(text: string) {
   const valid: any[] = [],
     errors: any[] = [];

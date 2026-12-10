@@ -23,7 +23,7 @@ import { RequestRoutes } from './api/routes';
 import { createSavedFileApis } from './api/savedFiles';
 import { createStorageApis, MiniProgramStorage } from './api/storage';
 import { createSubpackageApis } from './api/subpackages';
-import { injectCompiledPackages } from '../compiled';
+import { injectCompiledPackages, injectCompiledScriptFiles } from '../compiled';
 import { createSystemApis } from './api/system';
 import { tempFileRootPath } from './api/tempFiles';
 import { createUiApis } from './api/ui';
@@ -656,6 +656,15 @@ export class Host implements HostApi {
       ...createAudioApis({ emit: (event, data) => this.emitToService(event, data) }),
       ...createMapApis({ registry: this.api, operations: this.mapOperations }),
       ...createLibFileApis({ windowOf: webviewId => this.pages.get(webviewId)?.win }),
+      loadJsFiles: (args, { api, from, webviewId }) => {
+        const compiled = this.info.wxConfig.__wxaCompiled;
+        const win = from === 'webview' ? this.pages.get(webviewId)?.win : null;
+        if (!compiled || !win) return fail(api, '发布包渲染上下文尚未就绪');
+        if (!Array.isArray(args.paths) || args.paths.some((path: unknown) => typeof path !== 'string'))
+          return fail(api, '脚本列表无效');
+        injectCompiledScriptFiles(win, args.paths, compiled.frameFiles);
+        return ok(api);
+      },
       ...createUiApis({
         shell: this.shell,
         updateNavigation: state => this.updateNavigation(state),

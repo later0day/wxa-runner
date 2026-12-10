@@ -113,6 +113,7 @@ if (subContextId) {
     installWeixinJSContext(window, host, {
       dispatchNative: bridge.__dispatchOn,
       appServiceScripts: JSON.parse(script.dataset.appService),
+      compiledServiceFiles: g.__wxConfig.__wxaCompiled?.serviceFiles,
       hot: script.dataset.hot === '1'
     });
   }

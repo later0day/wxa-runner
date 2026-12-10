@@ -1,0 +1,194 @@
+{
+  "geometry": {
+    "statusBarHeight": 61,
+    "statusBarRenderedHeight": 61,
+    "wxWindowInfo": {
+      "pixelRatio": 3,
+      "screenWidth": 430,
+      "screenHeight": 932,
+      "windowWidth": 430,
+      "windowHeight": 848,
+      "windowTop": 0,
+      "windowBottom": 0,
+      "statusBarHeight": 61,
+      "safeArea": {
+        "left": 0,
+        "right": 430,
+        "top": 61,
+        "bottom": 898,
+        "width": 430,
+        "height": 837
+      },
+      "safeAreaInsets": {
+        "top": 61,
+        "left": 0,
+        "right": 0,
+        "bottom": 34
+      },
+      "screenTop": 0
+    }
+  },
+  "checkedAt": "2026-12-10T06:59:53.230Z",
+  "device": {
+    "name": "xcx3",
+    "appid": "wx91d27dbf599dff74",
+    "version": "900"
+  },
+  "layout": {
+    "loadedFrames": [
+      "app-wxss.js",
+      "pages/common-components/page-frame.js",
+      "pages/index/pages/page-frame.js",
+      "pages/index/feeds/page-frame.js",
+      "pages/common-components-2/page-frame.js"
+    ],
+    "styleCount": 96,
+    "preload": [
+      {
+        "className": "GB--preloadimage-hidden",
+        "position": "static",
+        "display": "none",
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "GB--preloadimage-hidden",
+        "position": "static",
+        "display": "none",
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "GB--preloadimage-hidden",
+        "position": "static",
+        "display": "none",
+        "width": 0,
+        "height": 0
+      },
+      {
+        "className": "GB--preloadimage-hidden",
+        "position": "static",
+        "display": "none",
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "qualification": [
+      {
+        "className": "FB--qualification-entry",
+        "position": "fixed",
+        "display": "block",
+        "width": 9.15625,
+        "height": 34.390625
+      }
+    ],
+    "close": [],
+    "floating": [
+      {
+        "className": "EW--floating",
+        "position": "fixed",
+        "display": "flex",
+        "width": 55.015625,
+        "height": 74.453125
+      }
+    ],
+    "swipers": [
+      {
+        "className": "BW--search-bar-swiper",
+        "position": "relative",
+        "display": "block",
+        "width": 239.625,
+        "height": 40.109375,
+        "overflow": "visible"
+      },
+      {
+        "className": "wrap",
+        "position": "relative",
+        "display": "flex",
+        "width": 430,
+        "height": 696.625,
+        "overflow": "hidden"
+      },
+      {
+        "className": "BO--channel-nav__swiper",
+        "position": "static",
+        "display": "block",
+        "width": 430,
+        "height": 206.390625,
+        "overflow": "visible"
+      }
+    ]
+  },
+  "browserErrors": [],
+  "runtimeErrors": [
+    {
+      "api": "getBackgroundFetchData",
+      "message": "wx.getBackgroundFetchData 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+    },
+    {
+      "api": "checkIsOpenAccessibility",
+      "message": "wx.checkIsOpenAccessibility 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+    },
+    {
+      "api": "getHCEState",
+      "message": "wx.getHCEState 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+    },
+    {
+      "api": "getBeacons",
+      "message": "wx.getBeacons 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+    },
+    {
+      "api": "getScreenRecordingState",
+      "message": "wx.getScreenRecordingState 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock"
+    }
+  ],
+  "httpCounts": {
+    "200": 163
+  },
+  "failures": [
+    {
+      "url": "https://minilog.m.jd.com/mini/getRule",
+      "error": "timeout"
+    },
+    {
+      "url": "https://minilog.m.jd.com/mini/getRule",
+      "error": "timeout"
+    }
+  ],
+  "unknownScripts": [],
+  "baseline": {
+    "loadedFrames": [
+      "app-wxss.js"
+    ],
+    "styleCount": 22,
+    "preloadImages": 4,
+    "preloadImageSize": {
+      "width": 320,
+      "height": 240
+    },
+    "qualificationPosition": "static",
+    "qualificationImageSize": {
+      "width": 320,
+      "height": 240
+    },
+    "statusBarHeight": 0
+  },
+  "validation": {
+    "files": 14,
+    "passed": 123,
+    "failed": 0,
+    "negativeControl": "Returning loadJsFiles:ok without executing reproduces an unstyled Glass Easel component.",
+    "campaignCloseInteraction": "Not observed in this live campaign response; not claimed as tested.",
+    "deployedArtifactRetested": true
+  },
+  "deployment": {
+    "checkedAt": "2026-12-10T06:58:37.272958+00:00",
+    "port": 3000,
+    "httpStatus": 200,
+    "administratorPreserved": true,
+    "devices": 3,
+    "packages": 39,
+    "fingerprints": 519,
+    "backupDirectory": "/root/wxa/wxa-runner/logs/platform/layout-backup-20261210T145836"
+  }
+}

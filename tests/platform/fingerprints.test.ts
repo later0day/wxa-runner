@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import { describe, it, expect } from 'vitest';
-import { fingerprint, fingerprintCsv } from '../../packages/core/src/platform/fingerprints';
+import { fingerprint, fingerprintCsv, fingerprintWindowInsets } from '../../packages/core/src/platform/fingerprints';
 import { createSystemApis } from '../../packages/core/src/runtime/host/api/system';
 const sample = {
   user_agent: 'test UA',
@@ -24,6 +24,31 @@ const sample = {
   memory_size: '6144'
 };
 describe('fingerprints', () => {
+  it('keeps raw zero status bar data but uses a valid safe area for shell and wx geometry', () => {
+    const info = { ...JSON.parse(sample.system_info), screenHeight: 932, statusBarHeight: 0, safeArea: { top: 61, bottom: 898 } };
+    const f = fingerprint({ ...sample, system_info: JSON.stringify(info) });
+    const insets = fingerprintWindowInsets(f.systemInfo);
+    expect(insets).toEqual({ statusBarHeight: 61, safeAreaBottom: 34 });
+    expect(f.systemInfo.statusBarHeight).toBe(0);
+    const apis = createSystemApis({
+      device: { ...info, ...insets, fingerprint: f },
+      baseLibVersion: '3.18.2',
+      windowHeight: () => 800,
+      screenTop: () => 0
+    });
+    expect(apis.getWindowInfo({}, { api: 'getWindowInfo' } as any)).toMatchObject({
+      statusBarHeight: 61,
+      safeArea: { top: 61, bottom: 898 }
+    });
+    expect(fingerprintWindowInsets({ screenHeight: 932, statusBarHeight: 0 })).toEqual({ statusBarHeight: 0, safeAreaBottom: 0 });
+    expect(fingerprintWindowInsets({ screenHeight: 932, statusBarHeight: 47, safeArea: { top: 61, bottom: 898 } }).statusBarHeight).toBe(
+      47
+    );
+    expect(fingerprintWindowInsets({ screenHeight: 932, statusBarHeight: -1, safeArea: { top: 999, bottom: -5 } })).toEqual({
+      statusBarHeight: 0,
+      safeAreaBottom: 0
+    });
+  });
   it('maps authoritative CSV network/memory while keeping actual SDK', () => {
     const f = fingerprint(sample),
       apis = createSystemApis({

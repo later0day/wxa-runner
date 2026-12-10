@@ -14,6 +14,7 @@ import { appUrl } from './appUrl';
  */
 
 import { readSync, runScript } from './syncScript';
+import { injectCompiledScriptFiles } from './compiled';
 import type { HostApi } from './types';
 
 const MAIN_CONTEXT_ID = 1;
@@ -33,6 +34,7 @@ export interface WeixinJSContextOptions {
   appServiceScripts: string[];
   /** 打开基础库的热更新开关（见 server/html.ts 的 enableHotUpdate） */
   hot: boolean;
+  compiledServiceFiles?: string[];
 }
 
 /** 在逻辑层主上下文里提供 window.WeixinJSContext，必须在基础库之前调用 */
@@ -124,6 +126,16 @@ class JsContexts {
 
   /** 执行基础库要求的脚本文件：带回调时等上下文加载完再异步执行，否则同步执行 */
   private evaluate(context: JsContext, file: string, done?: Callback): number {
+    if (context.isApp && file.replace(/^\//, '') !== APP_SERVICE_ENTRY && this.options.compiledServiceFiles) {
+      const execute = () => injectCompiledScriptFiles(context.win!, [file], this.options.compiledServiceFiles!, true);
+      if (done)
+        context.whenReady(() => {
+          execute();
+          done();
+        });
+      else execute();
+      return 1;
+    }
     // 基础库只会要求执行业务代码入口
     if (!context.isApp || file.replace(/^\/+/, '') !== APP_SERVICE_ENTRY) {
       console.warn(`[wxa-runner] 基础库要求执行未知脚本 ${file}`);
