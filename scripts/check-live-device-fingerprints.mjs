@@ -39,6 +39,8 @@ await withPlatformOperator(async ({ api, token, base }) => {
               businessCalls: {},
               probeCalls: {},
               businessSystemPropertyCalls: {},
+              businessResults: {},
+              businessRequests: [],
               events: {}
             });
             const invoke = host.invoke;
@@ -48,6 +50,71 @@ await withPlatformOperator(async ({ api, token, base }) => {
               if (state.phase === 'business' && name === 'getSystemInfo')
                 state.businessSystemPropertyCalls[args?.type || '(aggregate)'] =
                   (state.businessSystemPropertyCalls[args?.type || '(aggregate)'] || 0) + 1;
+              // Observe the native boundary without wrapping public wx functions.
+              // Preserve callbacks/return values and never export business tokens.
+              if (state.phase === 'business') {
+                if (/^createRequestTask(?:Async)?$/.test(name)) {
+                  try {
+                    const url = new URL(args.url);
+                    const keys = new Set([...url.searchParams.keys(), ...Object.keys(args.header || {}).map(k => k.toLowerCase())]);
+                    const inspect = (value, depth = 0) => {
+                      if (depth > 6 || !value || typeof value !== 'object') return;
+                      for (const [key, data] of Object.entries(value)) {
+                        keys.add(key);
+                        inspect(data, depth + 1);
+                      }
+                    };
+                    let body = args.data;
+                    let bodyEncoding = typeof body === 'object' && body !== null ? 'object' : 'none';
+                    if (typeof body === 'string') {
+                      try {
+                        body = JSON.parse(body);
+                        bodyEncoding = 'json';
+                      } catch {
+                        bodyEncoding = /^[A-Za-z_][\w.-]*=/.test(body) ? 'form' : 'opaque';
+                        body = bodyEncoding === 'form' ? Object.fromEntries(new URLSearchParams(body)) : null;
+                      }
+                    }
+                    inspect(body);
+                    const selected = [...keys].filter(k =>
+                      /^(?:h5st|rfp|anti[-_]content|3ak|nb_fingerprint|fingerprint|wxFingerprintToken|wxMtgsigToken|mtgsig|eid|pfb|signPlatform|latitude|longitude)$/i.test(
+                        k
+                      )
+                    );
+                    if (state.businessRequests.length < 500)
+                      state.businessRequests.push({
+                        endpoint: url.origin + url.pathname,
+                        method: args.method || 'GET',
+                        fields: selected,
+                        bodyRepresentation: bodyEncoding,
+                        // Opaque encoded payloads are not interpreted as missing fields.
+                        opaqueBody: bodyEncoding === 'opaque'
+                      });
+                  } catch {
+                    /* malformed URL is reported by the real request implementation */
+                  }
+                }
+                if (
+                  /^(?:getSystemInfo|getSystemInfoSync|getSystemInfoAsync|getDeviceInfo|getWindowInfo|getAppBaseInfo|getNetworkType|getBatteryInfo|getScreenBrightness|getConnectedWifi|getLocalIPAddress|getLocation|checkIsOpenAccessibility|getRiskControlFingerprint|getScreenRecordingState|enableAccelerometer|enableGyroscope|enableCompass|enableDeviceMotionChangeListening)$/.test(
+                    name
+                  ) &&
+                  typeof callback === 'function'
+                ) {
+                  const original = callback;
+                  callback = result => {
+                    const key = name + (args?.type ? ':' + args.type : '');
+                    const samples = (state.businessResults[key] ||= []);
+                    if (samples.length < 5 && result && typeof result === 'object') {
+                      const allowed =
+                        /^(?:getSystemInfo|getSystemInfoSync|getSystemInfoAsync|getDeviceInfo|getWindowInfo|getAppBaseInfo|getNetworkType|getBatteryInfo|getScreenBrightness)$/.test(
+                          name
+                        );
+                      samples.push(allowed ? JSON.parse(JSON.stringify(result)) : { errMsg: result.errMsg, keys: Object.keys(result) });
+                    }
+                    return original(result);
+                  };
+                }
+              }
               return invoke.call(this, kind, from, name, args, callback);
             };
             const emit = host.emitToService;
@@ -77,7 +144,7 @@ await withPlatformOperator(async ({ api, token, base }) => {
             }),
           new Promise(resolve => setTimeout(resolve, 15000))
         ]);
-        await page.waitForTimeout(3000);
+        await page.waitForTimeout(Number(process.env.WXA_BUSINESS_OBSERVE_MS || 3000));
         row.business = await page.evaluate(() => ({
           trace: structuredClone(window.__audit),
           route: window.__wxa_test_api__.currentPage()?.path,

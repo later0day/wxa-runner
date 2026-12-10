@@ -1,0 +1,58 @@
+{
+  "createdAt": "2026-12-10T12:19:47.792Z",
+  "scope": "Four report-matched real apps; original unmodified CSV profiles, guest read-only observation",
+  "devices": [
+    {
+      "id": "9ef7db25-3ba7-4c08-a3fc-e90bb6b7773c",
+      "name": "Diff专项-京东-900",
+      "appid": "wx91d27dbf599dff74",
+      "version": "900",
+      "report": "jd",
+      "model": "iPhone 11 Pro Max<iPhone12,5>",
+      "platform": "ios",
+      "fingerprintId": "04f14714-ad35-4bd0-8222-2b6add515b36",
+      "proxyId": "fc096a59-c7f0-4370-ba12-0843b6955a7e",
+      "proxyEndpoint": "socks5://116.62.142.87:33001",
+      "state": "stopped"
+    },
+    {
+      "id": "66261ef5-4bdc-47b5-92e3-3c7a5cfa7551",
+      "name": "Diff专项-拼多多-1878",
+      "appid": "wx32540bd863b27570",
+      "version": "1878",
+      "report": "pdd",
+      "model": "iPhone 12<iPhone13,2>",
+      "platform": "ios",
+      "fingerprintId": "ac251483-346f-4767-9509-012be5c587d0",
+      "proxyId": "c289806e-1151-4bcf-928f-a293a8a56ca7",
+      "proxyEndpoint": "socks5://116.62.142.87:32905",
+      "state": "stopped"
+    },
+    {
+      "id": "379ea251-c1cc-424f-a28e-0276c5e337f9",
+      "name": "Diff专项-美团-1599",
+      "appid": "wxde8ac0a21135c07d",
+      "version": "1599",
+      "report": "meituan",
+      "model": "iPhone 15<iPhone15,4>",
+      "platform": "ios",
+      "fingerprintId": "055ba782-a53e-4f82-a0b1-1c8e269c2f03",
+      "proxyId": "b1305237-1275-48f1-9a4e-0084dc0b8661",
+      "proxyEndpoint": "socks5://116.62.142.87:27805",
+      "state": "stopped"
+    },
+    {
+      "id": "897a4cc9-b3f1-444b-b37b-ba862deec637",
+      "name": "Diff专项-小象-704",
+      "appid": "wx92916b3adca84096",
+      "version": "704",
+      "report": "xiaoxiang",
+      "model": "iPhone 13<iPhone14,5>",
+      "platform": "ios",
+      "fingerprintId": "a19f72f1-4b34-422e-be32-9e32a42246f4",
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "proxyEndpoint": "socks5://39.99.241.78:23497",
+      "state": "stopped"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "id": "9ef7db25-3ba7-4c08-a3fc-e90bb6b7773c",
+    "report": "jd",
+    "checkedAt": "2026-12-10T12:30:56.569Z",
+    "wake": {
+      "acquire": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      },
+      "release": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      }
+    },
+    "networkEvents": [
+      {
+        "networkType": "none",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "networkType": "none",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "networkType": "unknown",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": true
+      },
+      {
+        "networkType": "unknown",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": true
+      }
+    ]
+  },
+  {
+    "id": "66261ef5-4bdc-47b5-92e3-3c7a5cfa7551",
+    "report": "pdd",
+    "checkedAt": "2026-12-10T12:30:59.273Z",
+    "wake": {
+      "acquire": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      },
+      "release": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      }
+    },
+    "networkEvents": [
+      {
+        "networkType": "none",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "networkType": "none",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "networkType": "unknown",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": true
+      },
+      {
+        "networkType": "unknown",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": true
+      }
+    ]
+  },
+  {
+    "id": "379ea251-c1cc-424f-a28e-0276c5e337f9",
+    "report": "meituan",
+    "checkedAt": "2026-12-10T12:31:01.186Z",
+    "wake": {
+      "acquire": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      },
+      "release": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      }
+    },
+    "networkEvents": [
+      {
+        "networkType": "none",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "networkType": "none",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "networkType": "unknown",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": true
+      },
+      {
+        "networkType": "unknown",
+        "signalStrength": 100,
+        "hasSystemProxy": true,
+        "weakNet": false,
+        "isConnected": true
+      }
+    ]
+  },
+  {
+    "id": "897a4cc9-b3f1-444b-b37b-ba862deec637",
+    "report": "xiaoxiang",
+    "checkedAt": "2026-12-10T12:31:04.143Z",
+    "wake": {
+      "acquire": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      },
+      "release": {
+        "outcome": "success",
+        "errMsg": "setKeepScreenOn:ok"
+      }
+    },
+    "networkEvents": [
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "none",
+        "signalStrength": 100,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "none",
+        "signalStrength": 100,
+        "weakNet": false,
+        "isConnected": false
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "4g",
+        "signalStrength": 100,
+        "weakNet": false,
+        "isConnected": true
+      },
+      {
+        "hasSystemProxy": true,
+        "errMsg": "getNetworkType:ok",
+        "networkType": "4g",
+        "signalStrength": 100,
+        "weakNet": false,
+        "isConnected": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-12-10T12:36:59.862Z",
+  "httpStatus": 200,
+  "totalDevices": 14,
+  "newDevices": [
+    {
+      "id": "9ef7db25-3ba7-4c08-a3fc-e90bb6b7773c",
+      "name": "Diff专项-京东-900",
+      "appid": "wx91d27dbf599dff74",
+      "version": "900",
+      "state": "stopped",
+      "visibleInManagementUi": true
+    },
+    {
+      "id": "66261ef5-4bdc-47b5-92e3-3c7a5cfa7551",
+      "name": "Diff专项-拼多多-1878",
+      "appid": "wx32540bd863b27570",
+      "version": "1878",
+      "state": "stopped",
+      "visibleInManagementUi": true
+    },
+    {
+      "id": "379ea251-c1cc-424f-a28e-0276c5e337f9",
+      "name": "Diff专项-美团-1599",
+      "appid": "wxde8ac0a21135c07d",
+      "version": "1599",
+      "state": "stopped",
+      "visibleInManagementUi": true
+    },
+    {
+      "id": "897a4cc9-b3f1-444b-b37b-ba862deec637",
+      "name": "Diff专项-小象-704",
+      "appid": "wx92916b3adca84096",
+      "version": "704",
+      "state": "stopped",
+      "visibleInManagementUi": true
+    }
+  ],
+  "pageErrors": [],
+  "integrity": {
+    "integrity_check": "ok"
+  },
+  "scope": "Production UI and exact per-device app/version binding; earlier user devices untouched.",
+  "finalCheckAt": "2026-12-10T12:49:51.778148+00:00",
+  "allFourStoppedAfterSerializerCheck": true,
+  "temporaryMaintenanceSessionsRemaining": 0,
+  "privateBackupCreated": "/root/wxa/platform-data/backups/post-diff-chains-20261210T124951Z.sqlite",
+  "backupIntegrity": "ok"
+}

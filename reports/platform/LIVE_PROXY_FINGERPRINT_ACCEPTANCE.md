@@ -1,5 +1,7 @@
 # 真实设备代理与指纹验收（2026-12-10）
 
+后续四个对应应用各建一台设备的原 SDK 采集链实测，见 [四应用专项报告](./APP_FINGERPRINT_CHAINS.md)；本文为此前 6 台设备的记录。
+
 基线提交 `7d1086e`；wxa-runner 0.11.0，实际基础库 3.18.2。四份 HTML 报告与原业务 SDK 的来源、哈希及 API 清单见 [来源记录](./wx-api-audit-2026-12-10/sources.json)、[显式 API 清单](./wx-api-audit-2026-12-10/report-api-inventory.json)、[PDD 序列化字段](./wx-api-audit-2026-12-10/pdd-fields.json)。这次使用真实生产平台设备，不修改原应用源码、原用户设备或指纹快照。
 
 ## 结论与范围
