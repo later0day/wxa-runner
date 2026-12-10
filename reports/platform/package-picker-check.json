@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-12-10T07:36:33.217Z",
+  "packagePageRows": 39,
+  "pickerVersions": 39,
+  "enabled": 37,
+  "disabled": [
+    {
+      "name": "同程旅行 · wx336dcaf6a1ecf632 · 965（暂不可创建）",
+      "reason": "缺少插件 wx069ba97219f66d99; 缺少插件 wx104a1a20c3f81ec2; 缺少插件 wx9db2c16d0633c2e7"
+    },
+    {
+      "name": "王者荣耀 · wx4a0a73ec028e47d7 · 242（暂不可创建）",
+      "reason": "缺少插件 wx52ee71ed810744ed"
+    }
+  ],
+  "pickerIdsMatchPackages": true,
+  "readyDeviceCreatedStopped": true,
+  "noBusinessCodeStarted": true,
+  "blockedCreateStatus": 400,
+  "fingerprintCreateFlowVersions": 39,
+  "browserErrors": [],
+  "deployment": {
+    "checkedAt": "2026-12-10T07:37:19.695708+00:00",
+    "port": 3000,
+    "httpStatus": 200,
+    "administratorPreserved": true,
+    "devices": 3,
+    "packages": 39,
+    "fingerprints": 519,
+    "backupDirectory": "/root/wxa/wxa-runner/logs/platform/package-picker-backup-20261210T153719"
+  },
+  "deployedHtmlVerified": true,
+  "platformRegression": {
+    "passed": 7,
+    "failed": 0
+  }
+}

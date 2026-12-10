@@ -81,7 +81,20 @@ function platformClient() {
     '</span><select required name="' +
     key +
     '"><option value="">请选择</option>' +
-    rows.map(r => '<option value="' + esc(r.id) + '" ' + (r.id === value ? 'selected' : '') + '>' + esc(r.name) + '</option>').join('') +
+    rows
+      .map(
+        r =>
+          '<option value="' +
+          esc(r.id) +
+          '" ' +
+          (r.id === value ? 'selected ' : '') +
+          (r.disabled ? 'disabled ' : '') +
+          (r.reason ? 'title="' + esc(r.reason) + '" ' : '') +
+          '>' +
+          esc(r.name) +
+          '</option>'
+      )
+      .join('') +
     '</select></label>';
   const values = (f: HTMLFormElement) => Object.fromEntries(new FormData(f));
   function details(title: string, value: any) {
@@ -430,19 +443,48 @@ function platformClient() {
     }
     if (section === 'settings') settings(list).catch(e => toast(e.message));
   }
+  function devicePackageSelect() {
+    const packages = data.packages,
+      unavailable = packages.filter((p: any) => p.state !== 'ready'),
+      apps = new Set(packages.map((p: any) => p.appid)).size;
+    return (
+      '<div class="package-selector" style="min-width:0;overflow-wrap:anywhere">' +
+      select(
+        'packageId',
+        '1. 小程序及版本',
+        packages.map((p: any) => ({
+          id: p.id,
+          name: p.name + ' · ' + p.appid + ' · ' + p.version + (p.state !== 'ready' ? '（暂不可创建）' : ''),
+          disabled: p.state !== 'ready',
+          reason: p.state !== 'ready' ? p.error || '包完整性校验未通过' : ''
+        }))
+      ) +
+      '<p id="package-availability" class="muted">共 ' +
+      apps +
+      ' 个应用 / ' +
+      packages.length +
+      ' 个版本：' +
+      (packages.length - unavailable.length) +
+      ' 个可创建，' +
+      unavailable.length +
+      ' 个暂不可创建。全部版本均已列出。</p>' +
+      (unavailable.length
+        ? '<details><summary>查看不可用版本及原因（' +
+          unavailable.length +
+          '）</summary>' +
+          unavailable
+            .map((p: any) => '<p><b>' + esc(p.name) + ' · ' + esc(p.version) + '</b><br>' + esc(p.error || '包完整性校验未通过') + '</p>')
+            .join('') +
+          '</details>'
+        : '') +
+      '</div>'
+    );
+  }
   function editDevice(d?: any, fingerprintId?: string) {
     modal(
       d ? '编辑设备' : '创建设备',
       '<div class="grid">' +
-        (d
-          ? '<p>固定 appid：' + esc(d.appid) + '<br>版本：' + esc(d.version) + '</p>'
-          : select(
-              'packageId',
-              '1. 小程序及版本',
-              data.packages
-                .filter((p: any) => p.state === 'ready')
-                .map((p: any) => ({ id: p.id, name: p.name + ' · ' + p.appid + ' · ' + p.version }))
-            )) +
+        (d ? '<p>固定 appid：' + esc(d.appid) + '<br>版本：' + esc(d.version) + '</p>' : devicePackageSelect()) +
         select(
           'fingerprintId',
           '2. 指纹模板',
