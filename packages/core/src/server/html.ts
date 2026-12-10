@@ -170,7 +170,10 @@ export function compiledWebviewHtml(
   scripts?: WebviewScript[]
 ): string {
   const frames = page.scripts
-    .map(file => `<script src="/${escapeHtml(encodeURI(file))}"></script>\n<script>__wxaCompiledLoaded.add(${toJs(file)});</script>`)
+    .map(
+      file =>
+        `<script src="/__wxa__/compiled-frame/${escapeHtml(encodeURI(file))}"></script>\n<script>__wxaCompiledLoaded.add(${toJs(file)});</script>`
+    )
     .join('\n');
   return `<!DOCTYPE html><html><head>${webviewHead(build, pagePath, webviewId, scripts)}
 <script>var __wxaCompiledLoaded = new Set();</script>

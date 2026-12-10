@@ -24,6 +24,8 @@ import { StyleMirror } from './StyleMirror';
 import { toJs } from './toJs';
 import { createWxConfig } from './wxConfig';
 import { WxmlMirror } from './WxmlMirror';
+import { rewriteSafeAreaInsets } from './safeArea';
+export { rewriteSafeAreaInsets } from './safeArea';
 
 export { toJs };
 
@@ -305,18 +307,6 @@ function requireStatement(file: string, route: string | null): string {
     : `__wxAppCurrentFile__ = ${toJs(file)};`;
   return `${routeSetup}\ntry { require(${toJs(file)}); } catch (error) { console.error(${toJs('[wxa-runner] ' + file + ' 执行出错\n')}, error); }`;
 }
-
-/**
- * env(safe-area-inset-*) / constant(safe-area-inset-*) → var(--wxa-safe-area-inset-*)
- *
- * 桌面浏览器里这些 env() 恒为 0，而真机上的值取决于页面窗口是否贴着屏幕边缘（tabBar 页面底部为 0），
- * 所以改成变量，由宿主按页面写入（PageView.setSafeAreaInsets）。只替换函数名和参数名，
- * fallback 原样保留——wcsc 会把其中的 rpx 拆成数组片段，不能整体解析。
- */
-export function rewriteSafeAreaInsets(code: string): string {
-  return code.replace(/\b(?:env|constant)\(\s*safe-area-inset-(top|right|bottom|left)\b/g, 'var(--wxa-safe-area-inset-$1');
-}
-
 
 function classifyFile(file: string): ChangeKind | null {
   if (file.endsWith('.json')) return 'config';

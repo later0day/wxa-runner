@@ -660,9 +660,8 @@ export class Host implements HostApi {
         const compiled = this.info.wxConfig.__wxaCompiled;
         const win = from === 'webview' ? this.pages.get(webviewId)?.win : null;
         if (!compiled || !win) return fail(api, '发布包渲染上下文尚未就绪');
-        if (!Array.isArray(args.paths) || args.paths.some((path: unknown) => typeof path !== 'string'))
-          return fail(api, '脚本列表无效');
-        injectCompiledScriptFiles(win, args.paths, compiled.frameFiles);
+        if (!Array.isArray(args.paths) || args.paths.some((path: unknown) => typeof path !== 'string')) return fail(api, '脚本列表无效');
+        injectCompiledScriptFiles(win, args.paths, compiled.frameFiles, false, compiled.frameAliases);
         return ok(api);
       },
       ...createUiApis({

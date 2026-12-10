@@ -82,7 +82,7 @@ const RESERVED_PREFIXES = ['/__wxa__', '/__baselib__', '/__plugin__'];
  * 渲染层下只认 .html：页面里用相对路径请求的图片等资源要交给后面的静态资源路由，不能带上 withBuild 的 no-store
  */
 const APP_ROUTES =
-  /^\/(?:__wxa__\/(?:appservice\.html|subcontext\.html|worker\.js|service-|page-|compiled-service\/|webview\/.+\.html$|plugin\/|module\/)|(?:.+\/)?__plugin__\/)/;
+  /^\/(?:__wxa__\/(?:appservice\.html|subcontext\.html|worker\.js|service-|page-|compiled-(?:service|frame)\/|webview\/.+\.html$|plugin\/|module\/)|(?:.+\/)?__plugin__\/)/;
 
 export interface DevServerOptions {
   projectPath: string;
@@ -575,7 +575,8 @@ export class DevServer {
       hot: this.hotEnabled,
       webviewScripts: this.webviewScripts,
       compiledPage: this.builder instanceof CompiledAppBuilder ? page => (this.builder as CompiledAppBuilder).page(page) : undefined,
-      compiledService: this.builder instanceof CompiledAppBuilder ? file => (this.builder as CompiledAppBuilder).service(file) : undefined
+      compiledService: this.builder instanceof CompiledAppBuilder ? file => (this.builder as CompiledAppBuilder).service(file) : undefined,
+      compiledFrame: this.builder instanceof CompiledAppBuilder ? file => (this.builder as CompiledAppBuilder).frame(file) : undefined
     };
   }
 

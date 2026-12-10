@@ -234,7 +234,9 @@ export function injectCompiledPackages(win: Window, roots: string[], files: stri
       const dependencies = (win as any).__wxaCompiledOptions?.dependencies?.[root.replace(/\/$/, '')] || [];
       if (service && dependencies.length) injectCompiledPackages(win, dependencies, files);
       scope.__wxaCompiledRequestedModule = requestedModule;
-      const code = readSync(service ? '/__wxa__/compiled-service/' + file : '/' + file);
+      const code = readSync(
+        service ? '/__wxa__/compiled-service/' + file : file.startsWith('__wxa__/plugin/') ? '/' + file : '/__wxa__/compiled-frame/' + file
+      );
       runScript(win, '/' + file, service ? code : compiledScriptScope(code));
       if (executionError) throw executionError;
       loaded.add(file);
@@ -253,11 +255,22 @@ export function injectCompiledPackages(win: Window, roots: string[], files: stri
 /** Glass Easel loads style chunks through loadJsFiles, independently of the
  * service's injectSubPackages. Imported phone frames already contain those
  * chunks; execute their declared frame entry in the requesting webview. */
-export function injectCompiledScriptFiles(win: Window, paths: string[], files: string[], service = false) {
+export function injectCompiledScriptFiles(
+  win: Window,
+  paths: string[],
+  files: string[],
+  service = false,
+  aliases: Record<string, string> = {}
+) {
   const roots = new Set<string>();
   for (const path of paths) {
     const file = path.replace(/^\//, '');
     if (file.split('/').some(part => !part || part === '.' || part === '..')) throw new Error(`非法的发布包脚本路径：${path}`);
+    if (!service && Object.hasOwn(aliases, file)) {
+      const entry = aliases[file];
+      roots.add(entry.slice(0, entry.lastIndexOf('/')));
+      continue;
+    }
     const prefix = file.slice(0, file.lastIndexOf('/') + 1);
     const name = file.slice(prefix.length);
     const entry = files.find(entry => entry.slice(0, entry.lastIndexOf('/') + 1) === prefix);
@@ -267,5 +280,5 @@ export function injectCompiledScriptFiles(win: Window, paths: string[], files: s
     if (!entry || (file !== entry && !pattern.test(name))) throw new Error(`发布包缺少${service ? '逻辑' : '渲染'}脚本：${path}`);
     roots.add(prefix ? prefix.slice(0, -1) : '__APP__');
   }
-  injectCompiledPackages(win, [...roots], files, service);
+  injectCompiledPackages(win, [...roots], service ? files : [...files, ...new Set(Object.values(aliases))], service);
 }

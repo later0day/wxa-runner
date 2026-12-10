@@ -17,6 +17,7 @@ import {
   workerScript
 } from './html';
 import { AppBuild, findPluginPage } from './pluginCode';
+import { rewriteSafeAreaInsets } from '../project/safeArea';
 
 export const DEFAULT_DEVICE: DeviceProfile = {
   model: 'iPhone X',
@@ -42,6 +43,7 @@ export interface AppSource {
   webviewScripts?: WebviewScript[];
   compiledPage?: (path: string) => { scripts: string[]; html: string };
   compiledService?: (file: string) => string;
+  compiledFrame?: (file: string) => string;
 }
 
 export interface RouteResponse {
@@ -67,6 +69,12 @@ function routeAppInternal(source: AppSource, url: URL): RouteResponse | null {
   const pathname = safeDecode(url.pathname);
   if (pathname === null) return null;
   const query = url.searchParams;
+  const compiledFrame = /^\/__wxa__\/compiled-frame\/(.+\.js)$/.exec(pathname);
+  if (compiledFrame && source.compiledFrame) {
+    if (!build.wxConfig.__wxaCompiled.frameFiles.includes(compiledFrame[1]))
+      return { status: 404, type: 'text', body: '发布包渲染入口不存在' };
+    return js(source.compiledFrame(compiledFrame[1]));
+  }
   const compiledService = /^\/__wxa__\/compiled-service\/(.+\.js)$/.exec(pathname);
   if (compiledService && source.compiledService) {
     if (!build.wxConfig.__wxaCompiled.serviceFiles.includes(compiledService[1]))
@@ -121,7 +129,9 @@ function routeAppInternal(source: AppSource, url: URL): RouteResponse | null {
   if (pluginScript) {
     const [, provider, version, file] = pluginScript;
     const code = build.plugins.find(plugin => plugin.provider === provider && plugin.version === version)?.files.get(`/${file}`);
-    return code ? { status: 200, type: 'js', body: code } : null;
+    return code
+      ? { status: 200, type: 'js', body: file === 'pageframe.js' ? rewriteSafeAreaInsets(new TextDecoder().decode(code)) : code }
+      : null;
   }
   // 分包插件的资源地址带分包目录；插件包里的文件路径仍从 / 开始。
   const pluginFile = /(?:^|\/)__plugin__\/([^/]+)(\/.+)$/.exec(pathname);

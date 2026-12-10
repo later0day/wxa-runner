@@ -9,6 +9,8 @@ import { AppBuilder, BuildResult } from './AppBuilder';
 import { MiniProgram } from './MiniProgram';
 import { createWxConfig } from './wxConfig';
 import type { PluginCode } from '../server/pluginCode';
+import { pluginScriptUrl } from '../server/pluginCode';
+import { rewriteSafeAreaInsets } from './safeArea';
 
 export class CompiledAppBuilder extends AppBuilder {
   readonly localPlugins: PluginCode[];
@@ -18,6 +20,7 @@ export class CompiledAppBuilder extends AppBuilder {
   private readonly services = new Map<string, string>();
   private readonly patchedServices = new Map<string, string>();
   private readonly lazyPages: string[];
+  private readonly frames = new Map<string, string>();
 
   constructor(
     project: MiniProgram,
@@ -96,7 +99,7 @@ export class CompiledAppBuilder extends AppBuilder {
       ),
       renderer: { allUsed: ['webview'], default: 'webview' },
       isLazyLoad: false,
-      __wxaCompiled: { serviceFiles: manifest.serviceFiles, frameFiles: manifest.frameFiles }
+      __wxaCompiled: { serviceFiles: manifest.serviceFiles, frameFiles: manifest.frameFiles, frameAliases: {} as Record<string, string> }
     };
     for (const page of Object.values<any>(wxConfig.page)) {
       const renderer = page.renderer || page.window?.renderer || config.renderer?.default;
@@ -125,6 +128,25 @@ export class CompiledAppBuilder extends AppBuilder {
         pageConfigs: json.page || {}
       };
     });
+    // The SDK batches host chunks and plugin component chunks in one native
+    // loadJsFiles call. Standalone phone plugins aggregate the latter in their
+    // own pageframe.js; only component paths present in that archive may alias it.
+    const frameAliases: Record<string, string> = {};
+    for (const declaration of Object.values<any>(config.plugins || {})) {
+      const plugin = this.localPlugins.find(item => item.provider === declaration.provider && item.version === declaration.version);
+      if (!plugin?.files.has('/pageframe.js')) continue;
+      const owner = (declaration.subpackage || '').replace(/^\/+|\/+$/g, '');
+      const prefix = owner && owner !== '__APP__' ? owner + '/' : '';
+      for (const file of plugin.files.keys()) {
+        if (!file.endsWith('.html')) continue;
+        const component = file.slice(1, -5);
+        for (const suffix of ['common', 'webview'])
+          frameAliases[`${prefix}__plugin__/${plugin.provider}/${component}.${suffix}.js`] = pluginScriptUrl(plugin, 'pageframe.js').slice(
+            1
+          );
+      }
+    }
+    wxConfig.__wxaCompiled.frameAliases = frameAliases;
     this.result = {
       version: 1,
       wxConfig,
@@ -173,5 +195,10 @@ export class CompiledAppBuilder extends AppBuilder {
       scripts: files.filter(file => !file.includes('/') || pathname.startsWith(file.slice(0, file.lastIndexOf('/') + 1))),
       html: this.project.readText(pathname + '.html')
     };
+  }
+
+  frame(file: string): string {
+    if (!this.frames.has(file)) this.frames.set(file, rewriteSafeAreaInsets(this.project.readText(file)));
+    return this.frames.get(file)!;
   }
 }
