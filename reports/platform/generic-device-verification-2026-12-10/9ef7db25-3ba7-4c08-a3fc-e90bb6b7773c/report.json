@@ -1,0 +1,275 @@
+{
+  "kind": "wxa-device-verification",
+  "schemaVersion": 1,
+  "startedAt": "2026-12-10T14:39:19.786Z",
+  "reportedAt": "2026-12-10T14:39:23.540Z",
+  "environment": "runner",
+  "provenance": "client-declared; not hardware attestation",
+  "checks": [
+    {
+      "id": "location",
+      "api": "getLocation",
+      "status": "BLOCKED",
+      "reason": "接口未取得可用结果",
+      "evidence": {
+        "coordinateSystems": [
+          "wgs84",
+          "gcj02"
+        ],
+        "rawCoordinatesExported": false,
+        "responseContractValid": false
+      }
+    },
+    {
+      "id": "wifi",
+      "api": "getConnectedWifi",
+      "status": "UNSUPPORTED",
+      "reason": "接口未取得可用结果",
+      "evidence": {
+        "initialized": false,
+        "identifiersExported": false,
+        "responseContractValid": false
+      }
+    },
+    {
+      "id": "localip",
+      "api": "getLocalIPAddress",
+      "status": "UNSUPPORTED",
+      "reason": "接口未取得可用结果",
+      "evidence": {
+        "proxyExitIsNotLocalIP": true,
+        "responseContractValid": false
+      }
+    },
+    {
+      "id": "recording",
+      "api": "getScreenRecordingState",
+      "status": "UNSUPPORTED",
+      "reason": "接口未取得可用结果",
+      "evidence": {
+        "responseContractValid": false
+      }
+    },
+    {
+      "id": "profile",
+      "api": "getUserProfile",
+      "status": "BLOCKED",
+      "reason": "尚未执行",
+      "evidence": {}
+    },
+    {
+      "id": "risk",
+      "api": "getRiskControlFingerprint",
+      "status": "BLOCKED",
+      "reason": "尚未执行",
+      "evidence": {}
+    },
+    {
+      "id": "accelerometer",
+      "api": "startAccelerometer",
+      "status": "UNSUPPORTED",
+      "reason": "接口未取得可用结果",
+      "evidence": {
+        "samplesRequiredSeparately": true,
+        "responseContractValid": false
+      }
+    },
+    {
+      "id": "captureEvent",
+      "api": "onUserCaptureScreen",
+      "status": "NOT_TRIGGERED",
+      "reason": "已注册，尚未观察到事件",
+      "evidence": {
+        "registered": true,
+        "samples": 0
+      }
+    },
+    {
+      "id": "recordingEvent",
+      "api": "onScreenRecordingStateChanged",
+      "status": "NOT_TRIGGERED",
+      "reason": "已注册，尚未观察到事件",
+      "evidence": {
+        "registered": true,
+        "samples": 0
+      }
+    },
+    {
+      "id": "memoryEvent",
+      "api": "onMemoryWarning",
+      "status": "NOT_TRIGGERED",
+      "reason": "已注册，尚未观察到事件",
+      "evidence": {
+        "registered": true,
+        "samples": 0
+      }
+    },
+    {
+      "id": "accelerometerEvent",
+      "api": "onAccelerometerChange",
+      "status": "NOT_TRIGGERED",
+      "reason": "已注册，尚未观察到事件",
+      "evidence": {
+        "registered": true,
+        "samples": 0
+      }
+    }
+  ],
+  "auxiliary": {
+    "wechatSession": {
+      "status": "BLOCKED",
+      "businessIdentityVerified": false
+    },
+    "accelerometerCleanup": {
+      "status": "PASS"
+    }
+  },
+  "applicationChecks": [
+    {
+      "app": "京东",
+      "id": "location",
+      "api": "getLocation",
+      "status": "BLOCKED"
+    },
+    {
+      "app": "拼多多",
+      "id": "location",
+      "api": "getLocation",
+      "status": "BLOCKED"
+    },
+    {
+      "app": "小象",
+      "id": "location",
+      "api": "getLocation",
+      "status": "BLOCKED"
+    },
+    {
+      "app": "京东",
+      "id": "wifi",
+      "api": "getConnectedWifi",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "app": "美团",
+      "id": "wifi",
+      "api": "getConnectedWifi",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "app": "拼多多",
+      "id": "localip",
+      "api": "getLocalIPAddress",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "app": "美团",
+      "id": "localip",
+      "api": "getLocalIPAddress",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "app": "拼多多",
+      "id": "recording",
+      "api": "getScreenRecordingState",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "app": "小象",
+      "id": "recording",
+      "api": "getScreenRecordingState",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "app": "京东",
+      "id": "profile",
+      "api": "getUserProfile",
+      "status": "BLOCKED"
+    },
+    {
+      "app": "拼多多",
+      "id": "profile",
+      "api": "getUserProfile",
+      "status": "BLOCKED"
+    },
+    {
+      "app": "美团",
+      "id": "risk",
+      "api": "getRiskControlFingerprint",
+      "status": "BLOCKED"
+    },
+    {
+      "app": "小象",
+      "id": "accelerometer",
+      "api": "startAccelerometer",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "app": "拼多多",
+      "id": "captureEvent",
+      "api": "onUserCaptureScreen",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "app": "美团",
+      "id": "captureEvent",
+      "api": "onUserCaptureScreen",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "app": "小象",
+      "id": "captureEvent",
+      "api": "onUserCaptureScreen",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "app": "拼多多",
+      "id": "recordingEvent",
+      "api": "onScreenRecordingStateChanged",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "app": "美团",
+      "id": "recordingEvent",
+      "api": "onScreenRecordingStateChanged",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "app": "小象",
+      "id": "recordingEvent",
+      "api": "onScreenRecordingStateChanged",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "app": "京东",
+      "id": "memoryEvent",
+      "api": "onMemoryWarning",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "app": "拼多多",
+      "id": "memoryEvent",
+      "api": "onMemoryWarning",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "app": "小象",
+      "id": "accelerometerEvent",
+      "api": "onAccelerometerChange",
+      "status": "NOT_TRIGGERED"
+    }
+  ],
+  "summary": {
+    "PASS": 0,
+    "FAIL": 0,
+    "BLOCKED": 3,
+    "UNSUPPORTED": 4,
+    "NOT_TRIGGERED": 4
+  },
+  "apiContractsComplete": false,
+  "business": {
+    "identity": "BLOCKED",
+    "pddOriginal46Inputs": "BLOCKED",
+    "xiaoxiangSigning": "BLOCKED",
+    "reason": "需要原应用、账号及服务端证据，通用探针不能代替业务验收"
+  }
+}

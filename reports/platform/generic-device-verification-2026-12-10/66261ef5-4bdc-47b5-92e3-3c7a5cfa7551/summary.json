@@ -1,0 +1,206 @@
+{
+  "kind": "wxa-device-verification-summary",
+  "schemaVersion": 1,
+  "environment": "runner",
+  "source": "client-declared; not hardware attestation",
+  "checks": [
+    {
+      "id": "location",
+      "api": "getLocation",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "wifi",
+      "api": "getConnectedWifi",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "id": "localip",
+      "api": "getLocalIPAddress",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "id": "recording",
+      "api": "getScreenRecordingState",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "id": "profile",
+      "api": "getUserProfile",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "risk",
+      "api": "getRiskControlFingerprint",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "accelerometer",
+      "api": "startAccelerometer",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "id": "captureEvent",
+      "api": "onUserCaptureScreen",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "id": "recordingEvent",
+      "api": "onScreenRecordingStateChanged",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "id": "memoryEvent",
+      "api": "onMemoryWarning",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "id": "accelerometerEvent",
+      "api": "onAccelerometerChange",
+      "status": "NOT_TRIGGERED"
+    }
+  ],
+  "applicationChecks": [
+    {
+      "app": "京东",
+      "api": "getLocation",
+      "id": "location",
+      "status": "BLOCKED"
+    },
+    {
+      "app": "拼多多",
+      "api": "getLocation",
+      "id": "location",
+      "status": "BLOCKED"
+    },
+    {
+      "app": "小象",
+      "api": "getLocation",
+      "id": "location",
+      "status": "BLOCKED"
+    },
+    {
+      "app": "京东",
+      "api": "getConnectedWifi",
+      "id": "wifi",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "app": "美团",
+      "api": "getConnectedWifi",
+      "id": "wifi",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "app": "拼多多",
+      "api": "getLocalIPAddress",
+      "id": "localip",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "app": "美团",
+      "api": "getLocalIPAddress",
+      "id": "localip",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "app": "拼多多",
+      "api": "getScreenRecordingState",
+      "id": "recording",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "app": "小象",
+      "api": "getScreenRecordingState",
+      "id": "recording",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "app": "京东",
+      "api": "getUserProfile",
+      "id": "profile",
+      "status": "BLOCKED"
+    },
+    {
+      "app": "拼多多",
+      "api": "getUserProfile",
+      "id": "profile",
+      "status": "BLOCKED"
+    },
+    {
+      "app": "美团",
+      "api": "getRiskControlFingerprint",
+      "id": "risk",
+      "status": "BLOCKED"
+    },
+    {
+      "app": "小象",
+      "api": "startAccelerometer",
+      "id": "accelerometer",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "app": "拼多多",
+      "api": "onUserCaptureScreen",
+      "id": "captureEvent",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "app": "美团",
+      "api": "onUserCaptureScreen",
+      "id": "captureEvent",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "app": "小象",
+      "api": "onUserCaptureScreen",
+      "id": "captureEvent",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "app": "拼多多",
+      "api": "onScreenRecordingStateChanged",
+      "id": "recordingEvent",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "app": "美团",
+      "api": "onScreenRecordingStateChanged",
+      "id": "recordingEvent",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "app": "小象",
+      "api": "onScreenRecordingStateChanged",
+      "id": "recordingEvent",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "app": "京东",
+      "api": "onMemoryWarning",
+      "id": "memoryEvent",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "app": "拼多多",
+      "api": "onMemoryWarning",
+      "id": "memoryEvent",
+      "status": "NOT_TRIGGERED"
+    },
+    {
+      "app": "小象",
+      "api": "onAccelerometerChange",
+      "id": "accelerometerEvent",
+      "status": "NOT_TRIGGERED"
+    }
+  ],
+  "counts": {
+    "PASS": 0,
+    "FAIL": 0,
+    "BLOCKED": 3,
+    "UNSUPPORTED": 4,
+    "NOT_TRIGGERED": 4
+  },
+  "apiContractsComplete": false,
+  "businessVerified": false
+}

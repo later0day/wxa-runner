@@ -73,3 +73,5 @@ wx Storage、SDK global storage、业务 DOM Storage/Cookie、服务端 HTTP Coo
 ## 验收与限制
 
 [本次验收记录](https://github.com/later0day/wxa-runner/blob/fix/restore-deleted-v0.11/reports/platform/ACCEPTANCE.md)列出测试、真实业务计时、迁移、回滚和未解决问题。原有 50 项严格业务页面失败、256 MiB 低内存 OOM 记录继续保留，不能用平台功能通过替代业务兼容结论。
+
+通用真机/运行器验证步骤、11 类接口（22 个应用检查项）、原业务验收模板与命令见 [通用验证说明](device-verification.md)。只注册监听、空对象及过期会话继续单列，不能算业务通过。

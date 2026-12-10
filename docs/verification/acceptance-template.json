@@ -1,0 +1,757 @@
+{
+  "kind": "wxa-business-acceptance-template",
+  "schemaVersion": 1,
+  "status": "UNVERIFIED",
+  "environment": null,
+  "deviceId": null,
+  "appid": null,
+  "packageVersion": null,
+  "SDKVersion": null,
+  "captureId": null,
+  "capturedAt": null,
+  "note": "手工验收模板，不能作为探针报告导入；填写脱敏证据，不存凭据原值。接口通过与原业务消费分别判定。",
+  "apiChecks": [
+    {
+      "id": "location",
+      "api": "getLocation",
+      "apps": [
+        "京东",
+        "拼多多",
+        "小象"
+      ],
+      "status": "UNVERIFIED",
+      "sourceEvidence": null,
+      "runtimeEvidence": null,
+      "consumerEvidence": null
+    },
+    {
+      "id": "wifi",
+      "api": "getConnectedWifi",
+      "apps": [
+        "京东",
+        "美团"
+      ],
+      "status": "UNVERIFIED",
+      "sourceEvidence": null,
+      "runtimeEvidence": null,
+      "consumerEvidence": null
+    },
+    {
+      "id": "localip",
+      "api": "getLocalIPAddress",
+      "apps": [
+        "拼多多",
+        "美团"
+      ],
+      "status": "UNVERIFIED",
+      "sourceEvidence": null,
+      "runtimeEvidence": null,
+      "consumerEvidence": null
+    },
+    {
+      "id": "recording",
+      "api": "getScreenRecordingState",
+      "apps": [
+        "拼多多",
+        "小象"
+      ],
+      "status": "UNVERIFIED",
+      "sourceEvidence": null,
+      "runtimeEvidence": null,
+      "consumerEvidence": null
+    },
+    {
+      "id": "profile",
+      "api": "getUserProfile",
+      "apps": [
+        "京东",
+        "拼多多"
+      ],
+      "status": "UNVERIFIED",
+      "sourceEvidence": null,
+      "runtimeEvidence": null,
+      "consumerEvidence": null
+    },
+    {
+      "id": "risk",
+      "api": "getRiskControlFingerprint",
+      "apps": [
+        "美团"
+      ],
+      "status": "UNVERIFIED",
+      "sourceEvidence": null,
+      "runtimeEvidence": null,
+      "consumerEvidence": null
+    },
+    {
+      "id": "accelerometer",
+      "api": "startAccelerometer",
+      "apps": [
+        "小象"
+      ],
+      "status": "UNVERIFIED",
+      "sourceEvidence": null,
+      "runtimeEvidence": null,
+      "consumerEvidence": null
+    },
+    {
+      "id": "captureEvent",
+      "api": "onUserCaptureScreen",
+      "apps": [
+        "拼多多",
+        "美团",
+        "小象"
+      ],
+      "status": "UNVERIFIED",
+      "sourceEvidence": null,
+      "runtimeEvidence": null,
+      "consumerEvidence": null
+    },
+    {
+      "id": "recordingEvent",
+      "api": "onScreenRecordingStateChanged",
+      "apps": [
+        "拼多多",
+        "美团",
+        "小象"
+      ],
+      "status": "UNVERIFIED",
+      "sourceEvidence": null,
+      "runtimeEvidence": null,
+      "consumerEvidence": null
+    },
+    {
+      "id": "memoryEvent",
+      "api": "onMemoryWarning",
+      "apps": [
+        "京东",
+        "拼多多"
+      ],
+      "status": "UNVERIFIED",
+      "sourceEvidence": null,
+      "runtimeEvidence": null,
+      "consumerEvidence": null
+    },
+    {
+      "id": "accelerometerEvent",
+      "api": "onAccelerometerChange",
+      "apps": [
+        "小象"
+      ],
+      "status": "UNVERIFIED",
+      "sourceEvidence": null,
+      "runtimeEvidence": null,
+      "consumerEvidence": null
+    }
+  ],
+  "pddOriginalSerializer": {
+    "source": "PDD 1878 original To; compare original code on upgrade",
+    "slots": [
+      {
+        "number": 1,
+        "field": "sys",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 2,
+        "field": "batteryInfo",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 3,
+        "field": "networkType",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 4,
+        "field": "jsCode",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 5,
+        "field": "FKGJ",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 6,
+        "field": "cookie",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 7,
+        "field": "reportVersion",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 8,
+        "field": "uid",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 9,
+        "field": "reportTimestamp",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 10,
+        "field": "scene",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 11,
+        "field": "shareTicket",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 12,
+        "field": "app",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 13,
+        "field": "appVersion",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 14,
+        "field": "loginFlag",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 15,
+        "field": "apiLoginFlag",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 16,
+        "field": "accelerometerData",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 17,
+        "field": "deviceMotionData",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 18,
+        "field": "gyroscopeData",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 19,
+        "field": "location",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 20,
+        "field": "pages",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 21,
+        "field": "hooks",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 22,
+        "field": "move",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 23,
+        "field": "deviceInfo",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 24,
+        "field": "localip",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 25,
+        "field": "brightness",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 26,
+        "field": "modelMove",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 27,
+        "field": "enterOptions",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 28,
+        "field": "serialNum",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 29,
+        "field": "keysWmpf",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 30,
+        "field": "sCapture",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 31,
+        "field": "sRecord",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 32,
+        "field": "qUrl",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 33,
+        "field": "wxenv",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 34,
+        "field": "inputEvents",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 35,
+        "field": "ogid",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 36,
+        "field": "cpsSequence",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 37,
+        "field": "grsSequence",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 38,
+        "field": "hookFuncs",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 39,
+        "field": "rendererUserAgent",
+        "conditional": false,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 40,
+        "field": "record",
+        "conditional": true,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 41,
+        "field": "appLifeCL",
+        "conditional": true,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 42,
+        "field": "kbHeight",
+        "conditional": true,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 43,
+        "field": "mmWar",
+        "conditional": true,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 44,
+        "field": "sLink",
+        "conditional": true,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 45,
+        "field": "isOpenAccessibility",
+        "conditional": true,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      },
+      {
+        "number": 46,
+        "field": "wxSessionState",
+        "conditional": true,
+        "status": "UNVERIFIED",
+        "source": null,
+        "valueCategory": null,
+        "conditionEvidence": null,
+        "serializationEvidence": null,
+        "serverEvidence": null
+      }
+    ]
+  },
+  "businessGates": [
+    {
+      "id": "code-api-wxid-appid-binding",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "wechat-session-freshness",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "business-current-user",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "same-appid-device-identity-isolation",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "native-risk-contract",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "native-risk-server-consumption",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "xiaoxiang-entry",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "xiaoxiang-original-signing-consumer",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "xiaoxiang-server-acceptance",
+      "status": "UNVERIFIED",
+      "evidence": null
+    }
+  ],
+  "negativeCases": [
+    {
+      "id": "permission-denied",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "wifi-disabled",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "network-offline",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "malformed-measurement",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "listener-only",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "recording-start-without-stop",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "probe-close-cleanup",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "same-device-source-consistency",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "template-unchanged",
+      "status": "UNVERIFIED",
+      "evidence": null
+    },
+    {
+      "id": "lease-scoped-release",
+      "status": "UNVERIFIED",
+      "evidence": null
+    }
+  ]
+}

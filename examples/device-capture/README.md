@@ -30,3 +30,9 @@ const capture = await collectDevice(wx, { networkDetails: true, location: true }
 - `PUT /api/platform/v1/devices/<id>`，请求 `{fingerprintId}`，仅停止的设备可绑定。
 
 格式固定 `kind: "wxa-device-capture"`、`schemaVersion: 1`、ISO `capturedAt`、`environment: "wechat-device" | "devtools"`、`results`。`results` 以 API 名为键，值为 `{status:"success",value:原返回对象}` 或 `{status:"failed",error:错误文字}`；定位用 `getLocation:wgs84`、`getLocation:gcj02` 区分。完整实例如 `collect.js`，不要用文档示例坐标、IP 或 SSID 填生产设备。
+
+## 通用验证
+
+新增 `verify.js` 与同页“通用验证”入口，复查原 13 个失败项、9 个仅注册监听项（去重后 11 类 API）。支持明确环境声明、真实事件观察、退出清理和不含原始身份/测量值的报告；采集 JSON 与验证报告用途不同。
+
+执行步骤、11 类通过标准、原应用 46 槽位/身份/签约验收、离线报告命令见 [通用验证说明](../../docs/device-verification.md)。探针没有真实来源时保留 BLOCKED/UNSUPPORTED/NOT_TRIGGERED；不生成微信身份或有效风控凭据。
