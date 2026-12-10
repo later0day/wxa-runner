@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
-import { isIP } from 'node:net';
+import { isIP, type Socket } from 'node:net';
 import express from 'express';
 import compression from 'compression';
 import { packageIntegrity } from './integrity';
@@ -63,6 +63,7 @@ export class PlatformServer {
     }
   >();
   private starting = new Set<string>();
+  private connections = new Set<Socket>();
   private timer?: ReturnType<typeof setInterval>;
   private checking = new Set<string>();
   private address = '';
@@ -605,6 +606,10 @@ export class PlatformServer {
       if (!res.headersSent) res.status(400).json({ error: String(error.message || error).slice(0, 1000) });
     });
     this.server = http.createServer(app);
+    this.server.on('connection', socket => {
+      this.connections.add(socket);
+      socket.once('close', () => this.connections.delete(socket));
+    });
     // Only the device's live lease may open its inspector/hot-reload socket.
     this.server.on('upgrade', (req, socket, head) => {
       const m = /^\/__devices__\/([\da-f-]+)\/session\/([\da-f-]+)(\/__wxa__\/ws.*)$/.exec(req.url || '');
@@ -628,6 +633,8 @@ export class PlatformServer {
         socket.pipe(remote).pipe(socket);
         socket.on('error', () => remote.destroy());
         remote.on('error', () => socket.destroy());
+        socket.once('close', () => remote.destroy());
+        remote.once('close', () => socket.destroy());
       });
       upstream.on('error', () => socket.destroy());
       upstream.end();
@@ -735,10 +742,15 @@ export class PlatformServer {
       requireValue(!d.proxyId || proxy, '设备代理不存在');
       const cookieState = this.store.get('cookies', id);
       const jar = cookieState ? CookieJar.fromJSON(cookieState.jar) : new CookieJar();
-      const send = outboundFetch(proxy ? this.store.decrypt(proxy.secret) : undefined, d.fingerprint.userAgent, {
-        jar,
-        save: () => this.store.put('cookies', { id, jar: jar.toJSON() })
-      });
+      const send = outboundFetch(
+        proxy ? this.store.decrypt(proxy.secret) : undefined,
+        d.fingerprint.userAgent,
+        {
+          jar,
+          save: () => this.store.put('cookies', { id, jar: jar.toJSON() })
+        },
+        `https://servicewechat.com/${d.appid}/${encodeURIComponent(String(pkg.version))}/page-frame.html`
+      );
       sender = send;
       this.store.put('devices', { ...d, state: 'starting' });
       const server = new CatalogServer({
@@ -905,7 +917,9 @@ export class PlatformServer {
     await new Promise<void>((resolve, reject) => {
       const request = http.request(
         origin + url,
-        { method: req.method, headers: { ...req.headers, host: new URL(origin).host } },
+        // Preserve the browser-facing Host: file APIs construct absolute URLs.
+        // Replacing it with the private runner port makes saved files unreachable.
+        { method: req.method, headers: req.headers },
         response => {
           res.writeHead(response.statusCode || 502, response.headers);
           response.pipe(res);
@@ -1291,8 +1305,12 @@ export class PlatformServer {
     this.closing = (async () => {
       if (this.timer) clearInterval(this.timer);
       if (this.server) {
+        const closed = new Promise<void>(resolve => this.server!.close(() => resolve()));
         this.server.closeAllConnections();
-        await new Promise<void>(resolve => this.server!.close(() => resolve()));
+        // HTTP closeAllConnections excludes upgraded inspector/hot-reload sockets.
+        // Close them before awaiting close(), otherwise shutdown never reaches runners.
+        for (const socket of this.connections) socket.destroy();
+        await closed;
       }
       while (this.starting.size) await new Promise(r => setTimeout(r, 20));
       for (const id of [...this.runners.keys()]) await this.stopDevice(id);

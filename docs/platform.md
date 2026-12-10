@@ -40,7 +40,7 @@ wx Storage、SDK global storage、业务 DOM Storage/Cookie、服务端 HTTP Coo
 
 ## 业务代理与登录
 
-支持带账号密码的 HTTP、HTTPS、SOCKS5 代理。每台设备独立 agent 和 Cookie jar；业务 HTTP/HTTPS 请求、上传下载和浏览器外部图片/CSS/字体/音视频走设备代理，重定向继续使用同一个代理，保留流与 Range。
+支持带账号密码的 HTTP、HTTPS、SOCKS5 代理。每台设备独立 agent 和 Cookie jar，业务请求按固定 appid/包版本补齐原生微信 Referer，并使用模板 UA；业务 HTTP/HTTPS 请求、上传下载和浏览器外部图片/CSS/字体/音视频走设备代理，重定向继续使用同一个代理，保留流与 Range。
 
 业务代码启动前必须由设备范围 Service Worker 接管。不能接管会明确启动失败；外部网页导航被阻止。需要 localhost 或 HTTPS 安全上下文。代理断开明确失败，不直连、不切换代理。TCP/UDP/QUIC/业务 WebSocket 继续明确失败，触发业务已有 HTTP 回退；没有通用协议转换网关。
 

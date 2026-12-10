@@ -1,0 +1,65 @@
+{
+  "checkedAt": "2026-12-10T06:16:49.332487+00:00",
+  "deviceName": "xcx3",
+  "appid": "wx91d27dbf599dff74",
+  "version": "900",
+  "mode": "isolated clone using original device fingerprint and acknowledged storage; production settings left intact",
+  "beforeRefererFix": {
+    "noAccess": 24
+  },
+  "after": {
+    "noAccess": 0,
+    "temporaryFile404": 0,
+    "httpCounts": {
+      "200": 149,
+      "502": 3
+    },
+    "runtimeErrors": [],
+    "businessContentPresent": true,
+    "remainingRequestFailures": [
+      {
+        "url": "https://minilog.m.jd.com/mini/getRule",
+        "error": "timeout"
+      },
+      {
+        "url": "https://minilog.m.jd.com/mini/getRule",
+        "error": "timeout"
+      },
+      {
+        "url": "https://wqs.jd.com/sinclude/update/wx/2017/8/logConfig.html",
+        "error": "timeout"
+      }
+    ],
+    "notLoggedInResponses": 2
+  },
+  "legacyRefererControl": [
+    {
+      "withNativeReferer": false,
+      "status": 200,
+      "code": "1",
+      "echo": "no access",
+      "keys": [
+        "code",
+        "echo"
+      ]
+    },
+    {
+      "withNativeReferer": true,
+      "status": 200,
+      "code": "0",
+      "keys": [
+        "code",
+        "msg",
+        "version",
+        "data",
+        "traceId"
+      ]
+    }
+  ],
+  "deployment": {
+    "checkedAt": "2026-12-10T06:15:49.996615+00:00",
+    "httpStatus": 200,
+    "administratorPreserved": true,
+    "backupDirectory": "/root/wxa/wxa-runner/logs/platform/xcx3-patch-backup-20261210T141549"
+  }
+}

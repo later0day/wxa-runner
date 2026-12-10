@@ -14,7 +14,7 @@ export function validateProxy(value: any) {
   return url.toString();
 }
 /** One agent per device; destroy it on stop. Credentials never leave the server. */
-export function outboundFetch(proxyUrl?: string, userAgent?: string, cookies?: { jar: CookieJar; save: () => void }) {
+export function outboundFetch(proxyUrl?: string, userAgent?: string, cookies?: { jar: CookieJar; save: () => void }, referer?: string) {
   const agent = proxyUrl ? new ProxyAgent({ getProxyForUrl: () => proxyUrl }) : undefined;
   const send: typeof fetch = async (input, init = {}) => {
     const url = new URL(typeof input === 'string' ? input : input instanceof URL ? input.href : input.url);
@@ -23,6 +23,9 @@ export function outboundFetch(proxyUrl?: string, userAgent?: string, cookies?: {
     for (const key of ['proxy-authorization', 'host', 'connection']) headers.delete(key);
     headers.set('accept-encoding', 'identity');
     if (userAgent) headers.set('user-agent', userAgent);
+    // Native Mini Program requests include this header even when wx.request
+    // has no explicit Referer. Bind it to the device's immutable app/version.
+    if (referer) headers.set('referer', referer);
     const cookie = cookies?.jar.getCookieStringSync(url.href);
     if (cookie && !headers.has('cookie')) headers.set('cookie', cookie);
     return await new Promise<Response>((resolve, reject) => {

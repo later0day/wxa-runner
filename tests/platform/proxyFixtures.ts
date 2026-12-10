@@ -58,7 +58,15 @@ export async function createProxyMatrix() {
         return;
       }
       res.setHeader('content-type', 'application/json');
-      res.end(JSON.stringify({ ip: req.socket.remoteAddress, ua: req.headers['user-agent'], range: req.headers.range, body }));
+      res.end(
+        JSON.stringify({
+          ip: req.socket.remoteAddress,
+          ua: req.headers['user-agent'],
+          referer: req.headers.referer,
+          range: req.headers.range,
+          body
+        })
+      );
     });
   }
   function tunnel(server: http.Server, localAddress: string) {

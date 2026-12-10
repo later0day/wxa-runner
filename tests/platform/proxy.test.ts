@@ -13,7 +13,12 @@ afterAll(async () => fixture?.close());
 describe('controlled authenticated proxy matrix', () => {
   for (const protocol of ['http', 'https', 'socks5'])
     it(protocol + ' proxies HTTP, HTTPS, redirects, uploads and media Range without leaking auth', async () => {
-      const send = outboundFetch(protocol + '://test:password@127.0.0.1:' + ports[protocol], 'Template-UA');
+      const send = outboundFetch(
+        protocol + '://test:password@127.0.0.1:' + ports[protocol],
+        'Template-UA',
+        undefined,
+        'https://servicewechat.com/wx0123456789abcdef/900/page-frame.html'
+      );
       try {
         for (const secure of [false, true]) {
           const scheme = secure ? 'https' : 'http',
@@ -21,7 +26,7 @@ describe('controlled authenticated proxy matrix', () => {
           const response = await proxyFetch(
             new Request('http://runner/__wxa__/proxy/' + scheme + '/127.0.0.1:' + port + '/redirect', {
               method: 'POST',
-              headers: { 'x-wxa-headers': JSON.stringify({ 'content-type': 'text/plain' }) },
+              headers: { 'x-wxa-headers': JSON.stringify({ 'content-type': 'text/plain', referer: 'https://wrong.example/' }) },
               body: 'upload-body'
             }),
             { fetch: send, isAllowed: () => true }
@@ -30,6 +35,7 @@ describe('controlled authenticated proxy matrix', () => {
           expect(await response.json()).toMatchObject({
             ip: protocol === 'http' ? '127.0.0.2' : protocol === 'https' ? '127.0.0.3' : '127.0.0.4',
             ua: 'Template-UA',
+            referer: 'https://servicewechat.com/wx0123456789abcdef/900/page-frame.html',
             body: 'upload-body'
           });
           const media = await send(scheme + '://127.0.0.1:' + port + '/range', { headers: { range: 'bytes=1-3' } });

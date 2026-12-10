@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import http from 'node:http';
+import WebSocket from 'ws';
 import { beforeEach, afterEach, describe, it, expect } from 'vitest';
 import { PlatformServer } from '../../packages/core/src/platform/PlatformServer';
 import { capabilities } from '../../packages/core/src/platform/capabilities';
@@ -157,6 +158,51 @@ describe('platform management', () => {
     expect(second.lease).not.toBe(start.lease);
     expect((await fetch(base + start.url + '__platform__/storage', { headers: { cookie } })).status).toBe(409);
     await call('devices/' + d.id + '/stop', 'POST', {});
+    expect((await call('devices/' + d.id)).data.state).toBe('stopped');
+  });
+  it('returns usable public-origin temporary files and rejects another device file session', async () => {
+    const d = await device();
+    const start = (await call('devices/' + d.id + '/start', 'POST', { owner: 'public-temp-test' })).data;
+    const created = await fetch(base + start.url + '__wxa__/tmp/' + d.fileSession + '?type=png', {
+      method: 'POST',
+      headers: { cookie, 'content-type': 'image/png' },
+      body: Buffer.from('temporary-file-fixture')
+    });
+    expect(created.status).toBe(200);
+    const saved = await created.json();
+    expect(new URL(saved.url).origin).toBe(new URL(base).origin);
+    const read = await fetch(saved.url, { headers: { cookie } });
+    expect(read.status).toBe(200);
+    expect(await read.text()).toBe('temporary-file-fixture');
+    const other = await device();
+    const second = (await call('devices/' + other.id + '/start', 'POST', { owner: 'public-temp-other' })).data;
+    const cross = await fetch(base + second.url + '__wxa__/tmp/' + d.fileSession + '/' + new URL(saved.url).pathname.split('/').pop(), {
+      headers: { cookie }
+    });
+    expect(cross.ok).toBe(false);
+  });
+  it('closes an open inspector WebSocket before waiting for HTTP shutdown', async () => {
+    const d = await device();
+    const start = (await call('devices/' + d.id + '/start', 'POST', { owner: 'shutdown-websocket' })).data;
+    const socket = new WebSocket(base.replace(/^http/, 'ws') + start.url + '__wxa__/ws', { headers: { cookie } });
+    await new Promise<void>((resolve, reject) => {
+      socket.once('open', resolve);
+      socket.once('error', reject);
+    });
+    const closing = server.close();
+    let timer: ReturnType<typeof setTimeout>;
+    const timedOut = await Promise.race([
+      closing.then(() => false),
+      new Promise<boolean>(resolve => {
+        timer = setTimeout(() => resolve(true), 3000);
+      })
+    ]);
+    clearTimeout(timer!);
+    socket.terminate();
+    await closing;
+    expect(timedOut).toBe(false);
+    server = new PlatformServer(options());
+    base = await server.start();
     expect((await call('devices/' + d.id)).data.state).toBe('stopped');
   });
   it('backs up before upgrade/reset and restores across server restart', async () => {
