@@ -1,0 +1,19 @@
+{
+  "unitAndManagement": {
+    "passed": 19,
+    "failed": 0
+  },
+  "sdkBrowserAndCapture": {
+    "passed": 36,
+    "failed": 0
+  },
+  "liveApps": {
+    "verified": 3,
+    "blockedChangingProxyExit": 1
+  },
+  "coreBuild": "passed",
+  "docsBuild": "passed",
+  "modifiedFileLint": "passed",
+  "rootTsc": "24 existing diagnostics, unchanged",
+  "trueIdentityOrNativeEvents": "not verified by simulation"
+}

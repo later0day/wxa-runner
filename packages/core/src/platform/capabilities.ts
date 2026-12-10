@@ -19,6 +19,14 @@ const entries: Array<[string, string, string, string, string, Record<string, str
     { id: 'string', name: 'string?', wxid: 'string?', fingerprintId: 'string?', proxyId: 'string|null', direct: 'boolean?' }
   ],
   ['devices.delete', '删除停止的设备', 'write', 'DELETE', '/devices/:id', { id: 'string' }],
+  [
+    'devices.environment',
+    '配置停止设备的代理定位及随机 LAN/录屏模拟',
+    'write',
+    'POST',
+    '/devices/:id/environment',
+    { id: 'string', proxyLocation: 'boolean', randomLocalIP: 'boolean', randomRecording: 'boolean' }
+  ],
   ...['start', 'stop', 'restart', 'upgrade', 'reset-storage', 'restore'].map(
     action =>
       [
@@ -147,6 +155,9 @@ const examples: Record<string, unknown> = {
   wxid: 'wxid_example',
   proxyId: null,
   direct: true,
+  proxyLocation: false,
+  randomLocalIP: true,
+  randomRecording: true,
   userAgent: 'MicroMessenger/8.0.40',
   systemInfo: { screenWidth: 390, screenHeight: 844, pixelRatio: 3, model: 'iPhone 13', system: 'iOS 15' },
   network: 'wifi',

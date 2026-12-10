@@ -144,6 +144,7 @@ export default defineConfig({
         items: [
           { text: '快速开始', link: '/getting-started' },
           { text: '设备管理平台', link: '/platform' },
+          { text: '设备环境与数据格式', link: '/device-environment' },
           { text: '功能与限制', link: '/features' },
           { text: '和 miniprogram-automator 对比', link: '/vs-miniprogram-automator' }
         ]

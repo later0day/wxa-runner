@@ -15,6 +15,7 @@ import { listen } from '../server/DevServer';
 import { PlatformStore } from './store';
 import { fingerprint, fingerprintCsv, fingerprintWindowInsets } from './fingerprints';
 import { deviceCapture } from './deviceCapture';
+import { generateEnvironment, resolveEnvironment } from './deviceEnvironment';
 import { validateProxy, outboundFetch, decodeBody, parseProxyExitIP } from './proxy';
 import { proxyFetch } from '../server/proxyFetch';
 import { Readable } from 'node:stream';
@@ -461,6 +462,16 @@ export class PlatformServer {
       })
     );
     api.post(
+      '/devices/:id/environment',
+      safe((req: any, res: any) => {
+        const d = this.device(req.params.id);
+        requireValue(d.state === 'stopped' && !this.starting.has(d.id), '请先停止设备');
+        requireValue(!req.body.proxyLocation || d.proxyId, '代理定位需要绑定代理');
+        const environment = generateEnvironment(req.body, d.environment);
+        res.json(this.store.put('devices', { ...d, environment }));
+      })
+    );
+    api.post(
       '/devices/:id/start',
       safe(async (req: any, res: any) => res.json(await this.startDevice(req.params.id, String(req.body.owner || ''), !!req.body.takeover)))
     );
@@ -840,7 +851,7 @@ export class PlatformServer {
       requireValue(pkg?.state === 'ready', '包版本不可用');
       const lease = randomUUID(),
         publicPath = this.previewUrl(id, lease).replace(/\/$/, '');
-      const info = d.fingerprint.systemInfo;
+
       const proxy = d.proxyId && this.store.get('proxies', d.proxyId);
       requireValue(!d.proxyId || proxy, '设备代理不存在');
       const cookieState = this.store.get('cookies', id);
@@ -855,7 +866,11 @@ export class PlatformServer {
         `https://servicewechat.com/${d.appid}/${encodeURIComponent(String(pkg.version))}/page-frame.html`
       );
       sender = send;
+      requireValue(!d.environment?.proxyLocation || proxy, '代理定位需要绑定代理');
       this.store.put('devices', { ...d, state: 'starting' });
+      const resolved = await resolveEnvironment(d.fingerprint, d.environment, send);
+      d.environment = resolved.environment;
+      const info = resolved.profile.systemInfo;
       const server = new CatalogServer({
         ...this.options,
         catalog: { format: 1, apps: [{ ...pkg, projectPath: pkg.projectPath } as any] },
@@ -871,7 +886,7 @@ export class PlatformServer {
           ...fingerprintWindowInsets(info),
           system: info.system,
           platform: info.platform,
-          fingerprint: d.fingerprint,
+          fingerprint: resolved.profile,
           hasSystemProxy: !!d.proxyId
         },
         deviceSession: { id: d.id, fileSession: d.fileSession, directory: this.deviceDirectory(d.id) },

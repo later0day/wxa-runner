@@ -1,0 +1,300 @@
+[
+  {
+    "id": "4af37152-1dc6-4cc2-bb26-c2f367ba2c24",
+    "report": "jd",
+    "source": "derived-and-simulated",
+    "checkedAt": "2026-12-10T17:26:41.302Z",
+    "fingerprintUnchanged": true,
+    "observed": {
+      "wgs84": {
+        "speed": 0,
+        "accuracy": 50000,
+        "verticalAccuracy": 0,
+        "horizontalAccuracy": 0,
+        "type": "wgs84",
+        "latitude": 30.2936456,
+        "longitude": 120.161422,
+        "errMsg": "getLocation:ok"
+      },
+      "gcj02": {
+        "speed": 0,
+        "accuracy": 50000,
+        "verticalAccuracy": 0,
+        "horizontalAccuracy": 0,
+        "type": "gcj02",
+        "latitude": 30.291307401035276,
+        "longitude": 120.16609964254768,
+        "errMsg": "getLocation:ok"
+      },
+      "ip": {
+        "localip": "192.168.111.51",
+        "netmask": "255.255.255.0",
+        "errMsg": "getLocalIPAddress:ok"
+      },
+      "recording": {
+        "state": "on",
+        "errMsg": "getScreenRecordingState:ok"
+      },
+      "ipAgain": {
+        "localip": "192.168.111.51",
+        "netmask": "255.255.255.0",
+        "errMsg": "getLocalIPAddress:ok"
+      },
+      "recordingAgain": {
+        "state": "on",
+        "errMsg": "getScreenRecordingState:ok"
+      },
+      "echo": {
+        "status": 200,
+        "ip": "36.21.134.206"
+      }
+    },
+    "environment": {
+      "schemaVersion": 1,
+      "source": "simulation",
+      "proxyLocation": true,
+      "localIPAddress": {
+        "localip": "192.168.111.51",
+        "netmask": "255.255.255.0"
+      },
+      "recordingState": "on",
+      "geo": {
+        "ip": "36.21.134.206",
+        "city": "Hangzhou",
+        "country": "China",
+        "latitude": 30.2936456,
+        "longitude": 120.161422,
+        "checkedAt": "2026-12-10T17:26:42.548Z",
+        "source": "proxy-ip-estimate",
+        "coordinateAssumption": "wgs84; approximate gcj02 derived"
+      }
+    },
+    "consistent": true,
+    "stable": true
+  },
+  {
+    "id": "1bc024b5-af5b-4e80-9ab2-ce2fbd6d748a",
+    "report": "pdd",
+    "source": "derived-and-simulated",
+    "checkedAt": "2026-12-10T17:26:45.744Z",
+    "fingerprintUnchanged": true,
+    "observed": {
+      "wgs84": {
+        "speed": 0,
+        "accuracy": 50000,
+        "verticalAccuracy": 0,
+        "horizontalAccuracy": 0,
+        "type": "wgs84",
+        "latitude": 34.7577783,
+        "longitude": 113.648608,
+        "errMsg": "getLocation:ok"
+      },
+      "gcj02": {
+        "speed": 0,
+        "accuracy": 50000,
+        "verticalAccuracy": 0,
+        "horizontalAccuracy": 0,
+        "type": "gcj02",
+        "latitude": 34.756640138437305,
+        "longitude": 113.65468431751637,
+        "errMsg": "getLocation:ok"
+      },
+      "ip": {
+        "localip": "192.168.126.228",
+        "netmask": "255.255.255.0",
+        "errMsg": "getLocalIPAddress:ok"
+      },
+      "recording": {
+        "state": "off",
+        "errMsg": "getScreenRecordingState:ok"
+      },
+      "ipAgain": {
+        "localip": "192.168.126.228",
+        "netmask": "255.255.255.0",
+        "errMsg": "getLocalIPAddress:ok"
+      },
+      "recordingAgain": {
+        "state": "off",
+        "errMsg": "getScreenRecordingState:ok"
+      },
+      "echo": {
+        "status": 200,
+        "ip": "171.10.113.107"
+      }
+    },
+    "environment": {
+      "schemaVersion": 1,
+      "source": "simulation",
+      "proxyLocation": true,
+      "localIPAddress": {
+        "localip": "192.168.126.228",
+        "netmask": "255.255.255.0"
+      },
+      "recordingState": "off",
+      "geo": {
+        "ip": "171.10.113.107",
+        "city": "Zhengzhou",
+        "country": "China",
+        "latitude": 34.7577783,
+        "longitude": 113.648608,
+        "checkedAt": "2026-12-10T17:26:47.187Z",
+        "source": "proxy-ip-estimate",
+        "coordinateAssumption": "wgs84; approximate gcj02 derived"
+      }
+    },
+    "consistent": true,
+    "stable": true
+  },
+  {
+    "id": "dc55d74a-476d-4714-8f91-599297b1625f",
+    "report": "meituan",
+    "source": "derived-and-simulated",
+    "checkedAt": "2026-12-10T17:26:56.154Z",
+    "fingerprintUnchanged": true,
+    "observed": {
+      "wgs84": {
+        "speed": 0,
+        "accuracy": 50000,
+        "verticalAccuracy": 0,
+        "horizontalAccuracy": 0,
+        "type": "wgs84",
+        "latitude": 26.0771144,
+        "longitude": 119.2915273,
+        "errMsg": "getLocation:ok",
+        "getLocationType": "WX",
+        "timeId": 1796923620221,
+        "_factitious": true
+      },
+      "gcj02": {
+        "speed": 0,
+        "accuracy": 50000,
+        "verticalAccuracy": 0,
+        "horizontalAccuracy": 0,
+        "type": "gcj02",
+        "latitude": 26.074003296246275,
+        "longitude": 119.29631982319546,
+        "errMsg": "getLocation:ok",
+        "_factitious": true
+      },
+      "ip": {
+        "localip": "192.168.226.76",
+        "netmask": "255.255.255.0",
+        "errMsg": "getLocalIPAddress:ok"
+      },
+      "recording": {
+        "state": "on",
+        "errMsg": "getScreenRecordingState:ok"
+      },
+      "ipAgain": {
+        "localip": "192.168.226.76",
+        "netmask": "255.255.255.0",
+        "errMsg": "getLocalIPAddress:ok"
+      },
+      "recordingAgain": {
+        "state": "on",
+        "errMsg": "getScreenRecordingState:ok"
+      },
+      "echo": {
+        "status": 200,
+        "ip": "27.148.88.235"
+      }
+    },
+    "environment": {
+      "schemaVersion": 1,
+      "source": "simulation",
+      "proxyLocation": true,
+      "localIPAddress": {
+        "localip": "192.168.226.76",
+        "netmask": "255.255.255.0"
+      },
+      "recordingState": "on",
+      "geo": {
+        "ip": "27.148.88.235",
+        "city": "Fuzhou",
+        "country": "China",
+        "latitude": 26.0771144,
+        "longitude": 119.2915273,
+        "checkedAt": "2026-12-10T17:26:57.368Z",
+        "source": "proxy-ip-estimate",
+        "coordinateAssumption": "wgs84; approximate gcj02 derived"
+      }
+    },
+    "consistent": true,
+    "stable": true
+  },
+  {
+    "id": "a619061c-a9ea-4f44-a317-c8639d98cb17",
+    "report": "xiaoxiang",
+    "source": "derived-and-simulated",
+    "checkedAt": "2026-12-10T17:27:01.207Z",
+    "fingerprintUnchanged": true,
+    "observed": {
+      "wgs84": {
+        "speed": 0,
+        "accuracy": 50000,
+        "verticalAccuracy": 0,
+        "horizontalAccuracy": 0,
+        "type": "wgs84",
+        "latitude": 33.7309133,
+        "longitude": 113.3155381,
+        "errMsg": "getLocation:ok",
+        "_factitious": true
+      },
+      "gcj02": {
+        "speed": 0,
+        "accuracy": 50000,
+        "verticalAccuracy": 0,
+        "horizontalAccuracy": 0,
+        "type": "gcj02",
+        "latitude": 33.72948454229856,
+        "longitude": 113.32183505643746,
+        "errMsg": "getLocation:ok",
+        "_factitious": true
+      },
+      "ip": {
+        "localip": "192.168.36.11",
+        "netmask": "255.255.255.0",
+        "errMsg": "getLocalIPAddress:ok"
+      },
+      "recording": {
+        "state": "off",
+        "errMsg": "getScreenRecordingState:ok"
+      },
+      "ipAgain": {
+        "localip": "192.168.36.11",
+        "netmask": "255.255.255.0",
+        "errMsg": "getLocalIPAddress:ok"
+      },
+      "recordingAgain": {
+        "state": "off",
+        "errMsg": "getScreenRecordingState:ok"
+      },
+      "echo": {
+        "status": 200,
+        "ip": "39.144.181.159"
+      }
+    },
+    "environment": {
+      "schemaVersion": 1,
+      "source": "simulation",
+      "proxyLocation": true,
+      "localIPAddress": {
+        "localip": "192.168.36.11",
+        "netmask": "255.255.255.0"
+      },
+      "recordingState": "off",
+      "geo": {
+        "ip": "39.144.24.135",
+        "city": "Pingdingshan",
+        "country": "China",
+        "latitude": 33.7309133,
+        "longitude": 113.3155381,
+        "checkedAt": "2026-12-10T17:27:03.138Z",
+        "source": "proxy-ip-estimate",
+        "coordinateAssumption": "wgs84; approximate gcj02 derived"
+      }
+    },
+    "consistent": false,
+    "stable": true
+  }
+]

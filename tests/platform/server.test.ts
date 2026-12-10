@@ -157,6 +157,31 @@ describe('platform management', () => {
     expect(edited.reference.editedAfterImport).toBe(true);
     expect((await call('fingerprints')).data.find((r: any) => r.id === saved.id).reference.csvSHA256).toBe(reference.reference.csvSHA256);
   });
+  it('persists explicitly selected environment simulation per device and refuses proxy location on direct devices', async () => {
+    const d = await device();
+    expect(
+      (await call('devices/' + d.id + '/environment', 'POST', { proxyLocation: true, randomLocalIP: true, randomRecording: true })).status
+    ).toBe(400);
+    const first = await call('devices/' + d.id + '/environment', 'POST', {
+      proxyLocation: false,
+      randomLocalIP: true,
+      randomRecording: true
+    });
+    expect(first.status).toBe(200);
+    expect(first.data.fingerprint).toEqual(d.fingerprint);
+    const second = await call('devices/' + d.id + '/environment', 'POST', {
+      proxyLocation: false,
+      randomLocalIP: true,
+      randomRecording: true
+    });
+    expect(second.data.environment).toEqual(first.data.environment);
+    const active = await call('devices/' + d.id + '/start', 'POST', { owner: 'environment-test' });
+    expect(active.status).toBe(200);
+    expect(
+      (await call('devices/' + d.id + '/environment', 'POST', { proxyLocation: false, randomLocalIP: false, randomRecording: false }))
+        .status
+    ).toBe(400);
+  });
   it('protects snapshot ingestion, validates before writing and binds only explicitly selected stopped devices', async () => {
     const capture = captureFixture();
     const d = await device();

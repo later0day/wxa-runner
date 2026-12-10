@@ -1,7 +1,7 @@
 /** The admin UI and preview share a port; business code exists only inside an opened preview. */
 export function platformHtml() {
   return `<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>wxa 设备管理</title><style>
-*{box-sizing:border-box}body{margin:0;font:14px/1.6 system-ui,sans-serif;color:#182235;background:#f5f7fb}button,input,select,textarea{font:inherit}button{cursor:pointer;border:1px solid #ccd5e2;border-radius:8px;padding:8px 15px;background:white;color:#255ad5}button:hover{background:#edf3ff}button.primary{background:#255ad5;color:white;border-color:#255ad5}button.danger{color:#b5293b}button:disabled{opacity:.45;cursor:default}input,select,textarea{border:1px solid #ccd5e2;border-radius:7px;padding:9px;width:100%;background:white;color:inherit}textarea{min-height:110px;font-family:monospace}aside{position:fixed;width:204px;background:#111d35;color:white;height:100vh;padding:25px 16px;display:flex;flex-direction:column;gap:8px}aside strong{font-size:21px;margin:0 12px 25px}aside button{text-align:left;background:transparent;color:#c3cee2;border:0;padding:12px 18px}aside button.active{background:#264369;color:white}main{margin-left:204px;padding:30px;max-width:1700px}header{display:flex;gap:12px;align-items:center;margin-bottom:24px}h1{margin:0;font-size:26px}h2{font-size:20px}header span{color:#71819a}header button:last-child{margin-left:auto}.panel{background:white;border:1px solid #e0e6ef;border-radius:12px;padding:22px;margin-bottom:20px}.toolbar{display:flex;gap:12px;margin-bottom:18px;align-items:center}.toolbar input{max-width:350px}.muted{color:#71819a}.badge{display:inline-block;border-radius:5px;background:#edf2fb;padding:1px 7px;font-size:12px}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:13px 10px;border-bottom:1px solid #edf0f5;vertical-align:top}th{font-size:12px;color:#71819a}td small{display:block;color:#71819a}td button{padding:4px 8px;margin:2px;font-size:13px}.scroll{overflow:auto}dialog{border:1px solid #dce3ed;border-radius:14px;padding:26px;width:min(800px,95vw);max-height:90vh;box-shadow:0 18px 80px #10223c33}dialog::backdrop{background:#10223c55}label{display:block;margin-bottom:14px}label span{display:block;margin-bottom:5px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.actions{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6fa;border-radius:8px;padding:15px;max-height:50vh;overflow:auto;font:12px/1.7 monospace}.notice{background:#fff4d9;border:1px solid #edd7a4;padding:12px 16px;border-radius:8px;margin-bottom:18px}.auth{max-width:440px;margin:14vh auto}.preview{width:100%;height:820px;border:0;background:#edf1f6}#toast{position:fixed;bottom:22px;right:24px;background:#182235;color:white;border-radius:9px;padding:12px 20px;max-width:600px;z-index:100}a{color:#255ad5}details{margin:10px 0}summary{cursor:pointer} @media(max-width:850px){aside{width:130px;padding:15px 7px}aside strong{font-size:15px;margin-left:7px}main{margin-left:130px;padding:15px}.grid{grid-template-columns:1fr}td{min-width:90px}}
+*{box-sizing:border-box}body{margin:0;font:14px/1.6 system-ui,sans-serif;color:#182235;background:#f5f7fb}button,input,select,textarea{font:inherit}button{cursor:pointer;border:1px solid #ccd5e2;border-radius:8px;padding:8px 15px;background:white;color:#255ad5}button:hover{background:#edf3ff}button.primary{background:#255ad5;color:white;border-color:#255ad5}button.danger{color:#b5293b}button:disabled{opacity:.45;cursor:default}input,select,textarea{border:1px solid #ccd5e2;border-radius:7px;padding:9px;width:100%;background:white;color:inherit}textarea{min-height:110px;font-family:monospace}aside{position:fixed;width:204px;background:#111d35;color:white;height:100vh;padding:25px 16px;display:flex;flex-direction:column;gap:8px}aside strong{font-size:21px;margin:0 12px 25px}aside button{text-align:left;background:transparent;color:#c3cee2;border:0;padding:12px 18px}aside button.active{background:#264369;color:white}main{margin-left:204px;padding:30px;max-width:1700px}header{display:flex;gap:12px;align-items:center;margin-bottom:24px}h1{margin:0;font-size:26px}h2{font-size:20px}header span{color:#71819a}header button:last-child{margin-left:auto}.panel{background:white;border:1px solid #e0e6ef;border-radius:12px;padding:22px;margin-bottom:20px}.toolbar{display:flex;gap:12px;margin-bottom:18px;align-items:center}.toolbar input{max-width:350px}.muted{color:#71819a}.badge{display:inline-block;border-radius:5px;background:#edf2fb;padding:1px 7px;font-size:12px}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:13px 10px;border-bottom:1px solid #edf0f5;vertical-align:top}th{font-size:12px;color:#71819a}td small{display:block;color:#71819a}td button{padding:4px 8px;margin:2px;font-size:13px}.scroll{overflow:auto}dialog{border:1px solid #dce3ed;border-radius:14px;padding:26px;width:min(800px,95vw);max-height:90vh;box-shadow:0 18px 80px #10223c33}dialog::backdrop{background:#10223c55}label{display:block;margin-bottom:14px}label.check{display:flex;align-items:center;gap:10px}label.check input{width:auto;margin:0}label span{display:block;margin-bottom:5px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.actions{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6fa;border-radius:8px;padding:15px;max-height:50vh;overflow:auto;font:12px/1.7 monospace}.notice{background:#fff4d9;border:1px solid #edd7a4;padding:12px 16px;border-radius:8px;margin-bottom:18px}.auth{max-width:440px;margin:14vh auto}.preview{width:100%;height:820px;border:0;background:#edf1f6}#toast{position:fixed;bottom:22px;right:24px;background:#182235;color:white;border-radius:9px;padding:12px 20px;max-width:600px;z-index:100}a{color:#255ad5}details{margin:10px 0}summary{cursor:pointer} @media(max-width:850px){aside{width:130px;padding:15px 7px}aside strong{font-size:15px;margin-left:7px}main{margin-left:130px;padding:15px}.grid{grid-template-columns:1fr}td{min-width:90px}}
 </style><div id="root"></div><div id="toast" hidden></div><script>(${platformClient.toString()})();</script></html>`;
 }
 function platformClient() {
@@ -750,6 +750,33 @@ function platformClient() {
         await start(d);
       }),
       act('编辑', () => editDevice(d)),
+      act('环境模拟', () =>
+        modal(
+          '设备环境模拟',
+          '<p>定位使用绑定代理出口的城市估计；局域网 IP 和录屏为随机模拟值，保存后保持稳定。请先停止设备。</p>' +
+            '<label class="check"><input type="checkbox" name="proxyLocation" ' +
+            (d.environment?.proxyLocation ? 'checked' : '') +
+            '>定位匹配代理出口（启动时查询，失败则不启动）</label>' +
+            '<label class="check"><input type="checkbox" name="randomLocalIP" ' +
+            (d.environment?.localIPAddress ? 'checked' : '') +
+            '>随机局域网 IP</label>' +
+            '<label class="check"><input type="checkbox" name="randomRecording" ' +
+            (d.environment?.recordingState ? 'checked' : '') +
+            '>随机录屏状态</label><pre>' +
+            esc(JSON.stringify(d.environment || {}, null, 2)) +
+            '</pre>',
+          async f => {
+            await api(
+              'devices/' + d.id + '/environment',
+              'POST',
+              Object.fromEntries(
+                ['proxyLocation', 'randomLocalIP', 'randomRecording'].map(k => [k, (f.elements.namedItem(k) as HTMLInputElement).checked])
+              )
+            );
+            await load();
+          }
+        )
+      ),
       act('升级版本', () =>
         modal(
           '升级包版本',

@@ -41,6 +41,6 @@ node scripts/prepare-reference-devices.mjs logs/reference-fingerprint-2026-12-10
 
 ## 实际验证
 
-本轮用京东 900、拼多多 1878、美团 1599、小象 704 四个原业务包和独立设备执行，见[完整结果与未通过项](../reports/platform/reference-fingerprint-2026-12-10/README.md)。模板映射一致、上报 HTTP 200、原业务服务返回成功、有效身份和每个信号真实可用分别记录；不能互相替代。
+本轮用京东 900、拼多多 1878、美团 1599、小象 704 四个原业务包和独立设备执行，见[完整结果与未通过项](https://github.com/later0day/wxa-runner/blob/fix/restore-deleted-v0.11/reports/platform/reference-fingerprint-2026-12-10/README.md)。模板映射一致、上报 HTTP 200、原业务服务返回成功、有效身份和每个信号真实可用分别记录；不能互相替代。
 
 通用真机采集和验证入口继续使用[设备验证文档](./device-verification.md)。取得真实数据后，经预检、停止设备、明确绑定、API/UA 验证和原业务消费验证再更新结论，不批量覆盖既有 519 个模板。

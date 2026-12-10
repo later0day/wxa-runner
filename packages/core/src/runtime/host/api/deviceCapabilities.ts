@@ -224,12 +224,13 @@ export class DeviceCapabilities {
         this.wifiStarted = false;
         return ok(api);
       },
-      getConnectedWifi: (_args, { api }) => {
+      getConnectedWifi: (args, { api }) => {
         if (!this.wifiStarted) return fail(api, 'Wi-Fi not initialized; call startWifi first', { errCode: 12000 });
         const wifi = this.source.wifi?.wifi || this.source.wifi;
         if (this.network().networkType !== 'wifi' || !wifi?.SSID || !wifi?.BSSID)
           return fail(api, DEVICE_UNSUPPORTED + ': Wi-Fi details not configured', { errCode: 12001 });
-        return ok(api, { wifi: { ...wifi } });
+        const partial = this.options.device.platform === 'ios' ? { SSID: wifi.SSID, BSSID: wifi.BSSID } : { SSID: wifi.SSID };
+        return ok(api, { wifi: args.partialInfo === true ? partial : { ...wifi } });
       },
       getLocalIPAddress: (_args, { api }) => {
         const local = this.source.localIPAddress || this.source.localip;
@@ -259,7 +260,10 @@ export class DeviceCapabilities {
       enableGyroscope: (args, { api }) => this.sensor('gyroscope', args, api),
       enableCompass: (args, { api }) => this.sensor('compass', args, api),
       enableDeviceMotionChangeListening: (args, { api }) => this.sensor('motion', args, api),
-      getScreenRecordingState: unsupported,
+      getScreenRecordingState: (_args, { api }) =>
+        ['on', 'off'].includes(this.source.simulatedRecordingState)
+          ? ok(api, { state: this.source.simulatedRecordingState })
+          : fail(api, DEVICE_UNSUPPORTED),
       // Cloud prefetch and proximity/NFC need native services, not empty success.
       getBackgroundFetchData: unsupported,
       setBackgroundFetchToken: unsupported,

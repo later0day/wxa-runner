@@ -1,0 +1,128 @@
+{
+  "baselineReport": "../live-fingerprint-audit-2026-12-10/typecheck-comparison.json",
+  "baselineCount": 24,
+  "currentCount": 24,
+  "sameFileCodeAndMessage": true,
+  "diagnostics": [
+    {
+      "file": "packages/core/src/platform/proxy.ts",
+      "code": 2769,
+      "firstLine": "No overload matches this call."
+    },
+    {
+      "file": "packages/core/src/project/compiledRequires.ts",
+      "code": 2339,
+      "firstLine": "Property 'expression' does not exist on type 'Statement | ModuleDeclaration'."
+    },
+    {
+      "file": "packages/core/src/runtime/compiled.ts",
+      "code": 2339,
+      "firstLine": "Property 'then' does not exist on type '{}'."
+    },
+    {
+      "file": "packages/core/src/runtime/compiled.ts",
+      "code": 2339,
+      "firstLine": "Property 'then' does not exist on type '{}'."
+    },
+    {
+      "file": "packages/core/src/runtime/compiled.ts",
+      "code": 2550,
+      "firstLine": "Property 'hasOwn' does not exist on type 'ObjectConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later."
+    },
+    {
+      "file": "packages/core/src/runtime/game.ts",
+      "code": 2339,
+      "firstLine": "Property 'clientX' does not exist on type 'Event'."
+    },
+    {
+      "file": "packages/core/src/runtime/game.ts",
+      "code": 2339,
+      "firstLine": "Property 'clientY' does not exist on type 'Event'."
+    },
+    {
+      "file": "packages/core/src/runtime/game.ts",
+      "code": 2339,
+      "firstLine": "Property 'pointerId' does not exist on type 'Event'."
+    },
+    {
+      "file": "packages/core/src/runtime/game.ts",
+      "code": 2339,
+      "firstLine": "Property 'pressure' does not exist on type 'Event'."
+    },
+    {
+      "file": "packages/core/src/runtime/game.ts",
+      "code": 2339,
+      "firstLine": "Property 'pointerId' does not exist on type 'Event'."
+    },
+    {
+      "file": "packages/core/src/runtime/game.ts",
+      "code": 2339,
+      "firstLine": "Property 'pointerId' does not exist on type 'Event'."
+    },
+    {
+      "file": "packages/core/src/runtime/game.ts",
+      "code": 2339,
+      "firstLine": "Property 'pointerId' does not exist on type 'Event'."
+    },
+    {
+      "file": "packages/core/src/runtime/game.ts",
+      "code": 2339,
+      "firstLine": "Property 'pointerId' does not exist on type 'Event'."
+    },
+    {
+      "file": "tests/e2e/isolatedContext.test.ts",
+      "code": 2339,
+      "firstLine": "Property '__wxaContexts' does not exist on type 'Window'."
+    },
+    {
+      "file": "tests/e2e/platform.test.ts",
+      "code": 2550,
+      "firstLine": "Property 'findLast' does not exist on type 'any[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2023' or later."
+    },
+    {
+      "file": "tests/e2e/platform.test.ts",
+      "code": 7006,
+      "firstLine": "Parameter 'r' implicitly has an 'any' type."
+    },
+    {
+      "file": "tests/e2e/platform.test.ts",
+      "code": 2550,
+      "firstLine": "Property 'findLast' does not exist on type 'any[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2023' or later."
+    },
+    {
+      "file": "tests/e2e/platform.test.ts",
+      "code": 7006,
+      "firstLine": "Parameter 'r' implicitly has an 'any' type."
+    },
+    {
+      "file": "tests/e2e/platform.test.ts",
+      "code": 2550,
+      "firstLine": "Property 'findLast' does not exist on type 'any[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2023' or later."
+    },
+    {
+      "file": "tests/e2e/platform.test.ts",
+      "code": 7006,
+      "firstLine": "Parameter 'r' implicitly has an 'any' type."
+    },
+    {
+      "file": "tests/e2e/platform.test.ts",
+      "code": 2339,
+      "firstLine": "Property 'add' does not exist on type 'FontFaceSet'."
+    },
+    {
+      "file": "tests/fixtures/uni-app/wxa.setup.ts",
+      "code": 7031,
+      "firstLine": "Binding element 'env' implicitly has an 'any' type."
+    },
+    {
+      "file": "tests/integration/wechatDiagnostics.test.ts",
+      "code": 2322,
+      "firstLine": "Type 'VitestUtils' is not assignable to type 'Awaitable<void>'."
+    },
+    {
+      "file": "tests/platform/server.test.ts",
+      "code": 2550,
+      "firstLine": "Property 'replaceAll' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2021' or later."
+    }
+  ]
+}
