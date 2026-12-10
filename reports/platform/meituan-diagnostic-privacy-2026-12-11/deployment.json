@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-10T20:26:14.289Z",
+  "httpStatus": 200,
+  "browserReachedDevices": true,
+  "visibleDeviceRows": 4,
+  "devices": [
+    {
+      "appid": "wx92916b3adca84096",
+      "state": "stopped"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "state": "stopped"
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "state": "stopped",
+      "networkTransport": "http-ws-proxy"
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "state": "stopped"
+    }
+  ],
+  "configurationPreserved": true
+}

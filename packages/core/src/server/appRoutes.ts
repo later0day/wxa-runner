@@ -18,6 +18,7 @@ import {
 } from './html';
 import { AppBuild, findPluginPage } from './pluginCode';
 import { rewriteSafeAreaInsets } from '../project/safeArea';
+import { labelScriptSource } from '../runtime/scriptSource';
 
 export const DEFAULT_DEVICE: DeviceProfile = {
   model: 'iPhone X',
@@ -60,6 +61,10 @@ export function routeApp(source: AppSource, url: URL): RouteResponse | null {
   const response = routeAppInternal(source, url);
   if (response && typeof response.body === 'string' && (response.type === 'html' || url.pathname === '/__wxa__/worker.js')) {
     response.body = prefixRuntimePaths(response.body, source.publicPath);
+  }
+  if (response?.type === 'js' && response.status === 200) {
+    const code = typeof response.body === 'string' ? response.body : new TextDecoder().decode(response.body);
+    response.body = labelScriptSource(code, url.pathname);
   }
   return response;
 }

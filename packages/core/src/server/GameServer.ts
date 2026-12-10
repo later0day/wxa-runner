@@ -13,6 +13,7 @@ import { handleProxy } from './proxy';
 import { codeApiRouter } from './codeApi';
 import { prefixRuntimePaths } from './html';
 import { createWxConfig } from '../project/wxConfig';
+import { privateScriptSources } from './privateScriptSources';
 
 /** Canvas games have their own WAGame lifecycle, not App/Page or WXML. */
 export class GameServer {
@@ -96,7 +97,13 @@ export class GameServer {
         )
     );
     app.get('/__wxa-inspector__/', (_req, res) => res.redirect(307, prefix + '/?diagnostics=1'));
-    app.use('/__wxa__/runtime', express.static(findRuntimeDir(this.options.runtimeDir)));
+    app.use(
+      '/__wxa__/runtime',
+      privateScriptSources(findRuntimeDir(this.options.runtimeDir), '/__wxa__/runtime', 0, prefix),
+      express.static(findRuntimeDir(this.options.runtimeDir))
+    );
+    // Game SDKs are executed by runGameScript, which supplies their private
+    // source names. Keep the original static route (no generated SDK maps here).
     app.use('/__baselib__', express.static(baseLib.dir));
     app.use('/__wxa__/proxy', express.raw({ type: () => true, limit: '100mb' }), handleProxy);
     app.use('/__wxa__/api', codeApiRouter(manifest.appid, this.options.codeApi || { url: '' }));

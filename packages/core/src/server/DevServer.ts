@@ -56,6 +56,7 @@ import { requireUsableTicket, WechatDevClient } from './wechatDev';
 import { bundleSetup, collectSetupEnv, findSetupFile } from './setup';
 import { ProjectWatcher, watchProject } from './watcher';
 import { applyExtensions, DevServerExtension, ExtensionEntry } from './extensions';
+import { privateScriptSources } from './privateScriptSources';
 
 /** 注入每个渲染层页面的脚本，src 与 content 二选一 */
 export type WebviewScript = ({ src: string; content?: never } | { content: string; src?: never }) & {
@@ -368,6 +369,7 @@ export class DevServer {
     });
     app.use(
       '/__wxa__/runtime',
+      privateScriptSources(this.runtimeDir(), '/__wxa__/runtime', 0, this.options.publicPath),
       express.static(this.runtimeDir(), {
         cacheControl: false,
         // Service Worker 默认只能接管自己所在目录下的页面，宿主页面在根路径
@@ -387,6 +389,7 @@ export class DevServer {
     });
     app.use(
       '/__baselib__',
+      privateScriptSources(this.baseLib.dir, '/__baselib__', 86400, this.options.publicPath),
       express.static(this.baseLib.dir, {
         maxAge: '1d',
         setHeaders: (res, file) => {

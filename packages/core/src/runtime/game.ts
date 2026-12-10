@@ -3,6 +3,7 @@ import { hookConsole } from './consoleHook';
 import { installTransportFallbacks } from './networkTransport';
 import { installTrafficPanel } from './host/ui/TrafficPanel';
 import { appUrl } from './appUrl';
+import { labelScriptSource } from './scriptSource';
 import { fileSession } from './fileSession';
 import { ApiRegistry, fail, ok } from './host/api/registry';
 import { createSystemApis } from './host/api/system';
@@ -31,7 +32,7 @@ function readSync(url: string) {
 }
 function runGameScript(url: string, code: string) {
   const script = nativeCreateElement('script');
-  script.text = code + '\n//# sourceURL=' + new URL(appUrl(url), location.href).href;
+  script.text = labelScriptSource(code, url);
   nativeAppend(script);
 }
 const nativeRaf = requestAnimationFrame.bind(window);

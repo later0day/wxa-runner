@@ -184,6 +184,12 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     await page.waitForFunction(() => document.querySelector('input[name=maxPreviews]') !== null);
     await page.locator('[data-section=devices]').click();
     await page.getByRole('button', { name: '详情', exact: true }).click();
+    // Simulate a browser that ran the previous platform build. That SDK cache
+    // must not reintroduce HTTP source names after the privacy fix is deployed.
+    await page.evaluate(async () => {
+      const old = await caches.open('wxa-platform-baselibs-v1');
+      await old.put('/__platform_static__/legacy-sdk', new Response('old source'));
+    });
     await page.getByRole('button', { name: '打开预览', exact: true }).click();
     const f = await host();
     expect(await f.locator('body').innerText()).toContain('网络流量');
@@ -191,6 +197,25 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     expect(await business.locator('#business').innerText()).toBe('设备业务界面');
     expect((await call(f, 'identity')).system).toMatchObject({ model: 'iPhone 13', SDKVersion: '3.18.2' });
     expect((await call(f, 'identity')).network.hasSystemProxy).toBe(false);
+    expect(await f.evaluate(() => caches.keys())).not.toContain('wxa-platform-baselibs-v1');
+    const sourceLabel = await f.evaluate(async () => {
+      const prefix = location.pathname.replace(/\/$/, '');
+      const sdk = await fetch(prefix + '/__baselib__/WAServiceMainContext.js');
+      return (await sdk.text()).trimEnd().split('\n').at(-1);
+    });
+    expect(sourceLabel).toBe('//# sourceURL=app-runtime:///baselib/WAServiceMainContext.js');
+    const renewedMap = await f.evaluate(async () => {
+      const cache = await caches.open('wxa-platform-baselibs-private-sources-v2');
+      const key = (await cache.keys()).find(key => key.url.endsWith('/WAServiceMainContext.js'))!;
+      const saved = (await cache.match(key))!;
+      const headers = new Headers(saved.headers);
+      headers.set('SourceMap', location.origin + '/__devices__/old/session/expired/__baselib__/WAServiceMainContext.js.map');
+      await cache.put(key, new Response(saved.body, { headers }));
+      return (await fetch(location.pathname.replace(/\/$/, '') + '/__baselib__/WAServiceMainContext.js')).headers.get('SourceMap');
+    });
+    expect(renewedMap).toBe(
+      new URL(f.url()).origin + new URL(f.url()).pathname.replace(/\/$/, '') + '/__baselib__/WAServiceMainContext.js.map'
+    );
   }, 90000);
   it('isolates same-app storage, files, SDK global storage, cookies, workers, wxid and UA', async () => {
     const a = await host();

@@ -34,7 +34,7 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
       [MAIN + '.wxml']:
         '<view id="batch">{{batch}}</view><button id="load" bindtap="load">load</button><view id="value">{{value}}</view><button id="worker" bindtap="startWorker">worker</button><view id="reply">{{reply}}</view>',
       [MAIN + '.js']:
-        `Page({data:{batch:'',value:''},onLoad(){wx.batchSetStorageSync([{key:'zero',value:0},{key:'false',value:false}]);this.setData({batch:JSON.stringify(wx.batchGetStorageSync(['zero','missing','false']))});},load(){require.async('../../part/value.js').then(value=>this.setData({value}));},asyncShared(){globalThis.fixtureAsyncStarted=true;const pending=require.async('../../shared/value.js');globalThis.fixtureAsyncCallerReturned=true;return pending;},auth(name){return new Promise(resolve=>wx[name]({complete:resolve}));},startWorker(){this.worker=wx.createWorker('workers/index.js');this.worker.onMessage(reply=>this.setData({reply:JSON.stringify(reply)}));this.worker.postMessage({value:21});},onUnload(){if(this.worker)this.worker.terminate();}});`,
+        `Page({data:{batch:'',value:''},onLoad(){wx.batchSetStorageSync([{key:'zero',value:0},{key:'false',value:false}]);this.setData({batch:JSON.stringify(wx.batchGetStorageSync(['zero','missing','false']))});},load(){require.async('../../part/value.js').then(value=>this.setData({value}));},asyncShared(){globalThis.fixtureAsyncStarted=true;const pending=require.async('../../shared/value.js');globalThis.fixtureAsyncCallerReturned=true;return pending;},auth(name){return new Promise(resolve=>wx[name]({complete:resolve}));},diagnosticStack(){return new Error('compiled diagnostic').stack;},startWorker(){this.worker=wx.createWorker('workers/index.js');this.worker.onMessage(reply=>this.setData({reply:JSON.stringify(reply)}));this.worker.postMessage({value:21});},onUnload(){if(this.worker)this.worker.terminate();}});`,
       [DETAIL + '.wxml']: '<view id="detail">compiled detail</view><view id="theme">{{themeColor}}</view>',
       [DETAIL + '.js']:
         'console=Object.assign({},console);const value=require("../../../shared/value.js");globalThis.compiledShared=value;Page({data:{themeColor:app.themeColor,value,alias:require("../../../legacy/value.js"),forward:globalThis.fixtureProvider(require("../../forward.js"))}});',
@@ -172,6 +172,15 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
       })
     ).toEqual({ runs: 1, loading: [] });
     expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
+  });
+
+  it('compiled business errors retain positions without disclosing the preview origin', async () => {
+    await runner.open('/');
+    const stack = await runner.page.evaluate(() => window.__wxa_test_api__.callPageMethod('diagnosticStack'));
+    expect(stack).toContain('app:///app-service.js:');
+    expect(stack).not.toContain('localhost');
+    expect(stack).not.toContain('127.0.0.1');
+    expect(stack).not.toContain('/__wxa__/');
   });
 
   it('首页渲染、Skyline 降级到 WebView，新版 SDK 批量缓存不报错', async () => {

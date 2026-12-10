@@ -1,4 +1,5 @@
 import { appUrl } from './appUrl';
+import { labelScriptSource } from './scriptSource';
 /**
  * 同步执行脚本：与开发者工具的 loadLibFiles 一致，同步请求脚本内容，以内联脚本执行
  */
@@ -18,6 +19,6 @@ export function runScript(win: Window, url: string, code: string) {
   // 基础库文件同样加入 DevTools 的忽略列表（见 server/ignoreList.ts）
   const sourceMap = url.startsWith('/__baselib__/') ? `\n//# sourceMappingURL=${href}.map` : '';
   const script = win.document.createElement('script');
-  script.text = `${code}\n//# sourceURL=${href}${sourceMap}`;
+  script.text = labelScriptSource(code, url) + sourceMap;
   win.document.head.appendChild(script);
 }

@@ -1,0 +1,243 @@
+{
+  "checkedAt": "2026-12-10T20:24:07.352Z",
+  "logs": [
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "[基础SDK调用失败]-sdk.sharkSDK.onOpenFail",
+      "content": "connectSocket:fail WebSocket disabled by HTTP-only policy; use the application's HTTP fallback",
+      "pageUrl": "Unknown"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "Unknown"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "Unknown"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "Unknown"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "Unknown"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "Unknown"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "Unknown"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "Unknown"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "Unknown"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "Unknown"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "Unknown"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "Unknown"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "Unknown"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "Unknown"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "mt-enhanced-blue-initFail",
+      "content": "{}",
+      "pageUrl": "Unknown"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "[基础SDK调用失败]-sdk.sharkSDK.onOpenFail",
+      "content": "connectSocket:fail WebSocket disabled by HTTP-only policy; use the application's HTTP fallback",
+      "pageUrl": "index/pages/mt/mt"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "index/pages/mt/mt"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "index/pages/mt/mt"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "index/pages/mt/mt"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "index/pages/mt/mt"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "index/pages/mt/mt"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "index/pages/mt/mt"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds\nSDKAPI: getWxIds",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "index/pages/mt/mt"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: silentLogin",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "index/pages/mt/mt"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: silentLogin\nSDKAPI: silentLogin",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "index/pages/mt/mt"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: silentLogin\nSDKAPI: silentLogin\nSDKAPI: silentLogin",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "index/pages/mt/mt"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: silentLogin\nSDKAPI: silentLogin\nSDKAPI: silentLogin\nSDKAPI: silentLogin",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "index/pages/mt/mt"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: silentLogin\nSDKAPI: silentLogin\nSDKAPI: silentLogin\nSDKAPI: silentLogin\nSDKAPI: silentLogin",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "index/pages/mt/mt"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: silentLogin\nSDKAPI: silentLogin\nSDKAPI: silentLogin\nSDKAPI: silentLogin\nSDKAPI: silentLogin\nSDKAPI: silentLogin",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "index/pages/mt/mt"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "WxAPIError-WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\nSDKAPI: silentLogin\nSDKAPI: silentLogin\nSDKAPI: silentLogin\nSDKAPI: silentLogin\nSDKAPI: silentLogin\nSDKAPI: silentLogin\nSDKAPI: silentLogin",
+      "content": "WxAPIError: WxAPI:wx.login, msg:{\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}\n    at Object.fail (app:///app-service.js:1648:15731)\n    at S.forEach.f.<computed> (app-runtime:///baselib/WAServiceMainContext.js:1:1617660)\n    at h (app-runtime:///baselib/WAServiceMainContext.js:1:178945)\n    at Object.fail (app-runtime:///baselib/WAServiceMainContext.js:1:179388)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1314772\n    at H (app-runtime:///baselib/WAServiceMainContext.js:1:1314924)\n    at app-runtime:///baselib/WAServiceMainContext.js:1:1315116\n    at r (app-runtime:///baselib/WAServiceMainContext.js:1:1310355)\n    at s (app-runtime:///baselib/WAServiceMainContext.js:1:134795)\n    at deliver (app-runtime:///runtime/host.js:3930:23)",
+      "pageUrl": "index/pages/mt/mt"
+    },
+    {
+      "status": 200,
+      "type": "jsError",
+      "name": "[unhandledrejection] Cannot read properties of undefined (reading 'openId')",
+      "content": "TypeError: Cannot read properties of undefined (reading 'openId')\n    at app:///app-service.js:2674:2168",
+      "pageUrl": "index/pages/mt/mt"
+    }
+  ],
+  "pageCrashes": 0,
+  "originalPackage": true,
+  "openIdReproduced": true,
+  "hasVirtualBusinessSource": true,
+  "platformAddressLeaked": false,
+  "realCollectorAccepted": true,
+  "sourceSHA256": "c39305d97e1e6ddc905c9b2e76eefaf41728cebcca6a3656127e1ba13dfd54ee",
+  "businessLoginPassed": false,
+  "passed": true,
+  "loginFailureSummary": [
+    {
+      "status": 503,
+      "error": "尚未配置 code API 服务地址",
+      "count": 43
+    },
+    {
+      "status": 400,
+      "error": "AggregateError",
+      "count": 1
+    }
+  ]
+}

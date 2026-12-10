@@ -25,6 +25,7 @@ const LAYERS: Record<FrameKind, string> = { service: '逻辑层', webview: '渲�
 /** 基础库捕获业务代码的错误后打印的开头；未处理的 Promise 拒绝打印成字符串时前面还有 (in promise) */
 const MINI_PROGRAM_ERROR = /^(\(in promise\) )?MiniProgramError\n/;
 const MODULE_URL = /\bhttps?:\/\/[^/\s]+\/__wxa__\/module\/([^?\s)]+?)(?:\?[^:\s)]*)?:(\d+):(\d+)/;
+const VIRTUAL_MODULE_URL = /\bapp:\/\/\/([^?\s)]+?):(\d+):(\d+)/;
 
 export class ConsoleForwarder {
   private readonly recentErrors = new Map<string, number>();
@@ -44,7 +45,9 @@ export class ConsoleForwarder {
   error(kind: FrameKind, webviewId: number, message: string, stack?: string) {
     const frames = businessFrames(stack);
     if (!this.mode || this.isRepeated(`${kind}:${webviewId}:${message}\n${frames}`)) return;
-    const hints = this.hintsOf(kind).map(hint => `\n  提示：${hint}`).join('');
+    const hints = this.hintsOf(kind)
+      .map(hint => `\n  提示：${hint}`)
+      .join('');
     this.post('error', `${this.origin(kind, webviewId)}报错：${message}${frames ? `\n${frames}` : ''}${hints}`);
   }
 
@@ -111,8 +114,8 @@ function miniProgramError(value: unknown): { message: string; stack?: string } |
 function businessFrames(stack: string | undefined): string {
   return (stack || '')
     .split('\n')
-    .filter(line => /^\s*at /.test(line) && MODULE_URL.test(line))
-    .map(line => `    ${line.trim().replace(MODULE_URL, '$1:$2:$3')}`)
+    .filter(line => /^\s*at /.test(line) && (MODULE_URL.test(line) || VIRTUAL_MODULE_URL.test(line)))
+    .map(line => `    ${line.trim().replace(MODULE_URL, '$1:$2:$3').replace(VIRTUAL_MODULE_URL, '$1:$2:$3')}`)
     .join('\n');
 }
 

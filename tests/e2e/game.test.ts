@@ -150,6 +150,9 @@ describe.skipIf(!e2eReady)('小游戏：官方 WAGame、真实 Canvas、分包�
     expect(result.every((r: any) => r.errMsg?.includes(':fail'))).toBe(true);
     expect(await page.evaluate(() => (window as any).__wxa_game__.loaded)).not.toContain('broken/game.js');
     expect(await page.locator('aside').innerText()).toContain('fixture broken game package');
+    const stacks = await page.evaluate(() => (window as any).__wxa_game__.errorDetails);
+    expect(stacks.some((stack: string) => stack.includes('app:///broken/game.js:'))).toBe(true);
+    expect(JSON.stringify(stacks)).not.toMatch(/localhost|127\.0\.0\.1|\/__apps__\//);
   });
   it('本地 WASM 和 Brotli WASM 使用真实浏览器编译器', async () => {
     expect(

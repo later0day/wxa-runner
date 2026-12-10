@@ -12,8 +12,10 @@ const ORIGIN = 'http://localhost:3000';
 
 function createForwarder() {
   const sent: ConsoleReport[] = [];
-  const forwarder = new ConsoleForwarder('all', report => sent.push(report), (kind, webviewId) =>
-    kind === 'service' ? 'pages/index/index' : `pages/page${webviewId}/page${webviewId}`
+  const forwarder = new ConsoleForwarder(
+    'all',
+    report => sent.push(report),
+    (kind, webviewId) => (kind === 'service' ? 'pages/index/index' : `pages/page${webviewId}/page${webviewId}`)
   );
   return { forwarder, sent };
 }
@@ -21,6 +23,23 @@ function createForwarder() {
 const frame = (fn: string, file: string, line: number) => `    at ${fn} (${ORIGIN}/__wxa__/module/${file}?v=1:${line}:5)`;
 
 describe('ConsoleForwarder', () => {
+  it('virtual sources retain business frames and hide SDK callback frames', () => {
+    const { forwarder, sent } = createForwarder();
+    forwarder.error(
+      'service',
+      0,
+      'diagnostic',
+      [
+        'Error: diagnostic',
+        '    at load (app:///pages/index.js:8:13)',
+        '    at request (app:///app-service.js:2674:2168)',
+        '    at invoke (app-runtime:///baselib/WAService.js:1:500)'
+      ].join('\n')
+    );
+    expect(sent[0].text).toContain('at load (pages/index.js:8:13)');
+    expect(sent[0].text).toContain('at request (app-service.js:2674:2168)');
+    expect(sent[0].text).not.toContain('WAService');
+  });
   it('基础库把错误拼成字符串打印时，多行的错误信息完整保留，不重复栈开头的那一遍', () => {
     const { forwarder, sent } = createForwarder();
     const stack = ['Error: 请求失败', 'status: 403', frame('onLoad', 'pages/index/index.js', 6)].join('\n');
@@ -33,7 +52,9 @@ describe('ConsoleForwarder', () => {
 
   it('同一个错误从全局 error 和基础库的 console.error 两路报来，只转发一次', () => {
     const { forwarder, sent } = createForwarder();
-    const error = Object.assign(new Error('定时器里出错'), { stack: `Error: 定时器里出错\n${frame('<anonymous>', 'pages/index/index.js', 9)}` });
+    const error = Object.assign(new Error('定时器里出错'), {
+      stack: `Error: 定时器里出错\n${frame('<anonymous>', 'pages/index/index.js', 9)}`
+    });
     forwarder.error('service', 0, error.message, error.stack);
     forwarder.console('service', 0, 'error', [Object.assign(new Error(`MiniProgramError\n${error.message}`), { stack: error.stack })]);
 
@@ -56,8 +77,11 @@ describe('ConsoleForwarder', () => {
 
   it('有提示时附在报错的栈后面，每条一行', () => {
     const sent: ConsoleReport[] = [];
-    const forwarder = new ConsoleForwarder('errors', report => sent.push(report), () => undefined, kind =>
-      kind === 'service' ? ['出错时首页还没创建', '第二条提示'] : []
+    const forwarder = new ConsoleForwarder(
+      'errors',
+      report => sent.push(report),
+      () => undefined,
+      kind => (kind === 'service' ? ['出错时首页还没创建', '第二条提示'] : [])
     );
     const message = "Cannot read properties of undefined (reading 'route')";
     forwarder.error('service', 0, message, `TypeError: ${message}\n${frame('success', 'app.js', 7)}`);
@@ -71,7 +95,12 @@ describe('ConsoleForwarder', () => {
 
   it('参数很多时整条消息也有长度上限，不会超出开发服务器接收的大小', () => {
     const { forwarder, sent } = createForwarder();
-    forwarder.console('service', 0, 'warn', Array.from({ length: 100 }, () => '长'.repeat(1000)));
+    forwarder.console(
+      'service',
+      0,
+      'warn',
+      Array.from({ length: 100 }, () => '长'.repeat(1000))
+    );
     forwarder.error('service', 0, '错'.repeat(100000));
 
     expect(sent).toHaveLength(2);
