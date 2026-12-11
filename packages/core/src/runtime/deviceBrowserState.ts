@@ -27,8 +27,11 @@ export function installDeviceBrowserState(win: Window, store: KeyValueStore, ses
       }
     });
   };
-  Object.defineProperty(win, 'localStorage', { value: scoped('browser:local:'), configurable: true });
-  Object.defineProperty(win, 'sessionStorage', { value: scoped('browser:session:' + session + ':'), configurable: true });
+  // Game adapters copy their wx-backed storage onto GameGlobal in strict mode.
+  // Keep these slots writable; native wx storage retains the device-owned store
+  // captured during startup even after an adapter replaces the DOM facade.
+  Object.defineProperty(win, 'localStorage', { value: scoped('browser:local:'), writable: true, configurable: true });
+  Object.defineProperty(win, 'sessionStorage', { value: scoped('browser:session:' + session + ':'), writable: true, configurable: true });
   const cookieKey = 'browser:cookies';
   const read = () => {
     try {

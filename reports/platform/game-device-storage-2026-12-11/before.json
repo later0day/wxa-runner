@@ -1,0 +1,10 @@
+{
+  "phase": "failed",
+  "entryExecuted": false,
+  "draws": 0,
+  "errors": [
+    "TypeError: Cannot assign to read only property 'localStorage' of object '#<Window>'：    at 47../HTMLElement (app:///game.js:8149:31)",
+    "Error: TypeError: Cannot assign to read only property 'localStorage' of object '#<Window>'：    at 47../HTMLElement (app:///game.js:8149:31)：    at execute (app-runtime:///runtime/game.js:2433:44)"
+  ],
+  "localStorageWritable": false
+}

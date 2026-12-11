@@ -33,8 +33,8 @@ describe.skipIf(!e2eReady)('小游戏：官方 WAGame、真实 Canvas、分包�
         ],
         plugins: [{ alias: 'fixture', provider: 'wx0000000000000004', cached: true }]
       },
-      'game.js': `define('game.js',function(require,module,exports){globalThis.canvas=wx.createCanvas();const ctx=canvas.getContext('2d');ctx.fillStyle='rgb(255,0,0)';ctx.fillRect(0,0,20,20);globalThis.loadPart=()=>new Promise((resolve,reject)=>wx.loadSubpackage({name:'part',success(){resolve(require('part/value.js'))},fail:reject}));globalThis.loadSingle=()=>new Promise((resolve,reject)=>wx.loadSubpackage({name:'single',success(){resolve(globalThis.singleRuns)},fail:reject}));});require('game.js');`,
-      'part/game.js': `globalThis.partRuns=(globalThis.partRuns||0)+1;define('part/value.js',function(require,module,exports){module.exports=42});`,
+      'game.js': `var sharedGameChunkValue=41;define('game.js',function(require,module,exports){globalThis.canvas=wx.createCanvas();const ctx=canvas.getContext('2d');ctx.fillStyle='rgb(255,0,0)';ctx.fillRect(0,0,20,20);globalThis.loadPart=()=>new Promise((resolve,reject)=>wx.loadSubpackage({name:'part',success(){resolve(require('part/value.js'))},fail:reject}));globalThis.loadSingle=()=>new Promise((resolve,reject)=>wx.loadSubpackage({name:'single',success(){resolve(globalThis.singleRuns)},fail:reject}));});require('game.js');`,
+      'part/game.js': `globalThis.partRuns=(globalThis.partRuns||0)+1;define('part/value.js',function(require,module,exports){module.exports=sharedGameChunkValue+1});`,
       'single.js': 'globalThis.singleRuns=(globalThis.singleRuns||0)+1;',
       'broken/game.js': 'throw new Error("fixture broken game package");',
       'empty.wasm': Buffer.from('0061736d01000000', 'hex'),
@@ -94,6 +94,16 @@ describe.skipIf(!e2eReady)('小游戏：官方 WAGame、真实 Canvas、分包�
         sdk: (window as any).wx.version.version
       }))
     ).toMatchObject({ state: { entryExecuted: true, draws: 1, errors: [] }, pixel: [255, 0, 0, 255], sdk: '3.18.2' });
+  });
+  it('console.error 诊断保留显示，未抛异常时不误标游戏入口失败', async () => {
+    await page.evaluate(() => console.error('fixture telemetry configuration diagnostic'));
+    expect(await page.evaluate(() => (window as any).__wxa_game__)).toMatchObject({
+      phase: 'entry-executed',
+      errors: [],
+      diagnostics: ['fixture telemetry configuration diagnostic']
+    });
+    expect(await page.locator('aside').innerText()).toContain('小游戏运行日志');
+    expect(await page.locator('aside').innerText()).toContain('fixture telemetry configuration diagnostic');
   });
   it('浏览器指针映射到游戏逻辑尺寸，保留画布留白后的坐标', async () => {
     await page.evaluate(() =>

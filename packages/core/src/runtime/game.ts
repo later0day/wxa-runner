@@ -1,4 +1,5 @@
 import { prepareDeviceSession } from './deviceSession';
+import { createGameGlobal, gameScriptScope } from './gameGlobal';
 import { hookConsole } from './consoleHook';
 import { installTransportFallbacks } from './networkTransport';
 import { installTrafficPanel } from './host/ui/TrafficPanel';
@@ -46,6 +47,7 @@ const state = {
   loaded: [] as string[],
   errors: [] as string[],
   errorDetails: [] as string[],
+  diagnostics: [] as string[],
   missingApis: [] as string[],
   requests: [] as unknown[]
 };
@@ -62,10 +64,21 @@ function update() {
   state.requests = requests.list();
   panel.textContent = state.errors.length
     ? '小游戏加载异常\n' + state.errors.slice(-5).join('\n')
-    : state.phase === 'loading'
-      ? '正在加载小游戏…'
-      : `小游戏入口已执行 · 已加载 ${state.loaded.length} 个包 · 绘制 ${state.draws} 次`;
-  panel.hidden = state.draws > 0 && state.errors.length === 0 && !new URLSearchParams(location.search).has('diagnostics');
+    : state.diagnostics.length
+      ? '小游戏运行日志\n' + state.diagnostics.slice(-5).join('\n')
+      : state.phase === 'loading'
+        ? '正在加载小游戏…'
+        : `小游戏入口已执行 · 已加载 ${state.loaded.length} 个包 · 绘制 ${state.draws} 次`;
+  panel.hidden =
+    state.draws > 0 &&
+    state.errors.length === 0 &&
+    state.diagnostics.length === 0 &&
+    !new URLSearchParams(location.search).has('diagnostics');
+}
+function diagnostic(message: string) {
+  if (!state.diagnostics.includes(message)) state.diagnostics.push(message.slice(0, 1500));
+  if (state.diagnostics.length > 100) state.diagnostics.shift();
+  update();
 }
 function report(error: unknown) {
   const detail =
@@ -161,7 +174,7 @@ async function boot() {
       let code = readSync(appUrl('/' + file));
       const provider = /^__plugin__\/(wx[\da-f]{16})\/plugin\.js$/.exec(file)?.[1];
       if (provider) code = `{let pluginEnv=globalThis.__wxaGamePluginEnvs[${JSON.stringify(provider)}];\n${code}\n}`;
-      runGameScript(appUrl('/' + file), code);
+      runGameScript(appUrl('/' + file), gameScriptScope(code));
       if (scriptFailures > before) throw new Error(state.errors[state.errors.length - 1]);
       loaded.add(file);
       state.loaded = [...loaded];
@@ -350,7 +363,7 @@ async function boot() {
     log(text: string) {
       try {
         const row = JSON.parse(text);
-        if (row.level === 'error') report(row.logs?.join(' '));
+        if (row.level === 'error') diagnostic(row.logs?.join(' ') || '');
       } catch {
         /* Native logging payloads can differ across SDKs. */
       }
@@ -392,6 +405,7 @@ async function boot() {
   g.eval = nativeEval;
   g.WebAssembly = NativeWasm;
   if (!g.wx || typeof g.define !== 'function') throw new Error('WAGame 基础库未完成初始化');
+  g.GameGlobal = g.__wxaGameGlobal = createGameGlobal(g);
   installTransportFallbacks(g.wx, {
     mode: info.networkTransport,
     onSocketTraffic: detail => apis.invoke('reportSocketTraffic', detail, { api: 'reportSocketTraffic', from: 'service', webviewId: 0 }),
@@ -401,7 +415,9 @@ async function boot() {
   });
   g.wx.onError?.(report);
   hookConsole(['error'], (_level, args) =>
-    report(args.map(value => (value instanceof Error ? value.stack : typeof value === 'string' ? value : JSON.stringify(value))).join(' '))
+    diagnostic(
+      args.map(value => (value instanceof Error ? value.stack : typeof value === 'string' ? value : JSON.stringify(value))).join(' ')
+    )
   );
   state.phase = 'loading';
   if (g.getCloudSDKGlobalVar) runGameScript('/__baselib__/WACloud.js', readSync('/__baselib__/WACloud.js'));

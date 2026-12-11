@@ -1,0 +1,129 @@
+{
+  "passed": 26,
+  "failed": 0,
+  "skipped": 0,
+  "suites": [
+    {
+      "file": "tests/e2e/game.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": "导入的小游戏以 release 环境运行，未声明的展示版本保持未知",
+          "status": "passed"
+        },
+        {
+          "title": "官方 SDK 启动并画出红色像素，不用 App/Page 伪装",
+          "status": "passed"
+        },
+        {
+          "title": "console.error 诊断保留显示，未抛异常时不误标游戏入口失败",
+          "status": "passed"
+        },
+        {
+          "title": "浏览器指针映射到游戏逻辑尺寸，保留画布留白后的坐标",
+          "status": "passed"
+        },
+        {
+          "title": "插件收到调用方的 customEnv，隔离环境并保留 SDK 缓存",
+          "status": "passed"
+        },
+        {
+          "title": "下载的同源临时图片可被真实 Image 解码",
+          "status": "passed"
+        },
+        {
+          "title": "冷加载、重复加载和单文件分包由 SDK 执行一次",
+          "status": "passed"
+        },
+        {
+          "title": "无效包和执行异常明确失败，失败入口不加入已加载集合",
+          "status": "passed"
+        },
+        {
+          "title": "本地 WASM 和 Brotli WASM 使用真实浏览器编译器",
+          "status": "passed"
+        },
+        {
+          "title": "下载文件得到可读写的真实临时地址，失败不伪装成功",
+          "status": "passed"
+        },
+        {
+          "title": "引擎接管 DOM 后网络流量仍记录真实请求和响应",
+          "status": "passed"
+        },
+        {
+          "title": "文件持久读写、包内资源读取；登录经统一 code API 绑定当前 appid",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/e2e/gameDeviceStorage.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": "严格模式适配器可启动，两台同 appid 设备的存储和清理互不影响",
+          "status": "passed"
+        },
+        {
+          "title": "关闭重开恢复 wx 适配器数据，预览会话存储重新隔离",
+          "status": "passed"
+        },
+        {
+          "title": "服务重启和新浏览器上下文后，两台设备仍各自恢复数据",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/e2e/platform.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": "runs real UI operations in all six sections and creates a stopped device",
+          "status": "passed"
+        },
+        {
+          "title": "isolates same-app storage, files, SDK global storage, cookies, workers, wxid and UA",
+          "status": "passed"
+        },
+        {
+          "title": "saves before stop and survives reopening in a new browser context",
+          "status": "passed"
+        },
+        {
+          "title": "rejects an occupied preview, permits explicit takeover, and stops business execution after closing preview",
+          "status": "passed"
+        },
+        {
+          "title": "routes browser images, CSS, fonts, HTTP/HTTPS, upload bodies and media Range through each device proxy",
+          "status": "passed"
+        },
+        {
+          "title": "recovers confirmed state after a renderer crash and heartbeat expiry, then a server restart",
+          "status": "passed"
+        },
+        {
+          "title": "finishes CSV, package, proxy, settings and device maintenance using the UI",
+          "status": "passed"
+        },
+        {
+          "title": "keeps a live preview lease while synchronous business JS blocks the main thread beyond the disconnect timeout",
+          "status": "passed"
+        },
+        {
+          "title": "keeps the control lease when all six browser HTTP connections are occupied by long business requests",
+          "status": "passed"
+        },
+        {
+          "title": "confirms storage and closes preview while all business HTTP slots are still occupied",
+          "status": "passed"
+        },
+        {
+          "title": "imports captured JSON through the UI, explicitly binds it, and reads it through the actual SDK",
+          "status": "passed"
+        }
+      ]
+    }
+  ]
+}

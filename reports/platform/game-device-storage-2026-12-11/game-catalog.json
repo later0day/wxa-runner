@@ -1,0 +1,121 @@
+[
+  {
+    "checkedAt": "2026-12-11T06:00:33.703Z",
+    "deployed": false,
+    "appid": "wxd0e404d795ea6f80",
+    "name": "欢乐斗地主",
+    "version": "479",
+    "crashes": 0,
+    "pageErrors": [],
+    "runtime": {
+      "phase": "failed",
+      "entryExecuted": true,
+      "draws": 3114,
+      "loaded": [
+        "__plugin__/wxe5a48f1ed5f544b7/plugin.js",
+        "__plugin__/wxaed5ace05d92b218/plugin.js",
+        "__plugin__/wxa804f88ab7500362/plugin.js",
+        "__plugin__/wxda43d86614939198/plugin.js",
+        "game.js",
+        "src/MainCocos/game.js",
+        "src/GameBase/game.js"
+      ],
+      "errors": [
+        "MiniProgramError：Cannot set properties of undefined (setting 'width')",
+        "TypeError: Cannot read properties of undefined (reading 'uh')：    at Kdb (app:///src/GameBase/game.js:1166:118)"
+      ],
+      "diagnostics": [
+        "TypeError: Cannot set properties of undefined (setting 'width')\n    at window.continueLoadSelectMode (app:///src/MainCocos/game.js:2577:52)\n    at app:///src/MainCocos/game.js:2577:135\n    at g.z.wm.UJf (app:///src/MainCocos/game.js:554:265)\n    at app:///src/MainCocos/game.js:2575:426\n    at app:///src/MainCocos/game.js:615:87\n    at app:///src/MainCocos/game.js:122:153\n    at Function.<anonymous> (app:///game.js:6768:19)\n    at <setTimeout callback function>\n    at app-runtime:///baselib/WAGame.js:1:230992\n    at app-runtime:///baselib/WAGame.js:1:171346",
+        "TypeError: Cannot read properties of undefined (reading 'uh')\n    at Kdb (app:///src/GameBase/game.js:1166:118)\n    at W$.onSwitchInCocos (app:///src/GameBase/game.js:2503:220)\n    at app:///game.js:607:367"
+      ],
+      "missingApis": [],
+      "localStorageWritable": true
+    },
+    "storageAssignmentFailure": false,
+    "startupPassed": false
+  },
+  {
+    "checkedAt": "2026-12-11T06:00:43.018Z",
+    "deployed": false,
+    "appid": "wx7437b500a81a396e",
+    "name": "王者荣耀小游戏",
+    "version": "51",
+    "crashes": 0,
+    "pageErrors": [],
+    "runtime": {
+      "phase": "entry-executed",
+      "entryExecuted": true,
+      "draws": 0,
+      "loaded": [
+        "__plugin__/wxe5a48f1ed5f544b7/plugin.js",
+        "__plugin__/wxa804f88ab7500362/plugin.js",
+        "game.js"
+      ],
+      "errors": [],
+      "diagnostics": [],
+      "missingApis": [
+        "setReportGameExtraInfo",
+        "showShareTimelineMenu",
+        "showModal"
+      ],
+      "localStorageWritable": true
+    },
+    "storageAssignmentFailure": false,
+    "startupPassed": false
+  },
+  {
+    "checkedAt": "2026-12-11T06:00:51.884Z",
+    "deployed": false,
+    "appid": "wx141bfb9b73c970a9",
+    "name": "羊了个羊",
+    "version": "519",
+    "crashes": 0,
+    "pageErrors": [],
+    "runtime": {
+      "phase": "entry-executed",
+      "entryExecuted": true,
+      "draws": 928,
+      "loaded": [
+        "__plugin__/wx7095f7fa398a2f30/plugin.js",
+        "game.js",
+        "subpackages/script-bundle/game.js"
+      ],
+      "errors": [],
+      "diagnostics": [],
+      "missingApis": [],
+      "localStorageWritable": true
+    },
+    "storageAssignmentFailure": false,
+    "startupPassed": true
+  },
+  {
+    "checkedAt": "2026-12-11T06:01:01.079Z",
+    "deployed": false,
+    "appid": "wx09a75a3a7bb79b59",
+    "name": "寻道大千",
+    "version": "270",
+    "crashes": 0,
+    "pageErrors": [],
+    "runtime": {
+      "phase": "entry-executed",
+      "entryExecuted": true,
+      "draws": 2376,
+      "loaded": [
+        "__plugin__/wxaed5ace05d92b218/plugin.js",
+        "game.js",
+        "subpackages/script/game.js"
+      ],
+      "errors": [],
+      "diagnostics": [
+        "[minigamefe KeyValueReporter]: 未传入上报函数。"
+      ],
+      "missingApis": [
+        "showShareTimelineMenu",
+        "listenDownloadTaskStateChange"
+      ],
+      "localStorageWritable": true
+    },
+    "storageAssignmentFailure": false,
+    "startupPassed": true
+  }
+]

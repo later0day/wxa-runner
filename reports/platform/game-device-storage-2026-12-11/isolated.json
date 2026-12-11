@@ -1,0 +1,31 @@
+[
+  {
+    "checkedAt": "2026-12-11T05:58:02.073Z",
+    "appid": "wx09a75a3a7bb79b59",
+    "name": "寻道大千",
+    "version": "270",
+    "crashes": 0,
+    "pageErrors": [],
+    "runtime": {
+      "phase": "entry-executed",
+      "entryExecuted": true,
+      "draws": 2334,
+      "loaded": [
+        "__plugin__/wxaed5ace05d92b218/plugin.js",
+        "game.js",
+        "subpackages/script/game.js"
+      ],
+      "errors": [],
+      "diagnostics": [
+        "[minigamefe KeyValueReporter]: 未传入上报函数。"
+      ],
+      "missingApis": [
+        "showShareTimelineMenu",
+        "listenDownloadTaskStateChange"
+      ],
+      "localStorageWritable": true
+    },
+    "storageAssignmentFailure": false,
+    "startupPassed": true
+  }
+]
