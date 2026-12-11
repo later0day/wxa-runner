@@ -1,0 +1,1719 @@
+{
+  "checkedAt": "2026-12-11T04:19:13.463Z",
+  "baseLibVersion": "3.18.2",
+  "applicationsAttempted": 39,
+  "kinds": {
+    "miniprogram": 35,
+    "minigame": 4
+  },
+  "observationMs": 10000,
+  "completedStartupObservation": 38,
+  "incomplete": [
+    {
+      "appid": "wxd0e404d795ea6f80",
+      "name": "欢乐斗地主",
+      "reason": "Game adapter assigned an object to browser location and navigated to /[object Object]; later paths remain unobserved"
+    }
+  ],
+  "requestsChecked": 2554,
+  "namedScriptsObserved": 1144,
+  "naturalStacksObserved": 9,
+  "payloadFindings": [],
+  "stackFindings": [],
+  "physicalScriptSourcesAfterFix": [],
+  "businessFunctionalityPassed": false,
+  "notes": [
+    "No-leak-observed only covers startup observation, not complete business paths or encrypted diagnostics.",
+    "One game navigated away before observation completed; other game compatibility failures remain failures.",
+    "Unrelated apps use a reference fingerprint with fresh identities; saved state is copied only for the same original app.",
+    "External-original and sw-resource count the two observed legs of the same resource; these are request events, not unique business operations.",
+    "The final file error-message hardening was additionally verified by focused unit and browser file/media regressions; the 39-app resource observation was not repeated after that final message-only change."
+  ],
+  "results": [
+    {
+      "appid": "wxfb796f037077edb6",
+      "name": "拍机堂",
+      "version": "35",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:11:52.887Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 14,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 0,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {},
+      "executedScriptCount": 24,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/home/index",
+        "loadedPackages": [
+          "app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wxece3a9a4c82f58c9",
+      "name": "淘宝闪购",
+      "version": "841",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:12:03.367Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 21,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 9,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 1,
+        "sw-resource": 4,
+        "external-original": 4
+      },
+      "executedScriptCount": 37,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}"
+        ],
+        "currentPage": "pages/index/index",
+        "loadedPackages": [
+          "app-service.js",
+          "elecheck/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wxeb5d1f826d7998df",
+      "name": "什么值得买",
+      "version": "215",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:12:14.398Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 18,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 86,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 10,
+        "sw-resource": 38,
+        "external-original": 38
+      },
+      "executedScriptCount": 34,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/index/index",
+        "loadedPackages": [
+          "app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wxe9714e742209d35f",
+      "name": "唯品会",
+      "version": "1418",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:12:25.072Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 31,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 158,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 42,
+        "sw-resource": 58,
+        "external-original": 58
+      },
+      "executedScriptCount": 41,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/index/index",
+        "loadedPackages": [
+          "app-service.js",
+          "vipshop/asyncSub/mqtt/app-service.js",
+          "vipshop/asyncSub/smartMate/app-service.js",
+          "vipshop/asyncSub/qqmap/app-service.js",
+          "vipshop/debugger/app-service.js",
+          "vipshop/asyncSub/package/app-service.js",
+          "vipshop/asynPackage/app-service.js",
+          "vipshop/asyncSub/homepage/app-service.js",
+          "vipshop/asyncSub/zhuque/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wxe417c6951d540ef0",
+      "name": "京东金融/京东白条分期",
+      "version": "136",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:12:36.286Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 15,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 8,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 6,
+        "external-original": 1,
+        "sw-resource": 1
+      },
+      "executedScriptCount": 25,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/index/index",
+        "loadedPackages": [
+          "app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wxdead13c0d49270a4",
+      "name": "快乐猴",
+      "version": "99",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:12:46.880Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 16,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 49,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 25,
+        "sw-resource": 12,
+        "external-original": 12
+      },
+      "executedScriptCount": 26,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/index/index",
+        "loadedPackages": [
+          "app-service.js",
+          "pages/trade/app-service.js",
+          "pages/user/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "name": "美团",
+      "version": "1599",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:12:57.517Z",
+      "sharedProxy": false,
+      "existingIdentity": true,
+      "scriptResponses": 29,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 70,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 3,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 20,
+        "sw-resource": 25,
+        "external-original": 25
+      },
+      "executedScriptCount": 41,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [
+          "{\"message\":\"Cannot read properties of undefined (reading 'openId')\",\"stack\":\"TypeError: Cannot read properties of undefined (reading 'openId')\\n    at app:///app-service.js:2674:2168\"}",
+          "{\"message\":\"Cannot read properties of undefined (reading 'openId')\",\"stack\":\"TypeError: Cannot read properties of undefined (reading 'openId')\\n    at app:///app-service.js:2674:2168\"}",
+          "{\"message\":\"Cannot read properties of undefined (reading 'openId')\",\"stack\":\"TypeError: Cannot read properties of undefined (reading 'openId')\\n    at app:///app-service.js:2674:2168\"}"
+        ],
+        "currentPage": "index/pages/mt/mt",
+        "loadedPackages": [
+          "app-service.js",
+          "async-common/app-service.js",
+          "promotion-h5/app-service.js",
+          "mtpt-async/app-service.js",
+          "waimai-mt/app-service.js",
+          "waimai-mt-sub-4/app-service.js",
+          "waimai-mt-sub-7/app-service.js",
+          "waimai-mt-sub-6/app-service.js",
+          "waimai-mt-sub-13/app-service.js",
+          "food/app-service.js",
+          "waimai-mt-sub-9/app-service.js",
+          "food2/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wxd0e404d795ea6f80",
+      "name": "欢乐斗地主",
+      "version": "479",
+      "kind": "minigame",
+      "checkedAt": "2026-12-11T04:13:13.357Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 1,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 0,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {},
+      "executedScriptCount": 1,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "loadedPackages": [],
+        "game": null
+      },
+      "startupObservation": "runtime-not-ready",
+      "status": "incomplete",
+      "failureReason": "Game adapter assigned an object to browser location and navigated to /[object Object]; later paths remain unobserved",
+      "navigationStack": {
+        "callFrames": [
+          {
+            "functionName": "gb",
+            "scriptId": "20",
+            "url": "app:///game.js",
+            "lineNumber": 3770,
+            "columnNumber": 344
+          },
+          {
+            "functionName": "b..build-cache/src/adapter/meta/index.js",
+            "scriptId": "20",
+            "url": "app:///game.js",
+            "lineNumber": 3814,
+            "columnNumber": 238
+          },
+          {
+            "functionName": "b..build-cache/src/adapter/meta/index.js",
+            "scriptId": "20",
+            "url": "app:///game.js",
+            "lineNumber": 3739,
+            "columnNumber": 111
+          },
+          {
+            "functionName": "",
+            "scriptId": "20",
+            "url": "app:///game.js",
+            "lineNumber": 3814,
+            "columnNumber": 261
+          },
+          {
+            "functionName": "",
+            "scriptId": "20",
+            "url": "app:///game.js",
+            "lineNumber": 3814,
+            "columnNumber": 265
+          },
+          {
+            "functionName": "",
+            "scriptId": "20",
+            "url": "app:///game.js",
+            "lineNumber": 3814,
+            "columnNumber": 270
+          },
+          {
+            "functionName": "p",
+            "scriptId": "7",
+            "url": "app-runtime:///baselib/WAGame.js",
+            "lineNumber": 0,
+            "columnNumber": 230548
+          },
+          {
+            "functionName": "d",
+            "scriptId": "7",
+            "url": "app-runtime:///baselib/WAGame.js",
+            "lineNumber": 0,
+            "columnNumber": 152065
+          },
+          {
+            "functionName": "",
+            "scriptId": "7",
+            "url": "app-runtime:///baselib/WAGame.js",
+            "lineNumber": 0,
+            "columnNumber": 157617
+          },
+          {
+            "functionName": "runWith",
+            "scriptId": "7",
+            "url": "app-runtime:///baselib/WAGame.js",
+            "lineNumber": 0,
+            "columnNumber": 156286
+          },
+          {
+            "functionName": "R",
+            "scriptId": "7",
+            "url": "app-runtime:///baselib/WAGame.js",
+            "lineNumber": 0,
+            "columnNumber": 157599
+          },
+          {
+            "functionName": "r",
+            "scriptId": "7",
+            "url": "app-runtime:///baselib/WAGame.js",
+            "lineNumber": 0,
+            "columnNumber": 155511
+          },
+          {
+            "functionName": "",
+            "scriptId": "20",
+            "url": "app:///game.js",
+            "lineNumber": 12284,
+            "columnNumber": 0
+          },
+          {
+            "functionName": "p",
+            "scriptId": "7",
+            "url": "app-runtime:///baselib/WAGame.js",
+            "lineNumber": 0,
+            "columnNumber": 230548
+          },
+          {
+            "functionName": "d",
+            "scriptId": "7",
+            "url": "app-runtime:///baselib/WAGame.js",
+            "lineNumber": 0,
+            "columnNumber": 152065
+          },
+          {
+            "functionName": "",
+            "scriptId": "7",
+            "url": "app-runtime:///baselib/WAGame.js",
+            "lineNumber": 0,
+            "columnNumber": 157617
+          },
+          {
+            "functionName": "runWith",
+            "scriptId": "7",
+            "url": "app-runtime:///baselib/WAGame.js",
+            "lineNumber": 0,
+            "columnNumber": 156286
+          },
+          {
+            "functionName": "R",
+            "scriptId": "7",
+            "url": "app-runtime:///baselib/WAGame.js",
+            "lineNumber": 0,
+            "columnNumber": 157599
+          },
+          {
+            "functionName": "",
+            "scriptId": "20",
+            "url": "app:///game.js",
+            "lineNumber": 12373,
+            "columnNumber": 9
+          },
+          {
+            "functionName": "runGameScript",
+            "scriptId": "4",
+            "url": "app-runtime:///runtime/game.js",
+            "lineNumber": 2301,
+            "columnNumber": 4
+          },
+          {
+            "functionName": "execute",
+            "scriptId": "4",
+            "url": "app-runtime:///runtime/game.js",
+            "lineNumber": 2408,
+            "columnNumber": 8
+          },
+          {
+            "functionName": "boot",
+            "scriptId": "4",
+            "url": "app-runtime:///runtime/game.js",
+            "lineNumber": 2652,
+            "columnNumber": 4
+          }
+        ]
+      }
+    },
+    {
+      "appid": "wxca1fe42a16552094",
+      "name": "京喜（京喜自营）",
+      "version": "799",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:13:23.667Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 24,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 21,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 17,
+        "external-original": 2,
+        "sw-resource": 2
+      },
+      "executedScriptCount": 41,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}",
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}",
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"11\"}"
+        ],
+        "currentPage": "pages/privacy/confirm_agreement/index",
+        "loadedPackages": [
+          "app-service.js",
+          "pages/privacy/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wxc9cf7c95499ee604",
+      "name": "永辉生活+",
+      "version": "887",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:13:34.369Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 25,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 117,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 27,
+        "sw-resource": 45,
+        "external-original": 45
+      },
+      "executedScriptCount": 35,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [
+          "{\"kind\":\"service\",\"webviewId\":0,\"api\":\"getBluetoothDevices\",\"message\":\"wx.getBluetoothDevices 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock\"}",
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}"
+        ],
+        "currentPage": "pages/scanbuyhome/index",
+        "loadedPackages": [
+          "app-service.js",
+          "commonPackage/app-service.js",
+          "miniCartsPackage/app-service.js",
+          "asyncPackage/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wxc341b03f979e49ad",
+      "name": "美团闪购",
+      "version": "440",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:13:45.369Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 14,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 61,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 49,
+        "sw-resource": 6,
+        "external-original": 6
+      },
+      "executedScriptCount": 24,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"getLocation:fail location not configured; configure device coordinates or setup mock\"}"
+        ],
+        "currentPage": "pages/index/index",
+        "loadedPackages": [
+          "app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wxb8c24a764d1e1e6d",
+      "name": "七鲜超市",
+      "version": "713",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:13:56.495Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 21,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 29,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 15,
+        "external-original": 7,
+        "sw-resource": 7
+      },
+      "executedScriptCount": 31,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}",
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}",
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}",
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}"
+        ],
+        "currentPage": "pages/index/index",
+        "loadedPackages": [
+          "app-service.js",
+          "async-lib/app-service.js",
+          "pages/jdwebm/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx9df7443125e6f01a",
+      "name": "转转",
+      "version": "1391",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:14:07.192Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 19,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 159,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 43,
+        "sw-resource": 58,
+        "external-original": 58
+      },
+      "executedScriptCount": 29,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/index/home",
+        "loadedPackages": [
+          "app-service.js",
+          "subPages/other/app-service.js",
+          "subPages/list/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx9882f2a891880616",
+      "name": "闲鱼",
+      "version": "86",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:14:18.089Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 20,
+      "scriptsWithoutVirtualSource": [
+        "/__devices__/<device>/session/<lease>/__wxa__/proxy/https/log.mmstat.com/eg.js"
+      ],
+      "errors": [],
+      "payloadsChecked": 80,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 34,
+        "external-original": 23,
+        "sw-resource": 23
+      },
+      "executedScriptCount": 29,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}"
+        ],
+        "currentPage": "pages/home/index",
+        "loadedPackages": [
+          "app-service.js",
+          "sub-package-lib/app-service.js",
+          "sub-package-comp/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx964d834db5f50879",
+      "name": "京东健康",
+      "version": "139",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:14:28.815Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 20,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 29,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 17,
+        "sw-resource": 6,
+        "external-original": 6
+      },
+      "executedScriptCount": 37,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/im/index",
+        "loadedPackages": [
+          "app-service.js",
+          "pages/im/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx92916b3adca84096",
+      "name": "小象超市",
+      "version": "704",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:14:39.507Z",
+      "sharedProxy": false,
+      "existingIdentity": true,
+      "scriptResponses": 21,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 57,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 33,
+        "sw-resource": 12,
+        "external-original": 12
+      },
+      "executedScriptCount": 31,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/index/index",
+        "loadedPackages": [
+          "app-service.js",
+          "asyncPackages/coldStartupSecond/app-service.js",
+          "asyncMPE/app-service.js",
+          "asyncPackages/hotStartup/app-service.js",
+          "asyncPackages/coldStartup/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "name": "京东",
+      "version": "900",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:14:53.236Z",
+      "sharedProxy": true,
+      "existingIdentity": true,
+      "scriptResponses": 32,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 41,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 37,
+        "sw-resource": 2,
+        "external-original": 2
+      },
+      "executedScriptCount": 42,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/index/index",
+        "loadedPackages": [
+          "pages/union/app-service.js",
+          "app-service.js",
+          "pages/common-js-lib/app-service.js",
+          "pages/jdwebm/app-service.js",
+          "pages/hourly_lbs/app-service.js",
+          "pages/common-components-2/app-service.js",
+          "pages/common-components/app-service.js",
+          "pages/index/pages/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx7e490492b4c23e98",
+      "name": "爱回收",
+      "version": "1109",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:15:12.282Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 16,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 111,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 21,
+        "sw-resource": 45,
+        "external-original": 45
+      },
+      "executedScriptCount": 26,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}",
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}",
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}"
+        ],
+        "currentPage": "pages/index/index",
+        "loadedPackages": [
+          "app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx7bb576902363f4ff",
+      "name": "当当购物",
+      "version": "1039",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:15:23.039Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 15,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 494,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "sw-resource": 233,
+        "external-original": 233,
+        "wx-proxy": 28
+      },
+      "executedScriptCount": 25,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/index/index",
+        "loadedPackages": [
+          "app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx79d6f2cfc2e818dc",
+      "name": "天猫优品",
+      "version": "394",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:15:33.844Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 14,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 65,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 61,
+        "external-original": 2,
+        "sw-resource": 2
+      },
+      "executedScriptCount": 24,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/index/index",
+        "loadedPackages": [
+          "app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx799d4d93a341b368",
+      "name": "去哪儿",
+      "version": "3064",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:15:44.425Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 16,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 55,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 15,
+        "sw-resource": 20,
+        "external-original": 20
+      },
+      "executedScriptCount": 26,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/platform/indexWx/index",
+        "loadedPackages": [
+          "app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx7437b500a81a396e",
+      "name": "王者荣耀小游戏",
+      "version": "51",
+      "kind": "minigame",
+      "checkedAt": "2026-12-11T04:15:55.249Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 5,
+      "scriptsWithoutVirtualSource": [
+        "/__devices__/<device>/session/<lease>/__baselib__/WAGame.js",
+        "/__devices__/<device>/session/<lease>/__baselib__/WACloud.js",
+        "/__devices__/<device>/session/<lease>/__plugin__/wxe5a48f1ed5f544b7/plugin.js",
+        "/__devices__/<device>/session/<lease>/__plugin__/wxa804f88ab7500362/plugin.js"
+      ],
+      "errors": [],
+      "payloadsChecked": 0,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 2,
+      "socketFrames": 0,
+      "requestChannels": {},
+      "executedScriptCount": 6,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [
+          "{\"message\":\"此AppID未开通高性能模式\\n请前往mp后台-能力地图-开发提效包-高性能模式开通\\n可大幅提升游戏运行性能\"}",
+          "{\"message\":\"TypeError: Cannot set property document of #<Window> which has only a getter\\n    at app:///game.js:376:1306\\n    at Object.<anonymous> (app:///game.js:376:1365)\\n    at n (app:///game.js:376:257)\\n    at app:///game.js:376:328\\n    at app:///game.js:376:333\\n    at <require(weapp-adapter.js)>\\n    at d (app-runtime:///baselib/WAGame.js:1:152066)\\n    at app-runtime:///baselib/WAGame.js:1:157618\\n    at Object.runWith (app-runtime:///baselib/WAGame.js:1:156287)\\n    at R (app-runtime:///baselib/WAGame.js:1:157600)\"}",
+          "{\"message\":\"Error: TypeError: Cannot set property document of #<Window> which has only a getter：    at app:///game.js:376:1306\\n    at execute (app-runtime:///runtime/game.js:2410:44)\\n    at boot (app-runtime:///runtime/game.js:2653:5)\"}"
+        ],
+        "loadedPackages": [],
+        "game": {
+          "phase": "failed",
+          "entryExecuted": false,
+          "draws": 0,
+          "loaded": [
+            "__plugin__/wxe5a48f1ed5f544b7/plugin.js",
+            "__plugin__/wxa804f88ab7500362/plugin.js"
+          ],
+          "missingApis": [
+            "setReportGameExtraInfo"
+          ]
+        }
+      },
+      "startupObservation": "game-failed",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx73247c7819d61796",
+      "name": "京东快递",
+      "version": "971",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:16:05.651Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 21,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 64,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 14,
+        "external-original": 25,
+        "sw-resource": 25
+      },
+      "executedScriptCount": 38,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}",
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}"
+        ],
+        "currentPage": "packageSub/firstAgree/firstAgree",
+        "loadedPackages": [
+          "app-service.js",
+          "packageSub/async-lib/sgm-mp/app-service.js",
+          "packageSub/firstAgree/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx681b1e78da02dd16",
+      "name": "苏宁易购",
+      "version": "457",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:16:16.523Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 22,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 111,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 21,
+        "sw-resource": 45,
+        "external-original": 45
+      },
+      "executedScriptCount": 39,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}"
+        ],
+        "currentPage": "packageDream/pages/private/private",
+        "loadedPackages": [
+          "app-service.js",
+          "packageDream/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx5a686db3cd9dd459",
+      "name": "京东电器/京东MALL",
+      "version": "716",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:16:27.262Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 19,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 15,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 9,
+        "external-original": 3,
+        "sw-resource": 3
+      },
+      "executedScriptCount": 29,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}"
+        ],
+        "currentPage": "container/home/index",
+        "loadedPackages": [
+          "app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx55996449c48dd8c7",
+      "name": "永旺(永旺到家)",
+      "version": "284",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:16:37.950Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 20,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 9,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 5,
+        "external-original": 2,
+        "sw-resource": 2
+      },
+      "executedScriptCount": 30,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "home/pages/flash/flash",
+        "loadedPackages": [
+          "app-service.js",
+          "utilsJs/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx4a0a73ec028e47d7",
+      "name": "王者荣耀",
+      "version": "242",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:16:48.821Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 17,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 27,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 19,
+        "sw-resource": 4,
+        "external-original": 4
+      },
+      "executedScriptCount": 27,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/main/main",
+        "loadedPackages": [
+          "app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx404dde55fb12df78",
+      "name": "绿泡泡短剧",
+      "version": "125",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:16:59.303Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 17,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 0,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {},
+      "executedScriptCount": 27,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/index/index",
+        "loadedPackages": [
+          "app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx3d9d33ba02136837",
+      "name": "锅圈商城",
+      "version": "503",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:17:09.765Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 20,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 10,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 4,
+        "external-original": 3,
+        "sw-resource": 3
+      },
+      "executedScriptCount": 36,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/licenseAgreement/index",
+        "loadedPackages": [
+          "app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx3c12cdd0ae8b1a7b",
+      "name": "得物App",
+      "version": "602",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:17:20.746Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 20,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 51,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 9,
+        "sw-resource": 21,
+        "external-original": 21
+      },
+      "executedScriptCount": 36,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/index/index",
+        "loadedPackages": [
+          "app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx336dcaf6a1ecf632",
+      "name": "同程旅行",
+      "version": "965",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:17:31.656Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 36,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 88,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 14,
+        "external-original": 37,
+        "sw-resource": 37
+      },
+      "executedScriptCount": 44,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "page/home/index/index",
+        "loadedPackages": [
+          "app-service.js",
+          "page/home/subPackages/finger/app-service.js",
+          "page/home/subPackages/mall/app-service.js",
+          "page/home/ordernew/app-service.js",
+          "page/home/my/app-service.js",
+          "page/home/mallstore/app-service.js",
+          "page/pubBusiness/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "name": "拼多多",
+      "version": "1878",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:17:42.844Z",
+      "sharedProxy": false,
+      "existingIdentity": true,
+      "scriptResponses": 15,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 74,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 19,
+      "requestChannels": {
+        "wx-proxy": 42,
+        "sw-resource": 16,
+        "external-original": 16
+      },
+      "executedScriptCount": 25,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/index/index",
+        "loadedPackages": [
+          "app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx2672757b4553d5d7",
+      "name": "快团团",
+      "version": "2731",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:17:58.896Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 17,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 30,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 12,
+        "sw-resource": 9,
+        "external-original": 9
+      },
+      "executedScriptCount": 27,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "packageMain/pages/index/index",
+        "loadedPackages": [
+          "app-service.js",
+          "mainAsy/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx1e113254eda17715",
+      "name": "叮咚买菜",
+      "version": "868",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:18:09.755Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 24,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 144,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 30,
+        "sw-resource": 57,
+        "external-original": 57
+      },
+      "executedScriptCount": 34,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}",
+          "{\"kind\":\"service\",\"webviewId\":0,\"message\":\"[object Object]\"}"
+        ],
+        "currentPage": "pages/mainPackage/home/home",
+        "loadedPackages": [
+          "app-service.js",
+          "pages/AsyncTabBarMinePage/app-service.js",
+          "pages/asyncComponentsPages/app-service.js",
+          "pages/AsyncPagesHome/app-service.js",
+          "pages/asyncPagesProductComp/app-service.js",
+          "pages/asyncGuessULike/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx16c83f8f6cc85e69",
+      "name": "微盟（官网）",
+      "version": "48",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:18:20.683Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 19,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 5,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 5
+      },
+      "executedScriptCount": 36,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "website/index",
+        "loadedPackages": [
+          "app-service.js",
+          "website/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx141bfb9b73c970a9",
+      "name": "羊了个羊",
+      "version": "519",
+      "kind": "minigame",
+      "checkedAt": "2026-12-11T04:18:31.086Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 4,
+      "scriptsWithoutVirtualSource": [
+        "/__devices__/<device>/session/<lease>/__baselib__/WAGame.js",
+        "/__devices__/<device>/session/<lease>/__baselib__/WACloud.js",
+        "/__devices__/<device>/session/<lease>/__plugin__/wx7095f7fa398a2f30/plugin.js"
+      ],
+      "errors": [],
+      "payloadsChecked": 0,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 2,
+      "socketFrames": 0,
+      "requestChannels": {},
+      "executedScriptCount": 5,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [
+          "{\"message\":\"TypeError: Cannot assign to read only property 'localStorage' of object '#<Window>'\\n    at app:///game.js:3757:31\\n    at 46../HTMLElement (app:///game.js:3760:6)\\n    at c (app:///game.js:111:18)\\n    at app:///game.js:112:16\\n    at Object.init (app:///game.js:2145:9)\\n    at app:///game.js:14935:17\\n    at <require(game.js)>\\n    at d (app-runtime:///baselib/WAGame.js:1:152066)\\n    at app-runtime:///baselib/WAGame.js:1:157618\\n    at Object.runWith (app-runtime:///baselib/WAGame.js:1:156287)\"}",
+          "{\"message\":\"Error: TypeError: Cannot assign to read only property 'localStorage' of object '#<Window>'：    at app:///game.js:3757:31\\n    at execute (app-runtime:///runtime/game.js:2421:44)\\n    at boot (app-runtime:///runtime/game.js:2664:5)\"}"
+        ],
+        "loadedPackages": [],
+        "game": {
+          "phase": "failed",
+          "entryExecuted": false,
+          "draws": 0,
+          "loaded": [
+            "__plugin__/wx7095f7fa398a2f30/plugin.js"
+          ],
+          "missingApis": []
+        }
+      },
+      "startupObservation": "game-failed",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx122ef876a7132eb4",
+      "name": "朴朴超市",
+      "version": "836",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:18:41.413Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 26,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 105,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "sw-resource": 52,
+        "external-original": 52,
+        "wx-proxy": 1
+      },
+      "executedScriptCount": 44,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [
+          "{\"kind\":\"service\",\"webviewId\":0,\"api\":\"getSkylineInfoSync\",\"message\":\"wx.getSkylineInfoSync 尚未实现，返回了默认成功。可以用 mock 覆盖，启动阶段就调用的要在 setup 里 mock\"}"
+        ],
+        "currentPage": "pages/redirect/index",
+        "loadedPackages": [
+          "app-service.js",
+          "pages/app-service.js",
+          "resources/a/app-service.js",
+          "resources/d/app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx0e6ed4f51db9d078",
+      "name": "携程",
+      "version": "1080",
+      "kind": "miniprogram",
+      "checkedAt": "2026-12-11T04:18:52.188Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 17,
+      "scriptsWithoutVirtualSource": [],
+      "errors": [],
+      "payloadsChecked": 122,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 0,
+      "socketFrames": 0,
+      "requestChannels": {
+        "wx-proxy": 14,
+        "sw-resource": 54,
+        "external-original": 54
+      },
+      "executedScriptCount": 27,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [],
+        "currentPage": "pages/home/homepage",
+        "loadedPackages": [
+          "app-service.js"
+        ],
+        "game": null
+      },
+      "startupObservation": "page-created",
+      "status": "no-leak-observed"
+    },
+    {
+      "appid": "wx09a75a3a7bb79b59",
+      "name": "寻道大千",
+      "version": "270",
+      "kind": "minigame",
+      "checkedAt": "2026-12-11T04:19:03.171Z",
+      "sharedProxy": true,
+      "existingIdentity": false,
+      "scriptResponses": 4,
+      "scriptsWithoutVirtualSource": [
+        "/__devices__/<device>/session/<lease>/__baselib__/WAGame.js",
+        "/__devices__/<device>/session/<lease>/__baselib__/WACloud.js",
+        "/__devices__/<device>/session/<lease>/__plugin__/wxaed5ace05d92b218/plugin.js"
+      ],
+      "errors": [],
+      "payloadsChecked": 0,
+      "payloadFindings": [],
+      "stackFindings": [],
+      "crashes": 0,
+      "observedStacks": 2,
+      "socketFrames": 0,
+      "requestChannels": {},
+      "executedScriptCount": 5,
+      "executedPlatformSources": [],
+      "navigationStatus": 200,
+      "runtime": {
+        "errors": [
+          "{\"message\":\"TypeError: Cannot assign to read only property 'localStorage' of object '#<Window>'\\n    at 47../HTMLElement (app:///game.js:8149:31)\\n    at c (app:///game.js:4439:18)\\n    at app:///game.js:4440:16\\n    at Object.init (app:///game.js:6627:9)\\n    at app:///game.js:18401:17\\n    at <require(game.js)>\\n    at d (app-runtime:///baselib/WAGame.js:1:152066)\\n    at app-runtime:///baselib/WAGame.js:1:157618\\n    at Object.runWith (app-runtime:///baselib/WAGame.js:1:156287)\\n    at R (app-runtime:///baselib/WAGame.js:1:157600)\"}",
+          "{\"message\":\"Error: TypeError: Cannot assign to read only property 'localStorage' of object '#<Window>'：    at 47../HTMLElement (app:///game.js:8149:31)\\n    at execute (app-runtime:///runtime/game.js:2421:44)\\n    at boot (app-runtime:///runtime/game.js:2664:5)\"}"
+        ],
+        "loadedPackages": [],
+        "game": {
+          "phase": "failed",
+          "entryExecuted": false,
+          "draws": 0,
+          "loaded": [
+            "__plugin__/wxaed5ace05d92b218/plugin.js"
+          ],
+          "missingApis": []
+        }
+      },
+      "startupObservation": "game-failed",
+      "status": "no-leak-observed"
+    }
+  ],
+  "requestChannels": {
+    "wx-proxy": 700,
+    "sw-resource": 927,
+    "external-original": 927
+  },
+  "socketFrames": 19
+}

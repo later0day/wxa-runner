@@ -1,0 +1,11 @@
+{
+  "application": "同程旅行",
+  "appid": "wx336dcaf6a1ecf632",
+  "type": "executable-source-address-risk",
+  "beforeSources": [
+    "http://localhost:45535/__devices__/<device>/session/<lease>/__wxa__/setup.js"
+  ],
+  "repair": "Label the independently served setup module with app-runtime:///setup.js",
+  "afterSources": [],
+  "originalAppReplayPassed": true
+}

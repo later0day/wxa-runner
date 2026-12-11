@@ -1,3 +1,4 @@
+import { scriptSourceUrl } from '../scriptSource';
 import { appUrl } from '../appUrl';
 /**
  * 热更新：不刷新宿主，应用样式、模板和页面逻辑的改动，保留页面状态（哪些改动能热更新见 server/hmr.ts）
@@ -249,6 +250,6 @@ function runScript(win: any, code: string) {
 
 async function fetchText(url: string): Promise<string> {
   const response = await fetch(url);
-  if (!response.ok) throw new Error(`${url} ${response.status}`);
+  if (!response.ok) throw new Error(`${scriptSourceUrl(url)} ${response.status}`);
   return response.text();
 }

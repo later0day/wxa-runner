@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-11T04:25:44.166Z",
+  "httpStatus": 200,
+  "managementUIVisible": true,
+  "deviceCount": 4,
+  "proxyCount": 10,
+  "selectableProxyCount": 10,
+  "existingBoundProxyCount": 4,
+  "allBoundProxiesSelectable": true,
+  "reuseLabelsPresent": true,
+  "configurationPreserved": true,
+  "configurationHash": "238f1b75254c7754b54b663a738f1abe0763d8e428eaf5c61641a93e5358b543",
+  "devices": [
+    {
+      "appid": "wx92916b3adca84096",
+      "state": "stopped"
+    },
+    {
+      "appid": "wxde8ac0a21135c07d",
+      "state": "stopped"
+    },
+    {
+      "appid": "wx32540bd863b27570",
+      "state": "stopped",
+      "networkTransport": "http-ws-proxy"
+    },
+    {
+      "appid": "wx91d27dbf599dff74",
+      "state": "stopped"
+    }
+  ],
+  "finalBuildRunning": true,
+  "deployedOriginalApp": "美团1599",
+  "directHostApiFileFailure": {
+    "errMsg": "getImageInfo:fail file not exist app-runtime:///tmp/privacy-missing.png"
+  },
+  "deployedNativeFileDiagnosticPrivate": true,
+  "originalAppSdkCallbackProbe": {
+    "validated": false,
+    "reason": "Parent-realm callback probe timed out; direct Host API only is asserted here."
+  },
+  "naturalStackCount": 3,
+  "platformAddressInNaturalStacks": false
+}

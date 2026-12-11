@@ -1,3 +1,4 @@
+import { privateProxyScript } from '../server/privateProxyScript';
 import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
@@ -1049,7 +1050,12 @@ export class PlatformServer {
       const bytes = ['GET', 'HEAD'].includes(req.method) ? undefined : await this.readBytes(req, 100 * 1024 * 1024);
       const request = new Request('http://localhost' + targetPath, { method: req.method, headers, body: bytes, signal: controller.signal });
       const started = Date.now();
-      const response = await proxyFetch(request, { fetch: live.send, isAllowed: () => true });
+      const response = await privateProxyScript(
+        await proxyFetch(request, { fetch: live.send, isAllowed: () => true }),
+        targetPath.replace('/__wxa__/proxy/', '').replace(/^(https?)\//, '$1://'),
+        req.get('x-wxa-resource-destination') || '',
+        req.get('x-wxa-resource-integrity') === '1'
+      );
       this.store.put('traffic', {
         deviceId: id,
         createdAt: now(),

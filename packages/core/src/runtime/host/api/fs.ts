@@ -1,3 +1,4 @@
+import { diagnosticResourcePath } from '../../scriptSource';
 import { appUrl, appBasePath } from '../../appUrl';
 /**
  * 可写文件统一在开发服务器；代码包仍只读，由静态资源接口提供。
@@ -121,6 +122,6 @@ async function readPackageFile(filePath: string, encoding: unknown): Promise<str
     else if (part && part !== '.') parts.push(part);
   }
   const response = await fetch(appUrl('/' + parts.map(encodeURIComponent).join('/')));
-  if (!response.ok) throw new Error(`no such file or directory, open ${filePath}`);
+  if (!response.ok) throw new Error(`no such file or directory, open ${diagnosticResourcePath(filePath)}`);
   return encoding ? response.text() : response.arrayBuffer();
 }

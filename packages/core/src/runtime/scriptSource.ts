@@ -21,3 +21,28 @@ export function scriptSourceUrl(url: string): string {
 export function labelScriptSource(code: string, url: string): string {
   return `${code}\n//# sourceURL=${scriptSourceUrl(url)}\n`;
 }
+
+/** Generated HTML can contain SDK callbacks and compiled page templates too. */
+export function labelInlineScriptSources(html: string, pageUrl: string): string {
+  let index = 0;
+  return html.replace(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi, (tag, attributes: string, code: string) => {
+    if (/\bsrc\s*=/i.test(attributes)) return tag;
+    const type = /\btype\s*=\s*["']([^"']*)["']/i.exec(attributes)?.[1];
+    if (type && !/^(?:(?:text|application)\/(?:java|ecma)script|module)$/i.test(type)) return tag;
+    const name = scriptSourceUrl(pageUrl) + '#inline-' + ++index;
+    return '<script' + attributes + '>' + code + '\n//# sourceURL=' + name + '\n</script>';
+  });
+}
+
+/** Error messages may mention a runner-owned file; success values still use real URLs. */
+export function diagnosticResourcePath(value: unknown): string {
+  const text = String(value);
+  let url: URL;
+  try {
+    url = new URL(text, 'http://runtime.invalid');
+  } catch {
+    return text;
+  }
+  if (!/\/(?:__devices__|__apps__|__wxa__|__baselib__|__plugin__)\//.test(url.pathname)) return text;
+  return scriptSourceUrl(text).replace(/^(app-runtime:\/\/\/(?:usr|tmp))\/[^/]+(?=\/)/, '$1');
+}

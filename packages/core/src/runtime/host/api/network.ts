@@ -1,3 +1,4 @@
+import { diagnosticResourcePath } from '../../scriptSource';
 import { DeviceWebSocket } from '../../deviceSocket';
 /**
  * 网络 API：wx.request / downloadFile / uploadFile / connectSocket
@@ -302,7 +303,7 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
       try {
         checkHttp(args.url, 'uploadFile');
         const source = await fetch(args.filePath);
-        if (!source.ok) throw new Error(`file not exist ${args.filePath}`);
+        if (!source.ok) throw new Error(`file not exist ${diagnosticResourcePath(args.filePath)}`);
         const file = await source.blob();
         const form = new FormData();
         for (const [key, value] of Object.entries(args.formData || {})) form.append(key, String(value));

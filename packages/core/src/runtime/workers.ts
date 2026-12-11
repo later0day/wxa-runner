@@ -1,3 +1,4 @@
+import { scriptSourceUrl } from './scriptSource';
 import { appUrl } from './appUrl';
 /**
  * 逻辑层的原生 WeixinWorker：基础库的 wx.createWorker 用它创建 Worker、收发消息，Worker 那一端见 runtime/worker.ts
@@ -81,7 +82,7 @@ export function createWeixinWorker(win: Window, host: HostApi) {
       // 入口加载失败时是没有 message 的普通 Event。不取消的话，浏览器会把它当作逻辑层的未捕获异常再报告一次
       worker.addEventListener('error', event => {
         event.preventDefault();
-        reportError(id, { message: event.message || `[wxa-runner] Worker 启动失败：加载 ${url} 失败` });
+        reportError(id, { message: event.message || `[wxa-runner] Worker 启动失败：加载 ${scriptSourceUrl(url)} 失败` });
       });
       workers.set(id, worker);
       return id;

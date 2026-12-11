@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { labelScriptSource, scriptSourceUrl } from '../../packages/core/src/runtime/scriptSource';
+import { diagnosticResourcePath, labelScriptSource, scriptSourceUrl } from '../../packages/core/src/runtime/scriptSource';
 
 describe('private diagnostic source names', () => {
   it.each([
@@ -35,5 +35,32 @@ describe('private diagnostic source names', () => {
   it('preserves the original code and map without shifting line or column positions', () => {
     const original = 'throw new Error("diagnostic");\n//# sourceMappingURL=data:application/json;base64,e30=';
     expect(labelScriptSource(original, '/__wxa__/service-bootstrap.js')).toBe(original + '\n//# sourceURL=app:///app-service.js\n');
+  });
+});
+
+describe('inline diagnostic sources', () => {
+  it('labels executable callbacks without changing JSON data or external script tags', async () => {
+    const { labelInlineScriptSources } = await import('../../packages/core/src/runtime/scriptSource');
+    const html =
+      '<script>function callback(){throw new Error("real failure")}</script><script type="application/json">{"api":"/real"}</script><script src="/sdk.js"></script><script type="module">export const value=1;</script>';
+    const labelled = labelInlineScriptSources(
+      html,
+      '/__devices__/secret-device/session/secret-lease/__wxa__/webview/pages/index/index.html'
+    );
+    expect(labelled).toContain(
+      'function callback(){throw new Error("real failure")}\n//# sourceURL=app-runtime:///webview/pages/index/index.html#inline-1'
+    );
+    expect(labelled).toContain('<script type="application/json">{"api":"/real"}</script>');
+    expect(labelled).toContain('<script src="/sdk.js"></script>');
+    expect(labelled).toContain('#inline-2');
+    expect(labelled).not.toMatch(/secret-device|secret-lease|localhost/);
+  });
+  it('removes preview and file sessions only from runner-owned file errors', () => {
+    expect(
+      diagnosticResourcePath('https://platform.example/__devices__/d/session/lease/__wxa__/tmp/filesession/image.png?token=secret')
+    ).toBe('app-runtime:///tmp/image.png');
+    expect(diagnosticResourcePath('http://[')).toBe('http://[');
+    expect(diagnosticResourcePath('assets/missing.png')).toBe('assets/missing.png');
+    expect(diagnosticResourcePath('https://upstream.example/image.png?id=12')).toBe('https://upstream.example/image.png?id=12');
   });
 });

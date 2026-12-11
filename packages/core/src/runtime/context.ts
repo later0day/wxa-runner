@@ -1,3 +1,4 @@
+import { scriptSourceUrl } from './scriptSource';
 import { appUrl } from './appUrl';
 /**
  * 模拟原生 WeixinJSContext（3.7.1 起的基础库需要）
@@ -298,7 +299,7 @@ function loadScripts(win: Window, urls: string[], done: (error?: Error) => void)
     };
     script.onload = settle;
     script.onerror = () => {
-      failed ||= new Error(`[wxa-runner] 加载 ${url} 失败`);
+      failed ||= new Error(`[wxa-runner] 加载 ${scriptSourceUrl(url)} 失败`);
       console.error(failed.message);
       settle();
     };

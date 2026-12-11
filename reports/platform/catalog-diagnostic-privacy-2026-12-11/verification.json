@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-11T04:12:52.854Z",
+  "tests": {
+    "tests/unit/scriptSource.test.ts": {
+      "passed": 14
+    },
+    "tests/unit/privateProxyScript.test.ts": {
+      "passed": 7
+    },
+    "tests/e2e/privateScriptSources.test.ts": {
+      "passed": 4
+    },
+    "tests/e2e/sharedDeviceProxy.test.ts": {
+      "passed": 3,
+      "protocols": [
+        "http",
+        "https",
+        "socks5"
+      ],
+      "concurrentAppids": 2,
+      "httpIndependentAfterStop": true,
+      "websocketIndependentAfterStop": true
+    },
+    "tests/e2e/compiledPackage.test.ts": {
+      "passed": 18
+    },
+    "tests/e2e/game.test.ts": {
+      "passed": 10
+    },
+    "tests/e2e/platform.test.ts": {
+      "passed": 11
+    },
+    "tests/e2e/documentation.test.ts setup subset": {
+      "passed": 15,
+      "failed": 1,
+      "filteredOut": 4,
+      "failure": "setup.defaults expects fixed location without capability data",
+      "baselineRoute": {
+        "commit": "457bed0",
+        "result": "same failure",
+        "line": "tests/e2e/documentation.test.ts:163",
+        "filteredOut": 19
+      }
+    },
+    "tests/unit/media.test.ts": {
+      "passed": 3
+    },
+    "tests/e2e/media.test.ts": {
+      "passed": 9
+    },
+    "tests/e2e/downloadedFiles.test.ts": {
+      "passed": 12
+    },
+    "tests/e2e/savedFiles.test.ts": {
+      "passed": 6
+    }
+  },
+  "targetedUniquePassed": 97,
+  "coreBuild": true,
+  "typesBuild": true,
+  "lint": true,
+  "diffWhitespace": true,
+  "existingDiffReport": {
+    "rows": 541,
+    "criteria": 184,
+    "pddInputs": 46,
+    "apis": 72,
+    "structureValidated": true
+  },
+  "businessPassClaim": false,
+  "lastFileRegression": {
+    "passed": 59,
+    "failed": 0
+  }
+}

@@ -57,6 +57,7 @@ import { bundleSetup, collectSetupEnv, findSetupFile } from './setup';
 import { ProjectWatcher, watchProject } from './watcher';
 import { applyExtensions, DevServerExtension, ExtensionEntry } from './extensions';
 import { privateScriptSources } from './privateScriptSources';
+import { labelScriptSource } from '../runtime/scriptSource';
 
 /** 注入每个渲染层页面的脚本，src 与 content 二选一 */
 export type WebviewScript = ({ src: string; content?: never } | { content: string; src?: never }) & {
@@ -338,7 +339,7 @@ export class DevServer {
         return;
       }
       try {
-        res.type('js').send(await bundleSetup(this.setupFile));
+        res.type('js').send(labelScriptSource(await bundleSetup(this.setupFile), '/__wxa__/setup.js'));
       } catch (error) {
         res
           .status(500)

@@ -1,5 +1,5 @@
 import { appUrl } from './appUrl';
-import { labelScriptSource } from './scriptSource';
+import { labelScriptSource, scriptSourceUrl } from './scriptSource';
 /**
  * 同步执行脚本：与开发者工具的 loadLibFiles 一致，同步请求脚本内容，以内联脚本执行
  */
@@ -9,7 +9,7 @@ export function readSync(url: string): string {
   const xhr = new XMLHttpRequest();
   xhr.open('GET', appUrl(url), false);
   xhr.send();
-  if (xhr.status !== 200) throw new Error(`[wxa-runner] 加载 ${url} 失败：${xhr.status}`);
+  if (xhr.status !== 200) throw new Error(`[wxa-runner] 加载 ${scriptSourceUrl(url)} 失败：${xhr.status}`);
   return xhr.responseText;
 }
 

@@ -1,3 +1,4 @@
+import { diagnosticResourcePath } from './scriptSource';
 /** 发布包按需注入。白名单来自导入时的文件索引；每个 JS 上下文只执行一次。 */
 import { compiledScriptScope } from '../project/compiledScript';
 import { readSync, runScript } from './syncScript';
@@ -265,7 +266,8 @@ export function injectCompiledScriptFiles(
   const roots = new Set<string>();
   for (const path of paths) {
     const file = path.replace(/^\//, '');
-    if (file.split('/').some(part => !part || part === '.' || part === '..')) throw new Error(`非法的发布包脚本路径：${path}`);
+    if (file.split('/').some(part => !part || part === '.' || part === '..'))
+      throw new Error(`非法的发布包脚本路径：${diagnosticResourcePath(path)}`);
     if (!service && Object.hasOwn(aliases, file)) {
       const entry = aliases[file];
       roots.add(entry.slice(0, entry.lastIndexOf('/')));
@@ -277,7 +279,8 @@ export function injectCompiledScriptFiles(
     const pattern = service
       ? /^(?:common\.app|appservice\.app|chunk_\d+\.(?:common|appservice))\.js$/
       : /^(?:common\.app|webview\.app|chunk_\d+\.(?:common|webview))\.js$/;
-    if (!entry || (file !== entry && !pattern.test(name))) throw new Error(`发布包缺少${service ? '逻辑' : '渲染'}脚本：${path}`);
+    if (!entry || (file !== entry && !pattern.test(name)))
+      throw new Error(`发布包缺少${service ? '逻辑' : '渲染'}脚本：${diagnosticResourcePath(path)}`);
     roots.add(prefix ? prefix.slice(0, -1) : '__APP__');
   }
   injectCompiledPackages(win, [...roots], service ? files : [...files, ...new Set(Object.values(aliases))], service);

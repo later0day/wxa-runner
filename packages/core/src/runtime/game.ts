@@ -3,7 +3,7 @@ import { hookConsole } from './consoleHook';
 import { installTransportFallbacks } from './networkTransport';
 import { installTrafficPanel } from './host/ui/TrafficPanel';
 import { appUrl } from './appUrl';
-import { labelScriptSource } from './scriptSource';
+import { labelScriptSource, scriptSourceUrl } from './scriptSource';
 import { fileSession } from './fileSession';
 import { ApiRegistry, fail, ok } from './host/api/registry';
 import { createSystemApis } from './host/api/system';
@@ -27,7 +27,7 @@ function readSync(url: string) {
   const xhr = new NativeXHR();
   xhr.open('GET', appUrl(url), false);
   xhr.send();
-  if (xhr.status !== 200) throw new Error(`加载 ${url} 失败：HTTP ${xhr.status}`);
+  if (xhr.status !== 200) throw new Error(`加载 ${scriptSourceUrl(url)} 失败：HTTP ${xhr.status}`);
   return xhr.responseText;
 }
 function runGameScript(url: string, code: string) {

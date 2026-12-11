@@ -525,10 +525,16 @@ function platformClient() {
         select(
           'connection',
           '4. 业务网络',
-          [{ id: 'direct', name: '直连（明确不使用代理）' }, ...data.proxies],
+          [
+            { id: 'direct', name: '直连（明确不使用代理）' },
+            ...data.proxies.map((p: any) => ({
+              ...p,
+              name: p.name + ' · 已绑定 ' + data.devices.filter((device: any) => device.proxyId === p.id).length + ' 台（可复用）'
+            }))
+          ],
           d ? d.proxyId || 'direct' : undefined
         ) +
-        '</div><p class="muted">创建后保持停止。指纹、账号、代理及应用数据按设备隔离。</p>',
+        '</div><p class="muted">创建后保持停止。同一代理可供多台设备共用；指纹、账号与应用数据分别保存。</p>',
       async f => {
         const b: any = values(f);
         if (b.fingerprintId === '__snapshot__') delete b.fingerprintId;

@@ -1,3 +1,4 @@
+import { diagnosticResourcePath } from '../../scriptSource';
 /**
  * 媒体 API：选图和视频（chooseImage / chooseMedia / chooseVideo）、预览、读取图片信息、保存到相册
  *
@@ -32,9 +33,12 @@ const FIRST_FRAME_TIMEOUT = 1000;
 
 const countOf = (args: { count?: number }) => Math.max(1, Number(args.count) || DEFAULT_COUNT);
 
-export function createMediaApis(
-  { showActionSheet, chooseFiles, hasUserActivation, showImagePreview }: MediaApiOptions
-): Record<string, ApiHandler> {
+export function createMediaApis({
+  showActionSheet,
+  chooseFiles,
+  hasUserActivation,
+  showImagePreview
+}: MediaApiOptions): Record<string, ApiHandler> {
   /**
    * 和真机一样，相册和拍摄都可选时先弹菜单。浏览器只允许在用户点击后的几秒内打开文件选择框，
    * 没有经过点击、或者离点击已经太久时也先弹菜单，用户点菜单就是一次点击
@@ -72,13 +76,17 @@ export function createMediaApis(
       const picked = await pickFiles(args, kinds.map(kind => `${kind}/*`).join(','));
       if (!picked) return fail(api, 'cancel');
 
-      const kindOf = (file: File): MediaKind => kinds.length === 1 ? kinds[0] : file.type.startsWith('video/') ? 'video' : 'image';
+      const kindOf = (file: File): MediaKind => (kinds.length === 1 ? kinds[0] : file.type.startsWith('video/') ? 'video' : 'image');
       // 不允许混选时和开发者工具一样：选了视频就只要视频
       const videos = picked.filter(file => kindOf(file) === 'video');
       const files = (mix || !videos.length ? picked : videos).slice(0, countOf(args));
-      const tempFiles = await Promise.all(files.map(async file => kindOf(file) === 'video'
-        ? { ...await saveVideo(file), fileType: 'video' }
-        : { tempFilePath: await saveImage(file), size: file.size, fileType: 'image' }));
+      const tempFiles = await Promise.all(
+        files.map(async file =>
+          kindOf(file) === 'video'
+            ? { ...(await saveVideo(file)), fileType: 'video' }
+            : { tempFilePath: await saveImage(file), size: file.size, fileType: 'image' }
+        )
+      );
       // 允许混选时开发者工具总是返回 mix，不看实际选了什么
       return ok(api, { type: mix ? 'mix' : tempFiles[0].fileType, tempFiles });
     },
@@ -154,10 +162,12 @@ async function readVideo(file: File): Promise<{ duration: number; width: number;
 
 /** 第一帧存成 jpg。有的浏览器不播放就不加载画面，也不报错，等 FIRST_FRAME_TIMEOUT 还没有画面就为 null */
 async function firstFrame(video: HTMLVideoElement): Promise<Blob | null> {
-  const loaded = video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA || await Promise.race([
-    new Promise<boolean>(resolve => video.addEventListener('loadeddata', () => resolve(true), { once: true })),
-    new Promise<boolean>(resolve => setTimeout(() => resolve(false), FIRST_FRAME_TIMEOUT))
-  ]);
+  const loaded =
+    video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA ||
+    (await Promise.race([
+      new Promise<boolean>(resolve => video.addEventListener('loadeddata', () => resolve(true), { once: true })),
+      new Promise<boolean>(resolve => setTimeout(() => resolve(false), FIRST_FRAME_TIMEOUT))
+    ]));
   if (!loaded) return null;
   const canvas = document.createElement('canvas');
   canvas.width = video.videoWidth;
@@ -170,7 +180,7 @@ async function firstFrame(video: HTMLVideoElement): Promise<Blob | null> {
 async function fetchFile(path: string): Promise<Blob> {
   const url = /^[a-z][a-z\d+.-]*:/i.test(path) ? path : '/' + path.replace(/^\//, '');
   const res = await fetch(url);
-  if (!res.ok) throw new Error(`file not exist ${path}`);
+  if (!res.ok) throw new Error(`file not exist ${diagnosticResourcePath(path)}`);
   return res.blob();
 }
 

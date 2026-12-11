@@ -1,3 +1,4 @@
+import { diagnosticResourcePath } from '../../scriptSource';
 /**
  * 保存的文件（wx.saveFile 等）：文件和临时文件一样存在开发服务器上，保存记录写在 Storage 里
  *
@@ -24,7 +25,7 @@ export function createSavedFileApis(storage: MiniProgramStorage): Record<string,
   const liveRecord = async (filePath: string) => {
     const saved = record(filePath);
     if (!saved) return undefined;
-    if (await tempFileSize(filePath) !== null) return saved;
+    if ((await tempFileSize(filePath)) !== null) return saved;
     storage.remove(NAMESPACE, filePath);
     return undefined;
   };
@@ -35,7 +36,7 @@ export function createSavedFileApis(storage: MiniProgramStorage): Record<string,
       // 指定保存路径的 FileSystemManager.saveFile 尚未实现，不能静默忽略。
       if (args.filePath) throw new Error('wxa-runner 暂不支持指定 filePath，不传时保存成功后返回 savedFilePath');
       const res = isTempFile(args.tempFilePath) ? await fetch(args.tempFilePath) : null;
-      if (!res?.ok) throw new Error(`tempFilePath file not exist ${args.tempFilePath}`);
+      if (!res?.ok) throw new Error(`tempFilePath file not exist ${diagnosticResourcePath(args.tempFilePath)}`);
       const data = await res.blob();
       const savedFilePath = await saveTempFile(data, tempFileType(args.tempFilePath, data.type, 'tmp'));
       await removeTempFile(args.tempFilePath);
@@ -52,11 +53,11 @@ export function createSavedFileApis(storage: MiniProgramStorage): Record<string,
     },
     getSavedFileInfo: async args => {
       const saved = await liveRecord(args.filePath);
-      if (!saved) throw new Error(`file not exist ${args.filePath}`);
+      if (!saved) throw new Error(`file not exist ${diagnosticResourcePath(args.filePath)}`);
       return { ...saved };
     },
     removeSavedFile: async args => {
-      if (!record(args.filePath)) throw new Error(`file not exist ${args.filePath}`);
+      if (!record(args.filePath)) throw new Error(`file not exist ${diagnosticResourcePath(args.filePath)}`);
       storage.remove(NAMESPACE, args.filePath);
       await removeTempFile(args.filePath);
     }

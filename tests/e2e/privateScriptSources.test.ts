@@ -22,6 +22,7 @@ describe.skipIf(!e2eReady)('outgoing diagnostic stacks do not disclose preview a
     runner = await startRunner(
       {
         'app.json': { pages: ['pages/index/index'] },
+        'wxa.setup.js': `export default {run(){globalThis.setupDiagnostic=()=>{try{throw new Error('setup callback failure')}catch(error){return error.stack}}}};`,
         'pages/index/index.wxml': '<view>diagnostics</view>',
         'pages/index/index.js': `Page({
         report(url) {
@@ -34,7 +35,17 @@ describe.skipIf(!e2eReady)('outgoing diagnostic stacks do not disclose preview a
         }
       });`
       },
-      { baseLibVersion: '3.18.2' }
+      {
+        baseLibVersion: '3.18.2',
+        extensions: {
+          webviewScripts: [
+            {
+              content:
+                'window.inlineDiagnostic=function(){try{throw new Error("inline callback failure")}catch(error){return error.stack}};'
+            }
+          ]
+        }
+      }
     );
   });
   afterAll(async () => {
@@ -103,5 +114,18 @@ describe.skipIf(!e2eReady)('outgoing diagnostic stacks do not disclose preview a
     const map = await fetch(runner.base + '/__baselib__/WAServiceMainContext.js.map');
     expect(map.status).toBe(200);
     expect((await map.json()).version).toBe(3);
+  });
+  it('inline webview callbacks retain the real error without the HTML preview address', async () => {
+    const frame = await runner.open('/');
+    const stack = await frame.evaluate(() => (window as any).inlineDiagnostic());
+    expect(stack).toContain('inline callback failure');
+    expect(stack).toMatch(/app-runtime:\/\/\/webview\/pages\/index\/index.html#inline-\d+/);
+    expect(stack).not.toMatch(/localhost|127\.0\.0\.1|__devices__|session/);
+  });
+  it('setup module callbacks do not disclose their device HTTP source', async () => {
+    const stack = await runner.page.evaluate(() => (window as any).setupDiagnostic());
+    expect(stack).toContain('setup callback failure');
+    expect(stack).toContain('app-runtime:///setup.js:');
+    expect(stack).not.toMatch(/localhost|127\.0\.0\.1|__devices__|session/);
   });
 });
