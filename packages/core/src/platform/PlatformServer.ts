@@ -23,7 +23,7 @@ import { deviceCapture } from './deviceCapture';
 import { DeviceSockets } from './deviceSockets';
 import { generateEnvironment, resolveEnvironment } from './deviceEnvironment';
 import { validateProxy, outboundFetch, decodeBody, parseProxyExitIP } from './proxy';
-import { proxyFetch } from '../server/proxyFetch';
+import { proxyFetch, relayResponse } from '../server/proxyFetch';
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import { capabilities } from './capabilities';
@@ -771,6 +771,7 @@ export class PlatformServer {
             deviceId: match[1],
             proxyId: this.device(match[1]).proxyId,
             scope: 'H5',
+            privacyBlocked: upstream.headers.get('x-wxa-privacy-block') === '1',
             attempts,
             method: req.method,
             status: upstream.status,
@@ -1366,9 +1367,12 @@ export class PlatformServer {
         return fetch(live.server.url + '/__apps__/' + d.appid + file, { ...init, headers, redirect: 'manual' });
       };
       const localFile = !!ownedFile(new URL(targetPath.replace('/__wxa__/proxy/', '').replace(/^(https?)\//, '$1://')));
+      const targetUrl = targetPath.replace('/__wxa__/proxy/', '').replace(/^(https?)\//, '$1://');
       const response = await privateProxyScript(
-        await proxyFetch(request, { fetch: send, isAllowed: url => !!ownedFile(url) || this.businessAllowed(url, live.managerOrigin) }),
-        targetPath.replace('/__wxa__/proxy/', '').replace(/^(https?)\//, '$1://'),
+        localFile
+          ? relayResponse(await send(targetUrl, { method: req.method, headers: new Headers(forwarded), signal: controller.signal }))
+          : await proxyFetch(request, { fetch: send, isAllowed: url => this.businessAllowed(url, live.managerOrigin) }),
+        targetUrl,
         req.get('x-wxa-resource-destination') || '',
         req.get('x-wxa-resource-integrity') === '1'
       );
@@ -1380,6 +1384,7 @@ export class PlatformServer {
         status: response.status,
         proxyId: localFile ? null : d.proxyId,
         scope: localFile ? '设备本地文件' : 'HTTP',
+        privacyBlocked: response.headers.get('x-wxa-privacy-block') === '1',
         latencyMs: Date.now() - started
       });
       response.headers.forEach((v, k) => {

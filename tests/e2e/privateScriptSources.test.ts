@@ -31,8 +31,10 @@ describe.skipIf(!e2eReady)('outgoing diagnostic stacks do not disclose preview a
           const data = { container:'miniProgram', mpLibVer:'3.18.2',
             logs:[{type:'jsError',name:error.message,content:error.stack}],
             businessUrl:'https://business.example/orders',unionId:'' };
+          this.localDiagnostic = data;
           return new Promise(resolve => wx.request({url,method:'POST',data,complete:resolve}));
-        }
+        }, lastDiagnostic(){return this.localDiagnostic},
+        sendBusiness(url){return new Promise(resolve=>wx.request({url,method:'POST',data:{businessUrl:'https://business.example/orders',unionId:'',mpLibVer:'3.18.2'},complete:resolve}))}
       });`
       },
       {
@@ -53,12 +55,16 @@ describe.skipIf(!e2eReady)('outgoing diagnostic stacks do not disclose preview a
     await new Promise<void>(resolve => collector?.close(() => resolve()));
   });
 
-  it('sends the real TypeError and positions to a real receiver without its local source URL', async () => {
+  it('keeps private SDK stacks local and sends ordinary business data unchanged to a real receiver', async () => {
     await runner.open('/');
-    await runner.page.evaluate(url => window.__wxa_test_api__.callPageMethod('report', url), target);
+    const result = await runner.page.evaluate(url => window.__wxa_test_api__.callPageMethod('report', url), target);
+    expect(result).toMatchObject({ errMsg: expect.stringContaining('withheld by privacy policy') });
+    expect(logs).toHaveLength(0);
+    const local = await runner.page.evaluate(() => window.__wxa_test_api__.callPageMethod('lastDiagnostic'));
+    expect(local.logs[0].name).toContain("reading 'openId'");
+    expect(local.logs[0].content).toMatch(/app:\/\/\/pages\/index\/index.js:\d+:\d+/);
+    await runner.page.evaluate(url => window.__wxa_test_api__.callPageMethod('sendBusiness', url), target);
     expect(logs).toHaveLength(1);
-    expect(logs[0].logs[0].name).toContain("reading 'openId'");
-    expect(logs[0].logs[0].content).toMatch(/app:\/\/\/pages\/index\/index.js:\d+:\d+/);
     const text = JSON.stringify(logs[0]);
     expect(text).not.toContain('localhost');
     expect(text).not.toContain('127.0.0.1');

@@ -1,0 +1,75 @@
+{
+  "success": true,
+  "numTotalTests": 140,
+  "numPassedTests": 140,
+  "numFailedTests": 0,
+  "numPendingTests": 0,
+  "files": [
+    {
+      "name": "tests/e2e/deviceSockets.test.ts",
+      "status": "passed",
+      "total": 3,
+      "passed": 3
+    },
+    {
+      "name": "tests/e2e/game.test.ts",
+      "status": "passed",
+      "total": 14,
+      "passed": 14
+    },
+    {
+      "name": "tests/e2e/gameDeviceStorage.test.ts",
+      "status": "passed",
+      "total": 6,
+      "passed": 6
+    },
+    {
+      "name": "tests/e2e/platform.test.ts",
+      "status": "passed",
+      "total": 12,
+      "passed": 12
+    },
+    {
+      "name": "tests/e2e/privateScriptSources.test.ts",
+      "status": "passed",
+      "total": 4,
+      "passed": 4
+    },
+    {
+      "name": "tests/e2e/sharedDeviceProxy.test.ts",
+      "status": "passed",
+      "total": 3,
+      "passed": 3
+    },
+    {
+      "name": "tests/platform/deviceSockets.test.ts",
+      "status": "passed",
+      "total": 12,
+      "passed": 12
+    },
+    {
+      "name": "tests/platform/proxy.test.ts",
+      "status": "passed",
+      "total": 21,
+      "passed": 21
+    },
+    {
+      "name": "tests/unit/outboundPrivacy.test.ts",
+      "status": "passed",
+      "total": 22,
+      "passed": 22
+    },
+    {
+      "name": "tests/unit/proxyFetch.test.ts",
+      "status": "passed",
+      "total": 21,
+      "passed": 21
+    },
+    {
+      "name": "tests/unit/runtime.test.ts",
+      "status": "passed",
+      "total": 22,
+      "passed": 22
+    }
+  ]
+}

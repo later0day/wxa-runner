@@ -5,6 +5,7 @@ import { proxies } from 'proxy-agent';
 import { createGunzip, createInflate, createBrotliDecompress } from 'node:zlib';
 import type { CookieJar } from 'tough-cookie';
 import { isIP } from 'node:net';
+import { assertOutboundBody, assertOutboundMetadata } from '../server/outboundPrivacy';
 
 /** Accept a real IP, never a successful HTML error page or an ambiguous IP chain. */
 export function parseProxyExitIP(body: string): string {
@@ -70,6 +71,9 @@ export function outboundFetch(
     if (referer) headers.set('referer', referer);
     const cookie = cookies?.jar.getCookieStringSync(url.href);
     if (cookie && !headers.has('cookie')) headers.set('cookie', cookie);
+    const bytes = init.body ? Buffer.from(init.body as ArrayBuffer) : undefined;
+    assertOutboundMetadata(url, headers);
+    await assertOutboundBody(bytes, headers.get('content-encoding') || '');
     return await new Promise<Response>((resolve, reject) => {
       const request = (url.protocol === 'https:' ? https : http).request(
         url,
@@ -107,7 +111,7 @@ export function outboundFetch(
       );
       request.setTimeout(30000, () => request.destroy(new Error('代理连接超时')));
       request.on('error', reject);
-      if (init.body) request.write(Buffer.from(init.body as ArrayBuffer));
+      if (bytes) request.write(bytes);
       request.end();
     });
   };

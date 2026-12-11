@@ -3,7 +3,8 @@ import { once } from 'node:events';
 import { WebSocket, WebSocketServer } from 'ws';
 import { createRequire } from 'node:module';
 const { CookieJar } = createRequire(new URL('../../packages/core/package.json', import.meta.url))('tough-cookie');
-import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
+import { gzipSync } from 'node:zlib';
 import { DeviceSockets } from '../../packages/core/src/platform/deviceSockets';
 import { createProxyMatrix } from './proxyFixtures';
 
@@ -11,6 +12,8 @@ describe('device WebSocket egress', () => {
   let matrix: Awaited<ReturnType<typeof createProxyMatrix>>, local: http.Server, base: string, relay: DeviceSockets;
   const observed: any[] = [],
     records: any[] = [];
+  const frames: any[] = [],
+    closedReasons: string[] = [];
   const servers: WebSocketServer[] = [];
   beforeAll(async () => {
     matrix = await createProxyMatrix();
@@ -19,13 +22,65 @@ describe('device WebSocket egress', () => {
       servers.push(ws);
       ws.on('connection', (socket, req) => {
         observed.push({ ip: req.socket.remoteAddress, headers: req.headers, url: req.url });
-        socket.on('message', (data, binary) => socket.send(data, { binary }));
+        socket.on('message', (data, binary) => {
+          frames.push({ data, binary });
+          socket.send(data, { binary });
+        });
+        socket.on('close', (_code, reason) => closedReasons.push(reason.toString()));
       });
     }
     local = http.createServer();
     local.on('upgrade', (req, socket, head) => relay.upgrade(req.url!.slice(1), req, socket, head));
     await new Promise<void>(r => local.listen(0, '127.0.0.1', r));
     base = 'ws://127.0.0.1:' + (local.address() as any).port;
+  });
+  it.each([
+    'private http://localhost:3000/__wxa__/runtime/game.js',
+    Buffer.from('runner-local'),
+    gzipSync('private app-runtime:///runtime/game.js')
+  ])('withholds private text/binary/compressed frames from the real WS receiver', async payload => {
+    relay = new DeviceSockets({
+      proxyUrl: 'socks5://test:password@127.0.0.1:' + matrix.ports.socks5,
+      userAgent: 'UA',
+      referer: 'https://servicewechat.com/test/1/page-frame.html',
+      jar: new CookieJar(),
+      saveCookies() {},
+      active: () => true,
+      record: r => records.push(r)
+    });
+    const url = 'ws://127.0.0.1:' + matrix.ports.target + '/private-log';
+    const before = observed.length;
+    expect(() => relay.prepare({ url, header: { 'x-diagnostic': '/root/wxa/private' } })).toThrow('withheld');
+    expect(observed.length).toBe(before);
+    const id = relay.prepare({ url });
+    const socket = new WebSocket(base + '/' + id);
+    socket.on('error', () => {});
+    await once(socket, 'open');
+    const count = frames.length,
+      closed = once(socket, 'close');
+    socket.send(payload);
+    await closed;
+    expect(frames.length).toBe(count);
+    expect(records.at(-1)).toMatchObject({ state: 'blocked', sentMessages: 0 });
+    relay.close();
+  });
+  it('does not disclose a private client close reason to the remote peer', async () => {
+    relay = new DeviceSockets({
+      userAgent: 'UA',
+      referer: 'https://servicewechat.com/test/1/page-frame.html',
+      jar: new CookieJar(),
+      saveCookies() {},
+      active: () => true,
+      record: r => records.push(r)
+    });
+    const id = relay.prepare({ url: 'ws://127.0.0.1:' + matrix.ports.target + '/close-privacy' });
+    const socket = new WebSocket(base + '/' + id);
+    await once(socket, 'open');
+    const closed = once(socket, 'close');
+    socket.close(3001, 'http://localhost:3000/private');
+    await closed;
+    await vi.waitFor(() => expect(closedReasons.at(-1)).toBe('Diagnostic withheld'));
+    relay.close();
   });
   afterAll(async () => {
     relay?.close();

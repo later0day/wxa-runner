@@ -14,6 +14,23 @@ const echoFetch: typeof fetch = async (input, init) => {
 };
 
 describe('Fetch 代理', () => {
+  it('blocks a private report before contacting upstream, including multipart uploads', async () => {
+    let sent = 0;
+    const collector: typeof fetch = async () => {
+      sent++;
+      return new Response('OK');
+    };
+    for (const body of ['{"error":"http://localhost:3000/__wxa__/runtime/game.js"}', 'source=app-runtime%3A%2F%2F%2Fruntime%2Fgame.js']) {
+      const response = await proxyFetch(request(undefined, { method: 'POST', body }), { fetch: collector });
+      expect(response.status).toBe(403);
+      expect(response.headers.get('x-wxa-proxy-error')).toBe('1');
+      expect(await response.text()).toBe('Outbound diagnostic withheld by privacy policy');
+    }
+    const data = new FormData();
+    data.append('log', new Blob(['wxa-runner /root/wxa/private']), 'diagnostic.txt');
+    expect((await proxyFetch(request(undefined, { method: 'POST', body: data }), { fetch: collector })).status).toBe(403);
+    expect(sent).toBe(0);
+  });
   it('代理保留编码路径、方法和请求体，只转发小程序自定义头', async () => {
     const response = await proxyFetch(
       request(undefined, {

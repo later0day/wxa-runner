@@ -11,6 +11,7 @@
  */
 
 import { fromServerPath, PROXY_PREFIX } from '../runtime/networkPanel';
+import { assertOutboundBody, assertOutboundMetadata, PrivateDiagnosticError } from './outboundPrivacy';
 
 // fetch 不允许或无意义的请求头
 const DROPPED_REQUEST_HEADERS = new Set(['host', 'connection', 'content-length', 'transfer-encoding', 'keep-alive', 'upgrade', 'expect']);
@@ -37,9 +38,11 @@ export async function proxyFetch(
     let method = request.method;
     // 手动重定向时 307/308 需要重发同一个请求体；响应体始终直接透传。
     let body = request.body && !['GET', 'HEAD'].includes(method) ? await request.arrayBuffer() : undefined;
+    await assertOutboundBody(body, headers.get('content-encoding') || '');
     const send = options.fetch ?? fetch;
     let upstream: Response;
     for (let hop = 0; ; hop++) {
+      assertOutboundMetadata(current, headers);
       upstream = await send(current.href, {
         method,
         headers,
@@ -69,6 +72,11 @@ export async function proxyFetch(
     }
     return relayResponse(upstream);
   } catch (error) {
+    if (error instanceof PrivateDiagnosticError) {
+      const response = proxyError(403, error.message);
+      response.headers.set('x-wxa-privacy-block', '1');
+      return response;
+    }
     return proxyError(502, fetchErrorMessage(error));
   }
 }
@@ -113,7 +121,7 @@ function parseHeaders(encoded = '{}'): Record<string, unknown> {
   }
 }
 
-function relayResponse(upstream: Response): Response {
+export function relayResponse(upstream: Response): Response {
   const responseHeaders: Record<string, string> = {};
   const headers = new Headers();
   upstream.headers.forEach((value, key) => {

@@ -6,6 +6,7 @@ import { ProxyAgent } from 'proxy-agent';
 import { WebSocket, WebSocketServer } from 'ws';
 import type { CookieJar } from 'tough-cookie';
 import { transportProxyUrl } from './proxy';
+import { assertOutboundBody, assertOutboundMetadata, assertPrivateDiagnosticAbsent, hasPrivateDiagnostic } from '../server/outboundPrivacy';
 
 export interface DeviceSocketOptions {
   proxyUrl?: string;
@@ -63,6 +64,8 @@ export class DeviceSockets {
     const httpUrl = url.href.replace(/^ws/, 'http');
     const cookie = this.options.jar.getCookieStringSync(httpUrl);
     if (cookie && !headers.cookie) headers.cookie = cookie;
+    assertOutboundMetadata(url, new Headers(headers));
+    assertPrivateDiagnosticAbsent(protocols.join(','));
     const id = randomUUID();
     this.tickets.set(id, { url: url.href, protocols, headers, expires: Date.now() + 15000 });
     return id;
@@ -187,25 +190,45 @@ export class DeviceSockets {
           client = ws;
           report({ state: 'open', status: 101, latencyMs: Date.now() - started });
           const forward = (from: WebSocket, to: WebSocket, direction: 'sentBytes' | 'receivedBytes') => {
+            let queue = Promise.resolve();
             from.on('message', (data, binary) => {
               if (finished || to.readyState !== WebSocket.OPEN) return;
-              record[direction] =
-                Number(record[direction]) + (Array.isArray(data) ? data.reduce((n, b) => n + b.length, 0) : data.byteLength);
-              const messages = direction === 'sentBytes' ? 'sentMessages' : 'receivedMessages';
-              record[messages] = Number(record[messages]) + 1;
-              dirty = true;
               from.pause();
-              to.send(data, { binary }, error => {
-                if (error) stop({ state: 'failed', error: 'WebSocket send failed' });
-                else if (!finished) from.resume();
-              });
+              queue = queue
+                .then(async () => {
+                  if (finished || to.readyState !== WebSocket.OPEN) return;
+                  if (direction === 'sentBytes') {
+                    try {
+                      const bytes = Array.isArray(data) ? Buffer.concat(data) : Buffer.from(data as ArrayBuffer);
+                      await assertOutboundBody(bytes);
+                    } catch {
+                      stop({ state: 'blocked', error: 'Outbound diagnostic withheld by privacy policy' });
+                      return;
+                    }
+                  }
+                  record[direction] =
+                    Number(record[direction]) + (Array.isArray(data) ? data.reduce((n, b) => n + b.length, 0) : data.byteLength);
+                  const messages = direction === 'sentBytes' ? 'sentMessages' : 'receivedMessages';
+                  record[messages] = Number(record[messages]) + 1;
+                  dirty = true;
+                  await new Promise<void>(resolve =>
+                    to.send(data, { binary }, error => {
+                      if (error) stop({ state: 'failed', error: 'WebSocket send failed' });
+                      else if (!finished) from.resume();
+                      resolve();
+                    })
+                  );
+                })
+                .catch(() => stop({ state: 'failed', error: 'WebSocket send failed' }));
             });
             from.once('close', (code, reason) => {
               if (finished) return;
               // Let the peer receive a valid original close code/reason before cleanup.
               const valid =
                 code === 1000 || (code >= 1001 && code <= 1014 && ![1004, 1005, 1006].includes(code)) || (code >= 3000 && code <= 4999);
-              if (to.readyState === WebSocket.OPEN) to.close(valid ? code : 1011, valid ? reason.toString() : 'Upstream closed');
+              const privateReason = direction === 'sentBytes' && hasPrivateDiagnostic(reason.toString());
+              if (to.readyState === WebSocket.OPEN)
+                to.close(valid ? code : 1011, privateReason ? 'Diagnostic withheld' : valid ? reason.toString() : 'Upstream closed');
               record[direction === 'sentBytes' ? 'clientCloseCode' : 'upstreamCloseCode'] = code;
               if (record.closeCode === undefined) {
                 record.closeCode = code;

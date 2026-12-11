@@ -205,6 +205,7 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     await page.locator('dialog input[name=name]').fill('故障代理');
     await page.locator('dialog button.primary').click();
     await page.locator('dialog').waitFor({ state: 'hidden' });
+    await page.locator('tbody tr').filter({ hasText: '故障代理' }).waitFor();
     expect(await page.locator('tbody').innerText()).toContain('故障代理');
     await page.locator('[data-section=mcp]').click();
     await page.getByText('MCP 服务暂未开放。', { exact: false }).waitFor();
@@ -262,6 +263,10 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     expect(buttons.every(b => b.height < 60 && b.whiteSpace === 'nowrap')).toBe(true);
     await page.setViewportSize(previous);
     const f = await host();
+    expect(await call(f, 'request', '/privacy-wx', { error: 'not available in wxa-runner' })).toMatchObject({
+      errMsg: expect.stringContaining('withheld by privacy policy')
+    });
+    expect(received.some(r => r.url.startsWith('/privacy-'))).toBe(false);
     let release!: () => void;
     const held = new Promise<void>(resolve => {
       release = resolve;
@@ -306,6 +311,33 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     expect(received.filter(r => r.url === '/h5-data').length).toBeGreaterThan(apiRequests);
     expect(await h5.evaluate(() => (window as any).fixtureStack)).not.toMatch(/wxa-h5-|__devices__/);
     expect(await h5.evaluate(() => (window as any).fixtureStack)).toContain(target + '/h5-stack.js');
+    const privacy = await h5.evaluate(async target => {
+      const body = JSON.stringify({ stack: location.href });
+      const posted = await fetch(target + '/privacy-fetch', { method: 'POST', body });
+      const uploaded = new FormData();
+      uploaded.append('file', new Blob([body]), 'diagnostic.txt');
+      const upload = await fetch(target + '/privacy-upload', { method: 'POST', body: uploaded });
+      const xhrStatus = await new Promise<number>(resolve => {
+        const xhr = new XMLHttpRequest();
+        xhr.open('POST', target + '/privacy-xhr');
+        xhr.onload = () => resolve(xhr.status);
+        xhr.send(body);
+      });
+      navigator.sendBeacon(target + '/privacy-beacon', body);
+      const imageBlocked = await new Promise<boolean>(resolve => {
+        const image = new Image();
+        image.onload = () => resolve(false);
+        image.onerror = () => resolve(true);
+        image.src = target + '/privacy-image?stack=' + encodeURIComponent(location.href);
+      });
+      return { posted: posted.status, upload: upload.status, xhrStatus, imageBlocked };
+    }, target);
+    expect(privacy).toEqual({ posted: 403, upload: 403, xhrStatus: 403, imageBlocked: true });
+    for (let n = 0; n < 40 && !server.store.list('traffic').some(t => t.url?.includes('/privacy-beacon')); n++)
+      await page.waitForTimeout(50);
+    const blocked = server.store.list('traffic').filter(t => t.url?.includes('/privacy-'));
+    expect(blocked.filter(t => t.privacyBlocked).length).toBeGreaterThanOrEqual(6);
+    expect(received.some(r => r.url.startsWith('/privacy-'))).toBe(false);
     // H5 cannot address the management service through its HTTP relay.
     expect(await h5.evaluate(async target => (await fetch(target)).status, base + '/api/platform/v1/settings')).toBe(403);
     expect(

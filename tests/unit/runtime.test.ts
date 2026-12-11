@@ -10,11 +10,21 @@ import { PageStack } from '../../packages/core/src/runtime/host/PageStack';
 
 class MemoryStore implements KeyValueStore {
   private map = new Map<string, string>();
-  get length() { return this.map.size; }
-  key(index: number) { return [...this.map.keys()][index] ?? null; }
-  getItem(key: string) { return this.map.get(key) ?? null; }
-  setItem(key: string, value: string) { this.map.set(key, value); }
-  removeItem(key: string) { this.map.delete(key); }
+  get length() {
+    return this.map.size;
+  }
+  key(index: number) {
+    return [...this.map.keys()][index] ?? null;
+  }
+  getItem(key: string) {
+    return this.map.get(key) ?? null;
+  }
+  setItem(key: string, value: string) {
+    this.map.set(key, value);
+  }
+  removeItem(key: string) {
+    this.map.delete(key);
+  }
 }
 
 const context = { api: 'test', from: 'service' as const, webviewId: 1 };
@@ -47,6 +57,14 @@ describe('PageStack', () => {
 });
 
 describe('ApiRegistry', () => {
+  it('mock native telemetry stays local, bounded and isolated between registries', () => {
+    const first = new ApiRegistry(),
+      second = new ApiRegistry();
+    for (let n = 0; n < 105; n++) first.invoke('reportAnalytics', { error: 'private', n }, context);
+    expect(first.localReports).toHaveLength(100);
+    expect(first.localReports[0]).toMatchObject({ api: 'reportAnalytics', destination: 'runner-local', data: '{"error":"private","n":5}' });
+    expect(second.localReports).toEqual([]);
+  });
   it('处理函数没有返回 errMsg 时补上 :ok', () => {
     const registry = new ApiRegistry();
     registry.register({ foo: () => ({ value: 1 }), bar: () => undefined });
@@ -65,7 +83,9 @@ describe('ApiRegistry', () => {
   it('抛出的异常和 rejected Promise 都转换为 :fail', async () => {
     const registry = new ApiRegistry();
     registry.register({
-      boom: () => { throw new Error('bad'); },
+      boom: () => {
+        throw new Error('bad');
+      },
       reject: () => Promise.reject(new Error('nope'))
     });
     expect(registry.invoke('boom', {}, context)).toEqual({ errMsg: 'boom:fail bad' });
@@ -148,9 +168,17 @@ describe('Storage', () => {
   });
 
   it('批量缓存保留顺序、缺失项、零值及 storageId，供新版 SDK 反序列化', () => {
-    call('batchSetStorageSync', { storageId: 0, kvList: [{ key: 'zero', data: '0', dataType: 'Number' }, { key: 'false', data: 'false', dataType: 'Boolean' }] });
+    call('batchSetStorageSync', {
+      storageId: 0,
+      kvList: [
+        { key: 'zero', data: '0', dataType: 'Number' },
+        { key: 'false', data: 'false', dataType: 'Boolean' }
+      ]
+    });
     expect(call('batchGetStorageSync', { keyList: ['false', 'missing', 'zero'] }).dataList).toEqual([
-      { data: 'false', dataType: 'Boolean' }, null, { data: '0', dataType: 'Number' }
+      { data: 'false', dataType: 'Boolean' },
+      null,
+      { data: '0', dataType: 'Number' }
     ]);
     expect(call('batchGetStorage', { storageId: 3, keyList: ['zero'] }).dataList).toEqual([null]);
   });

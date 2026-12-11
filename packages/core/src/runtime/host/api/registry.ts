@@ -21,15 +21,46 @@ export type ApiHandler = (args: any, context: ApiContext) => ApiResult | string 
 
 /** 基础库内部频繁调用、无需提示的 API */
 const SILENT_APIS = new Set([
-  'reportKeyValue', 'reportIDKey', 'reportRealtimeAction', 'reportPerformance', 'systemLog', 'traceEvent',
-  'getPermissionBytes', 'getABTestConfig', 'initRenderDone', 'saveInitialRenderingCache',
-  'setKeyValue', 'invokeMiniProgramAPI', 'updatePerfData', 'reportSubmitForm',
-  'initReady', 'noticePerformanceMetrics',
+  'reportKeyValue',
+  'reportIDKey',
+  'reportRealtimeAction',
+  'reportPerformance',
+  'systemLog',
+  'traceEvent',
+  'getPermissionBytes',
+  'getABTestConfig',
+  'initRenderDone',
+  'saveInitialRenderingCache',
+  'setKeyValue',
+  'invokeMiniProgramAPI',
+  'updatePerfData',
+  'reportSubmitForm',
+  'initReady',
+  'noticePerformanceMetrics',
   // 开发者工具自动化握手和远程调试上报；runner 使用自己的测试 API / 调试面板。
-  'sendAutoMessage', 'remoteDebugInfo'
+  'sendAutoMessage',
+  'remoteDebugInfo'
+]);
+
+/** Default native telemetry has no remote destination in this host. */
+const LOCAL_REPORT_APIS = new Set([
+  'reportKeyValue',
+  'reportIDKey',
+  'reportRealtimeAction',
+  'reportPerformance',
+  'reportAnalytics',
+  'reportEvent',
+  'reportMonitor',
+  'reportUserBehaviorBranchAnalytics',
+  'reportSubmitForm',
+  'updatePerfData',
+  'noticePerformanceMetrics',
+  'systemLog',
+  'traceEvent'
 ]);
 
 export class ApiRegistry {
+  readonly localReports: Array<{ api: string; data: string; timestamp: number; destination: 'runner-local' }> = [];
   private handlers = new Map<string, ApiHandler>();
   private mocks = new Map<string, ApiHandler>();
   private warned = new Set<string>();
@@ -49,7 +80,7 @@ export class ApiRegistry {
 
   /** 测试用：覆盖某个 API；传入对象时直接作为结果返回 */
   mock(api: string, impl: ApiHandler | ApiResult) {
-    this.mocks.set(api, typeof impl === 'function' ? impl as ApiHandler : () => impl as ApiResult);
+    this.mocks.set(api, typeof impl === 'function' ? (impl as ApiHandler) : () => impl as ApiResult);
   }
 
   unmock(api?: string) {
@@ -61,6 +92,17 @@ export class ApiRegistry {
     const handler = this.mocks.get(api) || this.handlers.get(api);
 
     if (!handler) {
+      if (LOCAL_REPORT_APIS.has(api)) {
+        let data: string;
+        try {
+          data = JSON.stringify(args) || '';
+        } catch {
+          data = '[unserializable local report]';
+        }
+        this.localReports.push({ api, data: data.slice(0, 4096), timestamp: Date.now(), destination: 'runner-local' });
+        if (this.localReports.length > 100) this.localReports.shift();
+        return { errMsg: `${api}:ok` };
+      }
       if (!SILENT_APIS.has(api)) {
         this.onUnimplemented?.(context);
         if (!this.warned.has(api)) {

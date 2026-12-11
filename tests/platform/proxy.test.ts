@@ -26,6 +26,21 @@ describe('proxy exit inspection response formats', () => {
 });
 
 describe('controlled authenticated proxy matrix', () => {
+  it('refuses private HTTP diagnostics before proxy/target receives any request', async () => {
+    const send = outboundFetch('socks5://test:password@127.0.0.1:' + ports.socks5);
+    const before = hits.length;
+    try {
+      await expect(
+        send('http://127.0.0.1:' + ports.target + '/log', {
+          method: 'POST',
+          body: Buffer.from('{"stack":"app-runtime:///runtime/game.js:1:1"}')
+        })
+      ).rejects.toThrow('withheld');
+      expect(hits.length).toBe(before);
+    } finally {
+      send.close();
+    }
+  });
   it.each(['gzip', 'deflate', 'br'])('decodes %s H5 upstream compression without changing Mini Program defaults', async encoding => {
     const compressed = outboundFetch('socks5://test:password@127.0.0.1:' + ports.socks5, undefined, undefined, undefined, {
       compressed: true
