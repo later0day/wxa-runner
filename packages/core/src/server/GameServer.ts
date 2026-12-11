@@ -67,6 +67,13 @@ export class GameServer {
     };
     const prefix = this.options.publicPath || '';
     const app = express();
+    app.use((req, res, next) => {
+      if (this.options.backendToken && req.get('x-wxa-backend-token') !== this.options.backendToken) {
+        res.status(403).json({ error: 'Private runner endpoint' });
+        return;
+      }
+      next();
+    });
     app.disable('x-powered-by');
     app.use((_req, res, next) => {
       res.set('Cache-Control', 'no-store');
@@ -74,7 +81,11 @@ export class GameServer {
     });
     const info = {
       deviceSession: this.options.deviceSession
-        ? { id: this.options.deviceSession.id, fileSession: this.options.deviceSession.fileSession }
+        ? {
+            id: this.options.deviceSession.id,
+            fileSession: this.options.deviceSession.fileSession,
+            managerOrigin: this.options.deviceSession.managerOrigin
+          }
         : undefined,
       externalServiceWorker: !!this.options.deviceSession,
       appid: manifest.appid,

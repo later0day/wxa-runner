@@ -30,6 +30,7 @@ export interface AppCatalog {
 export interface CatalogServerOptions {
   catalog: AppCatalog;
   publicPrefix?: string;
+  backendToken?: string;
   device?: DevServerOptions['device'];
   deviceSession?: DevServerOptions['deviceSession'];
   port?: number;
@@ -70,6 +71,13 @@ export class CatalogServer {
 
   async start() {
     const app = express();
+    app.use((req, res, next) => {
+      if (this.options.backendToken && req.get('x-wxa-backend-token') !== this.options.backendToken) {
+        res.status(403).json({ error: 'Private runner endpoint' });
+        return;
+      }
+      next();
+    });
     app.get('/', (req, res) => {
       // Legacy developer extensions embed '/' in an iframe. Keep that iframe
       // inside its referring app; top-level '/' remains the catalog workbench.
@@ -250,6 +258,10 @@ export class CatalogServer {
     });
     this.server = http.createServer(app);
     this.server.on('upgrade', async (req, socket, head) => {
+      if (this.options.backendToken && req.headers['x-wxa-backend-token'] !== this.options.backendToken) {
+        socket.destroy();
+        return;
+      }
       const match = /^\/__apps__\/(wx[\da-f]{16})(\/__wxa__\/ws.*)$/.exec(req.url || '');
       const item = match && this.apps.find(item => item.appid === match[1] && item.state === 'ready');
       if (!match || !item) {
@@ -259,7 +271,9 @@ export class CatalogServer {
       try {
         const upstream = await this.instance(item);
         this.sockets.handleUpgrade(req, socket, head, client => {
-          const remote = new WebSocket(upstream.url.replace(/^http/, 'ws') + match[2]);
+          const remote = new WebSocket(upstream.url.replace(/^http/, 'ws') + match[2], {
+            headers: this.options.backendToken ? { 'x-wxa-backend-token': this.options.backendToken } : {}
+          });
           const pending: Buffer[] = [];
           client.on('message', data =>
             remote.readyState === WebSocket.OPEN ? remote.send(data) : pending.push(Buffer.from(data as Buffer))
@@ -292,6 +306,7 @@ export class CatalogServer {
           publicPath: this.options.publicPrefix || `/__apps__/${item.appid}`,
           device: this.options.device,
           deviceSession: this.options.deviceSession,
+          backendToken: this.options.backendToken,
           port: 0,
           host: '127.0.0.1',
           watch: false,

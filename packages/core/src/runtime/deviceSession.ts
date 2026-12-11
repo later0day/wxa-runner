@@ -107,6 +107,38 @@ export async function prepareDeviceSession(info: any): Promise<KeyValueStore | u
       throw error;
     }
   };
+  const stop = (window as any).__wxaDeviceStop;
+  const manager = info.deviceSession.managerOrigin;
+  const managerWindow = window.parent;
+  window.addEventListener('message', event => {
+    if (
+      !event.isTrusted ||
+      !manager ||
+      event.origin !== manager ||
+      event.source !== managerWindow ||
+      event.data?.type !== 'wxa-device-control'
+    )
+      return;
+    const port = event.ports[0];
+    if (!port) return;
+    void (async () => {
+      try {
+        if (event.data.action === 'stop') await stop();
+        else if (event.data.action === 'open-path') {
+          const host = (window as any).__wxaHost;
+          if (!host) throw new Error('当前业务不支持页面导航或尚未就绪');
+          const route = String(event.data.path || host.info?.pages?.[0] || '');
+          if (route.length > 4096) throw new Error('页面路径过长');
+          await host.enqueueRoute(() => host.reLaunch('/' + route.replace(/^\//, '')));
+        } else throw new Error('不支持的预览命令');
+        port.postMessage({ ok: true });
+      } catch (error) {
+        port.postMessage({ ok: false, error: String((error as Error).message) });
+      } finally {
+        port.close();
+      }
+    })();
+  });
   const report = (message: string) => {
     void fetch(base + '/__platform__/report', {
       method: 'POST',

@@ -148,6 +148,25 @@ function platformClient() {
   function lifecycleBusy(busy: boolean) {
     document.querySelectorAll<HTMLButtonElement>('#buttons button').forEach(b => (b.disabled = busy));
   }
+  function previewCommand(action: 'stop' | 'open-path', path?: string): Promise<void> {
+    const frame = document.querySelector('iframe.preview') as HTMLIFrameElement | null;
+    if (!frame?.contentWindow || !preview) return Promise.resolve();
+    const target = new URL(preview.url, location.href).origin;
+    return new Promise((resolve, reject) => {
+      const channel = new MessageChannel();
+      const timeout = setTimeout(() => {
+        channel.port1.close();
+        reject(new Error('预览尚未确认操作或存储保存，请稍后重试'));
+      }, 15000);
+      channel.port1.onmessage = event => {
+        clearTimeout(timeout);
+        channel.port1.close();
+        if (event.data?.ok) resolve();
+        else reject(new Error(event.data?.error || '预览操作失败'));
+      };
+      frame.contentWindow!.postMessage({ type: 'wxa-device-control', action, path }, target, [channel.port2]);
+    });
+  }
   async function stop(id?: string) {
     lifecycleBusy(true);
     try {
@@ -157,11 +176,7 @@ function platformClient() {
       }
       const p = preview,
         iframe = document.querySelector('iframe.preview') as HTMLIFrameElement;
-      const w = iframe?.contentWindow as any;
-      await Promise.race([
-        w?.__wxaDeviceStop ? w.__wxaDeviceStop() : w?.__wxaStorageSaved || Promise.resolve(),
-        new Promise((_, reject) => setTimeout(() => reject(new Error('存储保存仍在等待，请稍后停止')), 15000))
-      ]);
+      await previewCommand('stop');
       if (iframe) {
         iframe.src = 'about:blank';
         iframe.remove();
@@ -709,8 +724,8 @@ function platformClient() {
   async function start(d: any, takeover = false) {
     lifecycleBusy(true);
     try {
-      const result = await api('devices/' + d.id + '/start', 'POST', { owner, takeover });
-      preview = { ...result, id: d.id };
+      const result = await api('devices/' + d.id + '/start', 'POST', { owner, takeover, managerOrigin: location.origin });
+      preview = { ...result, url: result.isolatedUrl, id: d.id };
       current = d;
       await load();
     } finally {
@@ -833,7 +848,7 @@ function platformClient() {
     if (preview?.id === d.id) {
       const area = p.querySelector('#preview')!;
       const bar = element(
-        '<div class="toolbar"><input id="pagePath" placeholder="默认启动页，或输入页面路径"><button id="openPath">打开页面</button><a id="inspector" target="_blank">开发者面板 / 流量 / 运行错误</a></div>'
+        '<div class="toolbar"><input id="pagePath" placeholder="默认启动页，或输入页面路径"><button id="openPath">打开页面</button><a id="inspector" target="_blank" rel="noopener">开发者面板 / 流量 / 运行错误</a></div>'
       );
       area.append(bar);
       bar.querySelector('a')!.href = preview.url + '__wxa-inspector__/';
@@ -844,10 +859,7 @@ function platformClient() {
       iframe.src = preview.url;
       area.append(iframe);
       bar.querySelector('button')!.onclick = () => {
-        iframe.contentWindow?.postMessage(
-          { type: 'wxa-open-path', path: (bar.querySelector('input') as HTMLInputElement).value },
-          location.origin
-        );
+        void previewCommand('open-path', (bar.querySelector('input') as HTMLInputElement).value).catch(e => toast(e.message));
       };
     } else p.querySelector('#preview')!.innerHTML = '<p class="muted">设备已停止。点击打开预览后才执行业务代码。</p>';
   }
@@ -936,7 +948,13 @@ function platformClient() {
     }
   });
   window.addEventListener('pagehide', () => {
-    if (preview) navigator.sendBeacon(preview.url + '__platform__/release', '');
+    // Normal stop waits for persistence; an abrupt close keeps the last confirmed snapshot.
+    // Scope release to this lease so an old tab cannot stop a new controller after takeover.
+    if (preview)
+      navigator.sendBeacon(
+        '/api/platform/v1/devices/' + preview.id + '/release',
+        new Blob([JSON.stringify({ owner, lease: preview.lease })], { type: 'application/json' })
+      );
   });
   boot().catch(e => toast(e.message));
 }

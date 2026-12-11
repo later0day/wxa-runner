@@ -1,3 +1,4 @@
+import { previewIsolation, isPreviewHost } from './previewIsolation';
 import { privateProxyScript } from '../server/privateProxyScript';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -59,6 +60,9 @@ export class PlatformServer {
     string,
     {
       server: CatalogServer;
+      backendToken: string;
+      managerOrigin: string;
+      previewOrigin: string;
       lease: string;
       owner: string;
       seen: number;
@@ -75,7 +79,6 @@ export class PlatformServer {
   private timer?: ReturnType<typeof setInterval>;
   private checking = new Set<string>();
   private address = '';
-  private legacy?: CatalogServer;
   private lockFile: string;
   private pendingJobs = new Set<Promise<unknown>>();
   private patrol?: Promise<void>;
@@ -113,7 +116,8 @@ export class PlatformServer {
           codeApiEncrypted: this.store.encrypt(JSON.stringify(options.codeApi || { url: '', method: 'POST' }))
         });
       this.migrate();
-      for (const d of this.store.list('devices')) this.store.put('devices', { ...d, state: 'stopped' });
+      for (const d of this.store.list('devices'))
+        this.store.put('devices', { ...d, browserEpoch: d.browserEpoch || randomUUID(), state: 'stopped' });
       for (const job of this.store.list('jobs').filter(j => j.state === 'running' || j.state === 'queued'))
         this.store.put('jobs', { ...job, state: 'failed', error: '服务重启，任务已中断；请重新提交' });
     } catch (error) {
@@ -231,6 +235,10 @@ export class PlatformServer {
   async start() {
     const app = express();
     app.disable('x-powered-by');
+    app.use((_req, res, next) => {
+      res.set({ 'Origin-Agent-Cluster': '?1', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'X-Content-Type-Options': 'nosniff' });
+      next();
+    });
     app.use(compression());
     const api = express.Router();
     api.use((_req, res, next) => {
@@ -476,7 +484,9 @@ export class PlatformServer {
     );
     api.post(
       '/devices/:id/start',
-      safe(async (req: any, res: any) => res.json(await this.startDevice(req.params.id, String(req.body.owner || ''), !!req.body.takeover)))
+      safe(async (req: any, res: any) =>
+        res.json(await this.startDevice(req.params.id, String(req.body.owner || ''), !!req.body.takeover, this.managerOrigin(req)))
+      )
     );
     api.post(
       '/devices/:id/stop',
@@ -486,10 +496,18 @@ export class PlatformServer {
       })
     );
     api.post(
+      '/devices/:id/release',
+      safe(async (req: any, res: any) => {
+        const live = this.runners.get(req.params.id);
+        if (live && live.lease === req.body.lease && live.owner === req.body.owner) await this.stopDevice(req.params.id);
+        res.json({ ok: true });
+      })
+    );
+    api.post(
       '/devices/:id/restart',
       safe(async (req: any, res: any) => {
         await this.stopDevice(req.params.id);
-        res.json(await this.startDevice(req.params.id, String(req.body.owner || '')));
+        res.json(await this.startDevice(req.params.id, String(req.body.owner || ''), false, this.managerOrigin(req)));
       })
     );
     api.post(
@@ -509,6 +527,7 @@ export class PlatformServer {
         const d = this.device(req.params.id);
         requireValue(d.state === 'stopped', '请先停止设备');
         this.backupDevice(d);
+        this.store.put('devices', { ...d, browserEpoch: randomUUID() });
         this.store.remove('storage', d.id);
         this.store.remove('cookies', d.id);
         fs.rmSync(this.deviceDirectory(d.id), { recursive: true, force: true });
@@ -627,13 +646,32 @@ export class PlatformServer {
         res.json({ ok: true });
       })
     );
+    app.use((req, res, next) => {
+      if (!isPreviewHost(req.get('host') || '')) return next();
+      const m = /^\/__devices__\/([\da-f-]+)\/session\/([\da-f-]+)(\/.*)?$/.exec(req.path);
+      const live = m && this.runners.get(m[1]);
+      if (!m && !/^\/(?:api\/|__devices__\/)/.test(req.path)) {
+        try {
+          const from = new URL(req.get('referer') || '');
+          const scope = /^(\/__devices__\/([\da-f-]+)\/session\/([\da-f-]+))\//.exec(from.pathname);
+          const parent = scope && this.runners.get(scope[2]);
+          if (scope && parent && parent.lease === scope[3] && from.origin === parent.previewOrigin && this.deviceRequest(req, parent))
+            return res.redirect(307, scope[1] + req.url);
+        } catch {
+          /* No valid referring device. */
+        }
+      }
+      if (!m || !live || m[2] !== live.lease || !this.deviceRequest(req, live))
+        return res.status(403).json({ error: '设备源或预览会话不匹配' });
+      safe((q: express.Request, r: express.Response) => this.preview(q, r))(req, res, next);
+    });
     app.use('/api/platform/v1', api);
     app.get('/', (req, res) => {
-      const match = /^(\/__devices__\/[\da-f-]+\/session\/[\da-f-]+)\//.exec(new URL(req.get('referer') || 'http://localhost').pathname);
-      if (req.get('sec-fetch-dest') === 'iframe' && match) {
-        res.redirect(307, match[1] + '/');
-        return;
-      }
+      const port = new URL(req.protocol + '://' + req.get('host')).port;
+      res.set(
+        'Content-Security-Policy',
+        `frame-src 'self' ${req.protocol}://*.localhost${port ? ':' + port : ''}; frame-ancestors 'none'; object-src 'none'; base-uri 'none'`
+      );
       res.set('Cache-Control', 'no-store').type('html').send(platformHtml());
     });
     app.use((req, res, next) => {
@@ -642,7 +680,20 @@ export class PlatformServer {
     });
     app.all(
       /^\/__devices__\/([\da-f-]+)\/session\/([\da-f-]+)(\/.*)?$/,
-      safe((req: any, res: any) => this.preview(req, res))
+      safe((req: any, res: any) => {
+        const live = this.runners.get(req.params[0]);
+        // Never execute a browser document on the management origin, including legacy URLs.
+        if (
+          live &&
+          (req.get('sec-fetch-dest') === 'document' ||
+            req.get('sec-fetch-dest') === 'iframe' ||
+            String(req.get('accept')).includes('text/html'))
+        ) {
+          res.redirect(307, live.previewOrigin + req.originalUrl);
+          return;
+        }
+        return this.preview(req, res);
+      })
     );
     app.get(/^\/__devices__\/([\da-f-]+)\/?$/, (_req, res) => res.redirect('/?device=' + _req.params[0] + '#devices'));
     app.use(
@@ -653,11 +704,8 @@ export class PlatformServer {
           return;
         }
         if (req.url === '/legacy' || req.url.startsWith('/__apps__/') || req.url.startsWith('/__catalog__/')) {
-          if (!this.legacy) {
-            this.legacy = new CatalogServer({ ...this.options, port: 0, host: '127.0.0.1' });
-            await this.legacy.start();
-          }
-          return this.relay(req, res, this.legacy.url, req.url === '/legacy' ? '/' : req.url);
+          res.status(410).json({ error: '管理台禁止同源执行应用；请创建设备使用隔离预览。独立 catalog CLI 保持可用。' });
+          return;
         }
         res.status(404).json({ error: '入口不存在' });
       })
@@ -681,7 +729,7 @@ export class PlatformServer {
           !live ||
           live.lease !== heartbeat[2] ||
           live.attached !== heartbeat[3] ||
-          !this.authorized(req as any) ||
+          !this.previewAuthorized(req, live) ||
           !['http://' + req.headers.host, 'https://' + req.headers.host].includes(String(req.headers.origin))
         ) {
           socket.destroy();
@@ -692,7 +740,7 @@ export class PlatformServer {
           ws.on('close', () => live.heartbeats.delete(ws));
           ws.on('error', () => ws.terminate());
           ws.on('message', data => {
-            if (this.runners.get(heartbeat[1]) !== live || live.attached !== heartbeat[3] || !this.authorized(req as any)) {
+            if (this.runners.get(heartbeat[1]) !== live || live.attached !== heartbeat[3] || !this.previewAuthorized(req, live)) {
               ws.close(4001, 'Preview ended');
               return;
             }
@@ -735,7 +783,7 @@ export class PlatformServer {
         if (
           !live ||
           live.lease !== business[2] ||
-          !this.authorized(req as any) ||
+          !this.previewAuthorized(req, live) ||
           !['http://' + req.headers.host, 'https://' + req.headers.host].includes(String(req.headers.origin))
         ) {
           socket.destroy();
@@ -746,12 +794,14 @@ export class PlatformServer {
       }
       const m = /^\/__devices__\/([\da-f-]+)\/session\/([\da-f-]+)(\/__wxa__\/ws.*)$/.exec(req.url || '');
       const live = m && this.runners.get(m[1]);
-      if (!m || !live || live.lease !== m[2] || !this.authorized(req as any)) {
+      if (!m || !live || live.lease !== m[2] || !this.previewAuthorized(req, live)) {
         socket.destroy();
         return;
       }
       const d = this.device(m[1]);
-      const upstream = http.request(new URL(live.server.url + '/__apps__/' + d.appid + m[3]), { headers: req.headers });
+      const upstream = http.request(new URL(live.server.url + '/__apps__/' + d.appid + m[3]), {
+        headers: { ...req.headers, 'x-wxa-backend-token': live.backendToken }
+      });
       upstream.on('upgrade', (response, remote, first) => {
         socket.write(
           'HTTP/1.1 101 Switching Protocols\r\n' +
@@ -851,14 +901,20 @@ export class PlatformServer {
       version: pkg.version,
       state: 'stopped',
       createdAt: now(),
+      browserEpoch: randomUUID(),
       fileSession: randomUUID()
     });
   }
-  async startDevice(id: string, owner: string, takeover = false) {
+  async startDevice(id: string, owner: string, takeover = false, managerOrigin = this.address) {
     requireValue(owner.length >= 8 && owner.length <= 128, '无效预览控制端');
     requireValue(!this.starting.has(id), '设备正在启动');
     const active = this.runners.get(id);
-    if (active?.owner === owner) return { url: this.previewUrl(id, active.lease), lease: active.lease };
+    if (active?.owner === owner)
+      return {
+        url: this.previewUrl(id, active.lease),
+        isolatedUrl: active.previewOrigin + this.previewUrl(id, active.lease),
+        lease: active.lease
+      };
     this.starting.add(id);
     let allocated: CatalogServer | undefined, sender: ReturnType<typeof outboundFetch> | undefined;
     try {
@@ -870,6 +926,8 @@ export class PlatformServer {
       const d = this.device(id),
         pkg = this.store.get('packages', d.packageId);
       requireValue(pkg?.state === 'ready', '包版本不可用');
+      const isolation = previewIsolation(d.id, d.browserEpoch, managerOrigin);
+      const backendToken = randomBytes(32).toString('hex');
       const lease = randomUUID(),
         publicPath = this.previewUrl(id, lease).replace(/\/$/, '');
 
@@ -898,6 +956,7 @@ export class PlatformServer {
         port: 0,
         host: '127.0.0.1',
         publicPrefix: publicPath,
+        backendToken,
         baseLibVersion: this.settings().baseLibVersion,
         device: {
           model: info.model,
@@ -910,7 +969,12 @@ export class PlatformServer {
           fingerprint: resolved.profile,
           hasSystemProxy: !!d.proxyId
         },
-        deviceSession: { id: d.id, fileSession: d.fileSession, directory: this.deviceDirectory(d.id) },
+        deviceSession: {
+          id: d.id,
+          fileSession: d.fileSession,
+          directory: this.deviceDirectory(d.id),
+          managerOrigin: isolation.managerOrigin
+        },
         codeApi: { ...this.codeApi(), wxid: d.wxid, lockedWxid: true },
         networkTransport: d.networkTransport || 'http-only'
       });
@@ -923,11 +987,12 @@ export class PlatformServer {
         jar,
         saveCookies: () => this.store.put('cookies', { id, jar: jar.toJSON() }),
         active: () => this.runners.get(id)?.lease === lease,
+        isAllowed: url => this.businessAllowed(url, isolation.managerOrigin),
         record: value => this.store.put('traffic', { ...value, deviceId: id, proxyId: d.proxyId, scope: 'WebSocket' })
       });
-      this.runners.set(id, { server, lease, owner, seen: Date.now(), send, sockets, heartbeats: new Set() });
+      this.runners.set(id, { server, lease, owner, ...isolation, backendToken, seen: Date.now(), send, sockets, heartbeats: new Set() });
       this.store.put('devices', { ...d, state: 'previewing', lastUsedAt: now() });
-      return { url: publicPath + '/', lease };
+      return { url: publicPath + '/', isolatedUrl: isolation.previewOrigin + publicPath + '/', lease };
     } catch (error) {
       if (!this.runners.has(id)) {
         sender?.close();
@@ -939,6 +1004,38 @@ export class PlatformServer {
     } finally {
       this.starting.delete(id);
     }
+  }
+  private managerOrigin(req: express.Request) {
+    const origin = String(req.body.managerOrigin || req.protocol + '://' + req.get('host'));
+    requireValue(origin === req.protocol + '://' + req.get('host'), '管理台源不匹配');
+    return origin;
+  }
+  private deviceRequest(req: http.IncomingMessage, live: { previewOrigin: string; managerOrigin: string }) {
+    if (req.headers.host !== new URL(live.previewOrigin).host) return false;
+    if (req.headers.origin && req.headers.origin !== live.previewOrigin) return false;
+    const site = req.headers['sec-fetch-site'];
+    if (site === 'cross-site' || site === 'same-site') {
+      // Only the management page may bootstrap an iframe or open an inspector document.
+      if (!['document', 'iframe'].includes(String(req.headers['sec-fetch-dest']))) return false;
+      try {
+        if (new URL(String(req.headers.referer)).origin !== live.managerOrigin) return false;
+      } catch {
+        return false;
+      }
+    }
+    return true;
+  }
+  private previewAuthorized(req: http.IncomingMessage, live: { previewOrigin: string; managerOrigin: string }) {
+    return isPreviewHost(req.headers.host || '') ? this.deviceRequest(req, live) : !!this.authorized(req as any);
+  }
+  private businessAllowed(url: URL, managerOrigin: string) {
+    const normalized = new URL(url.href.replace(/^ws/, 'http'));
+    if (isPreviewHost(normalized.host) || normalized.origin === managerOrigin || normalized.origin === this.address) return false;
+    if (/^\/(?:api\/platform\/|__devices__\/)/.test(normalized.pathname)) return false;
+    const port = normalized.port;
+    if (port && (new URL(this.address).port === port || [...this.runners.values()].some(r => new URL(r.server.url).port === port)))
+      return false;
+    return true;
   }
   private previewUrl(id: string, lease: string) {
     return '/__devices__/' + id + '/session/' + lease + '/';
@@ -962,7 +1059,10 @@ export class PlatformServer {
       return res.status(403).json({ error: '不允许跨站操作' });
     const live = this.runners.get(id);
     if (!live || live.lease !== lease) return res.status(409).json({ error: '预览会话已结束或被接管' });
-    res.setHeader('Content-Security-Policy', "frame-src 'self' blob:; form-action 'none'; base-uri 'self'");
+    res.setHeader(
+      'Content-Security-Policy',
+      `frame-src 'self' blob:; frame-ancestors 'self' ${live.managerOrigin}; form-action 'none'; base-uri 'self'; object-src 'none'; sandbox allow-scripts allow-same-origin allow-downloads`
+    );
     const d = this.device(id),
       prefix = this.previewUrl(id, lease).replace(/\/$/, '');
     if (tail === '/__platform__/socket') {
@@ -1051,7 +1151,7 @@ export class PlatformServer {
       const request = new Request('http://localhost' + targetPath, { method: req.method, headers, body: bytes, signal: controller.signal });
       const started = Date.now();
       const response = await privateProxyScript(
-        await proxyFetch(request, { fetch: live.send, isAllowed: () => true }),
+        await proxyFetch(request, { fetch: live.send, isAllowed: url => this.businessAllowed(url, live.managerOrigin) }),
         targetPath.replace('/__wxa__/proxy/', '').replace(/^(https?)\//, '$1://'),
         req.get('x-wxa-resource-destination') || '',
         req.get('x-wxa-resource-integrity') === '1'
@@ -1073,17 +1173,32 @@ export class PlatformServer {
       else res.end();
       return;
     }
-    return this.relay(req, res, live.server.url, '/__apps__/' + d.appid + tail + new URL(req.originalUrl, 'http://localhost').search);
+    return this.relay(
+      req,
+      res,
+      live.server.url,
+      '/__apps__/' + d.appid + tail + new URL(req.originalUrl, 'http://localhost').search,
+      live.backendToken
+    );
   }
-  private async relay(req: express.Request, res: express.Response, origin: string, url: string) {
+  private backendHeaders(input: http.IncomingHttpHeaders, token: string) {
+    const headers = { ...input, 'x-wxa-backend-token': token };
+    delete headers.cookie;
+    delete headers.authorization;
+    return headers;
+  }
+  private async relay(req: express.Request, res: express.Response, origin: string, url: string, backendToken: string) {
     await new Promise<void>((resolve, reject) => {
       const request = http.request(
         origin + url,
         // Preserve the browser-facing Host: file APIs construct absolute URLs.
         // Replacing it with the private runner port makes saved files unreachable.
-        { method: req.method, headers: req.headers },
+        { method: req.method, headers: this.backendHeaders(req.headers, backendToken) },
         response => {
-          res.writeHead(response.statusCode || 502, response.headers);
+          const headers = { ...response.headers };
+          for (const key of ['content-security-policy', 'origin-agent-cluster', 'referrer-policy', 'x-content-type-options'])
+            delete headers[key];
+          res.writeHead(response.statusCode || 502, headers);
           response.pipe(res);
           response.on('end', resolve);
           response.on('error', reject);
@@ -1231,7 +1346,7 @@ export class PlatformServer {
     const root = path.join(this.store.directory, 'backups', backup.id);
     const saved = JSON.parse(fs.readFileSync(path.join(root, 'state.json'), 'utf8'));
     requireValue(this.store.get('packages', saved.device.packageId), '备份使用的包已删除');
-    this.store.put('devices', { ...saved.device, state: 'stopped' });
+    this.store.put('devices', { ...saved.device, browserEpoch: randomUUID(), state: 'stopped' });
     if (saved.cookies) this.store.put('cookies', saved.cookies);
     else this.store.remove('cookies', d.id);
     if (saved.storage) this.store.put('storage', saved.storage);
@@ -1279,7 +1394,8 @@ export class PlatformServer {
     this.store.transaction(() => {
       for (const [kind, rows] of Object.entries(data)) {
         for (const row of this.store.list(kind)) this.store.remove(kind, row.id);
-        for (const row of rows as any[]) this.store.put(kind, row);
+        for (const row of rows as any[])
+          this.store.put(kind, kind === 'devices' ? { ...row, browserEpoch: randomUUID(), state: 'stopped' } : row);
       }
     });
     fs.rmSync(path.join(this.store.directory, 'devices'), { recursive: true, force: true });
@@ -1472,7 +1588,6 @@ export class PlatformServer {
       while (this.starting.size) await new Promise(r => setTimeout(r, 20));
       for (const id of [...this.runners.keys()]) await this.stopDevice(id);
       this.heartbeatSockets.close();
-      await this.legacy?.close();
       await this.patrol;
       await Promise.allSettled([...this.pendingJobs]);
       this.store.close();

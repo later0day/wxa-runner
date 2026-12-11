@@ -88,7 +88,8 @@ const APP_ROUTES =
 
 export interface DevServerOptions {
   projectPath: string;
-  deviceSession?: { id: string; fileSession: string; directory: string };
+  backendToken?: string;
+  deviceSession?: { id: string; fileSession: string; directory: string; managerOrigin?: string };
   /** Public path used by CatalogServer; the upstream itself still listens at /. */
   publicPath?: string;
   codeApi?: CodeApiOptions;
@@ -243,6 +244,10 @@ export class DevServer {
       if (this.options.forwardConsole) printBrowserReports(socket, this.logger);
     });
     server.on('upgrade', (req, socket, head) => {
+      if (this.options.backendToken && req.headers['x-wxa-backend-token'] !== this.options.backendToken) {
+        socket.destroy();
+        return;
+      }
       if (req.url?.startsWith('/__wxa__/ws')) {
         this.sockets!.handleUpgrade(req, socket, head, ws => this.sockets!.emit('connection', ws, req));
       } else {
@@ -285,6 +290,13 @@ export class DevServer {
 
   private createApp(): Express {
     const app = express();
+    app.use((req, res, next) => {
+      if (this.options.backendToken && req.get('x-wxa-backend-token') !== this.options.backendToken) {
+        res.status(403).json({ error: 'Private runner endpoint' });
+        return;
+      }
+      next();
+    });
     const root = this.project.root;
     const noStore = (res: Response) => res.setHeader('Cache-Control', 'no-store');
 
@@ -306,7 +318,11 @@ export class DevServer {
       const base = {
         externalServiceWorker: !!this.options.deviceSession,
         deviceSession: this.options.deviceSession
-          ? { id: this.options.deviceSession.id, fileSession: this.options.deviceSession.fileSession }
+          ? {
+              id: this.options.deviceSession.id,
+              fileSession: this.options.deviceSession.fileSession,
+              managerOrigin: this.options.deviceSession.managerOrigin
+            }
           : undefined,
         appid: this.project.appid,
         baseLibVersion: this.baseLib.version,

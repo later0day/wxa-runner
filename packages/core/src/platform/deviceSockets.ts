@@ -13,6 +13,7 @@ export interface DeviceSocketOptions {
   jar: CookieJar;
   saveCookies(): void;
   active(): boolean;
+  isAllowed?(url: URL): boolean;
   record(value: Record<string, unknown>): void;
 }
 interface Ticket {
@@ -36,6 +37,7 @@ export class DeviceSockets {
     if (this.tickets.size >= 32 || this.connections.size >= 16) throw Error('Device WebSocket connection limit reached');
     const url = new URL(input.url);
     if (!['ws:', 'wss:'].includes(url.protocol) || url.username || url.password || url.hash) throw Error('Invalid WebSocket URL');
+    if (this.options.isAllowed && !this.options.isAllowed(url)) throw Error('Control-plane WebSocket target denied');
     const protocols = input.protocols ?? [];
     if (
       !Array.isArray(protocols) ||

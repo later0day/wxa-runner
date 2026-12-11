@@ -1,0 +1,640 @@
+{
+  "checkedAt": "2026-12-11T06:59:07.046Z",
+  "files": 12,
+  "total": 111,
+  "passed": 111,
+  "skipped": 0,
+  "sources": [
+    "logs/preview-isolation-regression.json",
+    "logs/preview-isolation-final.json"
+  ],
+  "results": [
+    {
+      "file": "tests/e2e/catalog.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "业务快切：应用路径隔离和统一 code API 点击业务切换和切回；数据按 appid 隔离，旧标签不串包",
+          "status": "passed",
+          "durationMs": 8257
+        },
+        {
+          "name": "业务快切：应用路径隔离和统一 code API 两个应用的 wx.login 都走 code API，appid 固定绑定当前业务，每次获取新 code",
+          "status": "passed",
+          "durationMs": 2230
+        },
+        {
+          "name": "业务快切：应用路径隔离和统一 code API 有命名空间时用户文件、包内文件和 Worker 仍可用",
+          "status": "passed",
+          "durationMs": 2301
+        },
+        {
+          "name": "业务快切：应用路径隔离和统一 code API 未知业务不能启动，缺少 wxid 时明确失败",
+          "status": "passed",
+          "durationMs": 5
+        },
+        {
+          "name": "业务快切：应用路径隔离和统一 code API 启动脚本下载失败时工作台显示具体错误，刷新后可以重试",
+          "status": "passed",
+          "durationMs": 1680
+        },
+        {
+          "name": "业务快切：应用路径隔离和统一 code API 指定页没有内容时保留空白提示，不按历史报告认定首屏正常",
+          "status": "passed",
+          "durationMs": 7842
+        },
+        {
+          "name": "业务快切：应用路径隔离和统一 code API 转发运行器 JS 时提供 gzip；禁用 gzip 时保留原文",
+          "status": "passed",
+          "durationMs": 474
+        },
+        {
+          "name": "业务快切：应用路径隔离和统一 code API 扩展页面、内嵌预览和 WebSocket 都保持在当前业务；流量面板可打开",
+          "status": "passed",
+          "durationMs": 267
+        }
+      ]
+    },
+    {
+      "file": "tests/e2e/deviceSockets.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "device WS proxy: real SDK and browser integration defaults to blocking WS, requires stopped edit, and rejects unauthorized, cross-origin, cross-device and expired sockets",
+          "status": "passed",
+          "durationMs": 73
+        },
+        {
+          "name": "device WS proxy: real SDK and browser integration real wx.connectSocket and global WebSocket preserve binary, text, protocol and close through SOCKS5",
+          "status": "passed",
+          "durationMs": 1659
+        },
+        {
+          "name": "device WS proxy: real SDK and browser integration management UI persists the stopped device transport policy without changing proxy or fingerprint",
+          "status": "passed",
+          "durationMs": 150
+        }
+      ]
+    },
+    {
+      "file": "tests/e2e/game.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "小游戏：官方 WAGame、真实 Canvas、分包和 code API 导入的小游戏以 release 环境运行，未声明的展示版本保持未知",
+          "status": "passed",
+          "durationMs": 3
+        },
+        {
+          "name": "小游戏：官方 WAGame、真实 Canvas、分包和 code API 官方 SDK 启动并画出红色像素，不用 App/Page 伪装",
+          "status": "passed",
+          "durationMs": 3
+        },
+        {
+          "name": "小游戏：官方 WAGame、真实 Canvas、分包和 code API console.error 诊断保留显示，未抛异常时不误标游戏入口失败",
+          "status": "passed",
+          "durationMs": 22
+        },
+        {
+          "name": "小游戏：官方 WAGame、真实 Canvas、分包和 code API 浏览器指针映射到游戏逻辑尺寸，保留画布留白后的坐标",
+          "status": "passed",
+          "durationMs": 6
+        },
+        {
+          "name": "小游戏：官方 WAGame、真实 Canvas、分包和 code API 插件收到调用方的 customEnv，隔离环境并保留 SDK 缓存",
+          "status": "passed",
+          "durationMs": 1
+        },
+        {
+          "name": "小游戏：官方 WAGame、真实 Canvas、分包和 code API 下载的同源临时图片可被真实 Image 解码",
+          "status": "passed",
+          "durationMs": 15
+        },
+        {
+          "name": "小游戏：官方 WAGame、真实 Canvas、分包和 code API 冷加载、重复加载和单文件分包由 SDK 执行一次",
+          "status": "passed",
+          "durationMs": 12
+        },
+        {
+          "name": "小游戏：官方 WAGame、真实 Canvas、分包和 code API 无效包和执行异常明确失败，失败入口不加入已加载集合",
+          "status": "passed",
+          "durationMs": 9
+        },
+        {
+          "name": "小游戏：官方 WAGame、真实 Canvas、分包和 code API 本地 WASM 和 Brotli WASM 使用真实浏览器编译器",
+          "status": "passed",
+          "durationMs": 5
+        },
+        {
+          "name": "小游戏：官方 WAGame、真实 Canvas、分包和 code API 下载文件得到可读写的真实临时地址，失败不伪装成功",
+          "status": "passed",
+          "durationMs": 31
+        },
+        {
+          "name": "小游戏：官方 WAGame、真实 Canvas、分包和 code API 引擎接管 DOM 后网络流量仍记录真实请求和响应",
+          "status": "passed",
+          "durationMs": 115
+        },
+        {
+          "name": "小游戏：官方 WAGame、真实 Canvas、分包和 code API 文件持久读写、包内资源读取；登录经统一 code API 绑定当前 appid",
+          "status": "passed",
+          "durationMs": 20
+        }
+      ]
+    },
+    {
+      "file": "tests/e2e/gameDeviceStorage.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "小游戏适配器接管存储后的设备隔离 严格模式适配器可启动，两台同 appid 设备的存储和清理互不影响",
+          "status": "passed",
+          "durationMs": 1070
+        },
+        {
+          "name": "小游戏适配器接管存储后的设备隔离 关闭重开恢复 wx 适配器数据，预览会话存储重新隔离",
+          "status": "passed",
+          "durationMs": 489
+        },
+        {
+          "name": "小游戏适配器接管存储后的设备隔离 服务重启和新浏览器上下文后，两台设备仍各自恢复数据",
+          "status": "passed",
+          "durationMs": 1080
+        }
+      ]
+    },
+    {
+      "file": "tests/e2e/platform.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "six-section platform browser acceptance runs real UI operations in all six sections and creates a stopped device",
+          "status": "passed",
+          "durationMs": 2744
+        },
+        {
+          "name": "six-section platform browser acceptance isolates same-app storage, files, SDK global storage, cookies, workers, wxid and UA",
+          "status": "passed",
+          "durationMs": 2208
+        },
+        {
+          "name": "six-section platform browser acceptance saves before stop and survives reopening in a new browser context",
+          "status": "passed",
+          "durationMs": 3266
+        },
+        {
+          "name": "six-section platform browser acceptance rejects an occupied preview, permits explicit takeover, and stops business execution after closing preview",
+          "status": "passed",
+          "durationMs": 51
+        },
+        {
+          "name": "six-section platform browser acceptance routes browser images, CSS, fonts, HTTP/HTTPS, upload bodies and media Range through each device proxy",
+          "status": "passed",
+          "durationMs": 5691
+        },
+        {
+          "name": "six-section platform browser acceptance recovers confirmed state after a renderer crash and heartbeat expiry, then a server restart",
+          "status": "passed",
+          "durationMs": 17718
+        },
+        {
+          "name": "six-section platform browser acceptance finishes CSV, package, proxy, settings and device maintenance using the UI",
+          "status": "passed",
+          "durationMs": 3252
+        },
+        {
+          "name": "six-section platform browser acceptance keeps a live preview lease while synchronous business JS blocks the main thread beyond the disconnect timeout",
+          "status": "passed",
+          "durationMs": 20681
+        },
+        {
+          "name": "six-section platform browser acceptance keeps the control lease when all six browser HTTP connections are occupied by long business requests",
+          "status": "passed",
+          "durationMs": 21216
+        },
+        {
+          "name": "six-section platform browser acceptance confirms storage and closes preview while all business HTTP slots are still occupied",
+          "status": "passed",
+          "durationMs": 1789
+        },
+        {
+          "name": "six-section platform browser acceptance imports captured JSON through the UI, explicitly binds it, and reads it through the actual SDK",
+          "status": "passed",
+          "durationMs": 2109
+        }
+      ]
+    },
+    {
+      "file": "tests/e2e/previewIsolation.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "device preview browser security boundary separates management, same-app devices, and game origins; blocks escaped globals and ancestor DOM",
+          "status": "passed",
+          "durationMs": 14
+        },
+        {
+          "name": "device preview browser security boundary isolates native Storage, cookies, IndexedDB, CacheStorage, BroadcastChannel and dedicated Worker origins",
+          "status": "passed",
+          "durationMs": 33
+        },
+        {
+          "name": "device preview browser security boundary rejects control APIs, other devices, forged host/session combinations and proxy traversal",
+          "status": "passed",
+          "durationMs": 27
+        },
+        {
+          "name": "device preview browser security boundary protects every private Catalog/Dev/Game backend even if its port is discovered",
+          "status": "passed",
+          "durationMs": 33
+        },
+        {
+          "name": "device preview browser security boundary rejects wrong message sources and unsupported commands; routes and flushes through the authorized bridge",
+          "status": "passed",
+          "durationMs": 3478
+        },
+        {
+          "name": "device preview browser security boundary preserves device origin on reopen but rotates it for reset/restore and rejects expired sessions",
+          "status": "passed",
+          "durationMs": 483
+        },
+        {
+          "name": "device preview browser security boundary releases only the matching controller lease after takeover",
+          "status": "passed",
+          "durationMs": 25
+        },
+        {
+          "name": "device preview browser security boundary uses the browser-facing port through a forwarding proxy, including heartbeat and graceful stop",
+          "status": "passed",
+          "durationMs": 285
+        },
+        {
+          "name": "device preview browser security boundary fails closed for unsupported remote origins and prevents browser execution on old management URLs",
+          "status": "passed",
+          "durationMs": 13
+        }
+      ]
+    },
+    {
+      "file": "tests/integration/proxy.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "网络代理 转发方法、请求体和浏览器无法直接设置的请求头",
+          "status": "passed",
+          "durationMs": 50
+        },
+        {
+          "name": "网络代理 响应头和 set-cookie 以编码后的 JSON 返回给浏览器",
+          "status": "passed",
+          "durationMs": 5
+        },
+        {
+          "name": "网络代理 原地址的路径和查询参数原样转发，编码过的字符不被解码",
+          "status": "passed",
+          "durationMs": 6
+        },
+        {
+          "name": "网络代理 路径里有单独的 % 或非 UTF-8 编码时照样转发",
+          "status": "passed",
+          "durationMs": 8
+        },
+        {
+          "name": "网络代理 x-wxa-headers 不是合法 JSON 时按没有自定义请求头转发",
+          "status": "passed",
+          "durationMs": 5
+        },
+        {
+          "name": "网络代理 上传文件（multipart）时用浏览器生成的 content-type，小程序设置的 content-type 带不上 boundary，被替换",
+          "status": "passed",
+          "durationMs": 5
+        },
+        {
+          "name": "网络代理 上游没有响应体时照样返回状态码",
+          "status": "passed",
+          "durationMs": 4
+        },
+        {
+          "name": "网络代理 响应体传到一半上游断开时，浏览器端的请求失败，而不是拿到截断的内容",
+          "status": "passed",
+          "durationMs": 37
+        },
+        {
+          "name": "网络代理 保留上游的状态码",
+          "status": "passed",
+          "durationMs": 7
+        },
+        {
+          "name": "网络代理 非法地址和连接失败时标记为代理错误",
+          "status": "passed",
+          "durationMs": 6
+        }
+      ]
+    },
+    {
+      "file": "tests/platform/deviceSockets.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "device WebSocket egress http forwards ws with correct IP, headers, binary and protocol",
+          "status": "passed",
+          "durationMs": 30
+        },
+        {
+          "name": "device WebSocket egress http forwards wss with correct IP, headers, binary and protocol",
+          "status": "passed",
+          "durationMs": 22
+        },
+        {
+          "name": "device WebSocket egress https forwards ws with correct IP, headers, binary and protocol",
+          "status": "passed",
+          "durationMs": 23
+        },
+        {
+          "name": "device WebSocket egress https forwards wss with correct IP, headers, binary and protocol",
+          "status": "passed",
+          "durationMs": 11
+        },
+        {
+          "name": "device WebSocket egress socks5 forwards ws with correct IP, headers, binary and protocol",
+          "status": "passed",
+          "durationMs": 22
+        },
+        {
+          "name": "device WebSocket egress socks5 forwards wss with correct IP, headers, binary and protocol",
+          "status": "passed",
+          "durationMs": 8
+        },
+        {
+          "name": "device WebSocket egress does not contact target when proxy fails; records failure and rejects ticket reuse",
+          "status": "passed",
+          "durationMs": 5
+        },
+        {
+          "name": "device WebSocket egress stop kills active sockets and invalidates pending tickets",
+          "status": "passed",
+          "durationMs": 5
+        }
+      ]
+    },
+    {
+      "file": "tests/platform/migration.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "local catalog migration rehearsal migrates all 39 packages and preserves every historical report without changing business verdicts",
+          "status": "passed",
+          "durationMs": 938
+        }
+      ]
+    },
+    {
+      "file": "tests/platform/proxy.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "proxy exit inspection response formats validates {\"ip\":\"192.0.2.1\"}",
+          "status": "passed",
+          "durationMs": 1
+        },
+        {
+          "name": "proxy exit inspection response formats validates {\"origin\":\"192.0.2.2\"}",
+          "status": "passed",
+          "durationMs": 0
+        },
+        {
+          "name": "proxy exit inspection response formats validates  2001:db8::1",
+          "status": "passed",
+          "durationMs": 0
+        },
+        {
+          "name": "proxy exit inspection response formats validates \"192.0.2.3\"",
+          "status": "passed",
+          "durationMs": 0
+        },
+        {
+          "name": "proxy exit inspection response formats validates {\"origin\":\"192.0.2.1, 192.0.2.2\"}",
+          "status": "passed",
+          "durationMs": 0
+        },
+        {
+          "name": "proxy exit inspection response formats validates <html>200 OK</html>",
+          "status": "passed",
+          "durationMs": 0
+        },
+        {
+          "name": "proxy exit inspection response formats validates {\"ip\":null}",
+          "status": "passed",
+          "durationMs": 0
+        },
+        {
+          "name": "proxy exit inspection response formats validates null",
+          "status": "passed",
+          "durationMs": 0
+        },
+        {
+          "name": "controlled authenticated proxy matrix rejects a response when cookie persistence fails without throwing out of the request callback",
+          "status": "passed",
+          "durationMs": 12
+        },
+        {
+          "name": "controlled authenticated proxy matrix http proxies HTTP, HTTPS, redirects, uploads and media Range without leaking auth",
+          "status": "passed",
+          "durationMs": 70
+        },
+        {
+          "name": "controlled authenticated proxy matrix https proxies HTTP, HTTPS, redirects, uploads and media Range without leaking auth",
+          "status": "passed",
+          "durationMs": 42
+        },
+        {
+          "name": "controlled authenticated proxy matrix socks5 proxies HTTP, HTTPS, redirects, uploads and media Range without leaking auth",
+          "status": "passed",
+          "durationMs": 32
+        },
+        {
+          "name": "controlled authenticated proxy matrix never retries directly after a proxy disconnect or authentication failure",
+          "status": "passed",
+          "durationMs": 9
+        }
+      ]
+    },
+    {
+      "file": "tests/platform/server.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "platform management authenticates the independent heartbeat socket by admin, origin, live lease and claimed controller",
+          "status": "passed",
+          "durationMs": 179
+        },
+        {
+          "name": "platform management keeps public reference provenance through CRUD and copy without marking it as a device capture",
+          "status": "passed",
+          "durationMs": 113
+        },
+        {
+          "name": "platform management persists explicitly selected environment simulation per device and refuses proxy location on direct devices",
+          "status": "passed",
+          "durationMs": 109
+        },
+        {
+          "name": "platform management protects snapshot ingestion, validates before writing and binds only explicitly selected stopped devices",
+          "status": "passed",
+          "durationMs": 126
+        },
+        {
+          "name": "platform management previews CSV duplicates against saved templates and retains source metadata",
+          "status": "passed",
+          "durationMs": 76
+        },
+        {
+          "name": "platform management protects management and preview entry, rejects CSRF, keeps directory honest",
+          "status": "passed",
+          "durationMs": 69
+        },
+        {
+          "name": "platform management copies fingerprint snapshots, fixes appid and requires explicit direct connection",
+          "status": "passed",
+          "durationMs": 90
+        },
+        {
+          "name": "platform management leases previews, locks running edits, scopes app info and rejects stale control",
+          "status": "passed",
+          "durationMs": 162
+        },
+        {
+          "name": "platform management returns usable public-origin temporary files and rejects another device file session",
+          "status": "passed",
+          "durationMs": 238
+        },
+        {
+          "name": "platform management closes an open inspector WebSocket before waiting for HTTP shutdown",
+          "status": "passed",
+          "durationMs": 144
+        },
+        {
+          "name": "platform management backs up before upgrade/reset and restores across server restart",
+          "status": "passed",
+          "durationMs": 127
+        },
+        {
+          "name": "platform management imports a source project, deduplicates hashes, reports conflicts and leaves failures out of package repository",
+          "status": "passed",
+          "durationMs": 256
+        },
+        {
+          "name": "platform management keeps proxy credentials server-side and records failed checks without claiming success",
+          "status": "passed",
+          "durationMs": 122
+        }
+      ]
+    },
+    {
+      "file": "tests/unit/proxyFetch.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "Fetch 代理 代理保留编码路径、方法和请求体，只转发小程序自定义头",
+          "status": "passed",
+          "durationMs": 7
+        },
+        {
+          "name": "Fetch 代理 代理忽略无效自定义头 {broken",
+          "status": "passed",
+          "durationMs": 2
+        },
+        {
+          "name": "Fetch 代理 代理忽略无效自定义头 null",
+          "status": "passed",
+          "durationMs": 0
+        },
+        {
+          "name": "Fetch 代理 代理上传 multipart 时保留浏览器生成的 boundary",
+          "status": "passed",
+          "durationMs": 2
+        },
+        {
+          "name": "Fetch 代理 代理编码完整响应头和多条 cookie，并移除失效的传输头",
+          "status": "passed",
+          "durationMs": 3
+        },
+        {
+          "name": "Fetch 代理 代理在上游尚未结束时返回首块数据，并传递后续流错误",
+          "status": "passed",
+          "durationMs": 2
+        },
+        {
+          "name": "Fetch 代理 代理保留无响应体状态码",
+          "status": "passed",
+          "durationMs": 0
+        },
+        {
+          "name": "Fetch 代理 代理拒绝错误目标 ftp/example.com/",
+          "status": "passed",
+          "durationMs": 1
+        },
+        {
+          "name": "Fetch 代理 代理拒绝错误目标 https/example.com:bad/",
+          "status": "passed",
+          "durationMs": 0
+        },
+        {
+          "name": "Fetch 代理 代理连接失败时返回具体原因",
+          "status": "passed",
+          "durationMs": 1
+        },
+        {
+          "name": "Fetch 代理 代理拒绝白名单外域名且不发送请求",
+          "status": "passed",
+          "durationMs": 0
+        },
+        {
+          "name": "Fetch 代理 代理逐跳解析相对重定向并阻止跳转到白名单外",
+          "status": "passed",
+          "durationMs": 1
+        },
+        {
+          "name": "Fetch 代理 代理超过 20 跳时终止重定向并说明跳数",
+          "status": "passed",
+          "durationMs": 1
+        },
+        {
+          "name": "Fetch 代理 代理未设置白名单时保留自动跟随重定向",
+          "status": "passed",
+          "durationMs": 1
+        },
+        {
+          "name": "Fetch 代理 代理跟随 307 跳转时重发方法、请求体和同源凭据",
+          "status": "passed",
+          "durationMs": 0
+        },
+        {
+          "name": "Fetch 代理 代理跟随 308 跳转时重发方法、请求体和同源凭据",
+          "status": "passed",
+          "durationMs": 0
+        },
+        {
+          "name": "Fetch 代理 代理跟随 301 跳转时将 POST 改为 GET，跨源移除凭据",
+          "status": "passed",
+          "durationMs": 1
+        },
+        {
+          "name": "Fetch 代理 代理跟随 302 跳转时将 POST 改为 GET，跨源移除凭据",
+          "status": "passed",
+          "durationMs": 1
+        },
+        {
+          "name": "Fetch 代理 代理跟随 303 跳转时将 POST 改为 GET，跨源移除凭据",
+          "status": "passed",
+          "durationMs": 0
+        },
+        {
+          "name": "Fetch 代理 代理将客户端取消信号传给上游",
+          "status": "passed",
+          "durationMs": 10
+        }
+      ]
+    }
+  ]
+}

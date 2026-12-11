@@ -55,7 +55,7 @@ export interface DeviceProfile {
 
 /** /__wxa__/app-info.json */
 export interface AppInfo {
-  deviceSession?: { id: string; fileSession: string };
+  deviceSession?: { id: string; fileSession: string; managerOrigin?: string };
   version: number;
   appid: string;
   baseLibVersion: string;

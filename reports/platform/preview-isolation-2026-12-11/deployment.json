@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-12-11T07:06:17.143Z",
+  "port": 3000,
+  "httpStatus": 200,
+  "originAgentCluster": "?1",
+  "devices": 5,
+  "packages": 39,
+  "proxies": 10,
+  "immutableConfigurationsPreserved": true,
+  "browserEpochMigrated": true,
+  "allPreviewsStopped": true,
+  "liveIsolationPassed": 5,
+  "rawAdminCookieSent": false,
+  "backupAvailable": true
+}

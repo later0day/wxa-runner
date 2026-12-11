@@ -173,7 +173,9 @@ describe.skipIf(!e2eReady)('业务快切：应用路径隔离和统一 code API'
       await page.goto(base + '/?app=' + ids[0]);
       await page.waitForFunction(() => document.getElementById('status')?.textContent === '启动失败');
       expect(await page.locator('#empty').isVisible()).toBe(true);
-      expect(await page.locator('#empty').innerText()).toContain('service-bootstrap.js');
+      const error = await page.locator('#empty').innerText();
+      expect(error).toContain('app:///app-service.js');
+      expect(error).not.toContain(new URL(base).origin);
     } finally {
       await page.unrouteAll();
     }

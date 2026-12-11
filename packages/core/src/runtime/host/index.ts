@@ -32,7 +32,7 @@ async function main() {
   const host = new Host(info, root, sendReport, deviceStorage);
   (window as any).__wxaHost = host;
   window.addEventListener('message', event => {
-    if (event.origin === location.origin && event.source === window.parent && event.data?.type === 'wxa-open-path')
+    if (!info.deviceSession && event.origin === location.origin && event.source === window.parent && event.data?.type === 'wxa-open-path')
       void host.enqueueRoute(() => host.reLaunch('/' + String(event.data.path || info.pages[0]).replace(/^\//, '')));
   });
 
