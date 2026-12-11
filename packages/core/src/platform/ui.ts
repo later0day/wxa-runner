@@ -21,7 +21,11 @@ function platformClient() {
     preview: any = null,
     filter = '',
     timer: any;
-  const owner = crypto.randomUUID();
+  // HTTP LAN/IP origins lack randomUUID, but still provide cryptographic random bytes.
+  const owner =
+    typeof crypto.randomUUID === 'function'
+      ? crypto.randomUUID()
+      : Array.from(crypto.getRandomValues(new Uint8Array(16)), value => value.toString(16).padStart(2, '0')).join('');
   const esc = (v: any) =>
     String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
   const date = (v: any) => (v ? new Date(v).toLocaleString() : '未知');

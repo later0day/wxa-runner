@@ -819,4 +819,19 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     await page.getByRole('heading', { name: /^1 \/ \d+ 个$/ }).waitFor();
     expect(await page.locator('#coverage-results').innerText()).toContain('systemInfo');
   });
+  it('renders administrator login when randomUUID is unavailable on HTTP IP origins', async () => {
+    const context = await browser.newContext();
+    try {
+      await context.addInitScript(() => Object.defineProperty(crypto, 'randomUUID', { value: undefined, configurable: true }));
+      const p = await context.newPage();
+      const errors: string[] = [];
+      p.on('pageerror', e => errors.push(e.message));
+      const response = await p.goto(base + '/#coverage');
+      await p.getByRole('heading', { name: '管理员登录', exact: true }).waitFor();
+      expect(response?.status()).toBe(200);
+      expect(errors).toEqual([]);
+    } finally {
+      await context.close();
+    }
+  });
 });

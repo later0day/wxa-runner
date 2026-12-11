@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-11T13:47:12.382Z",
+  "beforePid": 2806218,
+  "afterPid": 2806622,
+  "status": "online",
+  "restarts": 1,
+  "autorestart": true,
+  "recoveryMs": 2430,
+  "httpStatus": 200,
+  "persisted": true,
+  "publicBrowser": {
+    "url": "http://47.242.209.41:3000/#coverage",
+    "httpStatus": 200,
+    "loginFormVisible": true,
+    "pageErrors": [],
+    "secureContext": false
+  },
+  "systemStartup": {
+    "unit": "pm2-root.service",
+    "active": true,
+    "enabled": true
+  },
+  "oldStandaloneService": "disabled and removed",
+  "backup": "/root/wxa/platform-data/backups/pm2-migration-2026-12-11T13-45-37-131Z"
+}
