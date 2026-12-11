@@ -40,7 +40,7 @@ describe.skipIf(!e2eReady)('小游戏：官方 WAGame、真实 Canvas、分包�
       'empty.wasm': Buffer.from('0061736d01000000', 'hex'),
       'empty.wasm.br': brotliCompressSync(Buffer.from('0061736d01000000', 'hex')),
       'value.txt': 'game asset',
-      '__plugin__/wx0000000000000004/plugin.js': `define('__plugin__/wx0000000000000004',function(require,module,exports){module.exports={env:pluginEnv.customEnv,runCount:globalThis.pluginRuns=(globalThis.pluginRuns||0)+1};});`
+      '__plugin__/wx0000000000000004/plugin.js': `define('__plugin__/wx0000000000000004',function(require,module,exports){module.exports={env:pluginEnv.customEnv,runCount:globalThis.pluginRuns=(globalThis.pluginRuns||0)+1,report(data){pluginEnv.reportKeyValue(data)}};});`
     });
     codeServer = http.createServer((req, res) => {
       if (req.method === 'GET') {
@@ -162,6 +162,27 @@ describe.skipIf(!e2eReady)('小游戏：官方 WAGame、真实 Canvas、分包�
         return { value: plugin.env.value, runs: plugin.runCount, same: plugin === again, leaked: 'pluginEnv' in window };
       })
     ).toEqual({ value: 42, runs: 1, same: true, leaked: false });
+  });
+  it('插件遥测回调接收真实参数、标记本地接收且限制历史条数', async () => {
+    expect(
+      await page.evaluate(() => {
+        const plugin = (window as any).requirePlugin('fixture');
+        for (let n = 0; n < 105; n++) plugin.report({ key: 20267, value: 'fixture-' + n, immediately: true });
+        const records = (window as any).__wxa_game__.pluginReports;
+        return { count: records.length, first: records[0].value, last: records.at(-1) };
+      })
+    ).toEqual({
+      count: 100,
+      first: 'fixture-5',
+      last: {
+        provider: 'wx0000000000000004',
+        key: '20267',
+        value: 'fixture-104',
+        immediately: true,
+        destination: 'runner-local',
+        timestamp: expect.any(Number)
+      }
+    });
   });
   it('下载的同源临时图片可被真实 Image 解码', async () => {
     expect(

@@ -50,6 +50,14 @@ const state = {
   diagnostics: [] as string[],
   missingApis: [] as string[],
   unavailableApis: [{ api: 'createPageManager', reason: 'Requires the WeChat native half-screen page host' }],
+  pluginReports: [] as Array<{
+    provider: string;
+    key: string;
+    value: string;
+    immediately: boolean;
+    destination: 'runner-local';
+    timestamp: number;
+  }>,
   requests: [] as unknown[]
 };
 g.__wxa_game__ = state;
@@ -432,7 +440,22 @@ async function boot() {
   if (g.getCloudSDKGlobalVar) runGameScript('/__baselib__/WACloud.js', readSync('/__baselib__/WACloud.js'));
   for (const plugin of info.game.plugins)
     if (plugin.cached) {
-      pluginEnvs[plugin.provider] = { customEnv: {} };
+      pluginEnvs[plugin.provider] = {
+        customEnv: {},
+        // Native WeChat hosts supply this callback to their plugins. Keep a
+        // bounded, device-local trace; this does not upload to WeChat telemetry.
+        reportKeyValue(data: { key?: unknown; value?: unknown; immediately?: boolean }) {
+          state.pluginReports.push({
+            provider: plugin.provider,
+            key: String(data?.key ?? '').slice(0, 64),
+            value: String(data?.value ?? '').slice(0, 4096),
+            immediately: data?.immediately === true,
+            destination: 'runner-local',
+            timestamp: Date.now()
+          });
+          if (state.pluginReports.length > 100) state.pluginReports.shift();
+        }
+      };
       execute('__plugin__/' + plugin.provider + '/plugin.js');
     }
   g.requirePlugin = (alias: string, options?: { customEnv?: Record<string, unknown> }) => {

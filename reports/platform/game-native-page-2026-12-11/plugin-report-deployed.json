@@ -1,0 +1,60 @@
+{
+  "appid": "wx09a75a3a7bb79b59",
+  "phase": "entry-executed",
+  "entryExecuted": true,
+  "draws": 17094,
+  "loaded": [
+    "__plugin__/wxaed5ace05d92b218/plugin.js",
+    "game.js",
+    "subpackages/script/game.js"
+  ],
+  "errors": [],
+  "errorDetails": [],
+  "diagnostics": [],
+  "pluginReportCount": 3,
+  "pluginReports": [
+    {
+      "provider": "wxaed5ace05d92b218",
+      "key": "26340",
+      "destination": "runner-local",
+      "valueLength": 116
+    },
+    {
+      "provider": "wxaed5ace05d92b218",
+      "key": "26340",
+      "destination": "runner-local",
+      "valueLength": 132
+    },
+    {
+      "provider": "wxaed5ace05d92b218",
+      "key": "26340",
+      "destination": "runner-local",
+      "valueLength": 827
+    }
+  ],
+  "unavailableApis": [
+    {
+      "api": "createPageManager",
+      "reason": "Requires the WeChat native half-screen page host"
+    }
+  ],
+  "factoryPresent": false,
+  "calls": [
+    {
+      "method": "loadWeCare",
+      "result": "resolved-with-native-capability-unavailable"
+    },
+    {
+      "method": "showWeCare",
+      "result": "resolved-with-native-capability-unavailable"
+    },
+    {
+      "method": "showWeChatGamesCircleRecommend",
+      "result": "resolved-with-native-capability-unavailable"
+    }
+  ],
+  "canvasCount": 1,
+  "httpStatus": 200,
+  "pageErrors": [],
+  "at": "2026-12-11T12:01:29.502Z"
+}
