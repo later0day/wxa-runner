@@ -144,7 +144,6 @@ describe.skipIf(!e2eReady)('real SDK device capability contracts', () => {
   it('delivers unsupported fail callbacks, never empty biometric or risk success', async () => {
     const rows = await call('unsupported');
     for (const api of [
-      'getScreenRecordingState',
       'getRiskControlFingerprint',
       'checkIsSoterEnrolledInDevice',
       'startSoterAuthentication',
@@ -155,6 +154,7 @@ describe.skipIf(!e2eReady)('real SDK device capability contracts', () => {
       'getHCEState'
     ])
       expect(rows[api], api).toMatchObject({ outcome: 'fail', errMsg: expect.stringContaining(':fail') });
+    expect(rows.getScreenRecordingState).toMatchObject({ outcome: 'success', state: 'off' });
     expect(rows.soter.supportMode).toEqual([]);
   });
   it('delivers real browser offline/online events and respects off()', async () => {

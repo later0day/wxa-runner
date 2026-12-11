@@ -103,10 +103,9 @@ describe('device capability state and data sources', () => {
     expect(invoke(state, 'getLocalIPAddress')).toMatchObject({ localip: '192.0.2.31', netmask: '255.255.255.0' });
     expect(invoke(state, 'checkIsOpenAccessibility').open).toBe(false);
   });
-  it('never returns empty success for unavailable native credentials or recording', () => {
+  it('never returns empty success for unavailable native credentials', () => {
     const state = new DeviceCapabilities({ device: profile() });
     for (const api of [
-      'getScreenRecordingState',
       'getRiskControlFingerprint',
       'startSoterAuthentication',
       'checkIsSoterEnrolledInDevice',

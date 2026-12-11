@@ -783,26 +783,23 @@ function platformClient() {
       act('环境模拟', () =>
         modal(
           '设备环境模拟',
-          '<p>定位使用绑定代理出口的城市估计；局域网 IP 和录屏为随机模拟值，保存后保持稳定。请先停止设备。</p>' +
+          '<p>定位使用绑定代理出口的城市估计；局域网 IP 为随机模拟值，保存后保持稳定。录屏状态固定为 off。请先停止设备。</p>' +
             '<label class="check"><input type="checkbox" name="proxyLocation" ' +
             (d.environment?.proxyLocation ? 'checked' : '') +
             '>定位匹配代理出口（启动时查询，失败则不启动）</label>' +
             '<label class="check"><input type="checkbox" name="randomLocalIP" ' +
             (d.environment?.localIPAddress ? 'checked' : '') +
             '>随机局域网 IP</label>' +
-            '<label class="check"><input type="checkbox" name="randomRecording" ' +
-            (d.environment?.recordingState ? 'checked' : '') +
-            '>随机录屏状态</label><pre>' +
+            '<p>录屏状态：off（固定模拟值）</p><pre>' +
             esc(JSON.stringify(d.environment || {}, null, 2)) +
             '</pre>',
           async f => {
-            await api(
-              'devices/' + d.id + '/environment',
-              'POST',
-              Object.fromEntries(
-                ['proxyLocation', 'randomLocalIP', 'randomRecording'].map(k => [k, (f.elements.namedItem(k) as HTMLInputElement).checked])
-              )
-            );
+            await api('devices/' + d.id + '/environment', 'POST', {
+              ...Object.fromEntries(
+                ['proxyLocation', 'randomLocalIP'].map(k => [k, (f.elements.namedItem(k) as HTMLInputElement).checked])
+              ),
+              randomRecording: false
+            });
             await load();
           }
         )

@@ -12,7 +12,8 @@ export function generateEnvironment(input: any, old: any = {}) {
     ...(input.randomLocalIP
       ? { localIPAddress: old.localIPAddress || { localip: `192.168.${randomInt(1, 255)}.${randomInt(2, 255)}`, netmask: '255.255.255.0' } }
       : {}),
-    ...(input.randomRecording ? { recordingState: old.recordingState || (randomInt(2) ? 'on' : 'off') } : {})
+    // Legacy randomRecording is accepted for API compatibility; recording is always off.
+    recordingState: 'off'
   };
 }
 
@@ -41,9 +42,9 @@ export function gcj02(latitude: number, longitude: number) {
 }
 
 export async function resolveEnvironment(profile: any, environment: any, send: typeof fetch) {
-  if (!environment) return { profile, environment };
+  if (!environment) return { profile: { ...profile, systemInfo: { ...profile.systemInfo, simulatedRecordingState: 'off' } }, environment };
   const info = { ...profile.systemInfo };
-  const next = { ...environment };
+  const next = { ...environment, recordingState: 'off' };
   if (environment.proxyLocation) {
     const response = await send('https://ipwho.is/', { signal: AbortSignal.timeout(10000) });
     if (!response.ok) throw Error('代理定位查询失败：HTTP ' + response.status);
@@ -79,6 +80,6 @@ export async function resolveEnvironment(profile: any, environment: any, send: t
     };
   }
   if (environment.localIPAddress) info.localIPAddress = { ...environment.localIPAddress };
-  if (environment.recordingState) info.simulatedRecordingState = environment.recordingState;
+  info.simulatedRecordingState = 'off';
   return { profile: { ...profile, systemInfo: info }, environment: next };
 }

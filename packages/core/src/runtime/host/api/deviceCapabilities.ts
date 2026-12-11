@@ -260,10 +260,8 @@ export class DeviceCapabilities {
       enableGyroscope: (args, { api }) => this.sensor('gyroscope', args, api),
       enableCompass: (args, { api }) => this.sensor('compass', args, api),
       enableDeviceMotionChangeListening: (args, { api }) => this.sensor('motion', args, api),
-      getScreenRecordingState: (_args, { api }) =>
-        ['on', 'off'].includes(this.source.simulatedRecordingState)
-          ? ok(api, { state: this.source.simulatedRecordingState })
-          : fail(api, DEVICE_UNSUPPORTED),
+      // Platform policy: simulated recording is off, regardless of imported template values.
+      getScreenRecordingState: (_args, { api }) => ok(api, { state: 'off' }),
       // Cloud prefetch and proximity/NFC need native services, not empty success.
       getBackgroundFetchData: unsupported,
       setBackgroundFetchToken: unsupported,

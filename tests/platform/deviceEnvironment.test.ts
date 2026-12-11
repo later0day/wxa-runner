@@ -7,9 +7,7 @@ it('generates stable per-device simulated state and does not claim physical data
   expect(e.source).toBe('simulation');
   expect(e.localIPAddress!.localip).toMatch(/^192\.168\.\d+\.\d+$/);
   expect(generateEnvironment(input, e)).toEqual(e);
-  expect(generateEnvironment({ proxyLocation: false, randomLocalIP: false, randomRecording: false }, e)).not.toHaveProperty(
-    'recordingState'
-  );
+  expect(generateEnvironment({ proxyLocation: false, randomLocalIP: false, randomRecording: false }, e).recordingState).toBe('off');
   expect(() => generateEnvironment({})).toThrow();
 });
 it('resolves proxy-derived coordinates through only the supplied sender without mutating the template', async () => {
@@ -44,17 +42,14 @@ it('fails proxy errors and invalid geo results instead of falling back to direct
   ])
     await expect(resolveEnvironment({ systemInfo: {} }, { proxyLocation: true }, vi.fn(async () => value) as any)).rejects.toThrow();
 });
-it('returns configured simulated recording state consistently and fails when it is absent', () => {
-  const api = (state?: string) =>
-    new DeviceCapabilities({ device: { fingerprint: { systemInfo: { simulatedRecordingState: state } } } as any }).apis();
-  for (const state of ['on', 'off'])
-    expect(api(state).getScreenRecordingState({}, { api: 'getScreenRecordingState' } as any)).toEqual({
-      state,
+it('keeps recording off for legacy on templates and profiles without simulation', () => {
+  for (const state of ['on', 'off', undefined]) {
+    const apis = new DeviceCapabilities({ device: { fingerprint: { systemInfo: { simulatedRecordingState: state } } } as any }).apis();
+    expect(apis.getScreenRecordingState({}, { api: 'getScreenRecordingState' } as any)).toEqual({
+      state: 'off',
       errMsg: 'getScreenRecordingState:ok'
     });
-  expect(api().getScreenRecordingState({}, { api: 'getScreenRecordingState' } as any)).toMatchObject({
-    errMsg: expect.stringContaining(':fail')
-  });
+  }
 });
 
 it('rejects changing proxy exits before business execution', async () => {

@@ -88,4 +88,4 @@ wx Storage、SDK global storage、业务 DOM Storage/Cookie、服务端 HTTP Coo
 
 通用真机/运行器验证步骤、11 类接口（22 个应用检查项）、原业务验收模板与命令见 [通用验证说明](device-verification.md)。只注册监听、空对象及过期会话继续单列，不能算业务通过。
 
-设备详情的代理定位、随机 LAN IP/录屏状态，以及 Wi-Fi、用户资料、原生风控、加速度数据格式见 [设备环境说明](device-environment.md)。模拟值不计为真实硬件或身份验收。
+设备详情的代理定位、随机 LAN IP 和固定 off 的录屏模拟状态，以及 Wi-Fi、用户资料、原生风控、加速度数据格式见 [设备环境说明](device-environment.md)。模拟值不计为真实硬件或身份验收。
