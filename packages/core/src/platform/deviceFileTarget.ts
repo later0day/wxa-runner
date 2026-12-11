@@ -1,7 +1,8 @@
+import { isPreviewHost } from './previewIsolation';
 /** Resolve only this device's persisted file URLs. Never make a network request to their obsolete preview host/port. */
-export function deviceFileTarget(url: URL, device: { id: string; fileSession: string }) {
+export function deviceFileTarget(url: URL, device: { id: string; fileSession: string; previewDomain?: string }) {
   if (!['http:', 'https:'].includes(url.protocol) || url.username || url.password) return;
-  if (!['localhost', '127.0.0.1', '[::1]'].includes(url.hostname) && !/^wxa-[0-9a-f]{32}\.localhost$/.test(url.hostname)) return;
+  if (!['localhost', '127.0.0.1', '[::1]'].includes(url.hostname) && !isPreviewHost(url.host, device.previewDomain)) return;
   const match = /^\/__devices__\/([\da-f-]+)\/session\/[\da-f-]+(\/__wxa__\/(?:usr|tmp)\/([\da-f-]+)\/.+)$/.exec(url.pathname);
   if (match?.[1] !== device.id || match[3] !== device.fileSession) return;
   try {

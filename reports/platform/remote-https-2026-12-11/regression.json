@@ -1,0 +1,64 @@
+{
+  "checkedAt": "2026-12-11T15:01:27.944Z",
+  "build": {
+    "core": "passed",
+    "log": "logs/remote-privacy-final-build.log"
+  },
+  "unitAndIntegration": {
+    "files": 7,
+    "tests": 86,
+    "passed": 86,
+    "failed": 0,
+    "log": "logs/remote-privacy-final-tests.log"
+  },
+  "browserRegression": {
+    "files": 1,
+    "tests": 14,
+    "passed": 14,
+    "failed": 0,
+    "log": "logs/remote-https-final-e2e.log",
+    "includes": [
+      "H5 strips control-plane Forwarded/X-Forwarded/X-Real-IP headers before sending upstream",
+      "broken proxy fails without direct requests",
+      "separate devices, storage, H5 and management origin"
+    ]
+  },
+  "businessAcceptance": {
+    "appid": "wx770a587e71f5f0aa",
+    "version": "226",
+    "completeGameplayVerified": false,
+    "knownLimitations": [
+      "No acceptance of game privacy terms or login/gameplay flow",
+      "Remote asset and analytics transfers can fail through the bound proxy"
+    ]
+  },
+  "tls": {
+    "trustedCertificate": true,
+    "ignoreHTTPSErrors": false,
+    "insecureOriginOverride": false,
+    "publicOrigin": "https://manager.47-242-209-41.sslip.io:3000"
+  },
+  "devices": {
+    "total": 10,
+    "proxyBound": 10,
+    "verificationDeviceStopped": true
+  },
+  "publicBrowser": {
+    "managerStatus": 200,
+    "h5HtmlLoaded": true,
+    "proxyExit": "39.144.181.159",
+    "serverIp": "47.242.209.41",
+    "entrypoints": [
+      "game.js",
+      "cocos-js/assets/game.js",
+      "cocos-js/chunks/game.js",
+      "subpackages/script/game.js"
+    ],
+    "uncaughtErrors": [],
+    "observedTransferStatuses": [
+      200
+    ],
+    "consoleResourceFailuresStillObserved": true,
+    "note": "Recorded traffic sample statuses do not include every browser resource failure; see consoleErrors in deployed.json. Game business acceptance remains unverified."
+  }
+}

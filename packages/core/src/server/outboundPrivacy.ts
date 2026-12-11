@@ -9,20 +9,20 @@ export class PrivateDiagnosticError extends Error {
   }
 }
 
-export function hasPrivateDiagnostic(input: string, depth = 0): boolean {
+export function hasPrivateDiagnostic(input: string, depth = 0, privateHosts: readonly string[] = []): boolean {
   const text = input.replace(/\0/g, '');
-  if (PRIVATE.test(text)) return true;
+  if (PRIVATE.test(text) || privateHosts.some(host => text.toLowerCase().includes(host.toLowerCase()))) return true;
   if (depth >= 4) return false;
   const decoded = text
     .replace(/\\\//g, '/')
     .replace(/%([a-f\d]{2})|\\u([a-f\d]{4})|\\x([a-f\d]{2})/gi, (_match, percent, unicode, hex) =>
       String.fromCharCode(parseInt(percent || unicode || hex, 16))
     );
-  if (decoded !== text && hasPrivateDiagnostic(decoded, depth + 1)) return true;
+  if (decoded !== text && hasPrivateDiagnostic(decoded, depth + 1, privateHosts)) return true;
   // Includes base64url fields and serialized/base64 error envelopes.
   for (const match of text.matchAll(/[A-Za-z\d+/_-]{16,}={0,2}/g)) {
     try {
-      if (hasPrivateDiagnostic(atob(match[0].replace(/-/g, '+').replace(/_/g, '/')), depth + 1)) return true;
+      if (hasPrivateDiagnostic(atob(match[0].replace(/-/g, '+').replace(/_/g, '/')), depth + 1, privateHosts)) return true;
     } catch {
       // Ordinary business words need not be valid base64.
     }
@@ -30,14 +30,14 @@ export function hasPrivateDiagnostic(input: string, depth = 0): boolean {
   return false;
 }
 
-export function assertPrivateDiagnosticAbsent(text: string) {
+export function assertPrivateDiagnosticAbsent(text: string, privateHosts: readonly string[] = []) {
   // Bound transient memory for file uploads, retaining overlap across chunks.
   for (let offset = 0; offset < text.length; offset += 32768)
-    if (hasPrivateDiagnostic(text.slice(Math.max(0, offset - 1024), offset + 32768))) throw new PrivateDiagnosticError();
+    if (hasPrivateDiagnostic(text.slice(Math.max(0, offset - 1024), offset + 32768), 0, privateHosts)) throw new PrivateDiagnosticError();
 }
 
-export function assertOutboundMetadata(url: URL, headers: Headers) {
-  assertPrivateDiagnosticAbsent(url.pathname + url.search);
+export function assertOutboundMetadata(url: URL, headers: Headers, privateHosts: readonly string[] = []) {
+  assertPrivateDiagnosticAbsent(url.pathname + url.search, privateHosts);
   headers.forEach((value, key) => {
     // A local test business origin is distinct from the preview origin. Routing
     // headers referring back to that exact destination do not disclose a host.
@@ -45,18 +45,18 @@ export function assertOutboundMetadata(url: URL, headers: Headers) {
       try {
         const from = new URL(value);
         if (from.origin === url.origin) {
-          assertPrivateDiagnosticAbsent(from.pathname + from.search);
+          assertPrivateDiagnosticAbsent(from.pathname + from.search, privateHosts);
           return;
         }
       } catch (error) {
         if (error instanceof PrivateDiagnosticError) throw error;
       }
     }
-    assertPrivateDiagnosticAbsent(key + ':' + value);
+    assertPrivateDiagnosticAbsent(key + ':' + value, privateHosts);
   });
 }
 
-export async function assertOutboundBody(bytes?: ArrayBuffer | Uint8Array, encoding = '') {
+export async function assertOutboundBody(bytes?: ArrayBuffer | Uint8Array, encoding = '', privateHosts: readonly string[] = []) {
   if (!bytes) return;
   let body = bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes);
   const compressed = encoding.trim().toLowerCase() || (body[0] === 31 && body[1] === 139 ? 'gzip' : '');
@@ -93,7 +93,7 @@ export async function assertOutboundBody(bytes?: ArrayBuffer | Uint8Array, encod
   let carry = '';
   for (let offset = 0; offset < body.length; offset += 32768) {
     const text = carry + decoder.decode(body.subarray(offset, offset + 32768), { stream: true });
-    assertPrivateDiagnosticAbsent(text);
+    assertPrivateDiagnosticAbsent(text, privateHosts);
     carry = text.slice(-1024);
   }
 }

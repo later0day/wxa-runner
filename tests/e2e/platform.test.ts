@@ -274,7 +274,16 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     const pattern = '**/__h5__/**/h5-redirect*';
     await page.route(pattern, async route => {
       await held;
-      await route.continue();
+      await route.continue({
+        headers: {
+          ...route.request().headers(),
+          forwarded: 'for=192.0.2.9;host=manager.preview.example.com;proto=https',
+          'x-forwarded-host': 'manager.preview.example.com',
+          'x-forwarded-for': '192.0.2.9',
+          'x-forwarded-proto': 'https',
+          'x-real-ip': '192.0.2.9'
+        }
+      });
     });
     await f.evaluate(() => (window as any).__wxa_test_api__.navigateTo('/pages/web/web'));
     const current = await f.evaluate(() => (window as any).__wxa_test_api__.currentPage());
@@ -289,6 +298,9 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     await notice.locator('h1').waitFor();
     await web.locator('[data-wxa-webview-status]').waitFor({ state: 'detached' });
     expect(await notice.locator('h1').innerText()).toBe('真实代理 H5 页面');
+    const entryHeaders = received.findLast(r => r.url.startsWith('/h5-redirect'))!.headers;
+    for (const header of ['forwarded', 'x-forwarded-host', 'x-forwarded-for', 'x-forwarded-proto', 'x-real-ip'])
+      expect(entryHeaders[header]).toBeUndefined();
     await notice.locator('#status').filter({ hasText: 'Device-Fingerprint-UA' }).waitFor();
     expect(await notice.locator('body').getAttribute('data-parent-blocked')).toBe('true');
     expect(await notice.locator('#environment').innerText()).toBe('true');

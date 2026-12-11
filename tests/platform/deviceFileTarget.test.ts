@@ -27,3 +27,13 @@ describe('persisted device file targets', () => {
     expect(deviceFileTarget(new URL(target), device)).toBeUndefined();
   });
 });
+
+it('rebases remote owned files only under the configured preview domain', () => {
+  const host = 'wxa-' + 'd'.repeat(32) + '.preview.example.com';
+  expect(deviceFileTarget(new URL('https://' + host + file), { ...device, previewDomain: 'preview.example.com' })).toBe(
+    `/__wxa__/tmp/${device.fileSession}/cache.png`
+  );
+  expect(
+    deviceFileTarget(new URL('https://' + host + '.evil.test' + file), { ...device, previewDomain: 'preview.example.com' })
+  ).toBeUndefined();
+});

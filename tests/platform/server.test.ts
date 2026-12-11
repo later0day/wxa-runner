@@ -422,3 +422,75 @@ describe('platform management', () => {
     expect((await call('proxies/' + proxy.id)).data).toMatchObject({ health: 'unhealthy', failures: 3 });
   });
 });
+
+it('serves configured remote origins with host-only secure auth and refuses direct devices', async () => {
+  const remoteFetch = (url: string, init: RequestInit = {}) =>
+    new Promise<Response>((resolve, reject) => {
+      const request = http.request(url, { method: init.method || 'GET', headers: init.headers as any }, response => {
+        const chunks: Buffer[] = [];
+        response.on('data', chunk => chunks.push(chunk));
+        response.on('end', () =>
+          resolve(
+            new Response(response.statusCode === 204 ? null : Buffer.concat(chunks), {
+              status: response.statusCode,
+              headers: response.headers as any
+            })
+          )
+        );
+      });
+      request.on('error', reject);
+      request.end(init.body as any);
+    });
+  const d = await device();
+  const proxy = (await call('proxies', 'POST', { name: 'unavailable proxy', url: 'socks5://127.0.0.1:1' })).data;
+  await call('devices/' + d.id, 'PUT', { proxyId: proxy.id });
+  await server.close();
+  const remotePreview = { managerOrigin: 'https://manager.preview.example.com', domain: 'preview.example.com' };
+  server = new PlatformServer({ ...options(), remotePreview, requireDeviceProxy: true });
+  base = await server.start();
+  const headers = {
+    host: 'manager.preview.example.com',
+    'x-forwarded-proto': 'https',
+    cookie: cookie.replace('wxa_admin=', '__Host-wxa_admin=')
+  };
+  const login = await remoteFetch(base + '/api/platform/v1/auth/login', {
+    method: 'POST',
+    headers: { ...headers, 'content-type': 'application/json' },
+    body: JSON.stringify({ username: 'admin', password: 'test-platform-strong-password' })
+  });
+  expect(login.status).toBe(200);
+  expect(login.headers.get('set-cookie')).toMatch(/^__Host-wxa_admin=/);
+  expect(login.headers.get('set-cookie')).toContain('Secure');
+  expect(login.headers.get('set-cookie')).not.toContain('Domain=');
+  const settings = await remoteFetch(base + '/api/platform/v1/settings', { headers });
+  expect((await settings.json()).requireDeviceProxy).toBe(true);
+  const denied = await remoteFetch(base + '/api/platform/v1/devices/' + d.id, {
+    method: 'PUT',
+    headers: { ...headers, 'content-type': 'application/json' },
+    body: JSON.stringify({ direct: true, proxyId: null })
+  });
+  expect(denied.status).toBeGreaterThanOrEqual(400);
+  expect(await denied.text()).toContain('禁止业务直连');
+  const savedProxy = server.store.get('proxies', proxy.id)!;
+  server.store.put('proxies', { ...savedProxy, secret: server.store.encrypt('') });
+  const invalidProxyStart = await remoteFetch(base + '/api/platform/v1/devices/' + d.id + '/start', {
+    method: 'POST',
+    headers: { ...headers, 'content-type': 'application/json' },
+    body: JSON.stringify({ owner: 'invalid-proxy-owner' })
+  });
+  expect(invalidProxyStart.status).toBeGreaterThanOrEqual(400);
+  expect(server.store.get('devices', d.id)!.state).toBe('stopped');
+  server.store.put('proxies', savedProxy);
+  expect((await remoteFetch(base + '/__platform_tls__/allowed?domain=manager.preview.example.com')).status).toBe(204);
+  expect((await remoteFetch(base + '/__platform_tls__/allowed?domain=evil.preview.example.com')).status).toBe(403);
+  const { previewIsolation } = await import('../../packages/core/src/platform/previewIsolation');
+  const stored = server.store.get('devices', d.id)!;
+  const origin = previewIsolation(d.id, stored.browserEpoch, remotePreview.managerOrigin, remotePreview).previewOrigin;
+  expect((await remoteFetch(base + '/__platform_tls__/allowed?domain=' + new URL(origin).hostname)).status).toBe(204);
+  const rootPage = await remoteFetch(base, { headers });
+  expect(rootPage.headers.get('content-security-policy')).toContain('https://*.preview.example.com');
+  const forbidden = await remoteFetch(base + '/api/platform/v1/settings', { headers: { ...headers, host: new URL(origin).host } });
+  expect(forbidden.status).toBe(403);
+  const redirect = await remoteFetch(base, { headers: { host: '47.242.209.41:3000' }, redirect: 'manual' });
+  expect(redirect.headers.get('location')).toBe(remotePreview.managerOrigin + '/');
+});

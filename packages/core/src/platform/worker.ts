@@ -1,5 +1,5 @@
-export function platformWorker(prefix: string, baseLibVersion = '3.18.2') {
-  return `const prefix=${JSON.stringify(prefix)},baseLibVersion=${JSON.stringify(baseLibVersion)};
+export function platformWorker(prefix: string, baseLibVersion = '3.18.2', h5Origin = '') {
+  return `const prefix=${JSON.stringify(prefix)},baseLibVersion=${JSON.stringify(baseLibVersion)},h5Origin=${JSON.stringify(h5Origin)};
 self.addEventListener('install', e=>e.waitUntil(self.skipWaiting()));
 self.addEventListener('activate', e=>e.waitUntil((async()=>{await caches.delete('wxa-platform-baselibs-v1');await self.clients.claim();})()));
 self.addEventListener('fetch', event=>{
@@ -17,7 +17,7 @@ self.addEventListener('fetch', event=>{
   return;
  }
  if(!['http:','https:'].includes(url.protocol))return;
- if(url.origin===self.location.origin.replace('://wxa-','://wxa-h5-').replace('.localhost','.'+prefix.split('/session/')[1].replace(/-/g,'')+'.localhost')&&url.pathname.startsWith(prefix+'/__h5__/'))return;
+ if(url.origin===(h5Origin||self.location.origin.replace('://wxa-','://wxa-h5-').replace('.localhost','.'+prefix.split('/session/')[1].replace(/-/g,'')+'.localhost'))&&url.pathname.startsWith(prefix+'/__h5__/'))return;
  if(request.mode==='navigate'){event.respondWith(Promise.resolve(new Response('设备预览不允许打开未接管的外部网页',{status:403})));return;}
  event.respondWith((async()=>{
   const headers=new Headers();for(const key of ['range','if-range','accept','content-type']){const value=request.headers.get(key);if(value)headers.set(key,value)}

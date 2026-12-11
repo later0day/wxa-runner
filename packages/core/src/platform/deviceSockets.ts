@@ -10,6 +10,7 @@ import { assertOutboundBody, assertOutboundMetadata, assertPrivateDiagnosticAbse
 
 export interface DeviceSocketOptions {
   proxyUrl?: string;
+  privateHosts?: string[];
   userAgent: string;
   referer: string;
   jar: CookieJar;
@@ -64,8 +65,8 @@ export class DeviceSockets {
     const httpUrl = url.href.replace(/^ws/, 'http');
     const cookie = this.options.jar.getCookieStringSync(httpUrl);
     if (cookie && !headers.cookie) headers.cookie = cookie;
-    assertOutboundMetadata(url, new Headers(headers));
-    assertPrivateDiagnosticAbsent(protocols.join(','));
+    assertOutboundMetadata(url, new Headers(headers), this.options.privateHosts);
+    assertPrivateDiagnosticAbsent(protocols.join(','), this.options.privateHosts);
     const id = randomUUID();
     this.tickets.set(id, { url: url.href, protocols, headers, expires: Date.now() + 15000 });
     return id;
@@ -200,7 +201,7 @@ export class DeviceSockets {
                   if (direction === 'sentBytes') {
                     try {
                       const bytes = Array.isArray(data) ? Buffer.concat(data) : Buffer.from(data as ArrayBuffer);
-                      await assertOutboundBody(bytes);
+                      await assertOutboundBody(bytes, '', this.options.privateHosts);
                     } catch {
                       stop({ state: 'blocked', error: 'Outbound diagnostic withheld by privacy policy' });
                       return;
@@ -226,7 +227,7 @@ export class DeviceSockets {
               // Let the peer receive a valid original close code/reason before cleanup.
               const valid =
                 code === 1000 || (code >= 1001 && code <= 1014 && ![1004, 1005, 1006].includes(code)) || (code >= 3000 && code <= 4999);
-              const privateReason = direction === 'sentBytes' && hasPrivateDiagnostic(reason.toString());
+              const privateReason = direction === 'sentBytes' && hasPrivateDiagnostic(reason.toString(), 0, this.options.privateHosts);
               if (to.readyState === WebSocket.OPEN)
                 to.close(valid ? code : 1011, privateReason ? 'Diagnostic withheld' : valid ? reason.toString() : 'Upstream closed');
               record[direction === 'sentBytes' ? 'clientCloseCode' : 'upstreamCloseCode'] = code;

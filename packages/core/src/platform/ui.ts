@@ -470,7 +470,7 @@ function platformClient() {
   }
   async function load() {
     data = Object.fromEntries(
-      await Promise.all(['devices', 'fingerprints', 'packages', 'proxies', 'jobs', 'backups'].map(async k => [k, await api(k)]))
+      await Promise.all(['devices', 'fingerprints', 'packages', 'proxies', 'jobs', 'backups', 'settings'].map(async k => [k, await api(k)]))
     );
     if (!preview || !document.querySelector('iframe.preview')) render();
   }
@@ -800,7 +800,7 @@ function platformClient() {
           'connection',
           '4. 业务网络',
           [
-            { id: 'direct', name: '直连（明确不使用代理）' },
+            ...(data.settings.requireDeviceProxy ? [] : [{ id: 'direct', name: '直连（明确不使用代理）' }]),
             ...data.proxies.map((p: any) => ({
               ...p,
               name: p.name + ' · 已绑定 ' + data.devices.filter((device: any) => device.proxyId === p.id).length + ' 台（可复用）'

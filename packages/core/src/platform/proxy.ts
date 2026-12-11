@@ -37,7 +37,7 @@ export function outboundFetch(
   userAgent?: string,
   cookies?: { jar: CookieJar; save: () => void },
   referer?: string,
-  options: { compressed?: boolean } = {}
+  options: { compressed?: boolean; privateHosts?: string[] } = {}
 ) {
   const proxy = proxyUrl && transportProxyUrl(proxyUrl);
   const agents = new Map<string, Promise<http.Agent>>();
@@ -72,8 +72,8 @@ export function outboundFetch(
     const cookie = cookies?.jar.getCookieStringSync(url.href);
     if (cookie && !headers.has('cookie')) headers.set('cookie', cookie);
     const bytes = init.body ? Buffer.from(init.body as ArrayBuffer) : undefined;
-    assertOutboundMetadata(url, headers);
-    await assertOutboundBody(bytes, headers.get('content-encoding') || '');
+    assertOutboundMetadata(url, headers, options.privateHosts);
+    await assertOutboundBody(bytes, headers.get('content-encoding') || '', options.privateHosts);
     return await new Promise<Response>((resolve, reject) => {
       const request = (url.protocol === 'https:' ? https : http).request(
         url,

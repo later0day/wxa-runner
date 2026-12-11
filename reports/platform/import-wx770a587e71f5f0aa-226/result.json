@@ -1,0 +1,572 @@
+{
+  "jobId": "be12714d-f3ed-423a-b5f6-398499707a96",
+  "packageId": "395980a5-b7e1-4ccf-8ff9-39ac7388a4d7",
+  "deviceId": "46ae00f0-9431-4444-8c2f-35991fa9590c",
+  "appid": "wx770a587e71f5f0aa",
+  "version": "226",
+  "name": "小游戏 wx770a587e71f5f0aa",
+  "integrity": {
+    "state": "complete",
+    "issues": [],
+    "checkedAt": "2026-12-11T14:09:36.488Z"
+  },
+  "kind": "minigame",
+  "at": "2026-12-11T14:11:13.032Z",
+  "samples": [
+    {
+      "ms": 2822,
+      "phase": "entry-executed",
+      "entryExecuted": true,
+      "draws": 18,
+      "loaded": [
+        "game.js",
+        "cocos-js/assets/game.js",
+        "cocos-js/chunks/game.js",
+        "subpackages/script/game.js"
+      ],
+      "errors": [],
+      "errorDetails": [],
+      "diagnostics": [],
+      "unavailableApis": [
+        {
+          "api": "createPageManager",
+          "reason": "Requires the WeChat native half-screen page host"
+        }
+      ],
+      "canvas": [
+        {
+          "width": 1170,
+          "height": 2532
+        }
+      ],
+      "body": "网络流量 (3)"
+    },
+    {
+      "ms": 5345,
+      "phase": "entry-executed",
+      "entryExecuted": true,
+      "draws": 158,
+      "loaded": [
+        "game.js",
+        "cocos-js/assets/game.js",
+        "cocos-js/chunks/game.js",
+        "subpackages/script/game.js"
+      ],
+      "errors": [],
+      "errorDetails": [],
+      "diagnostics": [],
+      "unavailableApis": [
+        {
+          "api": "createPageManager",
+          "reason": "Requires the WeChat native half-screen page host"
+        }
+      ],
+      "canvas": [
+        {
+          "width": 1170,
+          "height": 2532
+        }
+      ],
+      "body": "网络流量 (3)"
+    },
+    {
+      "ms": 7878,
+      "phase": "entry-executed",
+      "entryExecuted": true,
+      "draws": 397,
+      "loaded": [
+        "game.js",
+        "cocos-js/assets/game.js",
+        "cocos-js/chunks/game.js",
+        "subpackages/script/game.js"
+      ],
+      "errors": [],
+      "errorDetails": [],
+      "diagnostics": [],
+      "unavailableApis": [
+        {
+          "api": "createPageManager",
+          "reason": "Requires the WeChat native half-screen page host"
+        }
+      ],
+      "canvas": [
+        {
+          "width": 1170,
+          "height": 2532
+        }
+      ],
+      "body": "网络流量 (5)"
+    },
+    {
+      "ms": 10384,
+      "phase": "entry-executed",
+      "entryExecuted": true,
+      "draws": 628,
+      "loaded": [
+        "game.js",
+        "cocos-js/assets/game.js",
+        "cocos-js/chunks/game.js",
+        "subpackages/script/game.js"
+      ],
+      "errors": [],
+      "errorDetails": [],
+      "diagnostics": [],
+      "unavailableApis": [
+        {
+          "api": "createPageManager",
+          "reason": "Requires the WeChat native half-screen page host"
+        }
+      ],
+      "canvas": [
+        {
+          "width": 1170,
+          "height": 2532
+        }
+      ],
+      "body": "网络流量 (5)"
+    },
+    {
+      "ms": 13117,
+      "phase": "failed",
+      "entryExecuted": true,
+      "draws": 853,
+      "loaded": [
+        "game.js",
+        "cocos-js/assets/game.js",
+        "cocos-js/chunks/game.js",
+        "subpackages/script/game.js"
+      ],
+      "errors": [
+        "request:fail request:fail timeout"
+      ],
+      "errorDetails": [
+        "request:fail request:fail timeout"
+      ],
+      "diagnostics": [],
+      "unavailableApis": [
+        {
+          "api": "createPageManager",
+          "reason": "Requires the WeChat native half-screen page host"
+        }
+      ],
+      "canvas": [
+        {
+          "width": 1170,
+          "height": 2532
+        }
+      ],
+      "body": "小游戏加载异常\nrequest:fail request:fail timeout\n网络流量 (6)"
+    },
+    {
+      "ms": 15646,
+      "phase": "failed",
+      "entryExecuted": true,
+      "draws": 1069,
+      "loaded": [
+        "game.js",
+        "cocos-js/assets/game.js",
+        "cocos-js/chunks/game.js",
+        "subpackages/script/game.js"
+      ],
+      "errors": [
+        "request:fail request:fail timeout"
+      ],
+      "errorDetails": [
+        "request:fail request:fail timeout"
+      ],
+      "diagnostics": [],
+      "unavailableApis": [
+        {
+          "api": "createPageManager",
+          "reason": "Requires the WeChat native half-screen page host"
+        }
+      ],
+      "canvas": [
+        {
+          "width": 1170,
+          "height": 2532
+        }
+      ],
+      "body": "小游戏加载异常\nrequest:fail request:fail timeout\n网络流量 (6)"
+    },
+    {
+      "ms": 18150,
+      "phase": "failed",
+      "entryExecuted": true,
+      "draws": 1213,
+      "loaded": [
+        "game.js",
+        "cocos-js/assets/game.js",
+        "cocos-js/chunks/game.js",
+        "subpackages/script/game.js"
+      ],
+      "errors": [
+        "request:fail request:fail timeout"
+      ],
+      "errorDetails": [
+        "request:fail request:fail timeout"
+      ],
+      "diagnostics": [],
+      "unavailableApis": [
+        {
+          "api": "createPageManager",
+          "reason": "Requires the WeChat native half-screen page host"
+        }
+      ],
+      "canvas": [
+        {
+          "width": 1170,
+          "height": 2532
+        }
+      ],
+      "body": "小游戏加载异常\nrequest:fail request:fail timeout\n网络流量 (6)"
+    },
+    {
+      "ms": 20667,
+      "phase": "failed",
+      "entryExecuted": true,
+      "draws": 1390,
+      "loaded": [
+        "game.js",
+        "cocos-js/assets/game.js",
+        "cocos-js/chunks/game.js",
+        "subpackages/script/game.js"
+      ],
+      "errors": [
+        "request:fail request:fail timeout"
+      ],
+      "errorDetails": [
+        "request:fail request:fail timeout"
+      ],
+      "diagnostics": [],
+      "unavailableApis": [
+        {
+          "api": "createPageManager",
+          "reason": "Requires the WeChat native half-screen page host"
+        }
+      ],
+      "canvas": [
+        {
+          "width": 1170,
+          "height": 2532
+        }
+      ],
+      "body": "小游戏加载异常\nrequest:fail request:fail timeout\n网络流量 (6)"
+    },
+    {
+      "ms": 23453,
+      "phase": "failed",
+      "entryExecuted": true,
+      "draws": 1570,
+      "loaded": [
+        "game.js",
+        "cocos-js/assets/game.js",
+        "cocos-js/chunks/game.js",
+        "subpackages/script/game.js"
+      ],
+      "errors": [
+        "request:fail request:fail timeout"
+      ],
+      "errorDetails": [
+        "request:fail request:fail timeout"
+      ],
+      "diagnostics": [],
+      "unavailableApis": [
+        {
+          "api": "createPageManager",
+          "reason": "Requires the WeChat native half-screen page host"
+        }
+      ],
+      "canvas": [
+        {
+          "width": 1170,
+          "height": 2532
+        }
+      ],
+      "body": "小游戏加载异常\nrequest:fail request:fail timeout\n网络流量 (6)"
+    },
+    {
+      "ms": 27333,
+      "phase": "failed",
+      "entryExecuted": true,
+      "draws": 1798,
+      "loaded": [
+        "game.js",
+        "cocos-js/assets/game.js",
+        "cocos-js/chunks/game.js",
+        "subpackages/script/game.js"
+      ],
+      "errors": [
+        "request:fail request:fail timeout"
+      ],
+      "errorDetails": [
+        "request:fail request:fail timeout"
+      ],
+      "diagnostics": [],
+      "unavailableApis": [
+        {
+          "api": "createPageManager",
+          "reason": "Requires the WeChat native half-screen page host"
+        }
+      ],
+      "canvas": [
+        {
+          "width": 1170,
+          "height": 2532
+        }
+      ],
+      "body": "小游戏加载异常\nrequest:fail request:fail timeout\n网络流量 (6)"
+    },
+    {
+      "ms": 31049,
+      "phase": "failed",
+      "entryExecuted": true,
+      "draws": 2029,
+      "loaded": [
+        "game.js",
+        "cocos-js/assets/game.js",
+        "cocos-js/chunks/game.js",
+        "subpackages/script/game.js"
+      ],
+      "errors": [
+        "request:fail request:fail timeout"
+      ],
+      "errorDetails": [
+        "request:fail request:fail timeout"
+      ],
+      "diagnostics": [],
+      "unavailableApis": [
+        {
+          "api": "createPageManager",
+          "reason": "Requires the WeChat native half-screen page host"
+        }
+      ],
+      "canvas": [
+        {
+          "width": 1170,
+          "height": 2532
+        }
+      ],
+      "body": "小游戏加载异常\nrequest:fail request:fail timeout\n网络流量 (6)"
+    },
+    {
+      "ms": 33976,
+      "phase": "failed",
+      "entryExecuted": true,
+      "draws": 2146,
+      "loaded": [
+        "game.js",
+        "cocos-js/assets/game.js",
+        "cocos-js/chunks/game.js",
+        "subpackages/script/game.js"
+      ],
+      "errors": [
+        "request:fail request:fail timeout"
+      ],
+      "errorDetails": [
+        "request:fail request:fail timeout"
+      ],
+      "diagnostics": [],
+      "unavailableApis": [
+        {
+          "api": "createPageManager",
+          "reason": "Requires the WeChat native half-screen page host"
+        }
+      ],
+      "canvas": [
+        {
+          "width": 1170,
+          "height": 2532
+        }
+      ],
+      "body": "小游戏加载异常\nrequest:fail request:fail timeout\n网络流量 (8)"
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "failures": [
+    {
+      "path": "/__devices__/46ae00f0-9431-4444-8c2f-35991fa9590c/session/45013257-efbb-4612-bb78-3f22a134ec50/__wxa__/proxy/https/api.datanexus.qq.com/data-nexus-config/v1/sdk/config/get",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/__devices__/46ae00f0-9431-4444-8c2f-35991fa9590c/session/45013257-efbb-4612-bb78-3f22a134ec50/__wxa__/proxy/https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/data/import/92/92904777-221d-4fe8-a4df-e36ce2a66880.f2a03.json",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "traffic": [
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/te-receiver.iplay-inc.com/config"
+    },
+    {
+      "method": "POST",
+      "status": 200,
+      "url": "https/te-receiver.iplay-inc.com/sync_xcx"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/main/import/05/054907f40.3c0f0.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/data/import/92/92904777-221d-4fe8-a4df-e36ce2a66880.f2a03.json"
+    },
+    {
+      "method": "POST",
+      "status": 200,
+      "url": "https/api.datanexus.qq.com/data-nexus-trace/log"
+    },
+    {
+      "method": "POST",
+      "status": 502,
+      "url": "https/api.datanexus.qq.com/data-nexus-config/v1/sdk/config/get"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/data/import/e5/e586b5a7-be80-467c-bb28-b576466559f4.10335.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/data/import/50/50409c8f-5bde-4fa4-90a6-5981309a28e0.263f6.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/data/import/b9/b9b06250-f934-4fc5-b728-98521d4905de.131fa.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/data/import/f2/f2112e7f-ef22-47ce-9569-d3c908de44af.d0413.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/data/import/9a/9a0877d1-161d-4465-91e3-284474f3940b.373bd.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/data/import/92/92904777-221d-4fe8-a4df-e36ce2a66880.f2a03.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/data/import/a6/a62c9ed8-7e80-4038-867d-7c9a76ca5f9b.35176.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/data/import/89/890ed20a-badd-44af-9cce-969d70a551f0.55972.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/data/import/50/50687cc0-c5cc-4753-8c48-8daa6b0fbb86.6b583.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/Attendant/config.34d1a.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/SeasonPower/config.d4aa2.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/data/config.9b620.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/common_ui/config.81bd6.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/commonModule/config.34d69.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-login.hwlwa2.com:8000/feat_switch"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-login.hwlwa2.com:8000/client_patch_v1"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/resources/native/18/186a3fdec.c181f.astc"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/resources/native/a6/a69892dd-415c-4ecd-913e-ef3da1ad6e10.de102.astc"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/resources/import/18/186a3fdec.c582e.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/resources/import/a6/a69892dd-415c-4ecd-913e-ef3da1ad6e10.50697.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/resources/import/08/08e122770.70da0.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/resources/import/a6/a69892dd-415c-4ecd-913e-ef3da1ad6e10@f9941.ba014.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/resources/import/08/086a3fdec.14f82.json"
+    },
+    {
+      "method": "POST",
+      "status": 200,
+      "url": "https/datain.gzyxnetwork.com/api/v1/gn/sqw/app_event_analytics"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/main/import/d7/d7981d26-8c8e-4a40-ab2e-298278fe4742.55ca9.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/resources/config.7f7fe.json"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/main/config.d76e3.json"
+    },
+    {
+      "method": "POST",
+      "status": 200,
+      "url": "https/gapigameh5.shxnetwork.com/api/v1/domain/toggle"
+    }
+  ],
+  "scope": "原包完整性、运行器启动、30秒画面和请求观察；未验证付费、账号绑定或交易"
+}

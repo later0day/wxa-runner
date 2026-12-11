@@ -77,3 +77,15 @@ describe('outbound diagnostic privacy', () => {
     await expect(assertOutboundBody(new Uint8Array([0, 255, 1, 2]))).resolves.toBeUndefined();
   });
 });
+
+it('blocks configured public management and preview hosts in metadata and encoded bodies', async () => {
+  const privateHosts = ['manager.preview.example.com', 'wxa-0123456789abcdef0123456789abcdef.preview.example.com'];
+  for (const host of privateHosts) {
+    expect(() =>
+      assertOutboundMetadata(new URL('https://collector.example/log'), new Headers({ referer: 'https://' + host }), privateHosts)
+    ).toThrow('withheld');
+    for (const value of [host, encodeURIComponent('https://' + host), Buffer.from(host).toString('base64')])
+      await expect(assertOutboundBody(Buffer.from(JSON.stringify({ error: value })), '', privateHosts)).rejects.toThrow('withheld');
+  }
+  await expect(assertOutboundBody(Buffer.from('{"order":"unchanged"}'), '', privateHosts)).resolves.toBeUndefined();
+});

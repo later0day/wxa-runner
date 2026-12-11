@@ -2,7 +2,7 @@ import { fingerprintCoverage } from './fingerprintCoverage';
 import { deviceFileTarget } from './deviceFileTarget';
 import { h5Origin, rewriteH5 } from './h5';
 import { h5CacheControl } from './h5Cache';
-import { previewIsolation, isPreviewHost } from './previewIsolation';
+import { previewIsolation, isPreviewHost, isH5PreviewHost, validateRemotePreview, type RemotePreview } from './previewIsolation';
 import { privateProxyScript } from '../server/privateProxyScript';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -37,6 +37,8 @@ const run = promisify(execFile);
 export interface PlatformOptions extends CatalogServerOptions {
   dataDirectory: string;
   importerRoot?: string;
+  remotePreview?: RemotePreview;
+  requireDeviceProxy?: boolean;
 }
 const now = () => new Date().toISOString();
 function requireValue(test: unknown, message: string): asserts test {
@@ -200,7 +202,7 @@ export class PlatformServer {
     return url.href;
   }
   private authorized(req: express.Request) {
-    const token = cookies(req).wxa_admin;
+    const token = cookies(req)[req.secure ? '__Host-wxa_admin' : 'wxa_admin'];
     const row = token && this.store.get('sessions', hash(token));
     return row && row.expires > Date.now();
   }
@@ -213,6 +215,7 @@ export class PlatformServer {
       delete value.secret;
     }
     if (kind === 'settings') {
+      value.requireDeviceProxy = !!this.options.requireDeviceProxy;
       value.username = this.store.get('admin', 'main')?.username || 'admin';
       const code = this.codeApi();
       delete value.codeApiEncrypted;
@@ -244,6 +247,21 @@ export class PlatformServer {
   async start() {
     const app = express();
     app.disable('x-powered-by');
+    const remote = this.options.remotePreview && validateRemotePreview(this.options.remotePreview);
+    if (remote) app.set('trust proxy', 'loopback');
+    app.get('/__platform_tls__/allowed', (req, res) => {
+      if (!['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(req.socket.remoteAddress || '') || !remote) return res.sendStatus(403);
+      const domain = String(req.query.domain || '').toLowerCase();
+      if (domain === new URL(remote.managerOrigin).hostname) return res.sendStatus(204);
+      const allowed = this.store.list('devices').some(d => {
+        const origin = previewIsolation(d.id, d.browserEpoch, remote.managerOrigin, remote).previewOrigin;
+        return (
+          domain === new URL(origin).hostname ||
+          domain === new URL(h5Origin(origin, this.previewUrl(d.id, '00000000-0000-0000-0000-000000000000'))).hostname
+        );
+      });
+      return res.sendStatus(allowed ? 204 : 403);
+    });
     app.use((_req, res, next) => {
       res.set({ 'Origin-Agent-Cluster': '?1', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'X-Content-Type-Options': 'nosniff' });
       next();
@@ -293,7 +311,13 @@ export class PlatformServer {
       const token = randomBytes(32).toString('hex');
       this.store.put('sessions', { id: hash(token), expires: Date.now() + 8 * 3600000 });
       res
-        .cookie('wxa_admin', token, { httpOnly: true, sameSite: 'strict', secure: req.secure, maxAge: 8 * 3600000, path: '/' })
+        .cookie(req.secure ? '__Host-wxa_admin' : 'wxa_admin', token, {
+          httpOnly: true,
+          sameSite: 'strict',
+          secure: req.secure,
+          maxAge: 8 * 3600000,
+          path: '/'
+        })
         .json({ ok: true });
     };
     const safe = (handler: any) => (req: express.Request, res: express.Response, next: express.NextFunction) =>
@@ -309,9 +333,9 @@ export class PlatformServer {
       next();
     });
     api.post('/auth/logout', (req, res) => {
-      const token = cookies(req).wxa_admin;
+      const token = cookies(req)[req.secure ? '__Host-wxa_admin' : 'wxa_admin'];
       if (token) this.store.remove('sessions', hash(token));
-      res.clearCookie('wxa_admin', { path: '/' }).json({ ok: true });
+      res.clearCookie(req.secure ? '__Host-wxa_admin' : 'wxa_admin', { path: '/', secure: req.secure }).json({ ok: true });
     });
     api.get(
       '/fingerprint-coverage',
@@ -670,7 +694,7 @@ export class PlatformServer {
       })
     );
     app.use((req, res, next) => {
-      if (/^wxa-h5-[0-9a-f]{32}\.[0-9a-f]{32}\.localhost(?::\d+)?$/i.test(req.get('host') || '')) {
+      if (isH5PreviewHost(req.get('host') || '', remote?.domain)) {
         let match: string[] | null = /^\/__devices__\/([\da-f-]+)\/session\/([\da-f-]+)\/__h5(?:_sri)?__\/(https?)\/([^/]+)(\/.*)?$/.exec(
           req.path
         );
@@ -701,7 +725,9 @@ export class PlatformServer {
           for (const [key, value] of Object.entries(req.headers)) {
             if (
               !value ||
-              /^(?:host|connection|cookie|proxy-authorization|content-length|origin|referer|accept-encoding|sec-.+|x-wxa-.+)$/i.test(key)
+              /^(?:host|connection|cookie|proxy-authorization|content-length|origin|referer|accept-encoding|forwarded|x-forwarded-.+|x-real-ip|sec-.+|x-wxa-.+)$/i.test(
+                key
+              )
             )
               continue;
             forwarded[key] = Array.isArray(value) ? value.join(', ') : value;
@@ -825,7 +851,7 @@ export class PlatformServer {
         })(req, res, next);
         return;
       }
-      if (!isPreviewHost(req.get('host') || '')) return next();
+      if (!isPreviewHost(req.get('host') || '', remote?.domain)) return next();
       const m = /^\/__devices__\/([\da-f-]+)\/session\/([\da-f-]+)(\/.*)?$/.exec(req.path);
       const live = m && this.runners.get(m[1]);
       if (!m && !/^\/(?:api\/|__devices__\/)/.test(req.path)) {
@@ -845,11 +871,18 @@ export class PlatformServer {
     });
     app.use('/api/platform/v1', api);
     app.get('/', (req, res) => {
+      if (
+        remote &&
+        !['localhost', '127.0.0.1', '[::1]'].includes(new URL(req.protocol + '://' + req.get('host')).hostname) &&
+        req.protocol + '://' + req.get('host') !== remote.managerOrigin
+      )
+        return res.redirect(308, remote.managerOrigin + '/');
       const port = new URL(req.protocol + '://' + req.get('host')).port;
-      res.set(
-        'Content-Security-Policy',
-        `frame-src 'self' ${req.protocol}://*.localhost${port ? ':' + port : ''}; frame-ancestors 'none'; object-src 'none'; base-uri 'none'`
-      );
+      const frames =
+        remote && req.protocol + '://' + req.get('host') === remote.managerOrigin
+          ? 'https://*.' + remote.domain + (new URL(remote.managerOrigin).port ? ':' + new URL(remote.managerOrigin).port : '')
+          : req.protocol + '://*.localhost' + (port ? ':' + port : '');
+      res.set('Content-Security-Policy', `frame-src 'self' ${frames}; frame-ancestors 'none'; object-src 'none'; base-uri 'none'`);
       res.set('Cache-Control', 'no-store').type('html').send(platformHtml());
     });
     app.use((req, res, next) => {
@@ -1055,6 +1088,7 @@ export class PlatformServer {
     const f = input.fingerprintId ? this.store.get('fingerprints', input.fingerprintId) : old?.fingerprint;
     requireValue(f, '请选择指纹模板');
     const proxyId = input.proxyId === undefined ? (old?.proxyId ?? null) : input.proxyId;
+    requireValue(!this.options.requireDeviceProxy || proxyId, '当前部署要求绑定代理，禁止业务直连');
     if (proxyId) requireValue(this.store.get('proxies', proxyId), '代理不存在');
     else requireValue(input.direct === true || old?.direct === true, '请选择代理或明确选择直连');
     const networkTransport = input.networkTransport ?? old?.networkTransport ?? 'http-only';
@@ -1106,31 +1140,39 @@ export class PlatformServer {
       const d = this.device(id),
         pkg = this.store.get('packages', d.packageId);
       requireValue(pkg?.state === 'ready', '包版本不可用');
-      const isolation = previewIsolation(d.id, d.browserEpoch, managerOrigin);
+      const isolation = previewIsolation(d.id, d.browserEpoch, managerOrigin, this.options.remotePreview);
       const backendToken = randomBytes(32).toString('hex');
       const lease = randomUUID(),
         publicPath = this.previewUrl(id, lease).replace(/\/$/, '');
 
       const proxy = d.proxyId && this.store.get('proxies', d.proxyId);
+      requireValue(!this.options.requireDeviceProxy || proxy, '当前部署要求绑定代理，禁止业务直连');
       requireValue(!d.proxyId || proxy, '设备代理不存在');
+      requireValue(proxy || d.direct === true, '未明确配置业务网络，禁止直连');
+      // A corrupt or empty saved proxy must fail before allocating a business runner.
+      const proxyUrl = proxy ? validateProxy({ url: this.store.decrypt(proxy.secret) }) : undefined;
+      const privateHosts = [isolation.managerOrigin, isolation.previewOrigin, h5Origin(isolation.previewOrigin, publicPath)].map(
+        origin => new URL(origin).hostname
+      );
       const cookieState = this.store.get('cookies', id);
       const jar = cookieState ? CookieJar.fromJSON(cookieState.jar) : new CookieJar();
       const send = outboundFetch(
-        proxy ? this.store.decrypt(proxy.secret) : undefined,
+        proxyUrl,
         d.fingerprint.userAgent,
         {
           jar,
           save: () => this.store.put('cookies', { id, jar: jar.toJSON() })
         },
-        `https://servicewechat.com/${d.appid}/${encodeURIComponent(String(pkg.version))}/page-frame.html`
+        `https://servicewechat.com/${d.appid}/${encodeURIComponent(String(pkg.version))}/page-frame.html`,
+        { privateHosts }
       );
       sender = send;
       const h5Send = outboundFetch(
-        proxy ? this.store.decrypt(proxy.secret) : undefined,
+        proxyUrl,
         d.fingerprint.userAgent,
         { jar, save: () => this.store.put('cookies', { id, jar: jar.toJSON() }) },
         undefined,
-        { compressed: true }
+        { compressed: true, privateHosts }
       );
       h5Sender = h5Send;
       requireValue(!d.environment?.proxyLocation || proxy, '代理定位需要绑定代理');
@@ -1169,7 +1211,8 @@ export class PlatformServer {
       allocated = server;
       await server.start();
       const sockets = new DeviceSockets({
-        proxyUrl: proxy ? this.store.decrypt(proxy.secret) : undefined,
+        proxyUrl,
+        privateHosts,
         userAgent: d.fingerprint.userAgent,
         referer: `https://servicewechat.com/${d.appid}/${encodeURIComponent(String(pkg.version))}/page-frame.html`,
         jar,
@@ -1226,13 +1269,15 @@ export class PlatformServer {
     return true;
   }
   private previewAuthorized(req: http.IncomingMessage, live: { previewOrigin: string; managerOrigin: string }) {
-    return isPreviewHost(req.headers.host || '') ? this.deviceRequest(req, live) : !!this.authorized(req as any);
+    return isPreviewHost(req.headers.host || '', this.options.remotePreview?.domain)
+      ? this.deviceRequest(req, live)
+      : !!this.authorized(req as any);
   }
   private businessAllowed(url: URL, managerOrigin: string) {
     const normalized = new URL(url.href.replace(/^ws/, 'http'));
     if (
-      isPreviewHost(normalized.host) ||
-      /^wxa-h5-[0-9a-f]{32}\.[0-9a-f]{32}\.localhost(?::\d+)?$/.test(normalized.host) ||
+      isPreviewHost(normalized.host, this.options.remotePreview?.domain) ||
+      isH5PreviewHost(normalized.host, this.options.remotePreview?.domain) ||
       normalized.origin === managerOrigin ||
       normalized.origin === this.address
     )
@@ -1283,7 +1328,7 @@ export class PlatformServer {
       res
         .set({ 'Service-Worker-Allowed': prefix + '/', 'Cache-Control': 'no-store' })
         .type('js')
-        .send(platformWorker(prefix, this.settings().baseLibVersion));
+        .send(platformWorker(prefix, this.settings().baseLibVersion, h5Origin(live.previewOrigin, prefix)));
       return;
     }
     if (tail === '/__platform__/claim') {
@@ -1357,7 +1402,8 @@ export class PlatformServer {
       const bytes = ['GET', 'HEAD'].includes(req.method) ? undefined : await this.readBytes(req, 100 * 1024 * 1024);
       const request = new Request('http://localhost' + targetPath, { method: req.method, headers, body: bytes, signal: controller.signal });
       const started = Date.now();
-      const ownedFile = (url: URL) => deviceFileTarget(url, { id: d.id, fileSession: d.fileSession });
+      const ownedFile = (url: URL) =>
+        deviceFileTarget(url, { id: d.id, fileSession: d.fileSession, previewDomain: this.options.remotePreview?.domain });
       const send: typeof fetch = async (input, init = {}) => {
         const target = new URL(typeof input === 'string' ? input : input instanceof URL ? input.href : input.url);
         const file = ownedFile(target);

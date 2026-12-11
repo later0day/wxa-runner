@@ -1,19 +1,50 @@
-# PM2 管理平台保活
+# PM2 管理平台保活与 HTTPS 隔离预览
 
-部署配置位于 `config/ecosystem.config.cjs`，进程名 `wxa-platform`，单实例 fork 模式，绑定 `0.0.0.0:3000`。沿用现有平台数据库、账号、设备、包、基础库和配置。敏感设置继续存储在平台数据库，不写入 ecosystem 文件。
+当前入口：`https://manager.47-242-209-41.sslip.io:3000/`。旧 HTTP IP 地址只做 308 跳转。管理台、每台设备、设备 H5 各自使用独立 HTTPS 来源；不降级为同源 iframe。后台 Node 22、wxa-runner 0.11、基础库 3.18.2 及现有数据库不变。
+
+`config/ecosystem.config.cjs` 管理三个单实例进程：
+
+| PM2 名称 | 职责 |
+|---|---|
+| `wxa-gateway` | 公共 3000 端口。TLS 原样转发本机 Caddy；明文 HTTP 只跳到固定 HTTPS 管理域名，不运行任何业务。 |
+| `wxa-https` | Caddy 2.11.9，8443 HTTPS、9080 ACME HTTP-01、127.0.0.1:2019 管理。证书及账号放在 `/root/wxa/platform-tls/`，按需签发并自动续期。 |
+| `wxa-platform` | 仅监听 127.0.0.1:13000，所有设备生命周期、代理、文件及管理 API 的实际后端。 |
 
 ```bash
-pm2 start config/ecosystem.config.cjs --only wxa-platform
+pm2 start config/ecosystem.config.cjs
 pm2 save
 pm2 status
 pm2 restart wxa-platform
 pm2 logs wxa-platform --lines 50
+pm2 logs wxa-https --lines 50
+pm2 logs wxa-gateway --lines 50
 ```
 
-退出后自动重启，延迟 2 秒；连续启动失败 20 次进入错误状态，避免循环占用资源。正常停止最多等待 20 秒完成清理；不启用文件监视、不启动多个平台实例。
+已有 `pm2-root.service` active/enabled，从保存列表开机恢复；旧 `wxa-miniapp-preview.service` 已停用。平台进程异常退出实测约 2.43 秒恢复（初始 PM2 部署记录见 `reports/platform/PM2_KEEPALIVE.json`）。`pm2 save` 后应将 `/root/.pm2/dump.pm2` 及 `.bak` 权限保持 0600；不要打印未过滤的 PM2 环境或数据库密钥。
 
-服务器现有 `pm2-root.service` 处于 active/enabled，开机从 `/root/.pm2/dump.pm2` 恢复进程；应用使用保存的 Node 22 解释器。旧 `wxa-miniapp-preview.service` 独立入口已停用，后续通过 PM2 操作，避免双重拉起。备份见 `reports/platform/PM2_KEEPALIVE.json`。若迁移到其他主机，先安装兼容 Node/PM2，构建项目、配置数据目录，再按该主机环境配置 PM2 startup 和 save。
+## 域名、证书与端口
 
-2026-12-11 验证：主动 SIGKILL 应用，PID 更换、PM2 自动恢复，约 2.43 秒后 HTTP 200；保存列表中包含进程。管理端与覆盖页的实际浏览器检查通过。另修复 HTTP IP 来源缺少 crypto.randomUUID 导致的登录页白屏，回退使用 crypto.getRandomValues，不降低随机强度。公网管理登录页 `http://47.242.209.41:3000/#coverage` 实际浏览器返回 200、表单可见、无页面异常；不把单独 curl 成功当作页面验证。
+`config/catalog-preview.json` 的 `remotePreview.managerOrigin` 必须是完整 HTTPS 来源，`remotePreview.domain` 是设备专用子域名后缀。当前使用指向本机的公共解析后缀 `47-242-209-41.sslip.io`。设备名由 ID 和浏览器 epoch 的 SHA256 派生；H5 是另一个设备专用子域名，远程部署保持来源稳定以复用证书，会话路径仍严格校验 lease。清空设备数据后 epoch 改变，来源随之改变。
 
-公网 HTTP 管理登录页能打开，不代表 HTTP IP 提供安全上下文。业务预览的 Service Worker 等能力仍要求 HTTPS 或 localhost；不关闭业务代理接管校验来绕过限制。已有浏览器随机映射 52774 没有经客户端确认，不能继续作为可用地址发布。可使用已连接的远程开发工具转发 3000，或在本机执行 `ssh -N -L 3000:127.0.0.1:3000 root@47.242.209.41` 后打开 `http://localhost:3000/`。这条命令需在访问者本机执行；服务器自身无法代替客户端建立本地监听。
+443 在公网 ACME TLS-ALPN 校验中超时，因此当前 HTTPS 复用已开放的 3000 端口。证书通过 80 端口 HTTP-01 校验；不使用自签证书、不跳过浏览器校验。原文件分享 Nginx 仅增加以下精确前缀路由（网关地址按实际 Docker 网络调整），原 `/v/{token}` 和 `/upload` 保留：
+
+```nginx
+location ^~ /.well-known/acme-challenge/ {
+    proxy_pass http://172.19.0.1:9080;
+    proxy_set_header Host $host;
+}
+```
+
+变更前的 Nginx/数据库/密钥备份：`/root/wxa/platform-data/backups/remote-https-1796999490171/`。更新 Nginx 前必须先 `nginx -t`，再 reload。若更换 Docker 网络，需更新网关地址，否则新域名及续期会失败。
+
+Caddy 的证书 ask 接口只在后端 loopback 允许调用，只许可管理域名和数据库中现存设备派生域名；外部经 Caddy 访问 ask 路径返回 403。平台仅信任 loopback 反向代理提供的协议。HTTPS 管理凭据使用 `__Host-wxa_admin`，Secure、HttpOnly、SameSite=Strict、无 Domain，业务子域名不能写入管理 cookie。禁止业务来源调用管理 API，也不允许业务代理转发到其他设备或管理来源。
+
+公共 DNS/ACME 属于第三方基础设施，存在解析和签发额度限制。首次新设备来源的 TLS 握手可能等待证书签发，后续复用缓存；不要在故障时取消隔离或改为直连。正式长期部署可改为自有域名和受控证书配置。
+
+## 代理与本机维护
+
+当前 `requireDeviceProxy: true`，创建设备、编辑设备及启动阶段均拒绝无代理设备，UI 不显示直连选项。设备 HTTP、资源、H5、允许的 WS 使用绑定代理；错误只返回失败，不切换到直连或其他代理。基础库、控制面和 code API 仍属于平台控制流量。
+
+维护脚本 `scripts/lib/platform-operator.mjs` 默认连接 `http://127.0.0.1:13000/`，可由 `WXA_PLATFORM_URL` 覆盖为其他 loopback 地址。此端口没有对公网绑定。需要本地 SSH 预览时，将访问者本机 13000 转发到服务器 127.0.0.1:13000，打开 `http://localhost:13000/`；服务器不能替客户端建立本地隧道。
+
+验证记录见 `reports/platform/remote-https-2026-12-11/`。传输与隔离验证独立于业务可玩性；游戏资源失败不能因为管理入口可访问而改判通过。

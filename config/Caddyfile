@@ -1,0 +1,21 @@
+{
+	admin 127.0.0.1:2019
+	http_port 9080
+	https_port 8443
+	auto_https disable_redirects
+	on_demand_tls {
+		ask http://127.0.0.1:13000/__platform_tls__/allowed
+	}
+}
+
+:8443 {
+	tls {
+		on_demand
+		issuer acme {
+			disable_tlsalpn_challenge
+		}
+	}
+	@internal path /__platform_tls__/*
+	respond @internal 403
+	reverse_proxy 127.0.0.1:13000
+}

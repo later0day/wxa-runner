@@ -1,0 +1,20 @@
+{
+  "isolation": {
+    "origin": "https://wxa-52a387897cc2958f66ae3373ab429dc9.47-242-209-41.sslip.io:3000",
+    "secureContext": true,
+    "sw": "https://wxa-52a387897cc2958f66ae3373ab429dc9.47-242-209-41.sslip.io:3000/__devices__/46ae00f0-9431-4444-8c2f-35991fa9590c/session/bdacd05c-867f-40c1-8bad-03fabaa8b506/__platform__/sw.js",
+    "parentBlocked": true,
+    "cookie": "",
+    "entry": true,
+    "loaded": [
+      "game.js",
+      "cocos-js/assets/game.js",
+      "cocos-js/chunks/game.js",
+      "subpackages/script/game.js"
+    ]
+  },
+  "proxyExit": {
+    "status": 200,
+    "text": "{\n  \"origin\": \"39.144.181.159\"\n}\n"
+  }
+}
