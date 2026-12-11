@@ -81,6 +81,11 @@ describe.skipIf(!e2eReady)('小游戏：官方 WAGame、真实 Canvas、分包�
     await new Promise<void>(r => codeServer?.close(() => r()));
     if (root) fs.rmSync(root, { recursive: true, force: true });
   });
+  it('导入的小游戏以 release 环境运行，未声明的展示版本保持未知', async () => {
+    expect(await page.evaluate(() => (window as any).wx.getAccountInfoSync())).toMatchObject({
+      miniProgram: { envVersion: 'release', version: '' }
+    });
+  });
   it('官方 SDK 启动并画出红色像素，不用 App/Page 伪装', async () => {
     expect(
       await page.evaluate(() => ({

@@ -1,4 +1,5 @@
 import fs from 'fs';
+import http from 'node:http';
 import path from 'path';
 import { execFileSync } from 'child_process';
 import { brotliCompressSync } from 'zlib';
@@ -17,7 +18,14 @@ const DETAIL = 'part/pages/detail/detail';
 describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动', () => {
   let runner: Runner;
   let temporary: string;
+  let rejected: http.Server, rejectedUrl: string;
   beforeAll(async () => {
+    rejected = http.createServer((_req, res) => {
+      res.writeHead(403, { 'content-type': 'text/html' });
+      res.end('<h1>403 Forbidden</h1>');
+    });
+    await new Promise<void>(resolve => rejected.listen(0, '127.0.0.1', resolve));
+    rejectedUrl = 'http://127.0.0.1:' + (rejected.address() as import('node:net').AddressInfo).port + '/aggregate';
     const source = createProject({
       'app.json': {
         pages: [MAIN, 'queued/page'],
@@ -34,7 +42,7 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
       [MAIN + '.wxml']:
         '<view id="batch">{{batch}}</view><button id="load" bindtap="load">load</button><view id="value">{{value}}</view><button id="worker" bindtap="startWorker">worker</button><view id="reply">{{reply}}</view>',
       [MAIN + '.js']:
-        `Page({data:{batch:'',value:''},onLoad(){wx.batchSetStorageSync([{key:'zero',value:0},{key:'false',value:false}]);this.setData({batch:JSON.stringify(wx.batchGetStorageSync(['zero','missing','false']))});},load(){require.async('../../part/value.js').then(value=>this.setData({value}));},asyncShared(){globalThis.fixtureAsyncStarted=true;const pending=require.async('../../shared/value.js');globalThis.fixtureAsyncCallerReturned=true;return pending;},auth(name){return new Promise(resolve=>wx[name]({complete:resolve}));},diagnosticStack(){return new Error('compiled diagnostic').stack;},startWorker(){this.worker=wx.createWorker('workers/index.js');this.worker.onMessage(reply=>this.setData({reply:JSON.stringify(reply)}));this.worker.postMessage({value:21});},onUnload(){if(this.worker)this.worker.terminate();}});`,
+        `Page({accountInfo(){return wx.getAccountInfoSync()},safetyRequest(url){return new Promise(resolve=>wx.request({url,success:r=>{if(wx.getAccountInfoSync().miniProgram.envVersion==='develop')wx.showModal({title:'安全基线网络SDK报错',content:String(r.statusCode)});resolve({status:r.statusCode,body:r.data})},fail:resolve}))},data:{batch:'',value:''},onLoad(){wx.batchSetStorageSync([{key:'zero',value:0},{key:'false',value:false}]);this.setData({batch:JSON.stringify(wx.batchGetStorageSync(['zero','missing','false']))});},load(){require.async('../../part/value.js').then(value=>this.setData({value}));},asyncShared(){globalThis.fixtureAsyncStarted=true;const pending=require.async('../../shared/value.js');globalThis.fixtureAsyncCallerReturned=true;return pending;},auth(name){return new Promise(resolve=>wx[name]({complete:resolve}));},diagnosticStack(){return new Error('compiled diagnostic').stack;},startWorker(){this.worker=wx.createWorker('workers/index.js');this.worker.onMessage(reply=>this.setData({reply:JSON.stringify(reply)}));this.worker.postMessage({value:21});},onUnload(){if(this.worker)this.worker.terminate();}});`,
       [DETAIL + '.wxml']: '<view id="detail">compiled detail</view><view id="theme">{{themeColor}}</view>',
       [DETAIL + '.js']:
         'console=Object.assign({},console);const value=require("../../../shared/value.js");globalThis.compiledShared=value;Page({data:{themeColor:app.themeColor,value,alias:require("../../../legacy/value.js"),forward:globalThis.fixtureProvider(require("../../forward.js"))}});',
@@ -64,6 +72,8 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
       `<script>document.dispatchEvent(new CustomEvent('generateFuncReady',{detail:{generateFunc:$gwx('./${page}.wxml')}}));</script>`;
     const config = {
       ...build.wxConfig,
+      envVersion: undefined,
+      appContactInfo: { user_version: '1.2.3' },
       subPackages: [...build.wxConfig.subPackages, { root: 'broken' }, { root: 'shared' }, { root: 'bootstrap' }, { root: 'plugin-host' }],
       workers: undefined,
       pages: build.pages,
@@ -166,6 +176,8 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
   afterAll(async () => {
     await runner?.close();
     fs.rmSync(temporary, { recursive: true, force: true });
+    rejected?.closeAllConnections();
+    await new Promise<void>(resolve => rejected?.close(() => resolve()));
   });
 
   it('按哈希修补模块内的 App 绑定，分包直接冷开可渲染且不污染全局', async () => {
@@ -179,6 +191,23 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
       })
     ).toEqual({ runs: 1, loading: [] });
     expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
+  });
+
+  it('发布包 SDK 与原生账号信息一致，真实 HTTP 403 保留且不触发开发环境弹窗', async () => {
+    await runner.open('/');
+    expect(await runner.page.evaluate(() => window.__wxa_test_api__.callPageMethod('accountInfo'))).toMatchObject({
+      miniProgram: { envVersion: 'release', version: '1.2.3' }
+    });
+    expect(
+      await runner.page.evaluate(() =>
+        (window as any).__wxaHost.api.invoke('getAccountInfoSync', {}, { api: 'getAccountInfoSync', from: 'service', webviewId: 0 })
+      )
+    ).toMatchObject({ miniProgram: { envVersion: 'release', version: '1.2.3' } });
+    expect(await runner.page.evaluate(url => window.__wxa_test_api__.callPageMethod('safetyRequest', url), rejectedUrl)).toEqual({
+      status: 403,
+      body: '<h1>403 Forbidden</h1>'
+    });
+    expect(await runner.page.getByText('安全基线网络SDK报错', { exact: true }).count()).toBe(0);
   });
 
   it('compiled business errors retain positions without disclosing the preview origin', async () => {

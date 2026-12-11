@@ -132,7 +132,13 @@ async function boot() {
     )
   );
   apis.register(createFileSystemApis());
-  apis.register(createMiscApis(info.appid, { codeApiLogin: true, mockLogin: false }));
+  apis.register(
+    createMiscApis(info.appid, {
+      codeApiLogin: true,
+      mockLogin: false,
+      accountInfo: { envVersion: config.envVersion, version: String(config.appContactInfo?.user_version || '') }
+    })
+  );
   apis.register(
     createNetworkApis({
       transport: info.networkTransport,

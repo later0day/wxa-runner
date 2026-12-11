@@ -55,6 +55,9 @@ export class GameServer {
         subPackages: config.subPackages || config.subpackages || []
       }),
       ...config,
+      envVersion: ['develop', 'trial', 'release'].includes(config.envVersion ?? manifest.envVersion)
+        ? (config.envVersion ?? manifest.envVersion)
+        : 'release',
       platform: 'devtools',
       appConfig: config,
       screenWidth: device.screenWidth,

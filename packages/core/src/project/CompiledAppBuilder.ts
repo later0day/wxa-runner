@@ -98,6 +98,10 @@ export class CompiledAppBuilder extends AppBuilder {
     const wxConfig = {
       ...defaults,
       ...config,
+      // Imported phone packages are releases unless their metadata explicitly says otherwise.
+      envVersion: ['develop', 'trial', 'release'].includes(config.envVersion ?? manifest.envVersion)
+        ? (config.envVersion ?? manifest.envVersion)
+        : 'release',
       workers: config.workers || (workerModules.length ? 'workers' : ''),
       mainPlugins: Object.fromEntries(
         Object.entries<any>(config.plugins || {}).filter(([, value]) => !value.subpackage || value.subpackage === '__APP__')

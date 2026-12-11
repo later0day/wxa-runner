@@ -10,6 +10,7 @@ import { ApiHandler, ApiResult, fail, ok } from './registry';
 import { saveTempFile } from './tempFiles';
 
 export interface MiscApiOptions {
+  accountInfo?: { envVersion?: 'develop' | 'trial' | 'release'; version?: string };
   devtoolsLogin?: boolean;
   codeApiLogin?: boolean;
   /** 发布包连接真实业务后台时关闭假 code；setup/mock 仍可接入自己的 code 来源。 */
@@ -142,7 +143,14 @@ export function createMiscApis(appid: string, options?: MiscApiOptions): Record<
     openSetting: (_args, { api }) => ok(api, { authSetting: {} }),
     getUserInfo: userInfo,
     getUserProfile: userInfo,
-    getAccountInfoSync: (_args, { api }) => ok(api, { miniProgram: { appId: appid, envVersion: 'develop', version: '' } }),
+    getAccountInfoSync: (_args, { api }) =>
+      ok(api, {
+        miniProgram: {
+          appId: appid,
+          envVersion: options?.accountInfo?.envVersion || 'develop',
+          version: options?.accountInfo?.version || ''
+        }
+      }),
     requestPayment: (_args, { api }) =>
       fail(api, '浏览器运行时不支持支付，请在测试中通过 __wxa_test_api__.mock("requestPayment", ...) 模拟'),
     getLocation: (_args, { api }) => fail(api, 'location not configured; configure device coordinates or setup mock'),

@@ -712,6 +712,7 @@ export class Host implements HostApi {
         emitToWebview: (webviewId, event, data) => this.emitToWebview(webviewId, event, data)
       }),
       ...createMiscApis(this.info.appid, {
+        accountInfo: { envVersion: this.info.wxConfig.envVersion, version: String(this.info.wxConfig.appContactInfo?.user_version || '') },
         devtoolsLogin: this.info.devtoolsLogin,
         codeApiLogin: this.info.codeApiLogin,
         mockLogin: !this.info.wxConfig.__wxaCompiled,

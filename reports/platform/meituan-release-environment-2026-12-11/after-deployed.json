@@ -1,0 +1,123 @@
+{
+  "checkedAt": "2026-12-11T04:51:43.498Z",
+  "mode": "deployed-device",
+  "account": {
+    "sdk": {
+      "miniProgram": {
+        "appId": "wxde8ac0a21135c07d",
+        "envVersion": "release",
+        "version": ""
+      }
+    },
+    "native": {
+      "miniProgram": {
+        "appId": "wxde8ac0a21135c07d",
+        "envVersion": "release",
+        "version": ""
+      },
+      "errMsg": "getAccountInfoSync:ok"
+    }
+  },
+  "requests": [
+    {
+      "endpoint": "https://web.meituan.com/api/miniprogram/index/popWindow",
+      "queryNames": [
+        "yodaReady",
+        "csecappid",
+        "csecplatform",
+        "csecversionname",
+        "csecversion"
+      ],
+      "method": "POST",
+      "status": 200,
+      "contentType": "application/json",
+      "businessHeaderNames": [
+        "M-APPKEY",
+        "M-TRACEID",
+        "clientversion",
+        "content-type",
+        "csecuuid",
+        "mtgsig",
+        "openId",
+        "openIdCipher",
+        "token",
+        "utm_medium",
+        "uuid"
+      ],
+      "credentialFieldsNonEmpty": {
+        "openId": false,
+        "openIdCipher": false,
+        "token": false,
+        "csecuuid": true,
+        "uuid": true,
+        "mtgsig": true
+      },
+      "upstreamServer": "openresty",
+      "platformProxyError": false,
+      "htmlForbidden": false,
+      "bodyBytes": 31
+    },
+    {
+      "endpoint": "https://web.meituan.com/api/miniprogram/index/aggregate",
+      "queryNames": [
+        "riskLevel",
+        "optimusCode",
+        "yodaReady",
+        "csecappid",
+        "csecplatform",
+        "csecversionname",
+        "csecversion"
+      ],
+      "method": "POST",
+      "status": 403,
+      "contentType": "text/html",
+      "businessHeaderNames": [
+        "M-APPKEY",
+        "M-TRACEID",
+        "X-Request-Agent",
+        "X-Request-Content",
+        "X-Request-ID",
+        "X-Request-Medium",
+        "X-Request-Platform",
+        "X-Request-Source",
+        "X-Request-coord_type",
+        "X-Request-need_openCity",
+        "X-Request-need_poi",
+        "clientversion",
+        "content-type",
+        "csecuuid",
+        "mtgsig",
+        "openId",
+        "openIdCipher",
+        "token",
+        "utm_medium",
+        "uuid"
+      ],
+      "credentialFieldsNonEmpty": {
+        "openId": false,
+        "openIdCipher": false,
+        "token": false,
+        "csecuuid": true,
+        "uuid": true,
+        "mtgsig": true
+      },
+      "upstreamServer": "openresty",
+      "platformProxyError": false,
+      "htmlForbidden": true,
+      "bodyBytes": 150
+    }
+  ],
+  "modalTitles": [],
+  "crashes": 0,
+  "captureErrors": 0,
+  "accountMatches": true,
+  "aggregateObserved": true,
+  "aggregatePassed": false,
+  "debugModalVisible": false,
+  "page": {
+    "path": "index/pages/mt/mt",
+    "text": "厦门\n一键搜索吃喝玩乐住\n外卖\n团购\n酒店/民宿\n闪购\n看病买药\n休闲玩乐\n美食\nKTV\n电影/演出\n丽人/美发\n生活服务\n医美\n医疗/口腔\n民宿/公寓\n品质百货\n景点门票\n宠物\n结婚/摄影\n租房/短租\n亲子/乐园\n火车/机票\n买酒\n游泳/健身\n汽车票\n养车/用车\n蔬菜水果\n答题领红包\n母婴服务\n免费领鸡蛋\n家居装修\n周边游\n学习培训\n免费看小说\n娱乐大厅\n借钱\n努力加载中...\n袋鼠饱饱\n我的",
+    "errorsCount": 30,
+    "openIdUndefinedErrors": 29
+  }
+}

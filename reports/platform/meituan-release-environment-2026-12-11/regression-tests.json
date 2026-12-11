@@ -1,0 +1,79 @@
+{
+  "passed": 15,
+  "failed": 0,
+  "skipped": 0,
+  "suites": [
+    {
+      "file": "tests/e2e/platform.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": "runs real UI operations in all six sections and creates a stopped device",
+          "status": "passed"
+        },
+        {
+          "title": "isolates same-app storage, files, SDK global storage, cookies, workers, wxid and UA",
+          "status": "passed"
+        },
+        {
+          "title": "saves before stop and survives reopening in a new browser context",
+          "status": "passed"
+        },
+        {
+          "title": "rejects an occupied preview, permits explicit takeover, and stops business execution after closing preview",
+          "status": "passed"
+        },
+        {
+          "title": "routes browser images, CSS, fonts, HTTP/HTTPS, upload bodies and media Range through each device proxy",
+          "status": "passed"
+        },
+        {
+          "title": "recovers confirmed state after a renderer crash and heartbeat expiry, then a server restart",
+          "status": "passed"
+        },
+        {
+          "title": "finishes CSV, package, proxy, settings and device maintenance using the UI",
+          "status": "passed"
+        },
+        {
+          "title": "keeps a live preview lease while synchronous business JS blocks the main thread beyond the disconnect timeout",
+          "status": "passed"
+        },
+        {
+          "title": "keeps the control lease when all six browser HTTP connections are occupied by long business requests",
+          "status": "passed"
+        },
+        {
+          "title": "confirms storage and closes preview while all business HTTP slots are still occupied",
+          "status": "passed"
+        },
+        {
+          "title": "imports captured JSON through the UI, explicitly binds it, and reads it through the actual SDK",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/e2e/privateScriptSources.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": "sends the real TypeError and positions to a real receiver without its local source URL",
+          "status": "passed"
+        },
+        {
+          "title": "external async scripts, SDK and bridge responses have virtual labels; cache and source maps still work",
+          "status": "passed"
+        },
+        {
+          "title": "inline webview callbacks retain the real error without the HTML preview address",
+          "status": "passed"
+        },
+        {
+          "title": "setup module callbacks do not disclose their device HTTP source",
+          "status": "passed"
+        }
+      ]
+    }
+  ]
+}

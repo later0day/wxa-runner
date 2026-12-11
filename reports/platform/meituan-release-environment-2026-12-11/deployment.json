@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-12-11T04:53:01.298Z",
+  "backendStatus": 200,
+  "devices": [
+    {
+      "id": "0428b577-4d5a-4a74-8808-975cb66d1793",
+      "appid": "wx09a75a3a7bb79b59",
+      "state": "stopped"
+    },
+    {
+      "id": "f0412d08-77a2-4bce-b6be-45dae6ad176b",
+      "appid": "wx92916b3adca84096",
+      "state": "stopped"
+    },
+    {
+      "id": "4f787f6a-0d88-4a78-98eb-6531c20cf1c5",
+      "appid": "wxde8ac0a21135c07d",
+      "state": "stopped"
+    },
+    {
+      "id": "784ed26c-e1f6-4105-abb3-ef4c5fe54690",
+      "appid": "wx32540bd863b27570",
+      "state": "stopped"
+    },
+    {
+      "id": "3cad74e8-7588-4e38-94eb-68d9cad51171",
+      "appid": "wx91d27dbf599dff74",
+      "state": "stopped"
+    }
+  ],
+  "configurationMatchesBackup": true,
+  "configurationHash": "70c460506c1353e438983cb9db6502c5e4ec19d8dbf8be7f46c1d568c1776d35"
+}
