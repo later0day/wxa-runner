@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-12-11T03:16:15.446Z",
+  "controlledChange": "Carry only the anonymous api_uid Cookie issued by upstream in the same preview; preserve request URL, other headers, device and bound proxy. No cookie values saved here.",
+  "comparisons": [
+    {
+      "path": "/api/barrow/query",
+      "cookieSource": "existing device HTTP cookie jar",
+      "status": 403,
+      "error_code": 40001,
+      "judgement": "SUSPECT"
+    },
+    {
+      "path": "/api/barrow/query",
+      "cookieSource": "upstream-issued anonymous api_uid from same preview Titan response",
+      "status": 403,
+      "error_code": 40001,
+      "judgement": "SUSPECT"
+    },
+    {
+      "path": "/api/caterham/query/fenlei_gyl_group",
+      "cookieSource": "existing device HTTP cookie jar",
+      "status": 403,
+      "error_code": 40001,
+      "judgement": "SUSPECT"
+    },
+    {
+      "path": "/api/caterham/query/fenlei_gyl_group",
+      "cookieSource": "upstream-issued anonymous api_uid from same preview Titan response",
+      "status": 403,
+      "error_code": 40001,
+      "judgement": "SUSPECT"
+    }
+  ],
+  "productListRecovered": false
+}

@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { randomBytes, createHash } from 'node:crypto';
+import { inflateRawSync } from 'node:zlib';
 import { chromium } from 'playwright';
 import { PlatformServer } from '../packages/core/dist/index.mjs';
 import { withPlatformOperator } from './lib/platform-operator.mjs';
@@ -171,6 +172,23 @@ await withPlatformOperator(async ({ store }) => {
       result.httpComparison = [];
       const sent = result.sockets.flatMap(s => s.frames).filter(f => f.direction === 'framesent');
       const checked = new Set();
+      let issuedAnonymousCookie;
+      if (process.env.WXA_PDD_COMPARE_WS_COOKIES === '1') {
+        for (const frame of result.sockets.flatMap(s => s.frames).filter(f => f.direction === 'framereceived' && f.binary)) {
+          let bytes = Buffer.from(frame.data, 'base64');
+          const gzip = bytes.indexOf(Buffer.from([0x1f, 0x8b, 0x08, 0x00]));
+          if (gzip >= 0) {
+            try {
+              bytes = inflateRawSync(bytes.subarray(gzip + 10));
+            } catch {
+              continue;
+            }
+          }
+          const cookie = /set-cookie:\s*(api_uid=[^;\r\n]+);[^\r\n]*domain=\.?pinduoduo\.com(?:;|\s)/i.exec(bytes.toString('utf8'));
+          if (cookie) issuedAnonymousCookie = cookie[1];
+        }
+      }
+
       for (const frame of sent) {
         const bytes = frame.binary ? Buffer.from(frame.data, 'base64') : Buffer.from(frame.data);
         const text = bytes.toString('utf8');
@@ -196,6 +214,18 @@ await withPlatformOperator(async ({ store }) => {
           .send('https://api.pinduoduo.com' + uri, { headers, signal: AbortSignal.timeout(15000) });
         const body = await response.json();
         result.httpComparison.push({ pathname, status: response.status, body });
+        if (issuedAnonymousCookie) {
+          const comparison = await server.runners.get(d.id).send('https://api.pinduoduo.com' + uri, {
+            headers: { ...headers, Cookie: issuedAnonymousCookie },
+            signal: AbortSignal.timeout(15000)
+          });
+          result.httpComparison.push({
+            pathname,
+            cookieSource: 'upstream-issued anonymous api_uid from same preview Titan response',
+            status: comparison.status,
+            body: await comparison.json()
+          });
+        }
       }
     }
     for (const f of page.frames().filter(f => /webview/.test(f.url())))
@@ -270,7 +300,7 @@ await withPlatformOperator(async ({ store }) => {
       failureVisible: result.businessFrames.some(f => f.text.includes('内容加载失败，请稍后重试') && f.text.includes('刷新')),
       userInfo424ObservedOverHTTP: result.responses.some(r => r.status === 424 && r.url.includes('/user/me')),
       userInfo424Controlled: scenario !== 'real' && result.recordedRequests.some(r => r.url.includes('/user/me') && r.routedBy),
-      anonymousGoodsRequest: result.recordedRequests.some(
+      anonymousHttpGoodsRequest: result.recordedRequests.some(
         r =>
           r.url.includes('/api/barrow/query') &&
           !Object.entries(r.header || {}).some(([name, value]) => name.toLowerCase() === 'accesstoken' && value)
@@ -304,6 +334,7 @@ await withPlatformOperator(async ({ store }) => {
         crashes: result.crashes,
         httpComparison: result.httpComparison?.map(r => ({
           path: r.pathname,
+          cookieSource: r.cookieSource,
           status: r.status,
           errorCode: r.body?.error_code,
           judgement: r.body?.judgement
@@ -319,7 +350,7 @@ await withPlatformOperator(async ({ store }) => {
         result.assertions.placeholderNodes ||
         (scenario === 'anonymous-success'
           ? !result.assertions.controlledProductVisible ||
-            !result.assertions.anonymousGoodsRequest ||
+            !result.assertions.anonymousHttpGoodsRequest ||
             !result.assertions.userInfo424Controlled
           : !result.assertions.errorState ||
             !result.assertions.failureVisible ||
