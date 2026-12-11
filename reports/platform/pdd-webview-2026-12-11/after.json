@@ -1,0 +1,33 @@
+{
+  "scope": "Copied state, replay original risk route when necessary; diagnostic display only",
+  "current": {
+    "path": "package_d/risk_control/risk_control"
+  },
+  "errors": [],
+  "pageErrors": [],
+  "frames": [
+    {
+      "name": "wxa-webview-1",
+      "textLength": 119,
+      "htmlLength": 19457
+    },
+    {
+      "name": "wxa-webview-2",
+      "textLength": 0,
+      "htmlLength": 800,
+      "blocked": "外部网页已阻止加载\n\n当前设备无法通过绑定代理接管 web-view 网页导航，因此没有直接连接外部网站。若这是业务验证页面，请在微信客户端完成验证。\n\n目标站点：mobile.yangkeduo.com"
+    },
+    {
+      "name": "wxa-webview-3",
+      "textLength": 0,
+      "htmlLength": 800,
+      "blocked": "外部网页已阻止加载\n\n当前设备无法通过绑定代理接管 web-view 网页导航，因此没有直接连接外部网站。若这是业务验证页面，请在微信客户端完成验证。\n\n目标站点：mobile.yangkeduo.com"
+    },
+    {
+      "name": "wxa-appservice",
+      "textLength": 1,
+      "htmlLength": 1
+    }
+  ],
+  "externalVerificationRequests": 0
+}

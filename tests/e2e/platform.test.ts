@@ -97,12 +97,15 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     project = createProject({
       'project.config.json': { appid },
       'app.json': {
-        pages: ['pages/index/index'],
+        pages: ['pages/index/index', 'pages/web/web'],
         workers: 'workers',
         requiredPrivateInfos: ['getLocation'],
         permission: { 'scope.userLocation': { desc: 'Controlled location fixture' } }
       },
       'app.js': 'App({});',
+      'pages/web/web.json': {},
+      'pages/web/web.wxml': '<web-view src="{{src}}" bindload="loaded"></web-view>',
+      'pages/web/web.js': `Page({data:{src:'${target}/blocked-web?token=fixture-private',didLoad:false},loaded(){this.setData({didLoad:true})}});`,
       'pages/index/index.wxml': '<view id="business">设备业务界面</view>',
       'pages/index/index.js': `Page({writeStorage(value){wx.setStorageSync('key',value)},async captured(){const ask=(name,args={})=>new Promise(resolve=>wx[name]({...args,complete:resolve}));await ask('startWifi');return {wgs84:await ask('getLocation'),gcj02:await ask('getLocation',{type:'gcj02'}),wifi:await ask('getConnectedWifi'),ip:await ask('getLocalIPAddress'),ua:await ask('getRendererUserAgent'),battery:await ask('getBatteryInfo'),accessibility:await ask('checkIsOpenAccessibility')}},async capabilities(value){if(value){await wx.setScreenBrightness({value:value.brightness});await wx.setClipboardData({data:value.clipboard})}return {brightness:(await wx.getScreenBrightness()).value,clipboard:(await wx.getClipboardData()).data}},write(value){wx.setStorageSync('key',value);const f=wx.getFileSystemManager(),p=wx.env.USER_DATA_PATH+'/test.txt';f.writeFileSync(p,value,'utf8')},read(){const f=wx.getFileSystemManager();let file='';try{file=f.readFileSync(wx.env.USER_DATA_PATH+'/test.txt','utf8')}catch{}return {value:wx.getStorageSync('key'),file}},async identity(){return {system:wx.getSystemInfoSync(),network:await wx.getNetworkType()}},request(path,value){return new Promise(resolve=>wx.request({url:'${target}'+path,method:value?'POST':'GET',data:value||'',success:r=>resolve(r.data),fail:resolve}))},login(){return new Promise(resolve=>wx.login({complete:resolve}))},worker(value){return new Promise(resolve=>{const w=wx.createWorker('workers/index.js');w.onMessage(r=>{w.terminate();resolve(r)});w.postMessage(value)})}});`,
       'workers/index.js': 'let previous=0;worker.onMessage(value=>{worker.postMessage({value,previous});previous=value;});'
@@ -217,6 +220,29 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
       new URL(f.url()).origin + new URL(f.url()).pathname.replace(/\/$/, '') + '/__baselib__/WAServiceMainContext.js.map'
     );
   }, 90000);
+  it('wraps device actions and shows a truthful external web-view failure without sending the request or firing load', async () => {
+    const previous = page.viewportSize()!;
+    await page.setViewportSize({ width: 900, height: 1000 });
+    const buttons = await page
+      .locator('#buttons button')
+      .evaluateAll(buttons =>
+        buttons.map(button => ({ height: button.getBoundingClientRect().height, whiteSpace: getComputedStyle(button).whiteSpace }))
+      );
+    expect(buttons.length).toBeGreaterThan(8);
+    expect(buttons.every(b => b.height < 60 && b.whiteSpace === 'nowrap')).toBe(true);
+    await page.setViewportSize(previous);
+    const f = await host();
+    await f.evaluate(() => (window as any).__wxa_test_api__.navigateTo('/pages/web/web'));
+    const current = await f.evaluate(() => (window as any).__wxa_test_api__.currentPage());
+    const web = f.childFrames().find(frame => frame.name() === current.frameName)!;
+    const notice = web.frameLocator('iframe[data-wxa-html-id]');
+    await notice.locator('h2').waitFor();
+    expect(await notice.locator('body').innerText()).toContain('外部网页已阻止加载');
+    expect(await notice.locator('body').innerText()).not.toContain('fixture-private');
+    expect(await f.evaluate(() => (window as any).__wxa_test_api__.pageData().didLoad)).toBe(false);
+    expect(received.some(r => r.url.startsWith('/blocked-web'))).toBe(false);
+    await f.evaluate(() => (window as any).__wxa_test_api__.navigateBack());
+  });
   it('isolates same-app storage, files, SDK global storage, cookies, workers, wxid and UA', async () => {
     const a = await host();
     await call(a, 'write', 'saved-A');

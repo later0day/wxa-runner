@@ -1,0 +1,80 @@
+{
+  "total": 16,
+  "passed": 16,
+  "files": [
+    {
+      "name": "tests/e2e/platform.test.ts",
+      "assertions": [
+        {
+          "name": " six-section platform browser acceptance runs real UI operations in all six sections and creates a stopped device",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance wraps device actions and shows a truthful external web-view failure without sending the request or firing load",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance isolates same-app storage, files, SDK global storage, cookies, workers, wxid and UA",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance saves before stop and survives reopening in a new browser context",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance rejects an occupied preview, permits explicit takeover, and stops business execution after closing preview",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance routes browser images, CSS, fonts, HTTP/HTTPS, upload bodies and media Range through each device proxy",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance recovers confirmed state after a renderer crash and heartbeat expiry, then a server restart",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance finishes CSV, package, proxy, settings and device maintenance using the UI",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance keeps a live preview lease while synchronous business JS blocks the main thread beyond the disconnect timeout",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance keeps the control lease when all six browser HTTP connections are occupied by long business requests",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance confirms storage and closes preview while all business HTTP slots are still occupied",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance imports captured JSON through the UI, explicitly binds it, and reads it through the actual SDK",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "name": "tests/e2e/webView.test.ts",
+      "assertions": [
+        {
+          "name": " web-view web-view 铺满页面显示 src 指向的网页，加载完成后页面收到 load",
+          "status": "passed"
+        },
+        {
+          "name": " web-view 页面改了 src 后 web-view 打开新地址",
+          "status": "passed"
+        },
+        {
+          "name": " web-view 用户在网页里点链接跳转后，页面收到新网页的 load",
+          "status": "passed"
+        },
+        {
+          "name": " web-view 返回上一页后网页随页面一起关闭",
+          "status": "passed"
+        }
+      ]
+    }
+  ]
+}

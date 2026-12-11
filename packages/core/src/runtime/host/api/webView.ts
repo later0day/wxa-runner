@@ -53,6 +53,8 @@ export function createWebViewApis({ documentOf, emitToWebview, deviceMode }: Web
       frame.style.cssText = 'position:fixed;z-index:2147483647;border:0;background:#fff';
       place(frame, args.position);
       frame.addEventListener('load', () => {
+        // The local failure document is diagnostic UI, never a successful H5 load.
+        if (frame.dataset.wxaBlocked) return;
         const requested = frame.dataset.wxaLoading;
         if (requested) {
           delete frame.dataset.wxaLoading;
@@ -75,8 +77,25 @@ export function createWebViewApis({ documentOf, emitToWebview, deviceMode }: Web
       place(frame, args.position);
       if (args.src) {
         const src = String(args.src);
-        if (deviceMode && new URL(src, location.href).origin !== location.origin)
+        if (deviceMode && new URL(src, location.href).origin !== location.origin) {
+          frame.dataset.wxaBlocked = 'true';
+          delete frame.dataset.wxaLoading;
+          const message = frame.ownerDocument.createElement('main');
+          message.style.cssText = 'padding:24px;font:16px/1.7 system-ui;color:#182235';
+          const title = frame.ownerDocument.createElement('h2');
+          title.textContent = '外部网页已阻止加载';
+          const reason = frame.ownerDocument.createElement('p');
+          reason.textContent =
+            '当前设备无法通过绑定代理接管 web-view 网页导航，因此没有直接连接外部网站。若这是业务验证页面，请在微信客户端完成验证。';
+          const target = frame.ownerDocument.createElement('p');
+          target.textContent = '目标站点：' + new URL(src, location.href).hostname;
+          message.append(title, reason, target);
+          // No URL query, verification token, untrusted HTML, script or links.
+          frame.srcdoc = '<!doctype html><meta charset="utf-8">' + message.outerHTML;
           return fail(api, '设备网络无法接管外部网页导航，已阻止加载');
+        }
+        delete frame.dataset.wxaBlocked;
+        frame.removeAttribute('srcdoc');
         frame.dataset.wxaLoading = src;
         reportStart(webviewId, Number(args.htmlId), src);
         frame.src = src;

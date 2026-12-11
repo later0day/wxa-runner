@@ -1,0 +1,26 @@
+{
+  "scope": "Copied original device state, automatic business navigation",
+  "current": {
+    "path": "package_d/risk_control/risk_control"
+  },
+  "errors": [],
+  "pageErrors": [],
+  "frames": [
+    {
+      "name": "wxa-webview-1",
+      "textLength": 137,
+      "htmlLength": 20230
+    },
+    {
+      "name": "wxa-webview-2",
+      "textLength": 0,
+      "htmlLength": 441
+    },
+    {
+      "name": "wxa-appservice",
+      "textLength": 1,
+      "htmlLength": 1
+    }
+  ],
+  "externalVerificationRequests": 0
+}
