@@ -5,6 +5,7 @@ import type { Duplex } from 'node:stream';
 import { ProxyAgent } from 'proxy-agent';
 import { WebSocket, WebSocketServer } from 'ws';
 import type { CookieJar } from 'tough-cookie';
+import { transportProxyUrl } from './proxy';
 
 export interface DeviceSocketOptions {
   proxyUrl?: string;
@@ -29,7 +30,8 @@ export class DeviceSockets {
   private stopped = false;
   constructor(private options: DeviceSocketOptions) {
     // Explicit callback prevents environment proxies or direct fallback on proxy failure.
-    this.agent = new ProxyAgent({ getProxyForUrl: () => options.proxyUrl || '' });
+    const proxy = options.proxyUrl ? transportProxyUrl(options.proxyUrl) : '';
+    this.agent = new ProxyAgent({ getProxyForUrl: () => proxy, timeout: 10000 });
   }
   prepare(input: any) {
     if (this.stopped || !this.options.active()) throw Error('Preview ended');

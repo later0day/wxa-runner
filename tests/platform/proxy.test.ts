@@ -26,6 +26,35 @@ describe('proxy exit inspection response formats', () => {
 });
 
 describe('controlled authenticated proxy matrix', () => {
+  it('resolves SOCKS5 domains at the proxy instead of the runner DNS', async () => {
+    const send = outboundFetch('socks5://test:password@127.0.0.1:' + ports.socks5);
+    try {
+      const response = await send('http://proxy-only.invalid:' + ports.target + '/remote-dns');
+      expect(response.status).toBe(200);
+      expect((await response.json()).ip).toBe('127.0.0.4');
+      expect(fixture.socksTargets).toContain('proxy-only.invalid');
+    } finally {
+      send.close();
+    }
+  });
+  it.each(['http', 'https', 'socks5'])('reuses %s proxy TLS tunnels without crossing device pools', async protocol => {
+    const url = protocol + '://test:password@127.0.0.1:' + ports[protocol];
+    const first = outboundFetch(url),
+      second = outboundFetch(url);
+    const path = '/reuse-' + protocol;
+    try {
+      const target = 'https://127.0.0.1:' + ports.tlsTarget + path;
+      for (let i = 0; i < 2; i++) await (await first(target)).text();
+      await (await second(target)).text();
+      const portsUsed = hits.filter(hit => hit.path === path).map(hit => hit.port);
+      expect(portsUsed).toHaveLength(3);
+      expect(portsUsed[0]).toBe(portsUsed[1]);
+      expect(portsUsed[2]).not.toBe(portsUsed[0]);
+    } finally {
+      first.close();
+      second.close();
+    }
+  });
   it('rejects a response when cookie persistence fails without throwing out of the request callback', async () => {
     const send = outboundFetch(undefined, undefined, {
       jar: new CookieJar(),

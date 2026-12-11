@@ -30,6 +30,38 @@ interface Position {
 }
 
 export function createWebViewApis({ documentOf, emitToWebview, emitToService, deviceMode }: WebViewApiOptions): Record<string, ApiHandler> {
+  const pending = new WeakMap<HTMLIFrameElement, () => void>();
+  const loading = (frame: HTMLIFrameElement) => {
+    pending.get(frame)?.();
+    const doc = frame.ownerDocument;
+    const notice = doc.createElement('div');
+    notice.dataset.wxaWebviewStatus = 'loading';
+    notice.style.cssText =
+      frame.style.cssText +
+      ';box-sizing:border-box;padding:24px;display:grid;place-content:center;gap:16px;text-align:center;font:15px/1.7 system-ui;color:#526078';
+    const text = doc.createElement('p');
+    text.textContent = '正在通过设备代理连接网页…';
+    notice.append(text);
+    const retry = doc.createElement('button');
+    retry.textContent = '重试网页';
+    retry.style.cssText = 'padding:10px;border:1px solid #bbc7da;border-radius:8px;background:#fff;color:#2455c5';
+    retry.onclick = () => {
+      const requested = frame.src;
+      loading(frame);
+      frame.src = requested;
+    };
+    const timer = setTimeout(() => {
+      notice.dataset.wxaWebviewStatus = 'slow';
+      text.textContent = '网页尚未就绪。可能是设备代理连接缓慢或浏览器阻止了网页，请查看设备流量后重试。';
+      notice.append(retry);
+    }, 15000);
+    pending.set(frame, () => {
+      clearTimeout(timer);
+      notice.remove();
+      pending.delete(frame);
+    });
+    frame.after(notice);
+  };
   // 三个接口都由网页所在的渲染层调用，到那个文档里按 htmlId 找；不另存引用，页面关闭时随文档一起释放
   const find = (webviewId: number, htmlId: unknown) =>
     documentOf(webviewId)?.querySelector<HTMLIFrameElement>(`iframe[data-wxa-html-id="${Number(htmlId)}"]`) ?? null;
@@ -56,6 +88,7 @@ export function createWebViewApis({ documentOf, emitToWebview, emitToService, de
         frame.sandbox.add('allow-scripts', 'allow-same-origin');
         doc.defaultView?.addEventListener('message', event => {
           if (!event.isTrusted || event.source !== frame.contentWindow || event.origin !== h5Origin(location.origin, appBasePath())) return;
+          if (event.data?.type === 'wxa-h5-bootstrap' || event.data?.type === 'wxa-h5-ready') pending.get(frame)?.();
           if (event.data?.type === 'wxa-h5-ready') {
             const src = frame.dataset.wxaLoading;
             if (src) {
@@ -98,6 +131,7 @@ export function createWebViewApis({ documentOf, emitToWebview, emitToService, de
       if (!frame) return fail(api, 'web-view not found');
       place(frame, args.position);
       if (args.src) {
+        pending.get(frame)?.();
         const src = String(args.src);
         if (deviceMode && ['http:', 'https:'].includes(new URL(src, location.href).protocol)) {
           delete frame.dataset.wxaBlocked;
@@ -105,6 +139,7 @@ export function createWebViewApis({ documentOf, emitToWebview, emitToService, de
           frame.dataset.wxaH5 = 'true';
           frame.dataset.wxaLoading = src;
           reportStart(webviewId, Number(args.htmlId), src);
+          loading(frame);
           frame.src = h5Origin(location.origin, appBasePath()) + h5Url(appBasePath(), new URL(src, location.href).href);
           return ok(api);
         }
@@ -135,7 +170,11 @@ export function createWebViewApis({ documentOf, emitToWebview, emitToService, de
     },
 
     removeHTMLWebView: (args, { api, webviewId }) => {
-      find(webviewId, args.htmlId)?.remove();
+      const frame = find(webviewId, args.htmlId);
+      if (frame) {
+        pending.get(frame)?.();
+        frame.remove();
+      }
       return ok(api);
     }
   };

@@ -1,0 +1,323 @@
+{
+  "success": true,
+  "tests": 68,
+  "passed": 68,
+  "failed": 0,
+  "skipped": 0,
+  "suites": [
+    {
+      "file": "tests/e2e/h5Transport.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": " H5 visible loading state shows loading before a parser-blocking script completes",
+          "status": "passed"
+        },
+        {
+          "title": " H5 visible loading state does not treat invisible or offscreen elements as a rendered page",
+          "status": "passed"
+        },
+        {
+          "title": " H5 visible loading state keeps a visible resource error when CSS fails before DOMContentLoaded",
+          "status": "passed"
+        },
+        {
+          "title": " H5 visible loading state rewrites dynamically assigned images once and preserves the upstream query",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/e2e/platform.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": " six-section platform browser acceptance runs real UI operations in all six sections and creates a stopped device",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance renders H5 on an isolated origin, relays assets and fetch, and wraps device actions",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance isolates same-app storage, files, SDK global storage, cookies, workers, wxid and UA",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance saves before stop and survives reopening in a new browser context",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance rejects an occupied preview, permits explicit takeover, and stops business execution after closing preview",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance routes browser images, CSS, fonts, HTTP/HTTPS, upload bodies and media Range through each device proxy",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance recovers confirmed state after a renderer crash and heartbeat expiry, then a server restart",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance finishes CSV, package, proxy, settings and device maintenance using the UI",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance keeps a live preview lease while synchronous business JS blocks the main thread beyond the disconnect timeout",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance keeps the control lease when all six browser HTTP connections are occupied by long business requests",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance confirms storage and closes preview while all business HTTP slots are still occupied",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance imports captured JSON through the UI, explicitly binds it, and reads it through the actual SDK",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/e2e/previewIsolation.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": " device preview browser security boundary separates management, same-app devices, and game origins; blocks escaped globals and ancestor DOM",
+          "status": "passed"
+        },
+        {
+          "title": " device preview browser security boundary isolates native Storage, cookies, IndexedDB, CacheStorage, BroadcastChannel and dedicated Worker origins",
+          "status": "passed"
+        },
+        {
+          "title": " device preview browser security boundary rejects control APIs, other devices, forged host/session combinations and proxy traversal",
+          "status": "passed"
+        },
+        {
+          "title": " device preview browser security boundary protects every private Catalog/Dev/Game backend even if its port is discovered",
+          "status": "passed"
+        },
+        {
+          "title": " device preview browser security boundary rejects wrong message sources and unsupported commands; routes and flushes through the authorized bridge",
+          "status": "passed"
+        },
+        {
+          "title": " device preview browser security boundary preserves device origin on reopen but rotates it for reset/restore and rejects expired sessions",
+          "status": "passed"
+        },
+        {
+          "title": " device preview browser security boundary releases only the matching controller lease after takeover",
+          "status": "passed"
+        },
+        {
+          "title": " device preview browser security boundary uses the browser-facing port through a forwarding proxy, including heartbeat and graceful stop",
+          "status": "passed"
+        },
+        {
+          "title": " device preview browser security boundary fails closed for unsupported remote origins and prevents browser execution on old management URLs",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/e2e/webView.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": " web-view web-view 铺满页面显示 src 指向的网页，加载完成后页面收到 load",
+          "status": "passed"
+        },
+        {
+          "title": " web-view 页面改了 src 后 web-view 打开新地址",
+          "status": "passed"
+        },
+        {
+          "title": " web-view 用户在网页里点链接跳转后，页面收到新网页的 load",
+          "status": "passed"
+        },
+        {
+          "title": " web-view 返回上一页后网页随页面一起关闭",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/platform/deviceSockets.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": " device WebSocket egress http forwards ws with correct IP, headers, binary and protocol",
+          "status": "passed"
+        },
+        {
+          "title": " device WebSocket egress http forwards wss with correct IP, headers, binary and protocol",
+          "status": "passed"
+        },
+        {
+          "title": " device WebSocket egress https forwards ws with correct IP, headers, binary and protocol",
+          "status": "passed"
+        },
+        {
+          "title": " device WebSocket egress https forwards wss with correct IP, headers, binary and protocol",
+          "status": "passed"
+        },
+        {
+          "title": " device WebSocket egress socks5 forwards ws with correct IP, headers, binary and protocol",
+          "status": "passed"
+        },
+        {
+          "title": " device WebSocket egress socks5 forwards wss with correct IP, headers, binary and protocol",
+          "status": "passed"
+        },
+        {
+          "title": " device WebSocket egress does not contact target when proxy fails; records failure and rejects ticket reuse",
+          "status": "passed"
+        },
+        {
+          "title": " device WebSocket egress stop kills active sockets and invalidates pending tickets",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/platform/proxy.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": " proxy exit inspection response formats validates {\"ip\":\"192.0.2.1\"}",
+          "status": "passed"
+        },
+        {
+          "title": " proxy exit inspection response formats validates {\"origin\":\"192.0.2.2\"}",
+          "status": "passed"
+        },
+        {
+          "title": " proxy exit inspection response formats validates  2001:db8::1\n",
+          "status": "passed"
+        },
+        {
+          "title": " proxy exit inspection response formats validates \"192.0.2.3\"",
+          "status": "passed"
+        },
+        {
+          "title": " proxy exit inspection response formats validates {\"origin\":\"192.0.2.1, 192.0.2.2\"}",
+          "status": "passed"
+        },
+        {
+          "title": " proxy exit inspection response formats validates <html>200 OK</html>",
+          "status": "passed"
+        },
+        {
+          "title": " proxy exit inspection response formats validates {\"ip\":null}",
+          "status": "passed"
+        },
+        {
+          "title": " proxy exit inspection response formats validates null",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix resolves SOCKS5 domains at the proxy instead of the runner DNS",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix reuses http proxy TLS tunnels without crossing device pools",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix reuses https proxy TLS tunnels without crossing device pools",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix reuses socks5 proxy TLS tunnels without crossing device pools",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix rejects a response when cookie persistence fails without throwing out of the request callback",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix http proxies HTTP, HTTPS, redirects, uploads and media Range without leaking auth",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix https proxies HTTP, HTTPS, redirects, uploads and media Range without leaking auth",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix socks5 proxies HTTP, HTTPS, redirects, uploads and media Range without leaking auth",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix never retries directly after a proxy disconnect or authentication failure",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/platform/server.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": " platform management stores appid-only code configuration encrypted and hides Authorization in settings responses",
+          "status": "passed"
+        },
+        {
+          "title": " platform management authenticates the independent heartbeat socket by admin, origin, live lease and claimed controller",
+          "status": "passed"
+        },
+        {
+          "title": " platform management keeps public reference provenance through CRUD and copy without marking it as a device capture",
+          "status": "passed"
+        },
+        {
+          "title": " platform management persists explicitly selected environment simulation per device and refuses proxy location on direct devices",
+          "status": "passed"
+        },
+        {
+          "title": " platform management protects snapshot ingestion, validates before writing and binds only explicitly selected stopped devices",
+          "status": "passed"
+        },
+        {
+          "title": " platform management previews CSV duplicates against saved templates and retains source metadata",
+          "status": "passed"
+        },
+        {
+          "title": " platform management protects management and preview entry, rejects CSRF, keeps directory honest",
+          "status": "passed"
+        },
+        {
+          "title": " platform management copies fingerprint snapshots, fixes appid and requires explicit direct connection",
+          "status": "passed"
+        },
+        {
+          "title": " platform management leases previews, locks running edits, scopes app info and rejects stale control",
+          "status": "passed"
+        },
+        {
+          "title": " platform management returns usable public-origin temporary files and rejects another device file session",
+          "status": "passed"
+        },
+        {
+          "title": " platform management closes an open inspector WebSocket before waiting for HTTP shutdown",
+          "status": "passed"
+        },
+        {
+          "title": " platform management backs up before upgrade/reset and restores across server restart",
+          "status": "passed"
+        },
+        {
+          "title": " platform management imports a source project, deduplicates hashes, reports conflicts and leaves failures out of package repository",
+          "status": "passed"
+        },
+        {
+          "title": " platform management keeps proxy credentials server-side and records failed checks without claiming success",
+          "status": "passed"
+        }
+      ]
+    }
+  ]
+}

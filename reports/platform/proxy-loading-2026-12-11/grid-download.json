@@ -1,0 +1,134 @@
+[
+  {
+    "mode": "before",
+    "concurrency": 6,
+    "totalMs": 28526,
+    "success": 3,
+    "rows": [
+      {
+        "index": 1,
+        "error": "ABORT_ERR",
+        "totalMs": 20002
+      },
+      {
+        "index": 2,
+        "status": 200,
+        "headersMs": 17145,
+        "error": "ABORT_ERR",
+        "totalMs": 20002
+      },
+      {
+        "index": 3,
+        "error": "ABORT_ERR",
+        "totalMs": 20001
+      },
+      {
+        "index": 4,
+        "error": "Error",
+        "totalMs": 15491
+      },
+      {
+        "index": 5,
+        "error": "ABORT_ERR",
+        "totalMs": 20001
+      },
+      {
+        "index": 6,
+        "status": 200,
+        "headersMs": 7863,
+        "bytes": 18451,
+        "totalMs": 13108
+      },
+      {
+        "index": 7,
+        "error": "Error",
+        "totalMs": 15405
+      },
+      {
+        "index": 8,
+        "status": 200,
+        "headersMs": 7043,
+        "bytes": 22988,
+        "totalMs": 8604
+      },
+      {
+        "index": 9,
+        "status": 200,
+        "headersMs": 6646,
+        "bytes": 16372,
+        "totalMs": 6647
+      }
+    ]
+  },
+  {
+    "mode": "fixed",
+    "concurrency": 6,
+    "totalMs": 1380,
+    "success": 9,
+    "rows": [
+      {
+        "index": 1,
+        "status": 200,
+        "headersMs": 974,
+        "bytes": 9420,
+        "totalMs": 984
+      },
+      {
+        "index": 2,
+        "status": 200,
+        "headersMs": 1244,
+        "bytes": 18214,
+        "totalMs": 1286
+      },
+      {
+        "index": 3,
+        "status": 200,
+        "headersMs": 990,
+        "bytes": 13718,
+        "totalMs": 1017
+      },
+      {
+        "index": 4,
+        "status": 200,
+        "headersMs": 1051,
+        "bytes": 16588,
+        "totalMs": 1086
+      },
+      {
+        "index": 5,
+        "status": 200,
+        "headersMs": 970,
+        "bytes": 23868,
+        "totalMs": 1006
+      },
+      {
+        "index": 6,
+        "status": 200,
+        "headersMs": 1074,
+        "bytes": 18451,
+        "totalMs": 1115
+      },
+      {
+        "index": 7,
+        "status": 200,
+        "headersMs": 227,
+        "bytes": 20599,
+        "totalMs": 253
+      },
+      {
+        "index": 8,
+        "status": 200,
+        "headersMs": 349,
+        "bytes": 22988,
+        "totalMs": 373
+      },
+      {
+        "index": 9,
+        "status": 200,
+        "headersMs": 284,
+        "bytes": 16372,
+        "totalMs": 285
+      }
+    ]
+  }
+]

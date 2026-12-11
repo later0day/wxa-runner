@@ -709,14 +709,19 @@ export class PlatformServer {
           const started = Date.now();
           let effectiveTarget = target;
           const bytes = ['GET', 'HEAD'].includes(req.method) ? undefined : await this.readBytes(req, 100 * 1024 * 1024);
-          const bounded = ['script', 'style', 'iframe', 'document'].includes(req.get('sec-fetch-dest') || '');
+          // SOCKS handshakes can stall before a socket exists, so the socket's
+          // inactivity timeout alone cannot bound them. Images also need a
+          // deadline or a captcha grid can remain empty indefinitely.
+          const bounded = ['script', 'style', 'iframe', 'document', 'image', 'font'].includes(req.get('sec-fetch-dest') || '');
           const sendH5 = async () => {
+            const deadline = new AbortController();
+            const timeout = setTimeout(() => deadline.abort(), 30000);
             try {
               let response = await proxyFetch(
                 new Request('http://localhost/__wxa__/proxy/' + target.replace('://', '/'), {
                   method: req.method,
                   headers,
-                  signal: bounded ? AbortSignal.any([abort.signal, AbortSignal.timeout(30000)]) : abort.signal,
+                  signal: AbortSignal.any([abort.signal, deadline.signal]),
                   body: bytes
                 }),
                 {
@@ -741,6 +746,10 @@ export class PlatformServer {
                 status: 502,
                 headers: { 'x-wxa-proxy-error': '1', 'content-type': 'text/plain' }
               });
+            } finally {
+              // Bound connection establishment for every request, but allow
+              // audio/video and other streaming bodies to outlive this timer.
+              clearTimeout(timeout);
             }
           };
           let attempts = 1;

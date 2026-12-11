@@ -14,6 +14,7 @@ export async function createProxyMatrix() {
     servers: net.Server[] = [],
     ports: any = {},
     hits: any[] = [],
+    socksTargets: string[] = [],
     caBefore: string[];
   const connections = new Set<net.Socket>();
   async function listen(server: net.Server) {
@@ -29,7 +30,7 @@ export async function createProxyMatrix() {
     let body = '';
     req.on('data', c => (body += c));
     req.on('end', () => {
-      hits.push({ path: req.url, ip: req.socket.remoteAddress });
+      hits.push({ path: req.url, ip: req.socket.remoteAddress, port: req.socket.remotePort });
       if (req.url === '/redirect') {
         res.writeHead(307, { location: '/echo' });
         res.end();
@@ -207,11 +208,12 @@ export async function createProxyMatrix() {
           size = type === 1 ? 4 : type === 3 ? 1 + buffer[4] : 16;
         if (buffer.length < 4 + size + 2) return;
         const host = type === 1 ? Array.from(buffer.subarray(4, 8)).join('.') : buffer.subarray(5, 4 + size).toString();
+        socksTargets.push(host);
         const port = buffer.readUInt16BE(4 + size);
         buffer = buffer.subarray(6 + size);
         stage = 3;
         socket.removeListener('data', onData);
-        const peer = net.connect({ host, port, localAddress: '127.0.0.4' }, () => {
+        const peer = net.connect({ host: host === 'proxy-only.invalid' ? '127.0.0.1' : host, port, localAddress: '127.0.0.4' }, () => {
           socket.write(Buffer.from([5, 0, 0, 1, 127, 0, 0, 1, 0, 0]));
           if (buffer.length) peer.write(buffer);
           socket.pipe(peer).pipe(socket);
@@ -229,6 +231,7 @@ export async function createProxyMatrix() {
     ports,
     targets: { plain, secure },
     hits,
+    socksTargets,
     close: async () => {
       for (const s of connections) s.destroy();
       for (const s of servers) await new Promise<void>(r => s.close(() => r()));

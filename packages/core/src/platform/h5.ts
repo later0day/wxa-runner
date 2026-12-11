@@ -134,60 +134,71 @@ function installH5(prefix: string, original: string, userAgent: string) {
   // CSP prohibits unproxied connections, frames, workers and forms, including
   // APIs not handled above. Never report unsupported WeChat native calls as OK.
   const notify = (name: string, arg: unknown) => parent.postMessage({ type: 'wxa-h5-invoke', name, arg }, '*');
-  document.addEventListener(
-    'DOMContentLoaded',
-    () => {
-      parent.postMessage({ type: 'wxa-h5-ready' }, '*');
-      // An empty SPA root is not a rendered business screen. Keep a visible
-      // transport status while its asynchronous scripts are loading.
-      const status = document.createElement('div');
-      status.textContent = '网页正在通过设备代理加载…';
-      status.dataset.wxaH5Status = 'loading';
-      status.style.cssText =
-        'position:fixed;inset:0;display:grid;place-items:center;padding:24px;background:#fff;color:#526078;font:15px/1.7 system-ui;z-index:2147483647;text-align:center';
-      document.body.append(status);
-      const hasContent = () => {
-        const root = document.getElementById('main') || document.body;
-        return [...root.querySelectorAll('*')].some(node => {
-          if (node === status || status.contains(node) || ['SCRIPT', 'STYLE', 'LINK', 'META'].includes(node.tagName)) return false;
-          const rect = node.getBoundingClientRect();
-          return (
-            rect.width > 1 &&
-            rect.height > 1 &&
-            !!((node as HTMLElement).innerText?.trim() || ['IMG', 'CANVAS', 'SVG', 'INPUT', 'BUTTON', 'VIDEO'].includes(node.tagName))
-          );
-        });
-      };
-      const slow = setTimeout(() => {
-        status.textContent = '网页仍在加载，请检查设备代理和网络流量。';
-        status.dataset.wxaH5Status = 'slow';
-      }, 15000);
-      window.addEventListener(
-        'error',
-        event => {
-          if (event.target instanceof HTMLScriptElement || event.target instanceof HTMLLinkElement) {
-            status.textContent = '网页资源加载失败，请查看设备网络流量后重试。';
-            status.dataset.wxaH5Status = 'failed';
-            clearTimeout(slow);
-          }
-        },
-        true
-      );
-      const check = () => {
-        if (hasContent()) {
-          status.remove();
-          observer.disconnect();
-          clearTimeout(slow);
-          clearInterval(timer);
+  {
+    // Install before parser-blocking/deferred vendor scripts. Waiting for
+    // DOMContentLoaded leaves the screen blank while those scripts stall.
+    parent.postMessage({ type: 'wxa-h5-bootstrap' }, '*');
+    // An empty SPA root is not a rendered business screen. Keep a visible
+    // transport status while its asynchronous scripts are loading.
+    const status = document.createElement('div');
+    status.textContent = '网页正在通过设备代理加载…';
+    status.dataset.wxaH5Status = 'loading';
+    status.style.cssText =
+      'position:fixed;inset:0;display:grid;place-items:center;padding:24px;background:#fff;color:#526078;font:15px/1.7 system-ui;z-index:2147483647;text-align:center';
+    document.documentElement.append(status);
+    const hasContent = () => {
+      const root = document.getElementById('main') || document.body;
+      if (!root) return false;
+      return [root, ...root.querySelectorAll('*')].some(node => {
+        if (node === status || status.contains(node) || ['SCRIPT', 'STYLE', 'LINK', 'META'].includes(node.tagName)) return false;
+        const rect = node.getBoundingClientRect();
+        if (
+          rect.width <= 1 ||
+          rect.height <= 1 ||
+          rect.bottom <= 0 ||
+          rect.right <= 0 ||
+          rect.top >= innerHeight ||
+          rect.left >= innerWidth
+        )
+          return false;
+        for (let parent: Element | null = node; parent; parent = parent.parentElement) {
+          const style = getComputedStyle(parent);
+          if (style.display === 'none' || style.visibility !== 'visible' || Number(style.opacity) === 0) return false;
         }
-      };
-      const observer = new MutationObserver(check);
-      observer.observe(document.body, { subtree: true, childList: true, characterData: true });
-      const timer = setInterval(check, 500);
-      check();
-    },
-    { once: true }
-  );
+        const text = [...node.childNodes].some(child => child.nodeType === Node.TEXT_NODE && child.textContent?.trim());
+        const image = node instanceof HTMLImageElement && node.complete && node.naturalWidth > 0;
+        return text || image || ['CANVAS', 'svg', 'INPUT', 'BUTTON', 'VIDEO'].includes(node.tagName);
+      });
+    };
+    const slow = setTimeout(() => {
+      status.textContent = '网页仍在加载，请检查设备代理和网络流量。';
+      status.dataset.wxaH5Status = 'slow';
+    }, 15000);
+    window.addEventListener(
+      'error',
+      event => {
+        if (event.target instanceof HTMLScriptElement || event.target instanceof HTMLLinkElement) {
+          status.textContent = '网页资源加载失败，请查看设备网络流量后重试。';
+          status.dataset.wxaH5Status = 'failed';
+          clearTimeout(slow);
+        }
+      },
+      true
+    );
+    const check = () => {
+      if (hasContent()) {
+        status.remove();
+        observer.disconnect();
+        clearTimeout(slow);
+        clearInterval(timer);
+      }
+    };
+    const observer = new MutationObserver(check);
+    observer.observe(document.documentElement, { subtree: true, childList: true, characterData: true, attributes: true });
+    const timer = setInterval(check, 500);
+    check();
+    document.addEventListener('DOMContentLoaded', () => parent.postMessage({ type: 'wxa-h5-ready' }, '*'), { once: true });
+  }
   (window as any).WeixinJSBridge = {
     invoke(name: string, args: any, callback?: (value: unknown) => void) {
       if (

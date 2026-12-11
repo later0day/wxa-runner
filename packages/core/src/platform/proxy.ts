@@ -1,7 +1,7 @@
 import http from 'node:http';
 import https from 'node:https';
 import { Readable } from 'node:stream';
-import { ProxyAgent } from 'proxy-agent';
+import { proxies } from 'proxy-agent';
 import { createGunzip, createInflate, createBrotliDecompress } from 'node:zlib';
 import type { CookieJar } from 'tough-cookie';
 import { isIP } from 'node:net';
@@ -24,12 +24,37 @@ export function validateProxy(value: any) {
   if (value.password !== undefined) url.password = String(value.password);
   return url.toString();
 }
+/** Resolve business domains at the SOCKS exit, using its CDN/DNS region. */
+export function transportProxyUrl(value: string) {
+  const url = new URL(value);
+  if (url.protocol === 'socks5:') url.protocol = 'socks5h:';
+  return url.href;
+}
 /** One agent per device; destroy it on stop. Credentials never leave the server. */
 export function outboundFetch(proxyUrl?: string, userAgent?: string, cookies?: { jar: CookieJar; save: () => void }, referer?: string) {
-  const agent = proxyUrl ? new ProxyAgent({ getProxyForUrl: () => proxyUrl }) : undefined;
+  const proxy = proxyUrl && transportProxyUrl(proxyUrl);
+  const agents = new Map<string, Promise<http.Agent>>();
+  let closed = false;
+  const agentFor = async (url: URL) => {
+    if (!proxy) return undefined;
+    let pending = agents.get(url.protocol);
+    if (!pending) {
+      const protocol = new URL(proxy).protocol.slice(0, -1) as keyof typeof proxies;
+      // Concrete agents apply proxy authentication and absolute request URLs
+      // on every reused HTTP request. Cache their initialization as well.
+      pending = proxies[protocol]
+        [url.protocol === 'https:' ? 1 : 0]()
+        .then(Agent => new Agent(proxy, { keepAlive: true, maxFreeSockets: 8, timeout: 15000 }));
+      agents.set(url.protocol, pending);
+    }
+    return pending;
+  };
   const send: typeof fetch = async (input, init = {}) => {
+    if (closed) throw Error('设备网络已停止');
     const url = new URL(typeof input === 'string' ? input : input instanceof URL ? input.href : input.url);
     if (!['http:', 'https:'].includes(url.protocol)) throw new Error('非 HTTP 传输已禁用');
+    const agent = await agentFor(url);
+    if (closed) throw Error('设备网络已停止');
     const headers = new Headers(init.headers);
     for (const key of ['proxy-authorization', 'host', 'connection']) headers.delete(key);
     headers.set('accept-encoding', 'identity');
@@ -80,7 +105,17 @@ export function outboundFetch(proxyUrl?: string, userAgent?: string, cookies?: {
       request.end();
     });
   };
-  return Object.assign(send, { close: () => agent?.destroy() });
+  return Object.assign(send, {
+    close: () => {
+      closed = true;
+      for (const pending of agents.values())
+        void pending.then(
+          agent => agent.destroy(),
+          () => {}
+        );
+      agents.clear();
+    }
+  });
 }
 export async function decodeBody(response: Response): Promise<Buffer> {
   return Buffer.from(await response.arrayBuffer());

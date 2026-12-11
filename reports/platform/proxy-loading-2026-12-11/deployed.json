@@ -1,0 +1,69 @@
+{
+  "deployed": true,
+  "platformStatus": 200,
+  "runnerReadyMs": 10135,
+  "current": {
+    "path": "pages/index/index",
+    "runnerErrors": 0
+  },
+  "resources": {
+    "totalMs": 1934,
+    "rows": [
+      {
+        "index": 1,
+        "status": 200,
+        "bytes": 9420,
+        "ms": 894
+      },
+      {
+        "index": 2,
+        "status": 200,
+        "bytes": 18214,
+        "ms": 1097
+      },
+      {
+        "index": 3,
+        "status": 200,
+        "bytes": 13718,
+        "ms": 1317
+      },
+      {
+        "index": 4,
+        "status": 200,
+        "bytes": 16588,
+        "ms": 1404
+      },
+      {
+        "index": 5,
+        "status": 200,
+        "bytes": 23868,
+        "ms": 1622
+      },
+      {
+        "index": 6,
+        "status": 200,
+        "bytes": 18451,
+        "ms": 1627
+      },
+      {
+        "index": 7,
+        "status": 200,
+        "bytes": 20599,
+        "ms": 804
+      },
+      {
+        "index": 8,
+        "status": 200,
+        "bytes": 22988,
+        "ms": 690
+      },
+      {
+        "index": 9,
+        "status": 200,
+        "bytes": 16372,
+        "ms": 617
+      }
+    ]
+  },
+  "scope": "Production device resource relay; image downloads are not a completed business challenge."
+}

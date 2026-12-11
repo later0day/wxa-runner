@@ -256,11 +256,27 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     expect(buttons.every(b => b.height < 60 && b.whiteSpace === 'nowrap')).toBe(true);
     await page.setViewportSize(previous);
     const f = await host();
+    let release!: () => void;
+    const held = new Promise<void>(resolve => {
+      release = resolve;
+    });
+    const pattern = '**/__h5__/**/h5-redirect*';
+    await page.route(pattern, async route => {
+      await held;
+      await route.continue();
+    });
     await f.evaluate(() => (window as any).__wxa_test_api__.navigateTo('/pages/web/web'));
     const current = await f.evaluate(() => (window as any).__wxa_test_api__.currentPage());
     const web = f.childFrames().find(frame => frame.name() === current.frameName)!;
+    try {
+      await web.locator('[data-wxa-webview-status="loading"]').waitFor({ state: 'visible' });
+    } finally {
+      release();
+      await page.unrouteAll({ behavior: 'wait' });
+    }
     const notice = web.frameLocator('iframe[data-wxa-html-id]');
     await notice.locator('h1').waitFor();
+    await web.locator('[data-wxa-webview-status]').waitFor({ state: 'detached' });
     expect(await notice.locator('h1').innerText()).toBe('真实代理 H5 页面');
     await notice.locator('#status').filter({ hasText: 'Device-Fingerprint-UA' }).waitFor();
     expect(await notice.locator('body').getAttribute('data-parent-blocked')).toBe('true');
