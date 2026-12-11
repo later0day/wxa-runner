@@ -796,4 +796,27 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
       await page.locator('iframe.preview').waitFor({ state: 'detached' });
     }
   }, 60000);
+  it('shows source-complete fingerprint coverage and filters actual template configuration', async () => {
+    await page.getByRole('button', { name: '指纹覆盖', exact: true }).click();
+    await page.getByText('541 条表格 / 338 段正文', { exact: true }).waitFor();
+    const panel = page.locator('#coverage-controls');
+    await panel.locator('select').nth(1).selectOption('pdd');
+    await page.getByRole('button', { name: '拼多多 46 槽', exact: true }).click();
+    expect(await page.locator('#coverage-results tbody tr').count()).toBe(46);
+    await panel.locator('input').fill('sRecord');
+    expect(await page.locator('#coverage-results tbody tr').count()).toBe(1);
+    expect(await page.locator('#coverage-results').innerText()).toContain('统一 off');
+    await page.locator('#coverage-controls input').fill('');
+    await page.locator('#coverage-controls select').nth(1).selectOption('');
+    await page.getByRole('button', { name: '全部原文追溯', exact: true }).click();
+    expect(await page.locator('#coverage-results tbody tr').count()).toBe(879);
+    await page.locator('#coverage-controls input').fill('xiaoxiang-T11-R001');
+    expect(await page.locator('#coverage-results tbody tr').count()).toBe(1);
+    expect(await page.locator('#coverage-results').innerText()).toContain('nb_fingerprint');
+    await page.getByRole('button', { name: '当前模板字段', exact: true }).click();
+    await page.locator('#coverage-controls input').fill('');
+    await page.locator('#coverage-controls select').nth(0).selectOption({ label: 'iPhone 测试模板' });
+    await page.getByRole('heading', { name: /^1 \/ \d+ 个$/ }).waitFor();
+    expect(await page.locator('#coverage-results').innerText()).toContain('systemInfo');
+  });
 });

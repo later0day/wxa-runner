@@ -1,12 +1,20 @@
 /** The admin UI and preview share a port; business code exists only inside an opened preview. */
 export function platformHtml() {
   return `<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>wxa 设备管理</title><style>
-*{box-sizing:border-box}body{margin:0;font:14px/1.6 system-ui,sans-serif;color:#182235;background:#f5f7fb}button,input,select,textarea{font:inherit}button{cursor:pointer;border:1px solid #ccd5e2;border-radius:8px;padding:8px 15px;background:white;color:#255ad5}button:hover{background:#edf3ff}button.primary{background:#255ad5;color:white;border-color:#255ad5}button.danger{color:#b5293b}button:disabled{opacity:.45;cursor:default}input,select,textarea{border:1px solid #ccd5e2;border-radius:7px;padding:9px;width:100%;background:white;color:inherit}textarea{min-height:110px;font-family:monospace}aside{position:fixed;width:204px;background:#111d35;color:white;height:100vh;padding:25px 16px;display:flex;flex-direction:column;gap:8px}aside strong{font-size:21px;margin:0 12px 25px}aside button{text-align:left;background:transparent;color:#c3cee2;border:0;padding:12px 18px}aside button.active{background:#264369;color:white}main{margin-left:204px;padding:30px;max-width:1700px}header{display:flex;gap:12px;align-items:center;margin-bottom:24px}h1{margin:0;font-size:26px}h2{font-size:20px}header span{color:#71819a}header button:last-child{margin-left:auto}.panel{background:white;border:1px solid #e0e6ef;border-radius:12px;padding:22px;margin-bottom:20px}.toolbar{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px;align-items:center}.toolbar button{flex-shrink:0;white-space:nowrap}.toolbar a{overflow-wrap:anywhere}.toolbar input{max-width:350px}.muted{color:#71819a}.badge{display:inline-block;border-radius:5px;background:#edf2fb;padding:1px 7px;font-size:12px}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:13px 10px;border-bottom:1px solid #edf0f5;vertical-align:top}th{font-size:12px;color:#71819a}td small{display:block;color:#71819a}td button{padding:4px 8px;margin:2px;font-size:13px}.scroll{overflow:auto}dialog{border:1px solid #dce3ed;border-radius:14px;padding:26px;width:min(800px,95vw);max-height:90vh;box-shadow:0 18px 80px #10223c33}dialog::backdrop{background:#10223c55}label{display:block;margin-bottom:14px}label.check{display:flex;align-items:center;gap:10px}label.check input{width:auto;margin:0}label span{display:block;margin-bottom:5px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.actions{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6fa;border-radius:8px;padding:15px;max-height:50vh;overflow:auto;font:12px/1.7 monospace}.notice{background:#fff4d9;border:1px solid #edd7a4;padding:12px 16px;border-radius:8px;margin-bottom:18px}.auth{max-width:440px;margin:14vh auto}.preview{width:100%;height:820px;border:0;background:#edf1f6}#toast{position:fixed;bottom:22px;right:24px;background:#182235;color:white;border-radius:9px;padding:12px 20px;max-width:600px;z-index:100}a{color:#255ad5}details{margin:10px 0}summary{cursor:pointer} @media(max-width:850px){aside{width:130px;padding:15px 7px}aside strong{font-size:15px;margin-left:7px}main{margin-left:130px;padding:15px}.grid{grid-template-columns:1fr}td{min-width:90px}}
+*{box-sizing:border-box}body{margin:0;font:14px/1.6 system-ui,sans-serif;color:#182235;background:#f5f7fb}button,input,select,textarea{font:inherit}button{cursor:pointer;border:1px solid #ccd5e2;border-radius:8px;padding:8px 15px;background:white;color:#255ad5}button:hover{background:#edf3ff}button.primary{background:#255ad5;color:white;border-color:#255ad5}button.danger{color:#b5293b}button:disabled{opacity:.45;cursor:default}input,select,textarea{border:1px solid #ccd5e2;border-radius:7px;padding:9px;width:100%;background:white;color:inherit}textarea{min-height:110px;font-family:monospace}aside{position:fixed;width:204px;background:#111d35;color:white;height:100vh;padding:25px 16px;display:flex;flex-direction:column;gap:8px}aside strong{font-size:21px;margin:0 12px 25px}aside button{text-align:left;background:transparent;color:#c3cee2;border:0;padding:12px 18px}aside button.active{background:#264369;color:white}main{margin-left:204px;padding:30px;max-width:1700px}header{display:flex;gap:12px;align-items:center;margin-bottom:24px}h1{margin:0;font-size:26px}h2{font-size:20px}header span{color:#71819a}header button:last-child{margin-left:auto}.panel{background:white;border:1px solid #e0e6ef;border-radius:12px;padding:22px;margin-bottom:20px}.toolbar{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px;align-items:center}.toolbar button{flex-shrink:0;white-space:nowrap}.toolbar a{overflow-wrap:anywhere}.toolbar input{max-width:350px}.muted{color:#71819a}.badge{display:inline-block;border-radius:5px;background:#edf2fb;padding:1px 7px;font-size:12px}.coverage td button{white-space:nowrap}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:13px 10px;border-bottom:1px solid #edf0f5;vertical-align:top}th{font-size:12px;color:#71819a}td small{display:block;color:#71819a}td button{padding:4px 8px;margin:2px;font-size:13px}.scroll{overflow:auto}dialog{border:1px solid #dce3ed;border-radius:14px;padding:26px;width:min(800px,95vw);max-height:90vh;box-shadow:0 18px 80px #10223c33}dialog::backdrop{background:#10223c55}label{display:block;margin-bottom:14px}label.check{display:flex;align-items:center;gap:10px}label.check input{width:auto;margin:0}label span{display:block;margin-bottom:5px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.actions{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6fa;border-radius:8px;padding:15px;max-height:50vh;overflow:auto;font:12px/1.7 monospace}.notice{background:#fff4d9;border:1px solid #edd7a4;padding:12px 16px;border-radius:8px;margin-bottom:18px}.auth{max-width:440px;margin:14vh auto}.preview{width:100%;height:820px;border:0;background:#edf1f6}#toast{position:fixed;bottom:22px;right:24px;background:#182235;color:white;border-radius:9px;padding:12px 20px;max-width:600px;z-index:100}a{color:#255ad5}details{margin:10px 0}summary{cursor:pointer} @media(max-width:850px){aside{width:130px;padding:15px 7px}aside strong{font-size:15px;margin-left:7px}main{margin-left:130px;padding:15px}.grid{grid-template-columns:1fr}td{min-width:90px}}
 </style><div id="root"></div><div id="toast" hidden></div><script>(${platformClient.toString()})();</script></html>`;
 }
 function platformClient() {
   const root = document.getElementById('root')!;
-  const names: any = { devices: '设备', fingerprints: '指纹', packages: '小程序包', proxies: '代理', mcp: 'MCP', settings: '设置' };
+  const names: any = {
+    devices: '设备',
+    fingerprints: '指纹',
+    coverage: '指纹覆盖',
+    packages: '小程序包',
+    proxies: '代理',
+    mcp: 'MCP',
+    settings: '设置'
+  };
   let section = 'devices',
     data: any = {},
     current: any = null,
@@ -213,6 +221,249 @@ function platformClient() {
       }
     });
   }
+  async function drawCoverage(c: HTMLElement) {
+    c.classList.add('coverage');
+    c.innerHTML = '<div class="panel">正在读取报告索引和模板覆盖…</div>';
+    let templateId = '',
+      app = '',
+      mode = '',
+      tab = 'items',
+      search = '';
+    let coverage = await api('fingerprint-coverage');
+    if (section !== 'coverage') return;
+    function draw() {
+      const summary = coverage.summary;
+      c.innerHTML =
+        '<div class="notice">配置覆盖 ≠ 真实采集 ≠ 对应业务验收。固定 off、默认值、空对象与监听注册分别标记，业务通过数不推算。</div>' +
+        '<div class="grid" id="coverage-summary"></div><div class="panel" id="coverage-sources"></div>' +
+        '<div class="panel"><div class="toolbar" id="coverage-controls"></div><div id="coverage-tabs" class="toolbar"></div><p id="coverage-count" class="muted"></p><div id="coverage-results"></div></div>';
+      document.getElementById('coverage-summary')!.innerHTML = [
+        ['原文完整索引', summary.tableRows + ' 条表格 / ' + summary.proseFragments + ' 段正文'],
+        ['拼多多序列化', summary.pddSlots + ' / 46 槽，含 7 个条件槽'],
+        ['当前模板', summary.selectedTemplates + ' / ' + summary.totalTemplates + ' 个'],
+        ['模板字段盘点', summary.sourceFields + ' 个路径；逐字段区分来源与映射']
+      ]
+        .map(([label, value]) => '<div class="panel"><small class="muted">' + esc(label) + '</small><h2>' + esc(value) + '</h2></div>')
+        .join('');
+      const sources = document.getElementById('coverage-sources')!;
+      sources.innerHTML =
+        '<h2>四份来源 · ' +
+        esc(coverage.sourceRevision) +
+        '</h2>' +
+        coverage.reports
+          .map(
+            (r: any) =>
+              '<details><summary>' +
+              esc(r.label) +
+              ' · ' +
+              esc(r.versions) +
+              ' · ' +
+              r.rowCount +
+              ' 条 / ' +
+              r.proseCount +
+              ' 段</summary><p><a target="_blank" rel="noopener noreferrer" href="' +
+              esc(r.url) +
+              '">查看原报告</a></p><small>HTTP ' +
+              r.httpStatus +
+              ' · SHA-256 ' +
+              esc(r.sha256) +
+              '</small><pre>' +
+              esc(r.visibleText) +
+              '</pre></details>'
+          )
+          .join('');
+      const controls = document.getElementById('coverage-controls')!;
+      const chooser = (label: string, options: any[], value: string, onchange: (value: string) => any) => {
+        const el = element(
+          '<label><span>' +
+            esc(label) +
+            '</span><select>' +
+            options
+              .map(o => '<option value="' + esc(o.id) + '" ' + (o.id === value ? 'selected' : '') + '>' + esc(o.name) + '</option>')
+              .join('') +
+            '</select></label>'
+        );
+        el.querySelector('select')!.onchange = e =>
+          Promise.resolve(onchange((e.target as HTMLSelectElement).value)).catch(e => toast(e.message));
+        controls.append(el);
+      };
+      chooser('模板', [{ id: '', name: '全部模板' }, ...coverage.templates], templateId, async value => {
+        const next = await api('fingerprint-coverage' + (value ? '?templateId=' + encodeURIComponent(value) : ''));
+        templateId = value;
+        coverage = next;
+        draw();
+      });
+      chooser('报告', [{ id: '', name: '全部业务' }, ...coverage.reports.map((r: any) => ({ id: r.name, name: r.label }))], app, value => {
+        app = value;
+        results();
+      });
+      chooser(
+        '来源 / 能力',
+        [{ id: '', name: '全部' }, ...Object.entries(coverage.modes).map(([id, name]) => ({ id, name }))],
+        mode,
+        value => {
+          mode = value;
+          results();
+        }
+      );
+      const input = document.createElement('input');
+      input.placeholder = '搜索字段、API、原文 ID 或缺口';
+      input.value = search;
+      input.oninput = () => {
+        search = input.value;
+        results();
+      };
+      controls.append(input);
+      const tabs = document.getElementById('coverage-tabs')!;
+      for (const [key, label] of [
+        ['items', '指纹与 API 清单'],
+        ['fields', '当前模板字段'],
+        ['pdd', '拼多多 46 槽'],
+        ['source', '全部原文追溯']
+      ])
+        tabs.append(
+          act(
+            label,
+            () => {
+              tab = key;
+              draw();
+            },
+            tab === key ? 'primary' : ''
+          )
+        );
+      tabs.append(
+        act('导出完整 JSON', () => {
+          const url = URL.createObjectURL(new Blob([JSON.stringify(coverage, null, 2)], { type: 'application/json' }));
+          const link = document.createElement('a');
+          link.href = url;
+          link.download = 'fingerprint-coverage.json';
+          link.click();
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+        })
+      );
+      results();
+    }
+    function results() {
+      const destination = document.getElementById('coverage-results')!;
+      destination.innerHTML = '';
+      const text = (row: any) => !search || JSON.stringify(row).toLowerCase().includes(search.toLowerCase());
+      const modeMatch = (row: any) => !mode || row.mode === mode;
+      let rows: any[] = [];
+      if (tab === 'items') {
+        rows = coverage.items.filter((r: any) => text(r) && modeMatch(r) && (!app || r.apps.includes(app)));
+        destination.append(
+          table(
+            ['指纹项 / API', '来源类别', '模板有值 / 选择数', '状态与边界', '追溯'],
+            rows,
+            r =>
+              '<td>' +
+              esc(r.terms.join(' / ')) +
+              '<small>' +
+              esc(r.id) +
+              '</small></td><td>' +
+              esc(r.category) +
+              '<small>' +
+              esc(r.modeLabel) +
+              '</small></td><td>' +
+              (r.paths.length ? r.configured + ' / ' + coverage.summary.selectedTemplates : '不适用') +
+              '<small>' +
+              esc(r.paths.join(', ')) +
+              '</small></td><td>' +
+              esc(r.note) +
+              '</td>',
+            (td, r) =>
+              rowActions(td, [
+                act(r.references.length + ' 条引用', () =>
+                  details(r.id, { ...r, sources: coverage.records.filter((s: any) => r.references.includes(s.id)) })
+                )
+              ])
+          )
+        );
+      } else if (tab === 'fields') {
+        rows = coverage.fields.filter(
+          (r: any) =>
+            text(r) &&
+            modeMatch(r) &&
+            (!app || r.itemIds.some((id: string) => coverage.items.some((i: any) => i.id === id && i.apps.includes(app))))
+        );
+        destination.append(
+          table(
+            ['模板字段路径', '存在 / 非空 / 模板数', '实际使用方式', '边界'],
+            rows,
+            r =>
+              '<td>' +
+              esc(r.path) +
+              '</td><td>' +
+              r.present +
+              ' / ' +
+              r.populated +
+              ' / ' +
+              coverage.summary.selectedTemplates +
+              '</td><td>' +
+              esc(r.modeLabel) +
+              '</td><td>' +
+              esc(r.note) +
+              '</td>'
+          )
+        );
+      } else if (tab === 'pdd') {
+        rows = coverage.pddSlots.filter((r: any) => text(r) && modeMatch(r) && (!app || app === 'pdd'));
+        destination.append(
+          table(
+            ['序号 / 字段', '序列化条件', '来源', '模板有值', '边界'],
+            rows,
+            r =>
+              '<td>' +
+              r.number +
+              ' · ' +
+              esc(r.field) +
+              '<small>' +
+              esc(r.sourceId) +
+              '</small></td><td>' +
+              esc(r.condition) +
+              '</td><td>' +
+              esc(r.modeLabel) +
+              '</td><td>' +
+              (r.paths.length ? r.configured + ' / ' + coverage.summary.selectedTemplates : '不适用') +
+              '</td><td>' +
+              esc(r.note) +
+              '</td>'
+          )
+        );
+      } else {
+        rows = coverage.records.filter(
+          (r: any) =>
+            text(r) &&
+            (!app || r.app === app) &&
+            (!mode || r.itemIds.some((id: string) => coverage.items.some((i: any) => i.id === id && i.mode === mode)))
+        );
+        destination.append(
+          table(
+            ['原文 ID / 类型', '章节', '完整内容', '关联项'],
+            rows,
+            r =>
+              '<td>' +
+              esc(r.id) +
+              '<small>' +
+              esc(r.kind) +
+              '</small></td><td>' +
+              esc(r.section) +
+              '<small>' +
+              esc(r.subsection) +
+              '</small></td><td>' +
+              r.cells.map((v: string, i: number) => '<div><small>' + esc(r.headers[i] || '') + '</small>' + esc(v) + '</div>').join('') +
+              '</td><td>' +
+              esc(r.scopeNote) +
+              '<small>' +
+              esc(r.itemIds.join(', ')) +
+              '</small></td>'
+          )
+        );
+      }
+      document.getElementById('coverage-count')!.textContent = '当前显示 ' + rows.length + ' 项 · 统计为配置与原文覆盖，不表示业务验收通过';
+    }
+    draw();
+  }
   async function load() {
     data = Object.fromEntries(
       await Promise.all(['devices', 'fingerprints', 'packages', 'proxies', 'jobs', 'backups'].map(async k => [k, await api(k)]))
@@ -222,6 +473,10 @@ function platformClient() {
   function render() {
     shell();
     const c = document.getElementById('content')!;
+    if (section === 'coverage') {
+      void drawCoverage(c).catch(e => toast(e.message));
+      return;
+    }
     if (section === 'devices' && current) {
       deviceDetail(c);
       return;

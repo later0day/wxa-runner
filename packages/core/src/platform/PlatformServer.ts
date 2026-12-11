@@ -1,3 +1,4 @@
+import { fingerprintCoverage } from './fingerprintCoverage';
 import { deviceFileTarget } from './deviceFileTarget';
 import { h5Origin, rewriteH5 } from './h5';
 import { h5CacheControl } from './h5Cache';
@@ -312,6 +313,12 @@ export class PlatformServer {
       if (token) this.store.remove('sessions', hash(token));
       res.clearCookie('wxa_admin', { path: '/' }).json({ ok: true });
     });
+    api.get(
+      '/fingerprint-coverage',
+      safe((req: any, res: any) => {
+        res.json(fingerprintCoverage(this.store.list('fingerprints'), req.query.templateId ? String(req.query.templateId) : undefined));
+      })
+    );
     api.get('/tools', (_req, res) => res.json({ mcpAvailable: false, tools: capabilities }));
     api.get('/settings', (_req, res) => res.json(this.publicRecord('settings', this.settings())));
     api.put(

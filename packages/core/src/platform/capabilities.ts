@@ -1,5 +1,13 @@
 /** Shared names, HTTP binding, and future MCP metadata. No MCP transport is exposed. */
 const entries: Array<[string, string, string, string, string, Record<string, string>]> = [
+  [
+    'fingerprints.coverage',
+    '四报告指纹来源与模板覆盖清单（不等于业务验收）',
+    'read',
+    'GET',
+    '/fingerprint-coverage',
+    { templateId: 'string?' }
+  ],
   ['devices.list', '列出设备', 'read', 'GET', '/devices', {}],
   ['devices.get', '设备详情', 'read', 'GET', '/devices/:id', { id: 'string' }],
   [

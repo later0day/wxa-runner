@@ -176,6 +176,16 @@ describe('platform management', () => {
     expect(await closed).toBe(4001);
     expect(await rejected(url, { cookie, origin: base })).toBe(true);
   });
+  it('protects coverage and computes it from actual templates without starting a device', async () => {
+    expect((await call('fingerprint-coverage', 'GET', undefined, false)).status).toBe(401);
+    const fp = (await call('fingerprints', 'POST', template)).data;
+    const c = await call('fingerprint-coverage?templateId=' + fp.id);
+    expect(c.status).toBe(200);
+    expect(c.data.summary.tableRows).toBe(541);
+    expect(c.data.summary.selectedTemplates).toBe(1);
+    expect(c.data.pddSlots).toHaveLength(46);
+    expect((await call('devices')).data).toHaveLength(0);
+  });
   it('keeps public reference provenance through CRUD and copy without marking it as a device capture', async () => {
     const reference = JSON.parse(fs.readFileSync(path.resolve('config/fingerprints/iphone12-reference/fingerprint.json'), 'utf8'));
     const saved = (await call('fingerprints', 'POST', reference)).data;

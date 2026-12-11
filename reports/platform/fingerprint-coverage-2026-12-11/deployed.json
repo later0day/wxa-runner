@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-11T13:35:13.571Z",
+  "httpStatus": 200,
+  "summary": {
+    "reports": 4,
+    "tableRows": 541,
+    "proseFragments": 338,
+    "pddSlots": 46,
+    "inventoryItems": 232,
+    "reportLinkedItems": 228,
+    "totalTemplates": 520,
+    "selectedTemplates": 520,
+    "mappedFields": 56,
+    "sourceFields": 63,
+    "businessAccepted": null
+  },
+  "exportedRecords": 879,
+  "selectedTemplateScope": 1,
+  "pddSlots": 46,
+  "sourceRows": 879,
+  "recordingOff": true,
+  "pageErrors": []
+}
