@@ -1,0 +1,70 @@
+[
+  {
+    "mode": "before",
+    "round": 1,
+    "domReadyMs": 4465,
+    "error": "document or visible UI timeout",
+    "visibleChars": 0,
+    "navigation": [
+      {
+        "domContentLoadedMs": 4460,
+        "loadMs": 5779
+      }
+    ],
+    "upstreamRequests": 31,
+    "upstreamStaticRequests": 16,
+    "resourceCount": 16,
+    "scope": "Resource/DOMContentLoaded timing only. The replayed JD risk page had no visible business UI."
+  },
+  {
+    "mode": "before",
+    "round": 2,
+    "domReadyMs": 2816,
+    "error": "document or visible UI timeout",
+    "visibleChars": 0,
+    "navigation": [
+      {
+        "domContentLoadedMs": 2811,
+        "loadMs": 3716
+      }
+    ],
+    "upstreamRequests": 33,
+    "upstreamStaticRequests": 16,
+    "resourceCount": 16,
+    "scope": "Resource/DOMContentLoaded timing only. The replayed JD risk page had no visible business UI."
+  },
+  {
+    "mode": "after",
+    "round": 1,
+    "domReadyMs": 3267,
+    "error": "document or visible UI timeout",
+    "visibleChars": 0,
+    "navigation": [
+      {
+        "domContentLoadedMs": 3264,
+        "loadMs": 4368
+      }
+    ],
+    "upstreamRequests": 30,
+    "upstreamStaticRequests": 16,
+    "resourceCount": 16,
+    "scope": "Resource/DOMContentLoaded timing only. The replayed JD risk page had no visible business UI."
+  },
+  {
+    "mode": "after",
+    "round": 2,
+    "domReadyMs": 415,
+    "error": "document or visible UI timeout",
+    "visibleChars": 0,
+    "navigation": [
+      {
+        "domContentLoadedMs": 409,
+        "loadMs": 417
+      }
+    ],
+    "upstreamRequests": 14,
+    "upstreamStaticRequests": 0,
+    "resourceCount": 16,
+    "scope": "Resource/DOMContentLoaded timing only. The replayed JD risk page had no visible business UI."
+  }
+]

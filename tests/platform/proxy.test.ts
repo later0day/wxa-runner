@@ -26,6 +26,24 @@ describe('proxy exit inspection response formats', () => {
 });
 
 describe('controlled authenticated proxy matrix', () => {
+  it.each(['gzip', 'deflate', 'br'])('decodes %s H5 upstream compression without changing Mini Program defaults', async encoding => {
+    const compressed = outboundFetch('socks5://test:password@127.0.0.1:' + ports.socks5, undefined, undefined, undefined, {
+      compressed: true
+    });
+    const normal = outboundFetch();
+    try {
+      const url = 'http://127.0.0.1:' + ports.target + '/compressed/' + encoding;
+      const result = await compressed(url);
+      expect(result.headers.has('content-encoding')).toBe(false);
+      expect(result.headers.has('content-length')).toBe(false);
+      expect(await result.json()).toEqual({ text: '真实压缩资源'.repeat(1000), accepted: 'gzip, deflate, br' });
+      expect((await (await compressed(url, { headers: { range: 'bytes=0-9' } })).json()).accepted).toBe('identity');
+      expect((await (await normal(url)).json()).accepted).toBe('identity');
+    } finally {
+      compressed.close();
+      normal.close();
+    }
+  });
   it('resolves SOCKS5 domains at the proxy instead of the runner DNS', async () => {
     const send = outboundFetch('socks5://test:password@127.0.0.1:' + ports.socks5);
     try {

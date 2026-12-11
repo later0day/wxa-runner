@@ -1,0 +1,62 @@
+[
+  {
+    "encoding": "identity",
+    "path": "https://plogin.m.jd.com/h5/risk/select",
+    "status": 200,
+    "headersMs": 1473,
+    "contentEncoding": "identity",
+    "cacheControl": "",
+    "wireBytes": 3187,
+    "totalMs": 1473
+  },
+  {
+    "encoding": "identity",
+    "path": "https://storage.360buyimg.com/pubfree-bucket/mplogin/prod/08c23d6/js/app.40095131.js",
+    "status": 200,
+    "headersMs": 1315,
+    "contentEncoding": "identity",
+    "cacheControl": "max-age=2592000",
+    "wireBytes": 137573,
+    "totalMs": 1546
+  },
+  {
+    "encoding": "identity",
+    "path": "https://storage.360buyimg.com/pubfree-bucket/mplogin/prod/08c23d6/js/vendor.858fb1a3.js",
+    "status": 200,
+    "headersMs": 1216,
+    "contentEncoding": "identity",
+    "cacheControl": "max-age=2592000",
+    "wireBytes": 424501,
+    "totalMs": 1779
+  },
+  {
+    "encoding": "gzip, deflate, br",
+    "path": "https://storage.360buyimg.com/pubfree-bucket/mplogin/prod/08c23d6/js/vendor.858fb1a3.js",
+    "status": 200,
+    "headersMs": 283,
+    "contentEncoding": "gzip",
+    "cacheControl": "max-age=2592000",
+    "wireBytes": 142707,
+    "totalMs": 396
+  },
+  {
+    "encoding": "gzip, deflate, br",
+    "path": "https://plogin.m.jd.com/h5/risk/select",
+    "status": 200,
+    "headersMs": 436,
+    "contentEncoding": "gzip",
+    "cacheControl": "",
+    "wireBytes": 1114,
+    "totalMs": 436
+  },
+  {
+    "encoding": "gzip, deflate, br",
+    "path": "https://storage.360buyimg.com/pubfree-bucket/mplogin/prod/08c23d6/js/app.40095131.js",
+    "status": 200,
+    "headersMs": 435,
+    "contentEncoding": "gzip",
+    "cacheControl": "max-age=2592000",
+    "wireBytes": 41210,
+    "totalMs": 436
+  }
+]

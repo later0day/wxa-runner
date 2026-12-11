@@ -1,0 +1,215 @@
+{
+  "success": true,
+  "total": 44,
+  "passed": 44,
+  "failed": 0,
+  "skipped": 0,
+  "files": [
+    {
+      "file": "tests/e2e/h5Transport.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": " H5 visible loading state shows loading before a parser-blocking script completes",
+          "status": "passed"
+        },
+        {
+          "title": " H5 visible loading state does not treat invisible or offscreen elements as a rendered page",
+          "status": "passed"
+        },
+        {
+          "title": " H5 visible loading state keeps a visible resource error when CSS fails before DOMContentLoaded",
+          "status": "passed"
+        },
+        {
+          "title": " H5 visible loading state rewrites dynamically assigned images once and preserves the upstream query",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/e2e/platform.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": " six-section platform browser acceptance runs real UI operations in all six sections and creates a stopped device",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance renders H5 on an isolated origin, relays assets and fetch, and wraps device actions",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance isolates same-app storage, files, SDK global storage, cookies, workers, wxid and UA",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance saves before stop and survives reopening in a new browser context",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance rejects an occupied preview, permits explicit takeover, and stops business execution after closing preview",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance routes browser images, CSS, fonts, HTTP/HTTPS, upload bodies and media Range through each device proxy",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance recovers confirmed state after a renderer crash and heartbeat expiry, then a server restart",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance finishes CSV, package, proxy, settings and device maintenance using the UI",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance keeps a live preview lease while synchronous business JS blocks the main thread beyond the disconnect timeout",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance keeps the control lease when all six browser HTTP connections are occupied by long business requests",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance confirms storage and closes preview while all business HTTP slots are still occupied",
+          "status": "passed"
+        },
+        {
+          "title": " six-section platform browser acceptance imports captured JSON through the UI, explicitly binds it, and reads it through the actual SDK",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/e2e/webView.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": " web-view web-view 铺满页面显示 src 指向的网页，加载完成后页面收到 load",
+          "status": "passed"
+        },
+        {
+          "title": " web-view 页面改了 src 后 web-view 打开新地址",
+          "status": "passed"
+        },
+        {
+          "title": " web-view 用户在网页里点链接跳转后，页面收到新网页的 load",
+          "status": "passed"
+        },
+        {
+          "title": " web-view 返回上一页后网页随页面一起关闭",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/platform/h5Cache.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": " H5 private static cache boundary honors upstream freshness with a one-day private lease limit",
+          "status": "passed"
+        },
+        {
+          "title": " H5 private static cache boundary does not cache documents, API bodies, partial or failed responses and uploads",
+          "status": "passed"
+        },
+        {
+          "title": " H5 private static cache boundary rejects identity-dependent responses and cookies retained in relay metadata",
+          "status": "passed"
+        },
+        {
+          "title": " H5 private static cache boundary does not extend expired objects or override upstream cache restrictions",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/platform/proxy.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "title": " proxy exit inspection response formats validates {\"ip\":\"192.0.2.1\"}",
+          "status": "passed"
+        },
+        {
+          "title": " proxy exit inspection response formats validates {\"origin\":\"192.0.2.2\"}",
+          "status": "passed"
+        },
+        {
+          "title": " proxy exit inspection response formats validates  2001:db8::1\n",
+          "status": "passed"
+        },
+        {
+          "title": " proxy exit inspection response formats validates \"192.0.2.3\"",
+          "status": "passed"
+        },
+        {
+          "title": " proxy exit inspection response formats validates {\"origin\":\"192.0.2.1, 192.0.2.2\"}",
+          "status": "passed"
+        },
+        {
+          "title": " proxy exit inspection response formats validates <html>200 OK</html>",
+          "status": "passed"
+        },
+        {
+          "title": " proxy exit inspection response formats validates {\"ip\":null}",
+          "status": "passed"
+        },
+        {
+          "title": " proxy exit inspection response formats validates null",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix decodes gzip H5 upstream compression without changing Mini Program defaults",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix decodes deflate H5 upstream compression without changing Mini Program defaults",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix decodes br H5 upstream compression without changing Mini Program defaults",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix resolves SOCKS5 domains at the proxy instead of the runner DNS",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix reuses http proxy TLS tunnels without crossing device pools",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix reuses https proxy TLS tunnels without crossing device pools",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix reuses socks5 proxy TLS tunnels without crossing device pools",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix rejects a response when cookie persistence fails without throwing out of the request callback",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix http proxies HTTP, HTTPS, redirects, uploads and media Range without leaking auth",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix https proxies HTTP, HTTPS, redirects, uploads and media Range without leaking auth",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix socks5 proxies HTTP, HTTPS, redirects, uploads and media Range without leaking auth",
+          "status": "passed"
+        },
+        {
+          "title": " controlled authenticated proxy matrix never retries directly after a proxy disconnect or authentication failure",
+          "status": "passed"
+        }
+      ]
+    }
+  ]
+}

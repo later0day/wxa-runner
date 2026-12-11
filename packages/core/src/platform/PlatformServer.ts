@@ -1,5 +1,6 @@
 import { deviceFileTarget } from './deviceFileTarget';
 import { h5Origin, rewriteH5 } from './h5';
+import { h5CacheControl } from './h5Cache';
 import { previewIsolation, isPreviewHost } from './previewIsolation';
 import { privateProxyScript } from '../server/privateProxyScript';
 import fs from 'node:fs';
@@ -708,6 +709,7 @@ export class PlatformServer {
           res.once('close', () => abort.abort());
           const started = Date.now();
           let effectiveTarget = target;
+          let cacheControl = 'no-store';
           const bytes = ['GET', 'HEAD'].includes(req.method) ? undefined : await this.readBytes(req, 100 * 1024 * 1024);
           // SOCKS handshakes can stall before a socket exists, so the socket's
           // inactivity timeout alone cannot bound them. Images also need a
@@ -732,6 +734,7 @@ export class PlatformServer {
                   isAllowed: url => this.businessAllowed(url, live.managerOrigin)
                 }
               );
+              cacheControl = h5CacheControl(req.method, req.get('sec-fetch-dest') || '', response, new Headers(forwarded));
               response = await privateProxyScript(
                 response,
                 effectiveTarget,
@@ -785,7 +788,7 @@ export class PlatformServer {
               .type('text/plain')
               .send('H5 请求失败：HTTP ' + upstream.status);
           res.set({
-            'Cache-Control': 'no-store',
+            'Cache-Control': cacheControl,
             'Content-Security-Policy': `default-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; connect-src 'self'; frame-src 'self'; worker-src 'none'; form-action 'self'; base-uri 'none'; frame-ancestors 'self' ${live.previewOrigin} ${live.managerOrigin}`,
             'Origin-Agent-Cluster': '?1',
             'Referrer-Policy': 'no-referrer',
@@ -1114,10 +1117,13 @@ export class PlatformServer {
         `https://servicewechat.com/${d.appid}/${encodeURIComponent(String(pkg.version))}/page-frame.html`
       );
       sender = send;
-      const h5Send = outboundFetch(proxy ? this.store.decrypt(proxy.secret) : undefined, d.fingerprint.userAgent, {
-        jar,
-        save: () => this.store.put('cookies', { id, jar: jar.toJSON() })
-      });
+      const h5Send = outboundFetch(
+        proxy ? this.store.decrypt(proxy.secret) : undefined,
+        d.fingerprint.userAgent,
+        { jar, save: () => this.store.put('cookies', { id, jar: jar.toJSON() }) },
+        undefined,
+        { compressed: true }
+      );
       h5Sender = h5Send;
       requireValue(!d.environment?.proxyLocation || proxy, '代理定位需要绑定代理');
       this.store.put('devices', { ...d, state: 'starting' });

@@ -3,6 +3,7 @@ import path from 'node:path';
 import os from 'node:os';
 import http from 'node:http';
 import { createHash } from 'node:crypto';
+import { gzipSync } from 'node:zlib';
 import { AddressInfo } from 'node:net';
 import { chromium, Browser, Page, Frame } from 'playwright';
 import { beforeAll, afterAll, describe, it, expect } from 'vitest';
@@ -78,7 +79,12 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
         }
         if (req.url === '/h5-sri.js' || req.url === '/h5-stack.js') {
           res.setHeader('content-type', 'application/javascript');
-          res.end(req.url === '/h5-sri.js' ? sriCode : "window.fixtureStack = new Error('H5 fixture').stack");
+          res.setHeader('cache-control', 'public, max-age=3600');
+          const code = req.url === '/h5-sri.js' ? sriCode : "window.fixtureStack = new Error('H5 fixture').stack";
+          if (req.headers['accept-encoding']?.includes('gzip')) {
+            res.setHeader('content-encoding', 'gzip');
+            res.end(gzipSync(code));
+          } else res.end(code);
           return;
         }
         if (req.url?.startsWith('/h5-redirect')) {
@@ -287,10 +293,17 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     const url = new URL(h5.url());
     expect(url.pathname).toBe('/blocked-web');
     expect(await h5.evaluate(() => (window as any).literal)).toBe('src="untouched-script-string"');
+    expect(received.findLast(r => r.url === '/h5-sri.js').headers['accept-encoding']).toBe('gzip, deflate, br');
+    const scriptRequests = received.filter(r => r.url === '/h5-sri.js').length;
+    const stackRequests = received.filter(r => r.url === '/h5-stack.js').length;
+    const apiRequests = received.filter(r => r.url === '/h5-data').length;
     await h5.goto(url.href);
     await h5.locator('#status').filter({ hasText: 'Device-Fingerprint-UA' }).waitFor();
     expect(await h5.evaluate(() => navigator.userAgent)).toBe('Device-Fingerprint-UA');
     await h5.waitForFunction(() => (window as any).sriLoaded === 2);
+    expect(received.filter(r => r.url === '/h5-sri.js')).toHaveLength(scriptRequests);
+    expect(received.filter(r => r.url === '/h5-stack.js')).toHaveLength(stackRequests);
+    expect(received.filter(r => r.url === '/h5-data').length).toBeGreaterThan(apiRequests);
     expect(await h5.evaluate(() => (window as any).fixtureStack)).not.toMatch(/wxa-h5-|__devices__/);
     expect(await h5.evaluate(() => (window as any).fixtureStack)).toContain(target + '/h5-stack.js');
     // H5 cannot address the management service through its HTTP relay.

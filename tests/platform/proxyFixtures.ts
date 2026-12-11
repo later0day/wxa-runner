@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { gzipSync, deflateSync, brotliCompressSync } from 'node:zlib';
 
 export async function createProxyMatrix() {
   let root: string,
@@ -31,6 +32,15 @@ export async function createProxyMatrix() {
     req.on('data', c => (body += c));
     req.on('end', () => {
       hits.push({ path: req.url, ip: req.socket.remoteAddress, port: req.socket.remotePort });
+      if (req.url?.startsWith('/compressed/')) {
+        const encoding = req.url.slice('/compressed/'.length);
+        const encode = ({ gzip: gzipSync, deflate: deflateSync, br: brotliCompressSync } as const)[encoding as 'gzip' | 'deflate' | 'br'];
+        const data = JSON.stringify({ text: '真实压缩资源'.repeat(1000), accepted: req.headers['accept-encoding'] });
+        const bytes = encode(Buffer.from(data));
+        res.writeHead(200, { 'content-type': 'application/json', 'content-encoding': encoding, 'content-length': bytes.length });
+        res.end(bytes);
+        return;
+      }
       if (req.url === '/redirect') {
         res.writeHead(307, { location: '/echo' });
         res.end();

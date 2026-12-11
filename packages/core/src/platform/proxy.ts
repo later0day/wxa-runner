@@ -31,7 +31,13 @@ export function transportProxyUrl(value: string) {
   return url.href;
 }
 /** One agent per device; destroy it on stop. Credentials never leave the server. */
-export function outboundFetch(proxyUrl?: string, userAgent?: string, cookies?: { jar: CookieJar; save: () => void }, referer?: string) {
+export function outboundFetch(
+  proxyUrl?: string,
+  userAgent?: string,
+  cookies?: { jar: CookieJar; save: () => void },
+  referer?: string,
+  options: { compressed?: boolean } = {}
+) {
   const proxy = proxyUrl && transportProxyUrl(proxyUrl);
   const agents = new Map<string, Promise<http.Agent>>();
   let closed = false;
@@ -57,7 +63,7 @@ export function outboundFetch(proxyUrl?: string, userAgent?: string, cookies?: {
     if (closed) throw Error('设备网络已停止');
     const headers = new Headers(init.headers);
     for (const key of ['proxy-authorization', 'host', 'connection']) headers.delete(key);
-    headers.set('accept-encoding', 'identity');
+    headers.set('accept-encoding', options.compressed && !headers.has('range') ? 'gzip, deflate, br' : 'identity');
     if (userAgent) headers.set('user-agent', userAgent);
     // Native Mini Program requests include this header even when wx.request
     // has no explicit Referer. Bind it to the device's immutable app/version.

@@ -1,0 +1,28 @@
+{
+  "deployed": true,
+  "platformStatus": 200,
+  "miniProgram": {
+    "path": "pages/index/index",
+    "runnerErrors": 0,
+    "testAPI": true
+  },
+  "rows": [
+    {
+      "round": 1,
+      "domReadyMs": 2797,
+      "staticResources": 16,
+      "cachedStaticResources": 0,
+      "networkStaticResources": 16,
+      "visibleBusinessChars": 0
+    },
+    {
+      "round": 2,
+      "domReadyMs": 364,
+      "staticResources": 16,
+      "cachedStaticResources": 16,
+      "networkStaticResources": 0,
+      "visibleBusinessChars": 0
+    }
+  ],
+  "scope": "DOMContentLoaded and upstream static requests only; replayed risk page has no verified business UI."
+}
