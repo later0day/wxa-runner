@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-12-11T08:18:41.302Z",
+  "appid": "wx09a75a3a7bb79b59",
+  "version": "270",
+  "deployed": true,
+  "action": "Real mouse click at game canvas center; pointerdown/up reach official SDK touchstart/end callbacks",
+  "phase": "entry-executed",
+  "draws": 5405,
+  "errors": [],
+  "errorDetails": [],
+  "pageErrors": [],
+  "crashes": 0,
+  "startupPassed": true
+}

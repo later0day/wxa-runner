@@ -51,6 +51,9 @@ describe.skipIf(!e2eReady)('小游戏适配器接管存储后的设备隔离', (
       // strict mode. This failed before any rendering on device previews.
       'game.js': `"use strict";
         const session = globalThis.sessionStorage;
+        let touchCount = 0;
+        // Cocos registers this handler before installing its document adapter.
+        wx.onTouchStart(event => document.dispatchEvent({type:'touchstart', touches:event.touches}));
         const adapter = {
           localStorage: {
             getItem: key => wx.getStorageSync(key),
@@ -62,7 +65,7 @@ describe.skipIf(!e2eReady)('小游戏适配器接管存储后的设备隔离', (
             getItem: key => session.getItem(key),
             setItem: (key, value) => session.setItem(key, value)
           },
-          document: { adapterDocument: true },
+          document: { adapterDocument: true, dispatchEvent(event) { if(event.type === 'touchstart' && event.touches.length) touchCount++; } },
           location: { href: 'game.js' },
           navigator: { platform: 'game-adapter' }
 
@@ -72,6 +75,7 @@ describe.skipIf(!e2eReady)('小游戏适配器接管存储后的设备隔离', (
         window = GameGlobal;
         window.top = window.parent = window;
         globalThis.gameStorage = {
+          touchCount() { return touchCount; },
           write(value) { window.localStorage.setItem('value', value); window.sessionStorage.setItem('session', value); },
           read() { return { value: window.localStorage.getItem('value'), native: wx.getStorageSync('value'), session: window.sessionStorage.getItem('session') }; },
           clear() { window.localStorage.clear(); },
@@ -127,6 +131,17 @@ describe.skipIf(!e2eReady)('小游戏适配器接管存储后的设备隔离', (
     expect((await a.evaluate(() => (window as any).gameStorage.read())).value).toBe('');
     expect((await b.evaluate(() => (window as any).gameStorage.read())).value).toBe('B');
     await a.evaluate(() => (window as any).gameStorage.write('saved-A'));
+  });
+  it('实际点击派发普通对象触摸事件到适配器 document，浏览器 document 不接收', async () => {
+    await a.evaluate(() => {
+      (window as any).__nativeTouchCount = 0;
+      document.addEventListener('touchstart', () => (window as any).__nativeTouchCount++);
+    });
+    await a.locator('#game-canvas').click();
+    expect(await a.evaluate(() => (window as any).gameStorage.touchCount())).toBe(1);
+    expect(await a.evaluate(() => (window as any).__nativeTouchCount)).toBe(0);
+    expect(await a.evaluate(() => (window as any).__wxa_game__.errors)).toEqual([]);
+    expect(await b.evaluate(() => (window as any).gameStorage.touchCount())).toBe(0);
   });
   it('关闭重开恢复 wx 适配器数据，预览会话存储重新隔离', async () => {
     await stop(first.id, a);

@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-12-11T08:15:50.986Z",
+  "appid": "wx09a75a3a7bb79b59",
+  "version": "270",
+  "deployed": true,
+  "action": "Real mouse click at game canvas center; pointerdown/up reach official SDK touchstart/end callbacks",
+  "phase": "failed",
+  "draws": 5332,
+  "errors": [
+    "MiniProgramError：Failed to execute 'dispatchEvent' on 'EventTarget': parameter 1 is not of type 'Event'."
+  ],
+  "errorDetails": [
+    "MiniProgramError\nFailed to execute 'dispatchEvent' on 'EventTarget': parameter 1 is not of type 'Event'.\nTypeError: parameter 1 is not of type 'Event'.\n    at Function.<anonymous> (app:///game.js:7035:162)\n    at <touchstart callback function>\n    at app-runtime:///baselib/WAGame.js:1:230992\n    at app-runtime:///baselib/WAGame.js:1:755544\n    at app-runtime:///baselib/WAGame.js:1:755706\n    at Array.forEach (<anonymous>)\n    at a.emit (app-runtime:///baselib/WAGame.js:1:755460)\n    at Object.<anonymous> (app-runtime:///baselib/WAGame.js:1:1081593)\n    at Object.ontouchstart (app-runtime:///baselib/WAGame.js:1:821118)\n    at HTMLCanvasElement.<anonymous> (app-runtime:///runtime/game.js:2637:53)",
+    "MiniProgramError\nFailed to execute 'dispatchEvent' on 'EventTarget': parameter 1 is not of type 'Event'.\nTypeError: parameter 1 is not of type 'Event'.\n    at Function.<anonymous> (app:///game.js:7035:162)\n    at <touchend callback function>\n    at app-runtime:///baselib/WAGame.js:1:230992\n    at app-runtime:///baselib/WAGame.js:1:755544\n    at app-runtime:///baselib/WAGame.js:1:755706\n    at Array.forEach (<anonymous>)\n    at a.emit (app-runtime:///baselib/WAGame.js:1:755460)\n    at Object.<anonymous> (app-runtime:///baselib/WAGame.js:1:1081747)\n    at Object.ontouchend (app-runtime:///baselib/WAGame.js:1:821118)\n    at HTMLCanvasElement.<anonymous> (app-runtime:///runtime/game.js:2637:53)"
+  ],
+  "pageErrors": [],
+  "crashes": 0,
+  "startupPassed": false
+}

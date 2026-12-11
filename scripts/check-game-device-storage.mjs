@@ -140,6 +140,12 @@ await withPlatformOperator(async ({ store, api, base: platformBase, token: opera
       await page.goto(base + preview.url, { waitUntil: 'domcontentloaded', timeout: 45000 });
       await page.waitForFunction(() => window.__wxa_game__ && window.__wxa_game__.phase !== 'loading', undefined, { timeout: 30000 });
       await page.waitForTimeout(Number(process.env.WXA_GAME_DEVICE_OBSERVE_MS || 8000));
+      if (process.env.WXA_GAME_DEVICE_TAP === '1') {
+        const bounds = await page.locator('#game-canvas').boundingBox();
+        if (!bounds) throw Error('Game canvas missing');
+        await page.mouse.click(bounds.x + bounds.width / 2, bounds.y + bounds.height / 2);
+        await page.waitForTimeout(1000);
+      }
       await Promise.all(observations);
       if (process.env.WXA_GAME_DEVICE_TRACE_FILES === '1')
         row.traffic = (server?.store || store)
@@ -161,6 +167,7 @@ await withPlatformOperator(async ({ store, api, base: platformBase, token: opera
           draws: game.draws,
           loaded: game.loaded,
           errors: game.errors,
+          errorDetails: game.errorDetails,
           diagnostics: game.diagnostics || [],
           missingApis: game.missingApis,
           localStorageWritable: Object.getOwnPropertyDescriptor(globalThis, 'localStorage')?.writable
