@@ -18,7 +18,7 @@ export class CompiledAppBuilder extends AppBuilder {
   private readonly serviceFiles: string[];
   private readonly chunkGlobals: string[];
   private readonly services = new Map<string, string>();
-  private readonly patchedServices = new Map<string, string>();
+  private readonly patchedSources = new Map<string, string>();
   private readonly lazyPages: string[];
   private readonly frames = new Map<string, string>();
 
@@ -33,18 +33,23 @@ export class CompiledAppBuilder extends AppBuilder {
     if (options.version && String(manifest.version) !== options.version)
       throw new Error(`发布包修复配置版本不匹配：需要 ${options.version}，实际 ${manifest.version}`);
     this.serviceFiles = manifest.serviceFiles;
-    for (const patch of options.servicePatches || []) {
-      if (!options.version) throw new Error('发布包源码修补必须限定版本');
-      if (!this.serviceFiles.includes(patch.file) || this.patchedServices.has(patch.file))
-        throw new Error(`发布包源码修补入口未声明或重复：${patch.file}`);
-      let source = project.readText(patch.file);
-      if (createHash('sha256').update(source).digest('hex') !== patch.sha256) throw new Error(`发布包源码修补哈希不匹配：${patch.file}`);
-      if (!patch.replacements.length) throw new Error(`发布包源码修补没有替换项：${patch.file}`);
-      for (const { from, to } of patch.replacements) {
-        if (!from || source.split(from).length !== 2) throw new Error(`发布包源码修补必须精确匹配一次：${patch.file}`);
-        source = source.replace(from, () => to);
+    for (const [patches, files] of [
+      [options.servicePatches || [], this.serviceFiles],
+      [options.framePatches || [], manifest.frameFiles as string[]]
+    ] as const) {
+      for (const patch of patches) {
+        if (!options.version) throw new Error('发布包源码修补必须限定版本');
+        if (!files.includes(patch.file) || this.patchedSources.has(patch.file))
+          throw new Error(`发布包源码修补入口未声明或重复：${patch.file}`);
+        let source = project.readText(patch.file);
+        if (createHash('sha256').update(source).digest('hex') !== patch.sha256) throw new Error(`发布包源码修补哈希不匹配：${patch.file}`);
+        if (!patch.replacements.length) throw new Error(`发布包源码修补没有替换项：${patch.file}`);
+        for (const { from, to } of patch.replacements) {
+          if (!from || source.split(from).length !== 2) throw new Error(`发布包源码修补必须精确匹配一次：${patch.file}`);
+          source = source.replace(from, () => to);
+        }
+        this.patchedSources.set(patch.file, source);
       }
-      this.patchedServices.set(patch.file, source);
     }
     const roots = new Set(this.serviceFiles.map(file => (file.includes('/') ? file.slice(0, file.lastIndexOf('/')) : '__APP__')));
     for (const root of options.lazyPageEntries || []) {
@@ -176,13 +181,14 @@ export class CompiledAppBuilder extends AppBuilder {
   private prepare(): string {
     const runtimeOptions = { ...this.options };
     delete runtimeOptions.servicePatches;
+    delete runtimeOptions.framePatches;
     return `globalThis.__wxaPrepareCompiled?.(${JSON.stringify(this.serviceFiles)},${JSON.stringify(this.chunkGlobals)},${JSON.stringify(runtimeOptions)});`;
   }
 
   service(file: string): string {
     if (!this.serviceFiles.includes(file)) throw new Error('发布包逻辑入口不存在');
     if (this.services.has(file)) return this.services.get(file)!;
-    const source = this.patchedServices.get(file) ?? this.project.readText(file);
+    const source = this.patchedSources.get(file) ?? this.project.readText(file);
     const key = JSON.stringify(file);
     const script = `${this.prepare()}\nvar __wxaCompiledLoaded = globalThis.__wxaCompiledLoaded || (globalThis.__wxaCompiledLoaded = new Set());\nif (!__wxaCompiledLoaded.has(${key})) {\nconst loading=globalThis.__wxaCompiledLoading || (globalThis.__wxaCompiledLoading=new Set());const alreadyLoading=loading.has(${key});loading.add(${key});\ntry {\nglobalThis.__wxaLoadCompiledDependencies?.(${key});\n${compiledScriptScope(deferCompiledRequires(source, this.options.initializers?.[file.includes('/') ? file.slice(0, file.lastIndexOf('/')) : '__APP__'], this.lazyPages))}\n__wxaCompiledLoaded.add(${key});\n} finally {if(!alreadyLoading)loading.delete(${key});}\n}`;
     this.services.set(file, script);
@@ -198,7 +204,7 @@ export class CompiledAppBuilder extends AppBuilder {
   }
 
   frame(file: string): string {
-    if (!this.frames.has(file)) this.frames.set(file, rewriteSafeAreaInsets(this.project.readText(file)));
+    if (!this.frames.has(file)) this.frames.set(file, rewriteSafeAreaInsets(this.patchedSources.get(file) ?? this.project.readText(file)));
     return this.frames.get(file)!;
   }
 }

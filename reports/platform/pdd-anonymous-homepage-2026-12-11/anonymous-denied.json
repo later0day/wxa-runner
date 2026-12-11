@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-11T03:03:01.222Z",
+  "scenario": "anonymous-denied",
+  "assertions": {
+    "loadingSettled": true,
+    "errorState": true,
+    "goodsCount": 0,
+    "placeholderNodes": 0,
+    "controlledProductVisible": false,
+    "failureVisible": true,
+    "noCrash": true
+  },
+  "retry": {
+    "automaticRequests": 0,
+    "manualRequests": 2,
+    "stableAfterRetry": true
+  },
+  "crashes": 0,
+  "originalSHA256": "ed1939f16b5e5193fdd75b8782ab4474525093b1d8c2ef76039f20292db22d2a",
+  "controlledFixtures": true,
+  "liveProductListingVerified": false
+}

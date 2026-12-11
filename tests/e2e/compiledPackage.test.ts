@@ -142,6 +142,13 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
         version: '1',
         dependencies: { part: ['bootstrap'], bootstrap: ['part'] },
         moduleAliases: { 'legacy/value.js': 'shared/value.js' },
+        framePatches: [
+          {
+            file: 'app-wxss.js',
+            sha256: createHash('sha256').update(build.pageFrame).digest('hex'),
+            replacements: [{ from: 'compiled detail', to: 'compiled view repair' }]
+          }
+        ],
         servicePatches: [
           {
             file: 'part/app-service.js',
@@ -224,7 +231,7 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
       errMsg: 'navigateTo:ok'
     });
     const current = (await runner.page.evaluate(() => window.__wxa_test_api__.currentPage()))!;
-    await expectText(runner.page.frame({ name: current.frameName })!, '#detail', 'compiled detail');
+    await expectText(runner.page.frame({ name: current.frameName })!, '#detail', 'compiled view repair');
     expect(await runner.page.evaluate(() => window.__wxa_test_api__.pageData())).toMatchObject({ value: 42 });
     expect(await runner.page.frame({ name: current.frameName })!.evaluate(() => (window as any).compiledFrameLoads)).toBe(1);
     expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
@@ -284,7 +291,7 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
       await runner.page.evaluate(([method, url]) => window.__wxa_test_api__[method](url), [method, '/' + DETAIL] as const)
     ).toMatchObject({ errMsg: method + ':ok' });
     const current = (await runner.page.evaluate(() => window.__wxa_test_api__.currentPage()))!;
-    await expectText(runner.page.frame({ name: current.frameName })!, '#detail', 'compiled detail');
+    await expectText(runner.page.frame({ name: current.frameName })!, '#detail', 'compiled view repair');
   });
 
   it('分包别名转换成 root 后真正注入，不只接受名称并返回成功', async () => {
@@ -300,7 +307,7 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
     expect(result).toMatchObject({ errMsg: 'injectSubPackages:ok' });
     await runner.page.evaluate(url => window.__wxa_test_api__.navigateTo(url), '/' + DETAIL);
     const current = (await runner.page.evaluate(() => window.__wxa_test_api__.currentPage()))!;
-    await expectText(runner.page.frame({ name: current.frameName })!, '#detail', 'compiled detail');
+    await expectText(runner.page.frame({ name: current.frameName })!, '#detail', 'compiled view repair');
   });
 
   it('分包执行抛错明确失败且不标记已加载；依赖修复后可重试，成功后只执行一次', async () => {
@@ -343,14 +350,14 @@ describe.skipIf(!e2eReady)('手机发布包：没有源码、票据也可启动'
       errMsg: 'navigateTo:ok'
     });
     const current = (await runner.page.evaluate(() => window.__wxa_test_api__.currentPage()))!;
-    await expectText(runner.page.frame({ name: current.frameName })!, '#detail', 'compiled detail');
+    await expectText(runner.page.frame({ name: current.frameName })!, '#detail', 'compiled view repair');
     expect(await runner.page.evaluate(() => window.__wxa_test_api__.errors())).toEqual([]);
   });
 
   it('直接打开分包页面，同时加载对应逻辑与模板', async () => {
     await runner.page.evaluate(() => localStorage.clear());
     const frame = await runner.open('/?path=' + encodeURIComponent(DETAIL));
-    await expectText(frame, '#detail', 'compiled detail');
+    await expectText(frame, '#detail', 'compiled view repair');
     expect(await runner.page.evaluate(() => window.__wxa_test_api__.pageData())).not.toBeNull();
   });
 

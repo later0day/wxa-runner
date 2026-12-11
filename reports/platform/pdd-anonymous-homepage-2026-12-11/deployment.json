@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-12-11T03:08:38.185Z",
+  "httpStatus": 200,
+  "managementUIVisible": true,
+  "deviceCount": 4,
+  "configurationPreserved": true,
+  "pddTransport": "http-ws-proxy",
+  "anonymous": true,
+  "loading": false,
+  "error": true,
+  "goodsCount": 0,
+  "errors": 0,
+  "failureVisible": true,
+  "placeholders": 0,
+  "crashes": 0
+}

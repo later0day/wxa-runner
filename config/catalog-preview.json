@@ -241,6 +241,61 @@
       "lazyPageEntries": [
         "subPages/post"
       ]
+    },
+    "wx32540bd863b27570": {
+      "version": "1878",
+      "servicePatches": [
+        {
+          "file": "app-service.js",
+          "sha256": "ed1939f16b5e5193fdd75b8782ab4474525093b1d8c2ef76039f20292db22d2a",
+          "replacements": [
+            {
+              "from": "{key:\"executeFailStrategy\",value:function(e){var t=e.error_code;if(this.canRetry(t,e))",
+              "to": "{key:\"executeFailStrategy\",value:function(e){var t=e.error_code;if(!this.auth&&!this.config.header.AccessToken&&(40001===t||406001===t))return this.finished(!1,e);if(this.canRetry(t,e))"
+            },
+            {
+              "from": "if(!(s<n.length)||a.reset){if(Array.isArray(r)&&r.length>0)",
+              "to": "if(!(s<n.length)||a.reset||t.isError&&0===n.length){if(t.isError&&0===n.length)o.goodsList=[];if(Array.isArray(r)&&r.length>0)"
+            },
+            {
+              "from": "var _=this.data.goodsList.length;this.controller.preLoad(_)",
+              "to": "var _=this.data.goodsList.length;t.isError||this.controller.preLoad(_)"
+            },
+            {
+              "from": "if(_oz(z,65,e,s,gg)){cIH.wxVkey=1\nvar t1H=_mz(z,'skeleton',['isIndexWallet',66,'line',1],[],e,s,gg)\n",
+              "to": "if(_oz(z,65,e,s,gg)&&!_oz(z,75,e,s,gg)){cIH.wxVkey=1\nvar t1H=_mz(z,'skeleton',['isIndexWallet',66,'line',1],[],e,s,gg)\n"
+            },
+            {
+              "from": "if(_oz(z,69,e,s,gg)){e2H.wxVkey=1\nvar b3H=_mz(z,'load-more-bar',['disableIpxJudgment',-1,'bindonAppear',70,'bindrefresh',1,'canLoadMore',2,'loadingTxt',3,'onReachBottomDistance',4,'showError',5],[],e,s,gg)\n",
+              "to": "if(_oz(z,69,e,s,gg)||_oz(z,75,e,s,gg)){e2H.wxVkey=1\nvar b3H=_mz(z,'load-more-bar',['disableIpxJudgment',-1,'bindonAppear',70,'bindrefresh',1,'canLoadMore',2,'loadingTxt',3,'onReachBottomDistance',4,'showError',5],[],e,s,gg)\n"
+            },
+            {
+              "from": "case 0:if(!e.isLoadingGoods){t.next=2;break}",
+              "to": "case 0:if(!e.isLoadingGoods&&!e.data.isError){t.next=2;break}"
+            }
+          ]
+        }
+      ],
+      "framePatches": [
+        {
+          "file": "app-wxss.js",
+          "sha256": "36a3a457d1a672360158afaf15b580eb5632a66df45cf3eef6bc04134471ecb0",
+          "replacements": [
+            {
+              "from": "if(_oz(z,65,e,s,gg)){a0S.wxVkey=1\nvar oRT=_mz(z,'skeleton',['isIndexWallet',66,'line',1],[],e,s,gg)\n",
+              "to": "if(_oz(z,65,e,s,gg)&&!_oz(z,76,e,s,gg)){a0S.wxVkey=1\nvar oRT=_mz(z,'skeleton',['isIndexWallet',66,'line',1],[],e,s,gg)\n"
+            },
+            {
+              "from": "if(_oz(z,70,e,s,gg)){oTT.wxVkey=1\nvar fUT=_mz(z,'load-more-bar',['disableIpxJudgment',-1,'bindonAppear',71,'bindrefresh',1,'canLoadMore',2,'loadingTxt',3,'onReachBottomDistance',4,'showError',5],[],e,s,gg)\n",
+              "to": "if(_oz(z,70,e,s,gg)||_oz(z,76,e,s,gg)){oTT.wxVkey=1\nvar fUT=_mz(z,'load-more-bar',['disableIpxJudgment',-1,'bindonAppear',71,'bindrefresh',1,'canLoadMore',2,'loadingTxt',3,'onReachBottomDistance',4,'showError',5],[],e,s,gg)\n"
+            },
+            {
+              "from": "手机网络有问题，请检查网络",
+              "to": "内容加载失败，请稍后重试"
+            }
+          ]
+        }
+      ]
     }
   }
 }

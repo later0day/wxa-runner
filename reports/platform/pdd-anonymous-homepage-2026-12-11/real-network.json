@@ -1,0 +1,130 @@
+{
+  "checkedAt": "2026-12-11T03:04:47.304Z",
+  "originalServiceSHA256": "ed1939f16b5e5193fdd75b8782ab4474525093b1d8c2ef76039f20292db22d2a",
+  "realResponses": [
+    {
+      "path": "/api/flow/doom/ext/order/user/me",
+      "status": 424,
+      "transport": "WebSocket via bound SOCKS5 proxy",
+      "error_code": 40001
+    },
+    {
+      "path": "/api/barrow/query",
+      "status": 403,
+      "transport": "WebSocket via bound SOCKS5 proxy",
+      "error_code": 40001,
+      "judgement": "SUSPECT",
+      "success": false,
+      "has_more": false
+    },
+    {
+      "path": "/api/barrow/query",
+      "status": 403,
+      "transport": "WebSocket via bound SOCKS5 proxy",
+      "error_code": 40001,
+      "judgement": "SUSPECT",
+      "success": false,
+      "has_more": false
+    },
+    {
+      "path": "/api/caterham/query/fenlei_gyl_group",
+      "status": 403,
+      "transport": "WebSocket via bound SOCKS5 proxy",
+      "error_code": 40001,
+      "judgement": "SUSPECT",
+      "success": false,
+      "has_more": false
+    },
+    {
+      "path": "/api/caterham/query/fenlei_gyl_group",
+      "status": 403,
+      "transport": "WebSocket via bound SOCKS5 proxy",
+      "error_code": 40001,
+      "judgement": "SUSPECT",
+      "success": false,
+      "has_more": false
+    },
+    {
+      "path": "/api/caterham/query/fenlei_gyl_group",
+      "status": 403,
+      "transport": "WebSocket via bound SOCKS5 proxy",
+      "error_code": 40001,
+      "judgement": "SUSPECT",
+      "success": false,
+      "has_more": false
+    },
+    {
+      "path": "/api/caterham/query/fenlei_gyl_group",
+      "status": 403,
+      "transport": "WebSocket via bound SOCKS5 proxy",
+      "error_code": 40001,
+      "judgement": "SUSPECT",
+      "success": false,
+      "has_more": false
+    },
+    {
+      "path": "/api/caterham/query/fenlei_gyl_group",
+      "status": 403,
+      "transport": "WebSocket via bound SOCKS5 proxy",
+      "error_code": 40001,
+      "judgement": "SUSPECT",
+      "success": false,
+      "has_more": false
+    },
+    {
+      "path": "/api/caterham/query/fenlei_gyl_group",
+      "status": 403,
+      "transport": "WebSocket via bound SOCKS5 proxy",
+      "error_code": 40001,
+      "judgement": "SUSPECT",
+      "success": false,
+      "has_more": false
+    }
+  ],
+  "httpComparison": [
+    {
+      "pathname": "/api/barrow/query",
+      "status": 403,
+      "body": {
+        "judgement": "SUSPECT",
+        "data": [],
+        "org": "arec",
+        "success": false,
+        "error_code": 40001,
+        "has_more": false,
+        "status": 403
+      }
+    },
+    {
+      "pathname": "/api/caterham/query/fenlei_gyl_group",
+      "status": 403,
+      "body": {
+        "judgement": "SUSPECT",
+        "data": [],
+        "org": "arec",
+        "success": false,
+        "error_code": 40001,
+        "has_more": false,
+        "status": 403
+      }
+    }
+  ],
+  "assertions": {
+    "loadingSettled": true,
+    "errorState": true,
+    "goodsCount": 0,
+    "placeholderNodes": 0,
+    "controlledProductVisible": false,
+    "failureVisible": true,
+    "noCrash": true,
+    "userInfo424ObservedInWebSocket": true
+  },
+  "webSockets": [
+    {
+      "frames": 38,
+      "errors": []
+    }
+  ],
+  "crashes": 0,
+  "allBusinessPassed": false
+}

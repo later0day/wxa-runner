@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-11T03:06:45.453Z",
+  "scenario": "anonymous-success",
+  "assertions": {
+    "loadingSettled": true,
+    "errorState": false,
+    "goodsCount": 2,
+    "placeholderNodes": 0,
+    "controlledProductVisible": true,
+    "failureVisible": false,
+    "userInfo424ObservedOverHTTP": false,
+    "userInfo424Controlled": true,
+    "anonymousGoodsRequest": true,
+    "noCrash": true
+  },
+  "crashes": 0,
+  "originalSHA256": "ed1939f16b5e5193fdd75b8782ab4474525093b1d8c2ef76039f20292db22d2a",
+  "controlledFixtures": true,
+  "liveProductListingVerified": false
+}

@@ -1,3 +1,9 @@
+export interface CompiledSourcePatch {
+  file: string;
+  sha256: string;
+  replacements: { from: string; to: string }[];
+}
+
 /** Explicit repairs for a known phone build; no basename-based module guessing. */
 export interface CompiledAppOptions {
   version?: string;
@@ -7,9 +13,7 @@ export interface CompiledAppOptions {
   lazyPageEntries?: string[];
   moduleAliases?: Record<string, string>;
   /** Exact, versioned repairs to verified business source; original files stay unchanged. */
-  servicePatches?: {
-    file: string;
-    sha256: string;
-    replacements: { from: string; to: string }[];
-  }[];
+  servicePatches?: CompiledSourcePatch[];
+  /** Exact repairs to declared compiled view scripts, under the same version/hash guards. */
+  framePatches?: CompiledSourcePatch[];
 }
