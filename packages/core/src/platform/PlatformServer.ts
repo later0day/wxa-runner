@@ -1,3 +1,4 @@
+import { deviceFileTarget } from './deviceFileTarget';
 import { previewIsolation, isPreviewHost } from './previewIsolation';
 import { privateProxyScript } from '../server/privateProxyScript';
 import fs from 'node:fs';
@@ -1150,8 +1151,25 @@ export class PlatformServer {
       const bytes = ['GET', 'HEAD'].includes(req.method) ? undefined : await this.readBytes(req, 100 * 1024 * 1024);
       const request = new Request('http://localhost' + targetPath, { method: req.method, headers, body: bytes, signal: controller.signal });
       const started = Date.now();
+      const ownedFile = (url: URL) => deviceFileTarget(url, { id: d.id, fileSession: d.fileSession });
+      const send: typeof fetch = async (input, init = {}) => {
+        const target = new URL(typeof input === 'string' ? input : input instanceof URL ? input.href : input.url);
+        const file = ownedFile(target);
+        if (!file) return live.send(input, init);
+        if (!['GET', 'HEAD'].includes(String(init.method || 'GET'))) return new Response('设备文件只支持读取', { status: 405 });
+        // Local files use only the authenticated private runner. No business
+        // proxy, browser cookie, Authorization, or obsolete host is forwarded.
+        const headers = new Headers();
+        headers.set('x-wxa-backend-token', live.backendToken);
+        for (const name of ['range', 'if-range', 'accept']) {
+          const value = new Headers(init.headers).get(name);
+          if (value) headers.set(name, value);
+        }
+        return fetch(live.server.url + '/__apps__/' + d.appid + file, { ...init, headers, redirect: 'manual' });
+      };
+      const localFile = !!ownedFile(new URL(targetPath.replace('/__wxa__/proxy/', '').replace(/^(https?)\//, '$1://')));
       const response = await privateProxyScript(
-        await proxyFetch(request, { fetch: live.send, isAllowed: url => this.businessAllowed(url, live.managerOrigin) }),
+        await proxyFetch(request, { fetch: send, isAllowed: url => !!ownedFile(url) || this.businessAllowed(url, live.managerOrigin) }),
         targetPath.replace('/__wxa__/proxy/', '').replace(/^(https?)\//, '$1://'),
         req.get('x-wxa-resource-destination') || '',
         req.get('x-wxa-resource-integrity') === '1'
@@ -1162,7 +1180,8 @@ export class PlatformServer {
         method: req.method,
         url: targetPath.replace('/__wxa__/proxy/', ''),
         status: response.status,
-        proxyId: d.proxyId,
+        proxyId: localFile ? null : d.proxyId,
+        scope: localFile ? '设备本地文件' : 'HTTP',
         latencyMs: Date.now() - started
       });
       response.headers.forEach((v, k) => {

@@ -1,0 +1,1111 @@
+{
+  "checkedAt": "2026-12-11T07:36:58.361Z",
+  "deployed": false,
+  "appid": "wx09a75a3a7bb79b59",
+  "name": "寻道大千",
+  "version": "270",
+  "crashes": 0,
+  "pageErrors": [],
+  "filesystem": [
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://wxa-2f356bc539f445248b0a26898e8a9bc7.localhost:46327/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/usr/6edb5ee4-588f-41bb-ace3-21a64d308a90/gamecaches/cacheList.json",
+      "encoding": "utf8",
+      "requestBytes": 293
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://wxa-2f356bc539f445248b0a26898e8a9bc7.localhost:46327/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/usr/6edb5ee4-588f-41bb-ace3-21a64d308a90/tempFileInfo/tempFileList.json",
+      "encoding": "utf8",
+      "requestBytes": 298
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "wxfile://ad/sdk_dynamic_item.json",
+      "encoding": "utf-8",
+      "requestBytes": 99,
+      "error": "no such file or directory, open wxfile://ad/sdk_dynamic_item.json"
+    },
+    {
+      "status": 200,
+      "operation": "readdir",
+      "path": "wxfile://sdk/session3d0_t_1",
+      "requestBytes": 72
+    },
+    {
+      "status": 200,
+      "operation": "stat",
+      "path": "wxfile://sdk/session3d0_t_1/live_wx09a75a3a7bb79b59_mxihppum01lcho.log",
+      "requestBytes": 109
+    },
+    {
+      "status": 200,
+      "operation": "rename",
+      "requestBytes": 235,
+      "error": "代码包只读"
+    },
+    {
+      "status": 200,
+      "operation": "stat",
+      "path": "wxfile://sdk/session3d0_t_1/live_wx09a75a3a7bb79b59_mxiktznu3k90oj.log",
+      "requestBytes": 109
+    },
+    {
+      "status": 200,
+      "operation": "rename",
+      "requestBytes": 235,
+      "error": "代码包只读"
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "assets/internal/native/02/0275e94c-56a7-410f-bd1a-fc7483f7d14a.cea68.png",
+      "requestBytes": 113
+    },
+    {
+      "status": 200,
+      "operation": "stat",
+      "path": "wxfile://sdk/session3d0_t_1/live_wx09a75a3a7bb79b59_mxil6vi8p9o6r3.log",
+      "requestBytes": 109
+    },
+    {
+      "status": 200,
+      "operation": "rename",
+      "requestBytes": 235,
+      "error": "代码包只读"
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "assets/main/native/e8/e851e89b-faa2-4484-bea6-5c01dd9f06e2.90cf4.png",
+      "requestBytes": 109
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "assets/main/native/b4/b43ff3c2-02bb-4874-81f7-f2dea6970f18.83fcc.png",
+      "requestBytes": 109
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "assets/main/native/71/71561142-4c83-4933-afca-cb7a17f67053.c06a9.png",
+      "requestBytes": 109
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "assets/main/native/21/21180141-30ac-44f8-be48-264c18af1728.7185f.jpg",
+      "requestBytes": 109
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "assets/main/native/c6/c6181c80-f377-4069-b992-95fc3eed0309.2ba49.png",
+      "requestBytes": 109
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "assets/main/native/89/895c8cd5-492c-43bd-a9ba-d7e526d8b506.3dc38.png",
+      "requestBytes": 109
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "assets/main/native/0e/0ea4d04e-e8ec-47b3-85fd-5affa9010c08.fe563.png",
+      "requestBytes": 109
+    },
+    {
+      "status": 200,
+      "operation": "mkdir",
+      "path": "http://wxa-2f356bc539f445248b0a26898e8a9bc7.localhost:46327/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/usr/6edb5ee4-588f-41bb-ace3-21a64d308a90/gamecaches/resources",
+      "requestBytes": 283,
+      "error": "file already exists http://wxa-2f356bc539f445248b0a26898e8a9bc7.localhost:46327/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/usr/6edb5ee4-588f-41bb-ace3-21a64d308a90/gamecaches/resources"
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/6108a3ec-bf52-4e8e-89a3-0acbd72143d3.json",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/6108a3ec-bf52-4e8e-89a3-0acbd72143d3.json",
+      "encoding": "utf8",
+      "requestBytes": 271
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/31cf592b-877b-4213-a8d7-478c378a2fd8.json",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/cb0bf2f4-da59-448b-8853-294cc2bca6d9.bin",
+      "requestBytes": 246
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/cb0bf2f4-da59-448b-8853-294cc2bca6d9.bin",
+      "requestBytes": 246
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/31cf592b-877b-4213-a8d7-478c378a2fd8.json",
+      "encoding": "utf8",
+      "requestBytes": 271
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/cb0bf2f4-da59-448b-8853-294cc2bca6d9.bin",
+      "encoding": "",
+      "requestBytes": 266
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/0ca486e5-676e-4e4e-80a5-46faba1c0296.json",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/0ca486e5-676e-4e4e-80a5-46faba1c0296.json",
+      "encoding": "utf8",
+      "requestBytes": 271
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/e71f0609-abf9-4f12-a895-c6d8feafb090.astc",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/e71f0609-abf9-4f12-a895-c6d8feafb090.astc",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/e71f0609-abf9-4f12-a895-c6d8feafb090.astc",
+      "encoding": "",
+      "requestBytes": 267
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/cb0bf2f4-da59-448b-8853-294cc2bca6d9.bin",
+      "requestBytes": 246
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/803e8ba3-c252-48f8-bed6-3f6804534a11.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/ae834eaa-da4f-4720-be09-cd8a61e15e30.json",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/cb0bf2f4-da59-448b-8853-294cc2bca6d9.bin",
+      "requestBytes": 246
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/803e8ba3-c252-48f8-bed6-3f6804534a11.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/ae834eaa-da4f-4720-be09-cd8a61e15e30.json",
+      "encoding": "utf8",
+      "requestBytes": 271
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://127.0.0.1:3000/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/cb0bf2f4-da59-448b-8853-294cc2bca6d9.bin",
+      "encoding": "",
+      "requestBytes": 266
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/5006acc6-d04f-4ab2-a076-66db6e4dc0d1.jpg",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/a59a3496-d7a0-4267-86b7-dbadf8f14443.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/70fc4c10-de6d-427f-bbb5-d51abb580653.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/803e8ba3-c252-48f8-bed6-3f6804534a11.bin",
+      "encoding": "",
+      "requestBytes": 267
+    },
+    {
+      "status": 200,
+      "requestBytes": 66997
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/5006acc6-d04f-4ab2-a076-66db6e4dc0d1.jpg",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/a59a3496-d7a0-4267-86b7-dbadf8f14443.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/70fc4c10-de6d-427f-bbb5-d51abb580653.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/a170ad40-01e0-4bbf-8668-56d733764fb8.astc",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/a59a3496-d7a0-4267-86b7-dbadf8f14443.bin",
+      "encoding": "",
+      "requestBytes": 267
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/70fc4c10-de6d-427f-bbb5-d51abb580653.bin",
+      "encoding": "",
+      "requestBytes": 267
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/a170ad40-01e0-4bbf-8668-56d733764fb8.astc",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/302d4c79-dbae-46a4-a57f-c96683807648.astc",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/302d4c79-dbae-46a4-a57f-c96683807648.astc",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/a170ad40-01e0-4bbf-8668-56d733764fb8.astc",
+      "encoding": "",
+      "requestBytes": 268
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/302d4c79-dbae-46a4-a57f-c96683807648.astc",
+      "encoding": "",
+      "requestBytes": 268
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/46cbd23c-815f-41f6-a552-217df2a734e3.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/219c025d-71cf-48c6-83b3-cdcee0a351c7.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/e7f48099-5208-4aff-b711-0211bb99f800.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/92532f55-9ce1-46c4-af81-191c12d0ac46.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/04d39645-dd35-483a-8886-91033be9138b.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/803e8ba3-c252-48f8-bed6-3f6804534a11.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/b74f04a4-d923-41f4-85bb-24f92c6c892a.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/c3d07212-1082-4716-b854-828291503b9e.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/46cbd23c-815f-41f6-a552-217df2a734e3.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/219c025d-71cf-48c6-83b3-cdcee0a351c7.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/e7f48099-5208-4aff-b711-0211bb99f800.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/92532f55-9ce1-46c4-af81-191c12d0ac46.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/04d39645-dd35-483a-8886-91033be9138b.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/803e8ba3-c252-48f8-bed6-3f6804534a11.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/b74f04a4-d923-41f4-85bb-24f92c6c892a.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/c3d07212-1082-4716-b854-828291503b9e.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/679f0852-450d-4a68-bf7d-5c7fb3510aba.mp3",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/de7a1d92-1845-4499-b1c9-d25f219b1414.ttf",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/189ca85e-cf3a-40dc-9ea8-094197095cbe.astc",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/433d3525-ef34-449d-a3d3-70bf26f02e1b.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/679f0852-450d-4a68-bf7d-5c7fb3510aba.mp3",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/de7a1d92-1845-4499-b1c9-d25f219b1414.ttf",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/92532f55-9ce1-46c4-af81-191c12d0ac46.bin",
+      "encoding": "",
+      "requestBytes": 267
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/04d39645-dd35-483a-8886-91033be9138b.bin",
+      "encoding": "",
+      "requestBytes": 267
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/189ca85e-cf3a-40dc-9ea8-094197095cbe.astc",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/433d3525-ef34-449d-a3d3-70bf26f02e1b.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/803e8ba3-c252-48f8-bed6-3f6804534a11.bin",
+      "encoding": "",
+      "requestBytes": 267
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/acf6c6d6-6abb-490c-b6ab-d792d2b31b6d.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/77cd9e8a-0b3a-4a4d-aa0d-bb8f4ed0b550.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/5283cc53-35dd-4e05-9214-00fa64584cb5.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/d0c68040-05e1-4dbc-a6aa-55673446b0a5.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/0a8973cf-026f-457f-ae5a-f8ba1dd99831.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/0b94549a-8c4d-4306-af95-7472aa31f3e4.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/91032b2d-68ab-471d-8e4e-3486f95405fa.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/9ffe019e-1ecf-4327-b3d9-3de120218914.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/44049d52-d40d-4912-b634-f567b56d362c.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/4fe4a256-eac8-49b0-b0d7-14a99644fdbf.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/b4d15536-caa4-4842-b908-1d70d89be543.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/396db03d-805e-4a67-b3a3-599c05bd496a.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/456fad09-693c-4d53-ace7-8f6a6c991944.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/5788c2f6-0cd9-40b6-a2a9-61b664adead6.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/a1cc36b2-ba10-46aa-bfb4-c4d1684eedf4.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/4ae87b68-3112-4cc1-93e5-1d20acc80385.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/acf6c6d6-6abb-490c-b6ab-d792d2b31b6d.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/77cd9e8a-0b3a-4a4d-aa0d-bb8f4ed0b550.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/5283cc53-35dd-4e05-9214-00fa64584cb5.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/d0c68040-05e1-4dbc-a6aa-55673446b0a5.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/0a8973cf-026f-457f-ae5a-f8ba1dd99831.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/0b94549a-8c4d-4306-af95-7472aa31f3e4.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/91032b2d-68ab-471d-8e4e-3486f95405fa.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/9ffe019e-1ecf-4327-b3d9-3de120218914.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/de9d379a-4008-458b-88f5-125b78cbf1de.astc",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/e6c79be3-054f-488f-a2bc-4334f7c16057.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/cd6b82a8-2408-435b-a0c6-40d78ebf8219.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/3ca71ec8-fa5b-43de-a1a1-11c92bc904b1.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/f874faf8-8e2c-4560-a9a3-c422b7038a32.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/2f942805-2261-4fff-9c42-19339ce182e2.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/bc5101e8-c77f-4c98-b70a-df58cfa22bca.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/599926e8-61a6-495b-a055-b95a370cecba.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/ed4e0831-480e-4c80-87c0-d3c65027521e.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/a7552cbd-404a-4b73-ba57-1ad477a15bbc.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/189ca85e-cf3a-40dc-9ea8-094197095cbe.astc",
+      "encoding": "",
+      "requestBytes": 268
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/433d3525-ef34-449d-a3d3-70bf26f02e1b.bin",
+      "encoding": "",
+      "requestBytes": 267
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/44049d52-d40d-4912-b634-f567b56d362c.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/4fe4a256-eac8-49b0-b0d7-14a99644fdbf.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/b4d15536-caa4-4842-b908-1d70d89be543.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/396db03d-805e-4a67-b3a3-599c05bd496a.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/456fad09-693c-4d53-ace7-8f6a6c991944.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/5788c2f6-0cd9-40b6-a2a9-61b664adead6.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/a1cc36b2-ba10-46aa-bfb4-c4d1684eedf4.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/4ae87b68-3112-4cc1-93e5-1d20acc80385.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/a59a3496-d7a0-4267-86b7-dbadf8f14443.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/b47c90bf-84b0-441d-a834-dfae14049e7a.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/2631c441-d4ff-4694-9c70-a1ec2649cbbc.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/caf06494-0b9b-46da-b450-3ec18be39728.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/d93cab49-9557-4ba0-90e4-05a983767652.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/a2f8696c-11ac-4129-9e25-c5bb81f46f53.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/bf09295f-4f65-40d7-a28b-88994a6b4eab.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/fa2c96ca-3332-4e6f-8b05-544ddb145bf5.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/24e85b72-1287-4c25-965f-618fbcbf74a7.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/de9d379a-4008-458b-88f5-125b78cbf1de.astc",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/e6c79be3-054f-488f-a2bc-4334f7c16057.bin",
+      "requestBytes": 247
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/cd6b82a8-2408-435b-a0c6-40d78ebf8219.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/3ca71ec8-fa5b-43de-a1a1-11c92bc904b1.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/f874faf8-8e2c-4560-a9a3-c422b7038a32.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/2f942805-2261-4fff-9c42-19339ce182e2.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/bc5101e8-c77f-4c98-b70a-df58cfa22bca.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/599926e8-61a6-495b-a055-b95a370cecba.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/ed4e0831-480e-4c80-87c0-d3c65027521e.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "readFile",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/a7552cbd-404a-4b73-ba57-1ad477a15bbc.json",
+      "encoding": "utf8",
+      "requestBytes": 272
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/ec8c0c34-ef52-411d-9bdf-0c8053a1108b.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/90f442f2-9150-4a3f-b125-a8d4c6552d10.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/f54b8d14-62f0-4665-991f-e52e855e0621.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/fb22b761-8b46-4b89-9327-3fa3ad5fd941.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/39629775-fe4f-4125-a8a6-9aa29b191f6c.json",
+      "requestBytes": 248
+    },
+    {
+      "status": 200,
+      "operation": "access",
+      "path": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/0eb5d2b1-27b7-4866-a26e-699a58c1602f.json",
+      "requestBytes": 248
+    }
+  ],
+  "failedRequests": [
+    {
+      "url": "http://wxa-2f356bc539f445248b0a26898e8a9bc7.localhost:46327/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/proxy/https/api.datanexus.qq.com/data-nexus-config/v1/sdk/config/get",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/679f0852-450d-4a68-bf7d-5c7fb3510aba.mp3",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "traffic": [
+    {
+      "status": 200,
+      "scope": "HTTP",
+      "latencyMs": 3572,
+      "url": "https/api.datanexus.qq.com/data-nexus-trace/log"
+    },
+    {
+      "status": 502,
+      "scope": "HTTP",
+      "latencyMs": 9989,
+      "url": "https/api.datanexus.qq.com/data-nexus-config/v1/sdk/config/get"
+    },
+    {
+      "status": 200,
+      "scope": "HTTP",
+      "latencyMs": 968,
+      "url": "https/logclient-xddq.hdnd01.com/log/clientCollect"
+    },
+    {
+      "status": 200,
+      "scope": "HTTP",
+      "latencyMs": 1125,
+      "url": "https/datain.shangxuannet.com/api/v1/gn/sqw/app_event_analytics"
+    },
+    {
+      "status": 200,
+      "scope": "HTTP",
+      "latencyMs": 1032,
+      "url": "https/logclient-xddq.hdnd01.com/log/clientCollect"
+    },
+    {
+      "status": 200,
+      "scope": "HTTP",
+      "latencyMs": 1119,
+      "url": "https/datain.shangxuannet.com/api/v1/gn/sqw/app_event_analytics"
+    },
+    {
+      "status": 200,
+      "scope": "HTTP",
+      "latencyMs": 1115,
+      "url": "https/logclient-xddq.hdnd01.com/log/clientCollect"
+    },
+    {
+      "status": 200,
+      "scope": "HTTP",
+      "latencyMs": 1038,
+      "url": "https/logclient-xddq.hdnd01.com/log/clientCollect"
+    },
+    {
+      "status": 200,
+      "scope": "HTTP",
+      "latencyMs": 1009,
+      "url": "https/logclient-xddq.hdnd01.com/log/clientCollect"
+    },
+    {
+      "status": 200,
+      "scope": "HTTP",
+      "latencyMs": 926,
+      "url": "https/logclient-xddq.hdnd01.com/log/clientCollect"
+    },
+    {
+      "status": 200,
+      "scope": "HTTP",
+      "latencyMs": 887,
+      "url": "https/logclient-xddq.hdnd01.com/log/clientCollect"
+    },
+    {
+      "status": 200,
+      "scope": "HTTP",
+      "latencyMs": 956,
+      "url": "https/logclient-xddq.hdnd01.com/log/clientCollect"
+    },
+    {
+      "status": 200,
+      "scope": "设备本地文件",
+      "latencyMs": 9,
+      "url": "http/localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/679f0852-450d-4a68-bf7d-5c7fb3510aba.mp3"
+    },
+    {
+      "status": 200,
+      "scope": "设备本地文件",
+      "latencyMs": 8,
+      "url": "http/localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/679f0852-450d-4a68-bf7d-5c7fb3510aba.mp3"
+    },
+    {
+      "status": 200,
+      "scope": "HTTP",
+      "latencyMs": 951,
+      "url": "https/logclient-xddq.hdnd01.com/log/clientCollect"
+    },
+    {
+      "status": 200,
+      "scope": "HTTP",
+      "latencyMs": 924,
+      "url": "https/logclient-xddq.hdnd01.com/log/clientCollect"
+    },
+    {
+      "status": 200,
+      "scope": "设备本地文件",
+      "latencyMs": 6,
+      "url": "http/localhost:60816/__devices__/0428b577-4d5a-4a74-8808-975cb66d1793/session/<redacted>/__wxa__/tmp/6edb5ee4-588f-41bb-ace3-21a64d308a90/5006acc6-d04f-4ab2-a076-66db6e4dc0d1.jpg"
+    },
+    {
+      "status": 200,
+      "scope": "HTTP",
+      "latencyMs": 999,
+      "url": "https/gapigameh5.bgim6.com/api/v1/domain/toggle"
+    },
+    {
+      "status": 200,
+      "scope": "HTTP",
+      "latencyMs": 989,
+      "url": "https/datain.shangxuannet.com/api/v1/gn/sqw/app_event_analytics"
+    }
+  ],
+  "runtime": {
+    "phase": "failed",
+    "entryExecuted": true,
+    "draws": 10936,
+    "loaded": [
+      "__plugin__/wxaed5ace05d92b218/plugin.js",
+      "game.js",
+      "subpackages/script/game.js"
+    ],
+    "errors": [
+      "request:fail request:fail timeout"
+    ],
+    "diagnostics": [
+      "[minigamefe KeyValueReporter]: 未传入上报函数。",
+      "sq 微信获取 code fail-----> {\"errMsg\":\"login:fail 尚未配置 code API 服务地址\"}",
+      "Error: SystemError (appServiceSDKScriptError)\n{\"errMsg\":\"request:fail request:fail timeout\"}\n    at errorReport (app-runtime:///baselib/WAGame.js:1:265907)\n    at Object.<anonymous> (app-runtime:///baselib/WAGame.js:1:269434)\n    at Object.cb (app-runtime:///baselib/WAGame.js:1:205518)\n    at ee._privEmit (app-runtime:///baselib/WAGame.js:1:103595)\n    at ee.emit (app-runtime:///baselib/WAGame.js:1:103886)\n    at app-runtime:///baselib/WAGame.js:1:104668\n    at a (app-runtime:///baselib/WAGame.js:1:112062)\n    at Je (app-runtime:///baselib/WAGame.js:1:112138)\n    at Object.Ze (app-runtime:///baselib/WAGame.js:1:113006)\n    at ce (app-runtime:///baselib/WAGame.js:1:104648)"
+    ],
+    "missingApis": [
+      "showShareTimelineMenu",
+      "checkHandoffEnabled"
+    ],
+    "localStorageWritable": true
+  },
+  "storageAssignmentFailure": false,
+  "startupPassed": false
+}

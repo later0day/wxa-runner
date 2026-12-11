@@ -62,6 +62,17 @@ await withPlatformOperator(async ({ store, api, base: platformBase, token: opera
           ...(proxy ? { proxyId: proxy.id } : { direct: true }),
           networkTransport: source.networkTransport
         });
+        if (process.env.WXA_GAME_DEVICE_COPY_STATE === '1') {
+          server.store.remove('devices', device.id);
+          server.store.put('devices', { ...source, packageId: device.packageId, state: 'stopped' });
+          device.id = source.id;
+          for (const kind of ['storage', 'cookies']) {
+            const saved = store.get(kind, source.id);
+            if (saved) server.store.put(kind, saved);
+          }
+          const sourceFiles = path.join(store.directory, 'devices', source.id);
+          if (fs.existsSync(sourceFiles)) fs.cpSync(sourceFiles, path.join(root, 'devices', source.id), { recursive: true });
+        }
         token = randomBytes(32).toString('hex');
         server.store.put('sessions', { id: createHash('sha256').update(token).digest('hex'), expires: Date.now() + 180000 });
         base = await server.start();
@@ -76,9 +87,72 @@ await withPlatformOperator(async ({ store, api, base: platformBase, token: opera
       const page = await context.newPage();
       page.on('crash', () => row.crashes++);
       page.on('pageerror', e => row.pageErrors.push(String(e.message).slice(0, 1000)));
+      const observations = [];
+      if (process.env.WXA_GAME_DEVICE_TRACE_FILES === '1') {
+        row.filesystem = [];
+        row.failedRequests = [];
+        page.on('response', response => {
+          if (!/\/__wxa__\/fs\//.test(response.url()) || (row.filesystem.length >= 150 && response.status() < 400)) return;
+          const request = response.request();
+          const raw = request.postData() || '';
+          let input = {};
+          if (raw.length <= 16384)
+            try {
+              input = JSON.parse(raw);
+            } catch {}
+          const item = {
+            status: response.status(),
+            operation: input.operation,
+            path: (input.args?.filePath || input.args?.path || input.args?.dirPath)?.replace(/\/session\/[^/]+/g, '/session/<redacted>'),
+            encoding: input.args?.encoding,
+            requestBytes: raw.length
+          };
+          row.filesystem.push(item);
+          const length = Number(response.headers()['content-length'] || 0);
+          if (response.status() >= 400 || (length > 0 && length < 8192))
+            observations.push(
+              response
+                .text()
+                .then(text => {
+                  try {
+                    const value = JSON.parse(text);
+                    if (value.error)
+                      item.error = String(value.error)
+                        .replace(/\/session\/[^/\s]+/g, '/session/<redacted>')
+                        .slice(0, 1200);
+                  } catch {
+                    item.error = text.slice(0, 500);
+                  }
+                })
+                .catch(() => {})
+            );
+        });
+        page.on('requestfailed', request => {
+          if (row.failedRequests.length >= 100) return;
+          const url = new URL(request.url());
+          row.failedRequests.push({
+            url: url.origin + url.pathname.replace(/\/session\/[^/]+/g, '/session/<redacted>'),
+            error: request.failure()?.errorText
+          });
+        });
+      }
+
       await page.goto(base + preview.url, { waitUntil: 'domcontentloaded', timeout: 45000 });
       await page.waitForFunction(() => window.__wxa_game__ && window.__wxa_game__.phase !== 'loading', undefined, { timeout: 30000 });
       await page.waitForTimeout(Number(process.env.WXA_GAME_DEVICE_OBSERVE_MS || 8000));
+      await Promise.all(observations);
+      if (process.env.WXA_GAME_DEVICE_TRACE_FILES === '1')
+        row.traffic = (server?.store || store)
+          .list('traffic')
+          .filter(item => item.deviceId === source.id && item.createdAt >= row.checkedAt)
+          .map(item => ({
+            status: item.status,
+            scope: item.scope,
+            latencyMs: item.latencyMs,
+            url: String(item.url || '')
+              .split('?')[0]
+              .replace(/\/session\/[^/]+/g, '/session/<redacted>')
+          }));
       row.runtime = await page.evaluate(() => {
         const game = window.__wxa_game__;
         return {

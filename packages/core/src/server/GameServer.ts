@@ -1,4 +1,4 @@
-import { saveFileStore, restoreFileStore } from './filePersistence';
+import { saveFileStore, restoreFileStore, fileOperationWrites } from './filePersistence';
 import fs from 'fs';
 import path from 'path';
 import http from 'http';
@@ -182,7 +182,7 @@ export class GameServer {
             result = { stats: { mode: stat.mode, size: stat.size, lastAccessedTime: stat.atimeMs, lastModifiedTime: stat.mtimeMs } };
           } else throw new Error('代码包只读');
         } else result = files.execute(operation, args);
-        if (this.options.deviceSession) {
+        if (this.options.deviceSession && fileOperationWrites(operation)) {
           fs.mkdirSync(this.options.deviceSession.directory, { recursive: true });
           saveFileStore(files, this.options.deviceSession.directory, req.params.session);
         }

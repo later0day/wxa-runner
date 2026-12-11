@@ -134,6 +134,77 @@ describe.skipIf(!e2eReady)('小游戏适配器接管存储后的设备隔离', (
     expect(await a.evaluate(() => (window as any).gameStorage.read())).toEqual({ value: 'saved-A', native: 'saved-A', session: null });
     expect(await b.evaluate(() => (window as any).gameStorage.read())).toEqual({ value: 'B', native: 'B', session: 'B' });
   });
+  it('游戏重开后，旧本地文件 URL 经 wx.request、图片和资源接管读取，不连接旧端口或代理', async () => {
+    const stale = await a.evaluate(() => {
+      const file = wx.env.USER_DATA_PATH + '/persisted.json';
+      wx.getFileSystemManager().writeFileSync(file, JSON.stringify({ fixture: 'cached-A' }), 'utf8');
+      const image = wx.env.USER_DATA_PATH + '/persisted.svg';
+      wx.getFileSystemManager().writeFileSync(
+        image,
+        '<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8"><rect width="8" height="8" fill="red"/></svg>',
+        'utf8'
+      );
+      return { file, image };
+    });
+    const request = async (page: Page, url: string) =>
+      page.evaluate(
+        url =>
+          new Promise(resolve =>
+            wx.request({ url, success: r => resolve({ status: r.statusCode, data: r.data }), fail: e => resolve({ error: e.errMsg }) })
+          ),
+        url
+      );
+    // This URL is deliberately an unreachable old public port, as in persisted Cocos cacheList entries.
+    const oldPort = (url: string) => url.replace(new URL(url).origin, 'http://localhost:1');
+    await stop(first.id, a);
+    a = await open(first.id);
+    expect(await request(a, oldPort(stale.file))).toEqual({ status: 200, data: { fixture: 'cached-A' } });
+    const imageLoaded = await a.evaluate(
+      url =>
+        new Promise(resolve => {
+          const image = wx.createImage();
+          image.onload = () => resolve(image.width === 8);
+          image.onerror = () => resolve(false);
+          image.src = url;
+        }),
+      oldPort(stale.image)
+    );
+    expect(imageLoaded).toBe(true);
+    const resource = await a.evaluate(async url => {
+      const response = await fetch(location.pathname.replace(/\/$/, '') + '/__platform__/resource?url=' + encodeURIComponent(url));
+      return { status: response.status, body: await response.json() };
+    }, oldPort(stale.file));
+    expect(resource).toEqual({ status: 200, body: { fixture: 'cached-A' } });
+    // Same file/session belonging to A must still be denied when requested from B.
+    expect(await request(b, oldPort(stale.file))).toMatchObject({ error: expect.any(String) });
+    expect(
+      server.store
+        .list('traffic')
+        .filter(t => t.deviceId === first.id && t.scope === '设备本地文件')
+        .every(t => t.proxyId === null)
+    ).toBe(true);
+  });
+  it('只读文件操作不重写缓存，写入仍立即保存', async () => {
+    const directory = path.join(root, 'devices', first.id);
+    const snapshot = path.join(directory, first.fileSession + '.json');
+    const oldTime = new Date('2020-01-01T00:00:00Z');
+    fs.utimesSync(snapshot, oldTime, oldTime);
+    const file = await a.evaluate(async () => {
+      const wx = (window as any).wx;
+      const files = wx.getFileSystemManager();
+      const file = wx.env.USER_DATA_PATH + '/persisted.json';
+      files.statSync(file);
+      files.readdirSync(wx.env.USER_DATA_PATH);
+      await new Promise((resolve, reject) => files.readFile({ filePath: file, encoding: 'utf8', success: resolve, fail: reject }));
+      return file;
+    });
+    expect(fs.statSync(snapshot).mtimeMs).toBe(oldTime.getTime());
+    await a.evaluate(file => (window as any).wx.getFileSystemManager().appendFileSync(file, '\n', 'utf8'), file);
+    expect(fs.statSync(snapshot).mtimeMs).toBeGreaterThan(oldTime.getTime());
+    const rows = JSON.parse(fs.readFileSync(snapshot, 'utf8'));
+    const saved = rows.find(([name]: [string]) => name.endsWith('/persisted.json'));
+    expect(Buffer.from(saved[1].data, 'base64').toString()).toBe('{"fixture":"cached-A"}\n');
+  });
   it('服务重启和新浏览器上下文后，两台设备仍各自恢复数据', async () => {
     await stop(first.id, a);
     await stop(second.id, b);

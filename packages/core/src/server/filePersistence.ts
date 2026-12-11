@@ -1,6 +1,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { FileStore } from './FileStore';
+/** Read-only operations must not serialize and rewrite the entire device cache. */
+export function fileOperationWrites(operation: string) {
+  return !['readFile', 'readCompressedFile', 'stat', 'access', 'readdir', 'getFileInfo'].includes(operation);
+}
 /** Acknowledged file changes survive runner shutdown; binary payloads stay compact. */
 export function saveFileStore(files: FileStore, directory: string, session: string) {
   fs.mkdirSync(directory, { recursive: true });

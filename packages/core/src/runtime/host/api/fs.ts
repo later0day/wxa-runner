@@ -9,11 +9,17 @@ import { fileSession } from '../../fileSession';
 
 type FileRequest = (operation: string, args: Record<string, any>, sync: boolean) => Record<string, any> | Promise<Record<string, any>>;
 
-function requestFile(operation: string, args: Record<string, any>, sync: boolean, NativeXHR: typeof XMLHttpRequest) {
+function requestFile(
+  operation: string,
+  args: Record<string, any>,
+  sync: boolean,
+  NativeXHR: typeof XMLHttpRequest,
+  nativeFetch: typeof fetch
+) {
   const url = appUrl('/__wxa__/fs/') + fileSession();
   const body = JSON.stringify({ operation, args });
   if (!sync)
-    return fetch(url, {
+    return nativeFetch(url, {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
       body
@@ -30,7 +36,16 @@ function requestFile(operation: string, args: Record<string, any>, sync: boolean
  * @throws 文件操作失败，或请求被拒绝
  */
 function fileResult(status: number, text: string): Record<string, any> {
-  if (status !== 200) throw new Error(`filesystem HTTP ${status}`);
+  if (status !== 200) {
+    let detail = '';
+    try {
+      const value = JSON.parse(text);
+      if (typeof value.error === 'string') detail = ': ' + value.error.slice(0, 500);
+    } catch {
+      /* HTML/parser errors must not dump a server page into business logs. */
+    }
+    throw new Error(`filesystem HTTP ${status}${detail}`);
+  }
   const { result, error } = JSON.parse(text);
   if (error) throw new Error(error);
   return result;
@@ -40,7 +55,8 @@ export function createFileSystemApis(customRequest?: FileRequest): Record<string
   // Engine adapters replace global XMLHttpRequest after boot. File RPCs must keep
   // using the browser constructor, including synchronous reads during Unity init.
   const NativeXHR = globalThis.XMLHttpRequest;
-  const request: FileRequest = customRequest || ((operation, args, sync) => requestFile(operation, args, sync, NativeXHR));
+  const nativeFetch = globalThis.fetch.bind(globalThis);
+  const request: FileRequest = customRequest || ((operation, args, sync) => requestFile(operation, args, sync, NativeXHR, nativeFetch));
   const apis: Record<string, ApiHandler> = {};
   for (const operation of [
     'access',
@@ -97,7 +113,7 @@ export function createFileSystemApis(customRequest?: FileRequest): Record<string
   apis.readFile = (args, context) =>
     /^[a-z]+:\/\//i.test(String(args.filePath)) || /^\/__wxa__\/(tmp|usr)\//.test(String(args.filePath).slice(appBasePath().length))
       ? readUserFile(args, context)
-      : readPackageFile(args.filePath, args.encoding).then(
+      : readPackageFile(args.filePath, args.encoding, nativeFetch).then(
           data => ok(context.api, { data }),
           error => fail(context.api, error.message)
         );
@@ -111,7 +127,7 @@ export function createFileSystemApis(customRequest?: FileRequest): Record<string
  * @param encoding 不指定时得到 ArrayBuffer
  * @throws 文件不存在，或 encoding 不是 utf8
  */
-async function readPackageFile(filePath: string, encoding: unknown): Promise<string | ArrayBuffer> {
+async function readPackageFile(filePath: string, encoding: unknown, nativeFetch: typeof fetch): Promise<string | ArrayBuffer> {
   if (encoding && encoding !== 'utf8' && encoding !== 'utf-8') {
     throw new Error(`读取代码包里的文件只支持 utf8 编码，或不指定编码得到 ArrayBuffer，不支持 ${encoding}`);
   }
@@ -121,7 +137,7 @@ async function readPackageFile(filePath: string, encoding: unknown): Promise<str
     if (part === '..') parts.pop();
     else if (part && part !== '.') parts.push(part);
   }
-  const response = await fetch(appUrl('/' + parts.map(encodeURIComponent).join('/')));
+  const response = await nativeFetch(appUrl('/' + parts.map(encodeURIComponent).join('/')));
   if (!response.ok) throw new Error(`no such file or directory, open ${diagnosticResourcePath(filePath)}`);
   return encoding ? response.text() : response.arrayBuffer();
 }

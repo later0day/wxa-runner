@@ -1,4 +1,4 @@
-import { saveFileStore, restoreFileStore } from './filePersistence';
+import { saveFileStore, restoreFileStore, fileOperationWrites } from './filePersistence';
 /**
  * 开发服务器
  *
@@ -476,7 +476,7 @@ export class DevServer {
           return;
         }
         const result = files.execute(req.body.operation, req.body.args || {});
-        if (this.options.deviceSession) {
+        if (this.options.deviceSession && fileOperationWrites(req.body.operation)) {
           fs.mkdirSync(this.options.deviceSession.directory, { recursive: true });
           saveFileStore(files, this.options.deviceSession.directory, req.params.session);
         }

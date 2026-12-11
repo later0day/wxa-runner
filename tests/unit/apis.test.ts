@@ -342,6 +342,26 @@ describe('文件系统', () => {
       expect(fetchMock).toHaveBeenCalledWith('/__wxa__/fs/session-1', expect.objectContaining({ method: 'POST' }));
     });
 
+    it('HTTP 400 保留结构化服务端原因，不只返回状态码', async () => {
+      respond(JSON.stringify({ error: '无效文件请求' }), 400);
+      expect((await call(createFileSystemApis(), 'access', { path: 'http://usr/a' })).errMsg).toBe(
+        'access:fail filesystem HTTP 400: 无效文件请求'
+      );
+    });
+    it('异步文件 RPC 和包文件读取使用启动时捕获的 fetch，避免适配器替换后递归走 wx.request', async () => {
+      const native = respond(JSON.stringify({ result: { data: 'file-content' } }));
+      const files = createFileSystemApis();
+      const adapter = vi.fn(() => {
+        throw Error('game fetch adapter must not handle filesystem RPC');
+      });
+      vi.stubGlobal('fetch', adapter);
+      expect(await call(files, 'fs_readFile', { filePath: 'http://usr/a', encoding: 'utf8' })).toMatchObject({
+        errMsg: 'fs_readFile:ok',
+        data: 'file-content'
+      });
+      expect(native).toHaveBeenCalledOnce();
+      expect(adapter).not.toHaveBeenCalled();
+    });
     it('请求被拒绝（如请求体超过上限）时响应不是 JSON，报状态码', async () => {
       respond('<!DOCTYPE html><title>PayloadTooLargeError</title>', 413);
       expect((await call(createFileSystemApis(), 'writeFile', { filePath: 'http://usr/a', data: 'x' })).errMsg).toBe('writeFile:fail filesystem HTTP 413');

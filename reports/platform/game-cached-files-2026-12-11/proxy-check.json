@@ -1,0 +1,12 @@
+[
+  {
+    "host": "api.ipify.org",
+    "error": "Socks5 proxy rejected connection - ConnectionRefused",
+    "latencyMs": 453
+  },
+  {
+    "host": "api.datanexus.qq.com",
+    "error": "The operation was aborted",
+    "latencyMs": 12001
+  }
+]
