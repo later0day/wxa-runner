@@ -92,7 +92,7 @@ node scripts/verify-device-capabilities.mjs phone-report.json logs/phone-verific
 
 ### 身份与原生凭据
 
-- code API：记录对应 wxid+appid、取码时间、单次使用/过期失败处理，核对 code 在真实目标业务中兑换成功。当前用户尚未接入此 API，不自动判通过。
+- code API：记录对应 wxid+appid（仅 appid 模式由 code 服务分配账号）、取码时间、单次使用/过期失败处理，核对 code 在真实目标业务中兑换成功。2026-12-11 已接入实际服务并在京东、拼多多、美团、小象、寻道大千的官方 SDK 验证取码；业务后台会话兑换、身份及其他原生授权不随取码成功自动判通过。
 - 微信会话：checkSession 只是微信会话检查，不能证明业务登录；expired 必须保留为过期。
 - 业务身份：目标应用的当前用户接口返回期望账号，重开恢复后仍一致；另一台相同 appid 设备不能读到该身份。仅 getUserProfile 成功不能代替这些证据。
 - 原生风控/安全能力：来自真实受支持客户端或已授权服务，并由原消费路径/服务端验证。没有经核实的契约就保留 BLOCKED，不能用随机字符串模拟。

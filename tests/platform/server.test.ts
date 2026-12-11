@@ -96,6 +96,36 @@ afterEach(async () => {
   fs.rmSync(project, { recursive: true, force: true });
 });
 describe('platform management', () => {
+  it('stores appid-only code configuration encrypted and hides Authorization in settings responses', async () => {
+    const codeApi = {
+      url: 'https://127.0.0.1:5002/code',
+      method: 'GET',
+      timeoutMs: 70000,
+      requireWxid: false,
+      allowInsecureTls: true,
+      headers: { Authorization: 'Bearer fixture-server-secret' }
+    };
+    const saved = await call('settings', 'PUT', { codeApi });
+    expect(saved.status).toBe(200);
+    const settings = (await call('settings')).data;
+    expect(settings.codeApi).toMatchObject({
+      url: codeApi.url,
+      method: 'GET',
+      timeoutMs: 70000,
+      requireWxid: false,
+      allowInsecureTls: true,
+      hasHeaders: true
+    });
+    expect(JSON.stringify(settings)).not.toContain('fixture-server-secret');
+    expect(settings).not.toHaveProperty('codeApiEncrypted');
+    expect(server.settings().codeApiEncrypted).not.toContain('fixture-server-secret');
+    expect((await call('settings', 'PUT', { codeApi: { timeoutMs: 120001 } })).status).toBe(400);
+    expect((await call('settings', 'PUT', { codeApi: { allowInsecureTls: 'true' } })).status).toBe(400);
+    // UI saves a masked public URL and omits secret headers; the stored secret is retained.
+    expect((await call('settings', 'PUT', { codeApi: { ...settings.codeApi, codePath: 'code' } })).status).toBe(200);
+    const stored = JSON.parse(server.store.decrypt(server.settings().codeApiEncrypted));
+    expect(stored.headers.Authorization).toBe('Bearer fixture-server-secret');
+  });
   it('authenticates the independent heartbeat socket by admin, origin, live lease and claimed controller', async () => {
     const d = await device();
     const started = (await call('devices/' + d.id + '/start', 'POST', { owner: 'heartbeat-owner' })).data;

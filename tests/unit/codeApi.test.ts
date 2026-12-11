@@ -1,12 +1,17 @@
 import express from 'express';
 import http from 'http';
+import https from 'node:https';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { AddressInfo } from 'net';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { codeApiRouter, CodeApiOptions } from '../../packages/core/src/server/codeApi';
 
 describe('统一 code API 服务适配', () => {
   const servers: http.Server[] = [];
-  let provider: string;
+  let provider: string, secureProvider: string, certificateRoot: string;
   const calls: { url: string; method?: string; authorization?: string; body: string }[] = [];
   const listen = async (server: http.Server) => {
     servers.push(server);
@@ -26,6 +31,10 @@ describe('统一 code API 服务适配', () => {
         req.on('end', () => {
           calls.push({ url: req.url!, method: req.method, authorization: req.headers.authorization, body });
           if (req.url?.startsWith('/slow')) return;
+          if (req.url?.startsWith('/redirect')) {
+            res.writeHead(302, { location: provider + '/must-not-receive-auth' }).end();
+            return;
+          }
           res.setHeader('Content-Type', 'application/json');
           if (req.url?.startsWith('/http-error')) {
             res.writeHead(403).end('{"secret":"provider-secret"}');
@@ -35,10 +44,56 @@ describe('统一 code API 服务适配', () => {
             res.end('{"code":403,"secret":"provider-secret"}');
             return;
           }
+          if (req.url?.startsWith('/wmpf')) {
+            const url = new URL(req.url, provider);
+            res.end(
+              JSON.stringify({
+                code: 'fixture-appid-only',
+                appid: url.pathname.endsWith('/mismatch') ? 'wxffffffffffffffff' : url.searchParams.get('appid'),
+                status: url.pathname.endsWith('/pending') ? 'pending' : 'done'
+              })
+            );
+            return;
+          }
           res.end('{"result":{"loginCode":"fixture-only"}}');
         });
       })
     );
+    certificateRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'wxa-code-api-tls-'));
+    execFileSync(
+      'openssl',
+      [
+        'req',
+        '-x509',
+        '-newkey',
+        'rsa:2048',
+        '-nodes',
+        '-keyout',
+        certificateRoot + '/key.pem',
+        '-out',
+        certificateRoot + '/cert.pem',
+        '-subj',
+        '/CN=localhost',
+        '-days',
+        '1'
+      ],
+      { stdio: 'ignore' }
+    );
+    secureProvider = (
+      await listen(
+        https.createServer(
+          { key: fs.readFileSync(certificateRoot + '/key.pem'), cert: fs.readFileSync(certificateRoot + '/cert.pem') },
+          (req, res) => {
+            calls.push({ url: req.url!, method: req.method, authorization: req.headers.authorization, body: '' });
+            if (req.url?.startsWith('/redirect')) return res.writeHead(302, { location: provider + '/must-not-receive-auth' }).end();
+            res.setHeader('content-type', 'application/json');
+            res.end(
+              JSON.stringify({ code: 'fixture-tls-code', appid: new URL(req.url!, provider).searchParams.get('appid'), status: 'done' })
+            );
+          }
+        )
+      )
+    ).replace('http:', 'https:');
   });
   afterAll(async () => {
     await Promise.all(
@@ -50,6 +105,7 @@ describe('统一 code API 服务适配', () => {
           })
       )
     );
+    fs.rmSync(certificateRoot, { recursive: true, force: true });
   });
   const request = (url: string, data: any = {}) =>
     fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
@@ -91,5 +147,53 @@ describe('统一 code API 服务适配', () => {
     expect(response.status).toBe(503);
     expect(await response.json()).toEqual({ error: '尚未配置 code API 服务地址' });
     expect(calls.length).toBe(count);
+  });
+  it('仅 appid 模式允许空 wxid，覆盖上游 URL 的 appid，每次重新调用，不透出凭据或任务信息', async () => {
+    const url = await router({
+      url: provider + '/wmpf?appid=wxffffffffffffffff&wxid=old',
+      method: 'GET',
+      requireWxid: false,
+      lockedWxid: true,
+      headers: { Authorization: 'server-only' }
+    });
+    const before = calls.length;
+    for (let i = 0; i < 2; i++) {
+      const response = await request(url, { appid: 'wxffffffffffffffff', wxid: 'injected' });
+      expect(await response.json()).toEqual({ code: 'fixture-appid-only' });
+      const call = calls.at(-1)!;
+      expect(Object.fromEntries(new URL(call.url, provider).searchParams)).toEqual({ appid: 'wx0000000000000001' });
+      expect(call.authorization).toBe('server-only');
+    }
+    expect(calls.length).toBe(before + 2);
+  });
+  it('默认仍要求 wxid，不调用上游', async () => {
+    const url = await router({ url: provider + '/wmpf', method: 'GET' });
+    const count = calls.length;
+    expect((await request(url)).status).toBe(503);
+    expect(calls.length).toBe(count);
+  });
+  it.each(['/wmpf/mismatch', '/wmpf/pending'])('拒绝错 appid 或未完成的任务：%s', async endpoint => {
+    const url = await router({ url: provider + endpoint, method: 'GET', requireWxid: false });
+    expect((await request(url)).status).toBe(502);
+  });
+  it('默认校验证书；仅显式配置的 code 服务接受未受信任证书，不改变全局验证', async () => {
+    const options: CodeApiOptions = { url: secureProvider + '/code', method: 'GET', requireWxid: false };
+    expect((await request(await router(options))).status).toBe(502);
+    const response = await request(await router({ ...options, allowInsecureTls: true }));
+    expect(await response.json()).toEqual({ code: 'fixture-tls-code' });
+    expect((await request(await router(options))).status).toBe(502);
+  });
+  it.each([false, true])('拒绝上游重定向，鉴权不发到跳转目标；自签名兼容=%s', async insecure => {
+    const url = await router({
+      url: (insecure ? secureProvider : provider) + '/redirect',
+      method: 'GET',
+      requireWxid: false,
+      allowInsecureTls: insecure,
+      headers: { Authorization: 'server-only' }
+    });
+    const before = calls.length;
+    expect((await request(url)).status).toBe(502);
+    expect(calls.length).toBe(before + 1);
+    expect(calls.at(-1)!.url).toContain('/redirect');
   });
 });

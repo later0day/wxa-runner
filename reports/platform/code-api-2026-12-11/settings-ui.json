@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-12-11T08:06:19.963Z",
+  "method": "GET",
+  "mode": "appid",
+  "timeout": 70000,
+  "tls": "insecure",
+  "headersBlank": true,
+  "credentialLeakage": false
+}

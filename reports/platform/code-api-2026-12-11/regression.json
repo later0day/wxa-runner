@@ -1,0 +1,449 @@
+{
+  "success": true,
+  "total": 101,
+  "passed": 101,
+  "failed": 0,
+  "pending": 0,
+  "files": [
+    {
+      "name": "tests/e2e/catalog.test.ts",
+      "status": "passed",
+      "assertions": [
+        {
+          "name": " 业务快切：应用路径隔离和统一 code API 点击业务切换和切回；数据按 appid 隔离，旧标签不串包",
+          "status": "passed"
+        },
+        {
+          "name": " 业务快切：应用路径隔离和统一 code API 两个应用的 wx.login 都走 code API，appid 固定绑定当前业务，每次获取新 code",
+          "status": "passed"
+        },
+        {
+          "name": " 业务快切：应用路径隔离和统一 code API 有命名空间时用户文件、包内文件和 Worker 仍可用",
+          "status": "passed"
+        },
+        {
+          "name": " 业务快切：应用路径隔离和统一 code API 未知业务不能启动，缺少 wxid 时明确失败",
+          "status": "passed"
+        },
+        {
+          "name": " 业务快切：应用路径隔离和统一 code API 启动脚本下载失败时工作台显示具体错误，刷新后可以重试",
+          "status": "passed"
+        },
+        {
+          "name": " 业务快切：应用路径隔离和统一 code API 指定页没有内容时保留空白提示，不按历史报告认定首屏正常",
+          "status": "passed"
+        },
+        {
+          "name": " 业务快切：应用路径隔离和统一 code API 转发运行器 JS 时提供 gzip；禁用 gzip 时保留原文",
+          "status": "passed"
+        },
+        {
+          "name": " 业务快切：应用路径隔离和统一 code API 扩展页面、内嵌预览和 WebSocket 都保持在当前业务；流量面板可打开",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "name": "tests/e2e/game.test.ts",
+      "status": "passed",
+      "assertions": [
+        {
+          "name": " 小游戏：官方 WAGame、真实 Canvas、分包和 code API 导入的小游戏以 release 环境运行，未声明的展示版本保持未知",
+          "status": "passed"
+        },
+        {
+          "name": " 小游戏：官方 WAGame、真实 Canvas、分包和 code API 官方 SDK 启动并画出红色像素，不用 App/Page 伪装",
+          "status": "passed"
+        },
+        {
+          "name": " 小游戏：官方 WAGame、真实 Canvas、分包和 code API console.error 诊断保留显示，未抛异常时不误标游戏入口失败",
+          "status": "passed"
+        },
+        {
+          "name": " 小游戏：官方 WAGame、真实 Canvas、分包和 code API 浏览器指针映射到游戏逻辑尺寸，保留画布留白后的坐标",
+          "status": "passed"
+        },
+        {
+          "name": " 小游戏：官方 WAGame、真实 Canvas、分包和 code API 插件收到调用方的 customEnv，隔离环境并保留 SDK 缓存",
+          "status": "passed"
+        },
+        {
+          "name": " 小游戏：官方 WAGame、真实 Canvas、分包和 code API 下载的同源临时图片可被真实 Image 解码",
+          "status": "passed"
+        },
+        {
+          "name": " 小游戏：官方 WAGame、真实 Canvas、分包和 code API 冷加载、重复加载和单文件分包由 SDK 执行一次",
+          "status": "passed"
+        },
+        {
+          "name": " 小游戏：官方 WAGame、真实 Canvas、分包和 code API 无效包和执行异常明确失败，失败入口不加入已加载集合",
+          "status": "passed"
+        },
+        {
+          "name": " 小游戏：官方 WAGame、真实 Canvas、分包和 code API 本地 WASM 和 Brotli WASM 使用真实浏览器编译器",
+          "status": "passed"
+        },
+        {
+          "name": " 小游戏：官方 WAGame、真实 Canvas、分包和 code API 下载文件得到可读写的真实临时地址，失败不伪装成功",
+          "status": "passed"
+        },
+        {
+          "name": " 小游戏：官方 WAGame、真实 Canvas、分包和 code API 引擎接管 DOM 后网络流量仍记录真实请求和响应",
+          "status": "passed"
+        },
+        {
+          "name": " 小游戏：官方 WAGame、真实 Canvas、分包和 code API 文件持久读写、包内资源读取；登录经统一 code API 绑定当前 appid",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "name": "tests/e2e/platform.test.ts",
+      "status": "passed",
+      "assertions": [
+        {
+          "name": " six-section platform browser acceptance runs real UI operations in all six sections and creates a stopped device",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance isolates same-app storage, files, SDK global storage, cookies, workers, wxid and UA",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance saves before stop and survives reopening in a new browser context",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance rejects an occupied preview, permits explicit takeover, and stops business execution after closing preview",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance routes browser images, CSS, fonts, HTTP/HTTPS, upload bodies and media Range through each device proxy",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance recovers confirmed state after a renderer crash and heartbeat expiry, then a server restart",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance finishes CSV, package, proxy, settings and device maintenance using the UI",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance keeps a live preview lease while synchronous business JS blocks the main thread beyond the disconnect timeout",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance keeps the control lease when all six browser HTTP connections are occupied by long business requests",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance confirms storage and closes preview while all business HTTP slots are still occupied",
+          "status": "passed"
+        },
+        {
+          "name": " six-section platform browser acceptance imports captured JSON through the UI, explicitly binds it, and reads it through the actual SDK",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "name": "tests/platform/server.test.ts",
+      "status": "passed",
+      "assertions": [
+        {
+          "name": " platform management stores appid-only code configuration encrypted and hides Authorization in settings responses",
+          "status": "passed"
+        },
+        {
+          "name": " platform management authenticates the independent heartbeat socket by admin, origin, live lease and claimed controller",
+          "status": "passed"
+        },
+        {
+          "name": " platform management keeps public reference provenance through CRUD and copy without marking it as a device capture",
+          "status": "passed"
+        },
+        {
+          "name": " platform management persists explicitly selected environment simulation per device and refuses proxy location on direct devices",
+          "status": "passed"
+        },
+        {
+          "name": " platform management protects snapshot ingestion, validates before writing and binds only explicitly selected stopped devices",
+          "status": "passed"
+        },
+        {
+          "name": " platform management previews CSV duplicates against saved templates and retains source metadata",
+          "status": "passed"
+        },
+        {
+          "name": " platform management protects management and preview entry, rejects CSRF, keeps directory honest",
+          "status": "passed"
+        },
+        {
+          "name": " platform management copies fingerprint snapshots, fixes appid and requires explicit direct connection",
+          "status": "passed"
+        },
+        {
+          "name": " platform management leases previews, locks running edits, scopes app info and rejects stale control",
+          "status": "passed"
+        },
+        {
+          "name": " platform management returns usable public-origin temporary files and rejects another device file session",
+          "status": "passed"
+        },
+        {
+          "name": " platform management closes an open inspector WebSocket before waiting for HTTP shutdown",
+          "status": "passed"
+        },
+        {
+          "name": " platform management backs up before upgrade/reset and restores across server restart",
+          "status": "passed"
+        },
+        {
+          "name": " platform management imports a source project, deduplicates hashes, reports conflicts and leaves failures out of package repository",
+          "status": "passed"
+        },
+        {
+          "name": " platform management keeps proxy credentials server-side and records failed checks without claiming success",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "name": "tests/unit/apis.test.ts",
+      "status": "passed",
+      "assertions": [
+        {
+          "name": " 系统信息 getSystemInfo 合并设备、窗口和基础库信息",
+          "status": "passed"
+        },
+        {
+          "name": " 系统信息 带 type 参数时只返回对应部分（基础库的 getWindowInfo 等走这条路）",
+          "status": "passed"
+        },
+        {
+          "name": " 系统信息 刘海屏的安全区扣除状态栏和底部 Home Indicator",
+          "status": "passed"
+        },
+        {
+          "name": " 系统信息 胶囊按钮位置按状态栏高度计算",
+          "status": "passed"
+        },
+        {
+          "name": " 界面 API showLoading 是不会自动消失的 loading toast",
+          "status": "passed"
+        },
+        {
+          "name": " 界面 API showModal 等待用户选择后返回结果",
+          "status": "passed"
+        },
+        {
+          "name": " 界面 API 取消 actionSheet 返回 fail cancel",
+          "status": "passed"
+        },
+        {
+          "name": " 界面 API 导航栏颜色：frontColor 换算为文字样式",
+          "status": "passed"
+        },
+        {
+          "name": " 界面 API hideTabBar / showTabBar 切换原生 tabBar 的显隐",
+          "status": "passed"
+        },
+        {
+          "name": " 界面 API 基础库转来的 setTabBarBadge 按 type 设置徽标、红点或清除",
+          "status": "passed"
+        },
+        {
+          "name": " 界面 API tabBar 项 index 越界时 fail",
+          "status": "passed"
+        },
+        {
+          "name": " 网络 API 同步返回 requestTaskId，随后依次推送 headersReceived 和 success",
+          "status": "passed"
+        },
+        {
+          "name": " 网络 API GET 请求不带请求体",
+          "status": "passed"
+        },
+        {
+          "name": " 网络 API 代理报错或地址非法时推送 fail",
+          "status": "passed"
+        },
+        {
+          "name": " 网络 API abort 后推送 request:fail abort",
+          "status": "passed"
+        },
+        {
+          "name": " 网络 API 基础库自己的网络请求（数据上报等）不发往网络、不记入请求记录，直接失败",
+          "status": "passed"
+        },
+        {
+          "name": " 网络 API 插件里的 wx.request 经代理发出、记入请求记录：基础库同样标了 __skipDomainCheck__，但带着插件签名",
+          "status": "passed"
+        },
+        {
+          "name": " 网络 API 基础库为 InnerAudioContext 下载音频的内部请求经代理发出，success 的 data 是 ArrayBuffer，不记入请求记录",
+          "status": "passed"
+        },
+        {
+          "name": " 网络 API 小程序按 responseType: arraybuffer 请求时，拿到服务器返回的原始字节，不按文本解码",
+          "status": "passed"
+        },
+        {
+          "name": " 网络 API WebSocket 收到的二进制消息以 ArrayBuffer 交给小程序，文本消息仍是字符串",
+          "status": "passed"
+        },
+        {
+          "name": " 网络 API downloadFile 把下载的文件存成开发服务器上的临时文件，返回它的地址",
+          "status": "passed"
+        },
+        {
+          "name": " 文件系统 文件系统 API 与基础库的调用格式一致",
+          "status": "passed"
+        },
+        {
+          "name": " 文件系统 经开发服务器读写 异步接口按会话请求，文件不存在等失败从响应体的 error 取原因",
+          "status": "passed"
+        },
+        {
+          "name": " 文件系统 经开发服务器读写 HTTP 400 保留结构化服务端原因，不只返回状态码",
+          "status": "passed"
+        },
+        {
+          "name": " 文件系统 经开发服务器读写 异步文件 RPC 和包文件读取使用启动时捕获的 fetch，避免适配器替换后递归走 wx.request",
+          "status": "passed"
+        },
+        {
+          "name": " 文件系统 经开发服务器读写 请求被拒绝（如请求体超过上限）时响应不是 JSON，报状态码",
+          "status": "passed"
+        },
+        {
+          "name": " 其它 API 不校验业务域名：基础库不论从哪个原生接口拉业务域名列表都明确失败，拉别的照常成功",
+          "status": "passed"
+        },
+        {
+          "name": " 其它 API 基础库做隐私检查时拿到「不用弹窗、没有未授权的接口」，业务调用的接口照常执行",
+          "status": "passed"
+        },
+        {
+          "name": " 其它 API 没开 --devtools-login 时，服务市场调用明确失败并提示加 --devtools-login",
+          "status": "passed"
+        },
+        {
+          "name": " 其它 API 开放接口返回可预测的模拟数据，支付明确失败",
+          "status": "passed"
+        },
+        {
+          "name": " 读取代码包里的文件 readFile 不指定编码时得到 ArrayBuffer，指定 utf8 时得到文本，路径可以不以 / 开头",
+          "status": "passed"
+        },
+        {
+          "name": " 读取代码包里的文件 代码包里没有的文件、不支持的编码，readFile 失败",
+          "status": "passed"
+        },
+        {
+          "name": " 读取代码包里的文件 用户文件只访问文件存储，不向代码包静态资源接口取",
+          "status": "passed"
+        },
+        {
+          "name": " 读取代码包里的文件 readFileSync 同步读取可写文件存储，不读取代码包静态资源",
+          "status": "passed"
+        },
+        {
+          "name": " 读取代码包里的文件 用户目录下有同名文件时，不带协议的路径仍读代码包里的文件",
+          "status": "passed"
+        },
+        {
+          "name": " 开发者工具登录态（--devtools-login） wx.login 返回开发服务器向微信换来的 code",
+          "status": "passed"
+        },
+        {
+          "name": " 开发者工具登录态（--devtools-login） getPhoneNumber 的 code 能被基础库取到",
+          "status": "passed"
+        },
+        {
+          "name": " 开发者工具登录态（--devtools-login） 开发服务器给出的失败原因原样作为 fail 消息，不退回模拟数据",
+          "status": "passed"
+        },
+        {
+          "name": " 开发者工具登录态（--devtools-login） 失败时把 API 名称和原因交给宿主页面提示开发者，成功时不提示",
+          "status": "passed"
+        },
+        {
+          "name": " 开发者工具登录态（--devtools-login） wx.serviceMarket 的请求经开发服务器发给微信，结果原样交给基础库",
+          "status": "passed"
+        },
+        {
+          "name": " 开发者工具登录态（--devtools-login） 服务市场调用失败时，业务代码收到 fail，宿主页面提示是哪个接口",
+          "status": "passed"
+        },
+        {
+          "name": " 开发者工具登录态（--devtools-login） 开启 --devtools-login后，基础库拉取配置的 operateWXData 不发给开发服务器",
+          "status": "passed"
+        },
+        {
+          "name": " 开发者工具登录态（--devtools-login） 基础库校验插件、拉插件信息时经开发服务器向微信取，结果原样交给基础库",
+          "status": "passed"
+        },
+        {
+          "name": " 开发者工具登录态（--devtools-login） 响应不是 JSON 时（如代理返回的错误页）fail 消息带上状态码",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "name": "tests/unit/codeApi.test.ts",
+      "status": "passed",
+      "assertions": [
+        {
+          "name": " 统一 code API 服务适配 GET 使用服务端默认 wxid、自定义返回路径和鉴权；浏览器不能替换 appid",
+          "status": "passed"
+        },
+        {
+          "name": " 统一 code API 服务适配 上游错误或超时返回失败，不转发服务内容：/invalid",
+          "status": "passed"
+        },
+        {
+          "name": " 统一 code API 服务适配 上游错误或超时返回失败，不转发服务内容：/http-error",
+          "status": "passed"
+        },
+        {
+          "name": " 统一 code API 服务适配 上游错误或超时返回失败，不转发服务内容：/slow",
+          "status": "passed"
+        },
+        {
+          "name": " 统一 code API 服务适配 未配置 URL 时不调用上游、不生成假 code",
+          "status": "passed"
+        },
+        {
+          "name": " 统一 code API 服务适配 仅 appid 模式允许空 wxid，覆盖上游 URL 的 appid，每次重新调用，不透出凭据或任务信息",
+          "status": "passed"
+        },
+        {
+          "name": " 统一 code API 服务适配 默认仍要求 wxid，不调用上游",
+          "status": "passed"
+        },
+        {
+          "name": " 统一 code API 服务适配 拒绝错 appid 或未完成的任务：/wmpf/mismatch",
+          "status": "passed"
+        },
+        {
+          "name": " 统一 code API 服务适配 拒绝错 appid 或未完成的任务：/wmpf/pending",
+          "status": "passed"
+        },
+        {
+          "name": " 统一 code API 服务适配 默认校验证书；仅显式配置的 code 服务接受未受信任证书，不改变全局验证",
+          "status": "passed"
+        },
+        {
+          "name": " 统一 code API 服务适配 拒绝上游重定向，鉴权不发到跳转目标；自签名兼容=false",
+          "status": "passed"
+        },
+        {
+          "name": " 统一 code API 服务适配 拒绝上游重定向，鉴权不发到跳转目标；自签名兼容=true",
+          "status": "passed"
+        }
+      ]
+    }
+  ]
+}

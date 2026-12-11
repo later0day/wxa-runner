@@ -215,6 +215,8 @@ export class PlatformServer {
         method: code.method || 'POST',
         codePath: code.codePath || '',
         timeoutMs: code.timeoutMs || 15000,
+        requireWxid: code.requireWxid !== false,
+        allowInsecureTls: code.allowInsecureTls === true,
         hasHeaders: !!Object.keys(code.headers || {}).length
       };
     }
@@ -346,6 +348,14 @@ export class PlatformServer {
           const code = { ...oldCode, ...b.codeApi };
           if (b.codeApi.url === this.publicCodeUrl(oldCode.url)) code.url = oldCode.url;
           if (code.url) requireValue(['http:', 'https:'].includes(new URL(code.url).protocol), '无效 code API URL');
+          if (code.method !== undefined) requireValue(['GET', 'POST'].includes(code.method), '无效 code API 方法');
+          for (const key of ['requireWxid', 'allowInsecureTls'])
+            if (code[key] !== undefined) requireValue(typeof code[key] === 'boolean', '无效 code API 参数 ' + key);
+          if (code.timeoutMs !== undefined)
+            requireValue(
+              Number.isInteger(code.timeoutMs) && code.timeoutMs >= 1 && code.timeoutMs <= 120000,
+              'code API 超时必须为 1–120000 毫秒'
+            );
           next.codeApiEncrypted = this.store.encrypt(JSON.stringify(code));
         }
         if (b.username) {

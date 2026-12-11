@@ -881,6 +881,25 @@ function platformClient() {
         s.codeApi.method
       ) +
       field('codePath', '响应 code 字段路径', s.codeApi.codePath) +
+      select(
+        'codeWxidMode',
+        'code API 账号模式',
+        [
+          { id: 'required', name: '传入 wxid 和 appid' },
+          { id: 'appid', name: '仅 appid（账号由 code 服务分配）' }
+        ],
+        s.codeApi.requireWxid ? 'required' : 'appid'
+      ) +
+      field('codeTimeoutMs', 'code API 超时（毫秒，最大 120000）', s.codeApi.timeoutMs, 'number') +
+      select(
+        'codeTlsMode',
+        'code API 证书验证',
+        [
+          { id: 'strict', name: '验证 HTTPS 证书' },
+          { id: 'insecure', name: '兼容未受信任证书（仅此 code 服务）' }
+        ],
+        s.codeApi.allowInsecureTls ? 'insecure' : 'strict'
+      ) +
       field('codeHeaders', 'code API 请求头 JSON（留空保留）', '', 'password') +
       field('checkUrl', '出口 IP 巡检地址', s.checkUrl) +
       field('checkIntervalMs', '巡检间隔（毫秒）', s.checkIntervalMs, 'number') +
@@ -894,12 +913,22 @@ function platformClient() {
       e.preventDefault();
       try {
         const v: any = values(e.target as HTMLFormElement);
-        v.codeApi = { url: v.codeUrl, method: v.codeMethod, codePath: v.codePath };
+        v.codeApi = {
+          url: v.codeUrl,
+          method: v.codeMethod,
+          codePath: v.codePath,
+          requireWxid: v.codeWxidMode === 'required',
+          timeoutMs: Number(v.codeTimeoutMs),
+          allowInsecureTls: v.codeTlsMode === 'insecure'
+        };
         if (v.codeHeaders) v.codeApi.headers = JSON.parse(v.codeHeaders);
         delete v.codeUrl;
         delete v.codeMethod;
         delete v.codePath;
         delete v.codeHeaders;
+        delete v.codeWxidMode;
+        delete v.codeTimeoutMs;
+        delete v.codeTlsMode;
         await api('settings', 'PUT', v);
         toast('设置已保存');
       } catch (e) {

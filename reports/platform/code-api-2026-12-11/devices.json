@@ -1,0 +1,122 @@
+[
+  {
+    "id": "0428b577-4d5a-4a74-8808-975cb66d1793",
+    "appid": "wx09a75a3a7bb79b59",
+    "name": "342424",
+    "checkedAt": "2026-12-11T08:05:10.048Z",
+    "responses": [
+      {
+        "status": 200,
+        "codeLength": 32,
+        "duplicate": false
+      }
+    ],
+    "crashes": 0,
+    "sdk": {
+      "errMsg": "login:ok",
+      "codeLength": 32
+    },
+    "latencyMs": 1005,
+    "passed": true,
+    "finalState": "stopped"
+  },
+  {
+    "id": "f0412d08-77a2-4bce-b6be-45dae6ad176b",
+    "appid": "wx92916b3adca84096",
+    "name": "Diff全项验证-小象-704",
+    "checkedAt": "2026-12-11T08:05:12.114Z",
+    "responses": [
+      {
+        "status": 200,
+        "codeLength": 32,
+        "duplicate": false
+      }
+    ],
+    "crashes": 0,
+    "sdk": {
+      "errMsg": "login:ok",
+      "codeLength": 32
+    },
+    "latencyMs": 654,
+    "passed": true,
+    "finalState": "stopped"
+  },
+  {
+    "id": "4f787f6a-0d88-4a78-98eb-6531c20cf1c5",
+    "appid": "wxde8ac0a21135c07d",
+    "name": "Diff全项验证-美团-1599",
+    "checkedAt": "2026-12-11T08:05:17.197Z",
+    "responses": [
+      {
+        "status": 200,
+        "codeLength": 32,
+        "duplicate": false
+      },
+      {
+        "status": 200,
+        "codeLength": 32,
+        "duplicate": false
+      },
+      {
+        "status": 200,
+        "codeLength": 32,
+        "duplicate": false
+      }
+    ],
+    "crashes": 0,
+    "sdk": {
+      "errMsg": "login:ok",
+      "codeLength": 32
+    },
+    "latencyMs": 2227,
+    "passed": true,
+    "finalState": "stopped"
+  },
+  {
+    "id": "784ed26c-e1f6-4105-abb3-ef4c5fe54690",
+    "appid": "wx32540bd863b27570",
+    "name": "Diff全项验证-拼多多-1878",
+    "checkedAt": "2026-12-11T08:05:26.617Z",
+    "responses": [
+      {
+        "status": 200,
+        "codeLength": 32,
+        "duplicate": false
+      }
+    ],
+    "crashes": 0,
+    "sdk": {
+      "errMsg": "login:ok",
+      "codeLength": 32
+    },
+    "latencyMs": 1434,
+    "passed": true,
+    "finalState": "stopped"
+  },
+  {
+    "id": "3cad74e8-7588-4e38-94eb-68d9cad51171",
+    "appid": "wx91d27dbf599dff74",
+    "name": "Diff全项验证-京东-900",
+    "checkedAt": "2026-12-11T08:05:39.987Z",
+    "responses": [
+      {
+        "status": 200,
+        "codeLength": 32,
+        "duplicate": false
+      },
+      {
+        "status": 200,
+        "codeLength": 32,
+        "duplicate": false
+      }
+    ],
+    "crashes": 0,
+    "sdk": {
+      "errMsg": "login:ok",
+      "codeLength": 32
+    },
+    "latencyMs": 8927,
+    "passed": true,
+    "finalState": "stopped"
+  }
+]
