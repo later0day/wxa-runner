@@ -95,6 +95,40 @@ describe.skipIf(!e2eReady)('小游戏：官方 WAGame、真实 Canvas、分包�
       }))
     ).toMatchObject({ state: { entryExecuted: true, draws: 1, errors: [] }, pixel: [255, 0, 0, 255], sdk: '3.18.2' });
   });
+  it('微信原生半屏能力不可用时，游戏的存在性检查跳过预加载，画布继续运行', async () => {
+    expect(
+      await page.evaluate(async () => {
+        const wx = (window as any).wx;
+        let preload = 'skipped-unavailable';
+        // Same guard used by the imported game's WeCare/game-circle preload.
+        if (wx.createPageManager) {
+          try {
+            await wx.createPageManager().load({ openlink: 'fixture-native-page' });
+            preload = 'loaded';
+          } catch (error) {
+            preload = (error as any).errMsg || String(error);
+          }
+        }
+        const canvas = wx.createCanvas();
+        canvas.getContext('2d').fillRect(0, 0, 1, 1);
+        return {
+          preload,
+          available: wx.canIUse?.('createPageManager') ?? false,
+          nestedAvailable: wx.canIUse?.('createPageManager.return.load') ?? false,
+          storageAvailable: typeof wx.getStorageSync === 'function',
+          errors: (window as any).__wxa_game__.errors,
+          pixel: [...canvas.getContext('2d').getImageData(0, 0, 1, 1).data]
+        };
+      })
+    ).toEqual({
+      preload: 'skipped-unavailable',
+      available: false,
+      nestedAvailable: false,
+      storageAvailable: true,
+      errors: [],
+      pixel: [0, 0, 0, 255]
+    });
+  });
   it('console.error 诊断保留显示，未抛异常时不误标游戏入口失败', async () => {
     await page.evaluate(() => console.error('fixture telemetry configuration diagnostic'));
     expect(await page.evaluate(() => (window as any).__wxa_game__)).toMatchObject({

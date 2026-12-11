@@ -1,0 +1,38 @@
+{
+  "appid": "wx09a75a3a7bb79b59",
+  "phase": "entry-executed",
+  "entryExecuted": true,
+  "draws": 18114,
+  "loaded": [
+    "__plugin__/wxaed5ace05d92b218/plugin.js",
+    "game.js",
+    "subpackages/script/game.js"
+  ],
+  "errors": [],
+  "errorDetails": [],
+  "unavailableApis": [
+    {
+      "api": "createPageManager",
+      "reason": "Requires the WeChat native half-screen page host"
+    }
+  ],
+  "factoryPresent": false,
+  "calls": [
+    {
+      "method": "loadWeCare",
+      "result": "resolved-with-native-capability-unavailable"
+    },
+    {
+      "method": "showWeCare",
+      "result": "resolved-with-native-capability-unavailable"
+    },
+    {
+      "method": "showWeChatGamesCircleRecommend",
+      "result": "resolved-with-native-capability-unavailable"
+    }
+  ],
+  "canvasCount": 1,
+  "httpStatus": 200,
+  "pageErrors": [],
+  "at": "2026-12-11T11:51:54.087Z"
+}

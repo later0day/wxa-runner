@@ -49,6 +49,7 @@ const state = {
   errorDetails: [] as string[],
   diagnostics: [] as string[],
   missingApis: [] as string[],
+  unavailableApis: [{ api: 'createPageManager', reason: 'Requires the WeChat native half-screen page host' }],
   requests: [] as unknown[]
 };
 g.__wxa_game__ = state;
@@ -405,6 +406,14 @@ async function boot() {
   g.eval = nativeEval;
   g.WebAssembly = NativeWasm;
   if (!g.wx || typeof g.define !== 'function') throw new Error('WAGame 基础库未完成初始化');
+  // The SDK exports this factory even in devtools, where load() always rejects.
+  // Imported games guard it by existence before preloading WeCare/game-circle
+  // pages. Do not advertise a native host capability that the runner cannot run.
+  delete g.wx.createPageManager;
+  if (typeof g.wx.canIUse === 'function') {
+    const canIUse = g.wx.canIUse;
+    g.wx.canIUse = (name: string) => (/^createPageManager(?:\.|$)/.test(String(name)) ? false : canIUse.call(g.wx, name));
+  }
   g.GameGlobal = g.__wxaGameGlobal = createGameGlobal(g);
   installTransportFallbacks(g.wx, {
     mode: info.networkTransport,

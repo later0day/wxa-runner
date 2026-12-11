@@ -1,0 +1,118 @@
+{
+  "tests": 23,
+  "passed": 23,
+  "failed": 0,
+  "pending": 0,
+  "files": [
+    {
+      "file": "tests/e2e/game.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "导入的小游戏以 release 环境运行，未声明的展示版本保持未知",
+          "status": "passed"
+        },
+        {
+          "name": "官方 SDK 启动并画出红色像素，不用 App/Page 伪装",
+          "status": "passed"
+        },
+        {
+          "name": "微信原生半屏能力不可用时，游戏的存在性检查跳过预加载，画布继续运行",
+          "status": "passed"
+        },
+        {
+          "name": "console.error 诊断保留显示，未抛异常时不误标游戏入口失败",
+          "status": "passed"
+        },
+        {
+          "name": "浏览器指针映射到游戏逻辑尺寸，保留画布留白后的坐标",
+          "status": "passed"
+        },
+        {
+          "name": "插件收到调用方的 customEnv，隔离环境并保留 SDK 缓存",
+          "status": "passed"
+        },
+        {
+          "name": "下载的同源临时图片可被真实 Image 解码",
+          "status": "passed"
+        },
+        {
+          "name": "冷加载、重复加载和单文件分包由 SDK 执行一次",
+          "status": "passed"
+        },
+        {
+          "name": "无效包和执行异常明确失败，失败入口不加入已加载集合",
+          "status": "passed"
+        },
+        {
+          "name": "本地 WASM 和 Brotli WASM 使用真实浏览器编译器",
+          "status": "passed"
+        },
+        {
+          "name": "下载文件得到可读写的真实临时地址，失败不伪装成功",
+          "status": "passed"
+        },
+        {
+          "name": "引擎接管 DOM 后网络流量仍记录真实请求和响应",
+          "status": "passed"
+        },
+        {
+          "name": "文件持久读写、包内资源读取；登录经统一 code API 绑定当前 appid",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/e2e/gameDeviceStorage.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "严格模式适配器可启动，两台同 appid 设备的存储和清理互不影响",
+          "status": "passed"
+        },
+        {
+          "name": "实际点击派发普通对象触摸事件到适配器 document，浏览器 document 不接收",
+          "status": "passed"
+        },
+        {
+          "name": "关闭重开恢复 wx 适配器数据，预览会话存储重新隔离",
+          "status": "passed"
+        },
+        {
+          "name": "游戏重开后，旧本地文件 URL 经 wx.request、图片和资源接管读取，不连接旧端口或代理",
+          "status": "passed"
+        },
+        {
+          "name": "只读文件操作不重写缓存，写入仍立即保存",
+          "status": "passed"
+        },
+        {
+          "name": "服务重启和新浏览器上下文后，两台设备仍各自恢复数据",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/unit/gameImport.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "单文件分包完整导入，不要求伪造 app.json 或 game.js 目录",
+          "status": "passed"
+        },
+        {
+          "name": "总导入器自动分派小游戏，重建目录后仍然可启动",
+          "status": "passed"
+        },
+        {
+          "name": "不完整分包拒绝导入，保留目录和清单",
+          "status": "passed"
+        },
+        {
+          "name": "包内路径越界被拒绝，不写入目标目录之外",
+          "status": "passed"
+        }
+      ]
+    }
+  ]
+}
