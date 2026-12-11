@@ -6,14 +6,17 @@
  * 告诉组件，组件据此触发 bindload。
  *
  * 网页放在所在页面渲染层里的 iframe 中，跟着页面显示、隐藏和关闭。
- * 设置了 X-Frame-Options 或 CSP frame-ancestors 的网站不允许被嵌入，这类网页显示不出来。
+ * CLI 直接嵌入网页；设备模式通过独立的 H5 源和绑定代理承载。
  */
 
 import { ApiHandler, fail, ok } from './registry';
+import { h5Origin, h5Url } from '../../../platform/h5';
+import { appBasePath } from '../../appUrl';
 
 export interface WebViewApiOptions {
   /** 页面渲染层的 document，页面已关闭时为 undefined */
   deviceMode?: boolean;
+  emitToService?(webviewId: number, event: string, data: unknown): void;
   documentOf(webviewId: number): Document | undefined;
   /** 派发给渲染层的原生事件（渲染层里 WeixinJSBridge.on 收到） */
   emitToWebview(webviewId: number, event: string, data: unknown): void;
@@ -26,7 +29,7 @@ interface Position {
   height: number;
 }
 
-export function createWebViewApis({ documentOf, emitToWebview, deviceMode }: WebViewApiOptions): Record<string, ApiHandler> {
+export function createWebViewApis({ documentOf, emitToWebview, emitToService, deviceMode }: WebViewApiOptions): Record<string, ApiHandler> {
   // 三个接口都由网页所在的渲染层调用，到那个文档里按 htmlId 找；不另存引用，页面关闭时随文档一起释放
   const find = (webviewId: number, htmlId: unknown) =>
     documentOf(webviewId)?.querySelector<HTMLIFrameElement>(`iframe[data-wxa-html-id="${Number(htmlId)}"]`) ?? null;
@@ -49,12 +52,31 @@ export function createWebViewApis({ documentOf, emitToWebview, deviceMode }: Web
 
       const htmlId = Number(args.htmlId);
       const frame = doc.createElement('iframe');
+      if (deviceMode) {
+        frame.sandbox.add('allow-scripts', 'allow-same-origin');
+        doc.defaultView?.addEventListener('message', event => {
+          if (!event.isTrusted || event.source !== frame.contentWindow || event.origin !== h5Origin(location.origin, appBasePath())) return;
+          if (event.data?.type === 'wxa-h5-ready') {
+            const src = frame.dataset.wxaLoading;
+            if (src) {
+              delete frame.dataset.wxaLoading;
+              reportFinish(webviewId, htmlId, src);
+            }
+          }
+          if (
+            event.data?.type === 'wxa-h5-invoke' &&
+            ['postMessage', 'navigateBack', 'navigateTo', 'redirectTo', 'reLaunch', 'switchTab'].includes(event.data.name)
+          )
+            emitToService?.(webviewId, 'onWebInvokeAppService', { name: event.data.name, arg: event.data.arg });
+        });
+      }
       frame.dataset.wxaHtmlId = String(htmlId);
       frame.style.cssText = 'position:fixed;z-index:2147483647;border:0;background:#fff';
       place(frame, args.position);
       frame.addEventListener('load', () => {
         // The local failure document is diagnostic UI, never a successful H5 load.
         if (frame.dataset.wxaBlocked) return;
+        if (frame.dataset.wxaH5) return;
         const requested = frame.dataset.wxaLoading;
         if (requested) {
           delete frame.dataset.wxaLoading;
@@ -77,6 +99,15 @@ export function createWebViewApis({ documentOf, emitToWebview, deviceMode }: Web
       place(frame, args.position);
       if (args.src) {
         const src = String(args.src);
+        if (deviceMode && ['http:', 'https:'].includes(new URL(src, location.href).protocol)) {
+          delete frame.dataset.wxaBlocked;
+          frame.removeAttribute('srcdoc');
+          frame.dataset.wxaH5 = 'true';
+          frame.dataset.wxaLoading = src;
+          reportStart(webviewId, Number(args.htmlId), src);
+          frame.src = h5Origin(location.origin, appBasePath()) + h5Url(appBasePath(), new URL(src, location.href).href);
+          return ok(api);
+        }
         if (deviceMode && new URL(src, location.href).origin !== location.origin) {
           frame.dataset.wxaBlocked = 'true';
           delete frame.dataset.wxaLoading;

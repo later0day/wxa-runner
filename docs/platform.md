@@ -42,7 +42,11 @@ wx Storage、SDK global storage、业务 DOM Storage/Cookie、服务端 HTTP Coo
 
 支持带账号密码的 HTTP、HTTPS、SOCKS5 代理。每台设备独立 agent 和 Cookie jar，业务请求按固定 appid/包版本补齐原生微信 Referer，并使用模板 UA；业务 HTTP/HTTPS 请求、上传下载和浏览器外部图片/CSS/字体/音视频走设备代理，重定向继续使用同一个代理，保留流与 Range。
 
-业务代码启动前必须由设备范围 Service Worker 接管。不能接管会明确启动失败；外部网页导航被阻止。需要 localhost 或 HTTPS 安全上下文。代理断开明确失败，不直连、不切换代理。设备业务传输策略默认 `http-only`：TCP/UDP/QUIC/WebSocket 明确失败，通知业务尝试自身已有的 HTTP 回退；仅触发错误回调不代表回退成功，没有通用协议转换网关。
+业务代码启动前必须由设备范围 Service Worker 接管。不能接管会明确启动失败；未经过接管的外部网页导航被阻止。需要 localhost 或 HTTPS 安全上下文。代理断开明确失败，不直连、不切换代理。设备业务传输策略默认 `http-only`：TCP/UDP/QUIC/WebSocket 明确失败，通知业务尝试自身已有的 HTTP 回退；仅触发错误回调不代表回退成功，没有通用协议转换网关。
+
+设备模式的 `web-view` 使用独立、随预览会话变化的 H5 源，通过同端口转发 HTML、脚本、样式、图片和 HTTP 接口到设备绑定代理。H5 与管理台、小程序脚本不同源；网页相对路径、HTTP 重定向、UA、上游 Referer/Origin 和设备服务端 Cookie jar 在转发层处理，不向网页下发代理凭据。CSP 阻止未接管的外部资源、连接、Worker 和页面跳转；不支持的加载方式可能明确失败，不提供任意网站完全兼容或浏览器底层指纹伪装的承诺。只在同一有效设备会话内提供 H5 入口，停止/接管后旧 H5 地址失效。
+
+支持 `wx.miniProgram.getEnv`、`postMessage` 和页面导航桥接；消息进入官方基础库服务层，由基础库按页面退出等时机派发 `bindmessage`。没有伪造业务验证成功、微信身份、支付或硬件能力。不实现的 WeixinJSBridge 调用明确失败。HTML 加载、网页执行、验证码界面出现及业务验证成功是四个不同结果，见 [H5 渲染复验记录](https://github.com/later0day/wxa-runner/blob/fix/restore-deleted-v0.11/reports/platform/h5-rendering-2026-12-11/README.md)。
 
 停止设备后，可在创建/编辑设备中选择 `http-ws-proxy`（HTTP + WebSocket）。此模式的 `wx.connectSocket`、业务全局 WebSocket 使用同端口设备会话转发，再由服务器通过设备绑定的 HTTP/HTTPS/SOCKS5 代理建立原始 WS/WSS 连接。TCP/UDP/QUIC 仍禁止。仅显式选择直连的设备才允许服务器直连。代理凭据保存在服务端；业务 UA、固定 appid/版本 Referer 和 Cookie jar 与 HTTP 共用设备配置，文本、二进制、子协议与关闭码保留。Worker 的 SocketTask API 仍不支持，Worker 全局 WebSocket 继续明确阻止；本次启用范围为小程序逻辑层和小游戏业务上下文，不把 Worker 改判为已支持。
 

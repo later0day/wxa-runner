@@ -1,0 +1,285 @@
+{
+  "testFiles": 6,
+  "total": 60,
+  "passed": 60,
+  "failed": 0,
+  "success": true,
+  "suites": [
+    {
+      "name": "e2e/platform.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "runs real UI operations in all six sections and creates a stopped device",
+          "status": "passed"
+        },
+        {
+          "name": "renders H5 on an isolated origin, relays assets and fetch, and wraps device actions",
+          "status": "passed"
+        },
+        {
+          "name": "isolates same-app storage, files, SDK global storage, cookies, workers, wxid and UA",
+          "status": "passed"
+        },
+        {
+          "name": "saves before stop and survives reopening in a new browser context",
+          "status": "passed"
+        },
+        {
+          "name": "rejects an occupied preview, permits explicit takeover, and stops business execution after closing preview",
+          "status": "passed"
+        },
+        {
+          "name": "routes browser images, CSS, fonts, HTTP/HTTPS, upload bodies and media Range through each device proxy",
+          "status": "passed"
+        },
+        {
+          "name": "recovers confirmed state after a renderer crash and heartbeat expiry, then a server restart",
+          "status": "passed"
+        },
+        {
+          "name": "finishes CSV, package, proxy, settings and device maintenance using the UI",
+          "status": "passed"
+        },
+        {
+          "name": "keeps a live preview lease while synchronous business JS blocks the main thread beyond the disconnect timeout",
+          "status": "passed"
+        },
+        {
+          "name": "keeps the control lease when all six browser HTTP connections are occupied by long business requests",
+          "status": "passed"
+        },
+        {
+          "name": "confirms storage and closes preview while all business HTTP slots are still occupied",
+          "status": "passed"
+        },
+        {
+          "name": "imports captured JSON through the UI, explicitly binds it, and reads it through the actual SDK",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "name": "e2e/previewIsolation.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "separates management, same-app devices, and game origins; blocks escaped globals and ancestor DOM",
+          "status": "passed"
+        },
+        {
+          "name": "isolates native Storage, cookies, IndexedDB, CacheStorage, BroadcastChannel and dedicated Worker origins",
+          "status": "passed"
+        },
+        {
+          "name": "rejects control APIs, other devices, forged host/session combinations and proxy traversal",
+          "status": "passed"
+        },
+        {
+          "name": "protects every private Catalog/Dev/Game backend even if its port is discovered",
+          "status": "passed"
+        },
+        {
+          "name": "rejects wrong message sources and unsupported commands; routes and flushes through the authorized bridge",
+          "status": "passed"
+        },
+        {
+          "name": "preserves device origin on reopen but rotates it for reset/restore and rejects expired sessions",
+          "status": "passed"
+        },
+        {
+          "name": "releases only the matching controller lease after takeover",
+          "status": "passed"
+        },
+        {
+          "name": "uses the browser-facing port through a forwarding proxy, including heartbeat and graceful stop",
+          "status": "passed"
+        },
+        {
+          "name": "fails closed for unsupported remote origins and prevents browser execution on old management URLs",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "name": "e2e/webView.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "web-view 铺满页面显示 src 指向的网页，加载完成后页面收到 load",
+          "status": "passed"
+        },
+        {
+          "name": "页面改了 src 后 web-view 打开新地址",
+          "status": "passed"
+        },
+        {
+          "name": "用户在网页里点链接跳转后，页面收到新网页的 load",
+          "status": "passed"
+        },
+        {
+          "name": "返回上一页后网页随页面一起关闭",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "name": "platform/deviceSockets.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "http forwards ws with correct IP, headers, binary and protocol",
+          "status": "passed"
+        },
+        {
+          "name": "http forwards wss with correct IP, headers, binary and protocol",
+          "status": "passed"
+        },
+        {
+          "name": "https forwards ws with correct IP, headers, binary and protocol",
+          "status": "passed"
+        },
+        {
+          "name": "https forwards wss with correct IP, headers, binary and protocol",
+          "status": "passed"
+        },
+        {
+          "name": "socks5 forwards ws with correct IP, headers, binary and protocol",
+          "status": "passed"
+        },
+        {
+          "name": "socks5 forwards wss with correct IP, headers, binary and protocol",
+          "status": "passed"
+        },
+        {
+          "name": "does not contact target when proxy fails; records failure and rejects ticket reuse",
+          "status": "passed"
+        },
+        {
+          "name": "stop kills active sockets and invalidates pending tickets",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "name": "platform/proxy.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "validates {\"ip\":\"192.0.2.1\"}",
+          "status": "passed"
+        },
+        {
+          "name": "validates {\"origin\":\"192.0.2.2\"}",
+          "status": "passed"
+        },
+        {
+          "name": "validates  2001:db8::1\n",
+          "status": "passed"
+        },
+        {
+          "name": "validates \"192.0.2.3\"",
+          "status": "passed"
+        },
+        {
+          "name": "validates {\"origin\":\"192.0.2.1, 192.0.2.2\"}",
+          "status": "passed"
+        },
+        {
+          "name": "validates <html>200 OK</html>",
+          "status": "passed"
+        },
+        {
+          "name": "validates {\"ip\":null}",
+          "status": "passed"
+        },
+        {
+          "name": "validates null",
+          "status": "passed"
+        },
+        {
+          "name": "rejects a response when cookie persistence fails without throwing out of the request callback",
+          "status": "passed"
+        },
+        {
+          "name": "http proxies HTTP, HTTPS, redirects, uploads and media Range without leaking auth",
+          "status": "passed"
+        },
+        {
+          "name": "https proxies HTTP, HTTPS, redirects, uploads and media Range without leaking auth",
+          "status": "passed"
+        },
+        {
+          "name": "socks5 proxies HTTP, HTTPS, redirects, uploads and media Range without leaking auth",
+          "status": "passed"
+        },
+        {
+          "name": "never retries directly after a proxy disconnect or authentication failure",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "name": "platform/server.test.ts",
+      "status": "passed",
+      "tests": [
+        {
+          "name": "stores appid-only code configuration encrypted and hides Authorization in settings responses",
+          "status": "passed"
+        },
+        {
+          "name": "authenticates the independent heartbeat socket by admin, origin, live lease and claimed controller",
+          "status": "passed"
+        },
+        {
+          "name": "keeps public reference provenance through CRUD and copy without marking it as a device capture",
+          "status": "passed"
+        },
+        {
+          "name": "persists explicitly selected environment simulation per device and refuses proxy location on direct devices",
+          "status": "passed"
+        },
+        {
+          "name": "protects snapshot ingestion, validates before writing and binds only explicitly selected stopped devices",
+          "status": "passed"
+        },
+        {
+          "name": "previews CSV duplicates against saved templates and retains source metadata",
+          "status": "passed"
+        },
+        {
+          "name": "protects management and preview entry, rejects CSRF, keeps directory honest",
+          "status": "passed"
+        },
+        {
+          "name": "copies fingerprint snapshots, fixes appid and requires explicit direct connection",
+          "status": "passed"
+        },
+        {
+          "name": "leases previews, locks running edits, scopes app info and rejects stale control",
+          "status": "passed"
+        },
+        {
+          "name": "returns usable public-origin temporary files and rejects another device file session",
+          "status": "passed"
+        },
+        {
+          "name": "closes an open inspector WebSocket before waiting for HTTP shutdown",
+          "status": "passed"
+        },
+        {
+          "name": "backs up before upgrade/reset and restores across server restart",
+          "status": "passed"
+        },
+        {
+          "name": "imports a source project, deduplicates hashes, reports conflicts and leaves failures out of package repository",
+          "status": "passed"
+        },
+        {
+          "name": "keeps proxy credentials server-side and records failed checks without claiming success",
+          "status": "passed"
+        }
+      ]
+    }
+  ]
+}

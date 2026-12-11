@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
 import http from 'node:http';
+import { createHash } from 'node:crypto';
 import { AddressInfo } from 'node:net';
 import { chromium, Browser, Page, Frame } from 'playwright';
 import { beforeAll, afterAll, describe, it, expect } from 'vitest';
@@ -25,6 +26,8 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     second: any;
   let matrix: Awaited<ReturnType<typeof createProxyMatrix>>;
   const received: any[] = [];
+  const sriCode = 'window.sriLoaded = (window.sriLoaded || 0) + 1;';
+  const sri = 'sha256-' + createHash('sha256').update(sriCode).digest('base64');
   async function api(p: string, method = 'GET', body?: any) {
     const r = await page.request.fetch(base + '/api/platform/v1/' + p, { method, data: body });
     const data = await r.json();
@@ -68,13 +71,34 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
       let body = '';
       req.on('data', c => (body += c));
       req.on('end', () => {
-        received.push({ url: req.url, headers: req.headers, body });
+        received.push({ url: req.url, headers: req.headers, body, ip: req.socket.remoteAddress });
+        if (req.url === '/h5-stack.js' && received.filter(r => r.url === '/h5-stack.js').length === 1) {
+          res.destroy();
+          return;
+        }
+        if (req.url === '/h5-sri.js' || req.url === '/h5-stack.js') {
+          res.setHeader('content-type', 'application/javascript');
+          res.end(req.url === '/h5-sri.js' ? sriCode : "window.fixtureStack = new Error('H5 fixture').stack");
+          return;
+        }
+        if (req.url?.startsWith('/h5-redirect')) {
+          res.writeHead(302, { location: '/blocked-web?token=fixture-private' });
+          res.end();
+          return;
+        }
+        if (req.url?.startsWith('/blocked-web')) {
+          res.setHeader('content-type', 'text/html');
+          res.end(
+            `<script src="/h5-stack.js"></script><script src="/h5-sri.js" integrity="${sri}"></script><h1>真实代理 H5 页面</h1><p id="status">loading</p><p id="environment"></p><div id="background" style="width:8px;height:8px"></div><button id="send">send message and back</button><img id="asset" src="/image"><script>fetch('/h5-data',{method:'POST',headers:{'x-h5-fixture':'yes'},body:'h5-upload'}).then(r=>r.json()).then(r=>document.getElementById('status').textContent=r.ua);wx.miniProgram.getEnv(r=>document.getElementById('environment').textContent=String(r.miniprogram));document.getElementById('background').style.backgroundImage='url('+location.origin+'/image?dynamic=1)';document.getElementById('send').onclick=()=>{wx.miniProgram.postMessage({data:{fixture:'genuine-h5-message'}});wx.miniProgram.navigateBack()};const script=document.createElement('script');script.src='/h5-sri.js';script.integrity='${sri}';document.head.append(script);window.literal='src="untouched-script-string"';let blocked=false;try{parent.document.body}catch{blocked=true}document.body.dataset.parentBlocked=blocked;</script>`
+          );
+          return;
+        }
         if (req.url?.startsWith('/hold')) {
           const timer = setTimeout(() => res.end('released'), 19500);
           res.on('close', () => clearTimeout(timer));
           return;
         }
-        if (req.url === '/image') {
+        if (req.url?.startsWith('/image')) {
           res.setHeader('content-type', 'image/svg+xml');
           res.end('<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8"><rect width="8" height="8" fill="red"/></svg>');
           return;
@@ -104,10 +128,10 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
       },
       'app.js': 'App({});',
       'pages/web/web.json': {},
-      'pages/web/web.wxml': '<web-view src="{{src}}" bindload="loaded"></web-view>',
-      'pages/web/web.js': `Page({data:{src:'${target}/blocked-web?token=fixture-private',didLoad:false},loaded(){this.setData({didLoad:true})}});`,
+      'pages/web/web.wxml': '<web-view src="{{src}}" bindload="loaded" bindmessage="received"></web-view>',
+      'pages/web/web.js': `Page({data:{src:'${target}/h5-redirect?token=fixture-private',didLoad:false},loaded(){this.setData({didLoad:true})},received(e){wx.setStorageSync('h5-messages',e.detail.data)}});`,
       'pages/index/index.wxml': '<view id="business">设备业务界面</view>',
-      'pages/index/index.js': `Page({writeStorage(value){wx.setStorageSync('key',value)},async captured(){const ask=(name,args={})=>new Promise(resolve=>wx[name]({...args,complete:resolve}));await ask('startWifi');return {wgs84:await ask('getLocation'),gcj02:await ask('getLocation',{type:'gcj02'}),wifi:await ask('getConnectedWifi'),ip:await ask('getLocalIPAddress'),ua:await ask('getRendererUserAgent'),battery:await ask('getBatteryInfo'),accessibility:await ask('checkIsOpenAccessibility')}},async capabilities(value){if(value){await wx.setScreenBrightness({value:value.brightness});await wx.setClipboardData({data:value.clipboard})}return {brightness:(await wx.getScreenBrightness()).value,clipboard:(await wx.getClipboardData()).data}},write(value){wx.setStorageSync('key',value);const f=wx.getFileSystemManager(),p=wx.env.USER_DATA_PATH+'/test.txt';f.writeFileSync(p,value,'utf8')},read(){const f=wx.getFileSystemManager();let file='';try{file=f.readFileSync(wx.env.USER_DATA_PATH+'/test.txt','utf8')}catch{}return {value:wx.getStorageSync('key'),file}},async identity(){return {system:wx.getSystemInfoSync(),network:await wx.getNetworkType()}},request(path,value){return new Promise(resolve=>wx.request({url:'${target}'+path,method:value?'POST':'GET',data:value||'',success:r=>resolve(r.data),fail:resolve}))},login(){return new Promise(resolve=>wx.login({complete:resolve}))},worker(value){return new Promise(resolve=>{const w=wx.createWorker('workers/index.js');w.onMessage(r=>{w.terminate();resolve(r)});w.postMessage(value)})}});`,
+      'pages/index/index.js': `Page({h5Messages(){return wx.getStorageSync('h5-messages')},writeStorage(value){wx.setStorageSync('key',value)},async captured(){const ask=(name,args={})=>new Promise(resolve=>wx[name]({...args,complete:resolve}));await ask('startWifi');return {wgs84:await ask('getLocation'),gcj02:await ask('getLocation',{type:'gcj02'}),wifi:await ask('getConnectedWifi'),ip:await ask('getLocalIPAddress'),ua:await ask('getRendererUserAgent'),battery:await ask('getBatteryInfo'),accessibility:await ask('checkIsOpenAccessibility')}},async capabilities(value){if(value){await wx.setScreenBrightness({value:value.brightness});await wx.setClipboardData({data:value.clipboard})}return {brightness:(await wx.getScreenBrightness()).value,clipboard:(await wx.getClipboardData()).data}},write(value){wx.setStorageSync('key',value);const f=wx.getFileSystemManager(),p=wx.env.USER_DATA_PATH+'/test.txt';f.writeFileSync(p,value,'utf8')},read(){const f=wx.getFileSystemManager();let file='';try{file=f.readFileSync(wx.env.USER_DATA_PATH+'/test.txt','utf8')}catch{}return {value:wx.getStorageSync('key'),file}},async identity(){return {system:wx.getSystemInfoSync(),network:await wx.getNetworkType()}},request(path,value){return new Promise(resolve=>wx.request({url:'${target}'+path,method:value?'POST':'GET',data:value||'',success:r=>resolve(r.data),fail:resolve}))},login(){return new Promise(resolve=>wx.login({complete:resolve}))},worker(value){return new Promise(resolve=>{const w=wx.createWorker('workers/index.js');w.onMessage(r=>{w.terminate();resolve(r)});w.postMessage(value)})}});`,
       'workers/index.js': 'let previous=0;worker.onMessage(value=>{worker.postMessage({value,previous});previous=value;});'
     });
     server = new PlatformServer({
@@ -220,7 +244,7 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
       new URL(f.url()).origin + new URL(f.url()).pathname.replace(/\/$/, '') + '/__baselib__/WAServiceMainContext.js.map'
     );
   }, 90000);
-  it('wraps device actions and shows a truthful external web-view failure without sending the request or firing load', async () => {
+  it('renders H5 on an isolated origin, relays assets and fetch, and wraps device actions', async () => {
     const previous = page.viewportSize()!;
     await page.setViewportSize({ width: 900, height: 1000 });
     const buttons = await page
@@ -236,12 +260,42 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     const current = await f.evaluate(() => (window as any).__wxa_test_api__.currentPage());
     const web = f.childFrames().find(frame => frame.name() === current.frameName)!;
     const notice = web.frameLocator('iframe[data-wxa-html-id]');
-    await notice.locator('h2').waitFor();
-    expect(await notice.locator('body').innerText()).toContain('外部网页已阻止加载');
-    expect(await notice.locator('body').innerText()).not.toContain('fixture-private');
-    expect(await f.evaluate(() => (window as any).__wxa_test_api__.pageData().didLoad)).toBe(false);
-    expect(received.some(r => r.url.startsWith('/blocked-web'))).toBe(false);
-    await f.evaluate(() => (window as any).__wxa_test_api__.navigateBack());
+    await notice.locator('h1').waitFor();
+    expect(await notice.locator('h1').innerText()).toBe('真实代理 H5 页面');
+    await notice.locator('#status').filter({ hasText: 'Device-Fingerprint-UA' }).waitFor();
+    expect(await notice.locator('body').getAttribute('data-parent-blocked')).toBe('true');
+    expect(await notice.locator('#environment').innerText()).toBe('true');
+    for (let i = 0; i < 40 && !received.some(r => r.url === '/image?dynamic=1'); i++) await page.waitForTimeout(50);
+    expect(received.some(r => r.url === '/image?dynamic=1')).toBe(true);
+    const h5 = web.childFrames().find(frame => frame.url().includes('wxa-h5-'))!;
+    const url = new URL(h5.url());
+    expect(url.pathname).toBe('/blocked-web');
+    expect(await h5.evaluate(() => (window as any).literal)).toBe('src="untouched-script-string"');
+    await h5.goto(url.href);
+    await h5.locator('#status').filter({ hasText: 'Device-Fingerprint-UA' }).waitFor();
+    expect(await h5.evaluate(() => navigator.userAgent)).toBe('Device-Fingerprint-UA');
+    await h5.waitForFunction(() => (window as any).sriLoaded === 2);
+    expect(await h5.evaluate(() => (window as any).fixtureStack)).not.toMatch(/wxa-h5-|__devices__/);
+    expect(await h5.evaluate(() => (window as any).fixtureStack)).toContain(target + '/h5-stack.js');
+    // H5 cannot address the management service through its HTTP relay.
+    expect(await h5.evaluate(async target => (await fetch(target)).status, base + '/api/platform/v1/settings')).toBe(403);
+    expect(
+      (
+        await page.request.get(base + url.pathname, {
+          headers: { host: url.host.replace(/[a-f0-9]{32}\.localhost/, '0'.repeat(32) + '.localhost') }
+        })
+      ).status()
+    ).toBe(403);
+    expect(await notice.locator('#asset').evaluate((image: HTMLImageElement) => image.naturalWidth)).toBe(8);
+    expect(await f.evaluate(() => (window as any).__wxa_test_api__.pageData().didLoad)).toBe(true);
+    expect(received.some(r => r.url.startsWith('/blocked-web'))).toBe(true);
+    expect(received.findLast(r => r.url === '/h5-data')).toMatchObject({
+      body: 'h5-upload',
+      headers: { 'x-h5-fixture': 'yes', origin: target, referer: target + '/blocked-web?token=fixture-private' }
+    });
+    await h5.locator('#send').click();
+    await f.waitForFunction(() => (window as any).__wxa_test_api__.currentPage().path === 'pages/index/index');
+    expect(await call(f, 'h5Messages')).toEqual([{ fixture: 'genuine-h5-message' }]);
   });
   it('isolates same-app storage, files, SDK global storage, cookies, workers, wxid and UA', async () => {
     const a = await host();
@@ -410,8 +464,27 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
           bytes: 'bcd'
         });
       }
+      const hf = await host();
+      await hf.evaluate(() => (window as any).__wxa_test_api__.navigateTo('/pages/web/web'));
+      const original = await hf.evaluate(() => (window as any).__wxa_test_api__.currentPage());
+      const rendered = hf
+        .childFrames()
+        .find(frame => frame.name() === original.frameName)!
+        .frameLocator('iframe[data-wxa-html-id]');
+      await rendered.locator('#status').filter({ hasText: 'Device-Fingerprint-UA' }).waitFor();
+      expect(received.findLast(r => r.url === '/h5-data').ip).toBe(
+        protocol === 'http' ? '127.0.0.2' : protocol === 'https' ? '127.0.0.3' : '127.0.0.4'
+      );
+      const stale = new URL(
+        hf
+          .childFrames()
+          .find(frame => frame.name() === original.frameName)!
+          .childFrames()[0]
+          .url()
+      );
       await page.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
       await page.locator('iframe.preview').waitFor({ state: 'detached' });
+      expect((await page.request.get(base + stale.pathname + stale.search, { headers: { host: stale.host } })).status()).toBe(403);
     }
     const bad = await api('proxies', 'POST', { name: 'disconnected', url: 'http://127.0.0.1:1' });
     await api('devices/' + device.id, 'PUT', { proxyId: bad.id });
@@ -421,6 +494,17 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     const status = await f.evaluate(async url => (await fetch(url)).status, 'http://127.0.0.1:' + matrix.ports.target + '/echo');
     expect(status).toBe(502);
     expect(matrix.hits.length).toBe(count);
+    const businessCount = received.length;
+    await f.evaluate(() => (window as any).__wxa_test_api__.navigateTo('/pages/web/web'));
+    const webPage = await f.evaluate(() => (window as any).__wxa_test_api__.currentPage());
+    const failedH5 = f
+      .childFrames()
+      .find(frame => frame.name() === webPage.frameName)!
+      .frameLocator('iframe[data-wxa-html-id]');
+    await failedH5.locator('body').filter({ hasText: 'H5 请求失败：HTTP 502' }).waitFor();
+    expect(received.length).toBe(businessCount);
+    expect(await f.evaluate(() => (window as any).__wxa_test_api__.pageData().didLoad)).toBe(false);
+    await f.evaluate(() => (window as any).__wxa_test_api__.navigateBack());
     expect(await call(f, 'login')).toMatchObject({ code: 'fixture-login-code' });
     await page.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
     await page.locator('iframe.preview').waitFor({ state: 'detached' });

@@ -17,6 +17,7 @@ self.addEventListener('fetch', event=>{
   return;
  }
  if(!['http:','https:'].includes(url.protocol))return;
+ if(url.origin===self.location.origin.replace('://wxa-','://wxa-h5-').replace('.localhost','.'+prefix.split('/session/')[1].replace(/-/g,'')+'.localhost')&&url.pathname.startsWith(prefix+'/__h5__/'))return;
  if(request.mode==='navigate'){event.respondWith(Promise.resolve(new Response('设备预览不允许打开未接管的外部网页',{status:403})));return;}
  event.respondWith((async()=>{
   const headers=new Headers();for(const key of ['range','if-range','accept','content-type']){const value=request.headers.get(key);if(value)headers.set(key,value)}

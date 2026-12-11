@@ -1,5 +1,7 @@
 # 拼多多白屏：业务风控 H5 被设备网络策略阻止
 
+**后续已增加独立源 H5 承载能力，当前行为与复验结果见 [H5 渲染复验](../h5-rendering-2026-12-11/README.md)。以下保留此前阻止阶段的诊断记录。**
+
 2026-12-11，appid `wx32540bd863b27570` v1878。已部署提示与布局修复，服务 HTTP 200。
 
 复制当前设备的配置、存储、Cookie 和文件到临时平台复现，保持相同 appid、包、指纹、代理及 code API，不接管正在使用的预览。实际首页已有分类、搜索等内容，但业务随后自动跳到 `package_d/risk_control/risk_control`，该页只包含 web-view，src 指向 `https://mobile.yangkeduo.com/psnl_verification.html`。原包代码在收到 token 后生成这个 H5 地址，等待 risk_verification 消息再刷新业务；没有把白屏归因于分包缺失或 JavaScript 崩溃。

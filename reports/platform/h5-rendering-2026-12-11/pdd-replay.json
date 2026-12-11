@@ -1,0 +1,165 @@
+{
+  "appid": "wx32540bd863b27570",
+  "version": 1878,
+  "method": "isolated copy; replay of previously observed risk route parameters, not a new verified challenge",
+  "result": {
+    "finalPage": "pages/index/index",
+    "runnerErrors": 0,
+    "h5Responses": 24,
+    "verificationPrecheck": {
+      "httpStatus": 200,
+      "success": false,
+      "error_code": 50000
+    },
+    "challengeUiVerified": false,
+    "riskVerificationPassed": false,
+    "recommendationBusinessPassed": false
+  },
+  "h5Resources": [
+    {
+      "path": "https/mobile.yangkeduo.com/psnl_verification.html",
+      "status": 200,
+      "done": true,
+      "bytes": 78902
+    },
+    {
+      "path": "https/static.pddpic.com/assets/js/1140_d586399c5518dd65c14a.js",
+      "status": 200,
+      "done": true,
+      "bytes": 67426
+    },
+    {
+      "path": "https/static.pddpic.com/assets/js/4086_d86ffa9a18a619662208.js",
+      "status": 200,
+      "done": true,
+      "bytes": 75203
+    },
+    {
+      "path": "https/static.pddpic.com/assets/css/psnl_verification_cc794dc5e85b9415fde9.css",
+      "status": 200,
+      "done": true,
+      "bytes": 40460
+    },
+    {
+      "path": "https/static.pddpic.com/assets/js/vendors_53581709b46dbde86dde.js",
+      "status": 200,
+      "done": true,
+      "bytes": 384344
+    },
+    {
+      "path": "https/static.pddpic.com/assets/js/3636_76a163c6741de98aa0a5.js",
+      "status": 200,
+      "done": true,
+      "bytes": 145410
+    },
+    {
+      "path": "https/static.pddpic.com/assets/js/psnl_verification_6ec9d8d86528929bea94.js",
+      "status": 200,
+      "done": true,
+      "bytes": 114040
+    },
+    {
+      "path": "https/static.pddpic.com/assets/js/react_pdd_531f3f2d03f45ae49daa.js",
+      "status": 200,
+      "done": true,
+      "bytes": 244961
+    },
+    {
+      "path": "https/xcxcdn.yangkeduo.com/mini_program/sdk/v2/pddminiprogram.js",
+      "status": 200,
+      "done": true,
+      "bytes": 3282
+    },
+    {
+      "path": "https/mobile.yangkeduo.com/proxy/api/weixin/jsapi/signature",
+      "status": 200,
+      "done": true,
+      "bytes": 127
+    },
+    {
+      "path": "https/static.pddpic.com/assets/js/slider_verify_0cae4979aaba9fa27f8d.js",
+      "status": 200,
+      "done": true,
+      "bytes": 0
+    },
+    {
+      "path": "https/static.pddpic.com/assets/css/text_verify_061236125e99f11ada1b.css",
+      "status": 200,
+      "done": true,
+      "bytes": 0
+    },
+    {
+      "path": "https/mobile.yangkeduo.com/proxy/api/api/server/_stm",
+      "status": 200,
+      "done": true,
+      "bytes": 29
+    },
+    {
+      "path": "https/apm-a.pinduoduo.com/api/pmm/api",
+      "status": 200,
+      "done": true,
+      "bytes": 0
+    },
+    {
+      "path": "https/static.pddpic.com/assets/js/text_verify_d0911eeb91e25a829774.js",
+      "status": 200,
+      "done": true,
+      "bytes": 0
+    },
+    {
+      "path": "https/static.pddpic.com/assets/css/slider_verify_9fc02f91ddeb13195fdb.css",
+      "status": 200,
+      "done": true,
+      "bytes": 0
+    },
+    {
+      "path": "https/apm-a.pinduoduo.com/api/pmm/api",
+      "status": 200,
+      "done": true,
+      "bytes": 0
+    },
+    {
+      "path": "https/mobile.yangkeduo.com/proxy/api/api/phantom/vc_pre_ck",
+      "status": 200,
+      "done": true,
+      "bytes": 64
+    },
+    {
+      "path": "https/funimg.pddpic.com/core-ui/spinner.png",
+      "status": 200,
+      "done": true,
+      "bytes": 1045
+    },
+    {
+      "path": "https/apm.pinduoduo.com/api/pmm/api",
+      "status": 200,
+      "done": true,
+      "bytes": 0
+    },
+    {
+      "path": "https/apm.pinduoduo.com/api/pmm/api",
+      "status": 200,
+      "done": true,
+      "bytes": 0
+    },
+    {
+      "path": "https/apm.pinduoduo.com/api/pmm/api",
+      "status": 200,
+      "done": true,
+      "bytes": 0
+    },
+    {
+      "path": "http/apm.pinduoduo.com/api/pmm/defined",
+      "status": 200,
+      "done": true,
+      "bytes": 0
+    },
+    {
+      "path": "http/apm.pinduoduo.com/api/pmm/defined",
+      "status": 200,
+      "done": true,
+      "bytes": 0
+    }
+  ],
+  "nativeNavigateBackError": false
+}

@@ -1,4 +1,5 @@
 import { deviceFileTarget } from './deviceFileTarget';
+import { h5Origin, rewriteH5 } from './h5';
 import { previewIsolation, isPreviewHost } from './previewIsolation';
 import { privateProxyScript } from '../server/privateProxyScript';
 import fs from 'node:fs';
@@ -72,6 +73,9 @@ export class PlatformServer {
       heartbeats: Set<WebSocket>;
       sockets: DeviceSockets;
       send: ReturnType<typeof outboundFetch>;
+      h5Send: ReturnType<typeof outboundFetch>;
+      h5TargetOrigin?: string;
+      h5TargetUrl?: string;
     }
   >();
   private starting = new Set<string>();
@@ -658,6 +662,149 @@ export class PlatformServer {
       })
     );
     app.use((req, res, next) => {
+      if (/^wxa-h5-[0-9a-f]{32}\.[0-9a-f]{32}\.localhost(?::\d+)?$/i.test(req.get('host') || '')) {
+        let match: string[] | null = /^\/__devices__\/([\da-f-]+)\/session\/([\da-f-]+)\/__h5(?:_sri)?__\/(https?)\/([^/]+)(\/.*)?$/.exec(
+          req.path
+        );
+        if (!match) {
+          const entry = [...this.runners].find(
+            ([id, live]) => new URL(h5Origin(live.previewOrigin, this.previewUrl(id, live.lease))).host === req.get('host')
+          );
+          if (entry && entry[1].h5TargetOrigin) {
+            const target = new URL(req.originalUrl, entry[1].h5TargetOrigin);
+            match = ['', entry[0], entry[1].lease, target.protocol.slice(0, -1), target.host, target.pathname];
+          }
+        }
+        const live = match && this.runners.get(match[1]);
+        if (
+          !match ||
+          !live ||
+          live.lease !== match[2] ||
+          new URL(h5Origin(live.previewOrigin, this.previewUrl(match![1], live.lease))).host !== req.get('host')
+        )
+          return res.status(403).send('H5 device/session mismatch');
+        if (req.get('origin') && req.get('origin') !== h5Origin(live.previewOrigin, this.previewUrl(match[1], live.lease)))
+          return res.status(403).send('H5 origin mismatch');
+        safe(async () => {
+          const target = match[3] + '://' + match[4] + (match[5] || '/') + new URL(req.originalUrl, 'http://localhost').search;
+          const prefix = this.previewUrl(match[1], match[2]).replace(/\/$/, '');
+          const headers = new Headers();
+          const forwarded: Record<string, string> = {};
+          for (const [key, value] of Object.entries(req.headers)) {
+            if (
+              !value ||
+              /^(?:host|connection|cookie|proxy-authorization|content-length|origin|referer|accept-encoding|sec-.+|x-wxa-.+)$/i.test(key)
+            )
+              continue;
+            forwarded[key] = Array.isArray(value) ? value.join(', ') : value;
+          }
+          if (req.get('origin') && live.h5TargetOrigin) forwarded.origin = live.h5TargetOrigin;
+          if (live.h5TargetUrl) {
+            const from = new URL(live.h5TargetUrl);
+            forwarded.referer = new URL(target).origin === from.origin ? from.href : from.origin + '/';
+          }
+          headers.set('x-wxa-headers', JSON.stringify(forwarded));
+          const abort = new AbortController();
+          res.once('close', () => abort.abort());
+          const started = Date.now();
+          let effectiveTarget = target;
+          const bytes = ['GET', 'HEAD'].includes(req.method) ? undefined : await this.readBytes(req, 100 * 1024 * 1024);
+          const bounded = ['script', 'style', 'iframe', 'document'].includes(req.get('sec-fetch-dest') || '');
+          const sendH5 = async () => {
+            try {
+              let response = await proxyFetch(
+                new Request('http://localhost/__wxa__/proxy/' + target.replace('://', '/'), {
+                  method: req.method,
+                  headers,
+                  signal: bounded ? AbortSignal.any([abort.signal, AbortSignal.timeout(30000)]) : abort.signal,
+                  body: bytes
+                }),
+                {
+                  fetch: async (input, init) => {
+                    effectiveTarget = String(input);
+                    return live.h5Send(input, init);
+                  },
+                  isAllowed: url => this.businessAllowed(url, live.managerOrigin)
+                }
+              );
+              response = await privateProxyScript(
+                response,
+                effectiveTarget,
+                req.get('sec-fetch-dest') || '',
+                req.path.includes('/__h5_sri__/')
+              );
+              if (bounded && response.body)
+                response = new Response(await response.arrayBuffer(), { status: response.status, headers: response.headers });
+              return response;
+            } catch {
+              return new Response('H5 upstream transfer failed or exceeded 30 seconds', {
+                status: 502,
+                headers: { 'x-wxa-proxy-error': '1', 'content-type': 'text/plain' }
+              });
+            }
+          };
+          let attempts = 1;
+          let upstream = await sendH5();
+          if (
+            !abort.signal.aborted &&
+            ['GET', 'HEAD'].includes(req.method) &&
+            upstream.status === 502 &&
+            upstream.headers.get('x-wxa-proxy-error')
+          ) {
+            await upstream.body?.cancel();
+            attempts++;
+            upstream = await sendH5();
+          }
+          this.store.put('traffic', {
+            deviceId: match[1],
+            proxyId: this.device(match[1]).proxyId,
+            scope: 'H5',
+            attempts,
+            method: req.method,
+            status: upstream.status,
+            latencyMs: Date.now() - started,
+            url: target
+          });
+          const mime = upstream.headers.get('content-type') || '';
+          if (/text\/html/i.test(mime) && upstream.ok && ['iframe', 'document'].includes(req.get('sec-fetch-dest') || '')) {
+            live.h5TargetOrigin = new URL(effectiveTarget).origin;
+            live.h5TargetUrl = effectiveTarget;
+          }
+          if (!upstream.ok)
+            return res
+              .status(upstream.status)
+              .type('text/plain')
+              .send('H5 请求失败：HTTP ' + upstream.status);
+          res.set({
+            'Cache-Control': 'no-store',
+            'Content-Security-Policy': `default-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; connect-src 'self'; frame-src 'self'; worker-src 'none'; form-action 'self'; base-uri 'none'; frame-ancestors 'self' ${live.previewOrigin} ${live.managerOrigin}`,
+            'Origin-Agent-Cluster': '?1',
+            'Referrer-Policy': 'no-referrer',
+            'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=()'
+          });
+          for (const key of ['content-type', 'content-range', 'accept-ranges', 'x-wxa-proxy-error'])
+            if (upstream.headers.get(key)) res.set(key, upstream.headers.get(key)!);
+          if (req.method === 'HEAD') return res.status(upstream.status).end();
+          if (/text\/(?:html|css)/i.test(mime)) {
+            res.set('content-type', mime.replace(/;\s*charset=[^;]+/i, '') + '; charset=utf-8');
+            return res
+              .status(upstream.status)
+              .send(
+                rewriteH5(
+                  new TextDecoder(/charset=([^;\s]+)/i.exec(mime)?.[1] || 'utf-8').decode(await upstream.arrayBuffer()),
+                  mime,
+                  effectiveTarget,
+                  prefix,
+                  this.device(match[1]).fingerprint.userAgent
+                )
+              );
+          }
+          res.status(upstream.status);
+          if (upstream.body) await pipeline(Readable.fromWeb(upstream.body as any), res);
+          else res.end();
+        })(req, res, next);
+        return;
+      }
       if (!isPreviewHost(req.get('host') || '')) return next();
       const m = /^\/__devices__\/([\da-f-]+)\/session\/([\da-f-]+)(\/.*)?$/.exec(req.path);
       const live = m && this.runners.get(m[1]);
@@ -927,7 +1074,9 @@ export class PlatformServer {
         lease: active.lease
       };
     this.starting.add(id);
-    let allocated: CatalogServer | undefined, sender: ReturnType<typeof outboundFetch> | undefined;
+    let allocated: CatalogServer | undefined,
+      sender: ReturnType<typeof outboundFetch> | undefined,
+      h5Sender: ReturnType<typeof outboundFetch> | undefined;
     try {
       if (active) {
         requireValue(takeover, '设备已在其他标签页预览，请明确接管');
@@ -956,6 +1105,11 @@ export class PlatformServer {
         `https://servicewechat.com/${d.appid}/${encodeURIComponent(String(pkg.version))}/page-frame.html`
       );
       sender = send;
+      const h5Send = outboundFetch(proxy ? this.store.decrypt(proxy.secret) : undefined, d.fingerprint.userAgent, {
+        jar,
+        save: () => this.store.put('cookies', { id, jar: jar.toJSON() })
+      });
+      h5Sender = h5Send;
       requireValue(!d.environment?.proxyLocation || proxy, '代理定位需要绑定代理');
       this.store.put('devices', { ...d, state: 'starting' });
       const resolved = await resolveEnvironment(d.fingerprint, d.environment, send);
@@ -1001,12 +1155,24 @@ export class PlatformServer {
         isAllowed: url => this.businessAllowed(url, isolation.managerOrigin),
         record: value => this.store.put('traffic', { ...value, deviceId: id, proxyId: d.proxyId, scope: 'WebSocket' })
       });
-      this.runners.set(id, { server, lease, owner, ...isolation, backendToken, seen: Date.now(), send, sockets, heartbeats: new Set() });
+      this.runners.set(id, {
+        server,
+        lease,
+        owner,
+        ...isolation,
+        backendToken,
+        seen: Date.now(),
+        send,
+        h5Send,
+        sockets,
+        heartbeats: new Set()
+      });
       this.store.put('devices', { ...d, state: 'previewing', lastUsedAt: now() });
       return { url: publicPath + '/', isolatedUrl: isolation.previewOrigin + publicPath + '/', lease };
     } catch (error) {
       if (!this.runners.has(id)) {
         sender?.close();
+        h5Sender?.close();
         await allocated?.close();
         const d = this.store.get('devices', id);
         if (d) this.store.put('devices', { ...d, state: 'stopped' });
@@ -1041,7 +1207,13 @@ export class PlatformServer {
   }
   private businessAllowed(url: URL, managerOrigin: string) {
     const normalized = new URL(url.href.replace(/^ws/, 'http'));
-    if (isPreviewHost(normalized.host) || normalized.origin === managerOrigin || normalized.origin === this.address) return false;
+    if (
+      isPreviewHost(normalized.host) ||
+      /^wxa-h5-[0-9a-f]{32}\.[0-9a-f]{32}\.localhost(?::\d+)?$/.test(normalized.host) ||
+      normalized.origin === managerOrigin ||
+      normalized.origin === this.address
+    )
+      return false;
     if (/^\/(?:api\/platform\/|__devices__\/)/.test(normalized.pathname)) return false;
     const port = normalized.port;
     if (port && (new URL(this.address).port === port || [...this.runners.values()].some(r => new URL(r.server.url).port === port)))
@@ -1059,6 +1231,7 @@ export class PlatformServer {
       for (const ws of live.heartbeats) ws.close(4001, 'Preview ended');
       live.sockets.close();
       live.send.close();
+      live.h5Send.close();
       await live.server.close();
     }
     const d = this.store.get('devices', id);
@@ -1072,7 +1245,7 @@ export class PlatformServer {
     if (!live || live.lease !== lease) return res.status(409).json({ error: '预览会话已结束或被接管' });
     res.setHeader(
       'Content-Security-Policy',
-      `frame-src 'self' blob:; frame-ancestors 'self' ${live.managerOrigin}; form-action 'none'; base-uri 'self'; object-src 'none'; sandbox allow-scripts allow-same-origin allow-downloads`
+      `frame-src 'self' blob: ${h5Origin(live.previewOrigin, this.previewUrl(id, lease))}; frame-ancestors 'self' ${live.managerOrigin}; form-action 'none'; base-uri 'self'; object-src 'none'; sandbox allow-scripts allow-same-origin allow-downloads`
     );
     const d = this.device(id),
       prefix = this.previewUrl(id, lease).replace(/\/$/, '');

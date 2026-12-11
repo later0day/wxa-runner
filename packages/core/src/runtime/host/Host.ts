@@ -707,6 +707,7 @@ export class Host implements HostApi {
         loadRegionData: fetchRegionData
       }),
       ...createWebViewApis({
+        emitToService: (webviewId, event, data) => this.emitToService(event, data, webviewId),
         deviceMode: !!this.info.deviceSession,
         documentOf: webviewId => this.pages.get(webviewId)?.win?.document,
         emitToWebview: (webviewId, event, data) => this.emitToWebview(webviewId, event, data)
