@@ -165,7 +165,7 @@ async function boot() {
     createNetworkApis({
       transport: info.networkTransport,
       emit,
-      defaultTimeout: () => 15000,
+      defaultTimeout: (kind = 'request') => config.networkTimeout?.[kind] || 60000,
       onRequest: request => {
         requests.add(request);
         update();

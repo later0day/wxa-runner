@@ -674,7 +674,7 @@ export class Host implements HostApi {
       ...createNetworkApis({
         transport: this.info.networkTransport,
         emit: (event, data) => this.emitToService(event, data),
-        defaultTimeout: () => this.info.wxConfig.networkTimeout?.request || 60000,
+        defaultTimeout: (kind = 'request') => this.info.wxConfig.networkTimeout?.[kind] || 60000,
         routes: this.routes,
         onRequest: request => this.requests.add(request),
         onMocked: (request, response, signal) => this.mockMirror?.show(request, response, signal)

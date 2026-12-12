@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import os from 'node:os';
+import http from 'node:http';
 import path from 'node:path';
 import { createHash, randomBytes } from 'node:crypto';
 import { chromium, type Browser, type BrowserContext, type Page } from 'playwright';
@@ -234,6 +235,45 @@ describe.skipIf(!e2eReady)('小游戏适配器接管存储后的设备隔离', (
     const rows = JSON.parse(fs.readFileSync(snapshot, 'utf8'));
     const saved = rows.entries.find(([name]: [string]) => name.endsWith('/persisted.json'));
     expect(fs.readFileSync(path.join(directory, first.fileSession + '.files', saved[1].blob), 'utf8')).toBe('{"fixture":"cached-A"}\n');
+  });
+  it('浏览器超时也写入设备错误，保留请求路径但不记录查询凭据', async () => {
+    const upstream = http.createServer((_req, res) => {
+      const timer = setTimeout(() => res.end('late response'), 500);
+      res.on('close', () => clearTimeout(timer));
+    });
+    await new Promise<void>(resolve => upstream.listen(0, '127.0.0.1', resolve));
+    const origin = 'http://127.0.0.1:' + (upstream.address() as any).port;
+    try {
+      const result = await a.evaluate(
+        url =>
+          new Promise(resolve =>
+            wx.request({ url, timeout: 100, success: () => resolve('unexpected success'), fail: (error: any) => resolve(error.errMsg) })
+          ),
+        origin + '/client-timeout?token=DO_NOT_RECORD'
+      );
+      expect(result).toContain('timeout');
+      let message: any;
+      for (let i = 0; i < 30 && !message; i++) {
+        message = server.store
+          .list('errors')
+          .filter(row => row.deviceId === first.id)
+          .map(row => {
+            try {
+              return JSON.parse(row.message);
+            } catch {
+              return null;
+            }
+          })
+          .find(row => row?.type === 'client-request-failed' && row.url === origin + '/client-timeout');
+        if (!message) await new Promise(resolve => setTimeout(resolve, 100));
+      }
+      expect(message).toMatchObject({ type: 'client-request-failed', url: origin + '/client-timeout', method: 'GET', error: 'timeout' });
+      expect(message.durationMs).toBeGreaterThanOrEqual(90);
+      expect(JSON.stringify(message)).not.toContain('DO_NOT_RECORD');
+    } finally {
+      upstream.closeAllConnections();
+      await new Promise<void>(resolve => upstream.close(() => resolve()));
+    }
   });
   it('服务重启和新浏览器上下文后，两台设备仍各自恢复数据', async () => {
     await stop(first.id, a);

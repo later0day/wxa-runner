@@ -1,0 +1,14 @@
+The CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.
+
+ RUN  v1.6.1 /root/wxa/wxa-runner
+
+ ✓ tests/unit/proxyFetch.test.ts  (21 tests) 74ms
+ ✓ tests/unit/networkTransport.test.ts  (10 tests) 48ms
+ ✓ tests/unit/apis.test.ts  (44 tests) 471ms
+ ✓ tests/platform/proxy.test.ts  (21 tests) 562ms
+
+ Test Files  4 passed (4)
+      Tests  96 passed (96)
+   Start at  17:34:36
+   Duration  3.69s (transform 4.60s, setup 1ms, collect 6.91s, tests 1.16s, environment 5ms, prepare 1.96s)
+

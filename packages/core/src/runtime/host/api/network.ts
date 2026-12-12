@@ -21,7 +21,7 @@ export interface NetworkApiOptions {
   transport?: NetworkTransport;
   /** 向逻辑层派发事件 */
   emit: (event: string, data: Record<string, unknown>) => void;
-  defaultTimeout: () => number;
+  defaultTimeout: (kind?: 'request' | 'downloadFile' | 'uploadFile') => number;
   /** 请求拦截，只作用于 wx.request */
   routes?: RequestRoutes;
   /** wx.request 发出时调用，早于拦截和转发 */
@@ -141,14 +141,21 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
         };
   }
 
-  const startTask = (args: any, run: (signal: AbortSignal, id: string) => Promise<void>): string => {
+  const startTask = (
+    args: any,
+    run: (signal: AbortSignal, id: string) => Promise<void>,
+    kind: 'request' | 'downloadFile' | 'uploadFile' = 'request'
+  ): string => {
     const id = String(++taskSeq);
     const controller = new AbortController();
-    const timeout = args.timeout || options.defaultTimeout();
-    const timer = timeout > 0 ? setTimeout(() => controller.abort(new Error('timeout')), timeout) : null;
+    const timeout = args.timeout || options.defaultTimeout(kind);
     controllers.set(id, controller);
     // 任务 id 先同步返回给基础库，结果事件之后再推送
     setTimeout(() => {
+      // Native requests run outside the game's JS thread. Our deferred task must
+      // get its full network budget after synchronous game startup releases JS,
+      // rather than aborting before fetch has even had a chance to start.
+      const timer = timeout > 0 ? setTimeout(() => controller.abort(new Error('timeout')), timeout) : null;
       run(controller.signal, id).finally(() => {
         if (timer) clearTimeout(timer);
         controllers.delete(id);
@@ -260,76 +267,84 @@ export function createNetworkApis(options: NetworkApiOptions): Record<string, Ap
   };
 
   const createDownloadTask: ApiHandler = (args, { api }) => {
-    const downloadTaskId = startTask(args, async (signal, id) => {
-      try {
-        checkHttp(args.url, 'downloadFile');
-        const res = await proxyFetch(args.url, { method: 'GET', header: args.header, signal });
-        emit('onDownloadTaskStateChange', { downloadTaskId: id, state: 'headersReceived', header: res.header, cookies: res.cookies });
-        const blob = await res.response.blob();
-        emit('onDownloadTaskStateChange', {
-          downloadTaskId: id,
-          state: 'progressUpdate',
-          progress: 100,
-          totalBytesWritten: blob.size,
-          totalBytesExpectedToWrite: blob.size
-        });
-        // 不用 blob: 地址：image 组件会把它当成页面相对路径
-        const fileName = new URL(args.url).pathname.split('/').pop() || '';
-        const tempFilePath = await saveTempFile(blob, tempFileType(fileName, blob.type, 'tmp'));
-        emit('onDownloadTaskStateChange', {
-          downloadTaskId: id,
-          state: 'success',
-          tempFilePath,
-          statusCode: res.statusCode,
-          header: res.header,
-          profile: {}
-        });
-      } catch (error) {
-        if ((error as any)?.code === 'WXA_HTTP_ONLY')
-          reportFallback({ api: 'downloadFile', transport: new URL(args.url).protocol.slice(0, -1).toUpperCase(), url: args.url });
-        emit('onDownloadTaskStateChange', {
-          downloadTaskId: id,
-          state: 'fail',
-          errMsg: `downloadFile:fail ${reason(error)}`,
-          ...fallbackDetails(error)
-        });
-      }
-    });
+    const downloadTaskId = startTask(
+      args,
+      async (signal, id) => {
+        try {
+          checkHttp(args.url, 'downloadFile');
+          const res = await proxyFetch(args.url, { method: 'GET', header: args.header, signal });
+          emit('onDownloadTaskStateChange', { downloadTaskId: id, state: 'headersReceived', header: res.header, cookies: res.cookies });
+          const blob = await res.response.blob();
+          emit('onDownloadTaskStateChange', {
+            downloadTaskId: id,
+            state: 'progressUpdate',
+            progress: 100,
+            totalBytesWritten: blob.size,
+            totalBytesExpectedToWrite: blob.size
+          });
+          // 不用 blob: 地址：image 组件会把它当成页面相对路径
+          const fileName = new URL(args.url).pathname.split('/').pop() || '';
+          const tempFilePath = await saveTempFile(blob, tempFileType(fileName, blob.type, 'tmp'));
+          emit('onDownloadTaskStateChange', {
+            downloadTaskId: id,
+            state: 'success',
+            tempFilePath,
+            statusCode: res.statusCode,
+            header: res.header,
+            profile: {}
+          });
+        } catch (error) {
+          if ((error as any)?.code === 'WXA_HTTP_ONLY')
+            reportFallback({ api: 'downloadFile', transport: new URL(args.url).protocol.slice(0, -1).toUpperCase(), url: args.url });
+          emit('onDownloadTaskStateChange', {
+            downloadTaskId: id,
+            state: 'fail',
+            errMsg: `downloadFile:fail ${reason(error)}`,
+            ...fallbackDetails(error)
+          });
+        }
+      },
+      'downloadFile'
+    );
     return ok(api, { downloadTaskId });
   };
 
   const createUploadTask: ApiHandler = (args, { api }) => {
-    const uploadTaskId = startTask(args, async (signal, id) => {
-      try {
-        checkHttp(args.url, 'uploadFile');
-        const source = await fetch(args.filePath);
-        if (!source.ok) throw new Error(`file not exist ${diagnosticResourcePath(args.filePath)}`);
-        const file = await source.blob();
-        const form = new FormData();
-        for (const [key, value] of Object.entries(args.formData || {})) form.append(key, String(value));
-        form.append(args.name || 'file', file, String(args.filePath).split('/').pop() || 'file');
+    const uploadTaskId = startTask(
+      args,
+      async (signal, id) => {
+        try {
+          checkHttp(args.url, 'uploadFile');
+          const source = await fetch(args.filePath);
+          if (!source.ok) throw new Error(`file not exist ${diagnosticResourcePath(args.filePath)}`);
+          const file = await source.blob();
+          const form = new FormData();
+          for (const [key, value] of Object.entries(args.formData || {})) form.append(key, String(value));
+          form.append(args.name || 'file', file, String(args.filePath).split('/').pop() || 'file');
 
-        const res = await proxyFetch(args.url, { method: 'POST', header: args.header, body: form, signal });
-        const data = await res.response.text();
-        emit('onUploadTaskStateChange', {
-          uploadTaskId: id,
-          state: 'progressUpdate',
-          progress: 100,
-          totalBytesSent: file.size,
-          totalBytesExpectedToSend: file.size
-        });
-        emit('onUploadTaskStateChange', { uploadTaskId: id, state: 'success', data, statusCode: res.statusCode, header: res.header });
-      } catch (error) {
-        if ((error as any)?.code === 'WXA_HTTP_ONLY')
-          reportFallback({ api: 'uploadFile', transport: new URL(args.url).protocol.slice(0, -1).toUpperCase(), url: args.url });
-        emit('onUploadTaskStateChange', {
-          uploadTaskId: id,
-          state: 'fail',
-          errMsg: `uploadFile:fail ${reason(error)}`,
-          ...fallbackDetails(error)
-        });
-      }
-    });
+          const res = await proxyFetch(args.url, { method: 'POST', header: args.header, body: form, signal });
+          const data = await res.response.text();
+          emit('onUploadTaskStateChange', {
+            uploadTaskId: id,
+            state: 'progressUpdate',
+            progress: 100,
+            totalBytesSent: file.size,
+            totalBytesExpectedToSend: file.size
+          });
+          emit('onUploadTaskStateChange', { uploadTaskId: id, state: 'success', data, statusCode: res.statusCode, header: res.header });
+        } catch (error) {
+          if ((error as any)?.code === 'WXA_HTTP_ONLY')
+            reportFallback({ api: 'uploadFile', transport: new URL(args.url).protocol.slice(0, -1).toUpperCase(), url: args.url });
+          emit('onUploadTaskStateChange', {
+            uploadTaskId: id,
+            state: 'fail',
+            errMsg: `uploadFile:fail ${reason(error)}`,
+            ...fallbackDetails(error)
+          });
+        }
+      },
+      'uploadFile'
+    );
     return ok(api, { uploadTaskId });
   };
 

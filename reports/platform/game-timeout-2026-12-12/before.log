@@ -1,0 +1,58 @@
+The CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.
+
+ RUN  v1.6.1 /root/wxa/wxa-runner
+
+ ❯ tests/e2e/game.test.ts  (16 tests | 2 failed | 14 skipped) 16773ms
+   ❯ tests/e2e/game.test.ts > 小游戏：官方 WAGame、真实 Canvas、分包和 code API > 小游戏默认请求可等待超过 15 秒，并继续遵守业务显式的短超时
+     → expected { Object (error) } to deeply equal { status: 200, …(1) }
+   ❯ tests/e2e/game.test.ts > 小游戏：官方 WAGame、真实 Canvas、分包和 code API > 游戏同步代码阻塞后，排队的请求仍有完整执行超时预算
+     → expected 'request:fail request:fail timeout' to be 200 // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/e2e/game.test.ts > 小游戏：官方 WAGame、真实 Canvas、分包和 code API > 小游戏默认请求可等待超过 15 秒，并继续遵守业务显式的短超时
+AssertionError: expected { Object (error) } to deeply equal { status: 200, …(1) }
+
+- Expected
++ Received
+
+  Object {
+-   "data": "download fixture",
+-   "status": 200,
++   "error": "request:fail request:fail timeout",
+  }
+
+ ❯ tests/e2e/game.test.ts:99:20
+     97|       url
+     98|     );
+     99|     expect(result).toEqual({ status: 200, data: 'download fixture' });
+       |                    ^
+    100|     const short = await page.evaluate(
+    101|       url =>
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  tests/e2e/game.test.ts > 小游戏：官方 WAGame、真实 Canvas、分包和 code API > 游戏同步代码阻塞后，排队的请求仍有完整执行超时预算
+AssertionError: expected 'request:fail request:fail timeout' to be 200 // Object.is equality
+
+- Expected: 
+200
+
++ Received: 
+"request:fail request:fail timeout"
+
+ ❯ tests/e2e/game.test.ts:121:20
+    119|       return result;
+    120|     }, url);
+    121|     expect(result).toBe(200);
+       |                    ^
+    122|   });
+    123|   it('导入的小游戏以 release 环境运行，未声明的展示版本保持未知', asyn…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 14 skipped (16)
+   Start at  17:27:17
+   Duration  18.28s (transform 507ms, setup 0ms, collect 1.21s, tests 16.77s, environment 0ms, prepare 80ms)
+

@@ -1,0 +1,107 @@
+{
+  "recordedAt": "2026-12-12T09:39:36.776Z",
+  "deviceId": "46ae00f0-9431-4444-8c2f-35991fa9590c",
+  "name": "导入验证-英雄没有闪-226",
+  "appid": "wx770a587e71f5f0aa",
+  "proxyBound": true,
+  "direct": false,
+  "requireDeviceProxy": true,
+  "observer": "server-side Playwright Chromium",
+  "observationSeconds": 90,
+  "samples": [
+    {
+      "afterSeconds": 15,
+      "scene": "login",
+      "phase": "entry-executed",
+      "errors": []
+    },
+    {
+      "afterSeconds": 30,
+      "scene": "login",
+      "phase": "entry-executed",
+      "errors": []
+    },
+    {
+      "afterSeconds": 45,
+      "scene": "login",
+      "phase": "entry-executed",
+      "errors": []
+    },
+    {
+      "afterSeconds": 60,
+      "scene": "login",
+      "phase": "entry-executed",
+      "errors": []
+    },
+    {
+      "afterSeconds": 75,
+      "scene": "login",
+      "phase": "entry-executed",
+      "errors": []
+    },
+    {
+      "afterSeconds": 90,
+      "scene": "login",
+      "phase": "entry-executed",
+      "errors": []
+    }
+  ],
+  "requests": [
+    {
+      "method": "POST",
+      "url": "https://datain.gzyxnetwork.com/api/v1/gn/sqw/app_event_analytics",
+      "state": "success",
+      "durationMs": 1862
+    },
+    {
+      "method": "POST",
+      "url": "https://gapigameh5.shxnetwork.com/api/v1/domain/toggle",
+      "state": "success",
+      "durationMs": 1863
+    },
+    {
+      "method": "POST",
+      "url": "https://api.datanexus.qq.com/data-nexus-config/v1/sdk/config/get",
+      "state": "success",
+      "durationMs": 1873
+    },
+    {
+      "method": "GET",
+      "url": "https://yxmys-login.hwlwa2.com:8000/client_patch_v1",
+      "state": "success",
+      "durationMs": 1586
+    },
+    {
+      "method": "GET",
+      "url": "https://yxmys-login.hwlwa2.com:8000/feat_switch",
+      "state": "success",
+      "durationMs": 417
+    },
+    {
+      "method": "GET",
+      "url": "https://te-receiver.iplay-inc.com/config",
+      "state": "success",
+      "durationMs": 1781
+    },
+    {
+      "method": "POST",
+      "url": "https://te-receiver.iplay-inc.com/sync_xcx",
+      "state": "success",
+      "durationMs": 1777
+    },
+    {
+      "method": "POST",
+      "url": "https://datain.gzyxnetwork.com/api/v1/gn/sqw/app_event_analytics",
+      "state": "success",
+      "durationMs": 563
+    },
+    {
+      "method": "POST",
+      "url": "https://datain.gzyxnetwork.com/api/v1/gn/sqw/app_event_analytics",
+      "state": "success",
+      "durationMs": 505
+    }
+  ],
+  "browserRequestFailures": [],
+  "realLoginAndGameplayVerified": false
+}

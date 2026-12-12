@@ -188,7 +188,35 @@ export async function prepareDeviceSession(info: any): Promise<KeyValueStore | u
       }).catch(() => {});
     };
     window.addEventListener('error', e => report(e.message));
-    window.addEventListener('unhandledrejection', e => report(String(e.reason?.message || e.reason)));
+    window.addEventListener('unhandledrejection', e => report(String(e.reason?.message || e.reason?.errMsg || e.reason)));
+    // A browser timeout can happen before the relay receives the request, or
+    // after upstream headers returned 200. Keep client failures separately so
+    // the management error list does not misleadingly show only HTTP successes.
+    const requests = new Map<number, { method: string; url: string }>();
+    window.addEventListener('wxa:traffic', event => {
+      const row = (event as CustomEvent).detail;
+      if (row.state === 'pending') {
+        try {
+          const url = new URL(row.url);
+          requests.set(row.id, { method: String(row.method).slice(0, 16), url: (url.origin + url.pathname).slice(0, 2048) });
+          if (requests.size > 500) requests.delete(requests.keys().next().value!);
+        } catch {
+          /* Invalid business URLs are still reported by the caller. */
+        }
+      } else if (row.state === 'fail' || row.state === 'success') {
+        const request = requests.get(row.id);
+        requests.delete(row.id);
+        if (request && row.state === 'fail' && !row.degraded)
+          report(
+            JSON.stringify({
+              type: 'client-request-failed',
+              ...request,
+              durationMs: row.duration,
+              error: String(row.error || '').slice(0, 1000)
+            })
+          );
+      }
+    });
     window.addEventListener(
       'pagehide',
       () => {

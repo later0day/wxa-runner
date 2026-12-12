@@ -45,7 +45,9 @@ describe.skipIf(!e2eReady)('小游戏：官方 WAGame、真实 Canvas、分包�
     codeServer = http.createServer((req, res) => {
       if (req.method === 'GET') {
         res.setHeader('Content-Type', 'text/plain');
-        res.end('download fixture');
+        const delay = Number(new URL(req.url!, 'http://localhost').searchParams.get('delay')) || 0;
+        const timer = setTimeout(() => res.end('download fixture'), delay);
+        res.on('close', () => clearTimeout(timer));
         return;
       }
       let body = '';
@@ -80,6 +82,71 @@ describe.skipIf(!e2eReady)('小游戏：官方 WAGame、真实 Canvas、分包�
     codeServer?.closeAllConnections();
     await new Promise<void>(r => codeServer?.close(() => r()));
     if (root) fs.rmSync(root, { recursive: true, force: true });
+  });
+  it('小游戏默认请求可等待超过 15 秒，并继续遵守业务显式的短超时', async () => {
+    const url = `http://127.0.0.1:${(codeServer.address() as any).port}/slow?delay=19000`;
+    const result = await page.evaluate(
+      url =>
+        new Promise(resolve => {
+          wx.request({
+            url,
+            success: (res: any) => resolve({ status: res.statusCode, data: res.data }),
+            fail: (error: any) => resolve({ error: error.errMsg })
+          });
+        }),
+      url
+    );
+    expect(result).toEqual({ status: 200, data: 'download fixture' });
+    const short = await page.evaluate(
+      url =>
+        new Promise(resolve => {
+          wx.request({ url, timeout: 100, success: () => resolve('unexpected success'), fail: (error: any) => resolve(error.errMsg) });
+        }),
+      url
+    );
+    expect(short).toContain('timeout');
+  }, 30000);
+  it('游戏同步代码阻塞后，排队的请求仍有完整执行超时预算', async () => {
+    const url = `http://127.0.0.1:${(codeServer.address() as any).port}/fast`;
+    const result = await page.evaluate(url => {
+      const result = new Promise(resolve =>
+        wx.request({ url, timeout: 250, success: (res: any) => resolve(res.statusCode), fail: (error: any) => resolve(error.errMsg) })
+      );
+      const until = performance.now() + 500;
+      while (performance.now() < until) {
+        /* Synchronous Cocos initialization. */
+      }
+      return result;
+    }, url);
+    expect(result).toBe(200);
+  });
+  it('小游戏分别读取请求和下载的配置超时', async () => {
+    const url = `http://127.0.0.1:${(codeServer.address() as any).port}/slow?delay=500`;
+    await page.evaluate(() => {
+      (window as any).__wxConfig.networkTimeout = { request: 1000, downloadFile: 100 };
+    });
+    try {
+      const request = await page.evaluate(
+        url =>
+          new Promise(resolve =>
+            wx.request({ url, success: (res: any) => resolve(res.statusCode), fail: (error: any) => resolve(error.errMsg) })
+          ),
+        url
+      );
+      expect(request).toBe(200);
+      const download = await page.evaluate(
+        url =>
+          new Promise(resolve =>
+            wx.downloadFile({ url, success: () => resolve('unexpected success'), fail: (error: any) => resolve(error.errMsg) })
+          ),
+        url
+      );
+      expect(download).toContain('timeout');
+    } finally {
+      await page.evaluate(() => {
+        (window as any).__wxConfig.networkTimeout = { request: 60000, downloadFile: 60000 };
+      });
+    }
   });
   it('导入的小游戏以 release 环境运行，未声明的展示版本保持未知', async () => {
     expect(await page.evaluate(() => (window as any).wx.getAccountInfoSync())).toMatchObject({
