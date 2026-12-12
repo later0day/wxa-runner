@@ -1,0 +1,84 @@
+{
+  "at": "2026-12-12T07:24:01.050Z",
+  "scope": "Server-side Playwright on deployed loopback service; client Codex browser not observed",
+  "deviceId": "46ae00f0-9431-4444-8c2f-35991fa9590c",
+  "manager": "http://localhost:3000",
+  "httpStatus": 200,
+  "proxyBound": true,
+  "direct": false,
+  "delaysMs": 18000,
+  "delays": [
+    "claim",
+    "storage"
+  ],
+  "readyMs": 37950,
+  "samples": [
+    {
+      "elapsedMs": 42950,
+      "state": "previewing"
+    },
+    {
+      "elapsedMs": 47956,
+      "state": "previewing"
+    },
+    {
+      "elapsedMs": 52960,
+      "state": "previewing"
+    },
+    {
+      "elapsedMs": 59828,
+      "state": "previewing"
+    },
+    {
+      "elapsedMs": 68256,
+      "state": "previewing"
+    },
+    {
+      "elapsedMs": 78746,
+      "state": "previewing"
+    },
+    {
+      "elapsedMs": 86916,
+      "state": "previewing"
+    },
+    {
+      "elapsedMs": 93026,
+      "state": "previewing"
+    },
+    {
+      "elapsedMs": 100752,
+      "state": "previewing"
+    },
+    {
+      "elapsedMs": 106684,
+      "state": "previewing"
+    },
+    {
+      "elapsedMs": 112984,
+      "state": "previewing"
+    },
+    {
+      "elapsedMs": 120812,
+      "state": "previewing"
+    }
+  ],
+  "preview": {
+    "origin": "http://wxa-52a387897cc2958f66ae3373ab429dc9.localhost:3000",
+    "secure": true,
+    "controlled": true,
+    "game": {
+      "phase": "entry-executed",
+      "entryExecuted": true,
+      "loaded": [
+        "game.js",
+        "cocos-js/assets/game.js",
+        "cocos-js/chunks/game.js",
+        "subpackages/script/game.js"
+      ],
+      "errors": []
+    },
+    "ended": false
+  },
+  "pageErrors": [],
+  "afterStop": "stopped"
+}

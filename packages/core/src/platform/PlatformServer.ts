@@ -72,6 +72,7 @@ export class PlatformServer {
       lease: string;
       owner: string;
       seen: number;
+      claimed?: boolean;
       attached?: string;
       sequence?: number;
       heartbeats: Set<WebSocket>;
@@ -950,6 +951,10 @@ export class PlatformServer {
           live.heartbeats.add(ws);
           ws.on('close', () => live.heartbeats.delete(ws));
           ws.on('error', () => ws.terminate());
+          // Browser protocol pong is independent of background JS timer throttling.
+          ws.on('pong', () => {
+            if (this.runners.get(heartbeat[1]) === live && live.attached === heartbeat[3]) live.seen = Date.now();
+          });
           ws.on('message', data => {
             if (this.runners.get(heartbeat[1]) !== live || live.attached !== heartbeat[3] || !this.previewAuthorized(req, live)) {
               ws.close(4001, 'Preview ended');
@@ -1134,7 +1139,7 @@ export class PlatformServer {
     try {
       if (active) {
         requireValue(takeover, '设备已在其他标签页预览，请明确接管');
-        await this.stopDevice(id, true);
+        await this.stopDevice(id, true, 'takeover');
       }
       requireValue(this.runners.size + this.starting.size <= Number(this.settings().maxPreviews), '已达到同时预览数量上限');
       const d = this.device(id),
@@ -1291,19 +1296,19 @@ export class PlatformServer {
   private previewUrl(id: string, lease: string) {
     return '/__devices__/' + id + '/session/' + lease + '/';
   }
-  async stopDevice(id: string, internal = false) {
+  async stopDevice(id: string, internal = false, reason = 'stopped') {
     requireValue(internal || !this.starting.has(id), '设备正在启动，请稍后停止');
     const live = this.runners.get(id);
     this.runners.delete(id);
     if (live) {
-      for (const ws of live.heartbeats) ws.close(4001, 'Preview ended');
+      for (const ws of live.heartbeats) ws.close(4001, reason);
       live.sockets.close();
       live.send.close();
       live.h5Send.close();
       await live.server.close();
     }
     const d = this.store.get('devices', id);
-    if (d) this.store.put('devices', { ...d, state: 'stopped' });
+    if (d) this.store.put('devices', { ...d, state: 'stopped', ...(live ? { lastStopReason: reason, lastStoppedAt: now() } : {}) });
   }
   private async preview(req: express.Request, res: express.Response) {
     const [, id, lease, tail = '/'] = /^\/__devices__\/([\da-f-]+)\/session\/([\da-f-]+)(\/.*)?$/.exec(req.path)!;
@@ -1336,6 +1341,7 @@ export class PlatformServer {
       requireValue(typeof b.client === 'string' && b.client.length >= 8, '无效控制端');
       requireValue(!live.attached || live.attached === b.client, '设备预览已被占用；请在管理页面明确接管');
       live.attached = b.client;
+      live.claimed = true;
       live.seen = Date.now();
       res.json({ ok: true });
       return;
@@ -1594,7 +1600,15 @@ export class PlatformServer {
     return check;
   }
   private async tick() {
-    for (const [id, live] of this.runners) if (Date.now() - live.seen > 15000) await this.stopDevice(id);
+    for (const [id, live] of this.runners) {
+      // Startup may still be downloading the SDK before it can claim the lease.
+      // Claimed previews get reconnect grace; an explicit close still stops immediately.
+      if (Date.now() - live.seen > (live.claimed ? 45000 : 60000)) {
+        await this.stopDevice(id, false, 'heartbeat-timeout');
+        continue;
+      }
+      for (const ws of live.heartbeats) if (ws.readyState === 1) ws.ping();
+    }
     const settings = this.settings();
     const due = this.store
       .list('proxies')

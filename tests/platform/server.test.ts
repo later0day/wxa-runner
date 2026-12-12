@@ -153,6 +153,13 @@ describe('platform management', () => {
       ws.once('open', resolve);
       ws.once('error', reject);
     });
+    const live = (server as any).runners.get(d.id);
+    live.seen = Date.now() - 20000;
+    const ping = new Promise(resolve => ws.once('ping', resolve));
+    await (server as any).tick();
+    await ping;
+    for (let i = 0; i < 50 && Date.now() - live.seen > 1000; i++) await new Promise(resolve => setTimeout(resolve, 10));
+    expect(Date.now() - live.seen).toBeLessThan(1000);
     const ack = new Promise(resolve => ws.once('message', data => resolve(data.toString())));
     ws.send('heartbeat');
     expect(await ack).toBe('ok');
@@ -175,6 +182,25 @@ describe('platform management', () => {
     await call('devices/' + d.id + '/stop', 'POST', {});
     expect(await closed).toBe(4001);
     expect(await rejected(url, { cookie, origin: base })).toBe(true);
+  });
+  it('allows startup and reconnect grace, but reclaims a genuinely abandoned claimed lease', async () => {
+    const d = await device();
+    const started = (await call('devices/' + d.id + '/start', 'POST', { owner: 'slow-start-owner' })).data;
+    const live = (server as any).runners.get(d.id);
+    live.seen = Date.now() - 20000;
+    await (server as any).tick();
+    expect((await call('devices/' + d.id)).data.state).toBe('previewing');
+    await fetch(base + started.url + '__platform__/claim', {
+      method: 'POST',
+      headers: { cookie, 'content-type': 'application/json' },
+      body: JSON.stringify({ client: 'slow-start-client' })
+    });
+    live.seen = Date.now() - 20000;
+    await (server as any).tick();
+    expect((await call('devices/' + d.id)).data.state).toBe('previewing');
+    live.seen = Date.now() - 46000;
+    await (server as any).tick();
+    expect((await call('devices/' + d.id)).data).toMatchObject({ state: 'stopped', lastStopReason: 'heartbeat-timeout' });
   });
   it('protects coverage and computes it from actual templates without starting a device', async () => {
     expect((await call('fingerprint-coverage', 'GET', undefined, false)).status).toBe(401);

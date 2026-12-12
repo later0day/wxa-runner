@@ -1,9 +1,9 @@
 /** Authenticated control channel: independent of the business HTTP pool.
- * The worker dies with the document; no preview lease timeout is extended. */
-export function startDeviceHeartbeat(base: string, client: string, ended: () => void): () => void {
+ * The worker dies with the document; only a live controller can renew a lease. */
+export function startDeviceHeartbeat(base: string, client: string, ended: (reason: string) => void): () => void {
   return startDeviceControl(base, client, ended).stop;
 }
-export function startDeviceControl(base: string, client: string, ended: () => void) {
+export function startDeviceControl(base: string, client: string, ended: (reason: string) => void) {
   let stopped = false,
     worker: Worker | undefined,
     serial = 0;
@@ -23,17 +23,17 @@ export function startDeviceControl(base: string, client: string, ended: () => vo
       failWrites();
     }
   };
-  const lost = () => {
+  const lost = (reason = '预览会话已失效，请在管理台重新打开预览') => {
     if (!stopped) {
       stop();
-      ended();
+      ended(reason);
     }
   };
   const fallback = () => {
     const timer = setInterval(() => {
       void fetch(base + '/__platform__/heartbeat', { method: 'POST', headers: { 'x-wxa-controller': client } })
         .then(r => {
-          if (!r.ok) lost();
+          if (r.status === 409 || r.status === 410) lost();
         })
         .catch(() => {});
     }, 5000);
@@ -48,8 +48,8 @@ export function startDeviceControl(base: string, client: string, ended: () => vo
     }
     cleanup = () => worker?.terminate();
     worker.onmessage = event => {
-      if (event.data === 'ended') {
-        lost();
+      if (event.data?.type === 'ended') {
+        lost(event.data.reason);
         return;
       }
       if (event.data?.type !== 'storage-ack') return;
@@ -125,8 +125,8 @@ function heartbeatWorker() {
     }
     if (timer) return;
     const { url, client } = event.data;
-    const finish = () => {
-      scope.postMessage('ended');
+    const finish = (reason = '预览会话已失效，请在管理台重新打开预览') => {
+      scope.postMessage({ type: 'ended', reason });
       scope.close();
     };
     const connect = () => {
@@ -147,7 +147,14 @@ function heartbeatWorker() {
         } catch {}
       };
       socket.onclose = event => {
-        if (event.code === 4001) finish();
+        if (event.code === 4001)
+          finish(
+            event.reason === 'heartbeat-timeout'
+              ? '预览连接持续中断，设备已停止；请在管理台重新打开预览'
+              : event.reason === 'takeover'
+                ? '此设备已由另一个预览控制端接管'
+                : '设备预览已停止，请在管理台重新打开预览'
+          );
         else setTimeout(connect, 1000);
       };
       socket.onerror = () => socket?.close();
@@ -166,7 +173,8 @@ function heartbeatWorker() {
           headers: { 'x-wxa-controller': client },
           signal: AbortSignal.timeout(10000)
         });
-        if (!r.ok) finish();
+        // A tunnel/proxy 5xx is not evidence of a revoked device lease.
+        if (r.status === 409 || r.status === 410) finish();
       } catch {
         /* Transient errors leave the original server lease expiry in force. */
       } finally {

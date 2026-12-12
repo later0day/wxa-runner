@@ -597,7 +597,7 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     void cdp.send('Page.crash').catch(() => {});
     await Promise.race([crashed, new Promise((_, reject) => setTimeout(() => reject(new Error('renderer did not crash')), 10000))]);
     let stopped = false;
-    for (let i = 0; i < 44; i++) {
+    for (let i = 0; i < 110; i++) {
       if ((await api('devices/' + device.id)).state === 'stopped') {
         stopped = true;
         break;
@@ -616,7 +616,7 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     expect(await call(restored, 'read')).toEqual({ value: 'confirmed-before-crash', file: 'confirmed-before-crash' });
     await page.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
     await page.locator('iframe.preview').waitFor({ state: 'detached' });
-  }, 60000);
+  }, 90000);
   it('finishes CSV, package, proxy, settings and device maintenance using the UI', async () => {
     page.on('dialog', d => void d.accept());
     await page.locator('[data-section=fingerprints]').click();
@@ -695,7 +695,29 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     await page.locator('tbody tr').filter({ hasText: 'UI edited device' }).getByRole('button', { name: '删除', exact: true }).click();
     await page.waitForFunction(() => !document.querySelector('tbody')?.textContent?.includes('UI edited device'));
   }, 90000);
-  it('keeps a live preview lease while synchronous business JS blocks the main thread beyond the disconnect timeout', async () => {
+  it('keeps a preview alive while its initial claim and saved storage load slowly', async () => {
+    const delays: string[] = [];
+    const handler = async (route: import('playwright').Route) => {
+      const url = route.request().url();
+      if (url.endsWith('/__platform__/claim') || (url.endsWith('/__platform__/storage') && route.request().method() === 'GET')) {
+        delays.push(url.endsWith('/claim') ? 'claim' : 'storage');
+        await new Promise(resolve => setTimeout(resolve, 18000));
+      }
+      await route.continue();
+    };
+    await page.context().route('**/__platform__/{claim,storage}', handler);
+    try {
+      const { device, frame } = await capturedPreview('Slow preparation acceptance');
+      expect(delays).toEqual(['claim', 'storage']);
+      expect((await api('devices/' + device.id)).state).toBe('previewing');
+      expect(await call(frame, 'read')).toBeTruthy();
+    } finally {
+      await page.context().unroute('**/__platform__/{claim,storage}', handler);
+      await page.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
+      await page.locator('iframe.preview').waitFor({ state: 'detached' });
+    }
+  }, 90000);
+  it('keeps a live preview lease during a 19-second synchronous business workload', async () => {
     const { device, frame } = await capturedPreview('CPU blocking acceptance');
     try {
       await frame.evaluate(() => {
