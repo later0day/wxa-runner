@@ -189,6 +189,10 @@ export async function prepareDeviceSession(info: any): Promise<KeyValueStore | u
     };
     window.addEventListener('error', e => report(e.message));
     window.addEventListener('unhandledrejection', e => report(String(e.reason?.message || e.reason?.errMsg || e.reason)));
+    window.addEventListener('wxa:login-state', event => {
+      const login = (event as CustomEvent).detail;
+      if (login?.status === 'failed') report(JSON.stringify({ type: 'login-failed', error: String(login.message).slice(0, 1000) }));
+    });
     // A browser timeout can happen before the relay receives the request, or
     // after upstream headers returned 200. Keep client failures separately so
     // the management error list does not misleadingly show only HTTP successes.

@@ -48,6 +48,7 @@ const state = {
   errors: [] as string[],
   errorDetails: [] as string[],
   diagnostics: [] as string[],
+  login: { status: 'idle' as 'idle' | 'pending' | 'failed' | 'succeeded', message: '' },
   missingApis: [] as string[],
   unavailableApis: [{ api: 'createPageManager', reason: 'Requires the WeChat native half-screen page host' }],
   pluginReports: [] as Array<{
@@ -65,23 +66,40 @@ const panel = dom.createElement('aside');
 panel.style.cssText =
   'position:fixed;bottom:56px;left:8px;right:8px;z-index:2147483647;max-height:35vh;overflow:auto;background:#172033eF;color:white;padding:12px;border-radius:10px;font:13px/1.6 sans-serif;white-space:pre-wrap';
 dom.body.appendChild(panel);
+const reloadPreview = nativeCreateElement('button');
+reloadPreview.textContent = '重新加载预览';
+reloadPreview.type = 'button';
+reloadPreview.style.cssText = 'display:block;margin-top:10px;padding:6px 12px;cursor:pointer';
+reloadPreview.title = '取码服务恢复后，重新加载当前预览；已保存的数据保留';
+reloadPreview.addEventListener('click', () => window.location.reload());
 dom.body.style.cssText = 'margin:0;overflow:hidden;background:#111827';
 const sheet = nativeCreateElement('style');
 sheet.textContent = '#game-canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}';
 nativeAppend(sheet);
 function update() {
   state.requests = requests.list();
+  const loginBlocked = state.login.status === 'failed';
+  const loginPending = state.login.status === 'pending';
+  const loginMessage = loginBlocked
+    ? '小游戏登录受阻\n' + state.login.message + '\n恢复取码服务后，可重新加载预览。'
+    : loginPending
+      ? '正在获取小游戏登录凭据…'
+      : '';
   panel.textContent = state.errors.length
-    ? '小游戏加载异常\n' + state.errors.slice(-5).join('\n')
-    : state.diagnostics.length
-      ? '小游戏运行日志\n' + state.diagnostics.slice(-5).join('\n')
-      : state.phase === 'loading'
-        ? '正在加载小游戏…'
-        : `小游戏入口已执行 · 已加载 ${state.loaded.length} 个包 · 绘制 ${state.draws} 次`;
+    ? '小游戏加载异常\n' + state.errors.slice(-5).join('\n') + (loginMessage ? '\n\n' + loginMessage : '')
+    : loginMessage ||
+      (state.diagnostics.length
+        ? '小游戏运行日志\n' + state.diagnostics.slice(-5).join('\n')
+        : state.phase === 'loading'
+          ? '正在加载小游戏…'
+          : `小游戏入口已执行 · 已加载 ${state.loaded.length} 个包 · 绘制 ${state.draws} 次`);
+  if (loginBlocked) panel.appendChild(reloadPreview);
   panel.hidden =
     state.draws > 0 &&
     state.errors.length === 0 &&
     state.diagnostics.length === 0 &&
+    !loginBlocked &&
+    !loginPending &&
     !new URLSearchParams(location.search).has('diagnostics');
 }
 function diagnostic(message: string) {
@@ -229,11 +247,31 @@ async function boot() {
     enableDeviceOrientationChangeListening: () => ({}),
     listenLoadSubPackageTaskStateChange: () => ({})
   });
+  let loginAttempt = 0;
   g.WeixinJSBridge = {
     invoke(api: string, args: any, callback?: (value: any) => void) {
+      const attempt = api === 'login' ? ++loginAttempt : 0;
+      if (attempt) {
+        state.login = { status: 'pending', message: '' };
+        update();
+      }
+      const deliver = (value: any) => {
+        if (attempt && attempt === loginAttempt) {
+          const succeeded = value?.errMsg === 'login:ok';
+          // Only retain the status and public failure reason. Successful codes
+          // belong to the business callback, never to diagnostics or reports.
+          state.login = {
+            status: succeeded ? 'succeeded' : 'failed',
+            message: succeeded ? '' : String(value?.errMsg || 'login:fail 未获得有效登录结果').slice(0, 1000)
+          };
+          window.dispatchEvent(new CustomEvent('wxa:login-state', { detail: { ...state.login } }));
+          update();
+        }
+        callback?.(value);
+      };
       const result = apis.invoke(api, args, { api, from: 'service', webviewId: 0 });
-      if (result instanceof Promise) result.then(value => callback?.(value));
-      else callback?.(result);
+      if (result instanceof Promise) result.then(deliver);
+      else deliver(result);
     },
     on(event: string, callback: (data: any) => void) {
       events.set(event, [...(events.get(event) || []), callback]);

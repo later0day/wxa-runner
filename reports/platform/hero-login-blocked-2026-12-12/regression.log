@@ -1,0 +1,15 @@
+The CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.
+
+ RUN  v1.6.1 /root/wxa/wxa-runner
+
+ ✓ tests/unit/apis.test.ts  (44 tests) 430ms
+(node:3759628) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/e2e/gameDeviceStorage.test.ts  (9 tests) 4234ms
+ ✓ tests/e2e/game.test.ts  (20 tests) 21466ms
+
+ Test Files  3 passed (3)
+      Tests  73 passed (73)
+   Start at  18:13:10
+   Duration  23.13s (transform 1.69s, setup 1ms, collect 3.10s, tests 26.13s, environment 0ms, prepare 874ms)
+

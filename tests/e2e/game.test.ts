@@ -347,4 +347,63 @@ describe.skipIf(!e2eReady)('小游戏：官方 WAGame、真实 Canvas、分包�
     expect(out).toMatchObject({ stored: 'written', asset: 'game asset', code: { code: 'game-code-1', errMsg: 'login:ok' } });
     expect(logins).toEqual([{ wxid: 'fixture-game-wxid', appid: 'wx0000000000000003' }]);
   });
+  it('取码失败时官方基础库调用 fail 和 complete，而不是静默留在登录封面', async () => {
+    await page.route('**/__wxa__/api/code-login', route =>
+      route.fulfill({
+        status: 503,
+        contentType: 'application/json',
+        body: JSON.stringify({ error: 'code API 没有在线且支持取码的设备，请先恢复取码设备' })
+      })
+    );
+    try {
+      const result = await page.evaluate(
+        () =>
+          new Promise(resolve => {
+            const calls: string[] = [];
+            wx.login({
+              success: () => calls.push('success'),
+              fail: (error: any) => calls.push('fail:' + error.errMsg),
+              complete: (error: any) => {
+                calls.push('complete:' + error.errMsg);
+                resolve(calls);
+              }
+            });
+          })
+      );
+      expect(result).toEqual([
+        'fail:login:fail code API 没有在线且支持取码的设备，请先恢复取码设备',
+        'complete:login:fail code API 没有在线且支持取码的设备，请先恢复取码设备'
+      ]);
+      expect(await page.locator('aside').innerText()).toContain('小游戏登录受阻');
+      expect(await page.locator('aside').innerText()).toContain('没有在线且支持取码的设备');
+      expect(await page.getByRole('button', { name: '重新加载预览', exact: true }).isVisible()).toBe(true);
+      expect(await page.evaluate(() => (window as any).__wxa_game__.login.status)).toBe('failed');
+    } finally {
+      await page.unroute('**/__wxa__/api/code-login');
+    }
+  });
+  it('取码恢复后登录成功清除阻塞提示，不保留登录 code 到诊断状态', async () => {
+    const result = await page.evaluate(() => new Promise(resolve => wx.login({ success: resolve, fail: resolve })));
+    expect(result).toMatchObject({ errMsg: 'login:ok' });
+    expect(await page.locator('aside').innerText()).not.toContain('小游戏登录受阻');
+    expect(await page.getByRole('button', { name: '重新加载预览', exact: true }).count()).toBe(0);
+    expect(await page.evaluate(() => (window as any).__wxa_game__.login)).toEqual({ status: 'succeeded', message: '' });
+  });
+  it('登录阻塞时可手动重新加载预览，保留已保存的应用存储', async () => {
+    await page.route('**/__wxa__/api/code-login', route =>
+      route.fulfill({ status: 503, contentType: 'application/json', body: JSON.stringify({ error: 'fixture code provider offline' }) })
+    );
+    try {
+      await page.evaluate(async () => {
+        wx.setStorageSync('reload-preserves-data', 'saved before reload');
+        await new Promise(resolve => wx.login({ success: resolve, fail: resolve }));
+      });
+      await page.getByRole('button', { name: '重新加载预览', exact: true }).click();
+      await page.waitForFunction(() => (window as any).__wxa_game__?.entryExecuted);
+      expect(await page.evaluate(() => wx.getStorageSync('reload-preserves-data'))).toBe('saved before reload');
+      expect(await page.evaluate(() => (window as any).__wxa_game__.login.status)).toBe('idle');
+    } finally {
+      await page.unroute('**/__wxa__/api/code-login');
+    }
+  });
 });

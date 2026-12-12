@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-12-12T10:18:56.274Z",
+  "deviceId": "46ae00f0-9431-4444-8c2f-35991fa9590c",
+  "appid": "wx770a587e71f5f0aa",
+  "proxyBound": true,
+  "direct": false,
+  "requireDeviceProxy": true,
+  "observer": "server-side Playwright Chromium",
+  "samples": [
+    {
+      "afterSeconds": 15,
+      "scene": "login",
+      "phase": "entry-executed",
+      "login": {
+        "status": "failed",
+        "message": "login:fail code API 没有在线且支持取码的设备，请先恢复取码设备"
+      },
+      "runtimeErrors": []
+    },
+    {
+      "afterSeconds": 30,
+      "scene": "login",
+      "phase": "entry-executed",
+      "login": {
+        "status": "failed",
+        "message": "login:fail code API 没有在线且支持取码的设备，请先恢复取码设备"
+      },
+      "runtimeErrors": []
+    },
+    {
+      "afterSeconds": 45,
+      "scene": "login",
+      "phase": "entry-executed",
+      "login": {
+        "status": "failed",
+        "message": "login:fail code API 没有在线且支持取码的设备，请先恢复取码设备"
+      },
+      "runtimeErrors": []
+    }
+  ],
+  "managementErrors": [
+    {
+      "createdAt": "2026-12-12T10:15:53.900Z",
+      "type": "login-failed",
+      "error": "login:fail code API 没有在线且支持取码的设备，请先恢复取码设备"
+    }
+  ],
+  "realLoginVerified": false,
+  "gameplayVerified": false
+}

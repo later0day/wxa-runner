@@ -275,6 +275,31 @@ describe.skipIf(!e2eReady)('小游戏适配器接管存储后的设备隔离', (
       await new Promise<void>(resolve => upstream.close(() => resolve()));
     }
   });
+  it('小游戏登录阻塞显示原因并记录到自己的设备，不下发虚假 code', async () => {
+    await a.route('**/__wxa__/api/code-login', route =>
+      route.fulfill({
+        status: 503,
+        contentType: 'application/json',
+        body: JSON.stringify({ error: 'code API 没有在线且支持取码的设备，请先恢复取码设备' })
+      })
+    );
+    try {
+      const result = await a.evaluate(() => new Promise(resolve => wx.login({ success: resolve, fail: resolve })));
+      expect(result).toEqual({ errMsg: 'login:fail code API 没有在线且支持取码的设备，请先恢复取码设备' });
+      expect(await a.locator('aside').innerText()).toContain('小游戏登录受阻');
+      let message: any;
+      for (let i = 0; i < 30 && !message; i++) {
+        message = server.store.list('errors').find(row => row.deviceId === first.id && row.message.includes('"type":"login-failed"'));
+        if (!message) await new Promise(resolve => setTimeout(resolve, 100));
+      }
+      expect(JSON.parse(message.message)).toEqual({ type: 'login-failed', error: (result as any).errMsg });
+      expect(
+        server.store.list('errors').filter(row => row.deviceId === second.id && row.message.includes('"type":"login-failed"'))
+      ).toEqual([]);
+    } finally {
+      await a.unroute('**/__wxa__/api/code-login');
+    }
+  });
   it('服务重启和新浏览器上下文后，两台设备仍各自恢复数据', async () => {
     await stop(first.id, a);
     await stop(second.id, b);

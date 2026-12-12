@@ -1,0 +1,58 @@
+The CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.
+
+ RUN  v1.6.1 /root/wxa/wxa-runner
+
+ ❯ tests/e2e/game.test.ts  (19 tests | 2 failed | 17 skipped) 781ms
+   ❯ tests/e2e/game.test.ts > 小游戏：官方 WAGame、真实 Canvas、分包和 code API > 取码失败时官方基础库调用 fail 和 complete，而不是静默留在登录封面
+     → expected '小游戏入口已执行 · 已加载 2 个包 · 绘制 1 次' to contain '小游戏登录受阻'
+   ❯ tests/e2e/game.test.ts > 小游戏：官方 WAGame、真实 Canvas、分包和 code API > 取码恢复后登录成功清除阻塞提示，不保留登录 code 到诊断状态
+     → expected undefined to deeply equal { status: 'succeeded', message: '' }
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/e2e/game.test.ts > 小游戏：官方 WAGame、真实 Canvas、分包和 code API > 取码失败时官方基础库调用 fail 和 complete，而不是静默留在登录封面
+AssertionError: expected '小游戏入口已执行 · 已加载 2 个包 · 绘制 1 次' to contain '小游戏登录受阻'
+
+- Expected
++ Received
+
+- 小游戏登录受阻
++ 小游戏入口已执行 · 已加载 2 个包 · 绘制 1 次
+
+ ❯ tests/e2e/game.test.ts:370:55
+    368|         'complete:login:fail code API 没有在线且支持取码的设备，请先恢…
+    369|       ]);
+    370|       expect(await page.locator('aside').innerText()).toContain('小游…
+       |                                                       ^
+    371|       expect(await page.locator('aside').innerText()).toContain('没有…
+    372|       expect(await page.getByRole('button', { name: '重新加载预览', ex…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  tests/e2e/game.test.ts > 小游戏：官方 WAGame、真实 Canvas、分包和 code API > 取码恢复后登录成功清除阻塞提示，不保留登录 code 到诊断状态
+AssertionError: expected undefined to deeply equal { status: 'succeeded', message: '' }
+
+- Expected: 
+Object {
+  "message": "",
+  "status": "succeeded",
+}
+
++ Received: 
+undefined
+
+ ❯ tests/e2e/game.test.ts:383:75
+    381|     expect(await page.locator('aside').innerText()).not.toContain('小…
+    382|     expect(await page.getByRole('button', { name: '重新加载预览', exac…
+    383|     expect(await page.evaluate(() => (window as any).__wxa_game__.logi…
+       |                                                                           ^
+    384|   });
+    385| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 17 skipped (19)
+   Start at  18:08:26
+   Duration  1.55s (transform 218ms, setup 0ms, collect 596ms, tests 781ms, environment 0ms, prepare 43ms)
+
