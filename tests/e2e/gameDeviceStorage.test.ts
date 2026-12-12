@@ -199,6 +199,21 @@ describe.skipIf(!e2eReady)('小游戏适配器接管存储后的设备隔离', (
         .every(t => t.proxyId === null)
     ).toBe(true);
   });
+  it('将 Cocos 临时缓存重命名后落盘，停止重开仍保留准确二进制', async () => {
+    await a.evaluate(() => {
+      const files = wx.getFileSystemManager(),
+        root = wx.env.USER_DATA_PATH;
+      files.writeFileSync(root + '/rename-temp.bin', new Uint8Array([0, 1, 254, 255]).buffer);
+      files.renameSync(root + '/rename-temp.bin', root + '/rename-final.bin');
+    });
+    await stop(first.id, a);
+    a = await open(first.id);
+    expect(
+      await a.evaluate(() =>
+        Array.from(new Uint8Array(wx.getFileSystemManager().readFileSync(wx.env.USER_DATA_PATH + '/rename-final.bin')))
+      )
+    ).toEqual([0, 1, 254, 255]);
+  });
   it('只读文件操作不重写缓存，写入仍立即保存', async () => {
     const directory = path.join(root, 'devices', first.id);
     const snapshot = path.join(directory, first.fileSession + '.json');
@@ -217,8 +232,8 @@ describe.skipIf(!e2eReady)('小游戏适配器接管存储后的设备隔离', (
     await a.evaluate(file => (window as any).wx.getFileSystemManager().appendFileSync(file, '\n', 'utf8'), file);
     expect(fs.statSync(snapshot).mtimeMs).toBeGreaterThan(oldTime.getTime());
     const rows = JSON.parse(fs.readFileSync(snapshot, 'utf8'));
-    const saved = rows.find(([name]: [string]) => name.endsWith('/persisted.json'));
-    expect(Buffer.from(saved[1].data, 'base64').toString()).toBe('{"fixture":"cached-A"}\n');
+    const saved = rows.entries.find(([name]: [string]) => name.endsWith('/persisted.json'));
+    expect(fs.readFileSync(path.join(directory, first.fileSession + '.files', saved[1].blob), 'utf8')).toBe('{"fixture":"cached-A"}\n');
   });
   it('服务重启和新浏览器上下文后，两台设备仍各自恢复数据', async () => {
     await stop(first.id, a);

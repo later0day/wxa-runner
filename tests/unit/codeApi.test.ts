@@ -44,6 +44,22 @@ describe('统一 code API 服务适配', () => {
             res.end('{"code":403,"secret":"provider-secret"}');
             return;
           }
+          if (req.url?.startsWith('/missing-material')) {
+            res.writeHead(502, { 'content-type': 'application/json' });
+            res.end(
+              JSON.stringify({
+                status: 'failed',
+                error: 'wmpfcode: load materials cache: open C:/private/collector/mat.qn: missing',
+                task_id: 'private-task'
+              })
+            );
+            return;
+          }
+          if (req.url?.startsWith('/no-device')) {
+            res.writeHead(400, { 'content-type': 'application/json' });
+            res.end(JSON.stringify({ detail: '没有在线且支持取码的设备', secret: 'provider-secret' }));
+            return;
+          }
           if (req.url?.startsWith('/wmpf')) {
             const url = new URL(req.url, provider);
             res.end(
@@ -129,6 +145,20 @@ describe('统一 code API 服务适配', () => {
       wxid: 'fixture-wxid',
       appid: 'wx0000000000000001'
     });
+  });
+
+  it('明确区分取码设备离线，同时不转发任意服务响应或密钥', async () => {
+    const url = await router({ url: provider + '/no-device', requireWxid: false });
+    const response = await request(url);
+    expect(response.status).toBe(503);
+    expect(await response.json()).toEqual({ error: 'code API 没有在线且支持取码的设备，请先恢复取码设备' });
+  });
+
+  it('取码材料缺失显示安全的运维原因，不泄漏提供方机器路径或任务标识', async () => {
+    const url = await router({ url: provider + '/missing-material', requireWxid: false });
+    const response = await request(url);
+    expect(response.status).toBe(503);
+    expect(await response.json()).toEqual({ error: 'code API 取码设备缺少微信材料缓存，请先修复取码设备' });
   });
 
   it.each(['/invalid', '/http-error', '/slow'])('上游错误或超时返回失败，不转发服务内容：%s', async endpoint => {

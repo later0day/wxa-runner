@@ -1,0 +1,56 @@
+{
+  "at": "2026-12-12T08:15:15.899Z",
+  "scope": "Server-side Playwright on deployed loopback service; client browser not observed",
+  "deviceId": "46ae00f0-9431-4444-8c2f-35991fa9590c",
+  "proxyBound": true,
+  "direct": false,
+  "elapsedMs": 21347,
+  "samples": [
+    {
+      "scene": "login",
+      "errors": [],
+      "diagnostics": []
+    },
+    {
+      "scene": "login",
+      "errors": [],
+      "diagnostics": []
+    }
+  ],
+  "files": {
+    "bytes": [
+      0,
+      1,
+      254,
+      255
+    ],
+    "elapsedMs": 19
+  },
+  "runtime": {
+    "phase": "entry-executed",
+    "entryExecuted": true,
+    "loaded": [
+      "game.js",
+      "cocos-js/assets/game.js",
+      "cocos-js/chunks/game.js",
+      "subpackages/script/game.js"
+    ],
+    "errors": [],
+    "diagnostics": []
+  },
+  "pageErrors": [],
+  "failures": [
+    {
+      "path": "/__devices__/46ae00f0-9431-4444-8c2f-35991fa9590c/session/<redacted>/__wxa__/api/code-login",
+      "status": 503,
+      "error": "code API 取码设备缺少微信材料缓存，请先修复取码设备"
+    }
+  ],
+  "cache": {
+    "format": 2,
+    "manifestBytes": 340653,
+    "entries": 1131
+  },
+  "gameplayVerified": false,
+  "blocker": "code provider cannot return code: missing WeChat materials cache (mat.qn); previously no online code-capable device"
+}

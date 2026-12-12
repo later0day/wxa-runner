@@ -1,0 +1,103 @@
+{
+  "checkedAt": "2026-12-12T07:54:05.774Z",
+  "scope": "isolated copy of device state; original package through bound SOCKS proxy",
+  "appid": "wx770a587e71f5f0aa",
+  "version": "226",
+  "crashes": 0,
+  "pageErrors": [],
+  "runtime": {
+    "phase": "entry-executed",
+    "entryExecuted": true,
+    "draws": 33160,
+    "loaded": [
+      "game.js",
+      "cocos-js/assets/game.js",
+      "cocos-js/chunks/game.js",
+      "subpackages/script/game.js"
+    ],
+    "errors": [],
+    "errorDetails": [],
+    "diagnostics": [],
+    "missingApis": [
+      "setReportGameExtraInfo",
+      "showShareTimelineMenu",
+      "checkHandoffEnabled"
+    ],
+    "localStorageWritable": true
+  },
+  "progress": [
+    {
+      "scene": "login",
+      "errors": [],
+      "diagnostics": [],
+      "cc": true
+    },
+    {
+      "scene": "login",
+      "errors": [],
+      "diagnostics": [],
+      "cc": true
+    },
+    {
+      "scene": "login",
+      "errors": [],
+      "diagnostics": [],
+      "cc": true
+    },
+    {
+      "scene": "login",
+      "errors": [],
+      "diagnostics": [],
+      "cc": true
+    },
+    {
+      "scene": "login",
+      "errors": [],
+      "diagnostics": [],
+      "cc": true
+    },
+    {
+      "scene": "login",
+      "errors": [],
+      "diagnostics": [],
+      "cc": true
+    },
+    {
+      "scene": "login",
+      "errors": [],
+      "diagnostics": [],
+      "cc": true
+    },
+    {
+      "scene": "login",
+      "errors": [],
+      "diagnostics": [],
+      "cc": true
+    },
+    {
+      "scene": "login",
+      "errors": [],
+      "diagnostics": [],
+      "cc": true
+    }
+  ],
+  "filesystem": {
+    "requests": 150,
+    "httpFailures": 0,
+    "renameMisclassified": 17
+  },
+  "codeProvider": {
+    "observations": [
+      {
+        "status": 400,
+        "reason": "没有在线且支持取码的设备"
+      },
+      {
+        "status": 502,
+        "reason": "取码端缺少微信材料缓存 mat.qn"
+      }
+    ],
+    "codePresent": false
+  },
+  "gameplayVerified": false
+}

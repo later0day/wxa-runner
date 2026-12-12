@@ -158,7 +158,7 @@ export class GameServer {
       try {
         const files = filesFor(req.params.session);
         const { operation, args = {} } = req.body;
-        const name = String(args.filePath ?? args.dirPath ?? args.path ?? args.srcPath ?? '');
+        const name = String(args.filePath ?? args.dirPath ?? args.path ?? args.srcPath ?? args.oldPath ?? '');
         const packaged = !/^[a-z]+:\/\//i.test(name) && !name.startsWith(prefix + '/__wxa__/');
         let result;
         if (operation === 'readCompressedFile') {

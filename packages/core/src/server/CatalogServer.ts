@@ -159,7 +159,11 @@ export class CatalogServer {
       }
       try {
         const upstream = await this.instance(item);
-        const request = http.request(new URL(upstream.url + match[2]), { method: req.method, headers: req.headers }, response => {
+        // Private instances bind IPv4 loopback. Avoid DNS/IPv6 attempts and stale
+        // pooled sockets after a synchronous SDK/file operation blocks this process.
+        const destination = new URL(upstream.url + match[2]);
+        destination.hostname = '127.0.0.1';
+        const request = http.request(destination, { method: req.method, headers: req.headers, agent: false }, response => {
           if (String(response.headers['content-type']).includes('text/html') && !response.headers['content-encoding']) {
             const chunks: Buffer[] = [];
             response.on('data', chunk => chunks.push(Buffer.from(chunk)));
@@ -246,7 +250,10 @@ export class CatalogServer {
             response.pipe(res);
           }
         });
-        request.on('error', () => {
+        request.on('error', error => {
+          this.options.logger?.warn(
+            `[catalog relay] ${req.method} ${match[2].split('?')[0]}: ${(error as NodeJS.ErrnoException).code || error.name}`
+          );
           if (!res.headersSent) res.status(502).end('业务预览连接失败');
           else res.end();
         });

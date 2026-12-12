@@ -106,6 +106,10 @@ export class FileStore {
     for (const root of this.roots) this.mkdir(root, true);
   }
 
+  /** Server persistence can inspect immutable node identities without copying file bytes. */
+  entries() {
+    return this.nodes.entries();
+  }
   snapshot(encode?: (data: Uint8Array) => string) {
     return [...this.nodes].map(([name, node]) => [name, { ...node, data: encode ? encode(node.data) : Array.from(node.data) }]);
   }

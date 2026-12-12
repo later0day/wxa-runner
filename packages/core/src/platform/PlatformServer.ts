@@ -1476,11 +1476,13 @@ export class PlatformServer {
   }
   private async relay(req: express.Request, res: express.Response, origin: string, url: string, backendToken: string) {
     await new Promise<void>((resolve, reject) => {
+      const destination = new URL(origin + url);
+      destination.hostname = '127.0.0.1';
       const request = http.request(
-        origin + url,
+        destination,
         // Preserve the browser-facing Host: file APIs construct absolute URLs.
         // Replacing it with the private runner port makes saved files unreachable.
-        { method: req.method, headers: this.backendHeaders(req.headers, backendToken) },
+        { method: req.method, headers: this.backendHeaders(req.headers, backendToken), agent: false },
         response => {
           const headers = { ...response.headers };
           for (const key of ['content-security-policy', 'origin-agent-cluster', 'referrer-policy', 'x-content-type-options'])

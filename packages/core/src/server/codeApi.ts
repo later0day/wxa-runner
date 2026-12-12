@@ -94,7 +94,27 @@ export function codeApiRouter(appid: string, options: CodeApiOptions): express.R
         init.body = JSON.stringify({ ...(wxid ? { wxid } : {}), appid });
       }
       const response = await fetchCodeProvider(url, init, options.allowInsecureTls === true);
-      if (!response.ok) throw new Error('upstream HTTP ' + response.status);
+      if (!response.ok) {
+        // Only translate an exact known operational condition. Never forward
+        // arbitrary provider messages, response bodies or credentials to business code.
+        if (response.status === 400 || response.status === 502) {
+          const failure = await response.json().catch(() => undefined);
+          if (failure?.detail === '没有在线且支持取码的设备') {
+            res.status(503).json({ error: 'code API 没有在线且支持取码的设备，请先恢复取码设备' });
+            return;
+          }
+          if (
+            failure?.status === 'failed' &&
+            typeof failure.error === 'string' &&
+            failure.error.startsWith('wmpfcode: load materials cache:') &&
+            failure.error.includes('mat.qn')
+          ) {
+            res.status(503).json({ error: 'code API 取码设备缺少微信材料缓存，请先修复取码设备' });
+            return;
+          }
+        }
+        throw new Error('upstream HTTP ' + response.status);
+      }
       const body = await response.json();
       if (body.appid !== undefined && body.appid !== appid) throw new Error('provider appid mismatch');
       if (body.status !== undefined && body.status !== 'done' && body.status !== 'success') throw new Error('provider code not ready');
