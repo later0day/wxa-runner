@@ -1,5 +1,9 @@
 {
 	admin 127.0.0.1:2019
+	default_sni 47.242.209.41
+	servers {
+		protocols h1 h2
+	}
 	http_port 9080
 	https_port 8443
 	auto_https disable_redirects
@@ -12,6 +16,18 @@
 	tls {
 		on_demand
 		issuer acme {
+			disable_tlsalpn_challenge
+		}
+	}
+	@internal path /__platform_tls__/*
+	respond @internal 403
+	reverse_proxy 127.0.0.1:13000
+}
+
+https://47.242.209.41:8443 {
+	tls {
+		issuer acme {
+			profile shortlived
 			disable_tlsalpn_challenge
 		}
 	}

@@ -53,7 +53,22 @@ module.exports = {
       merge_logs: true,
       out_file: path.join(root, 'logs/pm2-gateway.out.log'),
       error_file: path.join(root, 'logs/pm2-gateway.error.log'),
-      env: { WXA_PUBLIC_ORIGIN: 'https://manager.47-242-209-41.sslip.io:3000', WXA_TLS_PORT: '8443' }
+      env: { WXA_PUBLIC_ORIGIN: 'https://47.242.209.41', WXA_TLS_PORT: '8443' }
+    },
+    {
+      name: 'wxa-gateway-443',
+      cwd: root,
+      script: path.join(root, 'scripts/platform-gateway.mjs'),
+      interpreter: process.env.WXA_NODE_BINARY || process.execPath,
+      exec_mode: 'fork',
+      instances: 1,
+      autorestart: true,
+      restart_delay: 2000,
+      time: true,
+      merge_logs: true,
+      out_file: path.join(root, 'logs/pm2-gateway-443.out.log'),
+      error_file: path.join(root, 'logs/pm2-gateway-443.error.log'),
+      env: { WXA_GATEWAY_PORT: '443', WXA_TLS_PORT: '8443', WXA_PUBLIC_ORIGIN: 'https://47.242.209.41' }
     },
     {
       name: 'wxa-https',

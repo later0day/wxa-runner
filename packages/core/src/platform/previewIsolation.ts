@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { isIP } from 'node:net';
 
 export interface RemotePreview {
   managerOrigin: string;
@@ -15,7 +16,7 @@ export function validateRemotePreview(remote: RemotePreview) {
     manager.search ||
     manager.hash ||
     !/^(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}$/.test(domain) ||
-    !manager.hostname.endsWith('.' + domain) ||
+    (!manager.hostname.endsWith('.' + domain) && !isIP(manager.hostname)) ||
     isPreviewHost(manager.host, domain) ||
     isH5PreviewHost(manager.host, domain)
   )

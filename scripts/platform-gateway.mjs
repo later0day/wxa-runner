@@ -1,7 +1,7 @@
 // One public port: TLS bytes go to Caddy; plaintext only redirects to the configured HTTPS origin.
 import net from 'node:net';
 import http from 'node:http';
-const origin = new URL(process.env.WXA_PUBLIC_ORIGIN || 'https://manager.47-242-209-41.sslip.io:3000');
+const origin = new URL(process.env.WXA_PUBLIC_ORIGIN || 'https://47.242.209.41');
 if (origin.protocol !== 'https:' || origin.username || origin.password) throw Error('HTTPS public origin required');
 const redirect = http.createServer((req, res) => {
   let target = '/';

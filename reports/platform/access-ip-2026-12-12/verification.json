@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-12T06:10:26.508Z",
+  "build": "passed",
+  "tests": {
+    "files": 3,
+    "passed": 20
+  },
+  "serverNetworkBrowser": {
+    "manager": "https://47.242.209.41",
+    "status": 200,
+    "securePreview": true,
+    "parentBlocked": true,
+    "adminCookieVisible": false,
+    "proxyExit": "39.144.181.143",
+    "h5Loaded": true,
+    "businessAcceptance": "not-verified"
+  },
+  "publicClientAccess": "blocked: independent IP-target probe timed out during TCP connection",
+  "certificate": {
+    "issuer": "Let's Encrypt YE1",
+    "subjectAlternativeName": "IP Address:47.242.209.41",
+    "notAfter": "2026-12-18T21:06:31Z",
+    "automaticRenewal": "Caddy ACME shortlived HTTP-01"
+  },
+  "requiredExternalAction": "Allow public inbound TCP 443 in instance cloud security group / ACL or locate upstream filtering"
+}

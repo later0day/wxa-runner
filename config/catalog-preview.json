@@ -299,7 +299,7 @@
     }
   },
   "remotePreview": {
-    "managerOrigin": "https://manager.47-242-209-41.sslip.io:3000",
+    "managerOrigin": "https://47.242.209.41",
     "domain": "47-242-209-41.sslip.io"
   },
   "requireDeviceProxy": true
