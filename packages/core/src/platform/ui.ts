@@ -179,11 +179,11 @@ function platformClient() {
       frame.contentWindow!.postMessage({ type: 'wxa-device-control', action, path }, target, [channel.port2]);
     });
   }
-  async function stop(id?: string) {
+  async function stop() {
     lifecycleBusy(true);
     try {
       if (!preview) {
-        if (id) await api('devices/' + id + '/stop', 'POST', {});
+        // No local preview to release. Other participants keep running.
         return;
       }
       const p = preview,
@@ -193,7 +193,7 @@ function platformClient() {
         iframe.src = 'about:blank';
         iframe.remove();
       }
-      await api('devices/' + p.id + '/stop', 'POST', {});
+      await api('devices/' + p.id + '/release', 'POST', { owner, lease: p.lease });
       preview = null;
     } finally {
       lifecycleBusy(false);
@@ -980,10 +980,10 @@ function platformClient() {
       }
     );
   }
-  async function start(d: any, takeover = false) {
+  async function start(d: any) {
     lifecycleBusy(true);
     try {
-      const result = await api('devices/' + d.id + '/start', 'POST', { owner, takeover, managerOrigin: location.origin });
+      const result = await api('devices/' + d.id + '/start', 'POST', { owner, managerOrigin: location.origin });
       preview = { ...result, url: result.isolatedUrl, id: d.id };
       current = d;
       await load();
@@ -1008,7 +1008,10 @@ function platformClient() {
         esc(d.version) +
         ' · ' +
         esc(d.state) +
-        '</span></div><div id="buttons" class="toolbar"></div><div id="preview"></div></div>'
+        ' · ' +
+        (d.previewParticipants || 0) +
+        ' 个共享预览' +
+        '</span></div><p class="muted">共享预览：多人可同时打开和操作；关闭本页不影响其他人。停止或重启所有预览会影响所有参与者。</p><div id="buttons" class="toolbar"></div><div id="preview"></div></div>'
     );
     c.append(p);
     const b = p.querySelector('#buttons')!;
@@ -1021,22 +1024,25 @@ function platformClient() {
       act(
         '打开预览',
         async () => {
-          try {
-            await start(d);
-          } catch (e) {
-            if ((e as Error).message.includes('接管') && confirm('该设备已被其他标签页占用，是否接管？')) await start(d, true);
-            else throw e;
-          }
+          await stop();
+          await start(d);
         },
         'primary'
       ),
       act('停止 / 关闭预览', async () => {
-        await stop(d.id);
+        await stop();
         await load();
       }),
-      act('重启', async () => {
+      act('停止所有预览', async () => {
         await stop();
-        await start(d);
+        await api('devices/' + d.id + '/stop', 'POST', {});
+        await load();
+      }),
+      act('重启所有预览', async () => {
+        await stop();
+        const result = await api('devices/' + d.id + '/restart', 'POST', { owner, managerOrigin: location.origin });
+        preview = { ...result, url: result.isolatedUrl, id: d.id };
+        await load();
       }),
       act('编辑', () => editDevice(d)),
       act('环境模拟', () =>
@@ -1234,7 +1240,7 @@ function platformClient() {
   });
   window.addEventListener('pagehide', () => {
     // Normal stop waits for persistence; an abrupt close keeps the last confirmed snapshot.
-    // Scope release to this lease so an old tab cannot stop a new controller after takeover.
+    // Release only this participant; keep other shared previews running.
     if (preview)
       navigator.sendBeacon(
         '/api/platform/v1/devices/' + preview.id + '/release',

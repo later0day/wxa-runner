@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-12T09:09:41.686Z",
+  "scope": "Server-side Playwright on deployed local service; Codex client browser not observed",
+  "deviceId": "46ae00f0-9431-4444-8c2f-35991fa9590c",
+  "proxyBound": true,
+  "direct": false,
+  "requireDeviceProxy": true,
+  "checks": {
+    "sharedLeaseAcrossLocalhostAliases": true,
+    "concurrentKeysPreservedAndBroadcast": true,
+    "peerContinuesAfterClose": true,
+    "rejoinRestoresConfirmedPeerState": true,
+    "reopenDoesNotTakeOverPeer": true,
+    "localParticipantsReleased": true,
+    "browserDidNotCrash": true
+  },
+  "gameplayVerified": false,
+  "loginBlocker": "Code provider unavailable; not part of shared-preview acceptance",
+  "runtime": {
+    "entryExecuted": true,
+    "scene": "miniGameStart",
+    "errorCount": 0
+  },
+  "finalState": "stopped",
+  "finalParticipants": 0
+}

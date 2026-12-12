@@ -86,3 +86,92 @@ it('keeps the HTTP fallback lease through a gateway failure', async () => {
   expect(ended).toHaveBeenCalledOnce();
   control.stop();
 });
+
+it('synchronizes shared storage through HTTP when the worker is unavailable', async () => {
+  vi.useFakeTimers();
+  vi.stubGlobal(
+    'Worker',
+    class {
+      constructor() {
+        throw new Error('Worker unavailable');
+      }
+    }
+  );
+  const updated = vi.fn();
+  const fetch = vi
+    .fn()
+    .mockImplementation((url: string, options: any) =>
+      Promise.resolve(
+        url.endsWith('/heartbeat')
+          ? { status: 200, ok: true }
+          : options?.method === 'POST'
+            ? { ok: true, json: async () => ({ revision: 1, values: { own: 'confirmed' } }) }
+            : {
+                ok: true,
+                headers: new Headers({ 'x-wxa-storage-revision': '2' }),
+                json: async () => ({ own: 'confirmed', peer: 'shared' })
+              }
+      )
+    );
+  vi.stubGlobal('fetch', fetch);
+  const control = startDeviceControl('/device', 'controller', vi.fn(), updated);
+  await control.save('{"__wxaPatch":true}');
+  expect(updated).toHaveBeenLastCalledWith({ revision: 1, values: { own: 'confirmed' } });
+  expect(fetch.mock.calls[0][1].headers['x-wxa-controller']).toBe('controller');
+  await vi.advanceTimersByTimeAsync(5000);
+  expect(updated).toHaveBeenLastCalledWith({ revision: 2, values: { own: 'confirmed', peer: 'shared' } });
+  control.stop();
+});
+
+it('resends an unacknowledged storage command after reconnect without losing peer updates', async () => {
+  let source: Blob, channel: any;
+  vi.spyOn(URL, 'createObjectURL').mockImplementation(blob => {
+    source = blob;
+    return 'blob:control';
+  });
+  vi.spyOn(URL, 'revokeObjectURL').mockImplementation(() => {});
+  vi.stubGlobal('location', { href: 'http://localhost/device/' });
+  vi.stubGlobal(
+    'Worker',
+    class {
+      constructor() {
+        return (channel = { onmessage: undefined, postMessage: vi.fn(), terminate() {} });
+      }
+    }
+  );
+  const updated = vi.fn(),
+    control = startDeviceControl('/device', 'controller', vi.fn(), updated);
+  const sockets: any[] = [],
+    callbacks: Array<() => void> = [];
+  const worker = { onmessage: undefined as any, postMessage: (value: any) => channel.onmessage({ data: value }), close() {} };
+  vm.runInNewContext(await source!.text(), {
+    self: worker,
+    URL,
+    AbortSignal,
+    fetch: vi.fn().mockResolvedValue({ status: 200 }),
+    WebSocket: class {
+      static OPEN = 1;
+      readyState = 1;
+      send = vi.fn();
+      constructor() {
+        sockets.push(this);
+      }
+    },
+    setInterval: () => 1,
+    setTimeout: (fn: () => void) => callbacks.push(fn)
+  });
+  worker.onmessage({ data: channel.postMessage.mock.calls[0][0] });
+  const snapshot = JSON.stringify({ __wxaPatch: true, client: 'controller', sequence: 1, changes: { a: 'A' } });
+  const saved = control.save(snapshot);
+  worker.onmessage({ data: channel.postMessage.mock.calls.at(-1)[0] });
+  expect(sockets[0].send).toHaveBeenCalledWith(JSON.stringify({ type: 'storage', id: 1, snapshot }));
+  sockets[0].onclose({ code: 1006 });
+  callbacks.shift()!();
+  sockets[1].onopen();
+  expect(sockets[1].send).toHaveBeenCalledWith(JSON.stringify({ type: 'storage', id: 1, snapshot }));
+  sockets[1].onmessage({ data: JSON.stringify({ type: 'storage-update', revision: 2, values: { a: 'A', b: 'B' } }) });
+  sockets[1].onmessage({ data: JSON.stringify({ type: 'storage-ack', id: 1, ok: true }) });
+  await saved;
+  expect(updated).toHaveBeenCalledWith({ type: 'storage-update', revision: 2, values: { a: 'A', b: 'B' } });
+  control.stop();
+});

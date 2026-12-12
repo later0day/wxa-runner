@@ -70,10 +70,12 @@ export class PlatformServer {
       managerOrigin: string;
       previewOrigin: string;
       lease: string;
-      owner: string;
+      owners: Map<string, { seen: number; managerOrigin: string; claimed?: boolean }>;
+      clients: Map<string, { owner: string; seen: number; sequence: number; digest?: string }>;
+      origins: Map<string, Set<string>>;
+      revision: number;
       seen: number;
       claimed?: boolean;
-      attached?: string;
       sequence?: number;
       heartbeats: Set<WebSocket>;
       sockets: DeviceSockets;
@@ -84,6 +86,8 @@ export class PlatformServer {
     }
   >();
   private starting = new Set<string>();
+  private startWaiters = new Map<string, Promise<void>>();
+  private stopping = new Map<string, Promise<void>>();
   private heartbeatSockets = new WebSocketServer({ noServer: true, maxPayload: 32 * 1024 * 1024 + 65536 });
   private connections = new Set<Socket>();
   private timer?: ReturnType<typeof setInterval>;
@@ -211,6 +215,7 @@ export class PlatformServer {
     if (!row) return row;
     const value = { ...row };
     if (kind === 'fingerprints') delete value.raw;
+    if (kind === 'devices') value.previewParticipants = this.runners.get(row.id)?.owners.size || 0;
     if (kind === 'proxies') {
       value.hasCredentials = !!value.secret;
       delete value.secret;
@@ -547,7 +552,7 @@ export class PlatformServer {
       '/devices/:id/release',
       safe(async (req: any, res: any) => {
         const live = this.runners.get(req.params.id);
-        if (live && live.lease === req.body.lease && live.owner === req.body.owner) await this.stopDevice(req.params.id);
+        if (live && live.lease === req.body.lease) await this.releaseParticipant(req.params.id, String(req.body.owner || ''));
         res.json({ ok: true });
       })
     );
@@ -700,8 +705,8 @@ export class PlatformServer {
           req.path
         );
         if (!match) {
-          const entry = [...this.runners].find(
-            ([id, live]) => new URL(h5Origin(live.previewOrigin, this.previewUrl(id, live.lease))).host === req.get('host')
+          const entry = [...this.runners].find(([id, live]) =>
+            [...live.origins.keys()].some(origin => new URL(h5Origin(origin, this.previewUrl(id, live.lease))).host === req.get('host'))
           );
           if (entry && entry[1].h5TargetOrigin) {
             const target = new URL(req.originalUrl, entry[1].h5TargetOrigin);
@@ -709,14 +714,13 @@ export class PlatformServer {
           }
         }
         const live = match && this.runners.get(match[1]);
-        if (
-          !match ||
-          !live ||
-          live.lease !== match[2] ||
-          new URL(h5Origin(live.previewOrigin, this.previewUrl(match![1], live.lease))).host !== req.get('host')
-        )
-          return res.status(403).send('H5 device/session mismatch');
-        if (req.get('origin') && req.get('origin') !== h5Origin(live.previewOrigin, this.previewUrl(match[1], live.lease)))
+        const previewOrigin =
+          live &&
+          [...live.origins.keys()].find(
+            origin => new URL(h5Origin(origin, this.previewUrl(match![1], live.lease))).host === req.get('host')
+          );
+        if (!match || !live || live.lease !== match[2] || !previewOrigin) return res.status(403).send('H5 device/session mismatch');
+        if (req.get('origin') && req.get('origin') !== h5Origin(previewOrigin, this.previewUrl(match[1], live.lease)))
           return res.status(403).send('H5 origin mismatch');
         safe(async () => {
           const target = match[3] + '://' + match[4] + (match[5] || '/') + new URL(req.originalUrl, 'http://localhost').search;
@@ -824,7 +828,7 @@ export class PlatformServer {
               .send('H5 请求失败：HTTP ' + upstream.status);
           res.set({
             'Cache-Control': cacheControl,
-            'Content-Security-Policy': `default-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; connect-src 'self'; frame-src 'self'; worker-src 'none'; form-action 'self'; base-uri 'none'; frame-ancestors 'self' ${live.previewOrigin} ${live.managerOrigin}`,
+            'Content-Security-Policy': `default-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; connect-src 'self'; frame-src 'self'; worker-src 'none'; form-action 'self'; base-uri 'none'; frame-ancestors 'self' ${previewOrigin} ${[...live.origins.get(previewOrigin)!].join(' ')}`,
             'Origin-Agent-Cluster': '?1',
             'Referrer-Policy': 'no-referrer',
             'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=()'
@@ -860,7 +864,7 @@ export class PlatformServer {
           const from = new URL(req.get('referer') || '');
           const scope = /^(\/__devices__\/([\da-f-]+)\/session\/([\da-f-]+))\//.exec(from.pathname);
           const parent = scope && this.runners.get(scope[2]);
-          if (scope && parent && parent.lease === scope[3] && from.origin === parent.previewOrigin && this.deviceRequest(req, parent))
+          if (scope && parent && parent.lease === scope[3] && parent.origins.has(from.origin) && this.deviceRequest(req, parent))
             return res.redirect(307, scope[1] + req.url);
         } catch {
           /* No valid referring device. */
@@ -901,7 +905,9 @@ export class PlatformServer {
             req.get('sec-fetch-dest') === 'iframe' ||
             String(req.get('accept')).includes('text/html'))
         ) {
-          res.redirect(307, live.previewOrigin + req.originalUrl);
+          const manager = req.protocol + '://' + req.get('host');
+          const origin = [...live.origins].find(([, value]) => value.has(manager))?.[0] || live.previewOrigin;
+          res.redirect(307, origin + req.originalUrl);
           return;
         }
         return this.preview(req, res);
@@ -940,7 +946,7 @@ export class PlatformServer {
         if (
           !live ||
           live.lease !== heartbeat[2] ||
-          live.attached !== heartbeat[3] ||
+          !live.clients.has(heartbeat[3]) ||
           !this.previewAuthorized(req, live) ||
           !['http://' + req.headers.host, 'https://' + req.headers.host].includes(String(req.headers.origin))
         ) {
@@ -949,19 +955,27 @@ export class PlatformServer {
         }
         this.heartbeatSockets.handleUpgrade(req, socket, head, ws => {
           live.heartbeats.add(ws);
+          (ws as any).deviceClient = heartbeat[3];
+          ws.send(
+            JSON.stringify({
+              type: 'storage-update',
+              revision: live.revision,
+              values: this.store.get('storage', heartbeat[1])?.values || {}
+            })
+          );
           ws.on('close', () => live.heartbeats.delete(ws));
           ws.on('error', () => ws.terminate());
           // Browser protocol pong is independent of background JS timer throttling.
           ws.on('pong', () => {
-            if (this.runners.get(heartbeat[1]) === live && live.attached === heartbeat[3]) live.seen = Date.now();
+            if (this.runners.get(heartbeat[1]) === live) this.touchClient(live, heartbeat[3]);
           });
           ws.on('message', data => {
-            if (this.runners.get(heartbeat[1]) !== live || live.attached !== heartbeat[3] || !this.previewAuthorized(req, live)) {
+            if (this.runners.get(heartbeat[1]) !== live || !live.clients.has(heartbeat[3]) || !this.previewAuthorized(req, live)) {
               ws.close(4001, 'Preview ended');
               return;
             }
             if (data.toString() === 'heartbeat') {
-              live.seen = Date.now();
+              this.touchClient(live, heartbeat[3]);
               ws.send('ok');
               return;
             }
@@ -970,20 +984,7 @@ export class PlatformServer {
               message = JSON.parse(data.toString());
               requireValue(message.type === 'storage' && Number.isSafeInteger(message.id) && message.id > 0, '无效控制命令');
               requireValue(typeof message.snapshot === 'string' && Buffer.byteLength(message.snapshot) <= 16 * 1024 * 1024, '无效快照大小');
-              const body = JSON.parse(message.snapshot);
-              requireValue(
-                body.__wxaSnapshot === true && Number.isSafeInteger(body.sequence) && body.sequence > (live.sequence ?? -1),
-                '存储快照已过期'
-              );
-              requireValue(
-                body.values &&
-                  typeof body.values === 'object' &&
-                  !Array.isArray(body.values) &&
-                  Object.values(body.values).every(v => typeof v === 'string'),
-                '无效存储快照'
-              );
-              this.store.put('storage', { id: heartbeat[1], values: body.values });
-              live.sequence = body.sequence;
+              this.saveSharedStorage(heartbeat[1], live, JSON.parse(message.snapshot), heartbeat[3]);
               ws.send(JSON.stringify({ type: 'storage-ack', id: message.id, ok: true }));
             } catch {
               if (Number.isSafeInteger(message?.id)) ws.send(JSON.stringify({ type: 'storage-ack', id: message.id, ok: false }));
@@ -1122,25 +1123,32 @@ export class PlatformServer {
       fileSession: randomUUID()
     });
   }
-  async startDevice(id: string, owner: string, takeover = false, managerOrigin = this.address) {
+  async startDevice(id: string, owner: string, _takeover = false, managerOrigin = this.address) {
     requireValue(owner.length >= 8 && owner.length <= 128, '无效预览控制端');
-    requireValue(!this.starting.has(id), '设备正在启动');
+    while (this.startWaiters.has(id) || this.stopping.has(id)) await (this.startWaiters.get(id) || this.stopping.get(id));
     const active = this.runners.get(id);
-    if (active?.owner === owner)
-      return {
-        url: this.previewUrl(id, active.lease),
-        isolatedUrl: active.previewOrigin + this.previewUrl(id, active.lease),
-        lease: active.lease
-      };
+    if (active) {
+      const d = this.device(id);
+      const isolation = previewIsolation(d.id, d.browserEpoch, managerOrigin, this.options.remotePreview);
+      const managers = active.origins.get(isolation.previewOrigin) || new Set<string>();
+      managers.add(isolation.managerOrigin);
+      active.origins.set(isolation.previewOrigin, managers);
+      active.owners.set(owner, { ...active.owners.get(owner), seen: Date.now(), managerOrigin: isolation.managerOrigin });
+      active.seen = Date.now();
+      return this.joinedPreview(id, active.lease, isolation.previewOrigin, owner);
+    }
     this.starting.add(id);
+    let finished!: () => void;
+    this.startWaiters.set(
+      id,
+      new Promise<void>(resolve => {
+        finished = resolve;
+      })
+    );
     let allocated: CatalogServer | undefined,
       sender: ReturnType<typeof outboundFetch> | undefined,
       h5Sender: ReturnType<typeof outboundFetch> | undefined;
     try {
-      if (active) {
-        requireValue(takeover, '设备已在其他标签页预览，请明确接管');
-        await this.stopDevice(id, true, 'takeover');
-      }
       requireValue(this.runners.size + this.starting.size <= Number(this.settings().maxPreviews), '已达到同时预览数量上限');
       const d = this.device(id),
         pkg = this.store.get('packages', d.packageId);
@@ -1229,7 +1237,10 @@ export class PlatformServer {
       this.runners.set(id, {
         server,
         lease,
-        owner,
+        owners: new Map([[owner, { seen: Date.now(), managerOrigin: isolation.managerOrigin }]]),
+        clients: new Map(),
+        origins: new Map([[isolation.previewOrigin, new Set([isolation.managerOrigin])]]),
+        revision: 0,
         ...isolation,
         backendToken,
         seen: Date.now(),
@@ -1239,7 +1250,7 @@ export class PlatformServer {
         heartbeats: new Set()
       });
       this.store.put('devices', { ...d, state: 'previewing', lastUsedAt: now() });
-      return { url: publicPath + '/', isolatedUrl: isolation.previewOrigin + publicPath + '/', lease };
+      return this.joinedPreview(id, lease, isolation.previewOrigin, owner);
     } catch (error) {
       if (!this.runners.has(id)) {
         sender?.close();
@@ -1251,29 +1262,103 @@ export class PlatformServer {
       throw error;
     } finally {
       this.starting.delete(id);
+      this.startWaiters.delete(id);
+      finished();
     }
+  }
+  private joinedPreview(id: string, lease: string, origin: string, owner: string) {
+    const url = this.previewUrl(id, lease);
+    return { url, isolatedUrl: origin + url + '?__wxa_participant=' + encodeURIComponent(owner), lease, shared: true };
+  }
+  private touchClient(live: any, client: string) {
+    const controller = live.clients.get(client);
+    if (!controller) return;
+    controller.seen = live.seen = Date.now();
+    const owner = live.owners.get(controller.owner);
+    if (owner) {
+      owner.seen = live.seen;
+      owner.claimed = true;
+    }
+  }
+  private async releaseParticipant(id: string, owner: string) {
+    const live = this.runners.get(id);
+    if (!live || !live.owners.delete(owner)) return;
+    for (const [client, controller] of live.clients) {
+      if (controller.owner !== owner) continue;
+      live.clients.delete(client);
+      for (const ws of live.heartbeats) if ((ws as any).deviceClient === client) ws.close(4001, 'participant-left');
+    }
+    if (!live.owners.size) await this.stopDevice(id);
+  }
+  private saveSharedStorage(id: string, live: any, body: any, client?: string) {
+    requireValue(body && typeof body === 'object' && !Array.isArray(body), '无效存储数据');
+    if (body.__wxaPatch) {
+      requireValue(body.client === client && live.clients.has(client), '存储控制端不匹配');
+      const controller = live.clients.get(client);
+      const digest = hash(JSON.stringify(body));
+      requireValue(Number.isSafeInteger(body.sequence) && body.sequence > 0, '无效存储序号');
+      if (body.sequence === controller.sequence && digest === controller.digest) return;
+      requireValue(body.sequence > controller.sequence, '存储修改已过期');
+      requireValue(
+        body.changes &&
+          typeof body.changes === 'object' &&
+          !Array.isArray(body.changes) &&
+          Object.values(body.changes).every(v => v === null || typeof v === 'string'),
+        '无效存储修改'
+      );
+      const values = { ...this.store.get('storage', id)?.values };
+      for (const [key, value] of Object.entries(body.changes)) {
+        if (value === null) delete values[key];
+        else Object.defineProperty(values, key, { value, enumerable: true, writable: true, configurable: true });
+      }
+      requireValue(Buffer.byteLength(JSON.stringify(values)) <= 16 * 1024 * 1024, '设备存储超出限制');
+      this.store.put('storage', { id, values });
+      controller.sequence = body.sequence;
+      controller.digest = digest;
+      this.touchClient(live, client!);
+      const update = JSON.stringify({ type: 'storage-update', revision: ++live.revision, values });
+      for (const ws of live.heartbeats) if (ws.readyState === 1) ws.send(update);
+      return;
+    }
+    // Compatibility for administrative/old single-preview callers. Never allow
+    // an obsolete full snapshot to erase another active participant's changes.
+    requireValue(live.owners.size <= 1 && live.clients.size <= 1, '共享预览必须按键保存存储修改');
+    const values = body.__wxaSnapshot ? body.values : body;
+    requireValue(
+      values && typeof values === 'object' && !Array.isArray(values) && Object.values(values).every(v => typeof v === 'string'),
+      '无效存储快照'
+    );
+    if (body.__wxaSnapshot) {
+      requireValue(Number.isSafeInteger(body.sequence) && body.sequence > (live.sequence ?? -1), '存储快照已过期');
+    }
+    this.store.put('storage', { id, values });
+    if (body.__wxaSnapshot) live.sequence = body.sequence;
   }
   private managerOrigin(req: express.Request) {
     const origin = String(req.body.managerOrigin || req.protocol + '://' + req.get('host'));
     requireValue(origin === req.protocol + '://' + req.get('host'), '管理台源不匹配');
     return origin;
   }
-  private deviceRequest(req: http.IncomingMessage, live: { previewOrigin: string; managerOrigin: string }) {
-    if (req.headers.host !== new URL(live.previewOrigin).host) return false;
-    if (req.headers.origin && req.headers.origin !== live.previewOrigin) return false;
+  private requestOrigin(req: http.IncomingMessage, live: { origins: Map<string, Set<string>>; previewOrigin: string }) {
+    return [...live.origins.keys()].find(origin => new URL(origin).host === req.headers.host) || live.previewOrigin;
+  }
+  private deviceRequest(req: http.IncomingMessage, live: { origins: Map<string, Set<string>>; previewOrigin: string }) {
+    const origin = this.requestOrigin(req, live);
+    if (req.headers.host !== new URL(origin).host) return false;
+    if (req.headers.origin && req.headers.origin !== origin) return false;
     const site = req.headers['sec-fetch-site'];
     if (site === 'cross-site' || site === 'same-site') {
       // Only the management page may bootstrap an iframe or open an inspector document.
       if (!['document', 'iframe'].includes(String(req.headers['sec-fetch-dest']))) return false;
       try {
-        if (new URL(String(req.headers.referer)).origin !== live.managerOrigin) return false;
+        if (!live.origins.get(origin)?.has(new URL(String(req.headers.referer)).origin)) return false;
       } catch {
         return false;
       }
     }
     return true;
   }
-  private previewAuthorized(req: http.IncomingMessage, live: { previewOrigin: string; managerOrigin: string }) {
+  private previewAuthorized(req: http.IncomingMessage, live: { previewOrigin: string; origins: Map<string, Set<string>> }) {
     return isPreviewHost(req.headers.host || '', this.options.remotePreview?.domain)
       ? this.deviceRequest(req, live)
       : !!this.authorized(req as any);
@@ -1298,27 +1383,38 @@ export class PlatformServer {
   }
   async stopDevice(id: string, internal = false, reason = 'stopped') {
     requireValue(internal || !this.starting.has(id), '设备正在启动，请稍后停止');
-    const live = this.runners.get(id);
-    this.runners.delete(id);
-    if (live) {
-      for (const ws of live.heartbeats) ws.close(4001, reason);
-      live.sockets.close();
-      live.send.close();
-      live.h5Send.close();
-      await live.server.close();
+    const pending = this.stopping.get(id);
+    if (pending) return pending;
+    const stop = (async () => {
+      const live = this.runners.get(id);
+      this.runners.delete(id);
+      if (live) {
+        for (const ws of live.heartbeats) ws.close(4001, reason);
+        live.sockets.close();
+        live.send.close();
+        live.h5Send.close();
+        await live.server.close();
+      }
+      const d = this.store.get('devices', id);
+      if (d) this.store.put('devices', { ...d, state: 'stopped', ...(live ? { lastStopReason: reason, lastStoppedAt: now() } : {}) });
+    })();
+    this.stopping.set(id, stop);
+    try {
+      await stop;
+    } finally {
+      if (this.stopping.get(id) === stop) this.stopping.delete(id);
     }
-    const d = this.store.get('devices', id);
-    if (d) this.store.put('devices', { ...d, state: 'stopped', ...(live ? { lastStopReason: reason, lastStoppedAt: now() } : {}) });
   }
   private async preview(req: express.Request, res: express.Response) {
     const [, id, lease, tail = '/'] = /^\/__devices__\/([\da-f-]+)\/session\/([\da-f-]+)(\/.*)?$/.exec(req.path)!;
     if (!['GET', 'HEAD'].includes(req.method) && req.get('origin') && req.get('origin') !== req.protocol + '://' + req.get('host'))
       return res.status(403).json({ error: '不允许跨站操作' });
     const live = this.runners.get(id);
-    if (!live || live.lease !== lease) return res.status(409).json({ error: '预览会话已结束或被接管' });
+    if (!live || live.lease !== lease) return res.status(409).json({ error: '设备预览已停止，请在管理台重新打开预览' });
+    const previewOrigin = this.requestOrigin(req, live);
     res.setHeader(
       'Content-Security-Policy',
-      `frame-src 'self' blob: ${h5Origin(live.previewOrigin, this.previewUrl(id, lease))}; frame-ancestors 'self' ${live.managerOrigin}; form-action 'none'; base-uri 'self'; object-src 'none'; sandbox allow-scripts allow-same-origin allow-downloads`
+      `frame-src 'self' blob: ${h5Origin(previewOrigin, this.previewUrl(id, lease))}; frame-ancestors 'self' ${[...new Set([...live.origins.values()].flatMap(managers => [...managers]))].join(' ')}; form-action 'none'; base-uri 'self'; object-src 'none'; sandbox allow-scripts allow-same-origin allow-downloads`
     );
     const d = this.device(id),
       prefix = this.previewUrl(id, lease).replace(/\/$/, '');
@@ -1333,33 +1429,39 @@ export class PlatformServer {
       res
         .set({ 'Service-Worker-Allowed': prefix + '/', 'Cache-Control': 'no-store' })
         .type('js')
-        .send(platformWorker(prefix, this.settings().baseLibVersion, h5Origin(live.previewOrigin, prefix)));
+        .send(platformWorker(prefix, this.settings().baseLibVersion, h5Origin(previewOrigin, prefix)));
       return;
     }
     if (tail === '/__platform__/claim') {
       const b = await this.readJson(req, 8192);
       requireValue(typeof b.client === 'string' && b.client.length >= 8, '无效控制端');
-      requireValue(!live.attached || live.attached === b.client, '设备预览已被占用；请在管理页面明确接管');
-      live.attached = b.client;
+      const owner = b.owner || (live.owners.size === 1 ? live.owners.keys().next().value : undefined);
+      requireValue(live.owners.has(owner), '请先在管理台加入设备预览');
+      const previous = live.clients.get(b.client);
+      requireValue(!previous || previous.owner === owner, '控制端不匹配');
+      live.clients.set(b.client, previous || { owner, seen: Date.now(), sequence: 0 });
+      this.touchClient(live, b.client);
       live.claimed = true;
       live.seen = Date.now();
-      res.json({ ok: true });
+      res.json({ ok: true, managerOrigin: live.owners.get(owner)!.managerOrigin });
       return;
     }
     if (tail === '/__platform__/detach') {
       const b = await this.readJson(req, 8192);
-      if (live.attached === b.client) live.attached = undefined;
+      live.clients.delete(b.client);
       res.json({ ok: true });
       return;
     }
     if (tail === '/__platform__/heartbeat') {
-      if (live.attached && req.get('x-wxa-controller') !== live.attached) return res.status(409).json({ error: '控制端不匹配' });
-      live.seen = Date.now();
+      if (!live.clients.has(req.get('x-wxa-controller') || '')) return res.status(409).json({ error: '预览参与者已离开' });
+      this.touchClient(live, req.get('x-wxa-controller')!);
       res.json({ ok: true });
       return;
     }
     if (tail === '/__platform__/release') {
-      await this.stopDevice(id);
+      const body = await this.readJson(req, 8192);
+      const controller = live.clients.get(body.client);
+      if (controller) await this.releaseParticipant(id, controller.owner);
       res.json({ ok: true });
       return;
     }
@@ -1371,17 +1473,12 @@ export class PlatformServer {
     }
     if (tail === '/__platform__/storage') {
       if (req.method === 'GET') {
-        res.json(this.store.get('storage', id)?.values || {});
+        res.set('x-wxa-storage-revision', String(live.revision)).json(this.store.get('storage', id)?.values || {});
         return;
       }
       const body = await this.readJson(req, 16 * 1024 * 1024);
-      requireValue(body && typeof body === 'object' && !Array.isArray(body), '无效存储快照');
-      if (body.__wxaSnapshot) {
-        requireValue(Number.isSafeInteger(body.sequence) && body.sequence > (live.sequence ?? -1), '存储快照已过期');
-        live.sequence = body.sequence;
-        this.store.put('storage', { id, values: body.values });
-      } else this.store.put('storage', { id, values: body });
-      res.json({ ok: true });
+      this.saveSharedStorage(id, live, body, req.get('x-wxa-controller') || body.client);
+      res.json({ ok: true, revision: live.revision, values: this.store.get('storage', id)?.values || {} });
       return;
     }
     if (tail.startsWith('/__wxa__/proxy/') || tail === '/__platform__/resource') {
@@ -1603,9 +1700,20 @@ export class PlatformServer {
   }
   private async tick() {
     for (const [id, live] of this.runners) {
-      // Startup may still be downloading the SDK before it can claim the lease.
-      // Claimed previews get reconnect grace; an explicit close still stops immediately.
-      if (Date.now() - live.seen > (live.claimed ? 45000 : 60000)) {
+      for (const [client, controller] of live.clients) {
+        if (Date.now() - controller.seen > 45000) {
+          live.clients.delete(client);
+          for (const ws of live.heartbeats) if ((ws as any).deviceClient === client) ws.close(4001, 'participant-timeout');
+        }
+      }
+      for (const [owner, participant] of live.owners) {
+        if (
+          ![...live.clients.values()].some(c => c.owner === owner) &&
+          Date.now() - participant.seen > (participant.claimed ? 45000 : 60000)
+        )
+          live.owners.delete(owner);
+      }
+      if (!live.owners.size) {
         await this.stopDevice(id, false, 'heartbeat-timeout');
         continue;
       }
@@ -1884,6 +1992,7 @@ export class PlatformServer {
       }
       while (this.starting.size) await new Promise(r => setTimeout(r, 20));
       for (const id of [...this.runners.keys()]) await this.stopDevice(id);
+      await Promise.all(this.stopping.values());
       this.heartbeatSockets.close();
       await this.patrol;
       await Promise.allSettled([...this.pendingJobs]);

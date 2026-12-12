@@ -6,23 +6,33 @@ import type { KeyValueStore } from './host/api/storage';
 export async function prepareDeviceSession(info: any): Promise<KeyValueStore | undefined> {
   if (!info.deviceSession) return;
   const base = appBasePath(),
-    client = crypto.randomUUID();
+    client = crypto.randomUUID(),
+    owner = new URL(location.href).searchParams.get('__wxa_participant') || sessionStorage.getItem('wxa-participant:' + base) || undefined;
+  if (owner) sessionStorage.setItem('wxa-participant:' + base, owner);
   const claim = await fetch(base + '/__platform__/claim', {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ client })
+    body: JSON.stringify({ client, owner })
   });
-  if (!claim.ok) throw new Error((await claim.json()).error || '设备已被占用');
-  let registration: ServiceWorkerRegistration | undefined,
-    ended = false;
+  const claimed = await claim.json();
+  if (!claim.ok) throw new Error(claimed.error || '无法加入设备预览');
+  let ended = false;
+  let applyUpdate: ((message: any) => void) | undefined, latest: any;
   // Keep the claimed lease alive during SW installation and storage restoration,
   // not only after all of the asynchronous preparation has completed.
-  const control = startDeviceControl(base, client, reason => {
-    ended = true;
-    void registration?.unregister();
-    document.body.textContent = reason;
-    for (const frame of Array.from(document.querySelectorAll('iframe'))) frame.remove();
-  });
+  const control = startDeviceControl(
+    base,
+    client,
+    reason => {
+      ended = true;
+      document.body.textContent = reason;
+      for (const frame of Array.from(document.querySelectorAll('iframe'))) frame.remove();
+    },
+    message => {
+      if (!latest || message.revision >= latest.revision) latest = message;
+      applyUpdate?.(latest);
+    }
+  );
   try {
     if (!navigator.serviceWorker) throw new Error('设备网络接管需要 localhost 或 HTTPS 安全上下文');
     for (const old of await navigator.serviceWorker.getRegistrations())
@@ -31,7 +41,7 @@ export async function prepareDeviceSession(info: any): Promise<KeyValueStore | u
         old.scope !== location.origin + base + '/'
       )
         await old.unregister();
-    registration = await navigator.serviceWorker.register(base + '/__platform__/sw.js', { scope: base + '/' });
+    await navigator.serviceWorker.register(base + '/__platform__/sw.js', { scope: base + '/' });
     await Promise.race([
       navigator.serviceWorker.ready,
       new Promise((_, reject) => setTimeout(() => reject(new Error('设备网络接管超时')), 15000))
@@ -52,26 +62,40 @@ export async function prepareDeviceSession(info: any): Promise<KeyValueStore | u
       throw new Error('设备网络接管范围不匹配，已阻止启动');
     const response = await fetch(base + '/__platform__/storage');
     if (!response.ok) throw new Error('读取设备存储失败');
-    const values: Record<string, string> = await response.json();
+    const values: Record<string, string> = Object.assign(Object.create(null), await response.json());
     if (ended) throw new Error('预览会话已结束，请重新打开预览');
     let pending: Promise<void> | undefined,
       sequence = 0,
-      dirty = false,
       frozen = false;
-    // At most one request in flight and one latest snapshot. A busy SDK must not
-    // build an unbounded queue of obsolete full snapshots on a slow connection.
+    let dirty = new Map<string, string | null>(),
+      inFlight = new Map<string, string | null>();
+    const restore = () => {
+      if (!latest) return;
+      for (const key of Object.keys(values)) if (!dirty.has(key) && !inFlight.has(key)) delete values[key];
+      for (const [key, value] of Object.entries(latest.values)) if (!dirty.has(key) && !inFlight.has(key)) values[key] = value as string;
+    };
+    applyUpdate = restore;
+    const revision = Number(response.headers.get('x-wxa-storage-revision') || 0);
+    if (!latest || revision > latest.revision) latest = { revision, values: { ...values } };
+    restore();
+    // Merge only changed keys. Each participant has its own sequence; a stale
+    // complete snapshot must never erase another participant's confirmed writes.
     const save = () => {
-      dirty = true;
+      if (!dirty.size) return pending || Promise.resolve();
       if (!pending) {
         pending = Promise.resolve()
           .then(async () => {
-            while (dirty) {
-              dirty = false;
-              const snapshot = JSON.stringify({ __wxaSnapshot: true, sequence: ++sequence, values });
+            while (dirty.size) {
+              inFlight = dirty;
+              dirty = new Map();
+              const snapshot = JSON.stringify({ __wxaPatch: true, client, sequence: ++sequence, changes: Object.fromEntries(inFlight) });
               try {
                 await control.save(snapshot);
+                inFlight.clear();
+                restore();
               } catch (error) {
-                dirty = true;
+                for (const [key, value] of inFlight) if (!dirty.has(key)) dirty.set(key, value);
+                inFlight.clear();
                 throw error;
               }
             }
@@ -87,13 +111,15 @@ export async function prepareDeviceSession(info: any): Promise<KeyValueStore | u
     const storage: KeyValueStore = {
       getItem: key => values[key] ?? null,
       setItem(key, value) {
-        if (frozen) return;
+        if (frozen || ended) return;
         values[key] = value;
+        dirty.set(key, value);
         save();
       },
       removeItem(key) {
-        if (frozen) return;
+        if (frozen || ended) return;
         delete values[key];
+        dirty.set(key, null);
         save();
       },
       key: index => Object.keys(values)[index] ?? null,
@@ -106,19 +132,24 @@ export async function prepareDeviceSession(info: any): Promise<KeyValueStore | u
     installDeviceBrowserState(window, storage, base);
     (window as any).__wxaDeviceStop = async () => {
       frozen = true;
+      if (ended) {
+        control.stop();
+        return;
+      }
       try {
         await save();
         // Persistence acknowledgement is the stop barrier. Unregister can wait
         // behind active SW fetch jobs; detaching the preview releases those jobs.
         control.stop();
-        void registration.unregister().catch(() => {});
+        // The same Service Worker is shared by other previews of this device.
+        // Closing this participant must not unregister their network interception.
       } catch (error) {
         frozen = false;
         throw error;
       }
     };
     const stop = (window as any).__wxaDeviceStop;
-    const manager = info.deviceSession.managerOrigin;
+    const manager = claimed.managerOrigin || info.deviceSession.managerOrigin;
     const managerWindow = window.parent;
     window.addEventListener('message', event => {
       if (
@@ -162,7 +193,9 @@ export async function prepareDeviceSession(info: any): Promise<KeyValueStore | u
       'pagehide',
       () => {
         control.stop();
-        navigator.sendBeacon(base + '/__platform__/storage', JSON.stringify({ __wxaSnapshot: true, sequence: ++sequence, values }));
+        const changes = Object.fromEntries(new Map([...inFlight, ...dirty]));
+        if (Object.keys(changes).length)
+          navigator.sendBeacon(base + '/__platform__/storage', JSON.stringify({ __wxaPatch: true, client, sequence: ++sequence, changes }));
         navigator.sendBeacon(base + '/__platform__/detach', JSON.stringify({ client }));
       },
       { once: true }

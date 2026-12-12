@@ -473,17 +473,88 @@ describe.skipIf(!e2eReady)('six-section platform browser acceptance', () => {
     await p.locator('iframe.preview').waitFor({ state: 'detached' });
     await context.close();
   }, 90000);
-  it('rejects an occupied preview, permits explicit takeover, and stops business execution after closing preview', async () => {
+  it('shares one device across browsers, synchronizes storage and keeps peers alive after close and renderer crash', async () => {
     await api('devices/' + device.id + '/stop', 'POST', {});
-    const first = await api('devices/' + device.id + '/start', 'POST', { owner: 'control-111' });
-    const r = await page.request.post(base + '/api/platform/v1/devices/' + device.id + '/start', { data: { owner: 'control-222' } });
-    expect(r.status()).toBe(400);
-    const takeover = await api('devices/' + device.id + '/start', 'POST', { owner: 'control-222', takeover: true });
-    expect(takeover.lease).not.toBe(first.lease);
-    expect((await page.request.get(base + first.url)).status()).toBe(409);
-    await api('devices/' + device.id + '/stop', 'POST', {});
-    expect((await api('devices/' + device.id)).state).toBe('stopped');
-  });
+    await page.goto(base + '/?device=' + device.id + '#devices');
+    await page.getByRole('button', { name: '打开预览', exact: true }).click();
+    let a = await host();
+    const context = await browser.newContext();
+    await context.addCookies((await page.context().cookies(base)).filter(c => c.name === 'wxa_admin'));
+    const other = await context.newPage();
+    try {
+      await other.goto(base + '/?device=' + device.id + '#devices');
+      await other.getByRole('button', { name: '打开预览', exact: true }).click();
+      const b = await host(other);
+      expect(new URL(a.url()).pathname).toBe(new URL(b.url()).pathname);
+      await Promise.all([
+        a.evaluate(async () => {
+          const store = (window as any).__wxaDeviceBrowserStore;
+          store.setItem('participant-A', 'A');
+          await (window as any).__wxaStorageSaved;
+        }),
+        b.evaluate(async () => {
+          const store = (window as any).__wxaDeviceBrowserStore;
+          store.setItem('participant-B', 'B');
+          await (window as any).__wxaStorageSaved;
+        })
+      ]);
+      for (const frame of [a, b])
+        await frame.waitForFunction(() => {
+          const store = (window as any).__wxaDeviceBrowserStore;
+          return store.getItem('participant-A') === 'A' && store.getItem('participant-B') === 'B';
+        });
+      await a.evaluate(async () => {
+        (window as any).__wxaDeviceBrowserStore.removeItem('participant-B');
+        await (window as any).__wxaStorageSaved;
+      });
+      await b.waitForFunction(() => (window as any).__wxaDeviceBrowserStore.getItem('participant-B') === null);
+      // Normal close: the surviving preview must keep its Service Worker, lease and data.
+      await page.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
+      await page.locator('iframe.preview').waitFor({ state: 'detached' });
+      expect((await api('devices/' + device.id)).state).toBe('previewing');
+      expect(await b.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
+      await b.evaluate(async () => {
+        (window as any).__wxaDeviceBrowserStore.setItem('survived-close', 'yes');
+        await (window as any).__wxaStorageSaved;
+      });
+      await page.getByRole('button', { name: '打开预览', exact: true }).click();
+      a = await host();
+      expect(await a.evaluate(() => (window as any).__wxaDeviceBrowserStore.getItem('survived-close'))).toBe('yes');
+      // Actual renderer crash bypasses pagehide/release, so the server must expire
+      // only this participant while the other browser's protocol pong keeps it alive.
+      const cdp = await page.context().newCDPSession(page);
+      const crashed = new Promise<void>(resolve => page.once('crash', () => resolve()));
+      void cdp.send('Page.crash').catch(() => {});
+      await Promise.race([crashed, new Promise((_, reject) => setTimeout(() => reject(new Error('renderer did not crash')), 10000))]);
+      await other.waitForTimeout(55000);
+      expect((await api('devices/' + device.id)).state).toBe('previewing');
+      expect(await b.locator('body').innerText()).not.toContain('设备预览已停止');
+      await b.evaluate(async () => {
+        (window as any).__wxaDeviceBrowserStore.setItem('survived-crash', 'yes');
+        await (window as any).__wxaStorageSaved;
+      });
+      await other.getByRole('button', { name: '停止 / 关闭预览', exact: true }).click();
+      await other.locator('iframe.preview').waitFor({ state: 'detached' });
+      for (let i = 0; i < 30 && (await api('devices/' + device.id)).state !== 'stopped'; i++) await other.waitForTimeout(100);
+      const remaining = (server as any).runners.get(device.id);
+      expect(
+        (await api('devices/' + device.id)).state,
+        JSON.stringify(
+          remaining && {
+            owners: [...remaining.owners].map(([id, row]: any) => ({ id, age: Date.now() - row.seen })),
+            clients: [...remaining.clients].map(([id, row]: any) => ({ id, owner: row.owner, age: Date.now() - row.seen }))
+          }
+        )
+      ).toBe('stopped');
+    } finally {
+      await api('devices/' + device.id + '/stop', 'POST', {});
+      await context.close();
+      await page.close();
+      page = await browser.newPage();
+      await page.context().addCookies([{ name: 'wxa_admin', value: cookie, url: base, httpOnly: true, sameSite: 'Strict' }]);
+      await page.goto(base + '/?device=' + device.id + '#devices');
+    }
+  }, 120000);
   it('routes browser images, CSS, fonts, HTTP/HTTPS, upload bodies and media Range through each device proxy', async () => {
     for (const protocol of ['http', 'https', 'socks5']) {
       const p = await api('proxies', 'POST', { name: protocol, url: protocol + '://test:password@127.0.0.1:' + matrix.ports[protocol] });

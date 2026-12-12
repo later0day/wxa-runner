@@ -154,6 +154,8 @@ describe('platform management', () => {
       ws.once('error', reject);
     });
     const live = (server as any).runners.get(d.id);
+    for (const owner of live.owners.values()) owner.seen = Date.now() - 20000;
+    for (const client of live.clients.values()) client.seen = Date.now() - 20000;
     live.seen = Date.now() - 20000;
     const ping = new Promise(resolve => ws.once('ping', resolve));
     await (server as any).tick();
@@ -165,7 +167,14 @@ describe('platform management', () => {
     expect(await ack).toBe('ok');
     const write = (id: number, body: any) =>
       new Promise<any>(resolve => {
-        ws.once('message', data => resolve(JSON.parse(data.toString())));
+        const onMessage = (data: any) => {
+          const message = JSON.parse(data.toString());
+          if (message.type === 'storage-ack' && message.id === id) {
+            ws.off('message', onMessage);
+            resolve(message);
+          }
+        };
+        ws.on('message', onMessage);
         ws.send(JSON.stringify({ type: 'storage', id, snapshot: JSON.stringify(body) }));
       });
     expect(await write(1, { __wxaSnapshot: true, sequence: 1, values: { key: 'confirmed-control-value' } })).toMatchObject({
@@ -187,6 +196,8 @@ describe('platform management', () => {
     const d = await device();
     const started = (await call('devices/' + d.id + '/start', 'POST', { owner: 'slow-start-owner' })).data;
     const live = (server as any).runners.get(d.id);
+    for (const owner of live.owners.values()) owner.seen = Date.now() - 20000;
+    for (const client of live.clients.values()) client.seen = Date.now() - 20000;
     live.seen = Date.now() - 20000;
     await (server as any).tick();
     expect((await call('devices/' + d.id)).data.state).toBe('previewing');
@@ -195,12 +206,126 @@ describe('platform management', () => {
       headers: { cookie, 'content-type': 'application/json' },
       body: JSON.stringify({ client: 'slow-start-client' })
     });
+    for (const owner of live.owners.values()) owner.seen = Date.now() - 20000;
+    for (const client of live.clients.values()) client.seen = Date.now() - 20000;
     live.seen = Date.now() - 20000;
     await (server as any).tick();
     expect((await call('devices/' + d.id)).data.state).toBe('previewing');
-    live.seen = Date.now() - 46000;
+    for (const owner of live.owners.values()) owner.seen = Date.now() - 46000;
+    for (const client of live.clients.values()) client.seen = Date.now() - 46000;
     await (server as any).tick();
     expect((await call('devices/' + d.id)).data).toMatchObject({ state: 'stopped', lastStopReason: 'heartbeat-timeout' });
+  });
+  it('shares a lease, merges per-client storage, releases only its owner and expires abandoned participants independently', async () => {
+    const d = await device();
+    const [startA, startB] = await Promise.all([
+      call('devices/' + d.id + '/start', 'POST', { owner: 'shared-owner-A' }),
+      call('devices/' + d.id + '/start', 'POST', { owner: 'shared-owner-B' })
+    ]);
+    expect([startA.status, startB.status]).toEqual([200, 200]);
+    const first = startA.data,
+      second = startB.data;
+    expect(second.lease).toBe(first.lease);
+    expect(second.isolatedUrl).toContain('__wxa_participant=shared-owner-B');
+    expect((await call('devices/' + d.id)).data.previewParticipants).toBe(2);
+    const request = async (tail: string, body: any) => {
+      const response = await fetch(base + first.url + '__platform__/' + tail, {
+        method: 'POST',
+        headers: { cookie, 'content-type': 'application/json' },
+        body: JSON.stringify(body)
+      });
+      return { status: response.status, data: await response.json() };
+    };
+    const A = '12345678-1234-1234-1234-123456789aaa',
+      B = '12345678-1234-1234-1234-123456789bbb';
+    expect((await request('claim', { client: A, owner: 'shared-owner-A' })).status).toBe(200);
+    expect((await request('claim', { client: B, owner: 'shared-owner-B' })).status).toBe(200);
+    expect((await request('claim', { client: 'unknown-client', owner: 'unknown-owner' })).status).toBe(400);
+    const patch = (client: string, sequence: number, changes: any) => request('storage', { __wxaPatch: true, client, sequence, changes });
+    expect((await patch(A, 1, { a: 'A', same: 'first' })).status).toBe(200);
+    expect((await patch(B, 1, { b: 'B', same: 'second' })).status).toBe(200);
+    expect(server.store.get('storage', d.id)?.values).toEqual({ a: 'A', b: 'B', same: 'second' });
+    expect((await patch(B, 1, { b: 'B', same: 'second' })).status).toBe(200); // lost acknowledgement retry
+    expect((await patch(A, 1, { a: 'obsolete' })).status).toBe(400);
+    expect((await request('storage', { __wxaSnapshot: true, sequence: 99, values: {} })).status).toBe(400);
+    expect((await patch(B, 2, { a: null })).status).toBe(200);
+    expect((await patch(A, 2, { invalid: {} })).status).toBe(400);
+    expect((await patch(A, 2, JSON.parse('{"__proto__":"safe-value"}'))).status).toBe(200);
+    expect(server.store.get('storage', d.id)?.values).toEqual(JSON.parse('{"b":"B","same":"second","__proto__":"safe-value"}'));
+    await call('devices/' + d.id + '/release', 'POST', { owner: 'shared-owner-A', lease: first.lease });
+    expect((await call('devices/' + d.id)).data.state).toBe('previewing');
+    expect((await patch(A, 3, { revoked: 'no' })).status).toBe(400);
+    expect((await patch(B, 3, { continued: 'yes' })).status).toBe(200);
+    await call('devices/' + d.id + '/start', 'POST', { owner: 'abandoned-owner' });
+    await request('claim', { client: 'abandoned-client', owner: 'abandoned-owner' });
+    const live = (server as any).runners.get(d.id);
+    live.clients.get('abandoned-client').seen = Date.now() - 46000;
+    live.owners.get('abandoned-owner').seen = Date.now() - 46000;
+    await (server as any).tick();
+    expect(live.owners.has('abandoned-owner')).toBe(false);
+    expect(live.owners.has('shared-owner-B')).toBe(true);
+    expect((await call('devices/' + d.id)).data.state).toBe('previewing');
+    await call('devices/' + d.id + '/release', 'POST', { owner: 'shared-owner-B', lease: second.lease });
+    expect((await call('devices/' + d.id)).data.state).toBe('stopped');
+  });
+  it('allows joined localhost manager aliases without removing the first manager origin', async () => {
+    const d = await device();
+    const first = await server.startDevice(d.id, 'alias-owner-A', false, base);
+    const alias = base.replace('127.0.0.1', 'localhost');
+    const second = await server.startDevice(d.id, 'alias-owner-B', false, alias);
+    expect(second.lease).toBe(first.lease);
+    const request = (manager: string) =>
+      new Promise<{ status: number; csp: string }>((resolve, reject) => {
+        const req = http.get(
+          base + first.url,
+          {
+            headers: {
+              host: new URL(first.isolatedUrl).host,
+              'sec-fetch-site': 'same-site',
+              'sec-fetch-dest': 'iframe',
+              referer: manager + '/'
+            }
+          },
+          response => {
+            response.resume();
+            response.on('end', () => resolve({ status: response.statusCode!, csp: String(response.headers['content-security-policy']) }));
+          }
+        );
+        req.on('error', reject);
+      });
+    for (const manager of [base, alias]) {
+      const response = await request(manager);
+      expect(response.status).toBe(200);
+      expect(response.csp).toContain(base);
+      expect(response.csp).toContain(alias);
+    }
+    expect((await request('http://attacker.invalid')).status).toBe(403);
+  });
+  it('waits for the last participant shutdown before admitting a new preview', async () => {
+    const d = await device();
+    const first = await server.startDevice(d.id, 'shutdown-owner-A');
+    const live = (server as any).runners.get(d.id);
+    const close = live.server.close.bind(live.server);
+    let unblock!: () => void;
+    const barrier = new Promise<void>(resolve => {
+      unblock = resolve;
+    });
+    live.server.close = async () => {
+      await barrier;
+      await close();
+    };
+    const stopping = server.stopDevice(d.id);
+    let joined = false;
+    const start = server.startDevice(d.id, 'shutdown-owner-B').then(result => {
+      joined = true;
+      return result;
+    });
+    await new Promise(resolve => setTimeout(resolve, 20));
+    expect(joined).toBe(false);
+    unblock();
+    await stopping;
+    expect((await start).lease).not.toBe(first.lease);
+    expect((await call('devices/' + d.id)).data.state).toBe('previewing');
   });
   it('protects coverage and computes it from actual templates without starting a device', async () => {
     expect((await call('fingerprint-coverage', 'GET', undefined, false)).status).toBe(401);
@@ -328,8 +453,9 @@ describe('platform management', () => {
     expect(info.deviceSession.id).toBe(d.id);
     expect(info.device.fingerprint.userAgent).toBe('Device UA');
     expect((await call('devices/' + d.id, 'PUT', { name: 'no' })).status).toBe(400);
-    expect((await call('devices/' + d.id + '/start', 'POST', { owner: 'owner-bbbb' })).status).toBe(400);
-    const second = (await call('devices/' + d.id + '/start', 'POST', { owner: 'owner-bbbb', takeover: true })).data;
+    const joined = (await call('devices/' + d.id + '/start', 'POST', { owner: 'owner-bbbb', takeover: true })).data;
+    expect(joined.lease).toBe(start.lease);
+    const second = (await call('devices/' + d.id + '/restart', 'POST', { owner: 'owner-bbbb' })).data;
     expect(second.lease).not.toBe(start.lease);
     expect((await fetch(base + start.url + '__platform__/storage', { headers: { cookie } })).status).toBe(409);
     await call('devices/' + d.id + '/stop', 'POST', {});

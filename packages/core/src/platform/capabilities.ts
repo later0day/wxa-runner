@@ -55,13 +55,19 @@ const entries: Array<[string, string, string, string, string, Record<string, str
     action =>
       [
         'devices.' + action,
-        '设备操作 ' + action,
+        action === 'start'
+          ? '加入设备共享预览'
+          : action === 'stop'
+            ? '停止设备的所有预览'
+            : action === 'restart'
+              ? '重启设备的所有预览'
+              : '设备操作 ' + action,
         'write',
         'POST',
         '/devices/:id/' + action,
         {
           id: 'string',
-          ...(action === 'start' || action === 'restart' ? { owner: 'string', takeover: 'boolean?' } : {}),
+          ...(action === 'start' || action === 'restart' ? { owner: 'string' } : {}),
           ...(action === 'upgrade' ? { packageId: 'string' } : {}),
           ...(action === 'restore' ? { backupId: 'string' } : {})
         }
@@ -175,7 +181,6 @@ const examples: Record<string, unknown> = {
   backupId: 'backup-id',
   name: '我的设备',
   owner: 'browser-controller-id',
-  takeover: false,
   wxid: 'wxid_example',
   proxyId: null,
   direct: true,

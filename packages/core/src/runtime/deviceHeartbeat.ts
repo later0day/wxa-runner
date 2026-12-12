@@ -3,7 +3,7 @@
 export function startDeviceHeartbeat(base: string, client: string, ended: (reason: string) => void): () => void {
   return startDeviceControl(base, client, ended).stop;
 }
-export function startDeviceControl(base: string, client: string, ended: (reason: string) => void) {
+export function startDeviceControl(base: string, client: string, ended: (reason: string) => void, updated?: (message: any) => void) {
   let stopped = false,
     worker: Worker | undefined,
     serial = 0;
@@ -32,8 +32,13 @@ export function startDeviceControl(base: string, client: string, ended: (reason:
   const fallback = () => {
     const timer = setInterval(() => {
       void fetch(base + '/__platform__/heartbeat', { method: 'POST', headers: { 'x-wxa-controller': client } })
-        .then(r => {
+        .then(async r => {
           if (r.status === 409 || r.status === 410) lost();
+          else if (r.ok && updated) {
+            const response = await fetch(base + '/__platform__/storage');
+            if (response.ok)
+              updated({ revision: Number(response.headers.get('x-wxa-storage-revision') || 0), values: await response.json() });
+          }
         })
         .catch(() => {});
     }, 5000);
@@ -50,6 +55,10 @@ export function startDeviceControl(base: string, client: string, ended: (reason:
     worker.onmessage = event => {
       if (event.data?.type === 'ended') {
         lost(event.data.reason);
+        return;
+      }
+      if (event.data?.type === 'storage-update') {
+        updated?.(event.data);
         return;
       }
       if (event.data?.type !== 'storage-ack') return;
@@ -80,11 +89,12 @@ export function startDeviceControl(base: string, client: string, ended: (reason:
       if (!worker)
         return fetch(base + '/__platform__/storage', {
           method: 'POST',
-          headers: { 'content-type': 'application/json' },
+          headers: { 'content-type': 'application/json', 'x-wxa-controller': client },
           body: snapshot,
           signal: AbortSignal.timeout(15000)
-        }).then(response => {
+        }).then(async response => {
           if (!response.ok) throw new Error('设备存储保存失败');
+          updated?.(await response.json());
         });
       if (writes.size) return Promise.reject(new Error('已有存储快照等待确认'));
       const id = ++serial;
@@ -104,18 +114,20 @@ function heartbeatWorker() {
   const scope = self as unknown as { onmessage: (event: MessageEvent) => void; postMessage(value: unknown): void; close(): void };
   let timer: ReturnType<typeof setInterval> | undefined,
     pending = false,
-    socket: WebSocket | undefined;
+    socket: WebSocket | undefined,
+    sent = false;
   // Main thread coalesces snapshots. Keep only one unsent command here.
   let queued: { type: string; id: number; snapshot: string } | undefined;
   const flush = () => {
-    if (queued && socket?.readyState === WebSocket.OPEN) {
+    if (queued && !sent && socket?.readyState === WebSocket.OPEN) {
       socket.send(JSON.stringify(queued));
-      queued = undefined;
+      sent = true;
     }
   };
   scope.onmessage = event => {
     if (event.data?.type === 'storage') {
       queued = event.data;
+      sent = false;
       flush();
       return;
     }
@@ -143,16 +155,18 @@ function heartbeatWorker() {
         if (event.data === 'ok') return;
         try {
           const message = JSON.parse(event.data);
-          if (message.type === 'storage-ack') scope.postMessage(message);
+          if (message.type === 'storage-ack' && message.id === queued?.id) queued = undefined;
+          if (message.type === 'storage-ack' || message.type === 'storage-update') scope.postMessage(message);
         } catch {}
       };
       socket.onclose = event => {
+        sent = false;
         if (event.code === 4001)
           finish(
-            event.reason === 'heartbeat-timeout'
+            event.reason === 'heartbeat-timeout' || event.reason === 'participant-timeout'
               ? '预览连接持续中断，设备已停止；请在管理台重新打开预览'
-              : event.reason === 'takeover'
-                ? '此设备已由另一个预览控制端接管'
+              : event.reason === 'participant-left'
+                ? '此页面已退出共享预览；其他参与者继续运行'
                 : '设备预览已停止，请在管理台重新打开预览'
           );
         else setTimeout(connect, 1000);
