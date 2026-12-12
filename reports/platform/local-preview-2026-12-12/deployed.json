@@ -1,0 +1,207 @@
+{
+  "at": "2026-12-12T06:54:38.806Z",
+  "manager": "http://localhost:3000",
+  "httpStatus": 200,
+  "deviceId": "46ae00f0-9431-4444-8c2f-35991fa9590c",
+  "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+  "direct": false,
+  "isolation": {
+    "origin": "http://wxa-52a387897cc2958f66ae3373ab429dc9.localhost:3000",
+    "secureContext": true,
+    "sw": "http://wxa-52a387897cc2958f66ae3373ab429dc9.localhost:3000/__devices__/46ae00f0-9431-4444-8c2f-35991fa9590c/session/1d8d58aa-19f0-4a7a-a940-1adc27daecda/__platform__/sw.js",
+    "parentBlocked": true,
+    "cookie": "",
+    "entry": true,
+    "loaded": [
+      "game.js",
+      "cocos-js/assets/game.js",
+      "cocos-js/chunks/game.js",
+      "subpackages/script/game.js"
+    ]
+  },
+  "proxyExit": {
+    "status": 200,
+    "text": "{\n  \"origin\": \"39.144.181.143\"\n}\n"
+  },
+  "h5": {
+    "origin": "http://wxa-h5-52a387897cc2958f66ae3373ab429dc9.1d8d58aa19f04a7aa9401adc27daecda.localhost:3000",
+    "href": "http://wxa-h5-52a387897cc2958f66ae3373ab429dc9.1d8d58aa19f04a7aa9401adc27daecda.localhost:3000/html",
+    "secureContext": true,
+    "text": "Herman Melville - Moby-Dick\n\nAvailing himself of the mild, summer-cool weather that now reigned in these latitudes, and in preparation for the peculiarly active pursuits shortly to be anticipated, Perth, the begrimed, blistered old blacksmith, had not removed his portable forge to the hold again, after concluding his contributory work for Ahab's leg, but still retained it on deck, fast lashed to ringbolts by the foremast; being now almost incessantly invoked by the headsmen, and harpooneers, and"
+  },
+  "game": {
+    "phase": "entry-executed",
+    "entryExecuted": true,
+    "draws": 11009,
+    "loaded": [
+      "game.js",
+      "cocos-js/assets/game.js",
+      "cocos-js/chunks/game.js",
+      "subpackages/script/game.js"
+    ],
+    "errors": [],
+    "diagnostics": []
+  },
+  "pageErrors": [],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+    "Failed to load resource: the server responded with a status of 502 (Bad Gateway)"
+  ],
+  "frames": [
+    "http://localhost:3000/?device=46ae00f0-9431-4444-8c2f-35991fa9590c",
+    "http://wxa-52a387897cc2958f66ae3373ab429dc9.localhost:3000/__devices__/46ae00f0-9431-4444-8c2f-35991fa9590c/session/1d8d58aa-19f0-4a7a-a940-1adc27daecda/"
+  ],
+  "traffic": [
+    {
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/commonModule/import/0f/0f9707c22.04287.json",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/commonModule/import/09/091dadbe6.fcf8e.json",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/commonModule/import/0c/0ce759209.41d34.json",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https://httpbin.org/html",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "H5"
+    },
+    {
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/icon/config.9b3c2.json",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/commonModule/import/05/054b39cf-a25d-4ee8-98e1-400d12142e4d.420c0.json",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/SeasonPower/import/04/044f2926d.72a14.json",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/commonModule/import/0d/0d29ddbe0.99d8a.json",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/commonModule/import/0d/0d6f6c78d.1db54.json",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/commonModule/import/0e/0e89b066d.49b6d.json",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/main/import/07/0746b96a8.2d322.json",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/war_effect/config.2d8bf.json",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/yxmys-cdn.hwlwa2.com/diablo_chest_37_wechat/remote/icon/config.9b3c2.json",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/te-receiver.iplay-inc.com/config",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/te-receiver.iplay-inc.com/sync_xcx",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/wxa-52a387897cc2958f66ae3373ab429dc9.47-242-209-41.sslip.io:3000/__devices__/46ae00f0-9431-4444-8c2f-35991fa9590c/session/569e2ad3-446f-44fe-a26a-a1e1630d132a/__wxa__/usr/26c30b7d-030f-4f43-9e51-3ed18660d2b1/gamecaches/resources/179700001136711.png",
+      "status": 200,
+      "proxyId": null,
+      "scope": "设备本地文件"
+    },
+    {
+      "url": "https/httpbin.org/ip",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/wxa-52a387897cc2958f66ae3373ab429dc9.47-242-209-41.sslip.io:3000/__devices__/46ae00f0-9431-4444-8c2f-35991fa9590c/session/569e2ad3-446f-44fe-a26a-a1e1630d132a/__wxa__/usr/26c30b7d-030f-4f43-9e51-3ed18660d2b1/gamecaches/main/17969999741914.png",
+      "status": 200,
+      "proxyId": null,
+      "scope": "设备本地文件"
+    },
+    {
+      "url": "https/wxa-52a387897cc2958f66ae3373ab429dc9.47-242-209-41.sslip.io:3000/__devices__/46ae00f0-9431-4444-8c2f-35991fa9590c/session/0a1041b2-9db8-4046-91ad-b0871255dace/__wxa__/usr/26c30b7d-030f-4f43-9e51-3ed18660d2b1/gamecaches/main/17970001050220.png",
+      "status": 200,
+      "proxyId": null,
+      "scope": "设备本地文件"
+    },
+    {
+      "url": "https/wxa-52a387897cc2958f66ae3373ab429dc9.47-242-209-41.sslip.io:3000/__devices__/46ae00f0-9431-4444-8c2f-35991fa9590c/session/569e2ad3-446f-44fe-a26a-a1e1630d132a/__wxa__/usr/26c30b7d-030f-4f43-9e51-3ed18660d2b1/gamecaches/main/179700002054113.png",
+      "status": 200,
+      "proxyId": null,
+      "scope": "设备本地文件"
+    },
+    {
+      "url": "https/yxmys-login.hwlwa2.com:8000/feat_switch",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/yxmys-login.hwlwa2.com:8000/client_patch_v1",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/datain.gzyxnetwork.com/api/v1/gn/sqw/app_event_analytics",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/api.datanexus.qq.com/data-nexus-config/v1/sdk/config/get",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    },
+    {
+      "url": "https/gapigameh5.shxnetwork.com/api/v1/domain/toggle",
+      "status": 200,
+      "proxyId": "0863c88b-a036-47f8-9ceb-19a99ffb4979",
+      "scope": "HTTP"
+    }
+  ]
+}

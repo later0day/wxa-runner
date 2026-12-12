@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-12T06:56:54.432Z",
+  "unitAndInterfaceTests": {
+    "passed": 28,
+    "failed": 0
+  },
+  "browserRegression": {
+    "passed": 14,
+    "failed": 0
+  },
+  "serverBrowser": {
+    "manager": "http://localhost:3000",
+    "status": 200,
+    "preview": "http://wxa-52a387897cc2958f66ae3373ab429dc9.localhost:3000",
+    "serviceWorkerControlled": true,
+    "parentBlocked": true,
+    "proxyExit": "39.144.181.143",
+    "h5Loaded": true,
+    "entrypoints": [
+      "game.js",
+      "cocos-js/assets/game.js",
+      "cocos-js/chunks/game.js",
+      "subpackages/script/game.js"
+    ],
+    "uncaughtErrors": [],
+    "diagnostics": []
+  },
+  "clientCodexBrowser": "Open requested; tool returns queued, not independently inspected",
+  "deployment": {
+    "listen": "127.0.0.1:3000",
+    "publicGatewaysStopped": true,
+    "requiresCloudRuleChange": false,
+    "requiresDeviceProxy": true
+  },
+  "gameplay": "not-verified"
+}

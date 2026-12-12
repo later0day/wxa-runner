@@ -1403,7 +1403,13 @@ export class PlatformServer {
       const request = new Request('http://localhost' + targetPath, { method: req.method, headers, body: bytes, signal: controller.signal });
       const started = Date.now();
       const ownedFile = (url: URL) =>
-        deviceFileTarget(url, { id: d.id, fileSession: d.fileSession, previewDomain: this.options.remotePreview?.domain });
+        deviceFileTarget(url, {
+          id: d.id,
+          fileSession: d.fileSession,
+          previewDomain: this.options.remotePreview?.domain,
+          legacyDomains: this.settings().legacyPreviewDomains,
+          legacyOrigins: this.settings().legacyPreviewOrigins
+        });
       const send: typeof fetch = async (input, init = {}) => {
         const target = new URL(typeof input === 'string' ? input : input instanceof URL ? input.href : input.url);
         const file = ownedFile(target);

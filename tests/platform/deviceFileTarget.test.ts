@@ -5,6 +5,17 @@ const device = { id: 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', fileSession: 'bbbbb
 const file = `/__devices__/${device.id}/session/cccccccc-cccc-cccc-cccc-cccccccccccc/__wxa__/tmp/${device.fileSession}/cache.png`;
 
 describe('persisted device file targets', () => {
+  it('reads explicitly remembered preview files locally after returning to loopback mode', () => {
+    const scope = { ...device, legacyDomains: ['47-242-209-41.sslip.io'], legacyOrigins: ['https://47.242.209.41:20000'] };
+    expect(deviceFileTarget(new URL('https://wxa-' + 'd'.repeat(32) + '.47-242-209-41.sslip.io:3000' + file), scope)).toBe(
+      `/__wxa__/tmp/${device.fileSession}/cache.png`
+    );
+    expect(deviceFileTarget(new URL('https://47.242.209.41:20000' + file), scope)).toBe(`/__wxa__/tmp/${device.fileSession}/cache.png`);
+    expect(
+      deviceFileTarget(new URL('https://47.242.209.41:20000' + file.replace(device.id, 'dddddddd-dddd-dddd-dddd-dddddddddddd')), scope)
+    ).toBeUndefined();
+    expect(deviceFileTarget(new URL('https://external.example' + file), scope)).toBeUndefined();
+  });
   it('rebases only an owned file, preserving its query without contacting the old host', () => {
     expect(deviceFileTarget(new URL('http://localhost:1' + file + '?v=2'), device)).toBe(
       `/__wxa__/tmp/${device.fileSession}/cache.png?v=2`

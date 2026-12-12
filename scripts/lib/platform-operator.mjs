@@ -8,7 +8,7 @@ import { pathToFileURL } from 'node:url';
 
 export async function withPlatformOperator(run, options = {}) {
   const directory = path.resolve(options.directory || process.env.WXA_PLATFORM_DATA_DIR || '/root/wxa/platform-data');
-  const base = new URL(options.base || process.env.WXA_PLATFORM_URL || 'http://127.0.0.1:13000/');
+  const base = new URL(options.base || process.env.WXA_PLATFORM_URL || 'http://127.0.0.1:3000/');
   if (!['127.0.0.1', 'localhost', '[::1]'].includes(base.hostname) || !['http:', 'https:'].includes(base.protocol))
     throw new Error('Local maintenance requires a loopback platform URL');
   for (const name of ['platform.sqlite', 'secret.key'])
